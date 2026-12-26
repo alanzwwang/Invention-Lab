@@ -37,6 +37,8 @@ Reported by the writers. Nothing here has been confirmed yet.
 - steam-engine (chapters 13-16, find the exact place): Nasmyth's steam-hammer patent dated 9 December 1842, as on Wikipedia; his memoir says June 1842.
 - railways 19: "more than 9 trillion yen" is out of date (Nagoya section alone now 11.0 trillion); the claim that a wide gap needs a less precise guideway conflicts with a 2005 FRA report.
 - railways outline: "about 1 million km" of track is low (about 1.38 million route km); standard gauge about 60%, not 55%.
+- railways 13: credits the 1883 noon signal only to Allegheny; the Naval Observatory also sent signals. story.json says 25 countries at the 1884 conference, the chapter says 26.
+- railways 14: coupling casualties for 1902 (2,256) conflict with the FRA table (2,598).
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -107,3 +109,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - railways 18: Adamuz (2026) inquiry unfinished; network lengths will date.
 - railways 19: Chuo opening date unsettled; 13,000 yen per passenger is the writer's estimate; L0/N700 energy sources conflict; Kemper's 1934 date was taken from the family edition: find a source.
 - railways 20: Indian income figures come from the 2010 working paper, not the 2018 published version; traffic densities calculated from mixed years; bison section rests on Wikipedia.
+- railways 13: number of pre-1883 railway times; "98% by 1855"; Greenwich vote (21 or 22 in favour); Resolution 5 vote (protocols 15-2-7 used, Wikipedia 14-3-7).
+- railways 14: Tay death toll; Armagh check assumes rolling resistance of 1/200.
+- railways 15: First World War mobilisation left out; porter pay comes from a union survey.
+- railways 16: Moscow construction listed as "mixed methods".

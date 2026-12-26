@@ -1,0 +1,354 @@
+{
+ "n": 14,
+ "title": "Failing Safe: Brakes, Signals, Structures and the Regulation of Railway Risk",
+ "when": "1830s – 1900s",
+ "abstract": "Nineteenth-century railways learned to control hazards that their own success had created. This chapter asks how that learning took place and why known remedies were adopted so slowly. It treats safety as two linked problems, the control of energy and the control of information, and uses simple mechanics to analyse stopping distance, block working, the wind load on the Tay Bridge and the runaway at Armagh. It explains the principle of failing safely in the automatic brake, interlocking and the lessons of Abbots Ripton. It then compares British compulsion under the Act of 1889 with the American Safety Appliance Act of 1893, using reported casualties to calculate rates among trainmen. The main findings are that adoption was delayed by cost and network effects more than by ignorance, that workers' risks received attention later than passengers', and that several well-known explanations and statistics remain open to dispute.",
+ "sections": [
+  {
+   "heading": "Risk on the early railway: energy, distance and information",
+   "blocks": [
+    "A railway concentrates a large mass on a surface chosen because it resists motion very little. The property that makes haulage cheap makes stopping difficult. If a train of mass m runs at speed v, its brakes must dispose of a kinetic energy of half m times v squared, and the distance needed is set by the retardation that the brakes can produce.",
+    {
+     "eq": "d = v² / (2b)",
+     "where": "d is the stopping distance after the brakes take effect, v the initial speed and b the average retardation"
+    },
+    "Trials carried out after the collision at Abbots Ripton in 1876 show how weak that retardation was. One of the expresses involved weighed somewhat over 200 tons. Its driver could shut off steam, reverse the engine and have the fireman screw down a handbrake on the tender, but he had no control over the rest of the train. Two or three of the carriages had handbrakes, worked by guards who had to be summoned by whistle. In favourable conditions such a train needed between 800 and 1,150 yards to stop from 40 to 45 miles per hour [1]. Taking the larger pair of figures, 45 miles per hour is 20.1 metres per second and 1,150 yards is 1,052 metres, so the average retardation was about 0.19 metres per second squared, roughly two per cent of the acceleration of gravity. If brakes on every wheel had given 1.0 metre per second squared, a figure used here only for comparison, the same train would have stopped in about 200 metres.",
+    "Because distance grows with the square of speed, a driver who could stop within sight of an obstruction at 20 miles per hour needed four times the distance at 40. Ordinary sighting distances were soon exceeded, and drivers had to be told about conditions they could not see. Railway safety therefore developed along two lines that depend on each other. One improved the control of energy, through brakes and stronger structures. The other improved the control of information, through signals, telegraphs and rules. A third problem, the exposure of workers who handled moving vehicles, received less public notice, although it injured far more people.",
+    "The pattern of risk also differed between countries. American lines were long, thinly used, lightly built and mainly concerned with freight; capital and labour were both dear, so signals were few. The economic historian Mark Aldrich gives a fatality rate for American railway workers of 2.67 per thousand in 1889, against 1.14 in Britain, and for the men who worked on and around moving trains 8.52 against 4.26 [2]. A trainman who faced the American rate for twenty years had a cumulative risk of death at work of about one in six: the chance of surviving each year was 0.99148, and that number raised to the twentieth power is 0.84."
+   ]
+  },
+  {
+   "heading": "The Tay Bridge as an engineering failure",
+   "blocks": [
+    "The bridge across the Firth of Tay, designed by Thomas Bouch for the North British Railway had been in passenger use for some nineteen months when its highest section fell on the evening of 28 December 1879, taking with it a train and everyone aboard. Fifty-nine victims are known by name. The inquiry reckoned, from tickets collected before the crossing and allowances for others, that 74 or 75 people were on the train, but it has been suggested that the higher total arose from double counting [3].",
+    "The high girders stood on slender piers of cast-iron columns, braced by wrought-iron ties. The ties were fixed to projections, called lugs, cast as part of the columns. The change from the intended brick piers to iron ones had followed the discovery that bedrock lay much deeper than the trial borings had indicated [3]. Bouch made no explicit allowance for wind. He relied on advice given by the Astronomer Royal, George Airy, for a different project, a suspension bridge over the Forth, that an average pressure of about 10 pounds per square foot was reasonable over a span of 1,600 feet [3]. A gust may indeed be weak when averaged over a third of a mile, but the spans of the Tay were far shorter, and a gust could envelop a whole span and its pier at once.",
+    "The pressure exerted by wind rises with the square of its speed.",
+    {
+     "eq": "F ∝ A × v²",
+     "where": "F is the horizontal force of the wind, A the exposed area of bridge and train and v the wind speed"
+    },
+    "An increase from 53 to 66 miles per hour therefore raises the load by a factor of (66/53)², or 1.55. Those two speeds are significant. A three-dimensional analysis of one pier by Tom Martin and Iain MacLeod found that with a train on the bridge the columns on the windward side would begin to lift at about 53 miles per hour, since they were not properly anchored, and that the extra load thrown on to the bracing would break it at about 66 to 68 [4]. Winds at that speed are strong gales but not freak events. The train made matters worse, because the added area exposed to the wind counted for more than the added weight holding the pier down [4].",
+    {
+     "table": {
+      "caption": "Assumed and estimated loads and strengths for the Tay Bridge piers [4]",
+      "head": [
+       "Quantity",
+       "Value"
+      ],
+      "rows": [
+       [
+        "Wind pressure associated with Bouch's design",
+        "10 lb per sq ft"
+       ],
+       [
+        "Pressure estimated for the night by Benjamin Baker, witness for Bouch",
+        "15 lb per sq ft"
+       ],
+       [
+        "Pressure at the upper end of Beaufort force 10",
+        "28 lb per sq ft"
+       ],
+       [
+        "Pressure at the upper end of Beaufort force 11",
+        "36 lb per sq ft"
+       ],
+       [
+        "Design strength of a bracing tie",
+        "32.5 tons"
+       ],
+       [
+        "Average strength of tie assemblies in tests for the inquiry",
+        "22.2 tons"
+       ],
+       [
+        "Lowest tested strength",
+        "20.5 tons"
+       ]
+      ]
+     }
+    },
+    "The structure was deficient from both directions: the load was underestimated and the strength overestimated. The tested assemblies carried on average 68 per cent of the design figure and failed at the lugs, whose bolt holes had been cast with a taper so that the bolts bore on an edge instead of a full surface [3, 4]. The inspector appointed to look after the bridge was a bricklayer with no experience of ironwork. He heard ties chattering, found their fastenings loose and packed them, but did not report the fact to Bouch [3].",
+    "The Court of Inquiry could not agree on a single report. All three members found the cross-bracing and its fastenings too weak to resist heavy gales and the supervision of foundry and bridge unsatisfactory. Henry Rothery, the chairman, attributed the fall in a separate report to the wind acting on \"a structure badly built and badly maintained\" and held Bouch mainly to blame. William Yolland and William Barlow declined to join him in assigning responsibility [3]. The lasting result was institutional. Wind loading, previously a matter for each engineer's judgement, became a regulatory requirement, and later British bridges had to be designed for pressures of up to 56 pounds per square foot [3]."
+   ]
+  },
+  {
+   "heading": "Space instead of time: block working and interlocking",
+   "blocks": [
+    "Early railways kept trains apart by time. A second train could leave a station a fixed number of minutes after the first. The method conveys no information about what has happened to the first train beyond the station, and if it stops, the interval offers only the protection of a flag carried back by a guard. Block working replaced time with space. The line is divided into sections, and no train may enter a section until the one before has been reported clear of it. The electric telegraph made the report possible.",
+    "The gain in safety had a price in capacity and equipment. If a block is B long, the train is L long and the driver must have a stopping distance d in hand beyond the signal that warns him, successive trains can follow no more closely than the time needed to cover B + L + d.",
+    {
+     "eq": "h = (B + L + d) / v",
+     "where": "h is the minimum time between successive trains, B the length of the block, L the length of the train, d the braking distance and v the running speed"
+    },
+    "The blocks north of Abbots Ripton were about two miles, or 3.2 kilometres, long [1]. For a train of 0.2 kilometres at 45 miles per hour, with a braking distance of 1.05 kilometres, h is about 221 seconds, or nearly four minutes. Shorter blocks increase the number of trains a line can carry but need more signal boxes and more signalmen. Better brakes reduce d and so add capacity as well as safety. That is one reason why companies' accounts of safety equipment as pure expense were incomplete.",
+    "Interlocking dealt with another kind of error. At a junction a signalman might clear a signal for one route while the points were set for another. Mechanical interlocking connected the levers through a frame of sliding bars, so that pulling one lever physically locked every lever that would conflict with it. An installation at Bricklayers Arms in 1843 is described as the first, John Saxby patented a combined system for points and signals in 1856, and by 1873 the London and North Western Railway alone had 13,000 interlocked levers [5]. The logic is that of a permitted set of states. A frame of ten two-position levers has 2¹⁰, or 1,024, combinations, of which only a small number are safe, and the locking makes the others unreachable. The signalman's skill was still needed, but his mistakes were confined to a smaller space.",
+    "Abbots Ripton showed what neither device could guarantee. On 21 January 1876, in a severe snowstorm, signal levers were set to danger but the arms and wires were so loaded with snow and ice that the signals continued to show clear. An express struck a coal train that was being moved into a siding, and a second express ran into the wreckage; thirteen people died. The line was worked by block, and the siding points were interlocked with the signal. The levers told the truth; the signals did not. Signals on that railway were normally left at clear and put to danger only when a train needed protection, so any obstruction of the mechanism left them in the dangerous position. The inquiry recommended that danger should be the normal position, that signalmen should be warned when a signal did not respond, and that braking should be improved [1]. This is an early statement of a general rule: a safety system should be arranged so that its likely failures lead to a safe condition."
+   ]
+  },
+  {
+   "heading": "The automatic brake and the Armagh collision",
+   "blocks": [
+    "Continuous brakes, applied to every vehicle from the locomotive, followed two principles. In a direct or straight system the driver sends power along the train when he wants to stop. George Westinghouse's first air brake, patented on 13 April 1869, was of this type: a pump on the engine compressed air, and opening a valve sent it through a pipe to cylinders on the cars [6]. Early vacuum brakes were similar in principle, with suction taking the place of pressure [7]. Any break in the pipe left the train without brakes, and there was nothing to tell the driver so until he tried to use them.",
+    "The automatic system reversed the logic. In Westinghouse's design, introduced in the early 1870s, each car carried its own reservoir of compressed air and a triple valve that compared the pressure in the reservoir with that in the pipe running along the train. While the pipe was kept charged, the brakes stayed off and the reservoirs were filled. A fall in pipe pressure caused the valve to admit air from the reservoir to the brake cylinder [6]. The driver applied the brakes by letting air out. A burst hose or a parted coupling did the same without him. The pipe thus carried both energy, stored in advance, and a continuous message that the train was intact.",
+    "Automatic vacuum brakes achieved the same result with a permanently maintained vacuum, and British companies widely preferred them, partly because a steam ejector with no moving parts could create the vacuum [7]. The physical disadvantage was force. A vacuum brake can never use more than the pressure of the atmosphere, about 101 kilopascals, and in practice used less: the later British standard of 21 inches of mercury corresponds to some 71 kilopascals. Compressed air could be used at several times that pressure, so a cylinder of a given force could be much smaller [7].",
+    "On 12 June 1889 a Sunday school excursion of fifteen carriages carrying about 940 people stalled about 200 yards short of the summit of a long climb out of Armagh, on gradients of 1 in 82 and 1 in 75. The railway official in charge decided to divide the train and take the front five vehicles forward. The train had a simple, non-automatic vacuum brake, so uncoupling released it on the ten vehicles left behind. They were held by the handbrake in the rear van and by stones placed under some wheels. When the front portion set back slightly before starting, it nudged the rear portion, which overcame these restraints and ran away down the hill for about a mile and a half. The following passenger train had already left Armagh, since the line was worked by time interval. Eighty people died and some 260 were injured, about a third of them children [8].",
+    "The speed can be checked. On a gradient of 1 in 75 gravity gives an acceleration of 9.81/75, or 0.131 metres per second squared. If rolling resistance is assumed to have been one two-hundredth of the weight, it takes away 0.049, leaving 0.082. Over 2,400 metres the final speed is the square root of 2 × 0.082 × 2,400, or about 19.8 metres per second, which is 44 miles per hour. The inspector's estimate was 40 [8]. A small residual slope force acting for a few minutes produced a train that no handbrake could recover.",
+    "The official findings were more careful than the usual summary. Tests showed that one brake van, with its handbrake properly applied, could hold ten carriages on that slope even against a nudge. The immediate cause was therefore a brake not fully applied, or possibly interfered with, combined with a decision to divide the train that broke the company's rules when help from the following train was available [8]. The inspector nevertheless added that an automatic brake would in all human probability have prevented the disaster [8]. The two statements belong to different kinds of explanation. The first asks who departed from the procedure. The second asks why eighty lives depended on the procedure being followed."
+   ]
+  },
+  {
+   "heading": "From persuasion to compulsion in Britain",
+   "blocks": [
+    "The remedies compelled in 1889 were not new. For years the inspectors of the Board of Trade had urged three measures on the companies: the block system, the interlocking of points and signals, and continuous brakes. They could investigate and recommend, but they lacked general power to order. An inspector complained in 1880 that the principal companies had resisted the Board's efforts, \"which the latter had no legal power to enforce\" [8]. The companies had answered that continuous brakes were unnecessary, unreliable, expensive and even dangerous [1]. The London and North Western, one of the largest, opposed automatic brakes on grounds of cost, and because vehicles were exchanged between companies its refusal discouraged others [7]. This was a network problem of the kind met in the adoption of standard time: a continuous brake is only as continuous as its least equipped vehicle.",
+    "After Armagh the President of the Board of Trade, Sir Michael Hicks Beach, gave Parliament figures on the state of equipment. In England 18 per cent of passenger vehicles had no continuous brake and a further 22 per cent had non-automatic ones; in Scotland 40 per cent had none; in the whole of Ireland one engine and six vehicles had an automatic continuous brake. The company concerned worked 23 of its 518 miles by the block system, and it had been told by an inspector in 1878, after an earlier accident on its line, that an automatic brake would have prevented that collision too [8].",
+    "The Regulation of Railways Act received assent on 30 August 1889, eleven weeks after the accident. It allowed the Board to order any company to adopt the block system on passenger lines, to interlock points and signals, and to use on passenger trains continuous brakes that were instantaneous, self-applying if continuity failed, capable of being applied to every vehicle and in regular daily use [9]. Two less noticed sections are revealing. One allowed companies to raise the cost by issuing debentures at not more than five per cent, ranking level with or ahead of existing ones, which answered the complaint about capital. Another required returns of staff in safety posts who were employed for more than a stated number of hours at a time [9]. The latter was limited to reporting, but it recognised in law that fatigue was a cause of accidents. On the Great Northern of Ireland, 208 drivers and firemen had between them worked 693 turns of fourteen hours or more in the single month of March 1888 [8].",
+    "A provision for safer couplings had been dropped to protect the bill's quick passage [8]. The omission says much about the politics of safety. Passengers were killed in groups and before the eyes of the press. Shunters were killed one at a time."
+   ]
+  },
+  {
+   "heading": "Couplers, brakemen and the American statute of 1893",
+   "blocks": [
+    "On American freight trains the two most dangerous routine tasks were coupling cars and braking them. The link-and-pin coupler required a man to stand between vehicles as they came together, guide an iron link into its socket and drop a pin through it [10]. Brakes were set by hand wheels at the roof of each car, so brakemen worked along the tops of moving trains. When the Safety Appliance Act was passed in 1893, one trainman in nine was injured each year and one in 115 killed [11].",
+    "The technical answers existed. Eli Janney patented an automatic coupler with hinged knuckles in April 1873, and Westinghouse's brake was on 2,211 locomotives and 7,224 cars in the United States by 1880 [10]. Passenger trains were equipped first. Freight was harder, since cars wandered over the whole network, and a coupler or brake was of little use unless the next car had one that matched. In 1888 the Master Car Builders' Association adopted a standard based on Janney's design after a partial waiver of his patent rights [10]. Freight brakes also needed improvement: on a long train the original valve acted at the front before the rear, and Westinghouse modified the system in about 1887 [2].",
+    "Federal law followed state law, trade union pressure and the first national accident statistics. States had passed conflicting requirements, and both governments and part of the industry came to favour a single standard [11]. The Act of 2 March 1893 required, from 1 January 1898, enough power-braked cars in each train for the engineer to control it without hand brakes, and couplers that worked without men going between the ends of the cars. The regulatory commission extended the time to 1900. The fine was 100 dollars for each offence. An employee injured by unlawful equipment was not to be treated as having accepted the risk by staying at work, a significant departure from the common law, under which continued employment often defeated a claim [11].",
+    {
+     "table": {
+      "caption": "Trainmen killed and injured in coupling and uncoupling cars, United States [11]; rates per thousand calculated for this chapter",
+      "head": [
+       "Year",
+       "Trainmen employed",
+       "Killed",
+       "Injured",
+       "Killed per 1,000",
+       "Injured per 1,000"
+      ],
+      "rows": [
+       [
+        "1893",
+        "179,636",
+        "310",
+        "8,753",
+        "1.73",
+        "48.7"
+       ],
+       [
+        "1895",
+        "157,731",
+        "189",
+        "6,077",
+        "1.20",
+        "38.5"
+       ],
+       [
+        "1897",
+        "161,397",
+        "147",
+        "4,698",
+        "0.91",
+        "29.1"
+       ],
+       [
+        "1900",
+        "191,198",
+        "188",
+        "3,803",
+        "0.98",
+        "19.9"
+       ],
+       [
+        "1902",
+        "225,422",
+        "141",
+        "2,457",
+        "0.63",
+        "10.9"
+       ],
+       [
+        "1905",
+        "265,175",
+        "217",
+        "3,316",
+        "0.82",
+        "12.5"
+       ],
+       [
+        "1908",
+        "281,645",
+        "198",
+        "3,116",
+        "0.70",
+        "11.1"
+       ]
+      ]
+     }
+    },
+    "Between 1893 and 1908 the death rate from coupling fell by 59 per cent and the injury rate by 77 per cent. The raw counts understate the change, since the workforce grew by more than half. Two cautions apply. Reporting improved over the period, which would tend to hide part of the gain [11]. And the general fatality rate of American trainmen fell much less, from 8.52 per thousand in 1889 to 7.35 in 1901 [2]. The law removed one hazard effectively, while longer and heavier trains, denser traffic and yard work continued to kill men in other ways."
+   ]
+  },
+  {
+   "heading": "Organised labour and the politics of risk",
+   "blocks": [
+    "Railway workers had interests in safety that differed from those of both managers and passengers, and they pursued them through organisation. The American brotherhoods began in part as mutual insurance societies, giving support to injured men and to the families of those killed, and they became strong supporters of safety laws [11]. Aldrich credits the campaign for the 1893 Act to a small group of regulators, workers and managers, and notes that managers had begun fitting the equipment after 1888 because it raised productivity as well as safety [2]. Faster coupling, longer trains and fewer brakemen all had cash value.",
+    "Law could also be turned against labour. In 1894 the Pullman Company, having cut wages by 20 to 30 per cent in the depression without reducing the rents in its company town near Chicago, refused to negotiate. Its workers struck on 11 May. The American Railway Union, led by Eugene Debs, then refused to handle trains with Pullman cars, and at its height the boycott involved some 250,000 workers in 27 states [12]. The federal government obtained an injunction, partly on the ground that the mails were obstructed, and President Cleveland sent troops over the objection of the governor of Illinois. About thirty people were killed in Chicago, and one historian estimates forty more elsewhere [12]. Debs was imprisoned for disobeying the court, the Supreme Court upheld the action unanimously, and the union collapsed. A federal commission later laid part of the blame on Pullman's paternalism and refusal to negotiate [12].",
+    "The two episodes, one year apart, show the range of federal power over railways in the 1890s. Congress could require a company to change its couplers for the safety of its men, and a court could forbid the same men to combine in a boycott. Both measures were justified by the national importance of uninterrupted interstate traffic.",
+    "Later legislation worked through cost instead of hardware. The federal employers' liability law of 1908 limited the defences that railways could use. Aldrich estimates that a death which had cost a railway perhaps 200 dollars now cost about 2,000, and he dates the steady decline in employee fatality rates from 1910 [2]. Compulsory equipment had removed specific hazards. A tenfold increase in the price of a death gave managers a reason to look for the rest."
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "The cause of the Tay Bridge collapse has been reopened by modern engineers. Peter Lewis and Ken Reynolds, using enlarged versions of photographs taken for the inquiry, proposed in 2002 that repeated sideways movement caused by trains passing over a slight misalignment had produced fatigue cracks in the cast-iron lugs, so that the bridge was already failing before the gale. Martin and MacLeod replied in 2004 that the evidence was weak [4]. They estimated about 74,000 cycles of vibration from trains in the life of the bridge, small beside the roughly one million fully reversed cycles that a comparable modern iron can survive at up to 47 per cent of its strength. They also found, in weather records for a site about three miles away, that the only observation above Beaufort force 9 in the life of the bridge came less than two hours after the fall [4].",
+    "The exchange turns on what each type of evidence can prove. Photographs of fractures show features that may be read as cracks that grew over time, but an argument that rests mainly on old photographs cannot be tested as laboratory specimens could be. Calculation shows that wind alone was sufficient, though not that it acted alone. The iron of the 1870s probably contained more phosphorus than the material from which the fatigue data were taken, as Martin and MacLeod acknowledge [4]. The positions are less far apart than they appear, since both accept that the lugs were the weak point and that the design lacked margin. A third hypothesis, that a carriage was blown against the girders and delivered a shock, was put forward at the inquiry by Bouch and in other forms by his experts, and found little favour as the sole cause [3].",
+    "A second debate concerns regulation. In the parliamentary discussion of 1889 John Brunner, himself an industrialist, argued that lives would be safer in the long run if equipment were left to those who understood it, under the pressure of public opinion [8]. The view was not absurd. Premature standardisation can fix an inferior design in place for decades. But the record of the 1870s and 1880s counts against it. The defect of the simple brake was known, the remedy was on sale, the company had been warned, and nothing had been done in eleven years. Jack Simmons, a leading historian of British railways, judged the intervention of 1889 \"entirely beneficent\" [8]. Against that, one may note that many British companies had fitted automatic brakes without compulsion, and that American roads were adopting couplers before the law, as Aldrich stresses. A fair reading is that statutes of this kind worked best where the technology was mature, a standard had been agreed and laggards were imposing costs on others.",
+    "A third problem is statistical. The figures in the table come from a railway journal and depend on what companies reported. Another widely quoted pair, a fall in coupling accidents from 11,710 in 1893 to 2,256 in 1902, does not agree with them: for 1902 the table gives 2,598 casualties among trainmen alone, more than the supposed total for all employees. Before accident reporting was standardised in 1910, definitions and coverage changed from year to year [11]. The direction and approximate size of the improvement are secure. Precise percentages, including those calculated above, should be treated as descriptions of the reports, and only through them of the events."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Continuous brake",
+   "def": "A brake that acts on all or most vehicles of a train and is controlled from one position."
+  },
+  {
+   "term": "Automatic brake",
+   "def": "A continuous brake that applies itself if the train divides or the brake pipe fails."
+  },
+  {
+   "term": "Triple valve",
+   "def": "The device on each air-braked vehicle that charges a reservoir, applies the brake or releases it according to changes of pressure in the train pipe."
+  },
+  {
+   "term": "Block system",
+   "def": "A method of working in which a section of line may be occupied by only one train at a time."
+  },
+  {
+   "term": "Interlocking",
+   "def": "A mechanical or electrical arrangement that prevents points and signals from being set in conflicting positions."
+  },
+  {
+   "term": "Fail-safe",
+   "def": "Describes a system arranged so that its foreseeable failures lead to a safe condition."
+  },
+  {
+   "term": "Lug",
+   "def": "A projection cast or fixed on a component to which another part is attached, such as the bracing ties of the Tay Bridge."
+  },
+  {
+   "term": "Fatigue",
+   "def": "The growth of cracks in a material under repeated loads that are individually too small to break it."
+  },
+  {
+   "term": "Link-and-pin coupler",
+   "def": "An early American coupling in which a loose iron link was guided by hand between two cars and held by pins."
+  }
+ ],
+ "check": [
+  {
+   "q": "What is the essential difference between a simple continuous brake and an automatic one?",
+   "a": "The automatic brake applies itself when the pipe along the train is broken; the simple brake is lost",
+   "wrong": [
+    "The automatic brake works only on the locomotive; the simple brake works on every vehicle",
+    "The automatic brake uses compressed air; the simple brake always uses steam",
+    "The automatic brake needs no reservoir or valve on the vehicles; the simple brake does"
+   ],
+   "why": "Loss of pressure or vacuum is the signal to apply in the automatic system, so a divided train stops itself."
+  },
+  {
+   "q": "According to Martin and MacLeod's analysis, how did the presence of a train affect the Tay Bridge in a gale?",
+   "a": "It increased the risk, because the extra wind force on the train outweighed the stabilising effect of its weight",
+   "wrong": [
+    "It reduced the risk, because its weight held the windward columns down",
+    "It made no difference, because the girders shielded it completely",
+    "It broke the rails, which then pulled the piers over"
+   ],
+   "why": "The train presented additional area to the wind, and the overturning effect exceeded the resistance added by its weight."
+  },
+  {
+   "q": "Why did the Abbots Ripton signals show clear although the levers were at danger?",
+   "a": "Snow and ice weighed down the arms and wires, and the normal position of the signals was clear",
+   "wrong": [
+    "The signalman had disconnected the interlocking",
+    "The telegraph had failed to warn the signalman",
+    "The signals had been painted white and were invisible"
+   ],
+   "why": "With clear as the normal position, anything that stopped the mechanism moving left the signal in its dangerous state."
+  },
+  {
+   "q": "If the retardation stays the same, how does the braking distance change when speed rises from 30 to 60 miles per hour?",
+   "a": "It becomes four times as long",
+   "wrong": [
+    "It becomes twice as long",
+    "It becomes eight times as long",
+    "It stays the same because the brakes are the same"
+   ],
+   "why": "Stopping distance equals v² divided by twice the retardation, so doubling the speed multiplies it by four."
+  }
+ ],
+ "discussion": [
+  "Should an accident report distinguish between the person who broke a rule and the system that made the rule critical, and how should responsibility be divided between them?",
+  "Why did hazards to railway workers attract legislation later than hazards to passengers, and what changed the balance?",
+  "When a known safety technology is adopted slowly because every company waits for the others, what are the relative merits of regulation, liability and industry standards?"
+ ],
+ "sources": [
+  {
+   "title": "Abbots Ripton rail accident",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Abbots_Ripton_rail_accident"
+  },
+  {
+   "title": "History of Workplace Safety in the United States, 1880-1970 (Mark Aldrich)",
+   "publisher": "EH.net Encyclopedia, Economic History Association",
+   "url": "https://eh.net/encyclopedia/history-of-workplace-safety-in-the-united-states-1880-1970/"
+  },
+  {
+   "title": "Tay Bridge disaster",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tay_Bridge_disaster"
+  },
+  {
+   "title": "The Tay Rail Bridge disaster revisited (T. Martin and I. A. MacLeod, 2004)",
+   "publisher": "Proceedings of the Institution of Civil Engineers, Bridge Engineering",
+   "url": "https://taybridgedisaster.com/wp-content/uploads/2023/12/ice-2004.pdf"
+  },
+  {
+   "title": "Interlocking",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Interlocking"
+  },
+  {
+   "title": "Railway air brake",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Railway_air_brake"
+  },
+  {
+   "title": "Vacuum brake",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vacuum_brake"
+  },
+  {
+   "title": "Armagh rail disaster",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Armagh_rail_disaster"
+  },
+  {
+   "title": "Regulation of Railways Act 1889 (as enacted)",
+   "publisher": "legislation.gov.uk, The National Archives",
+   "url": "https://www.legislation.gov.uk/ukpga/Vict/52-53/57/enacted"
+  },
+  {
+   "title": "The Transcontinental Railroad: Couplers and Brakes",
+   "publisher": "Linda Hall Library",
+   "url": "https://www.lindahall.org/experience/digital-exhibitions/the-transcontinental-railroad/02-couplers-brakes/"
+  },
+  {
+   "title": "The Federal Railroad Safety Program: 100 Years of Safer Railroads (C. W. McDonald, 1993)",
+   "publisher": "US Federal Railroad Administration",
+   "url": "https://railroads.dot.gov/sites/fra.dot.gov/files/fra_net/16422/1993_THE%20FEDERAL%20RAILROAD%20SAFETY%20PROGRAM%20-%20100%20YEARS%20OF.PDF"
+  },
+  {
+   "title": "Pullman Strike",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pullman_Strike"
+  }
+ ]
+}

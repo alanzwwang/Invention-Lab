@@ -1,0 +1,389 @@
+{
+ "n": 13,
+ "title": "Coordinating Clocks: Railway Time, Telegraphy and the Making of Standard Time",
+ "when": "1840 – 1918",
+ "abstract": "Why did societies that had always kept local solar time abandon it within a few decades, and who made the decision? This chapter argues that standard time began as a private operating rule for railway networks, became technically practicable through the telegraph and the observatory, and was only afterwards recognised in law. It derives the relation between longitude and local time, follows British adoption from the Great Western Railway in 1840 to the statute of 1880, and examines the market in telegraphic time signals. It then analyses the North American change of 18 November 1883 and uses the published protocols of the 1884 Washington conference to show that the delegates chose a prime meridian and a universal day but did not create time zones. The evidence that clock confusion caused many accidents proves weak; the stronger motive was the cost of coordination. The chapter closes with disputes over credit, motive and causation.",
+ "sections": [
+  {
+   "heading": "Local mean time and the geometry of the problem",
+   "blocks": [
+    "Civil time before the railways was a local quantity. A town's clock was regulated, directly or through an almanac, by the passage of the Sun across the town's own meridian, the north-south line through that place. The raw observation gives apparent solar time, which is what a sundial shows. Because the Earth's orbit is slightly elliptical and its axis is inclined, the interval between successive noons is not constant, and a mechanical clock cannot follow the Sun exactly. Clock users therefore adopted mean solar time, in which the variation is averaged out over the year. In the form in which railways met it, local time was local mean time: uniform in rate everywhere, but offset from place to place in strict proportion to longitude [1].",
+    "The offset follows from the rotation of the Earth. A turn of 360 degrees in 24 hours is 15 degrees an hour, or one degree in four minutes. Places to the east reach noon first.",
+    {
+     "eq": "Δt = 4 × (λ₁ - λ₂)",
+     "where": "Δt is the difference in local mean time in minutes between two places and λ₁ and λ₂ are their longitudes in degrees, counted positive towards the east"
+    },
+    "On the ground the size of the effect depends on latitude, because the meridians converge towards the poles. The noon line sweeps westward along a parallel at the speed with which that parallel rotates.",
+    {
+     "eq": "v = (40,075 km / 24 h) × cos φ",
+     "where": "v is the westward speed of local noon along a parallel, 40,075 km is the length of the equator and φ is the latitude"
+    },
+    "At the latitude of London, about 51.5 degrees, this gives roughly 1,040 km/h. An east-west journey of 100 km therefore shifts local time by about 5.8 minutes, whatever the speed of the vehicle. A coach covering that distance in ten hours or so met a discrepancy that was small beside the uncertainty of its own arrival. A train covering it in two hours, on a timetable printed to the minute and shared with other trains, met the same discrepancy as an error several times larger than the working tolerance. The railway did not create the difference between local times. It reduced everything else until the difference mattered.",
+    "Within Britain the spread was modest. Leeds kept time six minutes behind Greenwich, Carnforth eleven, Barrow almost thirteen, and the extreme difference from London was about twenty minutes. In India and North America differences could exceed an hour [1]. The distinction shaped everything that followed. A narrow country could adopt the time of its capital and ask its western towns to tolerate the consequences. A continent could not, and had to invent a different kind of solution."
+   ]
+  },
+  {
+   "heading": "Britain: one company, one clearing house, one time",
+   "blocks": [
+    "The Great Western Railway is generally credited as the first to standardise its timetable on Greenwich time, in November 1840 [1]. The step was administrative. Station masters were issued with tables giving the correction between local and London time, and guards set their chronometers against station clocks regulated in that way [1]. No observatory signal was involved. The company simply declared that within its own organisation there would be one time, and accepted that it would differ from the time of the towns it served.",
+    "For a self-contained line that was enough. The difficulty arose where companies met. If through passengers and wagons passed from one company to another, each additional standard multiplied the conversions. With n companies each keeping its own time there are n(n - 1)/2 possible pairs to reconcile: ten companies imply 45 pairs, fifty imply 1,225. A common standard replaces all of them with one. This is what economists now call a network effect: the value of adopting a standard rises with the number of others who have adopted it. It also explains why adoption, once it began, was quick.",
+    "The coordinating body was the Railway Clearing House, set up in 1842 to divide the revenue from through traffic among the companies. The Midland Railway had moved to London time at all its stations on 1 January 1846, and Henry Booth of the Liverpool and Manchester had pressed the same course. On 22 September 1847 the Clearing House resolved that Greenwich time should be adopted at every station as soon as the General Post Office permitted it, and the London and North Western and Caledonian railways changed on 1 December [1]. The condition is informative. The Post Office ran its mails to the timetable of the trains, so that neither network could conveniently change without the other.",
+    "Towns followed at different speeds. Nottingham's council ordered in February 1846 that its public clocks should carry an extra hand for railway and post-office time. Liverpool moved its principal public clocks to Greenwich time on the same day as the London and North Western. At Exeter the cathedral clock was the city's main timekeeper and the Dean declined to alter it; the city changed only on 2 November 1852, after a meeting between council and cathedral. Bristol had recognised railway time alone from that September. Cornish towns waited for the trains themselves, and several changed in 1859 and 1860 [1]. A figure often repeated is that 98 per cent of towns, or in another version of public clocks, were on Greenwich time by 1855 [1, 10]. The two versions are not the same claim, and the number is better read as a contemporary impression of near-completeness than as the result of a survey.",
+    "The law lagged by a generation. In Curtis v March, decided in 1858, a court held that legal time was still local mean time. A correspondent of The Times signing as a clerk to justices pointed out in May 1880 that Greenwich time was kept almost throughout England but was apparently not legal time. The Statutes (Definition of Time) Act, which received royal assent on 2 August 1880, provided that expressions of time in Acts, deeds and other legal instruments meant Greenwich mean time in Great Britain and Dublin mean time in Ireland, unless otherwise stated [4]. The Act was drafted as a rule of interpretation. It did not order anyone to set a clock. It aligned the meaning of documents with a practice that had been nearly universal for decades, and it left Ireland on a separate time until 1916 [4]."
+   ]
+  },
+  {
+   "heading": "Manufacturing and distributing time",
+   "blocks": [
+    "A common standard is of limited use unless each station can find out what it is. A clock that drifts by five seconds a day is wrong by half a minute after six days and by two and a half minutes after thirty. The solution has two parts: a reference clock corrected against the stars, and a channel along which its reading can be sent.",
+    "Greenwich had been distributing time to ships since 1833, when a ball was first dropped from a mast on the Observatory's roof at one o'clock so that navigators in the river could set their chronometers [3]. The signal was visual and reached only as far as the ball could be seen. The telegraph removed that limit. In 1852 an electric clock was installed at the Observatory and its signal was sent out over the telegraph wires of the South Eastern Railway [3]. By 1855 signals could be carried along railway wires across Britain [1]. When the Post Office took over the telegraphs in 1870 a fuller national distribution was developed [3].",
+    "The arrangement joined two institutions that needed each other. The railway supplied poles, wires and a right of way; the Observatory supplied authority. The accuracy available at the far end was set less by the propagation of the electrical signal, which was negligible, than by the relays, the clocks and the human operators at each stage.",
+    "In the United States the same service was a commodity. In 1869 Samuel Langley, short of money for the Allegheny Observatory near Pittsburgh, began to sell astronomically determined time by telegraph. The Pennsylvania Railroad was the most important customer. By 1870 the service covered over 2,500 miles of line with some 300 telegraph offices receiving signals, and the revenue paid Langley's salary and the observatory's bills [11]. Other observatories entered the business, and Harvard also sold a telegraphic signal of its own local time [6]. Time was thus produced competitively by several suppliers, each deriving it from its own instruments and its own meridian.",
+    "Competition did not guarantee agreement. Discussions of standard time in 1879 turned up differences between the signals of three observatories, and a report of December that year found errors of up to five seconds in the time ball dropped at New York [7]. Five seconds is of no importance to a train. It mattered to astronomers and surveyors, because at four minutes to the degree a time error of one second corresponds to a quarter of a minute of arc in longitude, or some 460 metres at the equator. The users with the most stringent requirements were not the users with the most money, and the history of standard time in America is partly the history of that mismatch."
+   ]
+  },
+  {
+   "heading": "American plurality and the safety argument",
+   "blocks": [
+    "How many times were in use in the United States before 1883 depends on what is counted. Local times, in principle, were as numerous as towns, and estimates of those in regular public use vary widely; a Library of Congress account speaks of more than 144 in North America [5]. Railway times are a smaller and better-defined set. Charles F. Dowd's gazetteer of 1874 listed 76 [7]. The Library of Congress account gives an estimated 80 in the early 1880s [5], and another common figure for the time of the reform is about 50 [1]. The figures are compatible with consolidation, as companies merged or adopted the time of a dominant neighbour, but they also reflect different definitions and should not be combined into a trend.",
+    "Most lines used the time of the city where they had their headquarters or of another large city along the route [5]. Within the company the arrangement was coherent. The cost fell on people who crossed between companies, above all passengers changing trains and the staff of joint stations.",
+    "It is natural to suppose that the reform was forced by accidents, and one case is regularly cited. On 12 August 1853 two trains of the Providence and Worcester Railroad met head-on on a single-track section near Valley Falls, Rhode Island, and fourteen people were killed. The southbound excursion was running late. The rules required five minutes in hand to clear the section; the conductor's watch allowed him four, and he went. The inquest found that the watch was also two minutes slow [8]. The operating logic can be stated compactly.",
+    {
+     "eq": "M = T - (L / v) - ε",
+     "where": "M is the safety margin before the opposing train may enter, T the time apparently remaining by the conductor's watch, L the length of the single-track section, v the train's average speed and ε the amount by which the watch is slow"
+    },
+    "With T of four minutes and ε of two, only two minutes truly remained for a run that the timetable allowed five. The case shows that timetable working depended on accurate watches. It does not show the danger of multiple standards. Both trains belonged to one company working to one official time, and the conductor had set his watch by that time the night before [8]. The fault lay in one instrument, one decision and a system with no signal to protect the section. The remedies that addressed the cause were the double track the company then laid and, much later, electric signals [8].",
+    "The historian Ian Bartky, who examined the question for the United States generally, reported that of 175 train accidents only five were related to errors of time [7]. That is under three per cent. Collisions caused by two railways using different standards on the same track were rarer still, since a shared track was normally worked to a single time by agreement. The safety argument is therefore weaker than popular accounts suggest. The stronger case for reform concerned the cost of coordination: printing, conversion, missed connections and the training of staff."
+   ]
+  },
+  {
+   "heading": "From proposals to the change of 18 November 1883",
+   "blocks": [
+    "Several people proposed uniform time before the railways acted. Dowd, principal of a girls' seminary at Saratoga Springs, New York, published a plan in 1870 [5]. He had first considered a single national railway time based on Washington, then hour-wide sections, and by 1872 had moved to a series of meridians counted from Greenwich [6, 10]. A railway convention commended his work in 1873 and did nothing further [6]. Cleveland Abbe, the government meteorologist, needed simultaneous observations from scattered stations and wrote a report on standard time that appeared in 1879 through the American Metrological Society. In the same year Sandford Fleming, engineer of the Canadian transcontinental surveys, presented a global scheme to the Canadian Institute. The two men joined forces, and Fleming became chairman of the committee on time of the American Society of Civil Engineers in 1881, surveying railwaymen and scientists at his own expense [9].",
+    "The person who converted proposals into an operating plan was William F. Allen, secretary of the General Time Convention, the body in which railway managers settled their through timetables, and editor of the Official Guide in which those timetables were printed. The matter was referred to him in October 1881 [5]. His principles were commercial and practical. Railway time should not differ from local time by more than about thirty minutes; each standard should cover as many lines as possible; adjacent standards should differ by exactly one hour; and changes from one to the next should be made at well-known points, normally the ends of lines, rather than at arbitrary meridians [6]. The last rule is the crucial departure from Dowd and Fleming. A theoretical zone is bounded by lines of longitude. Allen's zones were bounded by division points, the stations at which crews and engines already changed.",
+    "On 11 October 1883 the Convention, meeting in Chicago, approved the plan, and noon on Sunday 18 November was fixed for the change [5]. The standards were the mean times of the 75th, 90th, 105th and 120th meridians west of Greenwich; a fifth zone for the Atlantic provinces was also provided. The Allegheny Observatory sent the signal for noon on the 75th meridian over the railway telegraphs [11], and the Naval Observatory also agreed to send signals [5]. At New York clocks went back about four minutes and at Chicago about nine [6]. East of a governing meridian, noon by the old time was followed within minutes by noon by the new, from which came the phrase \"day of two noons\".",
+    {
+     "table": {
+      "caption": "Change required to move from local mean time to the 1883 standard at selected cities, calculated for this chapter from modern longitudes; Allen reported 19, 22, 24 and 26 minutes for Portland, Atlanta, Omaha and Ellsworth [2]",
+      "head": [
+       "City",
+       "Longitude (degrees west)",
+       "Governing meridian",
+       "Clock change (minutes)"
+      ],
+      "rows": [
+       [
+        "Ellsworth, Maine",
+        "68.4",
+        "75th",
+        "26 back"
+       ],
+       [
+        "Portland, Maine",
+        "70.3",
+        "75th",
+        "19 back"
+       ],
+       [
+        "New York",
+        "74.0",
+        "75th",
+        "4 back"
+       ],
+       [
+        "Atlanta",
+        "84.4",
+        "90th",
+        "22 back"
+       ],
+       [
+        "Chicago",
+        "87.6",
+        "90th",
+        "9 back"
+       ],
+       [
+        "Omaha",
+        "95.9",
+        "90th",
+        "24 forward"
+       ]
+      ]
+     }
+    },
+    "The table exposes the compromise in the system. In an ideal zone 15 degrees wide no place differs from local mean time by more than thirty minutes, and the average difference, if places are spread evenly, is fifteen. Real zones are neither regular nor evenly settled, and Allen's own examples show cities pressing against the limit. He was nevertheless able to argue from experience. Before 1883, he told the diplomats in Washington a year later, there were already localities whose clocks differed by as much as thirty minutes from local mean time without appreciable inconvenience [2]. By then, he reported, the standards were used on 97.5 per cent of railway mileage, about 120,000 miles in the United States and Canada, and by nearly 85 per cent of American cities with more than ten thousand inhabitants [2].",
+    "These are the claims of the system's chief advocate, but they are specific, and the minority he acknowledged was real. Resistance was concentrated, as geometry predicts, near the zone boundaries. Detroit lies almost midway between the 75th and 90th meridians: Central time put its clocks about 28 minutes behind the Sun and Eastern time puts them about 32 minutes ahead. The city kept local time until 1900, then tried several arrangements before an ordinance of 1915 settled on Eastern time, confirmed by popular vote in 1916 [10]. Elsewhere the objection was to the authority rather than the minutes. The Indianapolis Sentinel complained that \"the Railroad Convention has taken charge of the time business\" [5]."
+   ]
+  },
+  {
+   "heading": "Washington, October 1884: what the conference decided",
+   "blocks": [
+    "The International Meridian Conference is often said to have created the world's time zones. Its published protocols show otherwise. Congress had authorised the President in August 1882 to invite governments to fix a common zero of longitude and standard of time-reckoning [2]. A technical congress at Rome in October 1883 had already favoured Greenwich [2], and the American railways had adopted Greenwich-based standards eleven months before the Washington delegates met. Allen, a delegate himself, laid before them a resolution of the railway managers that any prime meridian making their governing meridians fractional would be disturbing \"in no small measure\" to transportation [2].",
+    "The case for Greenwich was economic. Fleming tabulated the shipping that used each initial meridian: of 57,697 vessels totalling 20.3 million tons, 37,663 ships of 14.6 million tons reckoned from Greenwich, or 65 per cent of ships and 72 per cent of tonnage. Paris came next with 10 and 8 per cent [2]. Commander Sampson of the United States added that the engraved plates for Greenwich charts represented perhaps three quarters of the world's investment in such plates, not less than ten million dollars [2]. The adoption cost was lowest where the installed base was largest.",
+    "The French delegates did not press for Paris. Jules Janssen argued for a meridian chosen on geographical grounds and belonging to no nation, and offered the metre as a precedent. Cleveland Abbe replied by asking what could make any meridian neutral, observing that the metric system too had been meant to be neutral and was not [2]. A motion that the initial meridian should be absolutely neutral, and should cut neither Europe nor America, failed by 21 votes to 3. Fleming himself had suggested as a compromise the meridian opposite Greenwich, which would have left charts and tables almost unchanged while removing the national label [2].",
+    {
+     "table": {
+      "caption": "Principal resolutions in the Final Act of the International Meridian Conference, 22 October 1884, with recorded votes [2]",
+      "head": [
+       "Subject",
+       "For",
+       "Against",
+       "Abstaining"
+      ],
+      "rows": [
+       [
+        "A single prime meridian for all nations",
+        "Unanimous",
+        "0",
+        "0"
+       ],
+       [
+        "Greenwich transit instrument as the initial meridian",
+        "22",
+        "1 (San Domingo)",
+        "2 (France, Brazil)"
+       ],
+       [
+        "Longitude counted east and west to 180 degrees",
+        "14",
+        "5",
+        "6"
+       ],
+       [
+        "A universal day, not to interfere with local or other standard time",
+        "23",
+        "0",
+        "2"
+       ],
+       [
+        "Universal day to begin at mean midnight at Greenwich, counted 0 to 24 hours",
+        "15",
+        "2",
+        "7"
+       ],
+       [
+        "Hope that decimal division of angle and time will be studied further",
+        "21",
+        "0",
+        "3"
+       ]
+      ]
+     }
+    },
+    "On zones the record is clear. The resolution on the universal day contained the proviso that it should \"not interfere with the use of local or other standard time where desirable\" [2]. Allen offered an amendment defining local time by a central meridian, and an American colleague replied that this was beyond the conference's competence. General Strachey of Great Britain proposed that standard times should differ from the prime meridian by some multiple of ten minutes, close to a scheme by the Swedish astronomer Hugo Gyldén, under which Denmark would have stood ten minutes from Sweden. The Russian delegates thought the question had not been studied enough for any positive opinion, and at the final business session Strachey withdrew [2]. Hourly zones were one option among several, and nobody voted for them. The conference supplied a common zero. Governments chose their own offsets later, for their own reasons."
+   ]
+  },
+  {
+   "heading": "Law, empire and the slow convergence of national times",
+   "blocks": [
+    "After 1884 standard time spread country by country, and the pattern varies with the role of the state. Three stages can be distinguished: adoption by railways, adoption by civil society, and recognition in law. They could be decades apart, and in some countries occurred in a different order.",
+    {
+     "table": {
+      "caption": "Selected dates in the adoption of standard time [1, 4, 5, 10, 12]",
+      "head": [
+       "Territory",
+       "Railway or administrative adoption",
+       "Legal or national adoption"
+      ],
+      "rows": [
+       [
+        "Great Britain",
+        "1840 (Great Western); most lines from December 1847",
+        "2 August 1880"
+       ],
+       [
+        "New Zealand",
+        "Not railway-led",
+        "2 November 1868 (11 h 30 min ahead of Greenwich)"
+       ],
+       [
+        "Sweden",
+        "1862, Gothenburg solar time on the Stockholm-Gothenburg line",
+        "1 January 1879 (1 h ahead)"
+       ],
+       [
+        "United States",
+        "18 November 1883",
+        "19 March 1918"
+       ],
+       [
+        "Germany",
+        "1874, Berlin time on northern railways",
+        "1 April 1893"
+       ],
+       [
+        "France",
+        "Station clocks five minutes behind Paris time until 1911",
+        "1891 (Paris time); 1911 (Paris time less 9 min 21 s)"
+       ],
+       [
+        "India",
+        "1870, Madras time on the railways",
+        "1906 (5 h 30 min ahead)"
+       ]
+      ]
+     }
+    },
+    "New Zealand is a useful corrective to a purely railway-centred account, since a colonial government chose a national time in 1868 without waiting for a rail network to demand it [10]. France shows how far symbolism could govern wording. The law of 1911 defined French time as Paris mean time retarded by 9 minutes 21 seconds, which is Greenwich time without the name [1]. India shows standard time as an instrument of administration. Madras time was chosen for the railways in 1870 because the city lay roughly midway in longitude between Calcutta and Bombay and because its observatory already ran a telegraphic time service. Indian Standard Time followed in 1906, yet Calcutta kept its own time until 1948 and Bombay unofficially until 1955 [1]. In both cities the local clock outlasted British rule.",
+    "In the United States the private system ran for 35 years without a national statute. The Act of 19 March 1918 gave it one, in the course of a wartime measure whose other purpose was daylight saving. It divided the continental United States into zones based on the familiar meridians and gave the Interstate Commerce Commission, the railway regulator, power to define the boundaries [5, 12]. Placing clocks under a transport regulator was a recognition of where the practice had come from, and the link survives: authority over the boundaries passed to the Secretary of Transportation in 1983 [12].",
+    "The definition of the standard has changed more than the zones. Until 2007 the statute described each zone by the mean solar time of a meridian. It now specifies a number of hours behind or ahead of Coordinated Universal Time, the scale kept by atomic clocks under international agreement [12]. The Sun, which had supplied local time, then the time of a meridian, no longer appears in the operative definition."
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "The first dispute concerns credit. National traditions favour different names: Fleming in Canada, Dowd and Allen in the United States, Abbe among meteorologists, and the Italian Quirico Filopanti, whose book of 1858 proposed 24 hourly zones but attracted no attention until long after his death [10]. Part of the disagreement is about sources. The Dictionary of Canadian Biography notes that the first full life of Fleming was commissioned and vetted by its subject and that he \"has not been well served by historians\". It describes him as above all a promoter [9]. Bartky's work, built on the records of observatories and railways, shifts attention to the sellers of time and to the long lobbying by scientists [7]. The dispute is partly resolved by asking what each person did. Filopanti and Dowd conceived hourly sections, Fleming and Abbe organised opinion, and Allen drew boundaries that railways would accept. Even this division is contested: the Canadian account holds that the managers acted because Fleming's survey had shown a clear consensus [9], while American accounts stress Allen's canvass of the companies [6].",
+    "The second dispute concerns motive. One interpretation presents 1883 as a technical reform delayed only by inertia. Another emphasises the managers' fear that if they did not act, government would [5]. The two are compatible, but they imply different answers to the question of who may legitimately set public time. In 1883 a private convention altered the clocks of some fifty million people, by Allen's figure [2], and no legislature voted on it beforehand. Its success may be read as evidence that voluntary standards can work, or as evidence of the power that large corporations had acquired over daily life. The Sentinel's complaint belongs to the second reading.",
+    "The third dispute concerns causation. It is commonly said that railways created standard time. For Britain and North America the chronology supports the statement, with the qualification that the telegraph was equally necessary and that astronomers and meteorologists had asked for uniformity on independent grounds [7, 9]. For the world as a whole it is too simple. By about 1900 almost all inhabited places kept some standard time, but many used that of a national observatory with no simple relation to Greenwich, and Nepal moved to its present offset only in 1986 [10]. Convergence on Greenwich-based offsets was a twentieth-century process driven by shipping, telegraphy, radio, war and colonial administration as well as by trains.",
+    "Finally, the evidence has a bias that ought to be stated. Railways, observatories and governments left records; people who ignored the new time generally did not. Reports of rapid acceptance come largely from those who promoted the change. The two-handed clocks of Nottingham, Bristol and Exeter, the long quarrel in Detroit and the persistence of Bombay time suggest that for many people a public standard was at first an additional time, used for catching trains, rather than a replacement for the one they already had."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Local mean time",
+   "def": "Time reckoned from the average motion of the Sun relative to the meridian of a particular place, differing by four minutes for each degree of longitude."
+  },
+  {
+   "term": "Apparent solar time",
+   "def": "Time indicated directly by the position of the Sun, as on a sundial, whose days vary slightly in length through the year."
+  },
+  {
+   "term": "Standard time",
+   "def": "A single clock time adopted by agreement or law throughout a region, whatever the local solar time of places within it."
+  },
+  {
+   "term": "Prime meridian",
+   "def": "The line of longitude chosen as zero, from which all other longitudes are measured."
+  },
+  {
+   "term": "Railway Clearing House",
+   "def": "The British body set up in 1842 to apportion receipts from traffic passing over several companies' lines, which also promoted common standards."
+  },
+  {
+   "term": "General Time Convention",
+   "def": "The association of North American railway managers that agreed through timetables and adopted the hourly standards of 1883."
+  },
+  {
+   "term": "Universal day",
+   "def": "The mean solar day beginning at midnight on the Greenwich meridian and counted from 0 to 24 hours, recommended by the 1884 conference."
+  },
+  {
+   "term": "Network effect",
+   "def": "The increase in the value of adopting a standard or service as the number of other adopters grows."
+  },
+  {
+   "term": "Division point",
+   "def": "A station at which a railway changed crews or locomotives, used in 1883 as a practical boundary between time standards."
+  }
+ ],
+ "check": [
+  {
+   "q": "What did the 1884 International Meridian Conference decide about hourly time zones?",
+   "a": "It left local and standard times to individual nations and adopted no zone system",
+   "wrong": [
+    "It adopted 24 hourly zones by 22 votes to 1",
+    "It required every nation to use the zones of the American railways",
+    "It approved zones at ten-minute intervals proposed by Sweden"
+   ],
+   "why": "The resolution on the universal day expressly said that it should not interfere with local or other standard time, and the proposals on offsets were withdrawn."
+  },
+  {
+   "q": "Why is the Valley Falls collision of 1853 weak evidence for the danger of having many railway times?",
+   "a": "Both trains worked to the same company's time; one conductor's watch was slow and he left without the required margin",
+   "wrong": [
+    "The collision took place on double track, where time did not matter",
+    "The trains belonged to companies using times an hour apart",
+    "Neither conductor carried a watch"
+   ],
+   "why": "The inquest identified an inaccurate watch, a poor decision and unsignalled single track, not a conflict between standards."
+  },
+  {
+   "q": "A town lies 4.5 degrees west of its zone's governing meridian. How does its local mean time compare with standard time?",
+   "a": "It is 18 minutes behind standard time",
+   "wrong": [
+    "It is 18 minutes ahead of standard time",
+    "It is 4.5 minutes behind standard time",
+    "It is 30 minutes ahead of standard time"
+   ],
+   "why": "Each degree of longitude is worth four minutes, and places to the west reach noon later, so 4.5 × 4 = 18 minutes behind."
+  },
+  {
+   "q": "How did the zone boundaries used by the railways in 1883 differ from those of a purely theoretical scheme?",
+   "a": "They ran through stations where lines ended or crews changed, not along fixed lines of longitude",
+   "wrong": [
+    "They followed state boundaries set by Congress",
+    "They were drawn exactly 7.5 degrees either side of each meridian",
+    "They were chosen by the Naval Observatory from star observations"
+   ],
+   "why": "Allen's rules placed changes of time at well-known operating points so that as many lines as possible stayed on one standard throughout."
+  }
+ ],
+ "discussion": [
+  "Was it legitimate for a private association of railway managers to change the public clocks of a continent, and what would a more accountable process have looked like?",
+  "Would the zone scheme at ten-minute intervals discussed in 1884 have been better or worse than hourly zones, given the communications of the period?",
+  "How should historians assess the reports of rapid public acceptance, when most of the surviving evidence comes from the promoters of the change?"
+ ],
+ "sources": [
+  {
+   "title": "Railway time",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Railway_time"
+  },
+  {
+   "title": "International Conference Held at Washington for the Purpose of Fixing a Prime Meridian and a Universal Day, October 1884: Protocols of the Proceedings",
+   "publisher": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/cache/epub/17759/pg17759.txt"
+  },
+  {
+   "title": "The Royal Observatory Greenwich: a brief history",
+   "publisher": "The Royal Observatory Greenwich (Graham Dolan)",
+   "url": "https://www.royalobservatorygreenwich.org/articles.php?article=1"
+  },
+  {
+   "title": "Statutes (Definition of Time) Act 1880",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Statutes_(Definition_of_Time)_Act_1880"
+  },
+  {
+   "title": "Whose Time is it Anyway? A Brief History of Standardized Time Zones in the United States",
+   "publisher": "Law Library of Congress, In Custodia Legis",
+   "url": "https://blogs.loc.gov/law/2024/11/whose-time-is-it-anyway-a-brief-history-of-standardized-time-zones-in-the-united-states/"
+  },
+  {
+   "title": "The Transcontinental Railroad: Time Standardization",
+   "publisher": "Linda Hall Library",
+   "url": "https://www.lindahall.org/experience/digital-exhibitions/the-transcontinental-railroad/08-time-standardization/"
+  },
+  {
+   "title": "Lobbying for Time in Nineteenth-Century America (lecture by Ian R. Bartky, abstract and minutes)",
+   "publisher": "Philosophical Society of Washington",
+   "url": "https://pswscience.org/meeting/lobbying-for-time-in-nineteenth-century-america/"
+  },
+  {
+   "title": "Valley Falls train collision",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Valley_Falls_train_collision"
+  },
+  {
+   "title": "Fleming, Sir Sandford",
+   "publisher": "Dictionary of Canadian Biography",
+   "url": "http://www.biographi.ca/en/bio/fleming_sandford_14E.html"
+  },
+  {
+   "title": "Time zone",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Time_zone"
+  },
+  {
+   "title": "Allegheny Observatory",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Allegheny_Observatory"
+  },
+  {
+   "title": "15 U.S. Code § 261: Zones for standard time",
+   "publisher": "Legal Information Institute, Cornell Law School",
+   "url": "https://www.law.cornell.edu/uscode/text/15/261"
+  }
+ ]
+}
