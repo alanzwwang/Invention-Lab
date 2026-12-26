@@ -1,0 +1,275 @@
+{
+ "n": 11,
+ "title": "Vostok, Mercury and Voskhod: Risk, Automation and Prestige in Early Human Spaceflight",
+ "when": "1959 – 1965",
+ "abstract": "The first human spaceflights are usually told as a sequence of records. This chapter treats them as decisions taken under uncertainty by two organisations with different launchers, institutions and attitudes to disclosure. It compares the Vostok and Mercury spacecraft, shows how re-entry physics shaped both, and examines the Soviet test record before Yuri Gagarin's flight, in which only three of seven precursor missions fully succeeded. A short statistical calculation shows how little such a record could prove. The chapter then follows the question of who controlled the vehicle, from Gagarin's coded lock to John Glenn's manual flying and the hand checking of computer results by Katherine Johnson. It considers the different forms of exclusion that surrounded Valentina Tereshkova and the American women tested by Randolph Lovelace, and the physical and organisational dangers of the Voskhod flights. It concludes that secrecy concealed not only failures but also the reasoning behind them, and that several well-known judgements still rest on contested testimony.",
+ "sections": [
+  {
+   "heading": "Two vehicles, two inheritances",
+   "blocks": [
+    "The differences between the first crewed spacecraft began with the missiles beneath them. The Soviet R-7 had been designed to carry a very heavy early nuclear warhead, and with an upper stage it could place more than 4.5 tonnes in low orbit. The Vostok test vehicle launched on 25 March 1961 had a mass of 4,695 kilograms [1]. The American Atlas had been designed later, for lighter warheads, and its thin-walled structure and changing versions made engineers anxious throughout the programme. Mercury was therefore small, and growth in its weight was a persistent worry [2]. A comparison of national technological ability based on payload is thus misleading. The Soviet advantage in lift was the by-product of a less advanced bomb.",
+    "Vostok consisted of a spherical cabin, protected on all sides, attached to a separate module holding instruments and a braking rocket. A sphere with its centre of mass placed off centre will turn itself to the correct attitude during re-entry without any control system. The price was that the cabin was heavy and could not be steered, and that it struck the ground too fast for its occupant to remain inside. The cosmonaut was therefore ejected at about 7,000 metres and descended by a personal parachute [1]. The same seat was the means of escape during the first part of the launch.",
+    "Mercury was a truncated cone with a blunt heat shield, a tower-mounted rocket to pull it away from a failing launcher, and enough parachute area to land in the sea with the pilot aboard. Project Mercury was organised by a civilian agency with extensive industrial contracting: about a dozen prime contractors, some 75 major subcontractors and about 7,200 smaller suppliers. An official tally of everybody who at some time had a hand in it reached about two million people, though the historians who report the figure doubted the estimate for the suppliers [2]. The cost given at the end of the programme was 384 million dollars, of which 37 per cent was for spacecraft, 33 per cent for the worldwide tracking network and 24 per cent for launch vehicles; later accounting raised the total to slightly over 400 million [2]. The network's share is easily forgotten. A third of the cost of putting an American in orbit was spent on being able to talk to him and to know where he was.",
+    "The Soviet programme had neither an equivalent agency nor a long-term plan. Asif Siddiqi, whose history draws on documents and diaries released after 1987, describes a body of work proposed by designers, approved with some reluctance by the Party and government, and then exploited for propaganda after it had succeeded [1]. Military needs came first. The same basic spacecraft was developed as the Zenit photographic reconnaissance satellite, and on several occasions flights with crews were delayed so that resources could be given to Zenit [1]. Mercury too depended on armed forces, for launch vehicles, ships and test pilots, but it did not share its spacecraft with an intelligence programme."
+   ]
+  },
+  {
+   "heading": "Coming down: the physics that shaped the capsule",
+   "blocks": [
+    "A spacecraft returning from low orbit carries about 30 megajoules of kinetic energy for each kilogram, enough to vaporise many materials. The problem had been studied for missile warheads. Julian Allen, of the American aeronautics committee's Ames laboratory, reached the surprising result that a blunt body survives better than a slender one. It creates a strong shock wave that stands away from the surface, so that most of the energy goes into heating the compressed air, which is swept past, instead of the vehicle [2]. The heating of a capsule is thus due mainly to the compression of gas ahead of it and only in smaller part to friction along its sides.",
+    "A second result, published by Allen and Alfred Eggers, concerned deceleration. For a body entering steeply without lift, with drag much larger than weight, they found that the peak deceleration does not depend on its mass, size or shape. It is set by the speed and angle of entry [7].",
+    {
+     "eq": "a(max) = V² · sin θ / (2 e H)",
+     "where": "V is the entry speed, θ the angle of the path below the horizontal, e the base of natural logarithms (2.718) and H the height over which air density falls by a factor of e, about 7.2 km in this example"
+    },
+    "For an entry speed of 7,800 metres per second and an angle of 5 degrees, the formula gives 7,800² × 0.0872 / (2 × 2.718 × 7,200) = 135 metres per second squared, or 13.8 times the acceleration of gravity. At 3 degrees it gives 8.3 g. The formula becomes unreliable at very small angles, because the path is then curved by gravity and the vehicle descends gradually, so it cannot be used to predict that g-loads vanish for a grazing entry. In practice ballistic return from orbit has a floor of roughly 8 g. Gagarin estimated that he had experienced about 10, with a few seconds of blurred and greyish vision [1], and Alan Shepard, falling steeply from a suborbital path, was briefly subjected to 11 [8].",
+    "The calculation explains several features at once. It shows why both programmes invested in centrifuges, why couches were moulded to the body so that acceleration pressed from chest to back, and why accuracy of attitude at the moment of braking was a matter of life and death. If the braking rocket were fired in the wrong direction, the craft might enter too steeply, or not at all. The latter had happened. On 19 May 1960 the first Vostok prototype was pointed wrongly by a faulty infrared sensor, and its engine raised the orbit. The cabin did not fall to Earth until October 1965 [1].",
+    "Attitude control was therefore made redundant in later vehicles. The infrared system was removed from the crewed version and replaced by a solar sensor, with manual control as an alternative. There was one further defence. The planned orbit was so low that, if the braking engine failed, air drag would bring the craft down unaided in about two to seven days, within the ten days of supplies provided [1]. It was an elegant way of using a hazard as a safety device, and it depended on the launcher placing the craft in the intended orbit."
+   ]
+  },
+  {
+   "heading": "What did seven test flights prove?",
+   "blocks": [
+    "The record of the Vostok test vehicles, pieced together after the Soviet archives began to open, is less reassuring than contemporary announcements suggested.",
+    {
+     "table": {
+      "caption": "Vostok-type test flights before the first human flight, compiled from Siddiqi's account [1]",
+      "head": [
+       "Launch date",
+       "Payload",
+       "Outcome"
+      ],
+      "rows": [
+       [
+        "15 May 1960",
+        "No crew cabin equipment; not meant for recovery",
+        "Wrong attitude at braking; raised into a higher orbit"
+       ],
+       [
+        "28 July 1960",
+        "Dogs Chayka and Lisichka",
+        "Launch vehicle failed soon after lift-off; dogs killed"
+       ],
+       [
+        "19 August 1960",
+        "Dogs Belka and Strelka",
+        "Orbited and recovered safely after about 26 hours"
+       ],
+       [
+        "1 December 1960",
+        "Dogs Pchelka and Mushka",
+        "Braking engine cut short; craft destroyed by its own charge to avoid landing abroad"
+       ],
+       [
+        "22 December 1960",
+        "Dogs Kometa and Shutka",
+        "Third stage failed; capsule landed in Siberia, dogs recovered alive"
+       ],
+       [
+        "9 March 1961",
+        "Dog Chernushka and a mannequin",
+        "One orbit; success"
+       ],
+       [
+        "25 March 1961",
+        "Dog Zvezdochka and a mannequin",
+        "One orbit; success"
+       ]
+      ]
+     }
+    },
+    "Three of the seven missions achieved all their main objectives. Engineers did not regard the seven as equivalent trials, since the design had been altered after each failure and the last two used the version intended for a pilot. But two successes provide little statistical information. If the true probability of success on each flight were p, the probability of seeing two successes in succession would be p². A design with a reliability of only 71 per cent would pass such a test half the time. The strict lower limit at a confidence of 95 per cent is the value for which p² = 0.05, which is 22 per cent.",
+    {
+     "eq": "1 - p ≈ 3 / n",
+     "where": "p is the lowest reliability consistent, at 95% confidence, with n successes and no failures; the approximation holds for large n and is known as the rule of three"
+    },
+    "To demonstrate a reliability of 95 per cent by flight tests alone would require 59 successes without a failure [9]. Neither country could afford that, and neither attempted it. Confidence had to come from engineering judgement: tests of components, analysis of the causes of earlier failures and provision for escape. The point was understood on both sides. A document signed by the Soviet chief designers in September 1960 listed the spacecraft's 241 vacuum tubes, more than 6,000 transistors, 56 electric motors and about 800 relays and switches, and went through the back-up arrangements system by system [1]. In the United States there was a prolonged argument between specialists who wished to calculate reliability from the failure rates of parts and engineers who considered such numbers meaningless for a vehicle built in small quantities [2].",
+    "The American decision was submitted to outside reviewers. A panel appointed by President Kennedy's science adviser reported on 12 April 1961, the day of Gagarin's flight, that a suborbital mission would be a high-risk undertaking, but no more so than others that society was accustomed to accept, such as the first flights of new aircraft. It placed the launch vehicle in its lowest class of reliability, 70 to 85 per cent, and noted that this was a threat to the success of the mission more than to the pilot, because the escape system was in the highest class [2]. The reasoning can be made explicit. If a launcher fails in 20 per cent of attempts and the escape system works in 95 per cent of failures, the risk of a fatal launch is 0.20 × 0.05, or 1 per cent. These inputs are illustrative choices from within the panel's ranges, but they show why escape systems received so much attention.",
+    "The American animal flight of 31 January 1961 shows why such caution was reasonable. The Redstone carrying the chimpanzee Ham consumed its propellant too quickly, the abort system fired the escape rocket, and the capsule reached 157 miles instead of the planned 115 and landed 422 miles away instead of 290. Cabin pressure was lost when vibration opened a valve, although Ham was protected inside a sealed couch, and the deceleration reached 14.7 g [2]. He nevertheless worked his levers almost without error, with an average reaction time of 0.82 seconds against 0.80 before the flight [2]. The flight was therefore a physiological success and an engineering warning. A programme that counted it simply as a success or a failure would have lost half of the information.",
+    "A single extra test decided the order of events. In February 1961 NASA was inclined to put a pilot on the next Mercury-Redstone flight. Wernher von Braun's team insisted on another flight without one, to confirm corrections to the booster, and the first crewed mission slipped from late April to early May [1]. Gagarin flew in the interval. Had the test been omitted, an American might have been the first person in space, though not the first in orbit. The choice is a clear example of a public programme accepting political loss in exchange for a modest gain in evidence."
+   ]
+  },
+  {
+   "heading": "Gagarin's flight and its official version",
+   "blocks": [
+    "Vostok lifted off at 9:06:59.7 Moscow time on 12 April 1961 and reached orbit about eleven minutes later. The apogee was 302 kilometres, some 70 higher than planned [1]. This mattered more than anyone said in public. In the higher orbit, natural decay would have taken much longer than the planned week, by some later estimates about 20 days, beyond the endurance of the life support [6]. The braking engine thus had no effective substitute.",
+    "It fired correctly, but the instrument module, which should have separated some ten seconds later, remained attached by a bundle of cables. The combined craft rotated at about 30 degrees per second until the connection parted, about ten minutes late. Gagarin reported that all was well, reasoning that he would in any case land on Soviet territory [1]. When the episode became known in the West in 1991, some writers described it as a near disaster. Siddiqi concludes that his life was probably not in danger [1]. That is a reasonable judgement but not a certain one, since the same fault recurred on several later flights, including Voskhod 2, without being eliminated.",
+    "The controls had been locked, because physicians feared that weightlessness might disturb a pilot's mind. Three digits of a code were placed in a sealed envelope in the cabin, to be opened in an emergency [1]. The arrangement expresses a view of the human being as a passenger and a subject of experiment, whose judgement could not be assumed. It also shows that the view was contested, since the envelope was a means of returning authority to him.",
+    "Three elements of the published account were false or misleading. The first was the landing. Under the rules of the international aeronautical federation a pilot had to land with the craft for a record to be recognised. Soviet officials concealed the ejection, obliging Gagarin to give evasive or untrue answers at press conferences, and admitted it only in 1971 [1]. The federation nevertheless kept the record and later altered its rules [6]. The second was geography: the launch site was named after Baykonur, a settlement about 370 kilometres from the real one at Tyuratam [1]. The third was the duration. The figure of 108 minutes became canonical, but more recent reconstructions give 106 [6]. None of these alters the achievement. Together they show how a true and extraordinary event can be surrounded by an unreliable record, and why historians prefer the classified transcript of Gagarin's debriefing, published thirty years later, to anything printed at the time."
+   ]
+  },
+  {
+   "heading": "Mercury: pilots, computers and an ambiguous signal",
+   "blocks": [
+    "The first American astronauts were chosen from military test pilots by a decision of President Eisenhower at the end of 1958, partly because such men already had security clearance [2]. The choice had consequences for design. Test pilots expected to control their vehicle and to be answerable for it, and Mercury, first conceived as largely automatic, acquired manual modes alongside its automatic ones. Shepard's suborbital flight of 5 May 1961 lasted 15 minutes and 22 seconds and reached 116 miles (187 kilometres). Unlike Gagarin's, it was announced beforehand and watched live by an estimated 45 million American television viewers [8]. Openness was itself a policy with risks, since a fatal failure would have been equally visible.",
+    "Orbital flight brought in computation on a new scale. Two IBM 7090 machines at the Goddard Space Flight Center in Maryland received tracking data and calculated the orbit and the time at which to fire the braking rockets [2]. The mathematics had been set out in part by Theodore Skopinski and Katherine Johnson, whose report of September 1960 showed how to find the direction of flight needed at engine cut-off in order to pass over a chosen point on a rotating Earth, with corrections for the Earth's flattening [3]. The rotation is the heart of the matter. In one orbit of about 88 minutes the ground beneath moves eastward by 360 × 88/1,436 = 22 degrees, and an error of one minute in timing is an error of about 470 kilometres in the point of landing along the track.",
+    "Before his flight on 20 February 1962 John Glenn asked that Johnson check by hand, using a mechanical desk calculator, the figures produced by the electronic computers [4]. The episode is often presented as a contest between a person and a machine. It is better seen as a sound engineering practice: a result from a new and fallible system was verified by an independent method, carried out by somebody whose competence was known. It also reveals a social history. Johnson had joined the laboratory in 1953 in a segregated computing section for Black women, and her name on the 1960 report was the first credited to a woman in her division [4].",
+    "During the flight, a telemetry signal labelled segment 51 suggested that the landing bag, stowed behind the heat shield, had been released, and that the shield might be loose. Controllers could not tell a real fault from a false indication. Christopher Kraft and Walter Williams finally ordered the spent braking rockets, which were strapped across the shield, to be kept in place during entry [2]. The analysis had to weigh two unequal errors. If the signal was false, retaining the rockets introduced a modest and uncertain hazard from burning debris. If it was true and they were discarded, the pilot would die. The signal was false. Glenn, who had worked out the reason for the questions put to him, landed safely after nearly five hours, having run out of attitude-control fuel shortly before the parachute opened [2]. Later discussion centred on whether he should have been told sooner. The case became an early lesson in the design of instruments: an alarm that cannot be checked transfers the uncertainty from the machine to the people who must act on it."
+   ]
+  },
+  {
+   "heading": "Women, selection and standards",
+   "blocks": [
+    "The Soviet decision to fly a woman came from Nikolai Kamanin, the general responsible for cosmonaut training. His diary gives three reasons: that women would fly eventually, that an American should not be first, and that the woman selected would be an effective advocate of communism [1]. Korolev and others were at first opposed. About 400 candidates were considered and five were chosen in early 1962. Experience of parachuting was essential, because every Vostok pilot had to eject. Irina Solovyeva had made some 900 jumps. Valentina Ponomareva had the strongest technical education and 320 hours as a pilot [1]. Valentina Tereshkova, a textile worker with 78 jumps, was judged politically and personally the most suitable.",
+    "Her flight began on 16 June 1963 and lasted 2 days, 22 hours and 50 minutes, more than the combined total of the six American crewed flights up to that time. It was judged harshly in private. She had difficulty with manual orientation, had vomited once and had not carried out some experiments, and a critical medical report was written afterwards [1]. Tereshkova attributed most of her discomfort to the suit and the food. Accounts disagree even on whether she completed the orientation test: Kamanin's diary says that she did, while other participants say that she never succeeded [1]. Siddiqi's comparison is telling. German Titov had been badly sick on the second Soviet flight and had also failed to complete his tasks, but he was not treated as having discredited anyone. The standards applied to her, he concludes, were different from those applied to men [1]. The women's group was dissolved in 1969, and no other woman flew until 1982 [10].",
+    "In the United States Randolph Lovelace, who had conducted the medical tests of the Mercury astronauts, privately invited women pilots to take the same examinations in 1960 and 1961. Nineteen did so and thirteen passed. The next stage was cancelled when the Navy declined to provide facilities without an official request from NASA [5]. At a congressional hearing in July 1962 NASA defended its requirement of experience as a jet test pilot. As the armed services did not admit women to that training, the rule excluded them completely without mentioning them. Glenn described the situation as \"a fact of our social order\", and acknowledged that he himself had been accepted without the required degree [5].",
+    "The two cases are instructive when placed together. The Soviet Union flew a woman without intending to open the profession to women; the United States claimed to apply neutral criteria that had the same result as an explicit ban. Neither outcome was decided by physiological evidence. The proper historical question is therefore not which system was more enlightened, but how institutions define a qualification, and who has the power to make an exception to it."
+   ]
+  },
+  {
+   "heading": "Voskhod: the cost of an impressive number",
+   "blocks": [
+    "By 1964 the Americans were preparing the two-person Gemini. The Soviet response, Voskhod, was a modified Vostok, and its first purpose was to put three people in orbit before Gemini could put two. A pressurised sphere designed for one could hold three only if the ejection seat and the spacesuits were removed. Konstantin Feoktistov, an engineer who first argued that the scheme was unsafe, recalled that Korolev overcame the resistance by offering one of the three places to an engineer from the bureau; Feoktistov took it [1]. The changes left the crew with no means of escape in the early part of the launch and no protection if the cabin lost pressure. A second braking engine was added, because the supplies would last three people for only about a day and natural decay could no longer be relied upon [1].",
+    "The second mission was intended to include a walk in space. The designers chose not to open the cabin itself to the vacuum, as the Americans would do in Gemini, and attached an inflatable airlock outside. It was 2.5 metres long when extended, with a hatchway only 65 centimetres across [1]. The uncrewed rehearsal in February 1965 was destroyed when two ground stations sent the same command simultaneously; the spacecraft read the overlapping signals as an order to descend, and its self-destruct system operated. The release of the airlock and the landing with its attachment ring had therefore not been tested in that form. A reconnaissance satellite was fitted with a similar ring to provide partial evidence, and the launch took place on 18 March 1965 [1].",
+    "Alexei Leonov spent 12 minutes and 9 seconds outside. In a vacuum his suit, normally held at about 0.4 atmospheres, stretched and stiffened until his hands and feet were drawn out of the gloves and boots. The mechanics are straightforward. The pressure pulls along the axis of any fabric tube with a force equal to pressure multiplied by cross-sectional area.",
+    {
+     "eq": "F = p · A",
+     "where": "F is the axial tension in a pressurised section of the suit, p the pressure difference between inside and outside, and A the cross-sectional area"
+    },
+    "For a trunk section 35 centimetres in diameter, an assumed value, the area is 0.096 square metres. At 0.4 atmospheres, or 40,500 pascals, the tension is about 3,900 newtons, equal to the weight of 400 kilograms. Bending a joint also reduces the enclosed volume, so the wearer must do work against the pressure with every movement. By releasing gas until the suit was at just under 0.27 atmospheres, Leonov reduced both effects by about a third. He then entered head first instead of feet first and had to turn round inside a cylinder one metre wide. His pulse reached at least 143 beats per minute and his body temperature 38 degrees Celsius [1]. The later history of spacesuits, with constant-volume joints and controlled cooling, begins with this experience.",
+    "The return was worse. The hatch did not seal perfectly, and an automatic system compensated by releasing oxygen until it reached as much as 45 per cent of the cabin atmosphere, a serious danger of fire. The solar orientation system then failed. Pavel Belyayev oriented the craft by hand, lying across the seats to reach the optical sight, and the time taken to return to position delayed the braking by 46 seconds. At nearly 8 kilometres per second this accounts for a displacement of about 360 kilometres, and the landing point was in fact 386 kilometres from the target, in a snow-covered forest [1]. The public was told of a successful flight. Kamanin's proposal to describe the landing honestly was opposed by the president of the Academy of Sciences [1]."
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "One debate concerns the meaning of the Soviet lead. A traditional interpretation holds that a centralised state could concentrate resources more effectively than a democracy. The documents support a different view. Decisions were often made by small groups, plans changed from month to month, military customers and rival designers competed, and flights were chosen because each had to surpass the last [1]. The lead rested on an early and powerful launcher and on willingness to accept risk. When the next stage required a new spacecraft and sustained development, that advantage disappeared. After Voskhod 2 no Soviet crew flew for two years, while ten Gemini missions were completed.",
+    "A second concerns the use of testimony. Much of what is known about Vostok and Voskhod comes from memoirs, interviews and Kamanin's diaries, recorded by participants with reputations to protect. Accounts conflict on Tereshkova's performance, on whether Leonov was back in his seat when the braking engine fired, and on who first proposed particular flights. Siddiqi's practice of reporting contradictory versions in notes is a model of how such evidence should be handled. American records are more abundant and were created closer to the events, but the official histories were commissioned by the agency whose work they describe, and their silences, for instance about the women tested by Lovelace, are informative too.",
+    "A third concerns the need for human beings at all. In 1961 automatic systems could launch, orbit and recover a capsule. The case for a pilot rested on adaptability, and the record includes real examples: Glenn flew manually when his automatic control degraded, and Belyayev's crew would not have returned on time without him. It also includes tasks that existed only because a person was on board. The Mercury engineers' own conclusion was cautious, that people can function normally in space if they are adequately protected [2]. That established a possibility. Whether the possibility was worth its price was a political question, and by the time Leonov returned it had been answered by commitments to reach the Moon."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Ballistic re-entry",
+   "def": "Return through the atmosphere without the use of lift, so that the path and deceleration are fixed by the speed and angle of entry."
+  },
+  {
+   "term": "Blunt-body principle",
+   "def": "The finding that a broad, rounded shape reduces heating during re-entry by producing a detached shock wave that leaves most of the heat in the air."
+  },
+  {
+   "term": "Retrofire",
+   "def": "The firing of a rocket against the direction of motion in order to lower an orbit and begin a return to Earth."
+  },
+  {
+   "term": "Attitude control",
+   "def": "The means by which the orientation of a spacecraft is measured and changed."
+  },
+  {
+   "term": "Telemetry",
+   "def": "The automatic measurement and radio transmission of data from a vehicle to the ground."
+  },
+  {
+   "term": "Suborbital flight",
+   "def": "A flight that reaches space but lacks the horizontal speed needed to complete an orbit."
+  },
+  {
+   "term": "Launch escape system",
+   "def": "Equipment that carries a crew away from a failing launch vehicle, by a rocket attached to the capsule or by an ejection seat."
+  },
+  {
+   "term": "Rule of three",
+   "def": "A statistical approximation giving 3/n as the upper 95 per cent limit for a failure probability after n trials without failure."
+  }
+ ],
+ "check": [
+  {
+   "q": "What did Allen and Eggers find about the peak deceleration of a body in steep ballistic entry?",
+   "a": "It depends on entry speed and angle, not on the body's mass or size",
+   "wrong": [
+    "It is proportional to the body's mass",
+    "It can be removed by a thicker heat shield",
+    "It depends mainly on the friction of the surface"
+   ],
+   "why": "In their simplified analysis the mass and drag affect the height at which the peak occurs, but not its size."
+  },
+  {
+   "q": "Why did the very low planned orbit of Vostok matter for safety?",
+   "a": "Air drag would bring the craft down within its supplies if the braking engine failed",
+   "wrong": [
+    "It kept the craft below the radiation of the Van Allen belts for tracking",
+    "It allowed the pilot to breathe outside air",
+    "It prevented the capsule from heating during re-entry"
+   ],
+   "why": "Natural decay in about two to seven days was the back-up, but the actual orbit was higher than planned and the back-up was largely lost."
+  },
+  {
+   "q": "Why did controllers tell Glenn to keep his spent braking rockets attached?",
+   "a": "Their straps might hold a heat shield that a signal suggested was loose",
+   "wrong": [
+    "They were needed to steer the capsule in the atmosphere",
+    "Discarding them would have used too much fuel",
+    "They were to be examined for a manufacturing fault"
+   ],
+   "why": "The signal proved false, but the consequences of wrongly ignoring it would have been fatal."
+  },
+  {
+   "q": "What was given up in order to fit three people into Voskhod 1?",
+   "a": "Spacesuits and the ejection seat",
+   "wrong": [
+    "The heat shield and parachutes",
+    "The braking engine and radio",
+    "The attitude sensors and food"
+   ],
+   "why": "The removal left no escape in the early launch phase and no protection against loss of cabin pressure."
+  }
+ ],
+ "discussion": [
+  "How much evidence of reliability should be required before a person is allowed to undertake a dangerous test voluntarily, and who should decide?",
+  "Does the open conduct of Mercury make its official history more trustworthy than Soviet accounts, or only differently biased?",
+  "Was Tereshkova's flight an advance for women in spaceflight if it was followed by nineteen years without another?"
+ ],
+ "sources": [
+  {
+   "title": "Challenge to Apollo: The Soviet Union and the Space Race, 1945-1974 (Asif A. Siddiqi, SP-2000-4408)",
+   "publisher": "NASA History Division",
+   "url": "https://www.nasa.gov/wp-content/uploads/2023/06/sp-4408.pdf"
+  },
+  {
+   "title": "This New Ocean: A History of Project Mercury (Swenson, Grimwood and Alexander, SP-4201)",
+   "publisher": "NASA Technical Reports Server",
+   "url": "https://ntrs.nasa.gov/citations/19670005605"
+  },
+  {
+   "title": "Determination of Azimuth Angle at Burnout for Placing a Satellite Over a Selected Earth Position (Skopinski and Johnson, 1960)",
+   "publisher": "NASA Technical Note D-233",
+   "url": "https://ntrs.nasa.gov/citations/19980227091"
+  },
+  {
+   "title": "Katherine Johnson Biography",
+   "publisher": "NASA Langley Research Center",
+   "url": "https://www.nasa.gov/centers-and-facilities/langley/katherine-johnson-biography/"
+  },
+  {
+   "title": "Mercury 13",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mercury_13"
+  },
+  {
+   "title": "Vostok 1",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vostok_1"
+  },
+  {
+   "title": "A Study of the Motion and Aerodynamic Heating of Ballistic Missiles Entering the Earth's Atmosphere at High Supersonic Speeds (Allen and Eggers)",
+   "publisher": "NACA Report 1381, NASA Technical Reports Server",
+   "url": "https://ntrs.nasa.gov/citations/19930091020"
+  },
+  {
+   "title": "60 Years Ago: Alan Shepard Becomes the First American in Space",
+   "publisher": "NASA",
+   "url": "https://www.nasa.gov/history/60-years-ago-alan-shepard-becomes-the-first-american-in-space/"
+  },
+  {
+   "title": "Rule of three (statistics)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rule_of_three_(statistics)"
+  },
+  {
+   "title": "Valentina Tereshkova",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Valentina_Tereshkova"
+  }
+ ]
+}

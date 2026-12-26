@@ -1,0 +1,312 @@
+{
+ "n": 10,
+ "title": "Thrust, Trajectory and Free Fall: The Mechanics of Reaching Orbit",
+ "when": "Science explainer",
+ "abstract": "This chapter sets out the mechanics that every launch to orbit must satisfy. It begins with thrust as a flow of momentum, uses published data for the F-1 engine to test the standard thrust equation, and explains why a rocket performs better in a vacuum. It then treats launch as a problem of competing accelerations and shows why a vehicle that barely exceeds its own weight wastes much of its effort. Circular orbits, escape speed and the energy needed to reach them are derived from Newtonian gravitation, with worked figures for low orbit, geostationary height and the Moon. The central result is that height is cheap and horizontal speed is expensive: at 400 kilometres about 89 per cent of the energy of an ideal orbit is kinetic. The last sections examine two questions on which definitions matter: where space begins, on which physicists, record-keepers and governments disagree, and what the word weightless should mean for a body still held by nine tenths of surface gravity.",
+ "sections": [
+  {
+   "heading": "Momentum, reaction and an old error",
+   "blocks": [
+    "Newton's third law states that to every action there is always opposed an equal reaction. In the explanation that follows he gives homely cases, among them a finger that presses a stone and is pressed by it, and a horse that is drawn back towards the load it pulls [4]. From this law he derived a corollary that is more useful for rockets: the total quantity of motion of a group of bodies, counted with its direction, is not altered by their actions on one another [4]. Quantity of motion is what is now called momentum, the product of mass and velocity. A rocket and its propellant form such a group. If gas is driven backwards, the momentum it acquires must be balanced by forward momentum of the vehicle. Nothing outside the system is needed.",
+    "The point has been misunderstood by educated people. In January 1920 the New York Times ridiculed Robert Goddard's suggestion that a rocket could operate beyond the atmosphere, on the ground that there would be nothing for the exhaust to push against. Goddard had already shown by experiment at Clark University in 1915 that a rocket works in a vacuum and that air reduces its performance. The newspaper published its regrets on 17 July 1969, while the crew of Apollo 11 were on their way to the Moon [10]. The error was natural. In walking, swimming, rowing and propeller flight, the body that receives the backward momentum lies outside the vehicle, so everyday experience suggests that propulsion is always a push on the surroundings. A rocket carries with it the matter that it pushes.",
+    "The distinction also separates rockets from jet engines. A jet takes in air, uses its oxygen to burn fuel and accelerates the mixture backwards. Because the vehicle meets the air at flight speed, the thrust of a jet depends on the difference between the exhaust speed and the flight speed. A rocket takes nothing on board, so its thrust equation has no term for incoming air, and its thrust does not depend directly on how fast it is already moving [1]. The price is that both fuel and oxidiser, the substance that supplies oxygen for combustion, must be lifted from the ground. In the F-1 engine of the Saturn V each second's flow consisted of 1,789 kilograms of liquid oxygen and only 788 of kerosene fuel [2]. Nearly 70 per cent of the propellant was therefore material that a jet engine would have collected from the air at no cost in weight.",
+    "There is a second reason for preferring air when it is available. A thrust F obtained by expelling matter at speed v requires a mass flow of F/v and a jet power of F × v/2. For a given thrust, a large flow at low speed needs less power than a small flow at high speed. An aircraft can use a very large flow because the atmosphere supplies it. A rocket has to make the opposite bargain. It accepts an enormous power in order to save mass, since every kilogram expelled had first to be carried."
+   ]
+  },
+  {
+   "heading": "The thrust equation tested",
+   "blocks": [
+    "The standard expression for the thrust of a rocket engine contains two parts, the momentum carried away by the exhaust and a correction for pressure.",
+    {
+     "eq": "F = ṁ · vₑ + (pₑ - p₀) · Aₑ",
+     "where": "F is thrust, ṁ the mass of propellant expelled each second, vₑ the exhaust speed at the nozzle exit, pₑ the gas pressure at the exit, p₀ the surrounding air pressure, and Aₑ the exit area"
+    },
+    "The second term is often misread as a push by the exhaust on the atmosphere. It is the reverse. The surrounding air presses on the whole outside of the engine except across the open exit, and the resulting imbalance acts against the motion. If p₀ falls to zero the thrust rises by p₀Aₑ, provided the flow inside the nozzle is unchanged [1]. The flow is in fact unchanged, because the gas leaves faster than sound and disturbances in the surrounding air cannot travel back up the stream.",
+    "Published figures for the F-1 allow a check. The engine produced about 6,770 kilonewtons at sea level and 7,770 in a vacuum, a difference of 1,000 kilonewtons, and its maximum diameter was about 3.7 metres [2]. If that is taken as the exit diameter, the exit area is π × 3.7²/4 = 10.75 square metres. Multiplied by standard sea-level pressure, 101.3 kilopascals, this gives 1,089 kilonewtons. The estimate is within about 9 per cent of the published difference. The remainder is reasonable, because the outer diameter is slightly greater than the opening for the gas, and the published thrusts are themselves rounded.",
+    "The same data give the effective exhaust speed, which is thrust divided by mass flow and so includes the pressure term. The total flow was 1,789 + 788 = 2,577 kilograms per second. At sea level the effective speed was 6,770,000/2,577 = 2,627 metres per second, and in a vacuum 7,770,000/2,577 = 3,015. Engineers usually divide these by standard gravity, 9.81 metres per second squared, to obtain the specific impulse in seconds. The results are 268 and 307 seconds, close to the published 263 and 304 [2]. The jet power at sea level, one half of the thrust multiplied by the effective speed, was about 8.9 gigawatts for one engine and 44 for the five of the first stage. This is a mechanical power, comparable with the electrical output of several dozen large power stations, though it was sustained for less than three minutes.",
+    "To convert random molecular motion into a directed stream, rocket engines use the converging and diverging nozzle associated with Gustaf de Laval, who applied it to a steam turbine in 1888. Goddard introduced it to rocketry [3]. Gas accelerates through the narrowing section and reaches the local speed of sound at the throat, the narrowest point. Beyond it the behaviour of the flow reverses, and the supersonic gas accelerates further as the passage widens, while its pressure and temperature fall [3]. The ideal exit speed is as follows.",
+    {
+     "eq": "vₑ = √[ (2γ / (γ - 1)) · (R T / M) · (1 - (pₑ / p)^((γ-1)/γ)) ]",
+     "where": "γ is the ratio of specific heats of the gas, R the gas constant (8,314 J per kmol·K), T the chamber temperature, M the mean molar mass in kg/kmol, p the chamber pressure and pₑ the exit pressure"
+    },
+    "With a chamber at 3,500 kelvin and 7 megapascals, an exit pressure of 0.1 megapascals, γ of 1.22 and a molar mass of 22, the equation gives about 2,800 metres per second [3]. If the molar mass were 10, with everything else unchanged, the speed would be about 4,160. Light exhaust molecules are valuable because, at a given temperature, they move faster. The equation also shows why a larger nozzle helps at height: as pₑ is reduced, the last bracket approaches one. In the example above, a perfect expansion to zero pressure would give about 3,830 metres per second, but only through an infinitely large nozzle. A nozzle that is too large for its surroundings causes trouble, because the flow can separate from the wall, move irregularly and load the structure sideways [3]. First-stage engines are therefore compromises. The F-1 had an exit area 16 times that of its throat, a moderate value chosen for an engine that had to start at sea level and finish its work above the stratosphere [2]."
+   ]
+  },
+  {
+   "heading": "Thrust against weight",
+   "blocks": [
+    "A rocket rises only if its thrust exceeds its weight, but the ratio matters more than the fact. Let the thrust-to-weight ratio at lift-off be n. The initial upward acceleration is (n - 1)g. The Saturn V had a lift-off mass of between about 2,820 and 2,970 tonnes, depending on the mission, and a launch thrust of about 34.5 meganewtons [6]. For a mass of 2,900 tonnes the weight is 28.4 meganewtons, the ratio is 1.21, and the initial acceleration is about 2.1 metres per second squared, roughly a fifth of g. That is less than many family cars can achieve, and it explains why the vehicle needed about ten seconds to clear its tower [6].",
+    "At that moment about 83 per cent of the thrust, 1/1.21, was doing nothing except holding the rocket up. The wasted effort is called gravity loss. For vertical flight at constant gravity it is g multiplied by the burning time, so each 100 seconds of vertical thrusting costs about 980 metres per second that will never appear on the speedometer. Losses are reduced by burning quickly and by turning towards the horizontal, since thrust at right angles to gravity does not have to oppose it directly.",
+    "The accounts of a launch can be drawn up in velocity, using the change of velocity, or delta-v, that the engines would deliver in empty space without gravity. The sum required is the final orbital speed plus the losses to gravity, to drag and to steering (thrust that is not aligned with the motion), less the eastward speed that the rotation of the Earth gives to the launch site.",
+    "For low orbit the usual summary is an orbital speed of about 7.8 kilometres per second and losses of 1.5 to 2, giving a total of 9.3 to 10 [7]. The rotation of the Earth contributes about 0.465 kilometres per second at the equator, and 0.465 × cos 28.5° = 0.41 at the latitude of Cape Canaveral. This is 4 or 5 per cent of the requirement. The number sounds small, but the relation between velocity and propellant is exponential, and a few hundred metres per second can be worth a considerable part of the payload.",
+    "If fast burning reduces gravity loss, why not use far greater thrust? The answer is that other limits intervene. Larger engines are heavier. Speed gained low in the atmosphere is punished by drag, which grows with air density and with the square of speed. The product that measures the load, dynamic pressure, rises as the vehicle accelerates and then falls as the air thins. The Saturn V passed the maximum a little over a minute after launch [6]. Acceleration itself becomes a problem later. As propellant is consumed the mass falls while the thrust is maintained or rises, and the Saturn V reached about 4 g before the centre engine was shut down to reduce the load [6]. A launch is therefore a passage between constraints: too slow and the vehicle burns its propellant to stay aloft; too fast and it must be built more heavily to survive.",
+    {
+     "table": {
+      "caption": "The ascent of a Saturn V, rounded from the published flight profile [6]",
+      "head": [
+       "Event",
+       "Time after launch",
+       "Altitude (km)",
+       "Speed (km/h)"
+      ],
+      "rows": [
+       [
+        "Tower cleared",
+        "about 10 s",
+        "about 0.1",
+        "low"
+       ],
+       [
+        "First-stage outer engines stop",
+        "2 min 40 s",
+        "66",
+        "9,950"
+       ],
+       [
+        "Second stage stops",
+        "9 min 8 s",
+        "187",
+        "24,900"
+       ],
+       [
+        "Third stage stops, in parking orbit",
+        "11 min 40 s",
+        "191",
+        "28,050"
+       ]
+      ]
+     }
+    },
+    "The table makes the strategy visible. The first stage did the climbing and lifted the vehicle above most of the air. The second and third stages did most of the accelerating. In its final burn the vehicle gained only about 4 kilometres in height but more than 3,000 kilometres per hour in speed. An observer who expected a rocket to go up would have been watching, for most of the time, a machine flying nearly level."
+   ]
+  },
+  {
+   "heading": "From a cannon on a mountain to the circular orbit",
+   "blocks": [
+    "The idea that an orbit is a fall that never reaches the ground was set out by Newton in an early draft of the final book of the Principia, printed after his death, in 1728, as A Treatise of the System of the World. He supposed a projectile fired horizontally from a very high mountain, with the resistance of the air removed. As the speed increases it lands farther away, until it passes round the whole Earth and returns to the mountain [5]. The argument united terrestrial and celestial motion. It showed that the Moon could be regarded as a projectile, and that no special principle was needed to keep it from falling.",
+    "The geometry can be checked with a simple estimate. In one second a body falling near the surface drops about 4.9 metres. In travelling 7.9 kilometres horizontally, it moves over a surface that has curved away by 7.9²/(2 × 6,378) kilometres, which is also 4.9 metres. A body with that horizontal speed therefore stays at constant height. More generally, the gravitational acceleration at distance r from the Earth's centre must equal the acceleration required for circular motion, v²/r.",
+    {
+     "eq": "v = √(μ / r)",
+     "where": "v is circular orbital speed, r the distance from the Earth's centre, and μ the Earth's gravitational parameter, about 398,600 km³/s²"
+    },
+    "The speed needed to escape altogether is found by setting kinetic energy equal to the work done against gravity out to an infinite distance, which gives √2 times the circular speed at the same place. At the surface, ignoring air, the two values are 7.91 and 11.18 kilometres per second. The escape value does not depend on direction, provided the path does not meet the ground, and it is not a barrier that must be crossed at once. A vehicle with continuing thrust could leave the Earth slowly; what it could not do is avoid supplying the energy.",
+    {
+     "table": {
+      "caption": "Ideal circular orbits, calculated from the equation above with an Earth radius of 6,378 km; the general figures for low orbit agree with [7, 11]",
+      "head": [
+       "Height (km)",
+       "Speed (km/s)",
+       "Period",
+       "Gravity as % of surface value"
+      ],
+      "rows": [
+       [
+        "200",
+        "7.78",
+        "88.5 min",
+        "94"
+       ],
+       [
+        "400",
+        "7.67",
+        "92.6 min",
+        "89"
+       ],
+       [
+        "35,786 (geostationary)",
+        "3.07",
+        "23 h 56 min",
+        "2.3"
+       ],
+       [
+        "378,000 (mean lunar distance)",
+        "1.02",
+        "27.5 days",
+        "0.03"
+       ]
+      ]
+     }
+    },
+    "Two features of the table are counter-intuitive. First, higher orbits are slower, although more energy is needed to reach them. The kinetic energy lost is only half of the potential energy gained. Second, and as a consequence, drag makes a satellite in a nearly circular low orbit move faster. Friction with thin air removes energy, the satellite sinks, and at its new, lower height it must travel more quickly. A decline from 400 to 200 kilometres would raise the speed from 7.67 to 7.78 kilometres per second. The forward pull of gravity along the descending path is twice as large as the drag that provokes it.",
+    "Most journeys between orbits use ellipses. For any closed orbit the total energy depends only on the semi-major axis a, half the length of the ellipse, and the speed at each distance r follows from it: v² = μ(2/r - 1/a). Consider a spacecraft in a circular orbit at 200 kilometres that must rise to 400. An ellipse touching both heights has a semi-major axis of 6,678 kilometres. The speed at its lowest point is 7.84 kilometres per second, about 58 metres per second more than the circular value of 7.78. On arrival at 400 kilometres, half a revolution later, the craft is moving at 7.61, and needs a further 58 metres per second to match the circular speed of 7.67. It has accelerated twice and ended with a lower speed than it began with. The total, about 116 metres per second, is little more than one per cent of the effort of launch, which shows again that a vehicle already in orbit has most of the difficulty behind it.",
+    "Real orbits depart from the ideal in ways that matter to engineers. The Earth is flattened and its mass is unevenly distributed, the Moon and Sun disturb high satellites, and sunlight exerts a small pressure. The simple formula is accurate enough to plan a mission in outline and to detect gross errors. It is not accurate enough to predict where a satellite will be next week."
+   ]
+  },
+  {
+   "heading": "Height is cheap, speed is expensive",
+   "blocks": [
+    "The equations allow a comparison between reaching space and staying there. To raise one kilogram to 100 kilometres requires, without losses, 0.96 megajoules. To place it in a circular orbit at 400 kilometres requires 3.7 megajoules for the height and 29.4 for the speed, a total of 33.1, if the rotation of the Earth is ignored. Orbit therefore needs about 34 times as much energy per kilogram as a brief visit to 100 kilometres, and about 89 per cent of it is kinetic.",
+    "The comparison in velocity is less extreme but still decisive. A vertical shot that coasts to 100 kilometres needs an ideal initial speed of about 1.4 kilometres per second, the figure also quoted for the suborbital craft SpaceShipOne, against 9.3 to 10 for orbit once losses are included [7]. This is why suborbital and orbital flight belong to different classes of engineering in spite of the similar view from the window. A suborbital vehicle can be a single stage with modest propellants, and it returns with little energy to dispose of. An orbital vehicle needs an extreme ratio of propellant to structure on the way up, and on the way down it must shed the whole of its kinetic energy.",
+    "Energy alone is a misleading guide to cost, however. Thirty-three megajoules is a small quantity, about 9 kilowatt-hours, or roughly the energy released by burning a litre of petrol. If electrical energy could be applied directly to a payload, the bill would be trivial. The difficulty is that a rocket must accelerate unused propellant along with everything else, so that nearly all of the energy released is spent on the exhaust and on mass that will be discarded. What makes access to orbit costly is the indirect manner in which the energy must be delivered, together with the light, precise and highly stressed machinery that this imposes.",
+    "The same reasoning explains features of launch sites and flight rules. Sites near the equator and with open ocean to the east can use the Earth's rotation without dropping stages on inhabited land. A launch directly eastward from a site at latitude 28.5 degrees produces an orbit inclined at that angle to the equator, and reaching a lower inclination requires a turn. Turns are expensive. Changing the direction of motion by an angle θ at constant speed costs 2v × sin(θ/2), so that at 7.7 kilometres per second a turn of 10 degrees requires about 1.34 kilometres per second, nearly as much as the ideal shot to 100 kilometres. In space, geography is replaced by velocity: two satellites at the same height may pass within metres of each other and yet be, in propulsive terms, hopelessly far apart."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: where does space begin?",
+   "blocks": [
+    "The atmosphere has no upper surface. Its density falls by many orders of magnitude over a few tens of kilometres, and any boundary must be a decision about which physical change matters. The best-known answer is the Kármán line, usually set at 100 kilometres and used by the Fédération Aéronautique Internationale, the body that certifies flight records [8]. Its justification is a comparison of forces. As an aircraft climbs, it must fly faster to obtain the same lift from thinner air, until at some height the speed required equals orbital speed and wings become pointless.",
+    "The astrophysicist Jonathan McDowell re-examined this argument in 2018. He found that Theodore von Kármán never formally published the criterion, that it was developed by the lawyer Andrew Haley, whose own figure was about 84 kilometres, and that the firm association with 100 kilometres came later [8]. McDowell expressed the criterion as the ratio of a satellite's weight to the aerodynamic force on it at orbital speed.",
+    {
+     "eq": "W / F = 2 / (B · r · ρ)",
+     "where": "W is weight, F the aerodynamic force, B the ballistic coefficient (drag coefficient × area / mass), r the distance from the Earth's centre and ρ the air density"
+    },
+    "For typical satellites the ratio passes through one somewhere between about 66 and 88 kilometres, and it changes so steeply with height that differences in design or solar activity move the crossing by only a few kilometres. The orbital record supports the calculation. Examining about 90 million sets of orbital data for 43,000 objects, McDowell identified 50 satellites that had completed two or more revolutions with a lowest point under 100 kilometres. Those that dipped below 80 were very unlikely to complete another. He proposed 80 kilometres as the physical boundary [8]. That is close to the 50 miles above which the United States Air Force awarded astronaut wings in the 1960s to pilots of the X-15 research aircraft, a number that had been chosen because it was round [8].",
+    "Critics can reply that the choice of criterion decides the result. If the test is the lowest circular orbit that can be kept up for days, the answer is about 125 kilometres. If it is the point at which chemical composition or temperature structure changes, candidates range from about 85 to 120 [8]. A record-keeping body may also reasonably value continuity and a memorable number above physical elegance. McDowell himself does not claim that one definition must serve physicists, lawyers and historians alike [8]. The numbers have consequences for reputations: several X-15 pilots are space travellers by one definition and not by the other, and the same is true of some recent commercial passengers.",
+    "The legal position is less settled still. The Outer Space Treaty, opened for signature in January 1967, declares space free for exploration and use by all states and excludes claims of national sovereignty, but does not say where space starts [12]. The question has been before the United Nations committee on outer space since 1966. The Soviet Union repeatedly proposed a limit of 100 or 110 kilometres, and the United States declined to accept any definition [8]. The American position, sometimes called functionalist, holds that rules should follow the nature of an activity instead of its height, and that a fixed line could provoke disputes or restrict future systems. McDowell suggests that part of its appeal was that it kept ballistic missiles outside agreements on space objects [8]. The absence of a line is therefore not an oversight. It is a policy, and one that has caused surprisingly little practical difficulty, because vehicles have seldom lingered in the disputed zone."
+   ]
+  },
+  {
+   "heading": "Weightlessness and the meaning of weight",
+   "blocks": [
+    "At 400 kilometres the Earth's attraction is (6,378/6,778)² = 0.885 of its value at the surface, a figure that NASA also gives [11]. Astronauts float because they, their spacecraft and everything in it share the same acceleration, so that no part of the vehicle has to push on them. The condition can be produced without leaving the ground. NASA's drop shaft in Ohio gives just over five seconds of free fall, and aircraft flying parabolic arcs provide 20 to 25 seconds at a time [11].",
+    "The language used for this state is contested among teachers of physics. If weight is defined as the force of gravity on a body, an astronaut in orbit has nearly 90 per cent of normal weight, and the word weightless is false. If weight is defined operationally, as the force a body exerts on whatever supports it, the astronaut's weight is truly zero and the word is exact. José Figueiredo has argued for the second definition, on the ground that the first obliges teachers to invent phrases such as apparent weight, and encourages students to believe that orbit lies outside the Earth's gravity [9]. The opposing case is that the gravitational definition gives every body a definite weight at each place, whether or not something supports it, and is embedded in engineering practice and in a 1901 declaration of the international conference on weights and measures [9]. The disagreement concerns vocabulary, and both sides predict the same readings on the same scales. It matters all the same, because the vocabulary shapes what students think is happening.",
+    "The term microgravity has a similar difficulty. It does not mean that gravity is a millionth of normal. It describes the small accelerations that remain, relative to the spacecraft, when free fall is not perfect. One contribution is unavoidable. A spacecraft is an extended object, and only its centre of mass follows the ideal orbit. Points nearer to the Earth are pulled slightly more strongly than the orbit requires, and points farther away slightly less. For a craft that keeps one side towards the Earth, the residual acceleration along the vertical is about 3μd/r³, where d is the distance above or below the centre of mass.",
+    "At 400 kilometres the coefficient 3μ/r³ is about 3.8 × 10⁻⁶ per second squared, so an unattached object 1 metre above or below the centre of mass experiences about 0.4 millionths of g, and one 10 metres away about 4 millionths. Air drag, vibration, pumps and the movements of the crew add more. For most human purposes these accelerations are negligible. For growing crystals or studying the behaviour of fluids over days they are not, which is why experiments are placed as near as possible to the centre of mass, and why an orbiting laboratory is described by the quality of its free fall as well as by its duration.",
+    "The equivalence of gravity and acceleration, on which all this rests, is itself a deep empirical fact. A feather, an astronaut and a space station fall together only because the property that makes a body respond to gravity is proportional to the property that makes it resist acceleration. Newton treated the proportionality as something to be tested, and Einstein made it the foundation of general relativity. Orbital flight is a continuous demonstration of it, visible whenever an object released inside a spacecraft stays beside the hand that let it go."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Effective exhaust speed",
+   "def": "The thrust of a rocket engine divided by its mass flow, which combines the actual gas speed with the effect of pressure at the nozzle exit."
+  },
+  {
+   "term": "Expansion ratio",
+   "def": "The exit area of a nozzle divided by the area of its throat."
+  },
+  {
+   "term": "Thrust-to-weight ratio",
+   "def": "The thrust of a vehicle or engine divided by its weight, which must exceed one for a vertical lift-off."
+  },
+  {
+   "term": "Gravity loss",
+   "def": "The part of a rocket's velocity change that is spent opposing gravity during powered ascent and does not appear as speed."
+  },
+  {
+   "term": "Dynamic pressure",
+   "def": "Half the air density multiplied by the square of the speed, a measure of the aerodynamic load on a vehicle."
+  },
+  {
+   "term": "Escape speed",
+   "def": "The speed at which an unpowered body has just enough energy to recede from another without limit, equal to √2 times the circular orbital speed at the same distance."
+  },
+  {
+   "term": "Ballistic coefficient",
+   "def": "In the usage of this chapter, the drag coefficient times cross-sectional area divided by mass; some authors define it as the reciprocal."
+  },
+  {
+   "term": "Microgravity",
+   "def": "The condition of very small residual accelerations inside a vehicle in nearly perfect free fall."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why does the thrust of the F-1 engine increase as it climbs?",
+   "a": "The outside air pressure acting against the exit area falls",
+   "wrong": [
+    "The exhaust has more air to push against",
+    "The engine burns more propellant each second in a vacuum",
+    "Gravity on the exhaust becomes much weaker"
+   ],
+   "why": "The pressure term in the thrust equation contains the surrounding pressure with a minus sign, so thrust rises by about the sea-level pressure times the exit area."
+  },
+  {
+   "q": "Ignoring losses, roughly how is the energy of a 400 km circular orbit divided?",
+   "a": "About 11 per cent for height and 89 per cent for speed",
+   "wrong": [
+    "About 89 per cent for height and 11 per cent for speed",
+    "Equally between height and speed",
+    "Entirely for height, because speed costs nothing in a vacuum"
+   ],
+   "why": "Per kilogram the ideal figures are about 3.7 megajoules for the height and 29.4 for the speed."
+  },
+  {
+   "q": "What happens to the speed of a satellite in a nearly circular low orbit as weak drag makes it descend?",
+   "a": "It increases",
+   "wrong": [
+    "It decreases in proportion to the drag",
+    "It stays exactly constant",
+    "It falls to zero before re-entry"
+   ],
+   "why": "Circular speed is √(μ/r), so a lower orbit is a faster one; the loss of potential energy supplies both the added speed and the heat."
+  },
+  {
+   "q": "On what basis did McDowell propose 80 km as the edge of space?",
+   "a": "At about that height orbital forces come to dominate aerodynamic ones for typical satellites",
+   "wrong": [
+    "The Outer Space Treaty fixes the boundary there",
+    "The atmosphere ends abruptly at that height",
+    "It is the lowest circular orbit that lasts for several days"
+   ],
+   "why": "His calculation put the crossing between about 66 and 88 km, and orbital records showed that satellites dipping below 80 km rarely complete another revolution."
+  }
+ ],
+ "discussion": [
+  "If the energy of an orbiting kilogram is comparable with that in a litre of petrol, which features of rockets account for the high cost of launching it, and which of these might be changed?",
+  "Should a boundary of space be based on physics, on law or on convenience, and must one answer serve every purpose?",
+  "Is it better to teach that astronauts have no weight, or that they have weight but do not feel it? What would each choice make harder to understand later?"
+ ],
+ "sources": [
+  {
+   "title": "Rocket Thrust Equation",
+   "publisher": "NASA Glenn Research Center",
+   "url": "https://www.grc.nasa.gov/www/k-12/airplane/rockth.html"
+  },
+  {
+   "title": "Rocketdyne F-1",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rocketdyne_F-1"
+  },
+  {
+   "title": "De Laval nozzle",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/De_Laval_nozzle"
+  },
+  {
+   "title": "The Mathematical Principles of Natural Philosophy: Axioms, or Laws of Motion (Isaac Newton, 1846 edition)",
+   "publisher": "Wikisource",
+   "url": "https://en.wikisource.org/wiki/The_Mathematical_Principles_of_Natural_Philosophy_(1846)/Axioms,_or_Laws_of_Motion"
+  },
+  {
+   "title": "Newton's cannonball",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Newton%27s_cannonball"
+  },
+  {
+   "title": "Saturn V",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Saturn_V"
+  },
+  {
+   "title": "Delta-v budget",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Delta-v_budget"
+  },
+  {
+   "title": "The Edge of Space: Revisiting the Karman Line (Jonathan C. McDowell, 2018)",
+   "publisher": "arXiv preprint; Acta Astronautica",
+   "url": "https://arxiv.org/pdf/1807.07894"
+  },
+  {
+   "title": "Advantages of adopting the operational definition of weight (J. M. L. Figueiredo, 2005)",
+   "publisher": "arXiv preprint",
+   "url": "https://arxiv.org/abs/physics/0505193"
+  },
+  {
+   "title": "Robert H. Goddard",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Robert_H._Goddard"
+  },
+  {
+   "title": "What is Microgravity?",
+   "publisher": "NASA Glenn Research Center",
+   "url": "https://www.nasa.gov/centers-and-facilities/glenn/what-is-microgravity/"
+  },
+  {
+   "title": "Outer Space Treaty",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Outer_Space_Treaty"
+  }
+ ]
+}

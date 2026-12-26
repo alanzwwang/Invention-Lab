@@ -1,0 +1,356 @@
+{
+ "n": 12,
+ "title": "Apollo and Its Soviet Rival: Decision, Method and Risk before the First Landing",
+ "when": "1961 – 1968",
+ "abstract": "In May 1961 the United States committed itself to a crewed lunar landing within the decade, at a time when it had fifteen minutes of experience of human spaceflight. This chapter examines how that political commitment was turned into a workable technical programme, and why the Soviet Union, which had led in almost every early achievement, did not keep pace. It considers the choice of lunar orbit rendezvous and the arithmetic of mass that favoured it, the robotic probes that tested the surface, and the Gemini flights that turned orbital rendezvous from theory into routine. It then analyses the two fatal accidents of 1967, in which ordinary design decisions combined to defeat the protection of the crew, and the decision to send Apollo 8 into lunar orbit in December 1968. Calculations of phasing, propellant and orbital period accompany the narrative. A closing section weighs the evidence on public support, scientific objections, cost and the reality of the race itself.",
+ "sections": [
+  {
+   "heading": "Why did the United States choose the Moon?",
+   "blocks": [
+    "The decision was a response to political injury. Yuri Gagarin orbited the Earth on 12 April 1961, and the failed landing of American-backed exiles at the Bay of Pigs in Cuba began five days later [2]. On 20 April President John F. Kennedy asked his vice-president, Lyndon Johnson, to examine the state of the space programme and to look for undertakings in which the country might catch up. Johnson answered about a week later that existing efforts were not sufficient for leadership, and that a crewed lunar landing lay far enough in the future for the United States probably to achieve it first [4].",
+    "The reasoning deserves attention, because it is not obvious that a harder goal should be easier to win. The Soviet advantage rested on an existing launcher with a large payload. Any contest that the existing launcher could settle, such as a larger crew in Earth orbit, favoured its owner. A landing needed a rocket that neither country possessed, so the early lead would count for less and industrial capacity for more. The Moon was selected less because it was near to American capabilities than because it was distant from everyone's.",
+    "Kennedy put the proposal to Congress on 25 May 1961. He asked the nation to commit itself to 'landing a man on the Moon and returning him safely to the Earth' before the decade ended, and warned in the same passage that no project of the period would be so difficult or expensive [4]. The wording had practical consequences. It specified one person, a safe return and a date, and it said nothing about science, a base or later voyages. Engineers therefore had an unusually clear test against which to judge each proposal. It also meant that the programme would, by its own definition, be complete when the test was passed.",
+    "The public case was enlarged at Rice University in Houston on 12 September 1962, before a crowd of about 40,000. Kennedy presented difficulty itself as a reason, saying that such goals were chosen 'not because they are easy, but because they are hard' [2]. In private he was more direct. At a White House meeting on 21 November 1962 he pressed James Webb, the administrator of NASA, to treat the landing as the agency's leading priority. Webb resisted, preferring a broad pre-eminence in space. During the discussion the president remarked that he was 'not that interested in space' [3]. The recording, released decades later, indicates that he valued the landing chiefly as a demonstration of national capacity. It does not show that he was indifferent to every other result, and the meeting ended with the budget and timetable largely unaltered [3].",
+    "Nor was competition the only policy considered. Kennedy had raised the possibility of a joint mission with the Soviet leader Nikita Khrushchev at Vienna in June 1961, without success [3]. On 20 September 1963 he proposed a joint lunar expedition before the United Nations. Khrushchev's son later recalled that his father had begun to favour the idea, partly on grounds of cost, but Kennedy was killed two months afterwards and the matter was dropped [1]. That recollection is one witness's account of a private conversation, and no agreement had been drafted. It is nevertheless a useful corrective to the assumption that the race was unavoidable."
+   ]
+  },
+  {
+   "heading": "How was the method of landing selected?",
+   "blocks": [
+    "The commitment preceded any settled plan for carrying it out. Three principal methods were compared. In direct ascent, one enormous rocket would send a complete spacecraft to the lunar surface and the same craft would fly home. In Earth orbit rendezvous, the parts or propellant of such a craft would be launched separately and brought together near the Earth. In lunar orbit rendezvous, two joined vehicles would travel to the Moon; one would remain in orbit while a small specialised lander went down and came back to it [4].",
+    "The third method was the last to be taken seriously, since it placed a delicate meeting of two spacecraft where no rescue was possible. Its advocates included Tom Dolan at the Vought company and John Houbolt at NASA's Langley Research Center. Houbolt carried the argument past his superiors to the associate administrator, Robert Seamans, describing himself as 'a voice in the wilderness' [4]. He is sometimes presented as the sole author of the idea. It is more accurate to say that several people had conceived it and that he was its most persistent champion inside NASA. The agency announced its choice on 11 July 1962 [1].",
+    "The advantage can be shown with the rocket equation, which relates the change in a vehicle's speed to the proportion of its mass consumed as propellant.",
+    {
+     "eq": "m₀ / m₁ = exp(Δv / vₑ)",
+     "where": "m₀ is the mass before the engine fires, m₁ the mass afterwards, Δv the change of speed and vₑ the effective exhaust speed"
+    },
+    "As an illustration, assume that descent from lunar orbit requires about 2.0 kilometres per second, that ascent requires about 1.85, and that the engines have an effective exhaust speed of 3.0 kilometres per second. These are rounded values adopted for the example. For an item carried down and then up again, the total of 3.85 gives a ratio of exp(3.85 / 3.0), or about 3.6. Every kilogram taken to the surface and back therefore needs about 2.6 kilograms of propellant in lunar orbit, before allowing for the larger tanks, engines and legs which that propellant would in turn require. A heat shield, a parachute and the propellant for the voyage home are of no use on the surface. Leaving them in orbit removes the penalty entirely.",
+    "The masses of the eventual vehicles reflect this logic. A Saturn V sent towards the Moon a spacecraft of about 43.9 tonnes, of which the lander accounted for about 15.1 tonnes. The part that rose again from the surface was about 4.6 tonnes [4]. A lander that never had to enter an atmosphere could also be built without regard to streamlining and with extremely light structure. The gain was purchased with an operational dependency: if the rendezvous failed, the two people in the ascent stage could not come home. The mode decision thus transferred difficulty from the launcher, where it appeared as size, to navigation and piloting, where it could be rehearsed.",
+    "The plan also fixed the shape of the organisation. The command and service modules had been designed before the choice was made, with no means of docking to a lander, so an early Block I version was retained for tests while a Block II version was prepared for the Moon [4]. That division between an interim and a final spacecraft would matter greatly in January 1967."
+   ]
+  },
+  {
+   "heading": "What did robotic probes establish?",
+   "blocks": [
+    "The Moon was reached by machines well before it was reached by crews, and at first the machines were Soviet. Of nine launches in the earliest Soviet lunar series only three had any success, but those three were remarkable. In January 1959 a probe later called Luna 1 escaped the Earth and entered orbit round the Sun. In September Luna 2 became the first object from Earth to strike another celestial body. In October Luna 3 photographed the hidden far side [1]. The ratio of three to nine is as informative as the achievements, since it was concealed at the time and helps to explain why Western observers overestimated Soviet reliability.",
+    "For a landing, the most pressing question was mechanical. A surface could look smooth from a distance and still be covered by dust too weak to carry a vehicle. Luna 9 supplied the first direct evidence on 3 February 1966. Its braking engine fired after a radar altimeter gave the signal, a sensor made contact with the ground at a height of five metres, and a sealed capsule 58 centimetres across was thrown clear and bounced to rest. Four petals opened, righting the capsule, and it returned panoramic pictures until its batteries were exhausted some days later. The Jodrell Bank observatory in England intercepted the transmissions, and the first published images appeared in the British press before the Soviet newspapers had them [1].",
+    "Surveyor 1 provided a closer rehearsal for a crewed landing on 2 June 1966. It weighed about 294 kilograms on touching down, landed about 14 kilometres from its intended point and transmitted 11,240 pictures. Its landing legs carried strain gauges, so that the shock of contact could itself be measured and used in later design [7].",
+    "Two different kinds of knowledge were being obtained. A bouncing capsule shows that the ground is not a deep, fluid powder. A legged vehicle descending on controlled rockets tests the same sequence that a crewed lander must perform, and yields engineering loads. Neither can establish that every site is safe. A lander weighing many times more than Surveyor presses differently on the soil, and a single point says little about boulders a kilometre away. The probes reduced uncertainty enough for a crewed attempt to be reasonable, which is a more modest and more accurate claim than saying that they proved a landing to be safe.",
+    "The Soviet and American robotic efforts also show how close the two programmes remained in 1966. Luna 9 preceded Surveyor 1 by four months, and a second successful lander of its type, Luna 13, followed in December [1]. A contemporary who judged only by such events might well have thought the Soviet Union still in front."
+   ]
+  },
+  {
+   "heading": "How did Gemini make rendezvous a routine?",
+   "blocks": [
+    "Project Gemini was introduced to answer the operational questions raised by the lunar plan. Its declared objectives included flights of between eight days and two weeks, rendezvous and docking, and work outside the spacecraft [6]. Ten crewed missions flew in twenty months. The table selects those that bear most directly on Apollo.",
+    {
+     "table": {
+      "caption": "Selected Gemini missions and the lunar capability each tested [5][6]",
+      "head": [
+       "Mission",
+       "Dates",
+       "Duration",
+       "Principal result"
+      ],
+      "rows": [
+       [
+        "Gemini 3",
+        "23 March 1965",
+        "4 h 52 min",
+        "First crewed craft to alter its orbit with thrusters"
+       ],
+       [
+        "Gemini 5",
+        "21-29 August 1965",
+        "7 d 22 h 55 min",
+        "Endurance for the length of a lunar voyage; fuel cells"
+       ],
+       [
+        "Gemini 7",
+        "4-18 December 1965",
+        "13 d 18 h 35 min",
+        "Endurance close to two weeks; passive rendezvous target"
+       ],
+       [
+        "Gemini 6A",
+        "15-16 December 1965",
+        "1 d 1 h 51 min",
+        "First crewed rendezvous"
+       ],
+       [
+        "Gemini 8",
+        "16-17 March 1966",
+        "10 h 41 min",
+        "First docking; emergency return"
+       ],
+       [
+        "Gemini 11",
+        "12-15 September 1966",
+        "2 d 23 h 17 min",
+        "Docking on the first orbit; apogee about 1,369 km"
+       ],
+       [
+        "Gemini 12",
+        "11-15 November 1966",
+        "3 d 22 h 35 min",
+        "Sustained work outside, about 5.5 h in total"
+       ]
+      ]
+     }
+    },
+    "Rendezvous is counter-intuitive, because in orbit speed and position cannot be adjusted independently. A pilot who fires thrusters forward to catch a target ahead enters a larger orbit, takes longer to complete it and falls behind. The usual method is therefore to approach from below, using the shorter period of a lower orbit, which is given by Kepler's third law in the form derived from Newton's gravitation.",
+    {
+     "eq": "T = 2π √(a³ / μ)",
+     "where": "T is the orbital period, a the semi-major axis measured from the centre of the attracting body and μ its gravitational parameter, 398,600 km³/s² for the Earth and about 4,903 km³/s² for the Moon"
+    },
+    "Gemini 6A was first placed in an orbit of about 161 by 259 kilometres [5]. Its mean height of 210 kilometres gives a semi-major axis of 6,581 kilometres and a period of 88.55 minutes. If the target is assumed to be in a circular orbit at 300 kilometres, its period is 90.37 minutes. The pursuer gains 1.82 minutes on each circuit, which corresponds to a little over 7 degrees, or about 845 kilometres measured along the target's path. After manoeuvres had raised Gemini 6A to roughly 270 by 274 kilometres [5], the same calculation gives a gain of only about 264 kilometres per orbit. The closing speed can thus be made as gentle as required by choosing the difference in height.",
+    "The meeting took place on 15 December 1965. Gemini 6A's radar first detected Gemini 7 at a distance of 434 kilometres, a little over three hours after launch, and the plan called for the meeting to occur on the fourth orbit. The two craft then remained in company for more than five hours, at times separated by only about 30 centimetres [5]. Soviet pairs of Vostok craft had earlier passed within a few kilometres of each other, but they could not manoeuvre, and the distinction is important. A close passage arranged by the timing of a launch is not a rendezvous, in which relative speed is brought to zero and held there.",
+    "Docking followed on 16 March 1966, when Neil Armstrong and David Scott joined Gemini 8 to an uncrewed Agena vehicle. A malfunctioning thruster then set the joined craft turning, and the motion became worse after they separated. Armstrong regained control, and the crew made the first emergency landing of an American space mission [6]. The fault lay in the crew's own spacecraft and not in the target. The incident is a warning about diagnosis under pressure, since undocking was a reasonable action that removed the stabilising mass of the other vehicle.",
+    "Gemini also produced a negative result of great value. Work outside the cabin proved exhausting when the body had nothing to brace against. Gemini 12 showed that footholds, handholds and planned rests made useful work possible [6]. The remedy was a matter of equipment and procedure instead of greater strength. By the end of 1966 the main operational assumptions of the lunar plan had been tested in Earth orbit. No Soviet crew had flown since March 1965."
+   ]
+  },
+  {
+   "heading": "What failed in the fire of January 1967?",
+   "blocks": [
+    "On 27 January 1967 Virgil Grissom, Edward White and Roger Chaffee were taking part in a countdown rehearsal at Cape Kennedy, inside a Block I command module on an unfuelled launcher. Because the rocket held no propellant, the exercise was not classed as hazardous. A fire was reported at about 6:31 in the evening, and the cabin wall ruptured roughly fifteen seconds later. The hatch could not be opened in time, and all three men died. The medical finding was cardiac arrest caused by carbon monoxide [8].",
+    "The conditions can be expressed numerically. The cabin contained nearly pure oxygen at about 115 kilopascals, somewhat above atmospheric pressure. Air at sea level exerts about 101 kilopascals, of which oxygen contributes about 21. The oxygen available to a flame was therefore more than five times the normal amount. In flight the cabin would have held pure oxygen at about 34 kilopascals [8], still above the ordinary level but only about 1.6 times as great. A gas mixture that was acceptable in space had been used in quite different circumstances on the ground.",
+    "The choice was not irrational. A single low-pressure gas permitted a lighter cabin and avoided the decompression sickness that nitrogen could cause, and the same practice had been followed in Mercury and Gemini without a fire. The slight excess of pressure served to drive out air and to press the inward-opening hatch against its seal [8]. Each reason was sensible in isolation. Together they produced a sealed vessel in which many materials burned fiercely, with a door that the pressure of a fire would hold shut.",
+    "The board of inquiry, chaired by Floyd Thompson, reported on 5 April 1967. It found evidence of electrical arcs but could not identify one certain source of ignition [8]. That uncertainty did not prevent action, because the board could specify the conditions that had made any ignition lethal. This is an important principle in accident investigation: removing the circumstances that turn a fault into a catastrophe may be more effective than identifying the particular fault.",
+    "The modifications followed from it. The launch-pad atmosphere became 60 per cent oxygen and 40 per cent nitrogen, the new Block II hatch, which had already been planned, opened outward in under five seconds, combustible materials were replaced or restricted, and plumbing and wiring were better protected. Crewed flights were delayed by about twenty months [8]. Congressional hearings also disclosed the Phillips Report, an earlier internal review critical of the principal contractor, of which Webb had not been aware. The committees concluded that its contents had not caused the accident, but its late disclosure damaged confidence in NASA's openness [8]. The success of Gemini had made a familiar hazard seem to be a solved one, and the investigation had to reverse that inference."
+   ]
+  },
+  {
+   "heading": "Why did the Soviet programme fall behind?",
+   "blocks": [
+    "The Soviet Union did enter the race, but late and without concentrating its resources. A decree of 3 August 1964 authorised a crewed flight round the Moon, intended for the early months of 1967, and a landing in 1967 or 1968. The two tasks were assigned to different design bureaus using different rockets: the first to Vladimir Chelomey, the second to Sergei Korolev, whose large N1 launcher was to carry it [1]. More than three years had passed since Kennedy's speech, and over two since NASA had settled its method.",
+    "Money was the first constraint. The Ministry of Defence was the main source of funds and had no use for a rocket as large as the N1. In 1964 Korolev's bureau received 23 million roubles of the 45 million it had requested, and work on the rocket nearly stopped [1]. Economies then shaped the engineering. To save time and expense, no stand was built on which the complete first stage could be fired. Its many engines would operate together for the first time in flight. The Saturn V, by comparison, was expected to deliver about 130 tonnes to low orbit against 75 for the N1 as then designed [1].",
+    "The second difficulty was organisation. Korolev and Valentin Glushko, the leading designer of engines, had ceased to work together. Khrushchev invited them to his country house to make peace, without lasting effect, and Korolev turned to Nikolai Kuznetsov, whose bureau was new to rocket engines [1]. It would be a mistake to reduce the outcome to one quarrel. The rivalry did damage because there was no equivalent of NASA with authority to impose a choice among bureaus.",
+    "Korolev died on 14 January 1966 during surgery in Moscow, at the age of fifty-nine. The operation, performed by the minister of health, had been expected to be limited, and disclosed a large malignant tumour. The state then revealed the name of its chief designer to the public for the first time [1]. His deputy Vasily Mishin inherited the lunar work. Asif Siddiqi's history presents Korolev as an exceptional political advocate, but many of the shortages and compromises described above were already present while he was alive.",
+    "The first crewed Soyuz was launched on 23 April 1967 with Vladimir Komarov aboard. One solar panel did not open, attitude sensors failed, and a second launch planned for the following day was cancelled. Komarov oriented the craft by hand and began the return, but the main parachute remained jammed in its container. The reserve parachute then deployed beneath the still-attached drag parachute and never filled. The capsule struck the ground at about 40 metres per second and Komarov was killed [1].",
+    "The commission attributed the jam to friction and pressure within the container, and recommended a larger, conical container with polished walls. Siddiqi reports another explanation, which he considers more likely: the containers had been left uncovered while the ship's thermal coating was cured, and their interiors acquired a rough surface. Those aware of the breach of procedure did not disclose it [1]. If that is correct, the second craft carried the same fault. The contrast with the American inquiry should not be drawn too neatly, since NASA had also failed to circulate unwelcome information. But an investigation that never hears of a production error cannot be relied upon to correct its cause."
+   ]
+  },
+  {
+   "heading": "Was Apollo 8 a justified risk?",
+   "blocks": [
+    "By the summer of 1968 the Apollo command module had been rebuilt but the lander was not ready. The first example meant for a crew had more than a hundred defects. In August George Low, a senior manager at the Houston centre, proposed that the next Saturn V should send a command and service module alone into lunar orbit [9]. The plan would use a waiting period to test navigation, communication and heat protection at lunar distance.",
+    "The launcher was a serious concern. On its second uncrewed test in April 1968 the Saturn V had suffered strong lengthwise oscillations, two engines of the second stage had stopped early, and the third stage had failed to restart in orbit [9]. A failure of the last kind would have prevented the voyage. Engineers believed that they had found and corrected the causes, but the corrections would be tested together only with a crew on board. The decision was also conditional: it was announced in November, after Apollo 7 had completed eleven successful days in Earth orbit [1].",
+    "Soviet activity influenced the timing. Zond 5, an uncrewed craft of the type intended for a flight round the Moon, passed about 1,960 kilometres from the lunar surface in September 1968 and returned living specimens, including tortoises, to the Indian Ocean [1][9]. American intelligence had suggested that a crew might follow before the end of the year. The evidence now available indicates that this was unlikely. Zond 6 lost cabin pressure in November and crashed after releasing its parachute too early, and Siddiqi finds no genuine plan to launch cosmonauts in December to anticipate Apollo 8 [1]. American managers were responding reasonably to incomplete information, but the threat was smaller than it appeared.",
+    "Apollo 8 left on 21 December 1968 with Frank Borman, James Lovell and William Anders. After checks in Earth orbit, the third stage fired for 318 seconds and increased the speed from 7,793 to 10,822 metres per second, a change of 3,029 [9]. This can be compared with the speed needed to escape the Earth.",
+    {
+     "eq": "v(esc) = √(2μ / r)",
+     "where": "μ is the Earth's gravitational parameter and r the distance from its centre"
+    },
+    "At a height of 190 kilometres r is 6,561 kilometres, and the result is about 11,020 metres per second. The spacecraft therefore remained slightly below escape speed. It was on a very long ellipse that happened to intersect the region where the Moon's gravity prevails. Entering lunar orbit required a further burn of about four minutes on 24 December, performed behind the Moon and out of contact with Earth [9]. There was one main engine, and it had to work a second time to bring the crew home.",
+    "The first lunar orbit measured about 311 by 112 kilometres. With a mean lunar radius of 1,738 kilometres, its semi-major axis was 1,949 kilometres and the period formula gives 128.7 minutes. After two circuits the orbit was made nearly circular at about 113 kilometres, for which the result is 119.2 minutes. Two orbits of the first type and eight of the second take 20.2 hours, in agreement with the recorded ten orbits in about twenty hours [9]. The figure of 128.7 minutes is given in one of the sources used here for the circular orbit, but the calculation shows that it belongs to the earlier ellipse [9]. Such checks are a simple defence against errors of transcription.",
+    "The scientific return was limited, though not negligible. Tracking showed that concentrations of mass beneath the surface disturbed the orbit more than had been predicted, which mattered for the accuracy of a later landing [9]. Anders's colour photograph of the Earth above the lunar horizon had a cultural influence that no mission objective had foreseen. The flight ended in the Pacific on 27 December. Whether it was justified cannot be decided by its success, because a poor wager may still be won. The stronger argument is that the managers listed the untested elements, made the decision depend on an intermediate flight and judged that a further rehearsal in Earth orbit would not have tested the features that were new."
+   ]
+  },
+  {
+   "heading": "What does the evidence say about support, cost and the race?",
+   "blocks": [
+    "Three familiar statements about the period require qualification: that the public was united behind Apollo, that the money was given freely, and that there was a close race. The financial record is the clearest.",
+    {
+     "table": {
+      "caption": "NASA outlays and their share of United States federal spending, 1961-1968 [10]",
+      "head": [
+       "Year",
+       "Outlays (million dollars of the day)",
+       "Share of federal spending (%)"
+      ],
+      "rows": [
+       [
+        "1961",
+        "964",
+        "0.76"
+       ],
+       [
+        "1962",
+        "1,825",
+        "1.18"
+       ],
+       [
+        "1963",
+        "3,674",
+        "2.29"
+       ],
+       [
+        "1964",
+        "5,100",
+        "3.52"
+       ],
+       [
+        "1965",
+        "5,250",
+        "4.31"
+       ],
+       [
+        "1966",
+        "5,175",
+        "4.41"
+       ],
+       [
+        "1967",
+        "4,968",
+        "3.45"
+       ],
+       [
+        "1968",
+        "4,589",
+        "2.65"
+       ]
+      ]
+     }
+    },
+    "The share rose almost sixfold in five years and then fell by two-fifths in two. The decline began before the fire and well before any landing. Apollo was therefore completed on a shrinking budget, with its largest investments already made. Its total cost was reported to Congress in 1973 as 25.4 billion dollars [10]. At its peak the programme employed about 400,000 people and drew upon more than 20,000 firms and universities [4]. That number is a rounded estimate and includes contractors, who greatly outnumbered the agency's own staff.",
+    "Opinion polls do not support the memory of general enthusiasm. A Gallup survey in May 1961 that mentioned the likely cost found 58 per cent opposed [2]. In a 1964 poll only 26 per cent agreed that the country should make every effort to reach the Moon before the Soviet Union, while 66 per cent thought it not very important. A Harris survey in 1965 found majorities of between 51 and 58 per cent preferring each of several other uses for the money [12]. The authors who assembled these results add a proper caution. Most questions mentioned the price, which probably lowered approval, the wording varied, and surveys were irregular [12]. The polls justify the conclusion that support was divided and sensitive to cost. They do not permit a precise curve of public feeling.",
+    "Scientists were divided as well. Philip Abelson, the editor of the journal Science, argued in April 1963 that uncrewed probes could obtain more knowledge for about one per cent of the cost. Warren Weaver of the Sloan Foundation listed educational and medical purposes that thirty billion dollars might serve. Hugh Dryden, the deputy administrator of NASA, replied that the agency had never claimed to have chosen the landing for its science alone [11]. The exchange was less a disagreement of fact than of purpose. If the aim was knowledge per dollar, Abelson had a powerful case. If it was to demonstrate capability to other nations, a cheaper uncrewed programme was not a substitute. Congress nevertheless supported the authorisation of 1963 by about six to one in the House, although cuts to NASA's request eventually totalled 612 million dollars [11].",
+    "The reality of the race has also been debated. After 1969 Soviet officials presented their programme as one devoted to automatic probes, and the claim encouraged a belief that the United States had raced against nobody. Documents and memoirs used by Siddiqi disprove that view: the decree of 1964, the lunar lander and the N1 all existed [1]. They also show that the contest was unequal. Siddiqi estimates that all Soviet space activity took about 1.25 per cent of the state budget in 1966-1970, and records that 2.9 billion roubles had been appropriated for the N1 lunar programme by the beginning of 1971 [1]. Comparisons with dollars are uncertain, because the rouble had no meaningful market rate, and the two national budgets covered different things.",
+    "A balanced judgement is that there were two real programmes but only briefly a close competition. The Soviet leadership authorised a landing without giving it the priority, money or unified management that the timetable demanded. The United States supplied all three for a few years, and used them to buy tests: of rendezvous, of endurance, of the surface and, after a costly failure, of its own assumptions. At the end of 1968 one essential vehicle, the lander, had still not flown with a crew. The remaining question was whether methods proved separately would work in sequence."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Lunar orbit rendezvous",
+   "def": "A method of landing in which a small vehicle descends from and returns to a larger one that remains in orbit around the Moon."
+  },
+  {
+   "term": "Direct ascent",
+   "def": "A proposed method in which one complete spacecraft would land on the Moon and return without any rendezvous."
+  },
+  {
+   "term": "Phasing",
+   "def": "Adjusting the relative position of two spacecraft by using the different periods of orbits of different size."
+  },
+  {
+   "term": "Translunar injection",
+   "def": "The engine firing that moves a spacecraft from Earth orbit onto a path that reaches the Moon."
+  },
+  {
+   "term": "Partial pressure",
+   "def": "The part of a gas mixture's total pressure that is contributed by one of its components."
+  },
+  {
+   "term": "Semi-major axis",
+   "def": "Half the longest diameter of an elliptical orbit; it determines the orbital period around a given body."
+  },
+  {
+   "term": "Mascon",
+   "def": "A concentration of mass beneath the lunar surface that produces a locally stronger gravitational pull."
+  },
+  {
+   "term": "Circumlunar flight",
+   "def": "A voyage that passes around the Moon and returns to Earth without entering lunar orbit."
+  }
+ ],
+ "check": [
+  {
+   "q": "What was the chief engineering advantage of lunar orbit rendezvous?",
+   "a": "Equipment needed only for the return to Earth did not have to be landed and lifted again",
+   "wrong": [
+    "It removed the need for two spacecraft to meet near the Moon",
+    "It allowed the crew to land without using any propellant",
+    "It made the heat shield unnecessary for the journey home"
+   ],
+   "why": "Each kilogram taken down and up needs several kilograms of propellant, so leaving the return equipment in orbit greatly reduces the launch mass."
+  },
+  {
+   "q": "Why does a pursuing spacecraft usually approach its target from a lower orbit?",
+   "a": "A lower orbit has a shorter period, so the pursuer gains on the target",
+   "wrong": [
+    "A lower orbit has no air drag, so less propellant is used",
+    "A lower orbit has a longer period, so the target catches up",
+    "Radar can only detect objects that are directly above it"
+   ],
+   "why": "By Kepler's third law the period falls with the semi-major axis, and the difference in height sets the rate of closing."
+  },
+  {
+   "q": "Which conclusion did the inquiry into the Apollo fire reach about ignition?",
+   "a": "Electrical arcs were found, but no single source could be identified with certainty",
+   "wrong": [
+    "A propellant leak from the launcher entered the cabin",
+    "A crew member accidentally ignited a piece of test equipment",
+    "The fire was started by a fault in the hatch mechanism"
+   ],
+   "why": "The board nevertheless identified the conditions that made a fire lethal, and these governed the redesign."
+  },
+  {
+   "q": "What does the budget record show about NASA's share of federal spending?",
+   "a": "It peaked in 1966 and was falling before any lunar landing",
+   "wrong": [
+    "It peaked in 1969 and fell after the first landing",
+    "It rose steadily from 1961 until the end of 1968",
+    "It stayed close to one per cent throughout the decade"
+   ],
+   "why": "The share reached about 4.4 per cent in 1966 and had fallen to about 2.7 per cent by 1968."
+  }
+ ],
+ "discussion": [
+  "Does Kennedy's private lack of interest in space weaken the public case that he made for the lunar landing?",
+  "How should an organisation decide when a method that has worked before has become a hazard in new circumstances?",
+  "If a joint American and Soviet expedition had been agreed in 1963, what might have been gained and what might have been lost?"
+ ],
+ "sources": [
+  {
+   "title": "Challenge to Apollo: The Soviet Union and the Space Race, 1945-1974 (Asif A. Siddiqi, SP-2000-4408)",
+   "publisher": "NASA History Division",
+   "url": "https://www.nasa.gov/wp-content/uploads/2023/06/sp-4408.pdf"
+  },
+  {
+   "title": "We choose to go to the Moon",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/We_choose_to_go_to_the_Moon"
+  },
+  {
+   "title": "Presidential Meeting of 21 November 1962: Background and Analysis",
+   "publisher": "NASA History Division",
+   "url": "https://www.nasa.gov/history/JFK-Webbconv/pages/backgnd.html"
+  },
+  {
+   "title": "Apollo program",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Apollo_program"
+  },
+  {
+   "title": "Gemini 6A",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gemini_6A"
+  },
+  {
+   "title": "Project Gemini",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Project_Gemini"
+  },
+  {
+   "title": "Surveyor 1",
+   "publisher": "NASA Science",
+   "url": "https://science.nasa.gov/mission/surveyor-1/"
+  },
+  {
+   "title": "Apollo 1",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Apollo_1"
+  },
+  {
+   "title": "Apollo 8",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Apollo_8"
+  },
+  {
+   "title": "Budget of NASA",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Budget_of_NASA"
+  },
+  {
+   "title": "Where No Man Has Gone Before (W. David Compton, SP-4214), Chapter 1",
+   "publisher": "NASA History Division",
+   "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4214/ch1-4.html"
+  },
+  {
+   "title": "Do Americans Care About Space? (John Konicki and James Pethokoukis, 2022)",
+   "publisher": "The New Atlantis",
+   "url": "https://thenewatlantis.com/?p=24164"
+  }
+ ]
+}

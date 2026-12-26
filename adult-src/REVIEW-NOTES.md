@@ -289,3 +289,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - airplane 14: DC-3 production and traffic share; Boeing 307 cabin pressure (2.5 psi).
 - airplane 15: first Comet service 2 May 1952 (Loftin says 5 May); first run of von Ohain's hydrogen engine (spring or September 1937).
 - airplane 16: X-1 altitude (42,000-45,000 ft, NASA's 43,000 used); the FAA overland supersonic rule was still only proposed in the July 2026 source.
+- rockets 09: Sputnik 1 apogee shortfall, 80 km (Siddiqi) or about 500 km (Wikipedia); Laika's time of death.
+- rockets 09-11: several short quotations come from page summaries: check them.
+- rockets 10: Gagarin's flight 106 or 108 minutes; Tereshkova's orientation problems disputed; Vostok 1 decay time (about 20 days) rests on Wikipedia alone.
+- rockets 11-12: Soyuz 1 parachute causes (both given); 400,000 Apollo workers is a rounded estimate; Apollo 8 orbit period 128.7 or 119.2 minutes (the text explains: recompute).
