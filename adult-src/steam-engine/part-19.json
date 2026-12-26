@@ -1,0 +1,318 @@
+{
+  "n": 19,
+  "title": "Steam in a Low-Carbon Electricity System: Heat Sources, Rival Cycles and the Limits of Forecasting",
+  "when": "Today – the coming decades",
+  "abstract": "Steam plant became dominant because combustion supplied cheap heat and because every rival needed a turning shaft. Both conditions have weakened. This chapter asks what role remains for steam in an electricity system that is reducing its carbon dioxide emissions while photovoltaic and wind generation, which need no heat engine, grow rapidly. It examines five possible continuations: solar towers with thermal storage, engineered geothermal reservoirs, nuclear fission on former coal sites, fusion, and fossil plant with carbon capture, together with a rival working fluid, supercritical carbon dioxide. Simple models of capture, fusion power balance, grid inertia and capital recovery are applied to published data. The main finding is that the binding constraint is rarely the efficiency of the steam cycle. It is the number of hours over which costly equipment can be used, and the reliability it achieves outside a test programme. A comparison of planned and actual performance suggests how future claims should be read, and the chapter ends by separating what is known from what is conjectured.",
+  "sections": [
+    {
+      "heading": "The end of an automatic association",
+      "blocks": [
+        "For most of the twentieth century a country that wanted more electricity built more steam plant. Falling water was limited by geography, and other generators were either small or expensive to fuel. The association between growth in demand and growth in steam was close enough to be treated as natural. Recent figures show it breaking. According to the research group Ember, world demand for electricity rose by 849 TWh in 2025, while generation from low-carbon sources rose by 887 TWh, so that fossil generation fell slightly, by 38 TWh [1].",
+        {
+          "table": {
+            "caption": "World electricity in 2025, as reported by Ember; the 2024 values are derived from the reported changes [1]",
+            "head": [
+              "Source",
+              "2024 (TWh)",
+              "2025 (TWh)",
+              "Change (TWh)",
+              "Change (%)",
+              "Approximate share in 2025 (%)"
+            ],
+            "rows": [
+              [
+                "Coal",
+                "10,539",
+                "10,476",
+                "−63",
+                "−0.6",
+                "33.0"
+              ],
+              [
+                "Solar",
+                "2,142",
+                "2,778",
+                "+636",
+                "+29.7",
+                "8.8"
+              ]
+            ]
+          }
+        },
+        "Solar generation was 256 TWh in 2015 [1]. Renewable sources together supplied 33.8 per cent of the total in 2025, slightly more than coal. The growth of solar output to 2,778 TWh in ten years is a multiplication by almost eleven, or about 27 per cent a year. A photovoltaic cell converts light directly into electric current and has no working fluid, no boiler and no turbine. A wind turbine has a shaft but no heat. The most rapidly expanding forms of generation are the first since hydroelectricity to omit the heat engine altogether.",
+        "One year does not make a trend, and the size of what exists should be kept in view. Coal plants still generated almost four times as much as solar panels in 2025, and a slight fall in fossil generation leaves an enormous stock of steam turbines in service. Two questions should therefore be separated. The first is how quickly the existing fossil-fuelled stock will be used less or retired. The second is whether steam has a part in the systems that replace it. The answers need not point the same way, because the turbine is indifferent to the source of its heat while the atmosphere is not.",
+        "The reason for urgency is chemical. A coal plant is a machine for oxidising carbon, and its carbon dioxide is the intended product of the reaction and not an impurity. American coal plants in 2023 emitted on average 2.31 pounds, or 1.05 kg, for each kilowatt-hour, and gas plants 0.96 pounds, or 0.44 kg [2]. Efficiency can lower these figures but cannot bring them near zero. That can be done only by changing the heat source, by capturing the gas, or by dispensing with heat."
+      ]
+    },
+    {
+      "heading": "Hours of use and the cost of capital",
+      "blocks": [
+        "Much argument about the future of steam plant can be reduced to a single relation. Generating equipment that burns little or no fuel has costs that are mostly fixed when it is built. The cost assigned to each unit of electricity is then the annual fixed charge divided by the annual output, with a small addition for fuel and other running expenses.",
+        "Suppose, purely for illustration, that a steam-based plant has a fixed charge of 300 dollars a year for each kilowatt. At 7,500 full-load hours the charge is 4.0 cents for each kilowatt-hour. At 4,000 hours it is 7.5 cents, and at 2,000 hours 15 cents. No improvement in the thermal cycle can compensate for such a change. The large steam unit was perfected for an electricity system in which it could run almost continuously, and cheap solar generation removes demand for its output in the middle of the day.",
+        "The effect depends on what the plant sells. If the market pays only for energy, a plant that runs for few hours needs very high prices in them. If it also pays for the assurance of supply on a still winter evening, the value of a dispatchable plant, one whose output can be called on at will, may rise as its running time falls. Whether dispatchable steam is preferred to its alternatives then depends on their cost. Ember reported that battery costs fell by 45 per cent in 2025 after a fall of 20 per cent in 2024, and that the batteries installed were sufficient to move about 14 per cent of the new solar output from midday to other hours [1]. Batteries are well suited to shifting energy by a few hours. They are not yet an economical means of covering a week or a season, and this is the interval in which steam plants may keep a role.",
+        "There is an engineering side to the same question. A thick-walled boiler and a heavy rotor must be heated slowly, so a unit designed for continuous service is a poor instrument for daily starting and stopping. Flexible operation can be designed for, by thinner walls, lower minimum loads and better control, but it generally sacrifices some efficiency. The steam plant that suits a low-carbon system may well be less efficient at its best point than its predecessor."
+      ]
+    },
+    {
+      "heading": "Solar towers: storing heat instead of electricity",
+      "blocks": [
+        "Concentrating solar plants keep the steam cycle and replace the furnace with mirrors. In a tower plant, thousands of movable mirrors direct sunlight to a receiver, where a fluid is heated for use in a boiler. Their claim to attention is that heat can be stored in a tank of molten salt more cheaply than electricity can be stored in most devices, so that the turbine can run after sunset.",
+        {
+          "eq": "E = m c ΔT η",
+          "where": "E is the electrical energy recoverable from the store, m the mass of salt, c its specific heat, ΔT the difference between hot and cold tanks, and η the efficiency of the steam plant"
+        },
+        "Crescent Dunes in Nevada holds about 32,000 tonnes of nitrate salts and has a turbine of 110 MW [4]. If the salt has a specific heat of 1.5 kJ/(kg K) and is cooled by about 280 K, the stored heat is 13.4 TJ, or 3.7 GWh. A steam plant of 40 per cent would turn this into 1.5 GWh. The plant's stated storage is 1.1 GWh of electricity, or ten hours at full output [4]. The two are compatible once allowance is made for salt that cannot be drawn from the tanks and for losses. The calculation shows the attraction of the method: the store is a tank of a common salt, and its cost rises slowly with its volume.",
+        "The operating record has been poor. The plant was designed to generate at 51.9 per cent of its capacity averaged over a year, which corresponds to about 500 GWh. A leak in a salt tank closed it from October 2016 to July 2017. In 2018 it reached 20.3 per cent, or 196 GWh, and it stopped in April 2019. It cost about 975 million dollars and had a federal loan guarantee of 737 million. After a bankruptcy it resumed work in 2021, generated 154 GWh in 2024 and 59 GWh in 2025, and was sold in 2026 for a reported 7 million dollars, after a second bankruptcy filing [4]. The turbine was not the cause of the trouble. The floors of the hot tanks buckled under thermal expansion, a problem in structural engineering that had been underestimated.",
+        "Ivanpah in California, opened in 2014, is a different case. Its receivers make steam directly at 550 °C and it has no large store, so it competes with photovoltaic plants at the hours when they are strongest. It was advertised at about 940 GWh a year. It generated 419 in its first year and improved to a maximum of 856 in 2020. It also burns natural gas for morning start-up, which amounted to 254 GWh of fuel in 2014 [3]. Technically the plant came fairly close to its promise. Economically it was overtaken. In January 2025 one of its owners announced an agreement to end the supply contracts early, on the ground that photovoltaic power was much cheaper. In December the California regulator rejected the agreement, citing the reliability of the grid and the costs already incurred [3].",
+        "The two cases suggest different lessons. Crescent Dunes had the right function for a grid rich in photovoltaic power, but failed in execution. Ivanpah worked, but its function was being taken over. A solar steam plant now has to justify itself by storage, and has to show that its tanks will last."
+      ]
+    },
+    {
+      "heading": "Hot rock and fission as sources of steam",
+      "blocks": [
+        "Conventional geothermal plants depend on places where heat, water and permeable rock occur together. Such places are few, but hot rock is found everywhere at sufficient depth. Enhanced geothermal systems aim to supply the missing permeability by injecting water under pressure so that existing fractures open, and then to circulate water between wells. The principle was demonstrated at Fenton Hill in New Mexico in the 1970s. In a flow test there in 1986 water was injected at 20 °C and returned at about 190 °C, carrying roughly 10 MW of heat [8].",
+        "The conversion of that heat shows the main difficulty. Water that cools as it gives up its heat does not deliver all of it at 190 °C. If it is cooled to 70 °C, the mean temperature at which heat is supplied is about 400 K, and with surroundings at 293 K the ideal efficiency is about 27 per cent. Real plants reach perhaps half of it. Ten megawatts of heat therefore yields little more than one megawatt of electricity. A useful station needs many wells, each with a high flow, and drilling is the largest cost.",
+        "The recent change has come from techniques developed for shale gas. The American company Fervo drilled two wells to a depth of about 2,400 m in Nevada, with horizontal sections of nearly 1,000 m, and in 2023 reported a flow of up to 63 litres a second and an output of 3.5 MW. Its larger project in Utah is planned at about 400 MW or more, and a first unit of 33 MW is reported to have begun selling power in October 2026 [9]. These figures come largely from the company, and the article that collects them is itself marked as needing better sources. What is not yet known is how quickly the rock around such wells will cool. The US government's target is a cost of 45 dollars per megawatt-hour by 2035, a reduction of 90 per cent [8]. A target is not a forecast.",
+        "There is also a geological risk. A project at Basel in Switzerland was suspended and later cancelled because injection caused earthquakes that were felt in the city. The damaging earthquake at Pohang in South Korea in 2017 may have been connected with a similar project there [8]. Public acceptance will depend on the choice of sites and on independent monitoring.",
+        "Nuclear fission is the largest existing source of low-carbon steam, and one proposal is to install it where coal is being withdrawn. A study for the US Department of Energy in 2022 identified 157 retired and 237 operating coal sites as candidates and considered about 80 per cent of them suitable for advanced reactors of less than gigawatt size. It estimated that reuse of the site and its equipment could save 15 to 35 per cent of construction cost [11]. Part of the saving is in land, cooling water, grid connection and workforce. Reuse of the turbine is more doubtful, because a coal unit's turbine is built for steam near 540 °C and water-cooled reactors supply steam at less than 300 °C. Only high-temperature reactors, cooled by gas, liquid metal or molten salt, could provide steam of the old quality, and few of these are in commercial operation. The estimate therefore depends on reactors whose own cost is not yet established."
+      ]
+    },
+    {
+      "heading": "Capturing carbon dioxide from a boiler",
+      "blocks": [
+        "The alternative to replacing the furnace is to clean its exhaust. In post-combustion capture the flue gas is brought into contact with a solution of amines, organic compounds that bind carbon dioxide, and the solution is then heated to release it. The heat is taken as steam from the plant's own turbine. The captured gas has to be compressed as well, so the plant loses output twice.",
+        {
+          "eq": "e = e₀ (1 − f) / (1 − p)",
+          "where": "e is the emission per kWh delivered, e₀ the emission per kWh without capture, f the fraction captured, and p the fraction of the plant's output consumed by capture"
+        },
+        "Boundary Dam Unit 3 in Saskatchewan, a rebuilt lignite-fired unit that began capture in 2014, is the longest-running test of this arrangement at a commercial power station. The unit was rated at 139 MW and was expected to deliver 110 MW with capture, which makes p equal to 0.21 [6]. At the design capture rate of 90 per cent, and starting from the American average of 1.05 kg, the formula gives 0.13 kg for each kilowatt-hour, a reduction of about 87 per cent.",
+        "Results have been lower. The operator, SaskPower, reported an intensity of 364 tonnes per gigawatt-hour, or 0.36 kg per kilowatt-hour, for the last quarter of 2024 [5]. With the same assumptions that implies an effective capture rate of about 73 per cent; the starting value for lignite is somewhat higher, so the true rate may be higher too. By the end of 2024 the plant had captured 6.61 million tonnes in all [5]. Spread over about ten years this is roughly 0.65 million tonnes a year, against a planned figure of about one million [6]. Performance has improved. The 848,388 tonnes captured in 2024 was the largest annual total so far, and the equipment was available for 85 per cent of the time against a target of 80 [5].",
+        "The project cost about 1.5 billion Canadian dollars, including the rebuilding of the unit, against an original budget of 1.24 billion [6]. Much of the gas has been sold for injection into an oilfield, where it raises the output of oil. Critics count this against the environmental benefit, while supporters reply that a first plant has to have income. The central economic fact is simpler. Capture adds capital and removes output from a plant whose running hours are likely to fall, and it does nothing to reduce the cost of coal. The prospects are generally thought better for cement and other processes that release carbon dioxide from their raw materials and have no renewable substitute."
+      ]
+    },
+    {
+      "heading": "Rival fluids and low-temperature heat",
+      "blocks": [
+        "Water has weaknesses as a working fluid. Much of the heat it absorbs goes into boiling at moderate temperature, and at the cold end it becomes a vapour of enormous volume. Carbon dioxide has a critical point at about 31 °C and 7.4 MPa, conditions that a power plant can hold at its cold end. Close to the critical point the fluid is nearly as dense as a liquid, so it can be compressed with comparatively little work, which removes the main weakness of an ordinary gas turbine cycle. Since the pressure is high throughout, the volume flow is small and the machinery compact.",
+        "The largest demonstration is the STEP plant at the Southwest Research Institute in San Antonio, Texas, a facility of 169 million dollars designed for 10 MW. It was mechanically complete in October 2023 and generated electricity for the first time in May 2024. In the first phase its turbine ran at the full speed of 27,000 revolutions per minute with an inlet temperature of 500 °C, and the plant delivered about 4 MW to the grid [7]. The arrangement tested was the simple one. The next phase uses a recompression cycle, which divides the flow between two compressors to match the uneven heat capacity of the fluid on either side of the heat exchanger that recovers exhaust heat. That arrangement is needed for high efficiency and for the full 10 MW [7].",
+        "The compactness of the turbine is real but can mislead. Because the fluid leaves the turbine hot, the cycle depends on recovering several times as much heat internally as it converts to work, and the exchangers that do this are large, highly stressed and costly. Seals and bearings must work at high pressure and very high speed. The materials limits described for steam apply also to carbon dioxide at the same temperature. The claim that such cycles would displace steam is therefore best read as conditional: they are likeliest to be adopted where the heat is supplied above about 500 to 600 °C, the units are small, and cooling water is scarce. In large plants with moderate temperatures the steam turbine has a century of refinement in its favour.",
+        "At the opposite end of the temperature scale steam has long had a different competitor. Heat from factories, engines or modest geothermal wells is often available only near 100 °C, at which steam has a low pressure and a very large volume. Binary plants pass such heat to a second liquid that boils at a lower temperature, and its vapour drives the turbine [8]. The choice of fluid makes the machine practical but cannot repeal the second law. Suppose a stream of water is cooled from 100 to 40 °C in surroundings at 20 °C. The mean temperature at which it gives up heat is 342 K, and the ideal efficiency is 14 per cent. A real plant might recover half of that, so that more than nine-tenths of the heat is still rejected.",
+        "For this reason the best use of low-grade heat is frequently as heat. A station that supplies a district heating network raises the pressure at which some of its steam is condensed, gives up a modest quantity of electricity, and delivers a much larger quantity of warmth. The arrangement needs a dense town near the station and an expensive network of pipes. It also ties the electrical output to the weather unless hot water is stored. It has succeeded where cities and power stations were planned together, and has been hard to introduce where they were not."
+      ]
+    },
+    {
+      "heading": "Fusion: from physical gain to net electricity",
+      "blocks": [
+        "Most designs for fusion power stations end in a heat exchanger and a turbine. The favoured reaction, between deuterium and tritium, releases four-fifths of its energy in fast neutrons, which are uncharged and can be made useful only by stopping them in a surrounding blanket and collecting the heat. The physics may be new, but the conversion is that of a thermal power station.",
+        "The quantity usually reported is Q, the ratio of fusion power to the heating power absorbed by the plasma. The international ITER experiment under construction in France aims at Q equal to 10, with 500 MW of fusion power from 50 MW of heating, in pulses of some minutes. It will not generate electricity [10]. What a power station requires is a surplus after its own consumption has been met.",
+        {
+          "eq": "P_net = η (P_f + P_h) − P_e",
+          "where": "P_net is the net electrical output, η the efficiency of the thermal cycle, P_f the fusion power, P_h the heating power delivered to the plasma, and P_e the electricity needed by the plant itself"
+        },
+        "Suppose that ITER's heat were converted at 35 per cent. The gross output would be 0.35 × 550, or about 190 MW. The article consulted here gives the electrical input for heating as about 320 MW, and the demand of the whole site as between 110 and 620 MW [10]. On these figures a machine with Q of 10 would consume more electricity than it generated. ITER is not a badly designed power station, since it was never designed as one. The example shows that a gain of ten in the plasma does not guarantee any gain at the terminals, and that efficient heating systems, superconducting magnets and long pulses matter as much as the plasma.",
+        "The schedule adopted in 2024 places operation with deuterium and tritium in 2039 [10]. Private companies announce much earlier dates for their own machines. These claims should be judged by whether they state net electrical output, duration and availability, and whether they explain the supply of tritium, which has a half-life of 12.3 years and must be bred from lithium in the blanket. Even a successful demonstration would leave the ordinary questions of cost. A fusion plant would have high fixed charges and very little fuel cost, so the relation given earlier would apply to it in full."
+      ]
+    },
+    {
+      "heading": "What rotating machines supplied without being asked",
+      "blocks": [
+        "Large generators provided the grid with a service that was not separately recognised until it began to diminish. A synchronous machine turns in step with the grid's frequency. When a power station fails suddenly, the deficit is met in the first instant by the kinetic energy of all the remaining rotors, which slow down slightly. This inertial response gives operators a few seconds in which to act [12].",
+        {
+          "eq": "df/dt = f₀ ΔP / (2 H S)",
+          "where": "df/dt is the initial rate of fall of frequency in Hz/s, f₀ the nominal frequency, ΔP the power lost, S the total rating of the connected machines and H their inertia constant in seconds"
+        },
+        "The inertia constant is the stored kinetic energy divided by the rating. Values of about 2 seconds are given for hydroelectric sets and about 7 for gas turbines [12]. Take a 50 Hz system with machines totalling 30,000 MW, an average H of 5 seconds, and the sudden loss of 1,000 MW. The frequency begins to fall at 0.17 Hz per second. If half the rotating machines are replaced by sources connected through power electronics that offer no inertia, the rate doubles to 0.33 Hz per second. In most of the United States, consumers begin to be disconnected automatically when the frequency falls below 59.5 Hz on a 60 Hz system [12], so the available time is short.",
+        "It does not follow that steam turbines must be kept running for this purpose. Batteries can change their output within a fraction of a second, wind turbines can release some energy from their rotors, and generators can be run as synchronous condensers, spinning without a source of power to provide inertia and voltage support [12]. A retired steam plant may thus contribute its generator after its boiler has been demolished. The general lesson is that a technology embedded in a system for a century performs functions that become visible only when it is withdrawn, and that identifying a function is not the same as proving that only the old machine can perform it."
+      ]
+    },
+    {
+      "heading": "Evidence and debate: promises compared with results",
+      "blocks": [
+        "Forecasts in this field are often made by organisations that need funds, and the most useful corrective is to compare past plans with operating data.",
+        {
+          "table": {
+            "caption": "Planned and reported performance of selected projects [3, 4, 5, 6, 7]",
+            "head": [
+              "Project",
+              "Plan or design value",
+              "Reported result",
+              "Result as % of plan"
+            ],
+            "rows": [
+              [
+                "Ivanpah, annual output",
+                "940 GWh",
+                "419 GWh (2014); 856 GWh (2020, best year to 2022)",
+                "45; 91"
+              ],
+              [
+                "Crescent Dunes, annual output",
+                "about 500 GWh",
+                "196 GWh (2018)",
+                "39"
+              ],
+              [
+                "Boundary Dam 3, CO₂ captured per year",
+                "1.0 Mt",
+                "about 0.65 Mt (average to 2024); 0.85 Mt (2024)",
+                "65; 85"
+              ],
+              [
+                "STEP sCO₂ plant, net power",
+                "10 MW (later phase)",
+                "about 4 MW (first phase, simple cycle)",
+                "40"
+              ]
+            ]
+          }
+        },
+        "The table is a selection and not a sample. It includes well-known projects that published their figures, and the last row describes an unfinished programme that performed as intended for its stage. Two patterns are nevertheless visible. First-of-a-kind plants begin well below their design output, and some of them improve over several years. A judgment made in the second year may be too harsh, and one made before operation is nearly always too kind. Secondly, the components that failed were seldom those that attracted most publicity. They were tank floors, solvents, valves and heat exchangers.",
+        "Specialists disagree about how much dispatchable low-carbon plant a future system needs. One group holds that wind, solar, batteries, transmission and flexible demand can meet almost all requirements at the lowest cost. Another holds that the last tenth or fifth of demand becomes very expensive to meet in this way, and that a moderate amount of nuclear, geothermal or similar plant lowers the total. The models differ less in their mathematics than in their assumptions about future costs, weather, trade between regions and the acceptable risk of shortage. The rapid fall in battery costs has strengthened the first position in recent years, without settling the question of long periods of low wind.",
+        "Some conclusions can be stated with confidence. Steam will continue to generate a large part of the world's electricity for many years, because the plants exist. Its share is falling. If the fall is to be consistent with stable temperatures, the reduction must come chiefly from coal and gas. Beyond that, the evidence supports only conditional statements. If drilling costs fall and reservoirs last, geothermal steam could become widely available. If reactors can be built to time and budget, fission could replace some of the coal plants that steam engineering perfected. If neither happens, the steam turbine may follow the waterwheel. It would remain where local conditions favour it, and would no longer be the standard answer to the question of how to make electricity."
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "Dispatchable plant",
+      "def": "Generating plant whose output can be raised or lowered on demand by its operator."
+    },
+    {
+      "term": "Full-load hours",
+      "def": "Annual output divided by rated capacity, expressing how intensively a plant is used."
+    },
+    {
+      "term": "Enhanced geothermal system",
+      "def": "A geothermal reservoir whose permeability has been increased artificially by injecting water into hot rock."
+    },
+    {
+      "term": "Post-combustion capture",
+      "def": "Removal of carbon dioxide from flue gas after the fuel has been burned, usually with a chemical solvent."
+    },
+    {
+      "term": "Energy penalty",
+      "def": "The fraction of a plant's output consumed by its carbon-capture equipment."
+    },
+    {
+      "term": "Recompression cycle",
+      "def": "A closed cycle in which part of the working fluid bypasses the cooler and is compressed separately, improving internal heat recovery."
+    },
+    {
+      "term": "Fusion gain (Q)",
+      "def": "The ratio of fusion power produced to the external heating power absorbed by the plasma."
+    },
+    {
+      "term": "Inertia constant",
+      "def": "The kinetic energy stored in a rotating machine at normal speed divided by its rated power, expressed in seconds."
+    }
+  ],
+  "check": [
+    {
+      "q": "Why can a modest loss of running hours outweigh a gain in thermal efficiency for a capital-intensive plant?",
+      "a": "Fixed annual costs are spread over fewer kilowatt-hours",
+      "wrong": [
+        "The boiler becomes less efficient when the price of fuel rises",
+        "The generator must be replaced after a fixed number of hours",
+        "The fixed costs increase in proportion to the hours not used"
+      ],
+      "why": "In the chapter's example the fixed charge rises from 4 to 15 cents per kWh as use falls from 7,500 to 2,000 hours."
+    },
+    {
+      "q": "What does an energy penalty of 21 per cent mean for a plant with carbon capture?",
+      "a": "About a fifth of the original output is consumed, so emissions per delivered kWh are divided by a smaller output",
+      "wrong": [
+        "About a fifth of the carbon dioxide escapes capture",
+        "The fuel contains 21 per cent less carbon after treatment",
+        "The plant must close for about a fifth of the year"
+      ],
+      "why": "The 139 MW unit at Boundary Dam was expected to deliver 110 MW with capture in operation."
+    },
+    {
+      "q": "Why would a fusion machine with Q = 10 not necessarily produce net electricity?",
+      "a": "Losses in the thermal cycle and the plant's own consumption can exceed the gross output",
+      "wrong": [
+        "Q is measured only in machines that contain no tritium",
+        "Neutrons cannot transfer their energy to a coolant",
+        "Q = 10 means that the plasma absorbs ten times the energy it releases"
+      ],
+      "why": "At 35 per cent conversion, 550 MW of heat gives about 190 MW, less than the electrical input quoted for ITER's heating systems."
+    },
+    {
+      "q": "What happens to the initial rate of frequency fall if the inertia of a grid is halved?",
+      "a": "It doubles for the same loss of power",
+      "wrong": [
+        "It halves for the same loss of power",
+        "It is unchanged because it depends only on the size of the loss",
+        "It becomes zero because inverters respond instantly"
+      ],
+      "why": "The rate is inversely proportional to the total stored kinetic energy of the connected machines."
+    }
+  ],
+  "discussion": [
+    "Should regulators keep an uneconomic low-carbon plant open for the sake of reliability, as California did at Ivanpah, and how should the cost be shared?",
+    "How much weight should public funders give to the first years of a pioneering plant's operation?",
+    "If carbon capture makes some oil production profitable, how should its climate benefit be counted?"
+  ],
+  "sources": [
+    {
+      "title": "Global Electricity Review 2026",
+      "publisher": "Ember",
+      "url": "https://ember-energy.org/latest-insights/global-electricity-review-2026/"
+    },
+    {
+      "title": "How much carbon dioxide is produced per kilowatthour of U.S. electricity generation?",
+      "publisher": "U.S. Energy Information Administration",
+      "url": "https://www.eia.gov/tools/faqs/faq.php?id=74&t=11"
+    },
+    {
+      "title": "Ivanpah Solar Power Facility",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ivanpah_Solar_Power_Facility"
+    },
+    {
+      "title": "Crescent Dunes Solar Energy Project",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Crescent_Dunes_Solar_Energy_Project"
+    },
+    {
+      "title": "BD3 Status Update: Q4 2024",
+      "publisher": "SaskPower",
+      "url": "https://saskpower.com/about-us/our-company/blog/2025/bd3-status-update-q4-2024"
+    },
+    {
+      "title": "Boundary Dam Power Station",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boundary_Dam_Power_Station"
+    },
+    {
+      "title": "STEP Demo pilot plant achieves full operational conditions for Phase 1 of testing",
+      "publisher": "Southwest Research Institute",
+      "url": "https://www.swri.org/press-release/step-demo-pilot-plant-achieves-full-operational-conditions-phase-1-of-testing"
+    },
+    {
+      "title": "Enhanced geothermal system",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Enhanced_geothermal_system"
+    },
+    {
+      "title": "Fervo Energy",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fervo_Energy"
+    },
+    {
+      "title": "ITER",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/ITER"
+    },
+    {
+      "title": "DOE Report Finds Hundreds of Retiring Coal Plant Sites Could Convert to Nuclear",
+      "publisher": "U.S. Department of Energy, Office of Nuclear Energy",
+      "url": "https://www.energy.gov/ne/articles/doe-report-finds-hundreds-retiring-coal-plant-sites-could-convert-nuclear"
+    },
+    {
+      "title": "Inertial response",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Inertial_response"
+    }
+  ]
+}

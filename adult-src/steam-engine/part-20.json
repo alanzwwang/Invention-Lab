@@ -1,0 +1,331 @@
+{
+  "n": 20,
+  "title": "Interpreting the Steam Engine: Diffusion, Growth, Credit and Consequence over Two Millennia",
+  "when": "1st century CE – today",
+  "abstract": "The preceding chapters followed individual machines. This one asks how the history of steam should be interpreted as a whole. It uses quantitative studies of British engine building and productivity to test four familiar claims: that steam engines descend in a line from Hero's aeolipile, that they caused the Industrial Revolution, that progress depended on a few inventors, and that the benefits were general. The evidence supports none of them without qualification. Stationary steam power overtook water power in Britain only between 1830 and 1870, and its measured contribution to productivity growth before 1830 was very small, although its long-run importance as a route to fossil energy was great. Coal use per unit of work fell about fifteenfold between Newcomen's engines and those of the early twentieth century, through a succession of designers and through organised sharing of data as well as through patents. The chapter calculates implied efficiencies and social savings, examines disputes over patents and wages, and relates early industrial use of steam to cumulative carbon dioxide emissions.",
+  "sections": [
+    {
+      "heading": "Against the single line of descent",
+      "blocks": [
+        "A history that begins with Hero of Alexandria and ends with a nuclear turbine suggests a continuous development, delayed by some obstacle and then resumed. The record does not support that picture. Hero gave instructions in the first century CE for a hollow vessel that turned as steam escaped from bent nozzles, and Vitruvius had described a related device about a century earlier. Vitruvius used his to illustrate the nature of winds. The practical use of either in antiquity is unknown, and the aeolipile is not a direct ancestor of the engines of the eighteenth century [3].",
+        "The engines of the Industrial Revolution came from a different question. Seventeenth-century investigation of the vacuum had shown that the atmosphere exerts a pressure of about ten tonnes on each square metre, and the engine of Thomas Newcomen was a device for making that pressure do work. Steam was needed only because it could be condensed. The physical principle, the scientific background and the intended use all differed from Hero's. When Charles Parsons reviewed the history of the turbine in 1911 he began with Hero, but the features that made his own machine succeed were the division of the pressure among many stages and a quantitative knowledge of steam velocity [9]. Neither was available in antiquity, or could have been.",
+        "The resemblance between the aeolipile and the reaction turbine is therefore one of principle and not of inheritance. The distinction has practical importance for historians. If an early device is treated as an unfinished version of a later one, the interval between them appears as a failure that needs an explanation, and writers have supplied such explanations as the availability of slaves or a contempt for manual work. If the device is judged by the purposes of its own time, there may be nothing to explain. A demonstration that works as a demonstration is a success.",
+        "A better structure for the story is a sequence of constraints. At each stage one limit determined what steam could do, and the relief of that limit exposed another. This structure has the advantage that it gives reasons for the order of events without implying that the order was inevitable."
+      ]
+    },
+    {
+      "heading": "A sequence of constraints, measured in coal",
+      "blocks": [
+        "The first constraint was mechanical: to obtain any reliable work from steam at a mine. The second was the waste of heat in warming and cooling one cylinder, which James Watt's separate condenser removed. The third was pressure. Watt's engines worked at little more than atmospheric pressure, and the gains available from expansion required boilers that could safely hold more. The fourth was the reciprocating mechanism itself, which the turbine replaced. The fifth, which still applies, is the behaviour of metals at high temperature.",
+        "Nicholas Crafts, using the work of John Kanefsky and others, gives the coal consumption of successive generations of British engines [1]. The figures can be converted to efficiency by comparing the work in one horsepower-hour, 2.685 MJ, with the heat in the coal.",
+        {
+          "eq": "η = 2.685 / (0.4536 m q)",
+          "where": "η is the overall efficiency, m the coal used in lb per horsepower-hour, and q the heating value of the coal in MJ/kg, taken here as 28"
+        },
+        {
+          "table": {
+            "caption": "Coal consumption of British stationary engines and the efficiency it implies; consumption from Crafts, efficiency calculated here [1]",
+            "head": [
+              "Type",
+              "Coal (lb per hp-hour)",
+              "Coal (kg per kWh)",
+              "Implied efficiency (%)"
+            ],
+            "rows": [
+              [
+                "Newcomen engines before Watt",
+                "30",
+                "18.2",
+                "0.7"
+              ],
+              [
+                "Watt engine",
+                "12.5",
+                "7.6",
+                "1.7"
+              ],
+              [
+                "High pressure, mid-19th century",
+                "5",
+                "3.0",
+                "4.2"
+              ],
+              [
+                "Very high pressure, early 20th century",
+                "2",
+                "1.2",
+                "10.6"
+              ]
+            ]
+          }
+        },
+        "Two features of the table deserve comment. The first is that even the last figure is low by modern standards. The average American coal-fired station in 2024 used 10,777 Btu of fuel for each kilowatt-hour, an efficiency of about 32 per cent [10], which is some forty-five times that of the first row. The second is that the proportional gains were of similar size at each step: a factor of 2.4 with the separate condenser, then 2.5 with high pressure, then 2.5 again. No single improvement dominates. Popular accounts give Watt's change a special place, and in economic history it had one, but later engineers whose names are less known achieved as much.",
+        "The later gains also depended on work outside engine building. Arthur Woolf and others used high pressure in Cornwall early in the nineteenth century, but it became an economic proposition in textile mills only after the Lancashire boiler, introduced in the early 1840s, offered a safe and economical means of raising the steam. The greatest pressure used in mills then rose from about 60 pounds per square inch in 1850 to 200 in 1900 [1]. Theory came late as well. The scientific explanation of why high pressure saved fuel was complete only about 1850, after which it guided design in a way that it had not done before [1]. The engine improved when boilermaking, metal cutting, lubrication and thermodynamics improved, and each of these had its own history.",
+        "The numbers have to be used with care. The working paper from which they come prints the unit as pounds per horsepower per year, which is evidently a slip for pounds per horsepower-hour, since an engine that used 30 pounds of coal in a year would be impossible. Averages also hide a wide range. The saving claimed for a fully developed Watt engine over a comparable Newcomen engine is often put at about 75 per cent [6], whereas the figures above imply 58. The difference depends on whether the comparison is made with an ordinary Newcomen engine or a poor one, since John Smeaton and others had improved the type considerably by the 1770s."
+      ]
+    },
+    {
+      "heading": "How quickly did steam spread?",
+      "blocks": [
+        "The best evidence for the eighteenth century is a list of engines first compiled by Kanefsky and John Robey and later enlarged. The version analysed by Alessandro Nuvolari, Bart Verspagen and Nick von Tunzelmann contains 2,279 engines built in Britain between 1700 and 1800. Of these 479 are attributed to Boulton and Watt, though another historian, working from the firm's own papers, reduced that number to 449 [2]. On either count about four engines in five were of another make. Watt's design was the most economical of its time, and most users did not buy it.",
+        "The reason was the price of coal. An engine at a colliery could burn small coal that had almost no market, so there was little to be gained from a machine that saved fuel but cost more and carried a royalty. In Cornwall, where coal came by sea, the calculation was reversed. The authors tested this by relating the number of engines in each county to local conditions. Other things being equal, a county with dear coal had about 6.2 fewer Newcomen engines and 3.6 fewer Watt engines than one with cheap coal [2]. High coal prices discouraged both types, but the thirstier one more.",
+        "Diffusion was also uneven in time. About 95 engines were built from 1710 to 1733, or four a year, while the original patent was in force. In the next forty years 442 were built, or eleven a year [2]. The time taken to pass from 10 to 90 per cent of the final number in a county averaged 68 years for the older type and 18 for Watt's [2]. The contrast reflects both the superiority of the engine and the commercial organisation behind it, since Boulton and Watt sold to a national market while Newcomen engines were mostly erected by local builders. The firm supplied customers with printed instructions for erection and maintenance, and it chose conspicuous sites, such as the Albion Mills in London, to attract the attention of brewers and other manufacturers [2]. It also established standard measures of fuel economy and of power, the duty and the horsepower, by which an engine could be specified, compared and paid for [2]. A customer who had never seen an engine could then be told what it would do in terms of the horses it replaced, and a dispute over performance could be settled by a test. Skill was as scarce as capital. An engine was not delivered as a finished article but assembled on the spot by men who understood it, and counties with more inventive activity in steam engineering also had more Newcomen engines [2]. The spread of the technology was in large part the spread of people who could make it work.",
+        {
+          "table": {
+            "caption": "Sources of stationary power in Britain, horsepower, after Kanefsky [1]",
+            "head": [
+              "Year",
+              "Steam",
+              "Water",
+              "Wind",
+              "Total",
+              "Steam as % of total"
+            ],
+            "rows": [
+              [
+                "1760",
+                "5,000",
+                "70,000",
+                "10,000",
+                "85,000",
+                "6"
+              ],
+              [
+                "1800",
+                "35,000",
+                "120,000",
+                "15,000",
+                "170,000",
+                "21"
+              ],
+              [
+                "1830",
+                "160,000",
+                "170,000",
+                "20,000",
+                "350,000",
+                "46"
+              ],
+              [
+                "1870",
+                "2,060,000",
+                "230,000",
+                "10,000",
+                "2,300,000",
+                "90"
+              ],
+              [
+                "1907",
+                "9,659,000",
+                "178,000",
+                "5,000",
+                "9,842,000",
+                "98"
+              ]
+            ]
+          }
+        },
+        "The table shows that water power went on growing for more than a century after Newcomen. Between 1760 and 1800 the absolute increase in water power, 50,000 horsepower, was larger than the increase in steam, 30,000. Steam reached equality only about 1830, over sixty years after Watt's patent. Even in 1870 nearly half of the steam power was in mining and cotton textiles, and agriculture and most services had hardly been touched [1]. The factory system in its first decades was largely a system of water mills.",
+        "Britain was not unusual in this. In the United States, where good sites for water power were plentiful, steam became the cheaper source of power for manufacturers in most places only in the 1850s, and it overtook water in total horsepower only in the 1860s. The annual cost of a horsepower of steam there fell by just over 80 per cent between the 1820s and the 1890s, close to the British experience [1]. The similarity suggests that the pace of adoption was governed mainly by relative cost and not by national enterprise or conservatism. A mill owner who kept a water wheel in 1820 was not necessarily behind the times."
+      ]
+    },
+    {
+      "heading": "Steam and economic growth",
+      "blocks": [
+        "Whether steam caused the Industrial Revolution depends partly on what is meant by cause. One meaning can be tested by growth accounting, which divides the growth of output per worker into the part due to more capital and the part due to greater productivity. For a single technology the contribution is the sum of two terms.",
+        {
+          "eq": "g = s_K Δk + s_Q Δa",
+          "where": "g is the contribution to annual growth of output per worker, s_K the share of national income earned by the technology's capital, Δk the growth rate of that capital per worker, s_Q the share of its output in the economy, and Δa the growth rate of its own productivity"
+        },
+        "Crafts applied this method to stationary engines and railways together. His estimates of the annual contribution, in percentage points, are 0.01 for 1760-1800, 0.02 for 1800-30, 0.20 for 1830-50, 0.38 for 1850-70 and 0.21 for 1870-1910 [1]. During the period usually called the Industrial Revolution the effect was barely measurable. It became substantial in the railway age, reached its peak in the third quarter of the nineteenth century, and never dominated growth as a whole. Railways account for much of the peak. Of the 0.38 points for 1850-70, 0.26 came from railways and only 0.12 from stationary engines, whose own contribution was greatest, at 0.14, after 1870 [1]. Crafts concluded that to base an account of British growth in the nineteenth century mainly on steam was \"surely misconceived\" [1].",
+        "The productivity term rests on a concept called the social saving, the additional cost that society would have borne if it had met the same demand with the older technology. An example from the paper shows how it works. In prices of 1900, a horsepower of steam cost about £7.9 a year in 1870 and £4.0 in 1910. Multiplying the difference by the 9.659 million horsepower in use gives £37.7 million, which was 1.84 per cent of national income. Spread over forty years this amounts to about 0.05 percentage points a year [1]. A very large industry with a halving of real costs thus adds only a twentieth of a point to annual growth, because even in 1910 stationary steam power was a small part of the economy.",
+        "The method has limits, which its users acknowledge. It counts what steam contributed to production directly and not the changes it made possible elsewhere. If cheap and dependable power allowed factories to gather in towns, and if this made workers and firms more productive, the gain appears in the accounts under another heading. Crafts considered such spillovers negligible before 1850 and possibly important afterwards [1], which would strengthen the conclusion about timing while weakening the one about size.",
+        "Another tradition asks a different question. For historians such as Carlo Cipolla and E. A. Wrigley the significance of steam lay in releasing an economy from dependence on the annual growth of plants, which had supplied food, fodder, fuel and fibre from a limited area of land. An engine converts a stock of mineral energy into motion. Nuvolari and his co-authors point out that this view and the revisionist one are compatible, since the first concerns the long run and the second concerns dates [2]. A technology can be indispensable to growth over two centuries and nearly invisible in the statistics of its first sixty years."
+      ]
+    },
+    {
+      "heading": "Credit, patents and shared knowledge",
+      "blocks": [
+        "The distribution of credit has been as uneven as the distribution of engines. Denis Papin made a model of a piston moved by the condensation of steam in 1690. He later worked on an engine derived from Savery's, with encouragement from Gottfried Wilhelm Leibniz, and published it in 1707. Several of his papers were read to the Royal Society between 1707 and 1712 without acknowledgement or payment. His last known letter, of January 1712, describes a man in poverty, and a register found in 2016 records his burial in London in August 1713 [4]. Newcomen built the first engine that worked day after day, but he did so under the patent of Thomas Savery, which was so broadly drawn that it covered him, and which was extended until 1733 [5].",
+        "Economists have used the steam engine as a test case for the effects of patents. The case against begins from the simple observation that engine building quickened after Savery's patent expired. The royalties demanded by its proprietors, up to £350 a year, have often been held to have slowed adoption [2]. Watt's patent of 1769 was extended by Act of Parliament until 1800 [6], and high-pressure engines appeared soon after it lapsed. Michele Boldrin and David Levine built on this sequence an argument that Watt's monopoly had held back the technology.",
+        "George Selgin and John Turner have disputed that inference. In their view the delay had other causes, chiefly a general belief that high-pressure steam was too dangerous, and they suggest that the patent may even have hastened its use, since it gave Richard Trevithick a reason to look for an engine that did without Watt's condenser [8]. The dispute cannot be resolved by dates alone. Both sides accept the sequence, and disagree over what would have happened if the patent had not existed. The rate of building also rose for reasons unconnected with law, including growing demand for coal and a growing body of trained erectors.",
+        "Cornwall offers a different kind of evidence. After 1800 mine owners there had engines from many builders and high fuel bills. From 1810 a monthly publication, begun by Joel Lean, reported the duty of each engine, meaning the number of pounds of water raised one foot by a bushel of coal. Anyone could see which design was best and how it was arranged. Between 1810 and 1840 the duty rose from about 20 million to about 90 million [7]. With a bushel of 94 pounds and the same heating value as before, these figures correspond to efficiencies of about 2.3 and 10 per cent. The improvement, more than fourfold in thirty years, was as great as anything achieved under patent protection. It came from higher pressure, longer expansion and better insulation [7], and it was the work of a community of engineers who published their results.",
+        "The Cornish case does not show that patents are useless. The mine owners were not competitors in the ordinary sense, since the price of copper and tin was set outside the county, and they gained from one another's improvements. It shows that invention has been organised in more than one way, and that the arrangement which suits a radical and expensive novelty may not suit its gradual refinement."
+      ]
+    },
+    {
+      "heading": "Work, wages and the distribution of gains",
+      "blocks": [
+        "An assessment of steam has to consider who gained from it. Robert Allen gave the name Engels' pause to the period from about 1790 to 1840, after Friedrich Engels, whose book of 1845 described the condition of English workers. In the figures usually cited, output per head in Britain rose by 46 per cent between 1780 and 1840 and real wages by only 12 per cent. In the following period, from 1840 to 1900, the relation was reversed: output per worker rose by 90 per cent and real wages by 123 per cent [12].",
+        "The dates should be compared with those of the preceding sections. During most of the pause steam was a minor source of power. The rise in wages coincides with the decades in which steam contributed most to productivity. This does not prove that steam raised wages, still less that mechanisation in general was harmless to workers in the earlier period, when water-driven and hand-driven machinery displaced skilled labour. It does show that hardship in the early factory districts cannot be attributed simply to the steam engine, any more than later prosperity can be credited simply to it.",
+        "Several explanations of the pause have been offered. One is that a large supply of rural labour held down wages while profits were reinvested. Another stresses war and the taxation of imported grain, which kept food dear. A third, associated with Carl Benedikt Frey, is that the early machines replaced artisans while the later ones, including those driven by steam, required more skilled workers to operate and maintain them [12]. The measurements are themselves disputed. Gregory Clark considers that wage growth has been underestimated, and Jane Humphries and Jacob Weisdorf argue that the pause largely disappears when changes in the number of days worked are taken into account [12]. If they are right, part of the gain in income was obtained by working longer, which is not the same thing as a higher standard of living.",
+        "The steam engine had a part in that lengthening of work. A water mill stopped in drought or frost, and its hours were set in part by the river. An engine consumed fuel whenever steam was up, and capital was idle whenever it stopped, so the owner had a strong reason to run it regularly. This was an economic incentive and not a technical necessity, and Parliament eventually showed as much by limiting hours in the factories without preventing the growth of industry."
+      ]
+    },
+    {
+      "heading": "Efficiency, scale and carbon",
+      "blocks": [
+        "It might be expected that an engine needing one-fifteenth of the coal would reduce the demand for coal. The opposite happened, and the figures show why. Total stationary steam power in Britain in 1907 was 9.659 million horsepower. At 2 pounds for each horsepower-hour and, for illustration, 3,000 hours of work a year, it would have required about 26 million tonnes of coal. The 35,000 horsepower of 1800, at Watt's 12.5 pounds and the same hours, would have needed 0.6 million. Coal use for each unit of work had fallen to about one-sixth, and the work done had risen by a factor of 276.",
+        {
+          "eq": "C = P h m",
+          "where": "C is the annual coal use, P the installed power, h the hours run in a year and m the coal used per unit of work"
+        },
+        "The growth in use was not independent of the gain in efficiency. A horsepower that cost £33.5 a year in 1760 cost £20.4 in 1800 and £4.0 in 1910, in the prices of each date [1], and cheaper power found new uses. The economist William Stanley Jevons made this the central point of his book on coal in 1865. The effect is real but should not be overstated. Much of the growth in power came from population, trade and new industries, and would have occurred in some form without so great an improvement in engines. That efficiency led to greater total use in this period does not establish that it must always do so.",
+        "The consequence for the atmosphere was at first concentrated in one country. Global emissions of carbon dioxide from fossil fuels were below 10 million tonnes in 1751. Britain remained the largest emitter in the world until 1888, and until 1882 more than half of all the emissions that had ever occurred were British. By 1950 the world was emitting about 6 billion tonnes a year, and the figure is now above 35 billion [11]. The British share of current emissions is below 1 per cent.",
+        "These numbers are the basis of arguments about historical responsibility, and they have to be read precisely. They count all fossil fuel and not only that burned under boilers; a large part of British coal went to domestic hearths and to ironmaking. Nor did the engineers of the eighteenth and early nineteenth centuries have any means of knowing the effect. What the figures do establish is that the steam engine was the principal device by which coal, until then a source of heat, became a source of motion. That change made fossil fuel useful to almost every branch of production, and its reversal is a task of comparable size."
+      ]
+    },
+    {
+      "heading": "Evidence and debate: what remains unsettled",
+      "blocks": [
+        "Some disputes concern plain facts. Newcomen's first engine is generally said to have been the one built near Dudley in the West Midlands in 1712. Nuvolari and his colleagues consider it highly likely that an earlier one was erected at the Wheal Vor tin mine in Cornwall in 1710, though it remained an isolated case because coal there was so dear [2]. The documents are few, and the answer affects the details of the story more than its substance. The count of engines, similarly, is subject to errors in both directions. Machines that were moved may have been listed twice, and small ones may have left no trace [2].",
+        "The larger question is why the development took place in Britain. Allen's answer is that high wages and cheap coal made it profitable there, and not elsewhere, to replace labour with a machine that wasted fuel. The county evidence on coal prices is consistent with this, though its authors add that differences within Britain mattered as well [2]. Others give more weight to a culture of practical science, to the supply of skilled metalworkers and instrument makers, to political institutions, or to markets and raw materials acquired through colonial trade and slavery. These explanations are not mutually exclusive, and they are difficult to test against one another because there was only one first case.",
+        "A third debate concerns the lesson for the present. Crafts compared steam with modern information technology and found that the measured effect of the newer technology on annual growth had been much larger. The delay between Watt's engine and its greatest effect on productivity was about eighty years, compared with about forty for electricity [1]. The comparison is often used to argue that slow initial results from a new technology are no evidence against its importance. It can equally be used to argue that a period of large investment and small measured returns may be long. History supplies the possible range and does not say which case applies.",
+        "Three conclusions can be drawn with reasonable confidence. The steam engine was the product of many people working on a succession of distinct problems, in which publication, workshop skill and commercial organisation mattered as much as original ideas. Its importance grew with its improvement, so that the date of invention is a poor guide to the date of influence. And its effects were divided unequally, among social classes, between countries and between generations. The device itself has proved separable from its original fuel. Whether the industrial economy it helped to create can also be separated from that fuel is not a question that the history of the engine can answer, but it does show how long such a change took the last time, and how much of it consisted of patient improvement after the famous inventions had been made."
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "Duty",
+      "def": "A measure of pumping-engine performance: the number of pounds of water raised one foot by burning one bushel of coal."
+    },
+    {
+      "term": "Growth accounting",
+      "def": "A method of dividing economic growth into contributions from labour, capital and productivity."
+    },
+    {
+      "term": "Social saving",
+      "def": "The extra cost society would bear if it met the same demand with the next best available technology."
+    },
+    {
+      "term": "General purpose technology",
+      "def": "A technology with wide uses, long scope for improvement and strong effects on other activities, such as steam, electricity or computing."
+    },
+    {
+      "term": "Diffusion",
+      "def": "The process by which a new technology spreads among its potential users over time."
+    },
+    {
+      "term": "Spillover",
+      "def": "A gain in productivity obtained by firms or workers other than those who invested in the technology."
+    },
+    {
+      "term": "Engels' pause",
+      "def": "The period, about 1790 to 1840, in which British output per head is estimated to have grown much faster than real wages."
+    },
+    {
+      "term": "Cumulative emissions",
+      "def": "The total quantity of carbon dioxide released over a period, which matters because the gas persists in the atmosphere."
+    }
+  ],
+  "check": [
+    {
+      "q": "What do the figures for British horsepower show about 1830?",
+      "a": "Steam and water power were roughly equal, more than sixty years after Watt's patent",
+      "wrong": [
+        "Steam already supplied nine-tenths of stationary power",
+        "Wind supplied more power than steam and water together",
+        "Water power had almost disappeared from industry"
+      ],
+      "why": "Kanefsky's estimates give 160,000 horsepower for steam and 170,000 for water in 1830."
+    },
+    {
+      "q": "Why did most eighteenth-century British users not choose a Watt engine?",
+      "a": "Where coal was cheap, its fuel saving did not justify its higher cost",
+      "wrong": [
+        "Watt engines could be used only for pumping",
+        "The patent prohibited their use at coal mines",
+        "Newcomen engines consumed less coal for the same work"
+      ],
+      "why": "The county evidence shows that coal prices strongly influenced both the number and the type of engines installed."
+    },
+    {
+      "q": "What does Crafts's growth accounting imply about steam in the period 1760-1830?",
+      "a": "Its direct contribution to productivity growth was very small",
+      "wrong": [
+        "It accounted for most of the growth in output per worker",
+        "It reduced output per worker by displacing labour",
+        "Its contribution was larger than in 1850-70"
+      ],
+      "why": "The estimates are 0.01 to 0.02 percentage points a year before 1830 and 0.38 in 1850-70."
+    },
+    {
+      "q": "Why is the Cornish pumping engine important to the debate about patents?",
+      "a": "Duty rose more than fourfold while engineers openly published performance data",
+      "wrong": [
+        "Its builders were protected by an extension of Watt's patent",
+        "It proved that high-pressure steam could not be used safely",
+        "Its duty stagnated until secrecy was introduced"
+      ],
+      "why": "From 1810 Lean's reports let builders compare designs, and duty rose from about 20 to about 90 million."
+    }
+  ],
+  "discussion": [
+    "If steam contributed little to measured growth before 1830, is it still reasonable to call the period before that date an age of steam?",
+    "What kinds of present-day technology might improve faster through open publication of performance data than through patents?",
+    "How should responsibility for early emissions be weighed when those who caused them could not have known the effect?"
+  ],
+  "sources": [
+    {
+      "title": "Steam as a General Purpose Technology: A Growth Accounting Perspective (Nicholas Crafts), Working Paper 75/03",
+      "publisher": "London School of Economics, Department of Economic History",
+      "url": "https://www.lse.ac.uk/asset-library/information/wp7503.pdf"
+    },
+    {
+      "title": "The early diffusion of the steam engine in Britain, 1700-1800: a reappraisal (A. Nuvolari, B. Verspagen and N. von Tunzelmann)",
+      "publisher": "Cliometrica 5 (2011), open access; Sant'Anna School of Advanced Studies repository",
+      "url": "https://www.iris.sssup.it/retrieve/dd9e0b31-bf88-709e-e053-3705fe0a83fd/SteamClioDiffusion.pdf"
+    },
+    {
+      "title": "Aeolipile",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Aeolipile"
+    },
+    {
+      "title": "Denis Papin",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Denis_Papin"
+    },
+    {
+      "title": "Thomas Newcomen",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Newcomen"
+    },
+    {
+      "title": "Watt steam engine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Watt_steam_engine"
+    },
+    {
+      "title": "Lean's Engine Reporter",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lean%27s_Engine_Reporter"
+    },
+    {
+      "title": "Strong Steam, Weak Patents, or the Myth of Watt's Innovation-Blocking Monopoly, Exploded (abstract; G. Selgin and J. L. Turner)",
+      "publisher": "Journal of Law and Economics 54 (2011); IDEAS/RePEc",
+      "url": "https://ideas.repec.org/a/ucp/jlawec/doi10.1086-658495.html"
+    },
+    {
+      "title": "The Steam Turbine (The Rede Lecture, 1911), by Charles A. Parsons",
+      "publisher": "Cambridge University Press, 1911; Wikisource transcription",
+      "url": "https://en.wikisource.org/wiki/The_Steam_Turbine"
+    },
+    {
+      "title": "Average Operating Heat Rate for Selected Energy Sources (Electric Power Annual, Table 8.1)",
+      "publisher": "U.S. Energy Information Administration",
+      "url": "https://www.eia.gov/electricity/annual/html/epa_08_01.html"
+    },
+    {
+      "title": "CO₂ emissions",
+      "publisher": "Our World in Data, University of Oxford",
+      "url": "https://ourworldindata.org/co2-emissions"
+    },
+    {
+      "title": "Engels' pause",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Engels%27_pause"
+    }
+  ]
+}

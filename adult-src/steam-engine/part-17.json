@@ -1,0 +1,368 @@
+{
+  "n": 17,
+  "title": "The Compound Steam Turbine: Velocity, Staging and the Conversion of Power Generation and Naval Propulsion",
+  "when": "1880s – 1910s",
+  "abstract": "Between 1884 and 1911 the steam turbine passed from a laboratory-sized dynamo drive to the prime mover of central power stations, battleships and express liners. This chapter asks why it succeeded when a century of earlier proposals had not. It argues that the decisive step was a treatment of velocity: Charles Parsons divided the expansion of the steam among many stages so that blades could run at speeds that materials would tolerate and still extract most of the available energy. The chapter derives the scale of the problem, follows steam consumption from about 200 to about 13 pounds per kilowatt-hour, and examines the parallel difficulties of patents, finance, propeller cavitation and gearing. Tabulated data for five turbine ships are used to separate the effects of power, size and speed. The closing sections consider rival impulse designs and the points on which the evidence is uncertain, including the rating of the first machine, the Spithead demonstration and the loss of HMS Cobra.",
+  "sections": [
+    {
+      "heading": "Electric supply and the limits of the reciprocating engine",
+      "blocks": [
+        "The reciprocating steam engine of 1880 was a mature machine, and the case for replacing it did not rest on any general failure. It rested on a mismatch with a new load. The voltage of a direct-current dynamo depends on how fast its conductors cut the magnetic field, so a machine turned slowly must be large, heavy and expensive for its output. A dynamo also passes on every irregularity of its driver as a variation in voltage. A piston engine is slow by nature and delivers its torque in pulses. The usual remedies were belts, which multiplied the speed and wasted some power, and heavy flywheels, which smoothed the pulses.",
+        "The mechanical limits became more severe with size. Each piston must be brought to rest and accelerated again twice in every revolution, and the inertia forces grow with the moving mass and with the square of the rotational speed. The historian Harold Platt, describing the generating plant that Samuel Insull operated in Chicago around 1900, notes that the largest engines pounded their own foundations to destruction and that the metal suffered fatigue, so that there was a practical ceiling on the size of a generating unit [8]. For an industry whose costs fell with scale, a ceiling on unit size was also a ceiling on economy.",
+        "There was a thermodynamic limit as well. Steam that expands to a low condenser pressure occupies an enormous volume. Parsons put the increase in a condensing turbine at one hundredfold or more between admission and exhaust [1]. To accept that volume a piston engine needs a very large final cylinder, with corresponding friction and condensation on its walls, and in practice the exhaust valve was opened long before the expansion was complete. The energy in the last part of the expansion was thrown away. A machine with continuous flow, whose passages could simply be made larger towards the exhaust, had access to that energy. This consideration, less visible than the absence of vibration, explains much of the turbine's eventual advantage in fuel.",
+        "The idea of a rotary engine driven by a jet was old, and many inventors had patented one. Parsons himself, reviewing the history in his Rede Lecture at Cambridge in 1911, began with Hero's reaction wheel and discussed nineteenth-century reaction wheels of the same type, which had been inefficient [1]. What earlier proposals lacked was a quantitative account of how fast the steam moved and therefore how fast the wheel had to move. Parsons stated that he took up the problem because calculation from the published data of physicists showed that a successful turbine ought to be possible [1]. In that sense the machine was a product of the thermodynamics of the 1840s to 1860s, as earlier steam engines had not been."
+      ]
+    },
+    {
+      "heading": "The velocity problem",
+      "blocks": [
+        "When steam expands through a nozzle, the fall in its enthalpy, which is its internal energy together with the work of pushing it into and out of the passage, appears as kinetic energy. If the approach velocity is negligible, the jet velocity follows directly.",
+        {
+          "eq": "v = √(2 Δh)",
+          "where": "v is the jet velocity in m/s and Δh the enthalpy drop in J/kg, neglecting friction and approach velocity"
+        },
+        "Parsons gave the velocity of a de Laval jet discharging into a vacuum as about 4,000 feet per second [1]. That is 1,219 m/s, and the equation shows that it corresponds to an enthalpy drop of about 743 kJ for each kilogram of steam. The kinetic energy is then wholly in the jet, and the task of the wheel is to remove it. For an impulse blade, one that turns the jet without any further drop in pressure, the greatest work is obtained when the blade moves at a definite fraction of the jet speed.",
+        {
+          "eq": "U / V₁ = (cos α₁) / 2",
+          "where": "U is the blade speed, V₁ the velocity of the jet leaving the nozzle, and α₁ the angle between the jet and the plane of the wheel; single impulse stage, smooth blades [4]"
+        },
+        "The reason is intuitive. A stationary blade receives a large force and does no work, while a blade moving as fast as the jet feels no force. The best case leaves the steam with almost no velocity in the direction of motion, and that occurs near half the jet speed [4]. With a small nozzle angle the blade in this example should therefore move at roughly 610 m/s. A wheel turning at 3,000 revolutions per minute would have to be nearly 3.9 m in diameter to reach that speed. The stress in a thin rotating ring is the density multiplied by the square of the rim speed; for steel at 7,850 kg/m³ and 610 m/s it is about 2.9 GPa, several times what any structural steel of the period could carry.",
+        "Gustaf de Laval approached the problem by accepting as much speed as he could. He put forward an impulse turbine in 1882, built a small one in 1887, and in 1890 developed the convergent-divergent nozzle that expands steam to supersonic velocity. His wheels ran at up to about 30,000 revolutions per minute on a long flexible shaft, which allowed the rotor to settle about its own centre of mass, and drove the load through reduction gears [5]. The engineering was brilliant, but the strength of the wheel set the limit. Parsons judged that de Laval had reached about two-thirds of the blade speed needed for good economy [1], and in 1911 he described the type as used only for small powers [1].",
+        "It is therefore misleading to present the two designs simply as reaction against impulse. The more basic difference is between taking the whole expansion at once and dividing it. An impulse turbine can be divided too, as Auguste Rateau showed in the 1890s by placing a series of impulse stages one behind another, each taking part of the pressure drop [4]. What was common to every design that grew beyond a few hundred kilowatts was some form of compounding."
+      ]
+    },
+    {
+      "heading": "Compounding and the machine of 1884",
+      "blocks": [
+        "Parsons wrote that moderate surface velocities and speeds of rotation seemed to him essential if the turbine was to be generally accepted, and that he therefore decided to \"split up the fall in pressure of the steam into small fractional expansions over a large number of turbines in series\" [1]. The gain follows from the square root in the jet equation. If the enthalpy drop is divided equally among z rows, the velocity generated in each row falls as the square root of z.",
+        {
+          "eq": "v = √(2 Δh / z)",
+          "where": "v is the velocity generated in each row in m/s, Δh the total enthalpy drop in J/kg, and z the number of equal rows"
+        },
+        "Take the same total of 743 kJ/kg and divide it among 100 rows, counting fixed and moving rows together. Each row receives 7.43 kJ/kg and generates a velocity of about 122 m/s, one-tenth of the single jet. Parsons found by experiment that a reaction blade should move at between one-half and three-quarters of this velocity, and that the curve of efficiency is fairly flat near its peak [1]. At a ratio of 0.6 the blade speed is 73 m/s. A drum less than half a metre in mean diameter supplies that at 3,000 revolutions per minute, and the ring stress falls from 2.9 GPa to about 42 MPa, an ordinary working stress. The calculation is idealised, since real stages are not equal and friction reheats the steam, but it shows why the multi-stage machine was feasible and the simple one was not.",
+        "In Parsons's arrangement the pressure falls in both the fixed and the moving blades. Because the drop in enthalpy is shared equally, the two sets can have the same profile, set as mirror images, and the design is said to have 50 per cent reaction [4]. The steam never reaches a very high velocity, which reduces friction and erosion. In the theoretical comparison a reaction stage also has the higher peak efficiency, although it extracts less work for a given blade speed and so needs more stages [4].",
+        "Small drops had a further convenience. For a slight fall in pressure steam behaves almost as an incompressible fluid, so the formulas of hydraulic engineering could be applied to each stage in turn, with the passages enlarged from stage to stage as the volume increased. Parsons listed three means of enlargement: taller blades, drums of larger diameter, and wider openings between the blades [1].",
+        "The first machine, built in 1884, was rated at 10 horsepower and ran at 18,000 revolutions per minute. Even with compounding, a small turbine must turn quickly, because its short radius demands many revolutions to give the necessary blade speed. The bearings were made slightly elastic so that the rotor could turn about its own principal axis and not be forced to turn about the geometrical one. The blades were little more than the teeth of a cog wheel, cut at an angle and sharpened at the front edge [1]. The dynamo had to be designed for the same extraordinary speed, and Parsons was responsible for both [6]. A turbine without a generator that could match it would have had no market."
+      ]
+    },
+    {
+      "heading": "Patents, partners and capital",
+      "blocks": [
+        "The institutional history shows how nearly a sound design can be separated from its designer. Parsons had read mathematics at Dublin and Cambridge, served an apprenticeship at Armstrong's works at Elswick from 1877, and worked for a time with Kitson and Company in Leeds before joining Clarke, Chapman and Company of Gateshead as a junior partner [2]. The basic patents were dated 23 April 1884. By 1888 about 200 of the turbines were in service, chiefly for lighting ships [3]. That market is instructive. On board ship compactness, freedom from vibration and small demands on attention were worth paying for, and high steam consumption could be tolerated.",
+        "Under the partnership deed, patents taken out by a partner belonged to the firm. When Parsons left in 1889 to establish his own works at Heaton, in Newcastle, the patents for the parallel-flow turbine, in which steam moves along the shaft, stayed behind [3]. For about five years he was obliged to build something else. He developed a radial-flow type in which steam passed outwards between discs. It was in the end less efficient than the parallel-flow machine, though some of the experience proved useful elsewhere [2]. He recovered the original rights by an agreement of December 1893, completed in 1894 [3].",
+        "The radial machines were nevertheless commercially important. In 1889 Parsons also helped to form a supply company, the Newcastle and District Electric Lighting Company, whose Forth Banks station of 1890 is described as the first to generate with turbo-generators [6]. A manufacturer excluded from his own best design had become his own customer. Radial-flow sets followed for Cambridge and Scarborough [3]. The condensing radial set also gave independent engineers something to measure, and the results obtained by a Cambridge professor carried a weight that a maker's own figures could not.",
+        "In 1898, as the patent of 1884 neared the end of its normal term, Parsons applied for an extension. The Times reported in May that five years had been granted, although one of his obituaries gives six [3]. The logic of an extension was that a fundamental invention had taken most of its legal life to become profitable. He sold the patent rights for the United States and Canada in 1895 [3], and Westinghouse became the principal American maker of the type [4]. Marine work was even more speculative. Parsons said that about £24,000 was spent on marine turbines before a single order was received, nearly all of which would have been lost had the system failed [1]."
+      ]
+    },
+    {
+      "heading": "Steam consumption and the growth of unit size",
+      "blocks": [
+        "The performance of a prime mover in this period was measured by the weight of steam it used for each unit of output. The figures reported by Parsons and his associates show an improvement of about fifteen times in a quarter of a century.",
+        {
+          "table": {
+            "caption": "Steam consumption of Parsons turbo-generators, 1885-1910, converted from pounds per kilowatt-hour [1, 3]",
+            "head": [
+              "Date",
+              "Output (kW)",
+              "Boiler gauge pressure (lb/in²)",
+              "Exhaust",
+              "Steam (lb/kWh)",
+              "Steam (kg/kWh)"
+            ],
+            "rows": [
+              [
+                "1885",
+                "4",
+                "60",
+                "Non-condensing",
+                "200",
+                "90.7"
+              ],
+              [
+                "1888",
+                "75",
+                "100",
+                "Non-condensing",
+                "55",
+                "24.9"
+              ],
+              [
+                "1892",
+                "100",
+                "100",
+                "Condensing, radial flow",
+                "27.0",
+                "12.2"
+              ],
+              [
+                "1900",
+                "1,250",
+                "130",
+                "Condensing",
+                "18.2",
+                "8.3"
+              ],
+              [
+                "1902",
+                "3,000",
+                "138",
+                "Condensing",
+                "14.7",
+                "6.7"
+              ],
+              [
+                "1907-1910",
+                "5,000",
+                "200",
+                "Condensing",
+                "13.2",
+                "6.0"
+              ]
+            ]
+          }
+        },
+        "These figures can be turned into approximate thermal efficiencies. Raising a kilogram of steam at the pressure of the 1885 machine takes about 2.65 MJ. At 90.7 kg for each kilowatt-hour the heat supplied is about 240 MJ, against an output of 3.6 MJ, so the efficiency was about 1.5 per cent. This agrees with the figure of about 1.6 per cent usually quoted for the first turbine [6]. For the 5,000 kW machine, with superheated steam needing about 2.8 MJ/kg, the heat supplied is about 16.8 MJ and the efficiency about 21 per cent. Boiler losses are excluded from both results, so the proportion of the energy in the coal that reached the terminals was lower.",
+        "Several changes contributed, and they should be distinguished. The largest single step in the table coincides with the condenser. The radial-flow set tested by James Alfred Ewing used 27 pounds of steam for each kilowatt-hour, at a pressure of 100 pounds per square inch, with 60 degrees Fahrenheit of superheat and a vacuum of 27 inches of mercury [3]. Superheat, meaning steam heated above its boiling point, raised the available energy and delayed the formation of water droplets. Higher pressure increased the enthalpy drop. Improved blade sections, and packings that made leaking steam follow a tortuous path, increased the fraction of the energy recovered [1].",
+        "Scale mattered for a geometrical reason. A running clearance must be left between the tips of the moving blades and the casing, and steam that passes through it does no work. In a small turbine the first blades are so short that the clearance is a large part of the passage. In a large turbine the blades are longer but the clearance need not grow in proportion. Parsons gave the efficiency of the early rows as about 60 per cent and of the later, longer rows as 75 to 85 per cent, with about 75 per cent of the available energy of the steam reaching the shaft in the turbine as a whole [1]. The turbine therefore rewarded concentration of generation in large stations, whereas the largest piston engines were becoming harder to build and maintain.",
+        "The commercial demonstrations came quickly. A set of about 1,000 kW was built in 1899 for Elberfeld in Germany [6]. In Chicago, Insull persuaded a reluctant General Electric to supply a 5,000 kW vertical turbine of the Curtis type for the new Fisk Street station, accepting the risk himself [8]. It entered service in 1903. By the account usually given, it weighed about one-tenth as much as an equivalent reciprocating set and ran about ten times as fast [7]. By 1911 Parsons put the total of his type at about six million horsepower on land and about the same at sea [1]."
+      ]
+    },
+    {
+      "heading": "Turbinia: propellers as the limiting component",
+      "blocks": [
+        "To apply the turbine to ships Parsons formed the Marine Steam Turbine Company in January 1894 and built an experimental launch about 100 feet long, 9 feet in beam and of 44.5 tons displacement [2]. The hull was designed from tests on models. One was 2 feet long and driven by twisted rubber cords, and a second was 6 feet long; both were towed to measure resistance, by methods that owed much to the work of William Froude [2]. Trials began on 14 November 1894 and were disappointing. The turbine was a radial-flow unit driving one shaft at about 2,000 revolutions per minute, and the propeller could not use the power [2].",
+        "The measure of the difficulty was slip, the fraction by which the ship's advance falls short of the distance the screw would travel through a solid.",
+        {
+          "eq": "s = 1 − V / (P N)",
+          "where": "s is the slip, V the speed of the ship in m/s, P the pitch of the propeller in m, and N the revolutions per second"
+        },
+        "Slip was at first nearly 50 per cent. After many changes of propeller the best result with a single shaft was 19¾ knots at 1,750 revolutions per minute with a slip of 37.5 per cent [2]. The figures are consistent. A speed of 19¾ knots is 10.16 m/s; dividing by 0.625 gives 16.26 m/s for the advance without slip, and at 29.2 revolutions per second the pitch must be 0.557 m, or about 22 inches. The three screws fitted were 20, 22 and 22 inches in diameter, with a pitch about equal to the diameter [2].",
+        "Parsons did not assume that the propeller was at fault. He built a dynamometer to measure the twist in the shaft and found that the turbine was delivering 960 horsepower, close to the design figure [2]. The loss was therefore in the water. By early 1895 he suspected that cavities were forming behind the blades. The mechanism is that the thrust of a propeller comes largely from reduced pressure on the forward face of each blade, and where the pressure falls to the vapour pressure of the water, the water boils at ambient temperature and separates from the blade. John Thornycroft and Sydney Barnaby described the effect publicly in March 1895, and Parsons credited them with having observed it first [1, 2]. His own contribution was a small tank in which the air pressure could be lowered, so that model screws cavitated at modest speeds and could be photographed [2, 3].",
+        "The solution was to spread the thrust over more blade area. The single turbine was replaced by three parallel-flow turbines, at high, intermediate and low pressure, through which the steam passed in succession, each driving its own shaft. Three small propellers were fixed on each shaft, nine in all [2]. The arrangement exploited a useful scaling. If the power is divided among three shafts, each screw needs one-third of the area and so has a diameter smaller by a factor of √3, and it can turn √3 times faster at the same tip speed [1]. The turbine gained the higher speed it needed and the propeller was not asked to exceed its limit. In the revised form the launch averaged 29.6 knots in December 1896 and 32.76 knots by April 1897, when Ewing carried out independent trials. Speeds above 34 knots were recorded later [2]."
+      ]
+    },
+    {
+      "heading": "Warships, liners and the return of gearing",
+      "blocks": [
+        "Adoption at sea was rapid but not smooth. The destroyer Viper reached 33.57 knots over the measured mile in August 1900, against a contract speed of 31, but her turbines were so inefficient at low speed that she could patrol for only about a day before returning for fuel [12]. The problem was fundamental. The blade speed of a directly coupled turbine falls with the speed of the ship while the steam velocity does not fall in proportion, so that a machine matched to full power is badly mismatched when cruising. Navies spend most of their time cruising. The first remedies were additional small turbines, used at low power and bypassed at high power [1].",
+        "In January 1905 the committee advising Admiral Fisher selected turbines for HMS Dreadnought, at a saving put at 1,100 tons in displacement compared with reciprocating machinery. The installation was rated at 23,000 shaft horsepower, and on trial in October 1906 the ship reached 21.6 knots with 27,018 [10]. Cunard's Mauretania followed in 1907 with a nominal 68,000. She was the product of public finance as much as engineering. The government lent £2.6 million at 2.75 per cent, repayable over twenty years, in return for a guaranteed service speed of at least 24 knots, and paid an annual subsidy in addition [9]. Interest at that rate on the full sum came to £71,500 in the first year.",
+        {
+          "table": {
+            "caption": "Ships with Parsons turbines, from Parsons's 1911 table; the last two columns are calculated here [1]",
+            "head": [
+              "Ship",
+              "Displacement (tons)",
+              "Horsepower",
+              "Speed (knots)",
+              "Steam (lb per shp-hour)",
+              "Horsepower per ton",
+              "Admiralty coefficient"
+            ],
+            "rows": [
+              [
+                "Turbinia (1897)",
+                "44.5",
+                "2,300",
+                "32.75",
+                "15",
+                "51.7",
+                "192"
+              ],
+              [
+                "King Edward (1901)",
+                "650",
+                "3,500",
+                "20.48",
+                "16",
+                "5.4",
+                "184"
+              ],
+              [
+                "HMS Amethyst (1905)",
+                "3,000",
+                "14,000",
+                "23.63",
+                "13.6",
+                "4.7",
+                "196"
+              ],
+              [
+                "HMS Dreadnought (1906)",
+                "17,900",
+                "24,712",
+                "21.25",
+                "15.3",
+                "1.4",
+                "266"
+              ],
+              [
+                "Mauretania, Lusitania (1907)",
+                "40,000",
+                "74,000",
+                "26.0",
+                "14.4",
+                "1.9",
+                "278"
+              ]
+            ]
+          }
+        },
+        "The Admiralty coefficient, the two-thirds power of displacement multiplied by the cube of speed and divided by power, allows a rough comparison of hull and propeller together across ships of different size. It is similar for the three smaller vessels and higher for the two large ones, which reflects the lower relative resistance of long hulls. The table also corrects a common impression. Turbinia was not fast because she was economical; she carried almost 52 horsepower for each ton, nearly thirty times the ratio in Mauretania.",
+        "Direct coupling remained a compromise. Parsons considered the ordinary marine turbine suitable only for ships faster than about 16 knots, while slower ships made up two-thirds of the world's tonnage [1]. One solution was the combination system, in which piston engines took the first part of the expansion and exhausted into a low-pressure turbine. The Otaki of 1908 burned 12 per cent less coal than a sister ship with reciprocating engines alone, and Olympic and Titanic used the same principle [1]. The other was gearing. In 1908-09, after buying the cargo steamer Vespasian and testing her original engine carefully, Parsons replaced it with turbines turning at 1,400 revolutions per minute, geared to a screw shaft at 70. Steam consumption fell by 15 per cent, and by 22 per cent after a change of propeller [1, 3]. Because the hull, boilers and shafting were unchanged, this was close to a controlled experiment. It pointed to the future more clearly than the great liners did: by the time of HMS Hood, 144,000 horsepower was transmitted through gears [3]."
+      ]
+    },
+    {
+      "heading": "Evidence and debate",
+      "blocks": [
+        "Even the output of the first machine is given in different ways. Parsons called it a turbine of 10 horsepower [1]. Several obituaries give 4 kW [3], and modern accounts usually say 7.5 kW [6]. Ten horsepower is 7.46 kW, so the modern figure looks like a direct conversion of the shaft rating, while 4 kW may describe the electrical output actually obtained. The sources do not settle the matter, and the comparison is a warning against treating a converted unit as an independent measurement.",
+        "The appearance of Turbinia at the Spithead naval review on 26 June 1897 is generally told as an act of defiance by an uninvited boat. Adrian Osler, a museum curator who wrote the commemorative account for the American Society of Mechanical Engineers, held that she appeared, contrary to common belief, with the \"tacit approval of all concerned\", although her handling at speed caused comment and some anxious moments [2]. The Admiralty had in any case been kept informed of the project. The demonstration was effective publicity, but the technical case had been made two months earlier in Ewing's trials. Speeds also vary between accounts. Osler gives about 34 knots for the run, while Parsons's own table of 1911 lists 32.75 [1, 2].",
+        "A more serious dispute concerns HMS Cobra, which broke in two in the North Sea on 18 September 1901 with the loss of 67 lives, only weeks after Viper had been wrecked on rocks in fog. The court martial found that the ship had not struck anything and blamed structural weakness. The builders and turbine makers disagreed, and a later committee concluded that she was weaker than most comparable destroyers but stronger than some. A more recent proposal is that floating timber holed the hull and that flooding then overloaded it. The inquiry reports were closed for fifty years, which did not help informed discussion [11]. No finding held the turbines responsible, but both losses delayed their adoption.",
+        "Claims about efficiency need the same care. An often repeated statement credits the Fisk Street turbines with an energy efficiency of 80 per cent, about twice that of the engines they replaced [7]. As a ratio of electricity to heat this is impossible, since no steam plant of the period approached even 30 per cent. It can only refer to the fraction of the theoretically available work that was recovered, a quantity for which Parsons claimed about 75 per cent [1]. The same source calls the next largest turbine of the time a 1,500 kW unit [7], but Parsons's table includes a 3,000 kW set dated 1902 [1]. Claims to have built the largest machine depend on the makers whose records are consulted.",
+        "There is finally the question of credit. Parsons's priority in making a practical compound reaction turbine is not in doubt, but his design did not simply conquer the field. In 1911 he himself estimated that his type held over 90 per cent of marine turbines but only about half of the land turbines driving dynamos. He described the Curtis principle, in which steam from one set of nozzles passes several moving rows in succession, as the only substantial innovation since his own and de Laval's, while noting that it had been proposed by Pilbrow in 1842. By then his own firm was placing a Curtis wheel ahead of its reaction blading, because leakage past the shortest blades made pure reaction inefficient at the high-pressure end [1]. The large turbine of the twentieth century was a hybrid. It combined a supersonic nozzle associated with de Laval, velocity compounding from Curtis, pressure compounding from Rateau and Parsons, and the condenser that Watt had introduced for a different kind of engine."
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "Enthalpy drop",
+      "def": "The decrease in a flowing fluid's internal energy plus pressure-volume energy between two points, which in a nozzle appears as kinetic energy."
+    },
+    {
+      "term": "Impulse stage",
+      "def": "A turbine stage in which the whole pressure drop occurs in fixed nozzles and the moving blades only turn the jet."
+    },
+    {
+      "term": "Reaction stage",
+      "def": "A turbine stage in which part of the pressure drop, half in Parsons's design, occurs within the moving blades themselves."
+    },
+    {
+      "term": "Compounding",
+      "def": "The division of a turbine's total pressure or velocity drop among several successive rows of blades so that blade speeds can be moderate."
+    },
+    {
+      "term": "Superheat",
+      "def": "The amount by which steam is heated above its saturation temperature at a given pressure."
+    },
+    {
+      "term": "Cavitation",
+      "def": "The formation of vapour-filled cavities in a liquid where the local pressure falls to the vapour pressure, causing loss of thrust and often damage."
+    },
+    {
+      "term": "Slip",
+      "def": "The proportion by which a propeller's actual advance through the water is less than its pitch multiplied by its revolutions."
+    },
+    {
+      "term": "Shaft horsepower",
+      "def": "The power transmitted by a rotating shaft, measured from its twist and speed and not from pressures inside an engine."
+    }
+  ],
+  "check": [
+    {
+      "q": "Why does dividing the expansion among many rows reduce the blade speed required?",
+      "a": "The velocity generated in each row varies as the square root of its share of the enthalpy drop",
+      "wrong": [
+        "The steam becomes denser as it passes each successive row",
+        "Friction in the rows removes most of the energy before it reaches the blades",
+        "The mass flow is divided equally among the rows"
+      ],
+      "why": "With 100 equal rows the velocity in each is one-tenth of that produced by a single expansion, and the best blade speed falls in proportion."
+    },
+    {
+      "q": "What did Parsons's shaft dynamometer establish during the early trials of Turbinia?",
+      "a": "The turbine was producing nearly its design power, so the loss lay in the propeller",
+      "wrong": [
+        "The boiler could not supply enough steam for the turbine",
+        "The hull resistance was far greater than the models had predicted",
+        "The radial-flow turbine was delivering only half its design power"
+      ],
+      "why": "It showed 960 horsepower against a theoretical 1,000, which directed attention to the screw and to cavitation."
+    },
+    {
+      "q": "Why was the Vespasian trial of geared turbines especially persuasive?",
+      "a": "The original engine was tested first and the hull, boilers and shafting were left unchanged",
+      "wrong": [
+        "The ship was faster than any other cargo vessel of the time",
+        "The turbines drove the propeller directly without intermediate machinery",
+        "The trial was carried out by the Admiralty with a warship hull"
+      ],
+      "why": "Holding everything but the engine constant made the 15 per cent saving attributable to the geared turbines."
+    },
+    {
+      "q": "Why can the 80 per cent efficiency quoted for the Fisk Street turbines not be a thermal efficiency?",
+      "a": "No steam plant of the period converted even 30 per cent of its heat into electricity",
+      "wrong": [
+        "Vertical turbines cannot be used with a condenser",
+        "The turbines drove alternating-current generators",
+        "The figure was measured without superheated steam"
+      ],
+      "why": "The number is plausible only as the fraction of theoretically available work recovered by the turbine."
+    }
+  ],
+  "discussion": [
+    "Parsons's patent was extended because the invention took many years to become profitable. Should the length of patent protection depend on how long an invention takes to reach the market?",
+    "How far was the turbine's success on land a result of its efficiency, and how far a result of the electrical industry's wish to concentrate generation in large units?",
+    "What does the persistence of the uninvited-guest version of the Spithead story suggest about how engineering achievements are remembered?"
+  ],
+  "sources": [
+    {
+      "title": "The Steam Turbine (The Rede Lecture, 1911), by Charles A. Parsons",
+      "publisher": "Cambridge University Press, 1911; Wikisource transcription",
+      "url": "https://en.wikisource.org/wiki/The_Steam_Turbine"
+    },
+    {
+      "title": "Turbinia (landmark brochure by Adrian Osler, 1981)",
+      "publisher": "Tyne and Wear County Council Museums and American Society of Mechanical Engineers",
+      "url": "https://www.asme.org/wwwasmeorg/media/ResourceFiles/AboutASME/Who%20We%20Are/Engineering%20History/Landmarks/73-Turbinia-1897.pdf"
+    },
+    {
+      "title": "Charles Algernon Parsons (biography with 1931 obituaries)",
+      "publisher": "Grace's Guide to British Industrial History",
+      "url": "https://www.gracesguide.co.uk/Charles_Algernon_Parsons"
+    },
+    {
+      "title": "Steam turbine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Steam_turbine"
+    },
+    {
+      "title": "Gustaf de Laval",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gustaf_de_Laval"
+    },
+    {
+      "title": "Charles Algernon Parsons",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Charles_Algernon_Parsons"
+    },
+    {
+      "title": "Fisk Generating Station",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fisk_Generating_Station"
+    },
+    {
+      "title": "Interview with Harold Platt, Great Projects",
+      "publisher": "PBS",
+      "url": "https://www.pbs.org/greatprojects/interviews/platt_2.html"
+    },
+    {
+      "title": "RMS Mauretania (1906)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/RMS_Mauretania_(1906)"
+    },
+    {
+      "title": "HMS Dreadnought (1906)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HMS_Dreadnought_(1906)"
+    },
+    {
+      "title": "HMS Cobra (1899)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HMS_Cobra_(1899)"
+    },
+    {
+      "title": "HMS Viper (1899)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HMS_Viper_(1899)"
+    }
+  ]
+}

@@ -24,6 +24,8 @@ Reported by the writers. Nothing here has been confirmed yet.
 - railways 12: 1.5 million bison "hides" shipped in 1872-73; Wikipedia says bison.
 - steam-engine 09: says Pickard's patent covered crank and flywheel; Ferguson, from the specifications, says it claimed only counterweights. Implies Albion Mill's engines (1786) had governors; Watt's first dates from 1788.
 - steam-engine 12: says Papplewick's engine drove the machinery and gave independence from water; the local history says it supplemented the wheel and disappointed.
+- steam-engine 17: Turbinia "had not been invited"; the ASME/Tyne and Wear brochure says "tacit approval of all concerned".
+- steam-engine 20: Watt engines using "a quarter of the coal"; Crafts's figures give about 42%. Newcomen's 1712 engine as the first; Nuvolari et al. think Wheal Vor, 1710, highly likely.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -67,3 +69,8 @@ Reported by the writers. Nothing here has been confirmed yet.
 - steam-engine 09: 71 words over target; Whitbread engine rating; Albion Mill fire date, cause and loss; Boulton & Watt engine totals (449-479).
 - steam-engine 11: Cruquius gallons (US or imperial); Lean's Reporter start (1810 or 1811).
 - steam-engine 12: 75 words over target; Papplewick engine 1785 or 1786; Shudehill engine type; Centennial Corliss 36 rpm is a labelled assumption; Murrays' engine list may be incomplete.
+- steam-engine 17: first turbine's rating and the patent extension vary by source (both flagged in the text).
+- steam-engine 18: cycle table is the writer's own IAPWS-IF97 calculation: recompute it.
+- steam-engine 18-20: some worked-example inputs are uncited (salt heat capacity, coal heating value, 94 lb bushel).
+- steam-engine 19: Fervo figures rest on a poorly sourced Wikipedia page; 2026 items will date.
+- steam-engine 20: Selgin and Turner read as abstract only; Boldrin and Levine, Jevons and Cipolla/Wrigley not read directly.
