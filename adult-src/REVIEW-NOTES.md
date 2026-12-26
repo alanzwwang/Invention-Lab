@@ -29,6 +29,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - steam-engine 06: no source found for "10 gallons a stroke".
 - steam-engine 07: "quarter of the coal" holds against common Newcomen engines, about half against Smeaton's best (see also chapter 20).
 - steam-engine 08: says Boulton and Watt took Jonathan Hornblower to court; the defendant was his brother Jabez, with Maberly (National Archives). "Roughly 496 engines" exceeds modern counts (449 or 479).
+- railways 04: a horse pulling "perhaps a couple of tons" on the tramroad; Wikipedia's Merthyr Tramroad gives one horse about five trams of at least 2 tons each. Leaves out the earlier run of 13 February 1804.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -81,3 +82,8 @@ Reported by the writers. Nothing here has been confirmed yet.
 - steam-engine 05: Savery's patent date, 2 or 25 July 1698.
 - steam-engine 07: month of Watt's condenser idea (usually May 1765; an April letter already claims success).
 - steam-engine 08: Boldrin-Levine and Selgin-Turner known only from an excerpt and abstracts; Burke's opposition to the 1775 Act rests on Smiles alone. Engine totals must agree with chapter 09.
+- railways 01-04: most pages read as summaries, so check the short quotations.
+- railways 01: Raepsaet article only partly readable (figures come through Wikipedia); Pettegrew read as abstract only.
+- railways 02: horse-load, waggon-weight and slope figures are a labelled model; Merstham line falling towards Croydon is inferred.
+- railways 03: Cugnot's pension, vehicle weight and crash date differ by source; Selgin and Turner read as abstract only.
+- railways 04: Penydarren's 40 psi rests on 1858 recollections; engine home the same evening or next day (text says next day); other inputs are stated assumptions.
