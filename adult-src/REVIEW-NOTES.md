@@ -2,6 +2,9 @@
 
 Reported by the writers. Nothing here has been confirmed yet.
 
+## On hold
+- rockets 01-04 (advanced edition): not written. A safety filter stopped the writer during chapter 01 (26 December 2026). Do not retry or reword around it; Alan decides what happens to these chapters.
+
 ## Possible mistakes in the family edition (check, then fix at the end)
 - printing-press 04: papermaking entering Europe through Sicily; Johns (Oxford, 2018) finds no evidence of papermaking in Muslim Sicily. Fabriano's water-driven hammers are disputed (Burns); first clear water-powered mill is Xativa, 1282.
 - printing-press 05: "about thirty" carvers for the Tripitaka Koreana looks too few; "around 52 million characters" is the blocks' capacity, not a count.
@@ -82,6 +85,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - automobile 13: convoy "a few days" late; Wikipedia says about seven.
 - automobile 15: says every petrol starter finished Paris-Rouen; Wikipedia's results conflict on one retirement's engine type.
 - automobile 19: says ALVINN (1988) learned by watching a human drive; Pomerleau's 1988 paper says it was trained on simulated road images. Leaves out Waymo's November 2026 freeway suspension.
+- rockets 01: says the aeolipile "remained a wonderful demonstration"; its purpose is disputed (Keyser 1990). Torricelli's experiment 1643 or 1644.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
