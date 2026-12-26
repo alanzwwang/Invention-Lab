@@ -1,0 +1,325 @@
+{
+ "n": 16,
+ "title": "Observatories in Orbit: The Hubble Space Telescope as Instrument, Institution and Case Study",
+ "when": "1946 – today",
+ "abstract": "Placing a telescope in orbit removes the absorption, turbulence and much of the background light of the atmosphere, but it multiplies cost and makes error hard to correct. This chapter examines how that exchange worked in practice, with the Hubble Space Telescope as the main case. It outlines the physical argument first made systematically by Lyman Spitzer in 1946, the smaller satellites that preceded Hubble, and the political process that fixed its size, its partners and its dependence on the Space Shuttle. The report of the Allen Board is used to reconstruct how a primary mirror was polished very accurately to the wrong shape, and why contrary measurements were set aside. The repair of 1993, the later servicing missions and three major results, the Deep Field, the Hubble constant and cosmic acceleration, are assessed quantitatively. The final section considers disagreements over responsibility, cost, servicing by astronauts and the attribution of discoveries.",
+ "sections": [
+  {
+   "heading": "The physical case for leaving the atmosphere",
+   "blocks": [
+    "In 1946 the astrophysicist Lyman Spitzer set out the advantages of an observatory beyond the atmosphere, more than a decade before any satellite had flown. He gave two principal reasons, which have not changed since: resolution would be limited by the optics and not by turbulence, and infrared and ultraviolet light absorbed by the air would become observable [3]. A third, the lower background, proved equally important. The night sky seen from the ground is not black. The upper atmosphere glows faintly, and at infrared wavelengths the air and the telescope itself radiate strongly.",
+    "The gain in resolution can be stated in figures. The diffraction limit is 1.22 λ / D. For an aperture of 2.4 m this is 0.058 arcsecond in green light at 550 nm, 0.013 at 122 nm in the far ultraviolet, and 0.17 at 1.6 micrometres in the near infrared. Images from the ground, without correction, are typically between 0.5 and 1 arcsecond wide. The Allen Board, in describing the purpose of Hubble, noted that it was the first space telescope designed specifically to overcome atmospheric blurring, earlier ones having been intended to open new wavelength bands, and that it promised images ten times sharper than the best from the ground [2].",
+    "For faint point-like objects seen against a background, the exposure time needed varies as the square of image width divided by the square of aperture. An orbiting telescope with images ten times narrower than those of a ground-based one could therefore match, for this kind of work, a ground-based aperture ten times larger, before any allowance for the darker sky. The advantage does not extend to everything. For spectroscopy of bright objects, or for extended sources much larger than the blur, collecting area is what matters, and an aperture of 2.4 m is modest. The case for a space telescope is always a case for particular observations.",
+    "Orbit also imposes constraints that the simple argument omits. The period of a circular orbit follows from its size.",
+    {
+     "eq": "T = 2π · √( a³ / (G·M) )",
+     "where": "T is the orbital period, a the radius of the orbit measured from the centre of the Earth, G the gravitational constant and M the mass of the Earth"
+    },
+    "At an altitude of 540 km, a is about 6,910 km and T is 5,720 seconds, or 95 minutes. From that height the Earth covers about 30 per cent of the sky, so most targets are hidden for part of every circuit and long exposures must be assembled from pieces. The telescope passes from sunlight to shadow and back some fifteen times a day, with corresponding changes of temperature. The low orbit was accepted because the telescope had to stay within reach of the Space Shuttle. Later observatories that did not need the Shuttle for maintenance were generally sent much farther away."
+   ]
+  },
+  {
+   "heading": "Learning by smaller missions",
+   "blocks": [
+    "Hubble was the outcome of two decades of less ambitious work. Sounding rockets gave a few minutes above the atmosphere at a time, enough to detect the ultraviolet and X-ray emission of the Sun and, in 1962, an unexpectedly strong X-ray source in Scorpius. Satellites turned glimpses into surveys. NASA's second Orbiting Astronomical Observatory, launched in 1968, was a success after the failure of the first, and Nancy Grace Roman, who directed the agency's astronomy programme, used its results to argue publicly for something larger [6].",
+    "In X-ray astronomy the decisive step was Uhuru, launched from the San Marco platform off Kenya on 12 December 1970. It was the first satellite devoted entirely to celestial X-ray sources. Its detectors were simple proportional counters with a combined area of 0.084 m², sensitive between 2 and 20 kiloelectronvolts, and it scanned the sky as it turned. The final catalogue contained 339 sources, among them binary stars, supernova remnants, active galaxies and clusters of galaxies, and the mission discovered diffuse emission from gas within such clusters [7]. Much of the ordinary matter in a cluster of galaxies is in this hot gas, which is invisible to optical telescopes. The result supported the view that observation at new wavelengths does more than add detail to known objects.",
+    "These missions also established techniques on which a large telescope would depend: stabilising a spacecraft on a star, managing heat, protecting optics from contamination, and running an observatory for distant users. Roman's contribution was largely of this institutional kind. She formed a steering group that brought astronomers and NASA engineers together in 1971, invested in detector development that led to the use of charge-coupled devices on Hubble, and helped to arrange that scientific operations would be conducted by a separate Space Telescope Science Institute and not within NASA itself [6]. The last decision was contested at the time. It gave the community of users a direct voice in how observing time was awarded and how data were kept."
+   ]
+  },
+  {
+   "heading": "Financing and design: how the telescope became what it was",
+   "blocks": [
+    "NASA's plans of 1968 called for a telescope with a 3 m mirror, to be launched in 1979. In 1974 Congress removed all funding. The astronomers' response was a coordinated campaign of letters, visits and reports, and part of the budget, about half of what had first been sought, was restored. An episode in the following years shows how deliberate the politics could be. When the NASA Administrator proposed a token sum of $5 million for 1977, a senior official, Noel Hinners, preferred to ask for nothing, in the expectation that a complete omission would stir astronomers to lobby harder. Congress approved $36 million for 1978 [3].",
+    "The price of approval was a smaller instrument and more partners. The mirror was reduced from 3 m to 2.4 m, and a precursor telescope of 1.5 m was dropped. The European Space Agency contributed an instrument, the solar arrays and staff, and in return European astronomers were guaranteed at least 15 per cent of the observing time [3]. The reduction in aperture cost 36 per cent of the collecting area and a fifth of the resolution. It also brought the mirror within the range of sizes with which American contractors had experience, and simplified the fit to the Shuttle's cargo bay.",
+    "Work was divided among many organisations. The Marshall Space Flight Center managed development, and the Goddard Space Flight Center was responsible for the instruments and for operations. Lockheed built the spacecraft and Perkin-Elmer the optical assembly [2]. The arrangement spread both work and political support, but it meant that nobody outside Perkin-Elmer was routinely looking at the test data for the mirror. By 1981 the estimated cost of that firm's contract had risen several-fold, the schedule had slipped, the fine guidance sensors were in technical trouble, and the whole programme was under threat of cancellation [2]. This is the setting in which the mirror was finished.",
+    "Launch had been planned for 1983. Delays at Perkin-Elmer moved it to 1986, and the loss of the Shuttle Challenger in January of that year postponed it again. Storage in a clean room, with the staff retained, cost about $6 million a month [3]. Over the 51 months between the accident and the launch on 24 April 1990 that amounts to some $300 million. By launch the project had absorbed about $4.7 billion in the prices of 2010 [3]."
+   ]
+  },
+  {
+   "heading": "The primary mirror: anatomy of an error",
+   "blocks": [
+    "Hubble is a Ritchey-Chrétien telescope, in which both mirrors are hyperboloids. Such a surface cannot be tested directly in the way that a sphere can, because the light it reflects from a nearby point source does not return to a single focus. Opticians therefore insert a set of auxiliary lenses or mirrors, called a null corrector, that makes a perfect hyperboloid look like a perfect sphere. Any departure then shows as a distortion of a pattern of fringes. The null corrector acts as the template, and if it is wrong the mirror will be polished to match the error.",
+    "Perkin-Elmer had designed a new form of null corrector, using two small mirrors and a lens, whose performance could be calculated from the spacings of its parts. The spacings had to be right to 10 micrometres. They were set with rods of Invar, an alloy that hardly expands with temperature, by focusing a beam of light on the polished end of the rod. To help with centring, a cap with a small opening had been fitted over the end, coated so as not to reflect. A little of the coating had broken away. According to the Board's reconstruction, which it tested in the laboratory, the operator focused on the bare metal of the cap and not on the end of the rod. As a result the lens was placed about 1.3 mm too far from the lower mirror. When the adjustment screws proved too short to reach this position, spacers were added [2].",
+    "The mirror was then polished to agree with its template to better than 0.014 wavelength, an accuracy that exceeded the contract. It was one of the most precisely made mirrors of its size, but the shape was wrong. The edge was too low by about 2.2 micrometres [3], and the resulting wavefront error was about 0.4 wavelength root-mean-square at 632.8 nm, ten times the tolerance [2]. The defect was spherical aberration: rays from the outer parts of the mirror come to a focus at a different point from rays near the centre, and no position of the detector is right for both.",
+    {
+     "table": {
+      "caption": "Specified and achieved optical performance of Hubble before repair, and the accuracy of the three test devices, from the report of the Board of Investigation [2]",
+      "head": [
+       "Quantity",
+       "Specified or claimed",
+       "Found in 1990"
+      ],
+      "rows": [
+       [
+        "Radius containing 70 per cent of the light of a star",
+        "0.1 arcsecond",
+        "0.7 arcsecond"
+       ],
+       [
+        "Wavefront error of primary mirror at 632.8 nm (rms)",
+        "within about one-tenth of the error found",
+        "about 0.4 wavelength"
+       ],
+       [
+        "Agreement of mirror with reflective null corrector (rms)",
+        "better than 0.014 wavelength",
+        "consistent with records"
+       ],
+       [
+        "Spacing of lens in reflective null corrector",
+        "correct to 0.01 mm",
+        "wrong by about 1.3 mm"
+       ],
+       [
+        "Refractive null corrector",
+        "regarded as unreliable",
+        "accurate to 0.02 wavelength"
+       ],
+       [
+        "Inverse null corrector",
+        "regarded as unreliable",
+        "accurate to 0.14 wavelength"
+       ]
+      ]
+     }
+    },
+    "The consequence for science can be estimated from the first row. If the light is spread over a circle seven times wider, it covers 49 times the area of background. For a faint source the signal-to-noise ratio falls by about a factor of seven, and the exposure needed to recover it rises by 49. Bright objects suffered less, since the images retained a sharp core and computer processing could remove much of the halo. Hubble was thus never useless between 1990 and 1993. The faint extragalactic work that had been its main justification was the part most seriously damaged.",
+    "The report's most striking finding is that the error had been seen. An inverse null corrector, a device made to imitate a perfect mirror and used to align the apparatus, showed the characteristic fringes of spherical aberration each time. A second, refractive null corrector, employed to measure the radius of the finished mirror, showed it too. Both results were put down to faults in the checking devices, because the staff regarded the reflective corrector as certified and the others as not [2]. In fact both were accurate enough to detect an error of this size. The mistake was one of logic more than of optics. An instrument that is too coarse to confirm the final figure may still be quite good enough to expose a gross blunder."
+   ]
+  },
+  {
+   "heading": "Why the warnings were not heard",
+   "blocks": [
+    "The Board traced the failure to organisation. The designers of the test equipment were not involved in its use. Fabrication belonged to a separate division whose metrology area was closed even to the quality-assurance staff, who in any case reported to the project manager and had no optical expertise. Some members of the division were worried by the inconsistent data, but the Board found no sign that their concern was formally expressed outside it. Records of the spacers were missing. The programme had been planned from the beginning to rely on a single instrument, and NASA had accepted that plan [2].",
+    "A complete test of the assembled telescope at full accuracy was considered too expensive, since it would have required another flat mirror as large as the primary, at a cost comparable with that of the optical assembly itself. The Board agreed that such a test would have been hard to justify, but observed that a much cruder one would have been sufficient to reveal an error of this magnitude [2]. A further opportunity was already paid for. Eastman Kodak had made a second primary mirror under contract, tested in a different way, and the Board believed that it had the correct shape. Neither the mirror nor its test equipment was used as a cross-check. Competition between the two firms had restricted the exchange of information [2].",
+    "Three general principles follow, and engineers have cited the case for them ever since. First, precision is not accuracy: a small scatter of results around the template said nothing about whether the template was right. Second, independent methods are worth more than repetitions of the best method. Third, a discrepancy between a trusted and a less trusted instrument is evidence that something is wrong, and does not show which of them it is. The Board added a remark about conditions. Cost and schedule pressures drew the attention of managers away from an item on which the entire mission depended, and a final review of the data was abandoned when the team was reassigned to save money [2]."
+   ]
+  },
+  {
+   "heading": "Repair and renewal in orbit",
+   "blocks": [
+    "The flaw was announced in late June 1990. The reaction was severe: one senator called the telescope a \"technoturkey\", and a newspaper a \"$2.1 billion lemon\" [1]. A panel led by Holland Ford and Robert Brown at the Science Institute considered the possibilities for repair. They included deforming the primary mirror by mechanical force or heat, coating it to change its shape, replacing the secondary mirror and fitting a correcting element across the front of the tube. Most were judged inadequate or dangerous either to the telescope or to astronauts [1]. The chosen solution placed corrections of equal and opposite sign inside the instruments. It was possible only because the original test apparatus had been left untouched and the error could be measured exactly.",
+    "A new camera, already under construction as a replacement, was given relay mirrors with the correction built in. For three other instruments a device called COSTAR put ten small mirrors in the beam, at the cost of removing a photometer to make room. During the flight of December 1993 five spacewalks were made in two alternating teams, in which gyroscopes, solar arrays and electronics were replaced as well [1]. The solar arrays had been bending each time the telescope entered or left sunlight, which disturbed its pointing. The first corrected pictures were released in January 1994. The estimated cost of the mission, about $500 million, was a third of the $1.5 billion that NASA's history gives for building the telescope [1].",
+    "Four more visits followed, in 1997, 1999, 2002 and 2009. By the last, all the original instruments had been replaced by ones with their own correction, and COSTAR was brought back to Earth [3]. Servicing changed the character of the observatory. A satellite normally flies with technology fixed several years before launch, and Hubble instead received detectors several generations newer than its first. Its performance for survey imaging improved many times over while the mirror, still the wrong shape, remained the same.",
+    "The final mission was nearly not flown. After the loss of Columbia in 2003 NASA's Administrator, Sean O'Keefe, cancelled it on grounds of safety, since a crew at Hubble's orbit could not take refuge in the International Space Station. A robotic alternative was studied and found impracticable, a committee of the National Academies recommended keeping a Shuttle mission possible, and the decision was later reversed [3]. The dispute raised a question with no technical answer: what risk to life is acceptable for a scientific instrument, and who should decide."
+   ]
+  },
+  {
+   "heading": "What the telescope measured",
+   "blocks": [
+    "Hubble's scientific output is large by any count: more than 1.7 million observations, and about 23,000 refereed papers by early 2024 [12]. Three results show different ways in which its specific advantages were used. The first was a survey. In December 1995 the director of the Science Institute used his discretionary time to observe one small, apparently empty field for ten days. The 342 exposures through four filters amounted to about 141 hours. The field was about 2.6 arcminutes across, roughly one 24-millionth of the sky, and it contained about 3,000 galaxies [8].",
+    "If that field is typical, the whole sky holds at least 3,000 × 24 million, or about 7 × 10¹⁰ galaxies as bright as the faintest recorded. The number is a lower limit, since smaller and more distant systems are missed. The value of the exposure lay also in depth of time. Because light from the faintest objects had been travelling for most of the age of the universe, the image contained galaxies at many stages, and their irregular shapes and small sizes could be compared statistically with those of nearby systems. It became a common resource for observatories working at other wavelengths, which gave the field much of its scientific worth.",
+    "The second result was a calibration. Determining the Hubble constant to within 10 per cent had been designated a key project before launch [3]. The team led by Wendy Freedman observed Cepheid variables in galaxies too distant for ground-based telescopes to resolve them reliably, used these to calibrate five other distance indicators, and combined the results into a value of 72 ± 8 km/s per megaparsec [9]. The separate methods gave 71, 71, 70, 72 and 82, with quoted systematic errors of between 6 and 9 [9]. Agreement between methods with different weaknesses was more persuasive than the small random errors of any single one. The earlier dispute between values near 50 and values near 100 was effectively ended.",
+    "The third concerned the expansion itself. In 1998 two teams reported observations of type Ia supernovae, which can be standardised as distance indicators. The paper by Adam Riess and colleagues combined 16 distant supernovae with 34 nearby ones, and found the distant ones 10 to 15 per cent farther away than expected in a universe of low density without a cosmological constant [10]. The effect is small.",
+    {
+     "eq": "Δm = 5 · log₁₀(d₁ / d₀)",
+     "where": "Δm is the difference in magnitude, d₁ the distance inferred and d₀ the distance expected"
+    },
+    "A distance ratio of 1.10 to 1.15 corresponds to 0.21 to 0.30 magnitude, or a loss of between 17 and 24 per cent in brightness. Dust, evolution of the exploding stars or selection of unusually bright examples could in principle imitate such a change, and much of the paper is devoted to showing that they do not [10]. Most of the data came from the ground. Hubble contributed accurate photometry of the most distant objects, in which the sharp images allow the light of a supernova to be separated from that of its galaxy. It is therefore more accurate to say that Hubble was essential to securing the discovery of cosmic acceleration than that it made the discovery alone."
+   ]
+  },
+  {
+   "heading": "A family of observatories",
+   "blocks": [
+    "Hubble was planned as part of a group. A report of the National Research Council in 1979 recommended a set of major observatories covering different parts of the spectrum, and in the 1980s NASA presented four of them together as the Great Observatories, a name that helped to win and keep approval for the later ones [5]. The scientific argument was that hot gas, starlight, dust and particle acceleration appear at different wavelengths, and that the objects are best understood when they are observed simultaneously or nearly so. The political argument was that a programme is harder to cut than an isolated project.",
+    {
+     "table": {
+      "caption": "The Great Observatories [2, 3, 5, 11]",
+      "head": [
+       "Observatory",
+       "Launch",
+       "Main band",
+       "Orbit",
+       "End of operation"
+      ],
+      "rows": [
+       [
+        "Hubble",
+        "April 1990",
+        "Ultraviolet, visible, near infrared",
+        "Low Earth orbit, 611 km at launch",
+        "In operation"
+       ],
+       [
+        "Compton",
+        "April 1991",
+        "Gamma rays",
+        "Low Earth orbit",
+        "June 2000, deliberate re-entry"
+       ],
+       [
+        "Chandra",
+        "July 1999",
+        "X-rays",
+        "Elongated Earth orbit, about 14,000 to 135,000 km",
+        "In operation"
+       ],
+       [
+        "Spitzer",
+        "August 2003",
+        "Infrared",
+        "Around the Sun, trailing the Earth",
+        "January 2020"
+       ]
+      ]
+     }
+    },
+    "The four were built on different physical principles. X-rays are absorbed by a mirror that they strike directly but reflected at a very shallow angle, so Chandra uses four nested pairs of nearly cylindrical mirrors, coated with iridium, which the radiation grazes. The largest is 1.2 m in diameter, yet the effective collecting area is only 0.04 m². The resolution, 0.5 arcsecond, is the best achieved in X-rays [11]. At a wavelength of about 1.2 nm the diffraction limit of such an aperture would be about 0.0003 arcsecond. Hubble since its repair works close to its diffraction limit, whereas Chandra falls short of its own by more than a thousand times and is limited by the accuracy of its surfaces.",
+    "The projects also document a change of policy. Chandra was simplified in 1992 to save money: four of twelve planned mirrors and two of six instruments were removed [5], and it was given a high orbit beyond the Shuttle's reach, with no possibility of repair. In exchange it could observe without interruption for up to 55 hours in each circuit [11]. Spitzer was launched on an expendable rocket. NASA thus moved away from the serviceable model even as Hubble was demonstrating its benefits."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: responsibility, value and the end of the mission",
+   "blocks": [
+    "The assignment of blame for the mirror remains a matter of emphasis. The Board criticised Perkin-Elmer most heavily, for poor supervision, a closed working culture and inadequate records, but it criticised NASA too, for approving a plan that depended on one test and for lacking the expertise to question it [2]. The successor company settled with the government out of court [1]. Some accounts treat the affair as the negligence of a contractor. Others see a predictable result of underfunding, in which a project approved at an unrealistically low price is forced to economise on the checks that would protect it. The documentary record is incomplete, as the Board itself complained, and its explanation of how the lens came to be misplaced is described as the most likely one and not as proven [2].",
+    "The value for money of the whole undertaking is debated on several levels. Cumulative spending has been estimated at $11.3 billion in the prices of 2015 [3]. Critics observe that the cost of the servicing flights, had it been charged fully to the telescope, might have paid for replacement satellites launched on ordinary rockets, each with a newer design. Defenders reply that such replacements would probably not have been funded, that instruments were renewed at a pace no satellite series has matched, and that the experience in orbit benefited other programmes. NASA itself presented the 1993 repair as evidence that the assembly of a space station was feasible [1]. The comparison depends on how one prices Shuttle flights and on what would otherwise have been done with the money, neither of which can be determined by experiment.",
+    "Counting papers is an uncertain measure of merit, but demand for the telescope is a simpler one. About 1,000 proposals are submitted each year and roughly one in five is accepted [12]. The archive has grown into a second instrument, from which data are regularly used for purposes that the original observers did not foresee. These benefits come from deliberate policies on access and curation as much as from the optics.",
+    "Hubble's results have also created problems. The local measurement of the expansion rate, refined with Hubble and later instruments, gives a value several units higher than that inferred from the microwave background, and the disagreement now exceeds the stated errors. The Key Project's uncertainty of 11 per cent was too large to show it. A more precise instrument has thus reopened a question that seemed closed, and whether the cause is unknown physics or an undetected systematic effect is not agreed.",
+    "The telescope is ageing. In June 2024 NASA decided to operate it with one gyroscope and to hold another in reserve. The change does not reduce the quality of most observations, but the telescope takes longer to turn and lock on to a target and cannot follow objects closer than Mars [4]. Drag from the thin upper atmosphere lowers the orbit slowly, and estimates of uncontrolled re-entry range from the late 2020s to about 2040. A proposal for a privately financed visit was declined in 2024 because of the risk of damaging the observatory [3]. The choice between raising the orbit, controlled disposal and simple decline is an ordinary problem of old infrastructure in an unusual place. Hubble was designed on the assumption that people would keep returning to it. How long it lasts without them will be a test of how much of its success depended on that assumption."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Null corrector",
+   "def": "An auxiliary optical system that makes a correctly shaped aspheric mirror appear spherical in a laboratory test."
+  },
+  {
+   "term": "Spherical aberration",
+   "def": "An error in which light from the edge and the centre of a mirror or lens is focused at different distances."
+  },
+  {
+   "term": "Encircled energy",
+   "def": "The fraction of the light of a point source that falls within a circle of given radius."
+  },
+  {
+   "term": "Hyperboloid",
+   "def": "The surface formed by rotating a hyperbola, used for both mirrors of a Ritchey-Chrétien telescope."
+  },
+  {
+   "term": "COSTAR",
+   "def": "The set of small corrective mirrors installed in 1993 to compensate for the error of Hubble's primary mirror in three instruments."
+  },
+  {
+   "term": "Grazing incidence",
+   "def": "Reflection of radiation at a very shallow angle to a surface, which allows X-rays to be focused by mirrors."
+  },
+  {
+   "term": "Discretionary time",
+   "def": "Observing time that the director of an observatory may allocate outside the normal selection process."
+  },
+  {
+   "term": "Type Ia supernova",
+   "def": "A class of stellar explosion with a nearly uniform peak luminosity that can be corrected for use as a distance indicator."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why did the very accurate polishing of Hubble's mirror produce a faulty telescope?",
+   "a": "The mirror matched a testing device whose lens was misplaced by about 1.3 mm",
+   "wrong": [
+    "The mirror sagged under its own weight in orbit",
+    "The glass was scratched during launch",
+    "The secondary mirror was made of the wrong material"
+   ],
+   "why": "The null corrector acted as the template, so its error was copied precisely into the mirror."
+  },
+  {
+   "q": "How did the Allen Board explain the neglect of contrary test results?",
+   "a": "Two less trusted devices showed the error but were assumed to be faulty themselves",
+   "wrong": [
+    "The results were classified and could not be read",
+    "No other tests of any kind had been made",
+    "The results arrived only after launch"
+   ],
+   "why": "Both the inverse and the refractive null correctors revealed spherical aberration, and both were later found accurate enough to do so."
+  },
+  {
+   "q": "Before the repair, 70 per cent of a star's light fell within 0.7 arcsecond and not 0.1. By about how much did this lengthen the exposure for a faint source against the sky?",
+   "a": "About 49 times",
+   "wrong": [
+    "About 7 times",
+    "About 0.7 times",
+    "About 1.4 times"
+   ],
+   "why": "The background collected rises with the area, 7² = 49, and in the background-limited case exposure time rises in the same proportion."
+  },
+  {
+   "q": "What was Hubble's main contribution to the 1998 evidence for cosmic acceleration?",
+   "a": "Accurate photometry of some of the most distant supernovae, to complement ground-based data",
+   "wrong": [
+    "It discovered all the supernovae used",
+    "It measured the cosmic microwave background",
+    "It observed only the nearby comparison supernovae"
+   ],
+   "why": "Most data came from the ground, while Hubble's sharp images separated faint supernovae from the light of their host galaxies."
+  }
+ ],
+ "discussion": [
+  "Was it reasonable for NASA to accept a plan that relied on a single optical test, given what was known about cost and schedule at the time?",
+  "Would a series of cheaper, unserviced satellites have been a better investment than one serviced observatory, and how could the question be answered?",
+  "Who should decide whether the scientific value of an instrument justifies risking the lives of the people who maintain it?"
+ ],
+ "sources": [
+  {
+   "title": "SP-4219, chapter 16: the Hubble Space Telescope servicing mission",
+   "publisher": "NASA History Office",
+   "url": "https://www.nasa.gov/history/SP-4219/Chapter16.html"
+  },
+  {
+   "title": "The Hubble Space Telescope Optical Systems Failure Report (Allen Board, November 1990)",
+   "publisher": "NASA Technical Reports Server",
+   "url": "https://ntrs.nasa.gov/api/citations/19910003124/downloads/19910003124.pdf"
+  },
+  {
+   "title": "Hubble Space Telescope",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope"
+  },
+  {
+   "title": "NASA to Change How It Points Hubble Space Telescope (June 2024)",
+   "publisher": "NASA",
+   "url": "https://science.nasa.gov/missions/hubble/nasa-to-change-how-it-points-hubble-space-telescope/"
+  },
+  {
+   "title": "Great Observatories program",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Great_Observatories_program"
+  },
+  {
+   "title": "Nancy Grace Roman",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nancy_Grace_Roman"
+  },
+  {
+   "title": "The Uhuru Satellite",
+   "publisher": "NASA High Energy Astrophysics Science Archive Research Center",
+   "url": "https://heasarc.gsfc.nasa.gov/docs/uhuru/uhuru.html"
+  },
+  {
+   "title": "Hubble Deep Field",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hubble_Deep_Field"
+  },
+  {
+   "title": "Final Results from the Hubble Space Telescope Key Project to Measure the Hubble Constant (Freedman et al., 2001)",
+   "publisher": "The Astrophysical Journal, arXiv",
+   "url": "https://arxiv.org/abs/astro-ph/0012376"
+  },
+  {
+   "title": "Observational Evidence from Supernovae for an Accelerating Universe and a Cosmological Constant (Riess et al., 1998)",
+   "publisher": "The Astronomical Journal, arXiv",
+   "url": "https://arxiv.org/abs/astro-ph/9805201"
+  },
+  {
+   "title": "Chandra X-ray Observatory",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Chandra_X-ray_Observatory"
+  },
+  {
+   "title": "Hubble by the Numbers",
+   "publisher": "NASA",
+   "url": "https://science.nasa.gov/mission/hubble/overview/about-hubble/hubble-by-the-numbers/"
+  }
+ ]
+}

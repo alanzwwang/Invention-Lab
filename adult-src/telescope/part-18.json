@@ -1,0 +1,353 @@
+{
+ "n": 18,
+ "title": "The James Webb Space Telescope: Cryogenic Infrared Design, Programme Failure and Scientific Return",
+ "when": "1989 – today",
+ "abstract": "The James Webb Space Telescope is at once a technical success and a standard case of failed cost estimation. This chapter treats both as parts of one history. It first derives the requirements: light from the earliest galaxies arrives in the infrared, warm optics outshine it, and a cold telescope with a mirror wider than its rocket must therefore be folded and passively cooled far from Earth. It then follows the consequences through the segmented beryllium mirror, the five-layer sunshield, the unstable orbit around the second Lagrange point and a deployment with 344 identified single-point failures. Using the 2010 independent review and later government audits, the chapter argues that the cost growth from about 1 billion to nearly 10 billion dollars had managerial and budgetary causes at least as much as technical ones. It closes with measured performance, two scientific results, and debates over early galaxies, opportunity cost and the telescope's name.",
+ "sections": [
+  {
+   "heading": "Deriving the requirement: redshift, dust and thermal glow",
+   "blocks": [
+    "The case for an infrared successor to the Hubble Space Telescope rested on a simple relation. Light emitted at one wavelength by a distant galaxy is received at a longer one, because space expands while the light travels. The ratio defines the redshift z.",
+    {
+     "eq": "λ(observed) = (1 + z) × λ(emitted)",
+     "where": "z is the redshift; λ is wavelength"
+    },
+    "Hydrogen gas between the galaxies absorbs nearly all light emitted at wavelengths shorter than the Lyman-alpha line at 121.6 nanometres when the source lies in the early universe. The spectrum of such a galaxy therefore shows a sharp edge, the Lyman break. At z = 14.3 the edge is observed at 121.6 × 15.3 = 1,860 nanometres, or 1.86 micrometres. Hubble's range ends near 2.5 micrometres and its warm mirror limits it well before that, while Webb covers 0.6 to 28.5 micrometres [2]. A telescope intended to see the first few hundred million years had to be an infrared telescope. The same choice serves other fields: long wavelengths penetrate interstellar dust, and planets and newborn stars emit much of their radiation there.",
+    "The difficulty is that every object with a temperature emits radiation. The wavelength of peak emission is about 2,898 micrometres divided by the temperature in kelvin. A mirror at 300 K peaks near 10 micrometres, in the middle of the desired band; at 45 K the peak lies near 64 micrometres. The advantage of cooling is larger than the shift in the peak suggests, because the short-wavelength side of the thermal curve falls exponentially.",
+    {
+     "eq": "B(λ,T) ∝ 1 / [ exp(14,388 / λT) − 1 ]",
+     "where": "B is the thermal emission of a surface at a fixed wavelength, λ the wavelength in micrometres, T the temperature in kelvin"
+    },
+    "At 10 micrometres a 300 K surface emits about 6 × 10¹¹ times as much as the same surface at 45 K; at 20 micrometres the ratio is still nearly a million. No increase in mirror size could compensate for such a handicap. Temperature was therefore the leading requirement and aperture the second. The achieved figures show how it was met: the segments of the primary mirror run between 35 and 55 K, the near-infrared instruments at 35 to 39 K, and the mid-infrared instrument, which needs a mechanical cooler, at 6.4 K. The result is an observatory limited at wavelengths below 12.5 micrometres by the glow of the sky itself and not by its own warmth [5].",
+    "Aperture still matters because it enters twice, in the light collected and in the sharpness of the image. When a telescope is limited by diffraction and by a uniform sky background, the time needed to reach a given faintness for a point source falls as the fourth power of the diameter. Webb is about 2.7 times as wide as Hubble [2], so at a wavelength that both could observe equally well it would be about 54 times faster. In practice the gain over earlier infrared instruments is larger, since they were either small or warm: at 2 to 3 micrometres the improvement in imaging sensitivity is about two orders of magnitude [5]."
+   ]
+  },
+  {
+   "heading": "From concept to design: aperture, mass and the fairing",
+   "blocks": [
+    "Concepts for a telescope to follow Hubble circulated from the 1980s. One of the period 1989 to 1994, called Hi-Z, was a 4-metre infrared instrument to be placed about 3 astronomical units from the Sun, where the dust that brightens the sky near Earth is thinner. In 1996 a committee known as HST and Beyond recommended a large, very cold infrared telescope. NASA, then committed under its administrator Daniel Goldin to building missions 'faster, better, cheaper', proposed a Next Generation Space Telescope of 8 metres at an estimated 500 million dollars [2]. The ambition and the estimate were set before the technology existed.",
+    "The aperture then shrank under the pressure of cost. The contract signed with TRW in 2003 for 824.8 million dollars specified a mirror of 6.1 metres; Northrop Grumman later bought TRW and became prime contractor. As built, the mirror spans 6.5 metres and collects light over 25.4 square metres, compared with about 4.0 for Hubble [2]. The project had been given its present name in 2002.",
+    "The mirror had to satisfy conflicting demands. It had to be wider than the fairing of any available rocket, so it was divided into 18 hexagons and mounted on a frame whose two side sections fold back. It had to be light. And it had to hold its shape at about 45 K although it would be made at room temperature. Beryllium was chosen because it is stiff for its weight and because its shape is stable across low temperatures; a competing design in special glass was considered and rejected. Each finished segment weighs about 20 kilograms, or about 40 with its mounting and actuators, and its back is machined into ribs about 1 millimetre thick [6]. With a polished area of 26.3 square metres shared among 18 segments, the mass is about 14 kilograms per square metre for the bare mirror. The segments of the ground-based Keck telescopes, designed under gravity in low-expansion glass, come to nearly 200.",
+    "Making such optics required an unusual cycle. A segment was polished, cooled to about minus 240 degrees Celsius, measured to see how it had deformed, and polished again at room temperature with the opposite error deliberately built in, so that it would become correct when cold. The final polishing ended in June 2011. A gold film about 100 nanometres thick provides high infrared reflectivity, with a thin layer of silica to protect it [6]. The gold on the entire mirror amounts to about 50 grams, which can be checked by multiplying the polished area by the film thickness and the density of gold.",
+    "The instruments follow from the same logic. A near-infrared camera led by the University of Arizona doubles as the sensor with which the mirror is aligned. The European near-infrared spectrograph carries an array of tiny shutters that can be opened individually, so that spectra of many objects are recorded at once; this matters because exposures on faint galaxies last for many hours and could not be repeated one galaxy at a time. A mid-infrared instrument extends the range beyond 5 micrometres and is the only one with a mechanical refrigerator, using helium. Canada supplied the guidance sensor and a further spectrograph [2]. The division of labour gave each partner a defined product and a share in the observing programme, and it also meant that no partner could withdraw without leaving a gap in the observatory.",
+    "Every segment carries six actuators that control its position and orientation and a seventh that changes its curvature; the secondary mirror has six [6]. The total, 18 × 7 + 6 = 132, corresponds to the published number of motors [2]. This capability is what distinguishes Webb from Hubble in its approach to error. Hubble's mirror was ground to a single wrong shape and nothing on board could change it. Webb's optical figure was designed to be adjusted after launch, using its own camera as the measuring device."
+   ]
+  },
+  {
+   "heading": "Passive cooling and the choice of orbit",
+   "blocks": [
+    "Earlier infrared observatories were cooled by a tank of liquid helium, which boils away and ends the mission. Webb depends on shade. Its sunshield, 21.2 by 14.2 metres when open, consists of five separated layers of aluminium-coated Kapton, a heat-resistant plastic film. The two layers nearest the Sun also carry doped silicon. Each layer reflects and re-radiates part of the heat that passes the one before it, and the gaps let that heat escape sideways to space. NASA gives the overall reduction as a factor of about one million [2].",
+    "A shield works only if the hot bodies stay on one side of it. In low orbit the Earth fills almost half of the sky and the Sun rises and sets every 90 minutes. The region around the second Lagrange point, L2, solves this. It lies on the line from the Sun through the Earth, on the far side, where the combined pull of both bodies lets a spacecraft circle the Sun in exactly one year. For a planet much lighter than its star, its distance is approximately as follows [12].",
+    {
+     "eq": "r ≈ R (μ / 3)^(1/3)",
+     "where": "r is the distance of L2 from the Earth, R the distance from Earth to Sun (149.6 million km) and μ the mass of Earth and Moon as a fraction of the total (about 3.04 × 10⁻⁶)"
+    },
+    "The formula gives r ≈ 149.6 million × 0.01005 = 1.50 million kilometres, about four times the distance of the Moon. There the Sun, Earth and Moon remain within a limited cone of directions, so one shield can block all three. The price is that nobody can visit. Webb does not rest at L2 itself. It travels on a halo orbit of about six months' period, between 250,000 and 832,000 kilometres from the point [2].",
+    "L2 is also unstable. A small displacement grows by a factor of e in about 23 days [12]. This time constant explains the operating schedule: station-keeping burns are made about every three weeks [5], before errors have grown much, and each needs only a small change of speed. Fuel for these burns and for removing accumulated spin sets the ultimate lifetime. Because the Ariane 5 rocket delivered the telescope on an accurate path, little was used for corrections, and the estimate rose from the required 10.5 years to more than 20 [5].",
+    "The shield produces a complication of its own. Sunlight exerts pressure, and on such a large surface the force does not pass exactly through the centre of mass. The resulting torque is absorbed by spinning reaction wheels, which must be unloaded from time to time with the thrusters. A trim flap, deployed on 30 December 2021, reduces the effect [2, 5]. The shield also constrains science. The telescope may not point toward the Sun or directly away from it without exposing cold surfaces, so at any moment only a band of the sky is accessible, and a given target may be observable for only part of the year."
+   ]
+  },
+  {
+   "heading": "Why the budget failed: the evidence of the reviews",
+   "blocks": [
+    "Webb's estimates rose by a factor of about ten and its planned launch moved by fourteen years. Table 1 shows the sequence.",
+    {
+     "table": {
+      "caption": "Table 1. Planned launch and life-cycle budget at different dates, in billions of US dollars of the day [2]",
+      "head": [
+       "Year of plan",
+       "Planned launch",
+       "Budget",
+       "Years to go"
+      ],
+      "rows": [
+       [
+        "1998",
+        "2007",
+        "1.0",
+        "9"
+       ],
+       [
+        "2002",
+        "2010",
+        "2.5",
+        "8"
+       ],
+       [
+        "2005",
+        "2013",
+        "3.0",
+        "8"
+       ],
+       [
+        "2008",
+        "2014",
+        "5.1",
+        "6"
+       ],
+       [
+        "2010",
+        "2015-2016",
+        "6.5",
+        "5-6"
+       ],
+       [
+        "2011",
+        "2018",
+        "8.7",
+        "7"
+       ],
+       [
+        "2019",
+        "March 2021",
+        "9.66",
+        "2"
+       ],
+       [
+        "2021",
+        "December 2021",
+        "9.70",
+        "0"
+       ]
+      ]
+     }
+    },
+    "The last column is revealing. Between 1998 and 2011 the calendar advanced thirteen years and the estimated time remaining fell by two. The pattern cannot be explained by a single accident.",
+    "In June 2010 Senator Barbara Mikulski asked for an independent review, and a panel chaired by John Casani reported in October. Its central conclusion was that the causes were 'associated with budgeting and program management, not technical performance', which it called commendable and often excellent [1]. The panel traced the failure to the formal confirmation of the project in July 2008. The budget then presented was not based on a current detailed estimate and left out threats that the project already knew about. An independent estimate prepared inside NASA was about half a billion dollars higher than the figure approved. Management believed that it had a 70 percent chance of launching in June 2014 for about 5 billion dollars. In the panel's judgement it had none [1].",
+    "The mechanism by which a low estimate becomes a high cost deserves attention. NASA's Goddard centre expected its projects to hold reserves of 25 percent each year. In 2009 the reserve approved for Webb was 63 million dollars against a project budget of 376 million, or 17 percent, with most of the contingency placed in later years. When problems used up the money available in a year, planned work was moved to the next. Deferral saves nothing. Teams wait for one another and tests are repeated, and the panel estimated that postponed work cost two to three times as much as originally planned [1]. Each year thus began with a larger burden than the last. A 40-million-dollar task postponed at a factor of 2.5 becomes a 100-million-dollar claim on a later budget that is itself already short.",
+    "Institutional incentives held the problem in place. The project rated itself 'red' on cost in seven of nine quarterly reports after confirmation, but headquarters read this as a weakness of the contractor and not as a sign that the estimate was wrong. NASA's independent capacity for cost analysis had lapsed more than a decade before. And Webb took about 40 percent of the astrophysics division's budget, so the officials who would have had to fund it fully were also responsible for the smaller missions that would have paid for it [1].",
+    "The panel proposed a launch in September 2015 at about 6.5 billion dollars, provided that some 250 million extra was supplied in each of the next two years [1]. That was not done in time. In July 2011 a subcommittee of the House of Representatives voted to end the project, describing it as billions over budget and poorly managed. About 3 billion had been spent and three-quarters of the hardware was in production. Congress restored the project in November with a cap of 8 billion dollars on development [2].",
+    "The new plan held until assembly. Government auditors then recorded a second phase of growth with different causes. The spacecraft took longer to integrate than expected, an anomaly appeared in vibration tests, folding and unfolding the sunshield took months more than planned, and the contractor repeatedly overestimated how soon it could reduce its workforce [4]. The sunshield tore in a practice deployment. By 2021 the total was put at 9.7 billion dollars, about twice the baseline of 2009, with a delay of more than seven years [3]. Of this, 8.8 billion was for development and 861 million for five years of operation. The European contribution of about 700 million euros, including instruments and the rocket, and the Canadian one of about 200 million Canadian dollars come on top [2]."
+   ]
+  },
+  {
+   "heading": "Deployment as a reliability problem",
+   "blocks": [
+    "An independent review in 2018 counted 344 single-point failures: steps or parts with no back-up, whose failure could end or cripple the mission [2]. The number is often quoted for dramatic effect. It is more useful as input to a calculation. If the steps are independent and each succeeds with probability p, all of them succeed with probability p raised to the power 344.",
+    {
+     "eq": "P(all succeed) = p^344",
+     "where": "p is the probability that one step succeeds, assuming that failures are independent and equally likely"
+    },
+    "With p = 0.999, which would be excellent for a mechanism used once, the chance of overall success is only 0.71. To reach 0.95 each item must achieve about 0.99985, a failure rate of 1.5 in 10,000. Such rates cannot be demonstrated by testing a single spacecraft, since proving them for one item would need thousands of trials. Confidence had to come from other sources: margins of force in motors and springs, duplicated windings and electronics, repeated trials on the ground, and the ability to stop, study the data and try again. The assumption of independence is also doubtful, because items of the same type share causes of failure. The figure expresses the scale of the task and not a true probability.",
+    "The launch took place on 25 December 2021. The sequence was arranged so that most steps could be commanded from the ground and paused. The shield's supporting structures were lowered from 28 December, its layers were then drawn tight, the secondary mirror was locked in place on 5 January 2022, and the mirror wings latched on 7 and 8 January. A burn on 24 January placed the telescope in its orbit [2]. The formal count of single-point failures then fell from 344 to 49, the remainder being items such as propulsion that every spacecraft must rely upon [5].",
+    "Alignment followed. At first each of the 18 segments formed its own image of the test star. Engineers identified the images by moving one segment at a time, brought them together, and then matched the heights of the segments to within tens of nanometres [2, 6]. Matching heights, known as phasing, is what turns eighteen telescopes of 1.3 metres into one of 6.5 metres: until it is done, the combined image is bright but no sharper than that of a single segment."
+   ]
+  },
+  {
+   "heading": "Measured performance",
+   "blocks": [
+    "The commissioning report allows predictions to be compared with results. The requirement was that images should be limited by diffraction at 2 micrometres, defined as a wavefront error of one-fourteenth of the wavelength, or about 150 nanometres. The telescope alone achieved 60 to 80 nanometres. Since correction is applied whenever the error exceeds 80, it is in practice limited by diffraction down to 1.1 micrometres. Pointing jitter is about 1 thousandth of an arcsecond per axis, against a requirement of 4 [5].",
+    {
+     "table": {
+      "caption": "Table 2. Selected requirements or predictions and results from commissioning [5]",
+      "head": [
+       "Quantity",
+       "Required or predicted",
+       "Achieved"
+      ],
+      "rows": [
+       [
+        "Wavelength at which images are diffraction-limited",
+        "2 μm",
+        "1.1 μm"
+       ],
+       [
+        "Fine-guidance noise per axis",
+        "4 mas required, 6-7 mas predicted",
+        "about 1 mas"
+       ],
+       [
+        "Propellant lifetime",
+        "10.5 years",
+        "more than 20 years"
+       ],
+       [
+        "Stray light from the sky",
+        "pre-launch model",
+        "about 20 percent lower"
+       ],
+       [
+        "Best wavefront error before and after the May 2022 impact",
+        "not specified",
+        "about 50 nm, then 59 nm"
+       ]
+      ]
+     }
+    },
+    "At 2 micrometres the diffraction radius, 1.22 λ/D, is 0.077 arcseconds. Hubble's at 0.5 micrometres is 0.052. Webb is thus not sharper than Hubble in the light that each observes best; it achieves similar sharpness at wavelengths about four times longer, and much greater sensitivity.",
+    "The least welcome result concerns micrometeoroids. Between March 2022 and January 2023, 25 impacts produced measurable changes in the mirror's surface, about 2.5 a month. One in May 2022, on the segment designated C3, was larger than expected. It degraded the segment permanently, and after realignment the best achievable error of the whole telescope was about 9 nanometres worse [5]. The damage is minor in optical terms. It led nevertheless to a new rule: since particles strike hardest from ahead, observing time spent pointed along the direction of orbital motion has been limited from the second year of operation [5]. An open telescope without a tube, a design adopted for cooling, has accepted this exposure in return.",
+    "Demand provides another measure. For the first annual cycle, astronomers requested 24,500 hours when about 6,000 were available. In the fourth, 2,377 proposals asked for 78,000 hours, roughly nine times the supply [2]. Rejection is therefore the normal outcome, and the policies of peer review have a strong influence on what the telescope discovers."
+   ]
+  },
+  {
+   "heading": "Two results and the reasoning behind them",
+   "blocks": [
+    "The first example is the atmosphere of WASP-39b, a gas giant of about 0.28 times Jupiter's mass and 1.27 times its radius, orbiting its star in 4.06 days at a temperature of about 900 degrees Celsius [11]. When the planet passes in front of the star, a little starlight filters through the edge of its atmosphere. At wavelengths that a gas absorbs, the atmosphere is opaque to a greater height, and the planet appears slightly larger. The size of the effect depends on the scale height H, the vertical distance over which pressure falls by a factor of e.",
+    {
+     "eq": "H = kT / (μ g) ;  Δ(depth) ≈ 2 Rp H / R*²",
+     "where": "k is Boltzmann's constant, T the temperature, μ the mean mass of a gas particle, g the surface gravity, Rp the planet's radius and R* the star's radius; the depth change is for one scale height"
+    },
+    "For WASP-39b, taking T = 1,170 K, hydrogen-rich gas of mean mass 2.3 atomic units and a gravity of 4.2 metres per second squared, H is about 1,000 kilometres. With a star of about 0.9 solar radii the change in depth is roughly 460 parts per million for each scale height, on top of a transit about 2 percent deep. Webb's spectrum from 3.0 to 5.5 micrometres showed carbon dioxide at 4.3 micrometres with a significance of 26 standard deviations, and the best models had ten times the Sun's proportion of heavy elements [8]. Sulfur dioxide, a product of chemistry driven by starlight, was also identified [11].",
+    "The same formula warns against extrapolation. For an Earth-like atmosphere, with H of 8.5 kilometres, seen against a star like the Sun, the signal would be 0.2 parts per million. Around a small star of 0.12 solar radii it would be about 15. Hot, light, puffy planets were the easy cases. For rocky worlds, detections approach the limits set by the instrument and by spots on the star's own surface.",
+    "The second example is the search for early galaxies. Candidates are found by photometry: an object that is absent from images at shorter wavelengths and present at longer ones may show a Lyman break. The method is efficient but fallible. An object known as CEERS-93316 was first assigned a redshift of 16.7 from its colours, and a spectrum then showed it to be at 4.9 [2]. Dusty galaxies with strong emission lines at intermediate distance can imitate the signature [9]. Spectroscopy is therefore the standard of proof.",
+    "By that standard the team of the JADES survey confirmed two luminous galaxies in 2024, at redshifts of 14.32 and 13.90, about 300 million years after the Big Bang. The more distant is resolved, with a radius of about 260 parsecs, or some 850 light-years. Because its light comes from an extended region, it is dominated by stars and not by a central black hole [7]. By late 2025 the confirmed record had moved to about 14.4, and one reviewer saw no major technical barrier to reaching a redshift of 20 [9]."
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "Three debates remain open. The first is scientific. Several surveys agree that luminous galaxies beyond redshift 10 are more numerous than most models made before Webb had predicted, by a factor of a few. Early press reports suggested that the standard cosmological model was in danger. Specialists have mostly looked for explanations in astrophysics: more efficient star formation in dense gas, stellar populations with more massive stars, brief bursts that make some galaxies temporarily bright, little dust, or a contribution from growing black holes. The review by Jorryt Matthee, from late 2025, lists changes to cosmology as a possibility but treats most explanations as astrophysical [9]. The difficulty is that several of these causes brighten a galaxy in similar ways, and the spectral lines that would separate them are shifted beyond the reach of Webb's most efficient spectrograph.",
+    "The second debate concerns opportunity cost. A headline in Nature in 2010 named Webb 'the telescope that ate astronomy' [2]. Critics argue that money for smaller missions was lost, that no community process ever approved a project at 10 billion dollars, and that the original estimate of 500 million to 1 billion secured support that an honest figure might not have. Defenders reply that the panel of 2010 found that the money had not been wasted, that no combination of cheaper missions would have had the same capability, and that the result justified the risk. The comparison with Hubble is instructive: the panel put Hubble's cost to launch at 4.7 billion dollars at 2010 prices, and 5.8 billion including the first repair [1]. On that basis Webb was expensive but not in a different class. The counterfactual, however, cannot be observed. The missions that were never proposed leave no record of what they would have found.",
+    "There is also disagreement over the lesson. One view holds that very large projects should be approved only after their technologies are mature. The panel noted that Webb had in fact spent more than 1.5 billion dollars over six years on early development, and had done it well [1]. Its failure came later, when known risks were left out of the estimate. On this reading the remedy is organisational: independent estimates with authority, reserves in the years when they are needed, and willingness to say that a portfolio cannot be carried out.",
+    "The third debate concerns the name. James Webb was NASA's administrator from 1961 to 1968, and earlier the second-ranking official at the State Department, from 1949 to 1952, when the federal government was dismissing gay and lesbian employees. From 2015 critics argued that a senior official bore responsibility for such policies, and asked for another name. NASA's historian examined more than 50,000 pages and in November 2022 reported no available evidence that directly linked Webb to actions of that kind. The report described his part in efforts to limit Congress's access to personnel files, and found no evidence that he knew of the dismissal of a NASA analyst, Clifford Norton, in 1963. NASA kept the name [10]. The remaining difference is partly one of principle. The report asked what Webb could be shown to have done. Many critics had asked a different question, namely what the head of an institution should answer for, and whether a telescope should be named after an administrator at all. Documents can settle the first question more readily than the second."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Redshift (z)",
+   "def": "The fractional increase in wavelength of light from a distant source, so that observed wavelength equals (1 + z) times emitted wavelength."
+  },
+  {
+   "term": "Lyman break",
+   "def": "The sharp drop in a distant galaxy's spectrum below the Lyman-alpha wavelength, caused by absorption in intervening neutral hydrogen."
+  },
+  {
+   "term": "Lagrange point L2",
+   "def": "The point beyond the Earth on the Sun-Earth line at which a small body can orbit the Sun with the same period as the Earth."
+  },
+  {
+   "term": "Halo orbit",
+   "def": "A looping path around a Lagrange point that is maintained by small regular manoeuvres."
+  },
+  {
+   "term": "Single-point failure",
+   "def": "A part or step with no back-up whose failure would by itself cause loss of the mission or of a major function."
+  },
+  {
+   "term": "Phasing",
+   "def": "Adjusting the relative heights of mirror segments to a small fraction of a wavelength so that their light combines coherently."
+  },
+  {
+   "term": "Life-cycle cost",
+   "def": "The total cost of a project including design, construction, launch and a stated period of operation."
+  },
+  {
+   "term": "Transmission spectroscopy",
+   "def": "Measurement of a planet's atmosphere from the wavelength-dependent dimming of its star during a transit."
+  },
+  {
+   "term": "Scale height",
+   "def": "The vertical distance over which atmospheric pressure falls by a factor of e, about 2.7."
+  }
+ ],
+ "check": [
+  {
+   "q": "According to the 2010 independent review, what was the main cause of Webb's cost growth up to that date?",
+   "a": "A flawed baseline budget and weak programme management",
+   "wrong": [
+    "Failure of the beryllium mirror technology",
+    "The price of the Ariane 5 rocket",
+    "Damage to the sunshield in testing"
+   ],
+   "why": "The panel called the technical work commendable. It blamed a confirmation budget that omitted known threats, low reserves and the deferral of work. The sunshield tears came later, in 2018."
+  },
+  {
+   "q": "Why must Webb fire its thrusters about every three weeks?",
+   "a": "The equilibrium at L2 is unstable, and small errors grow by a factor of e in about 23 days",
+   "wrong": [
+    "It must dodge the Earth's shadow each month",
+    "The Moon pulls it into a lower orbit each month",
+    "The mirror must be re-gilded in sunlight"
+   ],
+   "why": "Correcting errors before they have grown needs little fuel. If left alone, a spacecraft near L2 would drift away within months."
+  },
+  {
+   "q": "If all 344 single-point items were independent and each had a success probability of 0.999, what would be the chance that all succeeded?",
+   "a": "About 71 percent",
+   "wrong": [
+    "About 99.9 percent",
+    "About 95 percent",
+    "About 34 percent"
+   ],
+   "why": "0.999 raised to the power 344 is about 0.71, which is why each item needed far higher reliability than 0.999."
+  },
+  {
+   "q": "What did the case of CEERS-93316 demonstrate?",
+   "a": "That redshifts estimated from colours alone need confirmation by spectroscopy",
+   "wrong": [
+    "That the standard cosmological model is wrong",
+    "That Webb cannot measure spectra of distant galaxies",
+    "That the first galaxies contained no stars"
+   ],
+   "why": "Its colours suggested a redshift of 16.7, but its spectrum gave about 4.9."
+  }
+ ],
+ "discussion": [
+  "If the true cost had been known in 1996, should Webb have been approved? What evidence would you need, and who should decide?",
+  "How should an agency balance one flagship against many small missions when their scientific returns cannot be compared in advance?",
+  "What standard of evidence is appropriate when deciding whether to remove a historical figure's name from a scientific instrument?"
+ ],
+ "sources": [
+  {
+   "title": "James Webb Space Telescope Independent Comprehensive Review Panel: Final Report (29 October 2010)",
+   "publisher": "NASA",
+   "url": "https://www.nasa.gov/wp-content/uploads/2015/01/499224main_jwst-icrp_report-final.pdf"
+  },
+  {
+   "title": "James Webb Space Telescope",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope"
+  },
+  {
+   "title": "James Webb Space Telescope: Project Nearing Completion, but Work to Resolve Challenges Continues (GAO-21-406)",
+   "publisher": "U.S. Government Accountability Office",
+   "url": "https://www.gao.gov/products/gao-21-406"
+  },
+  {
+   "title": "James Webb Space Telescope: Integration and Test Challenges Have Delayed Launch and Threaten to Push Costs Over Cap (GAO-18-273)",
+   "publisher": "U.S. Government Accountability Office",
+   "url": "https://www.gao.gov/products/gao-18-273"
+  },
+  {
+   "title": "The Science Performance of JWST as Characterized in Commissioning (J. Rigby et al., 2023)",
+   "publisher": "Publications of the Astronomical Society of the Pacific / IOP",
+   "url": "https://iopscience.iop.org/article/10.1088/1538-3873/acb293"
+  },
+  {
+   "title": "Webb's Mirrors",
+   "publisher": "NASA",
+   "url": "https://science.nasa.gov/mission/webb/webbs-mirrors/"
+  },
+  {
+   "title": "Spectroscopic confirmation of two luminous galaxies at z~14 (S. Carniani et al., Nature, 2024)",
+   "publisher": "arXiv",
+   "url": "https://arxiv.org/abs/2405.18485"
+  },
+  {
+   "title": "Identification of carbon dioxide in an exoplanet atmosphere (JWST Transiting Exoplanet Community Early Release Science Team, 2022)",
+   "publisher": "arXiv / Nature",
+   "url": "https://arxiv.org/abs/2208.11692"
+  },
+  {
+   "title": "JWST provides a new view of cosmic dawn: latest developments in studies of early galaxies (J. Matthee, 2025)",
+   "publisher": "arXiv / Contemporary Physics",
+   "url": "https://arxiv.org/html/2511.04843"
+  },
+  {
+   "title": "NASA Shares James Webb History Report",
+   "publisher": "NASA",
+   "url": "https://www.nasa.gov/feature/nasa-shares-james-webb-history-report"
+  },
+  {
+   "title": "WASP-39b",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/WASP-39b"
+  },
+  {
+   "title": "Lagrange point",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lagrange_point"
+  }
+ ]
+}

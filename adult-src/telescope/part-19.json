@@ -1,0 +1,316 @@
+{
+ "n": 19,
+ "title": "Contested Skies: Light, Orbits, Land, Failure and Credit in Modern Astronomy",
+ "when": "1600s – today",
+ "abstract": "Telescopes depend on things that astronomers do not own: darkness, radio silence, mountain summits, public money and the work of junior colleagues. This chapter examines what happens when those dependencies are contested. It quantifies the loss of dark skies from the 2016 world atlas of artificial brightness, derives why low satellites remain sunlit after dusk, and reviews recent estimates of the damage that very large constellations would cause. It then treats the dispute over Maunakea as a question of governance and consent and not as a conflict between science and culture. Two technical disasters, the misshapen mirror of the Hubble Space Telescope and the collapse of the Arecibo radio telescope, are compared as failures to act on evidence already in hand. The chapter ends with the 1974 Nobel Prize and with military secrecy. The common finding is that observatories fail most often at their institutional boundaries, where costs, warnings and credit pass from one party to another.",
+ "sections": [
+  {
+   "heading": "Observatories and the resources they do not control",
+   "blocks": [
+    "The trial of Galileo in 1633 is often presented as the model of conflict over telescopes, a contest between observation and authority. Most modern disputes are of another kind. They concern the use of shared resources. The night sky is a commons in the economist's sense: nobody can be charged for looking at it, and one person's light or satellite may degrade it for everybody else. The person who causes the loss does not pay for it. Economists call such an uncompensated effect an externality, and the usual remedies are regulation, negotiation, or a price.",
+    "Observatories themselves also impose costs on others. A summit used for telescopes is no longer available in the same way for worship, solitude or wildlife. Large projects absorb money that could support smaller ones. Scientific institutions distribute credit, and may distribute it badly. An account that lists only the harm done to astronomy would therefore be incomplete. The sections below take five such boundaries in turn and ask in each case what the evidence shows, who bears the cost, and who has the power to decide.",
+    "The cases differ in how well their harms can be measured. Artificial light can be measured in physical units and modelled over the globe [1]. The loss caused by satellite trails can be simulated for a given camera [3]. The meaning of a sacred place cannot be expressed in such units, and the attempt to do so has often been part of the grievance [5]. Policy tends to favour harms that come with numbers, which is itself a reason for caution."
+   ]
+  },
+  {
+   "heading": "Measuring the loss of darkness",
+   "blocks": [
+    "Astronomers measure the brightness of the sky in magnitudes per square arcsecond, a logarithmic scale on which larger numbers mean darker sky and five magnitudes equal a factor of 100. The natural sky at the zenith, far from cities and without moonlight, is about 22, equivalent to a luminance of 174 microcandelas per square metre. It is not a constant, since the faint glow of the upper atmosphere varies by more than half a magnitude, even in one night [1].",
+    "In 2016 Fabio Falchi and colleagues published a world atlas of artificial brightness. They combined satellite measurements of upward light, taken by an instrument with pixels of 742 metres, with a model of how light scatters in the atmosphere, and calibrated the result against more than ten thousand usable ground readings. They found that about 83 percent of the world's population, and more than 99 percent of people in the United States and Europe, live under skies that they class as light-polluted. The Milky Way is hidden from more than one-third of humanity, including 60 percent of Europeans and nearly 80 percent of North Americans [1].",
+    "These statements depend on thresholds. 'Polluted' in the atlas means that artificial light adds 8 percent or more to the natural brightness at the zenith. Few residents would notice so small a change, yet it is close to the limit at which an observatory site is considered compromised. Table 1 converts the thresholds into the quantity that matters to a telescope. For a faint object seen against a bright sky, the exposure needed for a given precision is proportional to the brightness of the sky.",
+    {
+     "eq": "t(polluted) / t(natural) = (B_natural + B_artificial) / B_natural",
+     "where": "t is the exposure time needed to reach the same signal-to-noise ratio on a faint source, and B the brightness of the sky; the relation holds when sky light is the dominant source of noise"
+    },
+    {
+     "table": {
+      "caption": "Table 1. Thresholds of the 2016 atlas [1] and the resulting increase in exposure time (own calculation from the equation above)",
+      "head": [
+       "Artificial brightness at zenith (μcd/m²)",
+       "Description in the atlas",
+       "Relative exposure time"
+      ],
+      "rows": [
+       [
+        "up to 1.7",
+        "pristine",
+        "1.01 or less"
+       ],
+       [
+        "14",
+        "limit of a 'polluted' sky",
+        "1.08"
+       ],
+       [
+        "87",
+        "natural appearance of the sky is lost above this level",
+        "1.5"
+       ],
+       [
+        "688",
+        "Milky Way no longer visible",
+        "5.0"
+       ],
+       [
+        "3,000",
+        "eye no longer adapts fully to darkness",
+        "18"
+       ]
+      ]
+     }
+    },
+    "At the edge of a city where the Milky Way has disappeared, a telescope thus needs five times as long to do the same work, or in effect loses four-fifths of its working life. For spectral lines the damage can be larger or smaller according to whether a lamp emits at that wavelength. The older sodium lamps concentrated their light in narrow bands that astronomers could avoid or filter. White light-emitting diodes emit across the spectrum with a strong blue component, and blue light scatters more in air. The authors calculated that a white diode lamp of 4,000 kelvin is about 2.5 times as polluting for the dark-adapted eye as a high-pressure sodium lamp of equal output [1].",
+    "The burden is unevenly spread. In Singapore, Kuwait and Qatar the Milky Way is hidden from every resident, and in Singapore the whole population lives under skies too bright for the eye to adapt fully to the dark. In Chad, the Central African Republic and Madagascar, by contrast, more than three-quarters of the people live under pristine skies [1]. Darkness is therefore not simply a luxury of rich countries. It is often a consequence of having little electric lighting, and advice to preserve it has to be combined with the legitimate wish for safe streets and for work after sunset. Well-designed lighting serves both aims, since light that goes upward or sideways illuminates nothing useful.",
+    "There is also a problem of measurement. The satellite sensor detects wavelengths from 0.5 to 0.9 micrometres and is blind to blue. A city that changes from sodium lamps to white diodes may look darker from orbit while its sky becomes brighter to the eye [1]. Trends derived from such images should therefore be treated as lower bounds. The policy lesson is unusually favourable, however. Unlike most pollution, light leaves no residue. Shielding, lower levels, warmer colours and earlier switching-off take effect at once. The obstacle is that the benefits are spread among many people, while the decision belongs to separate owners of lamps, most of whom have never seen the sky that they are affecting."
+   ]
+  },
+  {
+   "heading": "Satellites: geometry, losses and limits",
+   "blocks": [
+    "Satellites are visible when the observer is in darkness and the satellite is not. The condition can be calculated. A satellite overhead at altitude h enters the Earth's shadow when the Sun is below the horizon by an angle θ.",
+    {
+     "eq": "cos θ = R / (R + h)",
+     "where": "R is the Earth's radius (6,371 km), h the satellite's altitude, θ the depression of the Sun at which a satellite at the zenith enters shadow"
+    },
+    "For h = 550 kilometres, θ is 23 degrees. Astronomical twilight ends when the Sun is 18 degrees down, so such satellites remain lit for some time after full darkness, and those toward the Sun's side of the sky for longer. At 1,200 kilometres θ is 33 degrees, and in summer at middle latitudes satellites may stay lit all night. Low orbits are therefore better for optical astronomy, although each satellite is then nearer and brighter.",
+    "The number overhead follows from geometry as well. A satellite at 550 kilometres is above the horizon for about 4 percent of the Earth's surface. If orbits were evenly distributed, a constellation of 10,000 would place about 400 above the horizon of any observer at any time, and one of a million would place 40,000, of which a part would be in sunlight.",
+    "The effect on an image depends on speed. At the zenith such a satellite moves at about 0.8 degrees per second and crosses the width of a stellar image, 0.7 arcseconds, in about a quarter of a thousandth of a second. In a 30-second exposure its light at each point of the trail is therefore diluted by a factor of about 120,000, or 12.7 magnitudes. A satellite of magnitude 7, just too faint for the eye, leaves a trail as bright as a star of magnitude 19.7. That is about fifty times brighter than the faintest objects that the Rubin Observatory records in one exposure. Astronomers have accordingly asked that satellites be kept below magnitude 7 when overhead at 550 kilometres. Brighter ones saturate the detector and spoil more than the pixels they touch [3].",
+    "Olivier Hainaut of the European Southern Observatory (ESO) estimated the effect of current and proposed fleets in 2026. In February of that year more than 14,000 active satellites were in orbit, and filings covered about 1.77 million, one million of them in a single SpaceX proposal for orbiting data centres [3]. Table 2 gives some of his results. The loss is expressed as the fraction of the field of view that is made useless.",
+    {
+     "table": {
+      "caption": "Table 2. Estimated loss of field of view for satellites of magnitude 7 at 550 km, for two instruments [3]",
+      "head": [
+       "Constellation",
+       "Instrument",
+       "Loss at zenith",
+       "Loss at 30° elevation"
+      ],
+      "rows": [
+       [
+        "about 60,000 satellites",
+        "FORS2 (Very Large Telescope)",
+        "0.14 percent",
+        "0.6 percent"
+       ],
+       [
+        "1 million satellites",
+        "FORS2 (Very Large Telescope)",
+        "5.9 percent",
+        "16 percent"
+       ],
+       [
+        "1 million satellites",
+        "Rubin camera",
+        "1.1 percent",
+        "2.9 percent"
+       ]
+      ]
+     }
+    },
+    "The figures support neither complacency nor panic. Some tens of thousands of faint satellites would cost less than bad weather or technical faults. A million would be a serious loss even if every one met the brightness limit. Hainaut concludes that a total of about 100,000, all fainter than magnitude 7, would keep the loss near the level of ordinary technical downtime [3]. He also calculated, for the first time, the glow from satellites too faint to be seen singly. A separate proposal, to reflect sunlight to the ground from 50,000 mirrors, would brighten the whole sky by a factor of three to four [2, 3]. No processing of images can remove that.",
+    "Brightness matters more than number. If the satellites were of magnitude 6 instead of 7, about 2,000 of them would cost the Rubin camera some 3 percent of its field and 20,000 about 30 percent; at magnitude 5 only a few hundred would be tolerable. The reason is saturation, which turns a narrow trail into a spoiled block of detector [3]. A voluntary agreement about brightness therefore protects more science than a similar agreement about numbers, but it has to hold for the least careful operator as well as for the best. The result also explains why astronomers with different cameras report very different degrees of harm: a wide, sensitive survey camera and a narrow spectrograph are not exposed to the same risk.",
+    "Regulation is divided. Permission to launch and transmit is national, whereas the sky is seen by all. The United States Federal Communications Commission (FCC) received more than 1,800 public comments on the mirror proposal and about 1,500 on the million-satellite one. According to ESO it nevertheless allowed a demonstration mirror in July 2026 and approved the million-satellite application in November [2]. Approval is not deployment, and proposals on paper have often exceeded what was launched. Those in favour point to communications for remote regions and to commercial demand. The point at issue is whether a national licensing body, with no duty to protect views of the sky elsewhere, should be the only place where the balance is struck."
+   ]
+  },
+  {
+   "heading": "The radio case: when compliance is not enough",
+   "blocks": [
+    "Radio astronomers have more legal protection than their optical colleagues. The International Telecommunication Union, a treaty body, reserves certain narrow bands for them, and some observatories are surrounded by zones with restricted transmitters. These rules were written with intended transmissions in mind: a satellite is licensed for some frequencies and must limit what it radiates in others.",
+    "In 2023 Federico Di Vruno and colleagues reported a different source. They observed 68 Starlink satellites with the low-frequency array LOFAR and detected radiation from 47 of them between 110 and 188 megahertz, far from the frequencies on which the satellites communicate. The broadband component had flux densities of 0.1 to 10 janskys, and narrow features reached 10 to 500. One feature, at 143.05 megahertz, was attributed to the reflection of a French radar and so was not the satellites' own [4]. The rest was unintended emission from on-board electronics, similar in principle to the interference that a household appliance causes in a radio.",
+    "The scale can be judged from the unit. One jansky is 10⁻²⁶ watts per square metre per hertz, and arrays of this type aim to detect cosmic sources thousands of times weaker. The authors did not claim that any rule had been broken. Their argument was that unintended radiation from satellites falls into a gap: it was negligible when satellites were few, and the regulations consider mainly each system's wanted signal. They used simulations of complete constellations to work out how weak each satellite's leakage would have to be for the sum to stay within the limits that apply to intended signals [4].",
+    "This illustrates a general weakness of thresholds applied to single items. If each satellite is tested alone, each may pass, while the total fails. The same structure appears in light pollution, where every lamp is minor. In both cases effective protection requires a cap on the aggregate, and hence a body with authority over all the contributors. Technical cooperation between astronomers and operators has produced darker surfaces, altered orientations and shared predictions of position. It depends, however, on goodwill, and its gains are lost if numbers grow faster than brightness falls."
+   ]
+  },
+  {
+   "heading": "Maunakea: consent, law and governance",
+   "blocks": [
+    "Maunakea, on the island of Hawaii, has some of the best observing conditions on Earth. It is also a place of deep religious and genealogical meaning for many Native Hawaiians, with burial sites and shrines in the summit region, and the land is held by the state subject to obligations toward the Hawaiian people. A science reserve was created in 1968 under a lease to the University of Hawaii.",
+    "Discontent was documented long before it reached world headlines. In February 1998 the State Auditor published a report containing a chapter with the title 'Management of Mauna Kea Fails to Adequately Ensure Protection of our Natural Resources'. It described how authority had passed in 1985 to 1986 to the director of the university's Institute for Astronomy, the same body that promoted the building of telescopes. Eight telescopes were added in the 18 years to 1986. In the ten years that followed there were five more and a radio antenna [7]. The structural criticism is plain. The developer was also the steward.",
+    "The Thirty Meter Telescope (TMT), whose site was selected in 2009, inherited that history. The Board of Land and Natural Resources gave conditional approval in 2011. Protesters interrupted a ceremony on the mountain in October 2014, and arrests followed in April 2015. In December 2015 the Hawaii Supreme Court cancelled the permit. Its reason was procedural and important: the board had approved the project before holding the contested hearing that was supposed to inform the decision. A second permit was granted in 2017 and upheld by the same court in October 2018 [5].",
+    "Legality did not produce acceptance. In July 2019, as equipment was about to move, protesters who called themselves kia'i, or protectors, blocked the access road. On 17 July police arrested 33 people, all of them elders. The thirteen facilities on the summit suspended work for several weeks. In December the state withdrew its officers, and construction did not begin. The project's manager apologised in April 2024 for having contributed to division in the community. In June 2025 the National Science Foundation (NSF) decided to support the Giant Magellan Telescope in Chile and not the TMT [5].",
+    "Opinion was never uniform, and figures should be used carefully. Polls commissioned by local media showed more than two-thirds of Hawaii residents in favour of the project and about half of Native Hawaiian respondents, but some of these polls were strongly criticised [5]. Some Native Hawaiians supported astronomy as consistent with a tradition of navigation by the stars. Some opponents objected to this telescope, others to any further building, and others above all to the manner of decision. Nor would a majority have settled the matter, since the claim being made was one of right and not of preference.",
+    "The legislature's response in 2022 was to change the governance. A new authority with eleven voting members was given control of the land after a transition of five years beginning in July 2023. One seat is for a representative of the observatories, one for a lineal descendant of a practitioner of traditions associated with the mountain, and one for a recognised Native Hawaiian practitioner; at least three members must live in Hawaii County. The law declares support for astronomy to be a policy of the state. It also bars new leases during the transition and requires that any later lease reserve at least 7 percent of observing time for the university [6]. The main lease expires in 2033. The authority will thus negotiate the conditions on which any telescope remains. The statute replaces the question of whether science or culture should prevail with the question of who sits at the table, which had been the core of the complaint of 1998."
+   ]
+  },
+  {
+   "heading": "Two failures: Hubble's mirror and Arecibo's cables",
+   "blocks": [
+    "Technical disasters are often described as surprises. The two best-known cases in astronomy show instead that evidence existed and was not acted upon.",
+    "In 1990 the Hubble Space Telescope was found to have a primary mirror ground very accurately to the wrong shape. The board of investigation traced the error to the reflective null corrector, an optical device that served as the template for the mirror's curve, in which a lens was wrongly spaced by 1.3 millimetres. The important finding concerns procedure. Other, less precise tests at the time had shown clear signs of the error. They were dismissed because the corrector was believed to be the better instrument. The manufacturer, Perkin-Elmer, relied on the one device both to make the mirror and to verify it, no independent check was planned, and pressure of cost and schedule discouraged further tests [8]. An instrument cannot reveal its own error. If the same tool shapes the product and certifies it, precision offers no protection.",
+    "The Arecibo telescope in Puerto Rico, a fixed dish of 305 metres, failed over years. Its instruments hung above the dish from cables that ended in sockets filled with zinc. An auxiliary cable pulled out of its socket on 10 August 2020. A main cable on the same tower broke on 7 November. The NSF announced on 19 November that the telescope would be taken down, because repair could not be done safely, and on 1 December the platform fell. Nobody was hurt [10].",
+    "A committee of the National Academies reported in 2024 that the root cause was creep of the zinc, a slow flow of metal under load, which allowed cables to slide out of their sockets. It called this the first documented case of its kind in about a century of use of such sockets. Little movement had been seen before Hurricane Maria in September 2017. Afterwards, inspections showed large and growing pull-outs that should have led to action. Calculations of safety made after the first break did not allow for a process that depended on time [9]. A static safety factor compares the load with the strength, and a part that is slowly flowing can fail at a load well below its nominal limit.",
+    "Why creep was so fast at Arecibo is not settled. The committee suggested that the telescope's own powerful radio transmissions induced small currents in the cables and so made the zinc flow more easily, an effect called electroplasticity, but it presented this as a hypothesis [9]. A former director has stressed other factors, including lapses of maintenance, corrosion, and auxiliary cables of 1997 that probably never had the intended margin [10].",
+    "Money and responsibility form the background. A review in 2006 had recommended reducing NSF's support for astronomy at Arecibo from 10.5 to 4 million dollars and closing the site if other funds were not found. Management passed from Cornell University to one consortium in 2011 and to another in 2018, under an agreement that reduced the agency's yearly contribution from 8 to 2 million dollars [10]. No study shows that this caused the collapse. But a slow deterioration is most easily missed when those who inspect, those who pay and those who remember change every few years. The committee's recommendations, explicit funds for monitoring, more inspection as a structure ages and independent audits, are aimed at that gap [9].",
+    "The two cases have a common form. In each, an authoritative number, a null test or a safety factor, was preferred to an inconvenient observation. In each, the organisation had no person whose duty was to pursue the discrepancy."
+   ]
+  },
+  {
+   "heading": "Credit: the discovery of pulsars and the Nobel Prize of 1974",
+   "blocks": [
+    "In 1967 Jocelyn Bell, a doctoral student at Cambridge, was analysing by eye the paper charts of a radio array that she had helped to build. She noticed a small irregularity that moved with the stars. Faster recording on 28 November showed pulses repeating about every 1.33 seconds. The source was the first known pulsar, a rotating neutron star. By her account her supervisor, Antony Hewish, at first thought the signal artificial, and she had to press the matter. The discovery paper had five authors, with Hewish first and Bell second. The Nobel Prize in Physics of 1974 went to Hewish and Martin Ryle. The astronomer Fred Hoyle publicly criticised her omission [11].",
+    "Her own statements are often quoted selectively. In 1977 she argued that it would 'demean' Nobel Prizes to award them to research students except in very exceptional cases, and said that hers was not one. Later she observed that being a graduate student and a woman 'together, demoted my standing in terms of receiving a Nobel prize' [11]. The two statements are compatible. The first concerns a rule and the second concerns how a rule is applied. In 2018 she received a special Breakthrough Prize of 3 million dollars and gave all of it to support students from under-represented groups in physics.",
+    "Three positions can be distinguished. One holds that a prize rewards the conception and leadership of a programme, which were Hewish's. The second holds that the decisive act was recognition of an anomaly that most observers would have ignored, and that this act was Bell's. The third holds that the difficulty lies in the instrument of reward: a prize for at most three persons, given for work done in teams, must misrepresent the work whatever choice is made. The last argument has grown stronger. Papers from modern observatories may have hundreds of authors, and most of those who make such results possible, among them builders of detectors, writers of software and technicians, are not found in the usual histories."
+   ]
+  },
+  {
+   "heading": "Secrecy, and what the record can show",
+   "blocks": [
+    "Telescopes have had military value since 1608, and the exchange continues. The American KH-11 reconnaissance satellites, first launched in December 1976, had mirrors of about 2.3 metres according to a CIA history. NASA's own history states that the choice of 2.4 metres for Hubble reduced costs because manufacturing methods from spy satellites could be used [12]. What such an instrument could see follows from the diffraction limit.",
+    {
+     "eq": "s = 1.22 (λ / D) × H",
+     "where": "s is the smallest separation resolved on the ground, λ the wavelength, D the mirror diameter and H the distance"
+    },
+    "With λ = 500 nanometres, D = 2.4 metres and H = 250 kilometres, s is about 6 centimetres, before allowance for the atmosphere. The physics limits what can be claimed: no satellite of this size could read a newspaper. The military connection has had mixed effects. It supplied techniques, detectors and even complete telescopes. It also makes the history hard to write. The capabilities and images of these satellites remain classified [12], so statements about how much civil astronomy owes to them, or was denied by them, rest on partial releases and informed guesses.",
+    "That limitation applies in a milder form to every case in this chapter. The atlas of sky brightness rests on a model tested at points where volunteers or astronomers happened to measure [1]. Estimates of satellite losses assume numbers and brightness that companies may change [3]. Polls on the TMT depended on wording and trust [5]. Accounts of the discovery of pulsars rely largely on later recollection. Disagreement among reasonable people often reflects such gaps in evidence, and also a difference in values that more evidence would not remove.",
+    "The cases do, however, support a modest conclusion. In none of them was the essential problem a lack of technical knowledge. Dark skies can be restored with a lamp shade; the Hubble error had been seen in tests; the sliding cables had been photographed; the conflict of roles on Maunakea had been described by the state's own auditor sixteen years before the first blockade. What failed was the route from knowledge to decision. Observatories are usually designed with great care for the passage of light. The passage of warnings, objections and credit deserves design as well."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Skyglow",
+   "def": "Brightening of the night sky caused by artificial light scattered by air molecules and aerosols."
+  },
+  {
+   "term": "Externality",
+   "def": "A cost or benefit of an activity that falls on people who are not party to the decision and is not reflected in its price."
+  },
+  {
+   "term": "Magnitude per square arcsecond",
+   "def": "A logarithmic unit of sky brightness in which larger values mean darker sky and a difference of 5 equals a factor of 100."
+  },
+  {
+   "term": "Unintended electromagnetic radiation",
+   "def": "Radio emission that leaks from a device's electronics and is not part of its designed transmission."
+  },
+  {
+   "term": "Null corrector",
+   "def": "An optical device used in testing a curved mirror that makes a correctly shaped surface appear perfectly spherical to the test instrument."
+  },
+  {
+   "term": "Creep",
+   "def": "Slow, permanent deformation of a material under a sustained load that may be well below its short-term strength."
+  },
+  {
+   "term": "Safety factor",
+   "def": "The ratio between the load a structure is calculated to withstand and the load it actually carries."
+  },
+  {
+   "term": "Contested case hearing",
+   "def": "In Hawaii law, a formal proceeding in which parties with an interest may present evidence before an agency decides on a permit."
+  },
+  {
+   "term": "Jansky",
+   "def": "A unit of radio flux density equal to 10⁻²⁶ watts per square metre per hertz."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why are satellites at 550 km still visible after astronomical twilight has ended?",
+   "a": "At that height overhead they enter the Earth's shadow only when the Sun is about 23 degrees below the horizon",
+   "wrong": [
+    "They carry lamps to warn aircraft",
+    "The atmosphere bends moonlight onto them",
+    "They are always in sunlight at any hour"
+   ],
+   "why": "cos θ = R/(R + h) gives 23 degrees, whereas astronomical twilight ends at 18 degrees."
+  },
+  {
+   "q": "On what ground did the Hawaii Supreme Court cancel the TMT permit in 2015?",
+   "a": "The board had approved it before holding the contested case hearing",
+   "wrong": [
+    "The telescope would be too tall for aircraft",
+    "The telescope had no scientific purpose",
+    "The state had no power to lease land"
+   ],
+   "why": "The decision concerned due process. A second permit, issued after new hearings, was upheld in 2018."
+  },
+  {
+   "q": "What did the National Academies committee identify as the root cause of the Arecibo collapse?",
+   "a": "Long-term creep of zinc in the cable sockets",
+   "wrong": [
+    "An earthquake in December 2020",
+    "A collision with a satellite fragment",
+    "Overheating of the dish surface"
+   ],
+   "why": "The zinc slowly deformed and let cables pull out. Why it happened so quickly there remains a hypothesis."
+  },
+  {
+   "q": "Why did tests that hinted at the error in Hubble's mirror not prevent its launch?",
+   "a": "They were dismissed because the faulty null corrector was thought to be more reliable",
+   "wrong": [
+    "They were classified and could not be read",
+    "They were made only after launch",
+    "They showed an error too small to matter"
+   ],
+   "why": "The same device guided the shaping and the verification, and no independent check was planned."
+  }
+ ],
+ "discussion": [
+  "Should the number of satellites in low orbit be capped internationally? If so, how should slots be shared among countries that have not yet launched any?",
+  "What would meaningful consent look like for a large scientific facility on land that is sacred to a community, and can it be expressed in a voting procedure?",
+  "How could a scientific prize be redesigned to reflect the way discoveries are made in large collaborations?"
+ ],
+ "sources": [
+  {
+   "title": "The new world atlas of artificial night sky brightness (F. Falchi et al., Science Advances, 2016)",
+   "publisher": "PubMed Central, U.S. National Library of Medicine",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4928945/"
+  },
+  {
+   "title": "Press release eso2607 on proposed satellite constellations",
+   "publisher": "European Southern Observatory",
+   "url": "https://eso.org/public/news/eso2607/"
+  },
+  {
+   "title": "Large or bright satellite constellations: Effects on observations, including on the background sky brightness (O. R. Hainaut, 2026)",
+   "publisher": "arXiv",
+   "url": "https://arxiv.org/html/2604.09427v2"
+  },
+  {
+   "title": "Unintended electromagnetic radiation from Starlink satellites detected with LOFAR between 110 and 188 MHz (F. Di Vruno et al., 2023)",
+   "publisher": "arXiv",
+   "url": "https://arxiv.org/abs/2307.02316"
+  },
+  {
+   "title": "Thirty Meter Telescope protests",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thirty_Meter_Telescope_protests"
+  },
+  {
+   "title": "House Bill 2024 (2022), Relating to Mauna Kea, conference draft",
+   "publisher": "Hawaii State Legislature",
+   "url": "https://data.capitol.hawaii.gov/sessions/session2022/bills/HB2024_CD1_.HTM"
+  },
+  {
+   "title": "Audit of the Management of Mauna Kea and the Mauna Kea Science Reserve, Report No. 98-6 (1998)",
+   "publisher": "Office of the Auditor, State of Hawaii",
+   "url": "https://files.hawaii.gov/auditor/Reports/1998/98-6.pdf"
+  },
+  {
+   "title": "The Hubble Space Telescope optical systems failure report (NASA-TM-103443, 1990)",
+   "publisher": "NASA Technical Reports Server",
+   "url": "https://ntrs.nasa.gov/citations/19910003124"
+  },
+  {
+   "title": "Failure and Collapse of the Arecibo Observatory Telescope Assessed by New Report (2024)",
+   "publisher": "National Academies of Sciences, Engineering, and Medicine",
+   "url": "https://www.nationalacademies.org/news/failure-and-collapse-of-the-arecibo-observatory-telescope-assessed-by-new-report"
+  },
+  {
+   "title": "Arecibo Telescope",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Arecibo_Telescope"
+  },
+  {
+   "title": "Jocelyn Bell Burnell",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jocelyn_Bell_Burnell"
+  },
+  {
+   "title": "KH-11 KENNEN",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/KH-11_KENNEN"
+  }
+ ]
+}

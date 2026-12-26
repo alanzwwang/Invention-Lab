@@ -1,0 +1,332 @@
+{
+ "n": 17,
+ "title": "Detectors, Segmented Apertures and Wavefront Control: The Re-engineering of Ground-Based Astronomy",
+ "when": "1969 – today",
+ "abstract": "Between the completion of the 5-metre Palomar reflector in 1948 and the first science with the 10-metre Keck I in 1993, the largest effective telescopes on the ground barely grew, yet astronomy was transformed. This chapter asks how. It argues that three separate engineering programmes removed three separate limits: solid-state detectors ended the waste of photons, active control of thin or divided mirrors broke the link between aperture and mass, and adaptive optics began to recover the resolution destroyed by the atmosphere. The chapter derives the scaling laws that made each step necessary, works through numerical examples for a 10-metre telescope, and examines how the same technologies were then recombined in the Very Large Telescope, ALMA and the Vera C. Rubin Observatory. It closes with three unsettled questions: who deserves credit for the imaging CCD, whether military secrecy delayed or accelerated adaptive optics, and whether segmentation really made large telescopes cheaper.",
+ "sections": [
+  {
+   "heading": "The detector problem and the arrival of the CCD",
+   "blocks": [
+    "A telescope delivers photons to a focal plane, and what happens there matters as much as the size of the mirror. The relevant figure is quantum efficiency: the fraction of arriving photons that produce a recorded event. James Janesick and Morley Blouke, two of the people who built astronomical detectors, put the best photographic emulsions at two or three percent, and noted further defects. An emulsion responds linearly to light only over a narrow range of exposure, and the photometry extracted from it was good to about 5 percent at best [1]. Plates had one great virtue, enormous area, but as counters of photons they threw away nearly everything that a large and costly mirror had collected.",
+    "The charge-coupled device came from outside astronomy. At Bell Telephone Laboratories in 1969 Willard Boyle and George Smith were looking for a semiconductor counterpart to magnetic bubble memory, in which data are stored as movable magnetic domains [1, 2]. Their idea was to store packets of charge under metal electrodes on oxidised silicon and to move the packets along by changing the electrode voltages in sequence. An experimental row of electrodes was demonstrated in 1970 by Gil Amelio, Michael Tompsett and Smith, and an eight-bit shift register that also served as a crude eight-pixel imager followed within months [2]. The memory application soon faded. The imaging application did not, because silicon is itself a photoconductor: a photon of sufficient energy lifts an electron free in the crystal, and the same electrodes that would have held a bit of data can hold the photoelectrons.",
+    "Operation therefore has four stages, which Janesick and Blouke list as charge generation, charge collection, charge transfer and measurement [1]. Each stage sets its own limit. Generation fails in the infrared, since photons beyond a wavelength of about 1.1 micrometres lack the energy to free an electron in silicon [2]. Collection is limited by the capacity of the potential well, on the order of 100,000 electrons for a typical pixel [2]. Transfer must be nearly perfect, because a packet in the far corner of a 2,048 by 2,048 array is shifted about 4,000 times; if one part in 100,000 were lost at every shift, about 4 percent of that packet would go astray. Measurement adds a fixed uncertainty, the read noise, from the output transistor. By 1987 good devices counted a packet to within roughly ten electrons and builders were aiming below four [1].",
+    "Early chips were also poor in blue light, because the electrodes on the front face absorbed short wavelengths. The remedy was to thin the silicon and illuminate it from behind, then treat the rear surface so that electrons were not trapped there [1]. Thinned, back-illuminated and cooled devices reach peak efficiencies near 90 percent [2]. Cooling matters because heat also frees electrons, giving a dark current that cannot be distinguished from starlight.",
+    "Adoption was quick. The Jet Propulsion Laboratory began a programme to develop CCDs for space astronomy in 1972, and in 1975 its staff and colleagues from the University of Arizona recorded Uranus in the near infrared with a 61-inch telescope near Tucson, probably the first astronomical image made with such a device. Fairchild's early image-forming chips had only 100 by 100 pixels. By 1987, when a fine-grained photographic plate still recorded far more picture elements than any chip, every major telescope had a CCD camera [1]. Astronomers accepted a tiny field in exchange for efficiency, linearity and numbers that could go directly into a computer."
+   ]
+  },
+  {
+   "heading": "What a quantum-efficient detector is worth",
+   "blocks": [
+    "The gain can be made quantitative with the standard expression for the signal-to-noise ratio of a faint source, which adds in quadrature the random fluctuations of the source itself, the sky, the dark current and the read-out process. The noise terms correspond to the physical sources described above [1].",
+    {
+     "eq": "S/N = S t / √( S t + n (B t + D t + R²) )",
+     "where": "S is the detected source rate in electrons per second, t the exposure in seconds, n the number of pixels covered by the image, B the sky rate and D the dark rate in electrons per second per pixel, and R the read noise in electrons"
+    },
+    "Take a source that yields 5 detected electrons per second spread over 20 pixels, a sky of 2 electrons per second per pixel, negligible dark current and a read noise of 4 electrons. In 600 seconds the source gives 3,000 electrons, the sky 24,000, and the read-out contributes a variance of 20 × 16 = 320. The noise is √27,320, or about 165, so the ratio is about 18. Now reduce the efficiency from 90 percent to 2.5 percent, a factor of 36, and ignore read noise. The source gives about 83 events and the sky 667; the ratio falls to about 3, close to the limit of a believable detection. In the photon-limited case the ratio scales as the square root of efficiency, here by a factor of six.",
+    "The same factor can be expressed in glass. Photon collection grows with the square of the diameter, so a 36-fold gain in efficiency equals a six-fold gain in diameter. For one faint object at a time, a telescope of 0.85 metres with an ideal modern detector counts photons as fast as a 5.1-metre telescope did with plates. This is the main reason why the three decades after Palomar were productive even without larger mirrors. It is also a gain that can be made only once. When detectors approach 100 percent efficiency, the next improvement in sensitivity has to come from more collecting area, from longer exposures, or from a sharper image that covers fewer pixels of sky. The success of the CCD thus created the case for the very large telescope.",
+    "Linearity changed scientific practice as well. Janesick and Blouke reported departures from linearity of only about 0.1 percent over most of the range, and absolute photometry good to about 0.5 percent through a night [1]. That allowed the sky background to be measured and subtracted, pixel sensitivities to be calibrated by dividing by an exposure of a uniform source (flat-fielding), and separate exposures to be added. Rubin's survey, discussed below, depends wholly on this ability to stack and subtract hundreds of images.",
+    "A CCD pixel records no colour. Colour pictures are assembled from separate exposures through different filters, a method already used for the galaxy and nebula images of the 1980s [1]. The assignment of red, green and blue to those exposures is a choice. Rubin's six filters run from 330 to 1,080 nanometres [12], a range that extends beyond the eye's response at both ends, so no rendering of all its data could show what an eye would see. Such representative or false colour is a mapping from measured intensities to visible hues. It is legitimate if the mapping is stated, and it can mislead if a reader takes hue as appearance."
+   ]
+  },
+  {
+   "heading": "Why mirrors stopped growing: scaling laws and cost",
+   "blocks": [
+    "The obstacle to larger mirrors was structural. Jerry Nelson and Terry Mast, the central figures of the Keck design, summarised the rules: if every dimension of a structure is multiplied by S, its mass grows as S³, its sag under its own weight as S², and its resonant frequency falls as 1/S [5]. Optical tolerances, by contrast, do not grow at all. They are fixed by the wavelength of light. A mirror twice as wide is eight times heavier, sags four times as much, and must still hold its shape to a small fraction of a micrometre.",
+    {
+     "eq": "mass ∝ S³ ;  self-weight deflection ∝ S² ;  resonant frequency ∝ 1/S",
+     "where": "S is the factor by which all dimensions of the structure are multiplied"
+    },
+    "A simple estimate shows the difficulty. A solid glass disc 10 metres across with a conventional thickness of one sixth of its diameter would have a volume of about 131 cubic metres and, at 2.5 tonnes per cubic metre, a mass of about 330 tonnes. The moving weight of the entire Keck telescope, instruments included, is about 250 tons [5]. The thick disc brings a further penalty: it stores heat, stays warmer than the night air, and creates its own turbulence just above the reflecting surface, a defect known as mirror seeing that the literature identifies as a substantial problem of the older generation [6].",
+    "Money followed mass. Gerard van Belle, Aden Meinel and Marjorie Meinel compiled construction costs of telescopes over the twentieth century, adjusted for inflation and excluding instruments and operation. For those built before 1980 they found that cost rose as aperture to the power 2.77; for later telescopes with one-piece mirrors, to the power 2.46 [6]. Under the older law, doubling the diameter multiplies the cost by 6.8. Collecting area only quadruples, so each square metre becomes more expensive as the telescope grows. The authors attribute the improvement after 1980 to computer-controlled altitude-azimuth mounts, which are more compact than mounts aligned with the Earth's axis, and to faster focal ratios, which shorten the tube and shrink the dome [6].",
+    "Three routes past the obstacle were pursued in parallel. Roger Angel at the University of Arizona developed spin-casting: glass is melted in a rotating furnace so that it takes up a curved surface, eventually in mirrors of up to 8.4 metres [4]. The European Southern Observatory (ESO) used a thin meniscus that cannot hold its own shape and relies on active optics, that is, slow computer-controlled correction of the figure. Each 8.2-metre mirror of the Very Large Telescope is 177 millimetres thick, a ratio of about 1 to 46, and is carried on 150 adjustable supports [7]. The third route was to abandon the single mirror."
+   ]
+  },
+  {
+   "heading": "Segmentation: the Keck design as a control problem",
+   "blocks": [
+    "In 1977 the University of California set up a committee to consider a successor to the 3-metre telescope at Lick Observatory, whose site was increasingly lit by San Jose. Nelson, a particle physicist at Lawrence Berkeley Laboratory, joined it. A rival group led by Joe Wampler favoured a monolithic mirror, finally of 7 metres. A review panel, remembered as the 'gray beards', chose Nelson's segmented 10-metre concept in late 1979 [4]. The project then took about sixteen years from conception to completion [5].",
+    "The design divides the primary into 36 hexagons, each 1.8 metres across and 75 millimetres thick. Their total mass is about 15 tons [5]. The gain in stiffness comes from the scaling law in reverse: a small plate can be thin and still stiff. The price is paid in two places, polishing and control.",
+    "Polishing is hard because the segments are not alike. The full mirror is a hyperboloid, and a piece cut from it away from the centre has no axis of symmetry of its own. Nelson and Mast give the size of the dominant departure from a sphere, an astigmatic saddle shape, as follows [5].",
+    {
+     "eq": "C₂₂ = a² R² / (4 k³)",
+     "where": "C₂₂ is the astigmatic amplitude, a the segment radius, R its distance from the optical axis and k the radius of curvature of the mirror, all in the same units"
+    },
+    "For the outermost Keck segments, with a = 0.9 metres, R about 4.7 metres and k = 35 metres, this gives about 100 micrometres, some two hundred wavelengths of visible light. Conventional polishing tools wander naturally toward spheres and cannot easily produce such a surface. The team's solution, stressed-mirror polishing, was to bend a round blank by calculated forces, polish a sphere into it, and release it so that it relaxed into the required shape. The elastic theory was developed with the Berkeley engineer Jacob Lubliner. Cutting the discs into hexagons then warped them slightly, and the residual errors had to be removed by ion figuring, in which a beam of energetic atoms erodes the surface in a vacuum according to a computed map, and by adjustable springs known as warping harnesses [4].",
+    "Control is the second price. Each segment has three actuators, which set its height and two tilts [5]. That makes 108 actuators. The assembly as a whole may move as a rigid body in three ways without changing the figure, so 105 degrees of freedom must be held by measurement. The pattern of 36 hexagons around a central gap contains 84 shared edges, and sensors along these edges report the height of each segment relative to its neighbours. The system updates about twice a second, at the level of nanometres, against changes of gravity and temperature as the telescope moves [4]. Sensors measure only relative position, so their correct readings are found by observing a star about once a month [5].",
+    "The arrangement scales in an instructive way. Surface error from random sensor noise grows with the square root of the number of segments, and the number of sensors and actuators grows in direct proportion. For 756 segments Nelson and Mast estimated about 2,200 actuators, 4,000 sensors and an error multiplier only 4.6 times that of Keck [5]. One pattern, in which every segment tilts by the same small angle to its neighbours so that the mirror changes its overall curvature, is almost invisible to simple edge sensors and must be measured with starlight. The segmented telescope is best understood as a distributed machine whose optical surface exists only while its control loop is running.",
+    "Finance shaped the result as much as engineering. A large private gift for the telescope fell through when the prospective donor died before signing. The University of California brought in Caltech as a partner, Caltech brought in Howard Keck, and overruns led to an agreement with NASA for a 20 percent share. Cohen gives the cost of one telescope as about 95 million dollars in 1990 money. She describes friction with the optical contractor Itek, which was used to defence budgets, and between a scientist seeking the best performance and a project manager guarding the schedule [4]."
+   ]
+  },
+  {
+   "heading": "Adaptive optics: measuring and cancelling the atmosphere",
+   "blocks": [
+    "A larger mirror collects more light, but without correction it does not see finer detail. Turbulence mixes air of different temperatures, and hence of different refractive index, so a plane wave from a star arrives corrugated. The scale of the corrugation is expressed by the Fried parameter r₀, the diameter over which the wavefront error is about one radian. It varies as the 6/5 power of wavelength [5]. The blurred image has a width of about λ/r₀ however large the telescope may be.",
+    {
+     "eq": "r₀ ∝ λ^(6/5) ;  N ≈ (D / r₀)² ;  Strehl ≈ exp[ −(2πσ/λ)² ]",
+     "where": "N is the approximate number of independent corrections needed over an aperture D, and σ the remaining wavefront error; the Strehl ratio is peak brightness relative to a perfect image"
+    },
+    "Consider a 10-metre telescope with r₀ = 15 centimetres at 0.5 micrometres, a fair value for a good site. Table 1 follows the consequences. In visible light the image is some 67 times wider than the diffraction limit, and about 4,400 corrections are needed, renewed every few milliseconds. At 2.2 micrometres the ratio is about 11 and only about 130 corrections are needed, at a rate six times slower. A residual error of 132 nanometres, which gives a Strehl ratio of 0.87 at 2.2 micrometres and 0.50 at 1 micrometre, leaves only about 0.06 at 0.5 micrometres. This is why astronomical adaptive optics has been mostly an infrared technique.",
+    {
+     "table": {
+      "caption": "Table 1. Calculated requirements for correcting a 10-metre telescope, assuming r₀ = 0.15 m at 0.5 μm, wind of 10 m/s and residual error of 132 nm, using the scaling laws in [5]",
+      "head": [
+       "Quantity",
+       "At 0.5 μm",
+       "At 2.2 μm"
+      ],
+      "rows": [
+       [
+        "Fried parameter r₀",
+        "0.15 m",
+        "0.89 m"
+       ],
+       [
+        "Uncorrected image width, λ/r₀",
+        "0.69 arcsec",
+        "0.51 arcsec"
+       ],
+       [
+        "Diffraction width, λ/D",
+        "0.010 arcsec",
+        "0.045 arcsec"
+       ],
+       [
+        "Number of corrections, (D/r₀)²",
+        "about 4,400",
+        "about 130"
+       ],
+       [
+        "Crossing time, r₀/wind speed",
+        "15 ms",
+        "89 ms"
+       ],
+       [
+        "Strehl ratio for 132 nm error",
+        "0.06",
+        "0.87"
+       ]
+      ]
+     }
+    },
+    "Horace Babcock proposed the principle in 1953: measure the wavefront and correct it with a deformable element [8]. A working system has a wavefront sensor, a real-time computer, and a mirror whose thin face is pushed and pulled by actuators through a few micrometres. The common Shack-Hartmann sensor divides the beam with an array of small lenses and deduces the local slope of the wavefront from the displacement of each spot. The loop has to close at hundreds of cycles per second or more, and the deformable mirrors now in use respond at between 500 hertz and a few kilohertz [8].",
+    "The sensor needs light, and here the method meets its worst constraint. The correction is valid only within the isoplanatic angle, over which the light has passed through nearly the same turbulence. Rigaut gives this as roughly 7 arcseconds at 1 micrometre, growing with the 1.2 power of wavelength; that makes it about 3 arcseconds at 0.5 micrometres and 18 at 2.2. Few places on the sky have a bright enough star so near. Coverage is about 0.001 percent at 0.5 micrometres and a few percent in the near infrared [8].",
+    "Laser guide stars answer this shortage. Light at 589 nanometres excites sodium atoms in a layer about 90 kilometres up, producing an artificial beacon in any direction [9]. The beacon has two flaws. It lies at a finite height, so its light fills a cone and not the cylinder through which starlight passes. And since the beam wanders on its way up as well as down, it cannot reveal the motion of the image as a whole, which still requires a natural star, though a much fainter one will serve [8]. Several beacons and several mirrors can reduce the first flaw. The facility on one of the Very Large Telescope's units uses four 22-watt beams [9].",
+    "The scientific return is well documented. By 2014 Keck adaptive optics alone had contributed to 558 refereed papers, and from 2006 such programmes took about 45 percent of the nights on Keck II [8]. The best-known result is the tracking of stars around the centre of the Milky Way, which showed a compact mass best explained as a black hole and brought Andrea Ghez and Reinhard Genzel a share of the 2020 Nobel Prize in Physics [4]."
+   ]
+  },
+  {
+   "heading": "Recombination: VLT, ALMA and Rubin as three strategies",
+   "blocks": [
+    "With these tools available, observatories could choose which quantity to maximise: resolution, sensitivity to a certain wavelength, or speed of survey. Three facilities in Chile show the choices.",
+    "The Very Large Telescope divides its aperture among four 8.2-metre units and four movable 1.8-metre telescopes at Cerro Paranal. Used alone, the large units serve several instruments and communities at once, which helps to explain an output of more than one refereed paper a day. Used together as an interferometer they give a resolution of about 0.002 arcseconds. The cost is light: the beams meet 32 reflecting surfaces, and about 90 percent is lost at a wavelength of 2 micrometres. Path lengths have to match to better than a micrometre over about 100 metres, and faint targets are mostly out of reach [7]. The interferometer thus buys detail with sensitivity.",
+    "ALMA, the Atacama Large Millimeter/submillimeter Array, applies the same idea where it is easier. At wavelengths between 0.32 and 3.6 millimetres the electric field can be amplified, digitised and combined in a computer, without the loss of a long optical train. Its 66 antennas, fifty-four of 12 metres and twelve of 7 metres, have a combined geometric area of about 6,600 square metres and can be spread over baselines of up to 16 kilometres. The site at 5,000 metres is dictated by water vapour, which absorbs these wavelengths. ALMA arose in 1997 from the merger of American and European projects, joined later by Japan, and cost about 1.4 billion dollars [10]. Its antennas came from three contractors in three regions, a division of work that satisfied the partners and required different designs to behave as one instrument. Its vulnerabilities are those of any large organisation: a 17-day strike over pay and high-altitude conditions in 2013, and a cyberattack that stopped observing for 48 days in 2022 [10].",
+    "The Vera C. Rubin Observatory maximises neither resolution nor the depth of a single exposure. Its figure of merit is étendue, the product of collecting area and field of view, which measures how fast a telescope can survey the sky to a given depth.",
+    {
+     "table": {
+      "caption": "Table 2. Design figures for the Rubin Observatory's ten-year survey [11]",
+      "head": [
+       "Quantity",
+       "Value"
+      ],
+      "rows": [
+       [
+        "Mean effective aperture",
+        "6.49 m (primary mirror 8.4 m)"
+       ],
+       [
+        "Field of view",
+        "9.6 square degrees"
+       ],
+       [
+        "Étendue",
+        "319 m² deg²"
+       ],
+       [
+        "Camera",
+        "3.2 gigapixels, 189 science CCDs, 0.2 arcsec per pixel"
+       ],
+       [
+        "Standard visit",
+        "30 s exposure; 4.8 s median slew"
+       ],
+       [
+        "Visits",
+        "about 700 per night, 2.1 million in ten years"
+       ],
+       [
+        "Main survey",
+        "18,000 square degrees, about 800 visits per field"
+       ],
+       [
+        "Alerts",
+        "about 7 million per night, within 60 s"
+       ],
+       [
+        "Depth in the r filter",
+        "magnitude 24.0 single; 26.9 combined"
+       ]
+      ]
+     }
+    },
+    "These numbers are mutually consistent, which is a useful check on the design. An effective aperture of 6.49 metres has an area of 33.1 square metres; multiplied by 9.6 square degrees this gives 318. The main area divided by the field is 1,875 pointings, so 700 visits a night cover the sky once in under three nights. Three hundred usable nights a year for ten years at that rate give 2.1 million visits. Depth follows the square-root law derived earlier: 2.9 magnitudes between a single r-filter visit and the combined image implies about 210 exposures in that filter. In a sense Rubin's product is a database, and the telescope is its input device.",
+    "The observatory was proposed in 2001, obtained private funds in 2008 from Charles and Lisa Simonyi and from Bill Gates, and was then built with money from the National Science Foundation and the Department of Energy at an expected cost of about 680 million dollars. It was renamed for Vera Rubin, whose work on galaxy rotation was central to the case for dark matter. The first public images appeared on 23 June 2025, alerts began in February 2026, and full survey operations started in mid-2026 [12]."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: credit, secrecy and cost",
+   "blocks": [
+    "The first dispute concerns credit for the CCD. The 2009 Nobel Prize recognised Boyle and Smith for an imaging semiconductor circuit. Tompsett objected that their device was conceived as a memory, that he alone holds the patent on charge-transfer imaging devices, and that he built the cameras; he told IEEE Spectrum, 'All the imaging and reduction to practice was me' [3]. The account by Janesick and Blouke agrees that the device began as a memory element, but says that its use for imaging became apparent soon after the first demonstration [1]. The disagreement is less about dates than about what an invention is: the principle, or the first form of it that performs the function for which it became important. Later honours have divided the credit, with a National Medal of Technology and Innovation and the Edison Medal going to Tompsett [2].",
+    "The second dispute concerns secrecy. American defence agencies financed adaptive optics from the early 1970s, with satellite imaging in view, and demonstrated a laboratory system in 1973 [8]. Will Happer's suggestion of a sodium beacon in 1982 was classified [9]. Renaud Foy and Antoine Labeyrie published the idea independently in 1985. The American work was largely declassified in May 1991 [8]. One reading is that astronomers lost a decade. Another is that they gained from detectors, mirrors and experienced staff that they could never have paid for. The record supports parts of both. A civilian programme at the American national observatory was stopped in 1987 without observing a star, while a European system called COME-ON reached the diffraction limit of a 1.5-metre telescope in the near infrared in November 1989, before the declassification. Yet useful laser systems took years longer even with the secrets published: demonstrations came in the mid-1990s and Keck closed its laser loop only in 2003 [8]. The delay therefore owed much to hard engineering and not to secrecy alone. The detailed counterfactual cannot be settled, since it depends on what civilian agencies would have financed.",
+    "The third dispute is economic. Van Belle and his co-authors found the segmented telescopes lying below the cost trend for single mirrors, but they warned that there were too few examples to establish a separate law and that published costs are 'soft', since some projects need years of correction after completion [6]. Cohen's account of the overruns at Keck points the same way [4]. Nelson himself concluded that Keck's segments had been larger than ideal and their testing extremely expensive, and he recommended smaller ones in greater number [5]. A cautious reading is that segmentation did not make big telescopes cheap. It made them possible, by turning an unbuildable object into a repetitive one, and left the cost to be decided by manufacturing.",
+    "A wider point of interpretation follows. Popular accounts often list aperture as the measure of progress, and Nelson and Mast's own plot of four centuries shows the largest diameter growing by a factor of e about every 45 years [5]. The history told here suggests that aperture is an incomplete index. A detector that raised efficiency thirty-fold, a loop that narrowed images ten-fold and a camera that widened the field were each worth as much as a generation of mirrors, and each arrived from another field: computing, defence and consumer electronics. The largest telescopes of the period were less a triumph of glass than of measurement and feedback."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Quantum efficiency",
+   "def": "The fraction of photons arriving at a detector that produce a recorded signal, usually given as a percentage at a stated wavelength."
+  },
+  {
+   "term": "Read noise",
+   "def": "The random uncertainty, in electrons, added each time the charge in a pixel is measured, independent of exposure time."
+  },
+  {
+   "term": "Active optics",
+   "def": "Slow, computer-controlled correction of a telescope's mirror shape and alignment to counter gravity and temperature changes."
+  },
+  {
+   "term": "Adaptive optics",
+   "def": "Fast correction of atmospheric distortion, typically hundreds of times a second or more, using a wavefront sensor and a deformable mirror."
+  },
+  {
+   "term": "Fried parameter (r₀)",
+   "def": "The diameter over which atmospheric wavefront error is about one radian; it increases as the 6/5 power of wavelength."
+  },
+  {
+   "term": "Strehl ratio",
+   "def": "The peak intensity of an image of a point source divided by the peak that a perfect optical system of the same aperture would give."
+  },
+  {
+   "term": "Isoplanatic angle",
+   "def": "The angle on the sky over which light passes through similar enough turbulence for one wavefront correction to remain valid."
+  },
+  {
+   "term": "Stressed-mirror polishing",
+   "def": "A method of making off-axis mirror segments by bending a blank, polishing a sphere into it and releasing the load."
+  },
+  {
+   "term": "Étendue",
+   "def": "The product of a telescope's collecting area and its field of view, which determines how quickly it can survey the sky to a given depth."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why does adaptive optics work better at 2.2 μm than at 0.5 μm on the same telescope?",
+   "a": "The Fried parameter grows with wavelength, so fewer and slower corrections are needed",
+   "wrong": [
+    "The atmosphere contains no turbulence at infrared wavelengths",
+    "Infrared photons carry more energy than visible photons",
+    "Infrared detectors have no read noise"
+   ],
+   "why": "r₀ scales as the 6/5 power of wavelength. For a 10-metre aperture the number of corrections falls from thousands to roughly a hundred."
+  },
+  {
+   "q": "What does replacing a detector of 2.5 percent efficiency by one of 90 percent do for a photon-limited observation of the same length?",
+   "a": "It raises the signal-to-noise ratio by a factor of about six",
+   "wrong": [
+    "It raises the signal-to-noise ratio by a factor of about 36",
+    "It leaves the signal-to-noise ratio unchanged",
+    "It doubles the angular resolution"
+   ],
+   "why": "Counts rise by 36, but photon noise rises as the square root of the counts, so the ratio improves by √36 = 6."
+  },
+  {
+   "q": "What task do the edge sensors of a segmented mirror perform?",
+   "a": "They report the height of each segment relative to its neighbours",
+   "wrong": [
+    "They measure the brightness of a guide star",
+    "They detect the temperature of the outside air",
+    "They count photons lost in the gaps"
+   ],
+   "why": "The readings feed a control loop that moves three actuators per segment. The correct readings are established from time to time by observing a star."
+  },
+  {
+   "q": "Why is a natural star still needed when a sodium laser guide star is used?",
+   "a": "The laser spot cannot reveal the motion of the image as a whole",
+   "wrong": [
+    "The laser light is invisible to all detectors",
+    "The sodium layer exists only over the poles",
+    "The laser cannot be used at high altitude"
+   ],
+   "why": "The beam is deflected on the way up as well as on the way down, so its apparent position does not measure overall tilt."
+  }
+ ],
+ "discussion": [
+  "If the Nobel committee had to choose between the originators of a principle and the engineer who made it perform its most important function, what rule should it follow, and would the rule work for the telescope itself?",
+  "How would you test the claim that military classification delayed astronomical adaptive optics? What evidence would count for or against it?",
+  "Rubin favours wide surveys released as data, while the VLT favours individual proposals. How might each model shape which questions astronomers ask?"
+ ],
+ "sources": [
+  {
+   "title": "Sky on a Chip: The Fabulous CCD (J. Janesick and M. Blouke, Sky & Telescope, September 1987)",
+   "publisher": "Duke University (hosted reprint)",
+   "url": "https://webhome.phy.duke.edu/~kolena/sky_on_a_chip.pdf"
+  },
+  {
+   "title": "Charge-coupled device",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Charge-coupled_device"
+  },
+  {
+   "title": "Nobel Controversy: Former Bell Labs Employee Says He Invented the CCD Imager",
+   "publisher": "IEEE Spectrum",
+   "url": "https://spectrum.ieee.org/nobel-controversy-former-bell-labs-employee-says-he-invented-the-ccd-imager"
+  },
+  {
+   "title": "Jerry E. Nelson, 1944-2017: A Biographical Memoir (J. G. Cohen, 2022)",
+   "publisher": "National Academy of Sciences",
+   "url": "https://www.nasonline.org/wp-content/uploads/2024/06/nelson-jerry.pdf"
+  },
+  {
+   "title": "Giant Optical Devices (J. Nelson and T. Mast)",
+   "publisher": "University of California Observatories, CELT Report",
+   "url": "https://celt.ucolick.org/reports/report00_1.pdf"
+  },
+  {
+   "title": "The Scaling Relationship Between Telescope Cost and Aperture Size for Very Large Telescopes (G. T. van Belle, A. B. Meinel and M. P. Meinel)",
+   "publisher": "arXiv / Proceedings of SPIE",
+   "url": "https://arxiv.org/abs/2107.09605"
+  },
+  {
+   "title": "Very Large Telescope",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Very_Large_Telescope"
+  },
+  {
+   "title": "Astronomical Adaptive Optics (F. Rigaut, review article)",
+   "publisher": "Publications of the Astronomical Society of the Pacific / IOP",
+   "url": "https://iopscience.iop.org/article/10.1086/684512"
+  },
+  {
+   "title": "Laser guide star",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Laser_guide_star"
+  },
+  {
+   "title": "Atacama Large Millimeter Array",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Atacama_Large_Millimeter_Array"
+  },
+  {
+   "title": "Key Numbers",
+   "publisher": "Vera C. Rubin Observatory",
+   "url": "https://rubinobservatory.org/for-scientists/rubin-101/key-numbers"
+  },
+  {
+   "title": "Vera C. Rubin Observatory",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vera_C._Rubin_Observatory"
+  }
+ ]
+}

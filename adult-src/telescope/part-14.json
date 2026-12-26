@@ -1,0 +1,340 @@
+{
+ "n": 14,
+ "title": "Optical Principles of the Telescope: Image Formation, Resolution, Seeing and Signal",
+ "when": "The science",
+ "abstract": "This chapter sets out the physics that determines what an astronomical telescope can and cannot do. It asks which properties of an instrument are fundamental and which are matters of convenience. Starting from refraction and the equality of optical paths, it derives the requirements placed on lenses and mirrors, then treats magnification as a problem of matching a beam to a detector. Light grasp is shown to rise with the square of aperture and diffraction-limited resolution in direct proportion to aperture, but turbulence in the atmosphere reduces the resolution of any large uncorrected telescope to that of one about 10 to 20 centimetres wide. A worked calculation of signal-to-noise ratio shows why halving the width of a star image is worth almost as much as doubling the aperture. The chapter closes with mountings, thin actively controlled mirrors, the scaling of cost with diameter, and unresolved arguments about resolution criteria, seeing models and the best size for a telescope.",
+ "sections": [
+  {
+   "heading": "Refraction, reflection and equal optical paths",
+   "blocks": [
+    "Light travels more slowly in a transparent material than in a vacuum. The ratio of the two speeds is the refractive index n, which is 1.0003 for air, 1.333 for water and about 1.52 for ordinary window glass. At a boundary the direction of a ray changes according to Snell's law: the product of the index and the sine of the angle from the perpendicular is the same on both sides [1]. This rule is enough to trace rays through any system of lenses. It says how light is redirected, but a more general statement explains why an image forms at all.",
+    "An image point is a place at which light from one object point arrives in step by every available route. The relevant quantity is the optical path, the distance travelled multiplied by the refractive index of the medium. In a convex lens the ray through the centre has the shorter geometrical path but passes through more glass; the ray through the edge travels farther but mostly in air. A lens is correctly shaped when these two effects cancel for all rays. A concave mirror does the same with geometry alone. For light from a source at a great distance the required surface is a paraboloid, because the defining property of that curve is that every ray parallel to its axis travels the same total distance to the focus.",
+    "For a thin lens in air the focal length follows from the curvature of the faces: 1/f = (n - 1)(1/R₁ - 1/R₂), where R₁ and R₂ are the two radii, taken with opposite signs for a lens that bulges on both sides [1]. A symmetrical lens of index 1.52 whose faces each have a radius of 1 m has 1/f = 0.52 × 2 = 1.04, and so a focal length of about 0.96 m. Since n appears in the formula and varies with wavelength, f does too. The index is higher for blue light than for red [1], so blue light comes to a focus nearer the lens.",
+    "The size of this chromatic error is easy to estimate. Differentiating the lens formula shows that the fractional spread in focal length equals the spread in index divided by n - 1, which is the reciprocal of the Abbe number, the standard measure of dispersion [1]. For common crown glass the Abbe number is about 60, so a simple objective with a focal length of 1 m spreads the foci of the red and blue ends of the visible band over about 17 mm. Pairing two glasses of different dispersion removes most of the error but not all. Reflection involves no refractive index, so a mirror is free of the problem at every wavelength it reflects.",
+    "Accuracy is the price of that freedom. An error of height δ in a mirror surface lengthens the path by twice δ, on the way in and on the way out. The same error in a lens surface alters the path by only (n - 1)δ, or about half of δ. A mirror must therefore be figured roughly four times more accurately than a lens surface for the same optical quality. This partly explains why reflectors, conceived in the seventeenth century, took so long to rival refractors. In the end mechanical arguments decided the matter. A lens can be held only at its rim, must be transparent and flawless throughout its depth, and becomes too thick and heavy as it grows; a mirror needs one good surface and can be supported from behind."
+   ]
+  },
+  {
+   "heading": "Magnification as a matching problem",
+   "blocks": [
+    "The angular magnification of a visual telescope is the focal length of the objective divided by that of the eyepiece. An objective of 1,200 mm used with a 25 mm eyepiece gives 48 times; with a 3 mm eyepiece it gives 400 times [3]. The quantity can be altered by changing an inexpensive accessory, which already suggests that it does not measure the capability of the instrument. Its proper role becomes clear from the width of the beam that leaves the eyepiece.",
+    {
+     "eq": "M = f₁ / f₂;   d = D / M",
+     "where": "M is the magnification, f₁ the focal length of the objective, f₂ that of the eyepiece, D the aperture and d the diameter of the emerging beam, called the exit pupil"
+    },
+    "If the exit pupil is wider than the pupil of the eye, some of the light collected is lost on the iris. A dark-adapted adult pupil is about 7 mm wide, and it shrinks to 5 or 6 mm in later life. For a telescope of 254 mm aperture the lowest magnification that uses all the light is therefore 254 / 7, or about 36 times [3]. Below that figure the observer is, in effect, using a smaller telescope.",
+    "The upper limit comes from diffraction. Once the smallest detail in the image is spread over an angle that the eye can easily resolve, further enlargement reveals nothing new, and only makes the picture fainter and the effects of vibration worse. This is called empty magnification [3]. The numbers can be estimated. A 200 mm aperture resolves about 0.7 arcsecond in green light, and the eye resolves roughly 60 arcseconds, so a magnification of around 90 is just enough to make the finest detail visible, and two or three times that figure makes it comfortable. The familiar rule of thumb that useful magnification stops at about twice the aperture in millimetres is an empirical version of this argument.",
+    "A less intuitive result concerns brightness. No arrangement of passive lenses and mirrors can make an extended object, such as a nebula, appear brighter per unit area than it does to the unaided eye. A telescope collects more light from the nebula, but at the magnification needed to pass that light through the pupil it spreads it over a correspondingly larger area of the retina. The gain is in size, and a larger dim patch is easier to detect against the sky. Stars behave differently because their images stay effectively point-like, so all the additional light falls on much the same few receptors. Higher magnification then helps in a second way, by spreading out the background sky while leaving the star concentrated [6].",
+    "This effect was measured in 1947 by Ira Bowen at Mount Wilson, who compared the faintest stars visible through apertures of 0.33 inch, 6 inches and 60 inches at various magnifications. His results still serve as a test for theoretical models of visual detection; his one unexpectedly poor result, for the 60-inch at its highest power, has been attributed to bad seeing [6]. The work was carried out when professional astronomy had already turned to photography. It shows how long the behaviour of the most ordinary detector, the eye, remained incompletely described.",
+    "With a camera or spectrograph there is no eyepiece, and the matching problem is transferred to image scale. At the focus, one millimetre corresponds to 206,265 / f arcseconds, with f in millimetres [3]. A focal length of 16.8 m gives about 12 arcseconds per millimetre, and a detector with pixels of 0.015 mm then samples 0.18 arcsecond per pixel. If the pixels are too coarse, detail is lost; if they are too fine, the light is spread over more pixels, each adding noise. Choosing a focal ratio is thus largely a matter of fitting the optics to the detector and the expected image size."
+   ]
+  },
+  {
+   "heading": "Aperture: light grasp and the diffraction limit",
+   "blocks": [
+    "Two properties do depend fundamentally on aperture. The first is the rate at which light is collected, which is proportional to D². Compared with a 7 mm pupil a 200 mm telescope collects (200 / 7)², or 816 times as much. On the astronomical magnitude scale, where a factor of 100 corresponds to 5 magnitudes, this is a gain of 7.3. The limiting visual magnitude can be modelled as 5 log D plus a constant, with D in centimetres; for a typical observer at a dark site the constant is about 7.7 [6]. A 100 mm telescope then reaches magnitude 12.7 and a 200 mm telescope 14.2.",
+    "The second property is resolution. Because light is a wave, even a perfect circular aperture focuses a point source to a small disk surrounded by faint rings. Lord Rayleigh proposed that two equal points should be called just resolved when the centre of one pattern falls on the first dark ring of the other [2].",
+    {
+     "eq": "θ = 1.22 λ / D",
+     "where": "θ is the angle in radians, λ the wavelength and D the aperture in the same unit; multiply by 206,265 to obtain arcseconds"
+    },
+    "For the Hubble Space Telescope, with D = 2.4 m and λ = 550 nm, this gives 2.8 × 10⁻⁷ radian, or 0.058 arcsecond [2]. In visual terms the formula becomes 138 / D arcseconds, with D in millimetres. The empirical limit found by William Dawes for equal double stars, 116 / D, is about 16 per cent smaller [3]. The two are not in conflict. Rayleigh's criterion describes a chosen geometrical arrangement in which the combined image has a visible dip between the peaks; Dawes's describes what trained observers could just recognise as double.",
+    {
+     "table": {
+      "caption": "Light grasp, diffraction limit at 550 nm and modelled visual limit for various apertures. Calculated from the relations in the text, for a 7 mm pupil and a dark site; atmospheric blurring is ignored [2, 3, 6]",
+      "head": [
+       "Aperture",
+       "Light grasp relative to eye",
+       "Rayleigh limit (arcsec)",
+       "Limiting visual magnitude"
+      ],
+      "rows": [
+       [
+        "7 mm (eye)",
+        "1",
+        "19.7",
+        "about 6 (observed)"
+       ],
+       [
+        "100 mm",
+        "204",
+        "1.38",
+        "12.7"
+       ],
+       [
+        "200 mm",
+        "816",
+        "0.69",
+        "14.2"
+       ],
+       [
+        "1.0 m",
+        "20,400",
+        "0.138",
+        "17.7"
+       ],
+       [
+        "2.54 m",
+        "132,000",
+        "0.054",
+        "19.7"
+       ],
+       [
+        "5.08 m",
+        "527,000",
+        "0.027",
+        "21.2"
+       ],
+       [
+        "10 m",
+        "2,040,000",
+        "0.014",
+        "22.7"
+       ]
+      ]
+     }
+    },
+    "The first row deserves a comment. By diffraction alone a 7 mm pupil should separate points 20 arcseconds apart, whereas real vision manages about 60. The eye is limited at night by its own optical errors and by the spacing and pooling of receptors in the retina. In the opposite direction, a point source need not be resolved to be measured. The position of a star image can be found to a small fraction of its width if enough photons are recorded, which is why astrometry reaches precisions far below the diffraction limit.",
+    "The ratio of wavelength to aperture controls every kind of telescope. A radio dish 305 m wide observing at 21 cm has a limit of 8.4 × 10⁻⁴ radian, close to three arcminutes, which is worse than the naked eye and about 3,000 times worse than Hubble. The remedy, developed by radio astronomers, was to separate the two functions of aperture: resolution depends on the greatest distance between collecting elements, sensitivity on their total area. Interferometry exploits the difference, at the cost of a more complicated reconstruction of the image."
+   ]
+  },
+  {
+   "heading": "Aberrations and the choice of optical design",
+   "blocks": [
+    "The diffraction limit applies only if the wavefront reaching the focus is accurate. A convenient measure is the Strehl ratio, the peak intensity of the real image divided by that of a perfect one. For small errors it is approximately exp(-σ²), where σ is the root-mean-square phase error in radians, and an instrument with a ratio above 0.8 is conventionally called diffraction-limited [4]. Setting S = 0.8 gives σ = 0.47 radian, or about one-thirteenth of a wavelength. At 550 nm this is 41 nm in the wavefront, and hence about 21 nm on the surface of a mirror. The tolerance is the same whatever the diameter, so the difficulty of the task grows quickly with size.",
+    "A paraboloid satisfies the condition perfectly for a star on its axis and for no other. Away from the axis it suffers from coma, an error in which each ring of the mirror forms its image at a slightly different scale, so that stars become small comet shapes pointing to or away from the centre. The effect grows in proportion to the distance from the axis and is severe in mirrors of short focal length. A single parabolic mirror thus has a useful field of only a few arcminutes at large aperture unless correcting lenses are added. This was acceptable for spectroscopy of single objects and a serious handicap for surveys.",
+    "Adding a second mirror provides extra freedom. In the arrangement associated with Laurent Cassegrain, published in 1672, a convex secondary sends the light back through a hole in the primary. The classical version keeps the primary parabolic and makes the secondary hyperbolic. If the secondary magnifies by a factor of five, a primary of focal length 10 m behaves like one of 50 m in a tube little longer than 10 m. George Ritchey and Henri Chrétien made both mirrors hyperbolic in the 1910s, which removes spherical aberration and coma together, and forms of this design are used in the Hubble Space Telescope, the Keck telescopes and the Very Large Telescope [5]. The gain is a well-corrected wider field, and the drawback that the primary alone no longer gives a sharp image, which complicates testing.",
+    "Every design involves such exchanges. The secondary mirror blocks part of the aperture and moves light from the central disk to the rings, which reduces contrast for coarse detail [5]. A Newtonian flat is simple but places the instruments at the top of the tube. A spherical primary is easy to make but needs a correcting plate, and the glass brings back a trace of chromatic error and sets a limit on size. The choice depends on the ratio of field to resolution that the science requires, and on whether heavy instruments must be carried. There is no optimum independent of purpose."
+   ]
+  },
+  {
+   "heading": "The atmosphere as part of the optical system",
+   "blocks": [
+    "For a ground-based telescope the last optical element before the objective is several kilometres of moving air. Small differences of temperature between adjacent pockets produce differences of refractive index, and a flat wavefront from a star arrives corrugated. The accepted description uses a single length, the Fried parameter r₀, roughly the diameter over which the wavefront remains flat to about one radian. At visible wavelengths it is about 5 cm at typical sites near sea level and up to about 20 cm at the best ones [7]. A telescope much smaller than r₀ sees a sharp image that wanders. A larger one receives many independent patches at once and forms a changing cluster of speckles, which a long exposure averages into a blurred disk.",
+    {
+     "eq": "ε = 0.976 λ / r₀",
+     "where": "ε is the full width at half maximum of the long-exposure star image in radians, λ the wavelength and r₀ the Fried parameter [8]"
+    },
+    "For λ = 500 nm and r₀ = 10 cm the result is 4.9 × 10⁻⁶ radian, or 1.0 arcsecond; doubling r₀ to 20 cm halves it. The aperture of the telescope does not appear in the formula. A 10 m telescope without correction gives images no sharper than those of a good 10 cm telescope at the same site, though it collects 10,000 times as much light. The theoretical advantage in resolution, a factor of a hundred at this r₀, is discarded in the final few milliseconds of a journey that may have lasted millions of years.",
+    "The dependence on wavelength is important. The theory of Kolmogorov turbulence gives r₀ proportional to the 6/5 power of wavelength, which follows from the expression for r₀ in terms of the strength of the turbulence [7]. At 2.2 micrometres in the infrared r₀ is therefore about 5.9 times larger than at 0.5, and an r₀ of 10 cm becomes 59 cm. The blur itself falls only as the one-fifth power, from 1.0 to about 0.74 arcsecond, but the number of independent patches across the aperture falls by a factor of 35. This is the reason that techniques for correcting the atmosphere were first successful in the infrared. The same expression predicts a decline with distance from the zenith: at 60 degrees, where the light crosses twice as much air, images are about 1.5 times wider.",
+    "Time also matters. The pattern of errors is carried across the telescope by the wind, and it changes appreciably in a time of the order of r₀ divided by wind speed [7]. With 10 cm and 10 m/s this is a hundredth of a second. An exposure shorter than that freezes the speckles and preserves fine information in scrambled form, which underlies speckle interferometry and the selection of the sharpest frames from a rapid video sequence. Anything longer records the average.",
+    "Not all of the blur comes from high altitudes. Warm air trapped in a dome, a mirror that has not cooled to the night temperature, and heat from motors and electronics all add turbulence close to the telescope, where it can be controlled. For this reason modern observatories cool their domes by day to the expected night temperature and open large ventilation panels at night. Improvements of this kind recovered resolution at a small fraction of the cost of a larger mirror, and showed that some of what had been attributed to the site was due to the building."
+   ]
+  },
+  {
+   "heading": "Detection: signal, noise and exposure time",
+   "blocks": [
+    "A faint object is detected when its signal stands out from random fluctuation. For a solid-state detector the relevant expression combines the statistical noise of the object's own photons, of the sky and of the thermal dark current with the fixed noise of reading each pixel [9].",
+    {
+     "eq": "SNR = S·t / √( S·t + n·B·t + n·C·t + n·R² )",
+     "where": "S is the detected rate from the object, B the sky rate per pixel and C the dark-current rate per pixel, all in electrons per second; t is the exposure time in seconds, n the number of pixels covered by the image and R the readout noise in electrons per pixel"
+    },
+    "The equation has three simple limits. For a bright object the ratio rises as the square root of the exposure and in proportion to aperture. For a faint object against the sky it does the same, but is also reduced by the square root of the background. When readout noise dominates, as in very short exposures or high-dispersion spectroscopy, it rises linearly with time and as the square of aperture [9].",
+    "A numerical example shows what this implies. Suppose that a telescope detects 2 electrons per second from a faint galaxy and 5 per second per pixel from the sky, that the image covers 20 pixels, that readout noise is 5 electrons and that dark current is negligible. In 600 seconds the signal is 1,200 electrons. The variance is 1,200 + 60,000 + 500 = 61,700, whose square root is 248, so the ratio is 4.8, a marginal detection. Exposing four times as long gives 4,800 against the square root of 245,300, or 9.7. Doubling the aperture at the original exposure raises both rates by four and gives the same 9.7.",
+    "Now leave the telescope and exposure unchanged and suppose that better seeing halves the width of the image, so that it covers 5 pixels. The variance becomes 1,200 + 15,000 + 125 = 16,325, the noise 128 and the ratio 9.4. For this kind of work halving the image width is worth almost as much as doubling the diameter of the mirror or quadrupling the exposure. The time needed to reach a given result on a faint point source varies approximately as the square of image width divided by the square of aperture. Observatories therefore spend heavily to reach remote summits, and orbiting telescopes of modest size can compete with much larger ones on the ground.",
+    "The calculation also explains the significance of detectors. Quantum efficiency, the fraction of arriving photons that are recorded, multiplies the object and the sky alike, and so acts exactly like additional collecting area. Photographic emulsions recorded roughly one photon in a hundred, whereas good modern silicon devices record most of them. Replacing the plate by an electronic detector therefore improved existing telescopes by more than any feasible increase in aperture could have done, and at much lower cost."
+   ]
+  },
+  {
+   "heading": "Mountings, mirrors and the cost of size",
+   "blocks": [
+    "A star crosses the sky at about 15 arcseconds per second of time. With a field of half a degree it leaves the view of a fixed telescope in about two minutes, and during a long exposure it must be followed to a fraction of an arcsecond. The equatorial mounting deals with this geometrically. One axis is parallel to that of the Earth, and a constant rotation about it cancels the apparent motion. The cost is structural: the inclined axis carries its load at an awkward angle, needs counterweights, and demands a large dome.",
+    "An altazimuth mounting turns about vertical and horizontal axes, so that gravity acts symmetrically and the structure can be compact. It requires variable speeds on both axes, and the field rotates as the object is followed. Close to the zenith the azimuth motion becomes too fast to be practicable, which leaves a blind spot some 0.5 to 0.75 degree in radius [11]. The size of the problem follows from spherical geometry. For a star passing half a degree from the zenith at a latitude of 20 degrees, the peak azimuth rate is about 15 × cos 20° / sin 0.5°, or roughly 1,600 arcseconds per second, more than a hundred times the rate at which the sky turns. Computer control made these complications manageable, and for the largest telescopes the mass and cost of an equatorial mounting are now regarded as prohibitive [11].",
+    "Mirrors went through a comparable change. The traditional rule was to make a mirror thick enough to hold its own shape. Raymond Wilson of the European Southern Observatory proposed instead a mirror too thin to do so, resting on motorised supports whose forces are adjusted from measurements of a star image. After trials on a 1 m mirror with 75 actuators the principle was built into the New Technology Telescope, in operation from 1990 [10]. This active optics corrects slow deformation caused by gravity and temperature. It is distinct from adaptive optics, which works hundreds of times a second against the atmosphere.",
+    {
+     "table": {
+      "caption": "Three mirrors of the European Southern Observatory before and after active optics. Mass per unit area is calculated from the diameter and mass [10]",
+      "head": [
+       "Telescope",
+       "Mirror diameter (m)",
+       "Thickness (cm)",
+       "Mass (tonnes)",
+       "Mass per area (t/m²)"
+      ],
+      "rows": [
+       [
+        "ESO 3.6 m (1976)",
+        "3.6",
+        "50",
+        "11",
+        "1.08"
+       ],
+       [
+        "New Technology Telescope (1990)",
+        "3.58",
+        "24",
+        "6",
+        "0.60"
+       ],
+       [
+        "VLT Unit Telescope",
+        "8.2",
+        "17",
+        "22",
+        "0.42"
+       ]
+      ]
+     }
+    },
+    "The economic incentive is plain. An analysis by Gerard van Belle with Aden and Marjorie Meinel found that the cost of ground-based telescopes built before 1980 rose as about the 2.8 power of aperture, and that of later telescopes with single mirrors as about the 2.5 power. Designs with several mirrors or segments appear to lie below the trend [12]. Collecting area rises only as the square. Under the older law, doubling the aperture multiplies the cost by 2^2.8, or 7.0, for four times the light, so each unit of area costs 1.7 times as much. With an exponent of 2.5 the factors are 5.7 and 1.4. An exponent of 2 would make area equally cheap at any size, and the authors regard structures that approach it as the favourable choice for very large apertures."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: criteria, models and the best size",
+   "blocks": [
+    "Several points treated as settled in introductory accounts are conventions or approximations. Rayleigh's criterion is one. It is sometimes presented as a law of nature, a separation below which information is absent. It is better described as a convenient threshold for the unaided judgement of two equal points. With sufficient signal, separations well below it can be measured by fitting a model to the blended image, and the practical limit then depends on noise and on knowledge of the instrument. Dawes's smaller figure, derived from observation, already hinted at this. What cannot be recovered is detail finer than the instrument transmits at all, when nothing is known in advance about the object.",
+    "The model of the atmosphere is another. The formula with r₀ assumes turbulence that has no largest scale. Real turbulence does have an outer scale, estimated in many studies at some tens of metres, and large telescopes consequently perform better than the simple theory predicts. Patrice Martinez and colleagues give an approximate correction: the simple width is multiplied by the square root of 1 - 2.183 (r₀ / L₀)^0.356, where L₀ is the outer scale [8]. For r₀ = 12 cm and L₀ = 22 m the factor is about 0.81, so that images are nearly 20 per cent sharper than expected, and in the infrared the discrepancy can exceed a factor of two. The authors warn that the very concept of seeing \"becomes questionable if we push it too far\" [8]. The figure quoted for a site is not a property of the site alone, but also of the instrument, the wavelength and the model used to interpret the measurement.",
+    "A long-running engineering dispute concerns the division of money between size and number. The cost laws suggest that several small telescopes can provide a given area more cheaply than one large one, and for monitoring bright stars or surveying wide fields that is often correct. It fails when readout noise is important, because every separate telescope adds its own, and when angular resolution or a single large spectrograph is needed. A telescope working at its diffraction limit gains twice, since a larger aperture collects more light and concentrates it in a smaller patch of sky. For a point source against the background the exposure time then falls as the fourth power of diameter. The case for very large telescopes therefore rests on the success of atmospheric correction, and is much weaker without it.",
+    "The cost exponents themselves should be used with care. The sample is small, the prices span a century and must be adjusted for inflation, and it is not always clear whether instruments, domes and staff are included. Telescopes also differ in technology as well as in size, so a trend fitted across generations mixes the effect of aperture with that of invention. The change from 2.8 to 2.5 after 1980 may be read as evidence that new technology altered the law, or as a sign that no single law exists [12].",
+    "The common confusion about magnification is the simplest of these cases and perhaps the most instructive. Advertisers quote it because it is large and easily increased. Aperture, wavefront quality, image size and detector efficiency are less marketable, but they enter the equations directly. A sound way to judge any telescope is to ask which term in the signal-to-noise equation it improves, and by how much."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Optical path",
+   "def": "The distance travelled by light multiplied by the refractive index of the medium, summed along the ray."
+  },
+  {
+   "term": "Exit pupil",
+   "def": "The diameter of the beam that leaves an eyepiece, equal to the aperture divided by the magnification."
+  },
+  {
+   "term": "Diffraction limit",
+   "def": "The finest angular detail that a perfect aperture can show at a given wavelength because light is a wave."
+  },
+  {
+   "term": "Strehl ratio",
+   "def": "The peak intensity of an actual star image divided by the peak intensity that perfect optics of the same aperture would give."
+  },
+  {
+   "term": "Coma",
+   "def": "An aberration that turns the images of off-axis stars into asymmetric, comet-like shapes."
+  },
+  {
+   "term": "Fried parameter (r₀)",
+   "def": "The diameter over which atmospheric distortion of a wavefront amounts to about one radian of phase."
+  },
+  {
+   "term": "Outer scale",
+   "def": "The largest size over which atmospheric turbulence follows its simple statistical law."
+  },
+  {
+   "term": "Quantum efficiency",
+   "def": "The fraction of incident photons that a detector records."
+  },
+  {
+   "term": "Active optics",
+   "def": "The slow, computer-controlled adjustment of a mirror's supports to maintain its shape against gravity and temperature changes."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why does an uncorrected 10 m telescope at a site with r₀ = 10 cm give star images about 1 arcsecond wide in visible light?",
+   "a": "The long-exposure image width depends on wavelength divided by r₀, not by the telescope aperture",
+   "wrong": [
+    "The diffraction limit of a 10 m mirror is about 1 arcsecond",
+    "Large mirrors cannot be polished accurately",
+    "The eyepiece magnification is too low"
+   ],
+   "why": "0.976 × 500 nm / 0.1 m is 4.9 × 10⁻⁶ radian, or about 1 arcsecond, whatever the aperture."
+  },
+  {
+   "q": "Why must a mirror surface be made more accurately than a lens surface of equal optical quality?",
+   "a": "A surface error changes the reflected path by twice its height, but the path through glass by only about half its height",
+   "wrong": [
+    "Mirrors reflect only one wavelength at a time",
+    "Glass lenses correct their own errors by dispersion",
+    "Mirrors are always larger than lenses"
+   ],
+   "why": "The path changes are 2δ and (n - 1)δ respectively, a ratio of about four for n near 1.5."
+  },
+  {
+   "q": "For a faint source observed against a bright sky, what is roughly equivalent to doubling the telescope's aperture?",
+   "a": "Exposing four times as long",
+   "wrong": [
+    "Doubling the magnification",
+    "Halving the exposure time",
+    "Doubling the readout noise"
+   ],
+   "why": "In the background-limited case the signal-to-noise ratio is proportional to aperture and to the square root of exposure time."
+  },
+  {
+   "q": "If the cost of a telescope rises as the 2.5 power of aperture, what happens to the cost per unit collecting area when aperture doubles?",
+   "a": "It rises by a factor of about 1.4",
+   "wrong": [
+    "It falls by half",
+    "It stays the same",
+    "It rises by a factor of about 5.7"
+   ],
+   "why": "Total cost rises 5.7 times while area rises four times, and 5.7 / 4 is about 1.4."
+  }
+ ],
+ "discussion": [
+  "Is Rayleigh's criterion still useful when most astronomical images are analysed by computer and not by eye?",
+  "A fixed budget could buy one 8 m telescope, several 4 m telescopes or better instruments for existing ones. What information would be needed to choose?",
+  "How should a buyer's guide explain the performance of a small telescope without using magnification as the headline figure?"
+ ],
+ "sources": [
+  {
+   "title": "Refractive index",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Refractive_index"
+  },
+  {
+   "title": "University Physics Volume 3, section 4.5: Circular Apertures and Resolution",
+   "publisher": "OpenStax, Rice University",
+   "url": "https://openstax.org/books/university-physics-volume-3/pages/4-5-circular-apertures-and-resolution"
+  },
+  {
+   "title": "Optical telescope",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Optical_telescope"
+  },
+  {
+   "title": "Strehl ratio",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Strehl_ratio"
+  },
+  {
+   "title": "Cassegrain reflector",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cassegrain_reflector"
+  },
+  {
+   "title": "Limiting magnitude",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Limiting_magnitude"
+  },
+  {
+   "title": "Astronomical seeing",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Astronomical_seeing"
+  },
+  {
+   "title": "Atmospheric image blur with finite outer scale or partial adaptive correction (Martinez, Kolb, Tokovinin and Sarazin, 2010)",
+   "publisher": "Astronomy & Astrophysics, arXiv",
+   "url": "https://arxiv.org/pdf/1003.4593"
+  },
+  {
+   "title": "Detectors: the CCD equation (course PHY217, V. Dhillon)",
+   "publisher": "University of Sheffield",
+   "url": "https://vikdhillon.staff.shef.ac.uk/teaching/phy217/detectors/phy217_det_ccdeqn.html"
+  },
+  {
+   "title": "Active optics",
+   "publisher": "European Southern Observatory",
+   "url": "https://www.eso.org/public/teles-instr/technology/active_optics/"
+  },
+  {
+   "title": "Altazimuth mount",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Altazimuth_mount"
+  },
+  {
+   "title": "The Scaling Relationship between Telescope Cost and Aperture Size for Very Large Telescopes (van Belle, Meinel and Meinel)",
+   "publisher": "SPIE, arXiv",
+   "url": "https://arxiv.org/abs/2107.09605"
+  }
+ ]
+}

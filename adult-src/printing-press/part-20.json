@@ -1,0 +1,349 @@
+{
+ "n": 20,
+ "title": "Printing beyond the Page: Additive Manufacture, Functional Inks and the Long History of Replication",
+ "when": "today and tomorrow",
+ "abstract": "Printing now names processes that build objects, circuits and living tissue models as well as text. This final chapter asks whether the word is used loosely or marks a real continuity, and what the long history of the press can contribute to judging present claims. It examines stereolithography through the equation that governs the depth to which resin hardens, and through an interlaboratory study showing how poorly that depth is reproduced between laboratories. It compares the costs of additive and conventional manufacture, considers rocket hardware, printed electronics and bioprinting, and derives the diffusion limit that keeps thick printed tissue from surviving without vessels. It then turns to reading on paper and screen, and to machine-generated text. The argument is that the continuity lies in digital or physical control of patterned deposition, and that every replication technology has moved scarcity elsewhere instead of removing it. The closing section uses the debate over Elizabeth Eisenstein's work to test how far any technology can be called an agent of change.",
+ "sections": [
+  {
+   "heading": "What makes a process a kind of printing?",
+   "blocks": [
+    "Conventional printing transfers a patterned film of ink to a surface. The film is a few micrometres thick, and its value lies in the pattern. Additive manufacture repeats a similar operation many times, so that successive layers join and the accumulated thickness becomes the product. Printed electronics keeps the single thin film but asks it to conduct, insulate or emit light. Bioprinting deposits a material containing live cells. The common element is the controlled placement of material in a pattern specified in advance.",
+    "The analogy has limits. A press transfers a whole image at once from a master, so copies are cheap once the master exists. Most of the newer processes have no master. They write each object line by line or layer by layer from a digital file, and the thousandth copy takes as long as the first. In this respect they resemble the scribe, or the laser printer, more than the press. The economic logic that made typography revolutionary, a high fixed cost spread over many cheap copies, is almost exactly reversed.",
+    "The National Institute of Standards and Technology groups the technologies of additive manufacture into families that differ in the form of the raw material and in the means of joining it [3]. Several have recognisable ancestors in the graphic arts.",
+    {
+     "table": {
+      "caption": "Families of additive process listed by NIST [3], with the author's comparison to printing on paper",
+      "head": [
+       "Process family",
+       "How material is joined",
+       "Nearest relative in printing"
+      ],
+      "rows": [
+       [
+        "Vat photopolymerisation",
+        "Light hardens liquid resin",
+        "Photographic plate making"
+       ],
+       [
+        "Material extrusion",
+        "Softened filament is laid down in lines",
+        "Pen or plotter"
+       ],
+       [
+        "Material jetting",
+        "Droplets are deposited and hardened",
+        "Inkjet"
+       ],
+       [
+        "Binder jetting",
+        "Droplets of binder join a powder bed",
+        "Inkjet on an absorbent layer"
+       ],
+       [
+        "Powder bed fusion",
+        "A beam melts selected areas of powder",
+        "Laser printing and fusing"
+       ],
+       [
+        "Directed energy deposition",
+        "Material is melted as it is delivered",
+        "No close relative"
+       ]
+      ]
+     }
+    },
+    "The comparison is more than decorative. Inkjet heads, laser scanning optics, photopolymer chemistry and page-processing software were all developed for graphic uses and then transferred. A flexographic plate and a stereolithographic part are both patterned photopolymers. What changed was the decision to treat the hardened layer as the product and not as a tool for making a product."
+   ]
+  },
+  {
+   "heading": "Stereolithography and the problem of priority",
+   "blocks": [
+    "In stereolithography an ultraviolet beam traces the cross-section of an object on the surface of a liquid resin, which hardens where it is exposed. The platform moves by the thickness of a layer, fresh resin covers the surface, and the cycle is repeated. The finished part is washed to remove liquid resin, and the supporting structures are cut away [1].",
+    "Chuck Hull, an American engineer, applied for a patent in 1984 and received it in 1986. He coined the name and was a founder of 3D Systems, the company that brought the process to market [1]. He was not alone. The Japanese researcher Hideo Kodama had described methods of building solid models by hardening photopolymer in layers at the start of the 1980s, but his work was dropped for lack of support [1, 2]. In France, Alain Le Méhauté, Olivier de Witte and Jean Claude André filed an application on 16 July 1984, about three weeks before Hull's filing of 8 August, and their sponsors abandoned it for want of a business case [1, 2].",
+    "The list can be lengthened. An American patent of 1971 by Johannes Gottwald described forming objects from droplets of liquid metal. Bill Masters filed on 2 July 1984 for a computer-automated manufacturing process, and this too has been described as the first patent in the field [2]. The writer David Jones had set out the idea, half seriously, in a magazine column of 1974 [2]. Such clustering is normal when the elements of an invention become available together. Ultraviolet lasers, curable resins and computer models of solid shapes were all products of the preceding two decades.",
+    "The conclusion for attribution is the same as for typography. An idea, a laboratory demonstration, a legal claim and an industry are separate achievements. Hull's claim is strongest on the last two. The French case shows that a technically sound proposal can fail because an organisation cannot see a market, which has no bearing on whether the idea was new.",
+    "Extrusion of melted filament followed a different path. Scott Crump developed it in 1988, and the Stratasys company sold its first machine in 1992. The RepRap project, begun by Adrian Bowyer in Britain in the middle of the 2000s, published designs for a low-cost machine able to make many of its own parts. The expiry of key patents in 2009 then opened the market to numerous small producers [2]. Prices fell from those of industrial equipment to below 200 dollars for the simplest models in the 2020s. In this case the patent first supported and then delayed diffusion, and it is difficult to say which effect was greater."
+   ]
+  },
+  {
+   "heading": "Cure depth: a simple law and a hard measurement",
+   "blocks": [
+    "The central question in photopolymer printing is how deep the light hardens the resin. If intensity falls exponentially with depth, and if the resin sets once it has received a critical dose, the depth of hardened material follows a logarithmic law known as the working curve or Jacobs equation [4].",
+    {
+     "eq": "C = Dₚ · ln(E₀ / E꜀)",
+     "where": "C is the cure depth, Dₚ the penetration depth at which intensity has fallen to about 37 percent, E₀ the exposure at the surface and E꜀ the critical exposure at which the resin sets"
+    },
+    "Suppose that a layer is 100 micrometres thick and the light must reach 150 micrometres so that it bonds to the layer below. Using a penetration depth of 120 micrometres and a critical exposure of 60 millijoules per square centimetre, the exposure needed is 60 × exp(150/120), or about 209 millijoules per square centimetre. Because the law is logarithmic, extra depth is expensive: another 120 micrometres would multiply the exposure by 2.7. Too much exposure also hardens material beyond the intended outline and closes small holes.",
+    "The law also explains the choice of additives. A strongly absorbing dye reduces the penetration depth, which gives finer control over layer thickness but requires a larger dose for the same cure. With a penetration depth of 60 micrometres in place of 120, the same 150 micrometres would need 60 × exp(2.5), or about 730 millijoules per square centimetre, three and a half times as much. Resolution is bought with light, and therefore with time. The equation assumes light of a single wavelength, a resin whose absorption does not change during exposure, and a result that depends on the total dose and not on how quickly it is delivered. Real lamps and resins satisfy these conditions only approximately [4].",
+    "The equation is simple, but the constants are not easy to obtain. In a study organised from NIST, 24 laboratories measured the same batch of resin. For light nominally at 405 nanometres their values of the two constants were widely scattered.",
+    {
+     "table": {
+      "caption": "Constants reported for one batch of resin in an interlaboratory study [4]",
+      "head": [
+       "Nominal wavelength",
+       "Penetration depth, mean and range (µm)",
+       "Critical exposure, mean and range (mJ/cm²)"
+      ],
+      "rows": [
+       [
+        "405 nm",
+        "120 (60 to 190)",
+        "60 (10 to 700)"
+       ],
+       [
+        "385 nm",
+        "80 (37 to 310)",
+        "13 (4.6 to 22)"
+       ]
+      ]
+     }
+    },
+    "Overall the penetration depth varied by up to seven times and the critical exposure by up to seventy. If the lowest value of critical exposure at 405 nanometres were used in the example above, the calculated dose would be about 35 millijoules per square centimetre, and with the highest it would be about 2,440. The authors identified several causes: no common procedure, lamps whose real spectra differed from their labels, imprecise thickness gauges and departures of the resin itself from the assumptions of the law. They concluded that published values could not safely be compared between laboratories without an agreed standard [4].",
+    "This is a familiar stage in the history of printing. Type founders worked for centuries with incompatible body sizes, and ink colours and paper weights were standardised only slowly. A technique becomes an industry when a file prepared in one place gives the same result in another. NIST describes comprehensive measurements and standards as critical to wider industrial use of additive manufacture [3]."
+   ]
+  },
+  {
+   "heading": "Where additive manufacture pays",
+   "blocks": [
+    "Moulding and casting need a tool that may cost thousands of dollars, after which each part is cheap. Printing needs no tool, but each part is slow. The break-even quantity is the cost of the tool divided by the difference in unit cost. If a mould costs 20,000 dollars and moulded parts 1 dollar each, while a printed part costs 15 dollars, the methods are equal at 20,000 / 14, or about 1,430 parts. These are illustrative figures, but they show why prototypes, spare parts, dental devices and customised medical models were early applications, and why bottle caps were not.",
+    "Time imposes a similar limit. A part 30 millimetres high needs 300 layers at a typical thickness of 100 micrometres, and nearly 1,900 at the 16 micrometres that some machines achieve [2]. Halving the layer thickness doubles the number of passes. The user of a printer trades surface quality against hours, much as a compositor once weighed fine work against the working day.",
+    "A comparison of unit costs also leaves out the cost of holding stock. A manufacturer of long-lived machinery may keep thousands of different spare parts for decades, most of which will never be ordered. If a part can be stored as a file and made when required, the warehouse and the minimum order disappear, and an expensive unit may still be the cheapest way of meeting the need. This is the same reasoning that supports printing books singly to order. The difficulty is that a file is not a complete specification. The material, the machine, its settings and the inspection procedure must also be preserved, and a part made ten years later on a different machine may not have the same strength.",
+    "The strongest industrial argument is geometry. Joints are a source of cost and failure, and a layered process can form internal passages that no cutting tool can reach. A fuel nozzle for a commercial jet engine combined about twenty parts in one and reduced weight by 25 percent [2]. Rocket combustion chambers have cooling channels within their walls, and conventional hardware may require more than 1,000 individually joined parts. NASA's RAMPT project reports about 500 test firings of printed injectors, nozzles and chambers, with a total duration above 16,000 seconds, and components up to about 10 feet tall. It suggests that a printed version of one large chamber could cut costs by up to 70 percent and halve manufacturing time [5].",
+    "Such figures should be read with attention to their source. They are projections or best cases reported by the organisation that developed the method, and they compare a new process with a particular old one. The number of test firings is the more informative figure, because a layered metal part can contain pores or incompletely melted regions that cannot be seen from outside. Confidence comes from inspection and testing, and that cost has to be added to the price of the part. Certification may take longer than design. Selective laser melting of metal powder was developed in Germany in the middle of the 1990s, yet the engine nozzle mentioned above entered airline service only in 2016 [2].",
+    "Environmental claims also need boundaries. Adding material only where it is needed reduces scrap, and a lighter aircraft part saves fuel through its working life. Against this, lasers and heaters use considerable energy, supports and failed builds become waste, and heated polymers can release fine particles and organic vapours [2]. Whether the balance is favourable depends on the part and its use, not on the process in general."
+   ]
+  },
+  {
+   "heading": "Printed electronics: old presses, new inks",
+   "blocks": [
+    "If ink can conduct, a printing press becomes a means of making circuits. Conductive inks may contain silver particles, carbon or conducting polymers. They are printed on polyester film, polyimide or paper to form antennas, membrane switches, sensors, solar cells and parts of displays [8]. The attraction is area. Conventional microelectronics makes extremely fine devices on small, costly wafers, whereas printing makes coarse devices on cheap materials by the square metre.",
+    {
+     "table": {
+      "caption": "Approximate capability of methods used for printed electronics [8]",
+      "head": [
+       "Method",
+       "Feature size (µm)",
+       "Throughput (m² per hour)"
+      ],
+      "rows": [
+       [
+        "Inkjet",
+        "about 50",
+        "about 100"
+       ],
+       [
+        "Screen printing",
+        "about 100",
+        "about 50"
+       ],
+       [
+        "Aerosol jet",
+        "about 10",
+        "not stated"
+       ],
+       [
+        "Gravure, offset, flexography",
+        "varies with process",
+        "up to 10,000"
+       ]
+      ]
+     }
+    },
+    "The table repeats a pattern seen throughout the history of printing. Methods without a master are flexible and slow. Methods with an engraved cylinder or plate are fast but justify their cost only in long runs. Between the slowest and the fastest entries the ratio of area is about two hundred.",
+    "The requirements are nevertheless different from those of graphic work. The eye forgives a dot displaced by a few hundredths of a millimetre, but a transistor whose layers are misaligned by that distance may fail. The eye does not notice a pinhole in a solid area, while an insulator with one pinhole is a short circuit. Printed conductors are also poorer than solid metal, because the current must pass between particles, and organic semiconductors are less durable than silicon [8]. Printed devices have therefore succeeded mainly where silicon is unsuitable or unnecessarily good, or in combination with a small conventional chip.",
+    "The effect of a thin, imperfect film can be calculated. The resistance of a track is its resistivity multiplied by its length and divided by its cross-section. Take a silver track 10 centimetres long, half a millimetre wide and one micrometre thick, and assume a resistivity of 8 × 10⁻⁸ ohm metre, five times that of solid silver. The resistance is 8 × 10⁻⁸ × 0.1 / (5 × 10⁻⁴ × 10⁻⁶), or 16 ohms. That is acceptable for a sensor or a keypad and wasteful in a circuit that must carry power. Designers respond with wider tracks, thicker screen-printed films or repeated passes, each of which consumes more silver. The price of the metal, not the speed of the press, may then set the cost of the product.",
+    "Displays form a middle ground between electronics and paper. Flexible displays are among the established applications of printed layers [8], and the reflective electronic paper discussed in the previous chapter reproduces some of the qualities of a printed sheet with the advantage that its contents can be changed. The distinction between a print and a screen is becoming a question of whether the image is permanent, and not of what the surface is made of.",
+    "Market forecasts have a poor record here. One widely repeated projection put the market at about 330 billion dollars by 2027, after an estimate of about 12 billion for 2011 [8]. To move from one to the other in sixteen years requires growth of about 23 percent every year. The definition matters as much as the growth, since totals depend heavily on whether display panels that use a printed layer are counted in full."
+   ]
+  },
+  {
+   "heading": "Bioprinting and the limit set by diffusion",
+   "blocks": [
+    "Bioprinting places cells, usually within a water-rich gel, in a designed arrangement. Three groups of methods are common. Extrusion forces a filament of bioink through a nozzle and favours fluids that thin under shear. Droplet methods need inks of low viscosity. Light-based methods harden a gel or transfer cells with a laser. Each involves a compromise. A stiff ink holds its shape but exposes cells to damaging shear in the nozzle, and stem cells of the induced pluripotent type often do not survive the process [6].",
+    "The fundamental obstacle is supply. Cells deep within a tissue receive oxygen by diffusion from the nearest vessel, and the distance over which this is effective is usually given as 100 to 200 micrometres, depending on the tissue [7]. A simple model explains the order of magnitude. Let a slab consume oxygen at a constant rate and be supplied from one face.",
+    {
+     "eq": "L = √(2 · D · c₀ / q)",
+     "where": "L is the greatest depth that oxygen reaches, D its diffusion coefficient in the tissue, c₀ its concentration at the surface and q the rate of consumption per unit volume"
+    },
+    "The square root has severe consequences. To double the depth, the supply at the surface must be raised four times or consumption cut to a quarter. No reasonable adjustment turns a fraction of a millimetre into centimetres. Living organs solve the problem with a dense network of vessels. If no cell is to be more than about 100 micrometres from a supply, parallel channels must be placed roughly 200 micrometres apart, and a cube one centimetre on each side would need about 50 × 50, or 2,500 of them. The channels would also have to be joined to larger vessels, lined with suitable cells and capable of carrying blood without leaking or clotting.",
+    "Researchers have made channels by printing a temporary material that is later washed out, and by extruding hollow tubes of gel containing vessel-forming cells. Laboratory models of kidney tubules and small vascularised constructs of bone and muscle have been reported [7]. Tracheal grafts have been tested in rabbits and bone scaffolds in sheep [6]. This is substantial progress in producing models for research. It is not the production of transplantable solid organs, which the authors of a 2020 overview describe as a long-term goal [6]. Printing whole working human organs for transplant is not at present possible.",
+    "The word printing can mislead in this setting. When a page leaves the press it is finished. When a tissue construct leaves the printer its development is only beginning, for the cells must survive, organise themselves and take up a function. The printer supplies initial conditions. The result depends on biology that no print head controls."
+   ]
+  },
+  {
+   "heading": "Paper, screens and machine-generated text",
+   "blocks": [
+    "The persistence of paper is partly habit, but there is evidence of a small functional difference. A meta-analysis by Pablo Delgado and colleagues combined studies published from 2000 to 2017 with a total of 171,055 participants. It found that comprehension was better on paper, with a standardised effect of −0.21 for screens. The advantage was larger when reading time was limited. It appeared for informational texts but not in studies that used only narrative ones [9].",
+    "The size of the effect should be stated in ordinary terms. If scores are normally distributed, a difference of 0.21 standard deviations means that a randomly chosen reader on paper would do better than a randomly chosen reader on a screen about 56 times in 100, against 50 if the medium made no difference. This is too small to matter for most single acts of reading and large enough to matter for a school system. The average also conceals variety, since most of the studies used computers, and the result for hand-held devices was weaker [9]. Contrary to a common expectation, the advantage of paper did not diminish in the more recent studies.",
+    "The newest change concerns the production of text. Large language models generate fluent prose at very low marginal cost. The press reduced the cost of the second copy of a text, and the network reduced it almost to nothing, but the first copy still required an author. That constraint has now been loosened as well. The consequence is easier to state than to measure: the existence of a well-formed document is no longer evidence that anyone has thought about its contents.",
+    "Earlier increases in the supply of text provoked similar anxiety. Scholars of the sixteenth and seventeenth centuries complained of a flood of books, and the answers were new instruments: bibliographies, reviews, indexes, learned journals and libraries with professional staff. These were slow to develop, cost money and never worked perfectly. The comparison suggests that the present difficulty is likely to be met by institutions as well as by software, and that there will be an interval in which supply has increased and the means of sorting it have not.",
+    "One technical concern is known as model collapse. When models are trained repeatedly on the output of earlier models, rare features of the original data disappear first, and quality may later fall more generally. A study published in Nature in 2024 described the effect. Other researchers found that it can be avoided when synthetic material is added to human writing and does not replace it, which they regard as the more realistic case [10]. The dispute is about the assumptions of the experiment, not about the mathematics. It has an analogue in textual scholarship, where a tradition copied only from copies gathers errors, while one that retains early witnesses can be corrected.",
+    "Both findings point to provenance as the critical property. Earlier systems of trust relied on a printer's name, an edition statement and a library catalogue. Digital text requires equivalents that can survive copying, and technical proposals include statistical watermarks and detectors [10]. None can establish that a statement is true. At most they can help a reader discover where it came from."
+   ]
+  },
+  {
+   "heading": "The long view: accumulation and shared credit",
+   "blocks": [
+    "Seen over five thousand years, the subject of this series is a sequence of recombinations. Marks in clay appeared in Mesopotamia by the late fourth millennium BCE. Paper was developed in China and spread through the Islamic world. Printing from carved blocks and then from movable ceramic, wooden and metal type was practised in East Asia centuries before Johannes Gutenberg. His achievement in Mainz in the middle of the fifteenth century was a production system that joined precise casting of type, a suitable ink and a press adapted from existing machines. Each step depended on materials and skills that came from elsewhere.",
+    "Rates of adoption differed according to scripts, markets and institutions as well as technique. By 1500 about 236 European towns had received a press [12]. In the Ottoman Empire, printing in Arabic characters was restricted, formally or in practice, until the eighteenth century [12]. Such contrasts used to be explained by a supposed difference in readiness for progress. More recent work asks what the existing system of copying did well, who earned a living by it and what buyers wanted. A technology that is profitable in one setting may offer little advantage in another.",
+    "The continuing theme is the movement of scarcity. Clay and parchment made the writing surface scarce. Paper relieved that, and the labour of copying became the limit. Typography relieved copying, and the limits became composition, paper supply and distribution. Machinery, wood pulp and railways relieved those. The network removed distribution as a constraint and left attention, verification and preservation. At each stage the new bottleneck became the source of income and of power. Those who assume that cheap replication will by itself spread knowledge have usually overlooked the resource that was about to become scarce."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: can a technology be an agent of change?",
+   "blocks": [
+    "The best-known statement of printing's importance is Elizabeth Eisenstein's The Printing Press as an Agent of Change. She argued that the shift from script to print had been an unacknowledged revolution, whose effects on learning deserved study in their own right. Her critics made two kinds of objection. Paul Needham found weaknesses of method, including loose chronology and heavy dependence on secondary works [11]. Adrian Johns, in an exchange with her in the American Historical Review in 2002, maintained that print was better understood as a vehicle, whose effects were shaped by social forces outside it [11].",
+    "Some of the disagreement is about causes and some about description. If the claim is that print made certain results possible, the evidence is strong. If the claim is that print made them happen, it must explain why similar equipment had different effects in different places. Reliability and fixity did not come automatically from the press. They were created by proofreaders, licensing bodies, reputable publishers and readers who complained. The same can be said of digital files, whose exact reproducibility guarantees nothing about their accuracy.",
+    "The numbers used in the argument are less secure than they look. One estimate gives about 20 million books printed in Europe by 1500, for a population of around 70 million, or roughly 0.3 of a book for each person. Another gives about 8 million [12]. Such totals multiply the number of surviving editions by a guess at the size of an average edition, with an allowance for editions of which nothing is left. An error in any factor passes directly to the total. For the sixteenth century the usual figure is 150 to 200 million copies [12]. The increase by about a factor of ten is probably sound even if neither total is exact.",
+    "This history suggests some caution about claims for the newer kinds of printing. Three questions are useful. Does the forecast describe what is technically possible or what is profitable? Who is measuring, and could another laboratory obtain the same result? What will become scarce if the claim is true? Applied to additive manufacture they direct attention to standards and certification, applied to bioprinting to blood supply, and applied to generated text to provenance and trust. They do not settle the outcome, but they show where the evidence should be sought."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Additive manufacture",
+   "def": "The making of objects by joining material in successive layers or deposits according to a digital model."
+  },
+  {
+   "term": "Photopolymer",
+   "def": "A material, usually a liquid resin, that hardens when exposed to light of suitable wavelength."
+  },
+  {
+   "term": "Working curve",
+   "def": "The relation between exposure and the depth to which a photopolymer resin hardens, often described by the Jacobs equation."
+  },
+  {
+   "term": "Critical exposure",
+   "def": "The minimum light energy per unit area at which a photopolymer resin begins to form a solid gel."
+  },
+  {
+   "term": "Bioink",
+   "def": "A printable material containing living cells or intended to support them, commonly a hydrogel."
+  },
+  {
+   "term": "Vascularisation",
+   "def": "The formation or provision of vessels that carry oxygen and nutrients through a tissue."
+  },
+  {
+   "term": "Effect size",
+   "def": "A measure of the magnitude of a difference, often expressed in standard deviations, that allows results of different studies to be compared."
+  },
+  {
+   "term": "Model collapse",
+   "def": "The progressive loss of variety and quality in generative models trained repeatedly on the output of earlier models."
+  },
+  {
+   "term": "Provenance",
+   "def": "The documented origin and history of an object, text or data set."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why does increasing the cure depth of a photopolymer layer require disproportionately more light?",
+   "a": "Cure depth rises only with the logarithm of the exposure",
+   "wrong": [
+    "The resin reflects light once it has begun to harden",
+    "The critical exposure doubles with each new layer",
+    "Light travels more slowly in a liquid than in a solid"
+   ],
+   "why": "In the Jacobs equation each additional penetration depth multiplies the necessary exposure by about 2.7."
+  },
+  {
+   "q": "What did the interlaboratory study of one batch of resin show?",
+   "a": "Measured constants differed greatly between laboratories, by up to about seventy times for critical exposure",
+   "wrong": [
+    "All laboratories agreed to within a few percent",
+    "The resin could not be hardened at 405 nanometres",
+    "Penetration depth is unaffected by wavelength"
+   ],
+   "why": "Differences in lamps, procedures and gauges, along with limits of the model, produced wide scatter and a call for standards."
+  },
+  {
+   "q": "According to the simple diffusion model, how much must the surface oxygen concentration rise to double the depth supplied?",
+   "a": "Four times",
+   "wrong": [
+    "Two times",
+    "The square root of two times",
+    "It cannot be changed because depth does not depend on concentration"
+   ],
+   "why": "Depth is proportional to the square root of concentration, so doubling depth needs a fourfold increase."
+  },
+  {
+   "q": "How did Adrian Johns differ from Elizabeth Eisenstein?",
+   "a": "He saw print mainly as a vehicle whose effects were shaped by social forces",
+   "wrong": [
+    "He denied that printing was practised before 1600",
+    "He argued that print had fixed texts perfectly from the start",
+    "He held that population growth was caused by the press"
+   ],
+   "why": "Eisenstein treated print as an agent of change, while Johns stressed the people and institutions that gave it reliability."
+  }
+ ],
+ "discussion": [
+  "Is it useful to call additive manufacture and bioprinting forms of printing, or does the name create false expectations?",
+  "If the ability to produce fluent text becomes almost free, which institutions are best placed to provide evidence of provenance, and who should pay for them?",
+  "Choose one stage in the history of replication. Which resource became scarce as a result, and who gained control of it?"
+ ],
+ "sources": [
+  {
+   "title": "Stereolithography",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Stereolithography"
+  },
+  {
+   "title": "3D printing",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/3D_printing"
+  },
+  {
+   "title": "What is Additive Manufacturing?",
+   "publisher": "National Institute of Standards and Technology",
+   "url": "https://www.nist.gov/additive-manufacturing/what-additive-manufacturing"
+  },
+  {
+   "title": "Results of an interlaboratory study on the working curve in vat photopolymerization (Kolibaba et al., Additive Manufacturing, 2024)",
+   "publisher": "PubMed Central, National Institutes of Health",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10986335"
+  },
+  {
+   "title": "NASA Additive Manufacturing Project Shapes Future for Agency, Industry Rocket Makers",
+   "publisher": "NASA Marshall Space Flight Center",
+   "url": "https://www.nasa.gov/centers-and-facilities/marshall/nasa-additive-manufacturing-project-shapes-future-for-agency-industry-rocket-makers/"
+  },
+  {
+   "title": "3D bioprinting of cells, tissues and organs (Dey and Ozbolat, Scientific Reports, 2020)",
+   "publisher": "PubMed Central, National Institutes of Health",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7434768"
+  },
+  {
+   "title": "Bioprinting Vasculature: Materials, Cells and Emergent Techniques (Tomasina et al., Materials, 2019)",
+   "publisher": "PubMed Central, National Institutes of Health",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6747573"
+  },
+  {
+   "title": "Printed electronics",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Printed_electronics"
+  },
+  {
+   "title": "Don't throw away your printed books: A meta-analysis on the effects of reading media on reading comprehension (Delgado et al., 2018)",
+   "publisher": "University of Valencia",
+   "url": "https://www.uv.es/lasalgon/papers/Delgado%202018%20dont%20throw%20away%20your%20printed%20books.pdf"
+  },
+  {
+   "title": "Model collapse",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Model_collapse"
+  },
+  {
+   "title": "Elizabeth Eisenstein",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Elizabeth_Eisenstein"
+  },
+  {
+   "title": "Global spread of the printing press",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Global_spread_of_the_printing_press"
+  }
+ ]
+}

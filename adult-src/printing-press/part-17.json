@@ -1,0 +1,337 @@
+{
+ "n": 17,
+ "title": "Planographic, Electrostatic and Droplet Printing: The Physics and Economics of Reproduction since 1900",
+ "when": "1900 – today",
+ "abstract": "Between 1900 and the end of the twentieth century, printing separated itself from the raised metal surface that had defined it since the fifteenth century. This chapter asks what replaced relief printing, and why several technologies survived side by side instead of one displacing the rest. It treats offset lithography as a problem of surface chemistry and thin fluid films, halftone colour as a problem of sampling and optics, xerography as controlled photoconductive discharge, and inkjet as the management of an unstable liquid jet. Worked calculations show how screen angle, addressable resolution and drop size follow from simple relations. The argument is that each process occupies the region of run length, substrate and quality where its particular balance of fixed and variable cost is lowest, and that solvent emissions and maintenance belong in that balance. The final section examines weak points in the record: the date and authorship of offset printing, the timing of its commercial dominance, and the crediting of the photocopier and the laser printer.",
+ "sections": [
+  {
+   "heading": "From relief to planography: how offset became a paper process",
+   "blocks": [
+    "Lithography, the planographic process developed at the end of the eighteenth century, prints from a surface on which the printing and non-printing areas lie at essentially the same level. Its early limitation was mechanical. A stone is heavy, flat and brittle, and it prints well only on flat, porous material. Two changes were needed to make it an industrial process: a light metal plate that could be wrapped round a cylinder, and an elastic intermediate surface between the plate and the material being printed. The second change is what the word offset describes. Ink passes from plate to blanket and from blanket to substrate, so the plate never touches the paper [1].",
+    "The elastic intermediate was first used on metal, not on paper. In 1875 Robert Barclay patented in England a rotary offset lithographic press for printing on tin. It joined two existing ideas, transfer printing and the rotary press with a metal cylinder that Richard March Hoe had introduced in 1843. The offset cylinder was at first covered with specially treated cardboard and later with rubber [1]. The problem Barclay faced is easy to state. Two rigid surfaces, a stone or metal plate and a tin sheet, touch only at their high points, and a deformable layer is needed to bring them into full contact.",
+    "The step to paper is usually credited to Ira Washington Rubel, a paper maker and lithographer of Nutley, New Jersey. The standard account says that when a sheet failed to feed, the plate printed on the rubber covering of the impression cylinder, and that the next sheet received on its back an image clearer than the one on its front [1, 2]. Rubel formed a partnership with the Chicago printer A. B. Sherwood. Their Sherbel Syndicate tried to restrict supply by limiting each region to one press and began with a batch of twelve. Internal conflict and Rubel's death in 1908 ended the hope of a monopoly [2].",
+    "Restricting supply invited competition. The Harris Automatic Press Company, prompted by a lithographic firm that wanted an alternative to the syndicate's machine, shipped four offset presses in 1906 and six in 1907. By 1912 about 560 offset presses were at work in the United States, and in 1927 Harris bought the company that had built Rubel's presses [2]. In Europe, Kašpar Hermann had built a prototype offset machine by 1904 and was printing in Germany on a sheet-fed offset press in 1907 [1]. The commercial history is therefore one of rapid imitation by established machine builders, in which the initial discovery gave only a short lead.",
+    "Newspapers came late. A web offset press designed for newspapers, the Vanguard, was introduced by Staley McBrayer in Texas in 1954 [1]. The delay had an economic cause. A newspaper with a working letterpress plant had already paid for its rotary presses, its stereotype foundry and its line-casting machines, and the full advantage of offset appeared only when the page could be composed photographically, without metal type."
+   ]
+  },
+  {
+   "heading": "The chemistry and mechanics of the offset press",
+   "blocks": [
+    "An offset plate works by selective wetting. The image areas are oleophilic, meaning that they accept oily ink, and hydrophobic. The non-image areas are hydrophilic: they hold a film of water that ink does not displace. On each revolution the plate first meets dampening rollers and then inking rollers. The water, called fountain solution, is a formulated product. Besides water it may contain an acid or base to control pH, gum arabic to keep the bare metal receptive to water, a corrosion inhibitor, a wetting agent, a fungicide and an antifoam agent [2].",
+    "The popular statement that oil and water do not mix is only an approximation, and press operation depends on the difference. Some fountain solution is always worked into the ink as a fine emulsion. Too much of it slows drying and distorts colour. Too little water, or the wrong pH, allows ink to settle on areas that should stay clean, a fault known as scumming. The opposite fault, in which image areas stop accepting ink, is called blinding, and it can be caused by gum that has dried on the plate during a stoppage. Most plate defects are traced to the composition or application of the fountain solution [2].",
+    "The films involved are extremely thin. A trade reference gives 0.2 to 0.4 mil, or about 5 to 10 micrometres, as the ink film that generally gives the best results [2]. Offset ink must therefore be stiff. Its dynamic viscosity is typically 40 to 100 Pa·s, which is tens of thousands of times that of water [1]. A long train of rollers is needed to spread so thick a fluid into so thin and even a layer, and this is why an offset press contains many more rollers than cylinders. Across the width of the press, adjustable keys set the gap between a blade and the ink-fountain roller, so that a zone carrying a heavy illustration receives more ink than one carrying text [1].",
+    "The blanket has to do three things at once: accept ink from the plate, release it to the paper, and recover its shape after each squeeze. Release depends mainly on the smoothness of its surface. Compressible blankets recover better from local overloads, known as smashes, which happen when a folded sheet or a fragment of debris passes through the nip [2]. Because the blanket follows the texture of the sheet, offset can print fine detail on stock that would defeat a rigid plate, and because the plate touches only rubber, ink and water, well-made plates can exceed one million impressions [1].",
+    "There are two families of press. Sheet-fed machines take cut sheets, accept many formats and give the highest quality. Web-fed machines print on paper from a reel. Their speeds can reach about 910 metres per minute, and their output up to 80,000 cut-offs per hour [1]. These two figures can be checked against each other. A web moving at 910 metres per minute covers 54,600 metres in an hour; divided by 80,000 cut-offs, that gives 0.68 metre per cut-off. This is a believable circumference for a printing cylinder, and it shows why a web press is so inflexible. Its page length is built into the diameter of its cylinders.",
+    "Drying is the second constraint on speed. Cold-set ink, used for newspapers, simply soaks into uncoated paper. Heat-set ink on coated magazine paper is dried in an oven and then chilled on cooled rollers before the web is folded [1]. An engineering description by the United States Environmental Protection Agency puts the dryer at about 200 to 290 °C and the solvent content of publication inks at about 40 percent, against about 5 percent for newspaper inks [3]. Waterless offset removes the dampening system by coating the non-image areas with ink-repelling silicone. It was devised at 3M in the 1960s and later commercialised by the Japanese firm Toray [1]."
+   ]
+  },
+  {
+   "heading": "Halftone, colour and the limits of the dot",
+   "blocks": [
+    "A press can deposit ink or not deposit it. It cannot print grey. Continuous tone is simulated by the halftone, in which dots too small for the unaided eye to separate are averaged with the paper around them. In amplitude-modulated screening the dots lie on a regular grid and vary in size. In frequency-modulated, or stochastic, screening they are of constant size and vary in spacing [4]. Coloured pictures use the same method four times, with cyan, magenta and yellow inks acting as filters for red, green and blue light, together with black. With solid inks alone, the three colours and their overlaps would give only eight results including bare paper. Black is added because it sharpens text and outlines, dries faster than three heavy layers, gives a more consistent dark tone and costs less than the coloured inks it replaces [7].",
+    "The average reflectance of a printed tint can be estimated by weighting each surface by its area. This simple model leads directly to a method for measuring the dot actually printed.",
+    {
+     "eq": "R = a·Rₛ + (1 − a)·Rₚ,  so  a = (Rₚ − R) / (Rₚ − Rₛ)",
+     "where": "R is the measured reflectance of the tint, a the fractional area covered by ink, Rₛ the reflectance of solid ink and Rₚ that of bare paper"
+    },
+    "Suppose, as an illustration, that the paper reflects 80 percent of the light, solid ink 4 percent, and a tint that was 40 percent on the plate reflects 40 percent. The apparent dot area is (0.80 − 0.40) / (0.80 − 0.04) = 0.526, or about 53 percent. The tint prints about 13 percentage points heavier than intended. This increase is called dot gain or tone value increase. Part of it is physical, as ink spreads under pressure, and slurring or doubling can add more. The larger component is generally optical: light enters the paper between the dots, scatters sideways and is absorbed under them [6]. Prepress software corrects for gain by making the dots on the plate smaller than the tone that is wanted on paper.",
+    {
+     "table": {
+      "caption": "Typical dot gain in lithography, by paper, press and screen ruling [6]",
+      "head": [
+       "Process and stock",
+       "Screen ruling (lines per inch)",
+       "Typical gain (percentage points)"
+      ],
+      "rows": [
+       [
+        "Sheet-fed, coated paper",
+        "150",
+        "15"
+       ],
+       [
+        "Sheet-fed, uncoated paper",
+        "133",
+        "20"
+       ],
+       [
+        "Web offset, coated paper",
+        "133",
+        "22"
+       ],
+       [
+        "Web offset, newsprint",
+        "100",
+        "30"
+       ]
+      ]
+     }
+    },
+    "The table explains a familiar difference in appearance. Newsprint absorbs ink and scatters light, so it needs a coarser screen, and even then its tones thicken by twice as much as those on coated paper. Fine rulings are not better in themselves. They pay only when paper, press and process control can hold the dots apart.",
+    "Overlaid grids interfere with one another. Two identical line patterns of period p, rotated by an angle α, produce a coarser moiré pattern [5].",
+    {
+     "eq": "D = p / (2 sin(α/2))",
+     "where": "D is the spacing of the moiré bands, p the period of each screen and α the angle between the two screens"
+    },
+    "At 150 lines per inch the period is 25.4 / 150 = 0.169 millimetre. If two screens differ by only 2 degrees, D is about 4.9 millimetres, which appears as an obvious blotchy pattern. At 30 degrees D falls to about 0.33 millimetre, which is hard to see at reading distance. That is why the strongest colours are set far apart, and why their dots form the small circular clusters called rosettes [4]. A square grid repeats every 90 degrees, so only three screens can be spaced 30 degrees apart. The fourth, normally yellow because it is the least visible, has to be fitted between two of the others. Stochastic screening avoids the difficulty because it has no regular grid."
+   ]
+  },
+  {
+   "heading": "Gravure, flexography and screen: why specialised processes persist",
+   "blocks": [
+    "Offset did not absorb the whole industry. Rotogravure prints from cells engraved in a copper-plated steel cylinder, usually chrome plated to resist wear. The cylinder turns in fluid ink, a steel doctor blade wipes the surface clean, and a rubber-covered roll presses the web against the cells, which give up their ink. The ink must be thin enough to fill and leave the cells, so gravure inks are made with a high proportion of volatile solvent. The process gives excellent colour control and will print on coated or uncoated paper, film and foil. Because each colour is printed and dried separately, one side at a time, four-colour printing on both sides needs eight printing units [3].",
+    "Flexography is a relief process, and so a relative of letterpress, but with a flexible rubber or polymer image carrier and very fluid, fast-drying ink. Its strength is tolerance of awkward materials. The federal survey issued in 1981 listed multiwall bags, milk cartons, gift wrap, corrugated board, paper cups, labels, tapes and envelopes among its main markets, and reported that it printed almost all milk cartons and multiwall bags and half of all flexible packaging [3]. A soft plate can print a corrugated sheet without crushing it, and a solvent ink can dry on plastic film that absorbs nothing.",
+    "Screen printing pushes ink through open areas in a stencil supported by a mesh. It is slow by comparison and works at coarse rulings, in the range of about 45 to 65 lines per inch [4]. Its advantage is the thickness of the ink film it can lay down, along with its indifference to the shape and nature of what is printed. Textiles, signs, bottles and electronic circuits all exploit this.",
+    "The survival of these methods follows from cost structure. Let each process have a fixed cost F for plates or cylinders and press preparation, and a variable cost v for each copy. Two processes cost the same at a break-even run length.",
+    {
+     "eq": "Q* = (F₁ − F₂) / (v₂ − v₁)",
+     "where": "Q* is the break-even quantity, F₁ and v₁ the fixed and unit costs of the process with expensive preparation, F₂ and v₂ those of the process with cheap preparation"
+    },
+    "Take invented but reasonable figures. If offset preparation costs 300 dollars and each sheet 2 cents, while a digital press has no plate cost but charges 8 cents a sheet, the two are equal at 300 / 0.06 = 5,000 sheets. Below that quantity digital printing is cheaper, and above it offset is. The same reasoning separates offset from gravure at a far larger scale, since a set of engraved cylinders costs much more than a set of aluminium plates. An improvement that lowers F, such as writing the plate directly with a laser instead of through film, moves the boundary. In computer-to-plate systems infrared lasers at about 830 nanometres or violet lasers at 405 to 410 nanometres expose the plate, and the work of assembling film disappears [1]."
+   ]
+  },
+  {
+   "heading": "Xerography: an image made of charge",
+   "blocks": [
+    "Chester Carlson, trained in physics at the California Institute of Technology and employed in the patent department of the electrical firm P. R. Mallory, set out to find a way of copying documents that avoided wet photography [8]. He was influenced by a short article by the Hungarian physicist Pál Selényi, who had recorded images by directing a beam of ions on to a rotating insulating drum and developing the pattern with powder. Carlson's innovation was to reverse the logic: charge a photoconductor uniformly, then use light to remove the charge where it was not wanted [9]. This made it possible to form the whole image optically in one step from an existing document.",
+    "The principle rests on photoconductivity. In darkness the coating is an insulator and holds a surface charge. Where it is illuminated, absorbed light releases mobile carriers and the charge drains to the grounded support. What remains is a latent image in electric charge, which attracts oppositely charged pigmented powder. The powder is transferred to paper by an electric field and fixed by heat. On 22 October 1938, in a rented room in Astoria, New York, Carlson and his assistant Otto Kornei made the first such copy [8, 9]. Kornei soon left, giving up an agreement that would have entitled him to a tenth of Carlson's proceeds. Carlson later sent him 100 shares of Xerox stock [9].",
+    "The principal patent was issued on 6 October 1942, but between 1939 and 1944 more than twenty companies declined to finance the idea [9]. Their judgement was less foolish than it later appeared. The demonstration used hand-rubbed plates and gave faint images, no market for office copying on such a scale had been observed, and cheaper alternatives existed. Development began when the Battelle Memorial Institute, a non-profit research organisation in Ohio, became Carlson's patent agent and research partner. In December 1946 Battelle licensed the process to the Haloid Company of Rochester, a small maker of photographic paper, under an agreement costing 10,000 dollars, equal to about a tenth of Haloid's 1945 earnings. Government money mattered too. The Army Signal Corps invested 100,000 dollars in 1948, and through the 1950s more than half of Battelle's spending on electrophotography came from government contracts [9].",
+    "The first product, the Model A of 1949, required about forty manual operations for each copy [8]. It nevertheless found one profitable use that connects this section with the last. It could make a master for an offset duplicator for less than 40 cents instead of about 3 dollars [9]. Xerography thus entered industry as an accessory to lithography before it became a rival to it.",
+    "The 914 of 1959, named after its largest original of 9 by 14 inches, performed all the steps automatically on ordinary paper. It weighed 650 pounds. The company had aimed to place 5,000 machines and reached 10,000 within three years [8]. The rental plan was as important as the mechanism. According to one account customers paid 25 dollars a month and 4 cents a copy, with a monthly minimum of 49 dollars [9]. At those rates an office making 2,000 copies would pay 25 + 80 = 105 dollars, and one making 10,000 would pay 425 dollars. The customer took on little risk, and the manufacturer shared directly in every increase in use, including uses that nobody had forecast. Carlson himself was paid about one-sixteenth of a cent for each copy made worldwide on Xerox machines between 1956 and 1965 [9]."
+   ]
+  },
+  {
+   "heading": "Writing with light: the laser printer as a data problem",
+   "blocks": [
+    "A copier projects an existing page on to the photoconductor. A laser printer replaces the projected page with a modulated beam. A rotating polygonal mirror sweeps the beam across the drum while the drum turns slowly beneath it, so that the page is written as a raster of closely spaced lines. Gary Starkweather conceived the arrangement at Xerox in 1969, moved to the company's Palo Alto Research Center in 1971 and there adapted a Xerox 7000 copier. With a control system and character generator added in 1972, the machine became the basis of the Xerox 9700 of 1977 [10].",
+    "The optics were only half of the task. A page must be delivered to the laser as a continuous stream of dots, because the drum cannot pause while the computer calculates.",
+    "The memory for a one-bit page image, in bytes, is the width times the height times the square of the resolution, divided by eight. For a letter-size page of 8.5 by 11 inches at 300 dots per inch, this is 8.5 × 11 × 90,000 / 8 = 1.05 million bytes. At 600 dots per inch it is four times as much, 4.2 million bytes, which agrees with the published figures of about 1 and 4 megabytes [10]. Memory therefore grows with the square of resolution. In the 1970s a megabyte was a substantial expense, so early machines generated characters from stored patterns as the beam moved and did not hold a complete page image. The page-description languages discussed in a later chapter addressed the same difficulty in software, by describing a page as shapes and text and converting it to dots only at the printer.",
+    "The market divided by scale. IBM's 3800 of 1976, built for data centres, printed up to 215 pages a minute at 240 dots per inch, and more than 8,000 were sold. Canon showed a low-cost desktop design, the LBP-10, in 1979. Its later CX engine drove the Hewlett-Packard LaserJet of 1984, which sold for about 3,500 dollars. By 2016 a basic monochrome laser printer could be bought for less than 75 dollars [10]. The strategy behind this decline was modular. One firm mass-produced the engine, with drum and toner in a replaceable cartridge, while others competed on electronics and software.",
+    "Resolution and tone are linked. If a halftone cell is built from square arrays of device dots, the number of tones that can be shown depends on the ratio of device resolution to screen ruling.",
+    {
+     "eq": "N = (r / s)² + 1",
+     "where": "N is the number of distinguishable tone levels in a simple cell, r the device resolution in dots per inch and s the screen ruling in lines per inch"
+    },
+    "A 300-dot printer used at 65 lines per inch gives only (300/65)² + 1, or about 22 levels, and visible steps appear in smooth gradients. A plate setter working at 2,540 dots per inch with a 150-line screen gives about 288. This explains why early laser printers were convincing for text and poor for photographs, and why their practical rulings were near 65 lines per inch at 300 dots and 85 to 105 at 600 [4]."
+   ]
+  },
+  {
+   "heading": "Inkjet: controlling an unstable stream",
+   "blocks": [
+    "Inkjet dispenses with any image carrier. There is no plate, cylinder or drum that must first receive the picture. In continuous inkjet, pressurised fluid leaves a nozzle as a jet and breaks into drops. Some drops are charged electrically and steered by a field, while the rest are collected and reused. In drop-on-demand systems a drop is ejected only when needed, by a pulse from a piezoelectric element or by the sudden growth of a vapour bubble over a small heater [11].",
+    "The breakup of a liquid column was studied by Félix Savart in 1833, by Joseph Plateau in the following decades and by Lord Rayleigh, who analysed its stability in 1879. Surface tension favours a smaller surface area, and long undulations in a cylinder reduce that area. Undulations longer than the circumference of the jet grow. The one that grows fastest has a wavelength λ of about 9.02 times a, the radius of the undisturbed jet [12].",
+    "Consider a jet with the diameter of a typical 0.003-inch nozzle, 76 micrometres, so that a is 38 micrometres. The preferred wavelength is about 343 micrometres. At 20 metres per second the jet would form about 58,000 drops each second, close to the lower end of the 64,000 to 165,000 reported for commercial continuous printers [11]. The volume of one wavelength, π·a²·λ, is about 1.6 nanolitres. Printers do not leave the process to chance. A piezoelectric crystal imposes a regular vibration, so that every drop separates at a known time and place and can be given the intended charge [11].",
+    "Drop-on-demand heads work at a far smaller scale. A 5-picolitre drop, 5 × 10⁻¹⁵ cubic metre, is a sphere about 21 micrometres across, and a 1-picolitre drop is about 12 micrometres across. Reducing the volume five times reduces the diameter by only about 40 percent, but it multiplies the number of drops needed to cover an area with the same amount of ink by five. Small drops improve photographs at the expense of speed unless there are more nozzles or higher firing rates. By 2000 thermal heads were reaching about 18 kilohertz with 5-picolitre drops [11].",
+    "The two drive methods lead to different industries. Thermal heads can be made cheaply by photolithography, but the ink must contain a component that will vaporise, normally water. Piezoelectric heads cost more and accept a wider range of fluids, because nothing has to boil. Solvent inks for outdoor signs, ultraviolet-curable inks for rigid objects, dyes for textiles and conductive or biological fluids are all suited to such heads [11]. The weakness common to all inkjets is the nozzle. Ink that dries there blocks it, and so the machines spend ink and time on capping, wiping and clearing themselves."
+   ]
+  },
+  {
+   "heading": "Solvents, emissions and the hidden cost of speed",
+   "blocks": [
+    "Fast printing requires fast drying, and for most of the twentieth century fast drying meant evaporating organic solvent. The Environmental Protection Agency's emission factors allow a comparison. Emissions from a line are estimated as the volume of ink multiplied by its solvent fraction, the solvent density and the fraction not retained or destroyed [3].",
+    {
+     "table": {
+      "caption": "Calculated solvent released per 100 litres of ink, using typical factors and a solvent density of 0.742 kg per litre [3]",
+      "head": [
+       "Process",
+       "Solvent in ink (volume %)",
+       "Retained or destroyed (%)",
+       "Solvent released (kg)"
+      ],
+      "rows": [
+       [
+        "Web offset, publication, hot-air dryer",
+        "40",
+        "40",
+        "17.8"
+       ],
+       [
+        "Web offset, newspaper",
+        "5",
+        "100",
+        "0"
+       ],
+       [
+        "Letterpress, publication",
+        "40",
+        "40",
+        "17.8"
+       ],
+       [
+        "Rotogravure",
+        "75",
+        "2 to 7",
+        "51.8 to 54.5"
+       ],
+       [
+        "Flexography, solvent ink",
+        "75",
+        "2 to 7",
+        "51.8 to 54.5"
+       ]
+      ]
+     }
+    },
+    "For publication offset the calculation is 100 × 0.40 × 0.742 × 0.60 = 17.8 kilograms. For gravure it is roughly three times that. The agency estimated total emissions from the American industry in 1977 at 380,000 metric tons, of which gravure contributed 41 percent, lithography 28, letterpress 18 and flexography 13. These are uncontrolled or partly controlled figures from a period of rapid regulatory change and should not be read as present-day performance [3].",
+    "Controls altered the economics as well as the air. Large gravure plants using a single solvent, toluene, could adsorb it on carbon and recover it for reuse, so that abatement partly paid for itself. Smaller packaging plants used mixtures that could not be separated easily and usually burned the vapour, recovering heat. Water-based inks reduced the problem at source, with estimated cuts of 60 percent or more in some operations, but water swells and weakens thin paper [3]. Regulation therefore favoured large plants in one branch and reformulated inks in another.",
+    "Electrostatic printing has smaller problems of its own kind. Corona discharge generates ozone and nitrogen oxides, and commercial machines often carry carbon filters. A 2012 study of 63 printers found that some released sub-micrometre particles. A 2011 review for the Australian safety authority found no epidemiological studies directly linking printer emissions to adverse health outcomes, which is a statement about missing evidence and not proof of safety [10]."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: dates, credit and dominance",
+   "blocks": [
+    "The most basic dates in the history of offset printing are unsettled. One widely used account places Rubel's accidental discovery in 1901 and a press built by the Potter company in 1903, while also naming 1904 as the date of the invention [1]. A trade encyclopedia dates his press to about 1905 and says that he used it for bank deposit slips [2]. Some of this disagreement concerns definitions: noticing the effect, building an experimental press, and selling a reliable machine are separate events. Some of it reflects the evidence. The familiar story of the missed sheet comes from later trade recollection, and trade histories tend to preserve the versions that suit the firms that survived.",
+    "A sound attribution distinguishes several contributions. Barclay had a patented rotary offset press for metal a generation earlier, Rubel recognised and promoted the advantage on paper, Hermann worked independently in Europe, and the Harris engineers made the principle into a product that could be bought freely [1, 2]. To call any one of them the inventor of offset is to choose which of these steps matters most.",
+    "The timing of offset's victory is also disputed, and here the sources can be tested against each other. It is said to have become the most popular commercial printing process from the 1950s [1]. Yet the federal engineering survey of 1981 stated that letterpress still dominated periodical and newspaper publishing, while lithography produced about 75 percent of books and pamphlets [3]. The two statements can both be right if popularity is counted by number of firms or jobs in one case and by tonnage in a particular branch in the other. The lesson is that a process can lead in new installations for decades before the older equipment wears out.",
+    "Similar care is needed with xerography and laser printing. Carlson built on Selényi's published work, on Kornei's laboratory skill and on years of development at Battelle and Haloid, including public money [9]. In laser printing Starkweather's prototype came first, but IBM's 3800 reached customers a year before the Xerox 9700, and Canon's engines created the mass market [10]. The careful conclusion is that invention, first sale and wide diffusion were achieved by different organisations. It is common to criticise the companies that refused Carlson, or the managers who hesitated over the laser printer, but such criticism usually relies on knowledge of demand that was created only after the machines existed."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Planographic printing",
+   "def": "Printing from a surface on which image and non-image areas lie at the same level and are distinguished by chemical affinity instead of height."
+  },
+  {
+   "term": "Fountain solution",
+   "def": "The water-based dampening liquid, with pH control, gum and wetting agents, that keeps the non-image areas of a lithographic plate free of ink."
+  },
+  {
+   "term": "Dot gain",
+   "def": "The increase in the apparent area of a halftone dot between plate or file and print, caused by physical spreading of ink and by scattering of light in the paper."
+  },
+  {
+   "term": "Screen ruling",
+   "def": "The number of rows of halftone dots per unit length, usually given in lines per inch."
+  },
+  {
+   "term": "Moiré",
+   "def": "A coarse interference pattern produced when two or more regular grids are overlaid at a small angle or with slightly different periods."
+  },
+  {
+   "term": "Photoconductor",
+   "def": "A material that insulates in darkness and conducts electricity when it absorbs light of sufficient energy."
+  },
+  {
+   "term": "Latent image",
+   "def": "An invisible pattern of electric charge on a photoconductor that corresponds to the image to be developed with toner."
+  },
+  {
+   "term": "Drop-on-demand",
+   "def": "Inkjet operation in which a drop is ejected only when required, by a piezoelectric pulse or a vapour bubble."
+  },
+  {
+   "term": "Doctor blade",
+   "def": "A thin blade that wipes excess ink from the surface of a gravure cylinder or metering roll, leaving ink only in the engraved cells."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why does a rubber blanket allow offset presses to print fine detail on textured paper?",
+   "a": "It deforms to follow the surface of the sheet, giving full contact that a rigid plate could not achieve",
+   "wrong": [
+    "It absorbs the fountain solution so that the ink dries before reaching the sheet",
+    "It carries an electric charge that pulls ink into the paper",
+    "It stores ink in engraved cells whose depth sets the tone"
+   ],
+   "why": "Two rigid surfaces touch only at high points; the elastic blanket conforms to the paper and also protects the plate from wear."
+  },
+  {
+   "q": "Two 150-line screens are rotated by 30 degrees instead of 2 degrees. What happens to the moiré spacing?",
+   "a": "It falls from about 5 millimetres to about a third of a millimetre",
+   "wrong": [
+    "It rises from a third of a millimetre to about 5 millimetres",
+    "It stays the same because the period of the screens has not changed",
+    "It disappears completely because regular grids cannot interfere at 30 degrees"
+   ],
+   "why": "The spacing is p / (2 sin(α/2)), so a larger angle gives a finer and less visible pattern, although it never vanishes entirely."
+  },
+  {
+   "q": "How did Carlson's method differ from the earlier work of Selényi?",
+   "a": "It used light to discharge a uniformly charged photoconductor instead of writing charge with an ion beam",
+   "wrong": [
+    "It used liquid ink where Selényi had used powder",
+    "It required a chemically sensitised paper",
+    "It printed from raised metal type heated by an electric current"
+   ],
+   "why": "Selényi deposited charge with an ion beam and developed it with powder; Carlson used optical exposure to form the whole latent image from an original."
+  },
+  {
+   "q": "If page resolution doubles from 300 to 600 dots per inch, how does the memory for an uncompressed one-bit page change?",
+   "a": "It rises four times, from about 1 to about 4 megabytes",
+   "wrong": [
+    "It doubles, from about 1 to about 2 megabytes",
+    "It rises eight times, from about 1 to about 8 megabytes",
+    "It does not change, because the page size is the same"
+   ],
+   "why": "The number of dots depends on resolution in both directions, so memory grows with the square of the resolution."
+  }
+ ],
+ "discussion": [
+  "More than twenty companies declined to support Carlson between 1939 and 1944. What evidence available at that time could have justified a different decision, and how should historians judge refusals of this kind?",
+  "Should the invention of offset printing be dated by the observation of the effect, the first working press or the first machine sold commercially? What does each choice reveal or conceal?",
+  "How might stricter control of solvent emissions change the balance between gravure, flexography, offset and digital printing for packaging?"
+ ],
+ "sources": [
+  {
+   "title": "Offset printing",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Offset_printing"
+  },
+  {
+   "title": "Offset Lithography",
+   "publisher": "PrintWiki, the Free Encyclopedia of Print",
+   "url": "https://printwiki.org/Offset_Lithography"
+  },
+  {
+   "title": "AP-42, Section 4.9.1: General Graphic Printing",
+   "publisher": "United States Environmental Protection Agency",
+   "url": "https://www.epa.gov/sites/default/files/2020-10/documents/c4s09-1.pdf"
+  },
+  {
+   "title": "Halftone",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Halftone"
+  },
+  {
+   "title": "Moiré pattern",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Moir%C3%A9_pattern"
+  },
+  {
+   "title": "Dot Gain",
+   "publisher": "PrintWiki, the Free Encyclopedia of Print",
+   "url": "https://printwiki.org/Dot_Gain"
+  },
+  {
+   "title": "CMYK color model",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/CMYK_color_model"
+  },
+  {
+   "title": "Light and Static: The Origins of the Xerox Copy",
+   "publisher": "The Henry Ford Museum",
+   "url": "https://www.thehenryford.org/collections/explore/articles/xerox"
+  },
+  {
+   "title": "Chester Carlson",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Chester_Carlson"
+  },
+  {
+   "title": "Laser printing",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Laser_printing"
+  },
+  {
+   "title": "Inkjet printing",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Inkjet_printing"
+  },
+  {
+   "title": "Plateau–Rayleigh instability",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Plateau%E2%80%93Rayleigh_instability"
+  }
+ ]
+}

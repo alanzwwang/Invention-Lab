@@ -1,0 +1,31 @@
+# Review notes
+
+Reported by the writers. Nothing here has been confirmed yet.
+
+## Possible mistakes in the family edition (check, then fix at the end)
+- printing-press 04: papermaking entering Europe through Sicily; Johns (Oxford, 2018) finds no evidence of papermaking in Muslim Sicily. Fabriano's water-driven hammers are disputed (Burns); first clear water-powered mill is Xativa, 1282.
+- printing-press 05: "about thirty" carvers for the Tripitaka Koreana looks too few; "around 52 million characters" is the blocks' capacity, not a count.
+- printing-press 16: halftone dots "too small to see" is borderline at 85 lines per inch; the 1880 Daily Graphic as first newspaper halftone is disputed (Canadian Illustrated News, 1869).
+- printing-press 18: stresses fumes from molten type metal; Hamilton's tests found dust the commoner danger.
+- telescope 13: interferometer dated 1920; one page says 1919.
+- telescope 15: "over 4,000 wire antennas"; Bell Burnell says more than 2,000 dipoles.
+- telescope 20: LIGO "a thousandth of a proton's width"; peak strain gives about 1/400. Roman status is out of date, also "planned launch" in story.json.
+
+## Points for the fact-checkers of the advanced edition
+- printing-press 01: Kushim barley total 28,086 or 29,086.
+- printing-press 04: paper at one sixth of the price of parchment, and the 1056 Xativa mill, rest on Wikipedia only.
+- printing-press 06: 1403 fount size varies by source.
+- printing-press 08: interest rate on the 1448 loan (5% or 5.7%); 140 guilders on Fust's second loan is inferred (De Vinne prints 40).
+- printing-press 13-16: most sources were read as summaries, so check the short quotations. Koenig's speed and the Fourdrinier bankruptcy date differ by source.
+- printing-press 17: Rubel's dates and the Xerox 914 rental terms conflict; only the first is flagged in the text.
+- printing-press 18: Hamilton's "98" healthy men treated as a misprint for 93; Wapping figures (670, 6,800) and deacidification rest on Wikipedia.
+- printing-press 19: antitrust price effects from a Wikipedia case summary.
+- printing-press 20: Gottwald and Masters patent claims rest on Wikipedia.
+- telescope 13: 54 words over target; Hooker first light 1 or 2 November 1917; "24-inch class refractor" (Slipher) is uncited.
+- telescope 14: crown-glass Abbe number and photographic efficiency are uncited.
+- telescope 15: Ruze's equation and the pulsar density formula are uncited.
+- telescope 16: Spitzer's 1946 report cited through Wikipedia.
+- telescope 17: Keck cost rests mainly on one memoir.
+- telescope 18: WASP-39's radius and the gas mean mass are uncited inputs.
+- telescope 19: 1998 Hawaii audit only partly readable; TMT protests page has a neutrality tag.
+- telescope 19-20: 2026 items will date.

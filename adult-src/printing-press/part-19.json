@@ -1,0 +1,291 @@
+{
+ "n": 19,
+ "title": "The Dematerialised Page: Phototypesetting, Page Description and Networked Publication",
+ "when": "1950s – today",
+ "abstract": "This chapter follows the page from cast metal to data. It asks what was gained at each step, what was lost, and where the controlling bottleneck in publishing moved. Phototypesetting removed metal but kept specialist equipment and a division of labour. Page description languages separated the design of a page from the machine that marks it, and calculations of memory and transmission time show why this mattered in the 1980s. Project Gutenberg, the World Wide Web and electronic paper then reduced the cost of copying, distributing and displaying text, each on terms set by technical standards and by law. The argument is that digital publishing did not abolish scarcity. It transferred scarcity from composition and copying to skilled attention, legal control and long-term maintenance. Evidence on employment, electronic book pricing and the disappearance of web pages supports this view. The chapter ends with disagreements over priority, over the persistence of print, and over whether an age that records almost everything will leave a readable record.",
+ "sections": [
+  {
+   "heading": "The composing room before film",
+   "blocks": [
+    "In 1947 the United States Bureau of Labor Statistics published a guide to careers in printing. It describes an industry at the height of its dependence on metal type. About 90,000 people had been employed as hand compositors and typesetters in 1940, and about 60,000 as operators of line-casting machines. Another 6,000 worked at Monotype keyboards. An apprenticeship normally took six years. Union rates for a linotype operator on a newspaper were 1.85 dollars an hour in July 1946, at a time when manufacturing as a whole averaged 1.08 dollars [2].",
+    "The guide also contains a forecast. It judged the outlook for operators over the next few years to be very good, and more favourable in the long run than that for hand compositors, although it allowed that technological and other factors might eventually bring a stable or declining trend [2]. It noted that lithography was the most rapidly growing method of reproduction. It did not connect the two observations. A lithographic plate is made by photography, and a process that needs a photograph of the page has no inherent need for metal type. The threat to the compositor came from a change in the press room.",
+    {
+     "table": {
+      "caption": "Selected printing occupations in the United States in 1940, with the usual training period [2]",
+      "head": [
+       "Occupation",
+       "Approximate employment",
+       "Usual apprenticeship"
+      ],
+      "rows": [
+       [
+        "Hand compositors and typesetters",
+        "90,000",
+        "6 years"
+       ],
+       [
+        "Linotype operators",
+        "60,000",
+        "6 years"
+       ],
+       [
+        "Pressmen",
+        "33,000",
+        "3 to 5 years"
+       ],
+       [
+        "Photoengravers",
+        "under 10,000",
+        "6 years"
+       ],
+       [
+        "Electrotypers and stereotypers",
+        "7,500 to 8,000",
+        "5 to 6 years"
+       ],
+       [
+        "Monotype keyboard operators",
+        "6,000",
+        "not stated here"
+       ]
+      ]
+     }
+    },
+    "The table shows that composition, not presswork, was the great consumer of skilled labour. The three composing groups come to about 156,000 people, nearly five for each pressman. Any method that let text be set by a typist, or taken directly from the keystrokes of the author, would attack the largest item of cost in the industry. That was the economic target of the inventions described below."
+   ]
+  },
+  {
+   "heading": "Phototypesetting: type without metal",
+   "blocks": [
+    "Phototypesetting forms characters by light. In the classic arrangement, a negative image of each character is carried on a disc, drum or strip of film. Light passes through the selected character and a lens on to photographic paper or film, which is then developed in chemical baths and pasted into a page or exposed to a printing plate. A single master can be enlarged or reduced by changing the lens, so there is no need to store tons of metal type in every size [1].",
+    "The machine that established the method commercially was based on the work of two French engineers, René Higonnet and Louis Moyroud. Their Lumitype was developed in Massachusetts from 1949 by the Photon company. It set a complete published book in 1953 and was at work on a newspaper by 1954. The established suppliers answered with photographic machines of their own, among them Mergenthaler's Linofilm and Monotype's Monophoto [1].",
+    "Two further changes mattered more than the disc. The first was the use of computers to process marked-up text from paper tape, including decisions about the ends of lines. The second was the removal of the physical character. The Linotron 1010 of 1966 scanned film masters and displayed the result on a cathode-ray tube, and later machines stored the shapes as digital data [1]. A typeface was now a file. Speed rose from a rate set by moving mechanical parts to one set by electronics. An early machine built to typeset a medical index, with a separate flash lamp for every character, reached about 600 characters a second.",
+    "The cost of entry fell too. A Compugraphic system of 1968 sold for about 8,000 dollars, and such machines brought professional composition within the reach of small newspapers and trade shops during the 1970s [1]. Output was still a strip of type that had to be cut and pasted by hand on to a board, and many machines let the operator see only a few characters at a time. Phototypesetting eliminated metal but preserved the composing room as a separate place with its own staff. Quality also became less certain. The designer Adrian Frutiger observed that adapting typefaces to photographic composition had forced compromises in the shapes of letters [1]. Metal type had been cut separately for each size, whereas a single photographic master served many sizes, although the proportions that suit a caption are not those that suit a headline."
+   ]
+  },
+  {
+   "heading": "Page description: separating the design from the device",
+   "blocks": [
+    "By the late 1970s laser printers could mark any point on a page, but there was no common way of telling them what to mark. Character printers accepted text and little else. Matrix printers accepted patterns of dots through control codes that differed from one model to another, so software authors had to write a separate driver for each [3]. The solution was to describe a page in a language independent of the machine, and to let a processor in the printer convert the description to dots.",
+    "The ideas behind PostScript came from several places. John Gaffney developed early concepts at the firm of Evans and Sutherland in 1976. At Xerox's Palo Alto Research Center there was an earlier format called Press, and a language known as JaM was written there in 1978. John Warnock and Charles Geschke left Xerox and founded Adobe Systems in December 1982. PostScript reached the market in 1984 [3]. It is a complete programming language as well as a file format, which gave it flexibility and made its behaviour harder to predict.",
+    "Its geometry rests on straight lines and cubic curves. A cubic Bézier curve is defined by two end points and two control points [3].",
+    {
+     "eq": "B(t) = (1 − t)³P₀ + 3(1 − t)²t P₁ + 3(1 − t)t² P₂ + t³P₃,  0 ≤ t ≤ 1",
+     "where": "P₀ and P₃ are the end points, P₁ and P₂ the control points that pull the curve, and t a parameter running from start to finish"
+    },
+    "At the midpoint, t = 0.5, the four weights are 1/8, 3/8, 3/8 and 1/8. Four points stored as eight numbers therefore fix a curve completely, at any size. To enlarge or rotate a letter, a program transforms the points and draws the curve again. An outline sent to a 300-dot printer and to a 2,540-dot film recorder is the same outline, and each device renders it as well as it can.",
+    "Low resolution remains a problem, because a stem one and a half dots wide must be drawn as one dot or two, and inconsistent rounding makes text look uneven. Adobe's answer was hinting: additional information, supplied as horizontal and vertical zones, that tells the converter which features must be kept consistent. Many specialists had believed that hand-adjusted bitmaps were unavoidable for small type. The method was protected commercially by encrypting the outlines in Adobe's own Type 1 fonts, while other developers were left with an open but unhinted format [3]. Technical interoperability and commercial control thus arrived in the same product.",
+    "The power of a programming language was also a weakness. To know what page 90 of a PostScript document contains, a printer may have to execute the instructions for the 89 pages before it, and a badly written file may never finish. The Portable Document Format, or PDF, was derived from PostScript with the same model of curves, text and images but without the general programming features. It later added transparency, which PostScript lacks, and it has largely replaced its ancestor as the ordinary means of distributing finished documents [3]. The change moved the page description from a private exchange between a computer and a printer to a public object that readers keep, sign, search and archive."
+   ]
+  },
+  {
+   "heading": "The arithmetic of desktop publishing",
+   "blocks": [
+    "The first printer to carry PostScript was the Apple LaserWriter, announced on 23 January 1985 at 6,995 dollars. It marked 300 dots per inch at up to eight pages a minute. It contained a Motorola 68000 processor running at about 11 megahertz, 1.5 megabytes of working memory and 512 kilobytes of permanent memory for the interpreter and fonts [4]. The processor ran faster than that of the computers connected to it [3]. The expensive computer in the office was the printer.",
+    "Simple calculations show why. A letter-size page at 300 dots per inch has 8.5 × 300 × 11 × 300, or 8.4 million dots, which take 1.05 million bytes at one bit each. The LaserWriter's page memory was about one megabyte [4], so it could hold one full page image and no more. Its network link carried 230,400 bits a second. Sending a full bitmap over that link would have taken at least 8,415,000 / 230,400, or about 37 seconds, against the 7.5 seconds a page needed to keep the engine at full speed.",
+    "A page of text is far smaller when described as text. Some 3,000 characters need roughly 3,000 bytes, plus instructions for position and typeface. Even if the instructions double the size, 6,000 bytes cross the same link in about 0.2 second. The description is roughly 175 times more compact than the image. On a film recorder at 2,540 dots per inch the full page image rises to about 75 million bytes, while the description does not grow at all. This is the practical meaning of independence from resolution.",
+    "Economics followed. The network allowed up to sixteen computers to share the machine, which brought the price for each user below 450 dollars [4]. Adobe's royalty was originally 5 percent of the list price, or about 350 dollars for each LaserWriter, and by 1987 a manufacturer might pay between 400 and 900 dollars a printer for PostScript and its fonts [3]. Charges at that level encouraged independent interpreters and, around 1991, a rival outline format, TrueType, which Apple developed and licensed to Microsoft. Adobe responded by publishing the specification of its own fonts [3]. Competition opened a standard that had been partly closed.",
+    "With the Macintosh, whose screen could show an approximation of the printed page, and with the PageMaker layout program from Aldus, the printer formed the combination that came to be called desktop publishing. Its importance was organisational. Writing, design, composition and proofing could now be done by one person at one desk, and the same file could go to a laser printer for checking and to a film recorder for publication. The skill in composition did not disappear. Much of it was built into software, and the rest became an optional quality that a client might or might not pay for."
+   ]
+  },
+  {
+   "heading": "Text as a public resource: Project Gutenberg",
+   "blocks": [
+    "A different line of development treated the text itself, and not the page, as the object to be published. On 4 July 1971 Michael Hart, a student at the University of Illinois, keyed the Declaration of Independence into a mainframe computer and made it available to others on the network. He added the Bill of Rights in 1972, and a volunteer added the Constitution in 1973 [5]. The project that grew from this used the simplest possible character code and avoided formatting that depended on any particular program.",
+    "Growth was slow and then rapid. The tenth text, the King James Bible, was completed only in August 1989, when the entire collection occupied five megabytes. The thousandth appeared in August 1997 and the ten-thousandth in October 2003. The first 10,000 took 32 years, and the second 10,000 took three years and two months [5]. Cheap storage and scanning helped, but the more important change was a new organisation of labour. From October 2000 Distributed Proofreaders split each scanned book into pages that many volunteers could check separately, asking each for about a page a day.",
+    "Free distribution did not mean free production. The project estimated that a typical book took about 50 hours to select, clear for copyright, scan, proofread, format and assemble [5]. At that rate 10,000 books represent 500,000 hours, or about 250 working years of 2,000 hours. The marginal cost of another copy is close to zero, but the cost of the first good copy is not, and here it was met by donated time. The stated target for accuracy was 99.9 percent. If this is read as a proportion of characters, a novel of 600,000 characters could still contain 600 errors, which is adequate for general reading and inadequate for textual scholarship.",
+    "The legal boundary was as firm as the technical one. Only works out of copyright, or offered with permission, could be included. A library of this type is therefore rich in older literature and weak in that of the later twentieth century. The reason has nothing to do with demand or storage."
+   ]
+  },
+  {
+   "heading": "The Web and the collapse of distribution cost",
+   "blocks": [
+    "Tim Berners-Lee, working at the European physics laboratory CERN, proposed in March 1989 a linked information system for the laboratory's documents. By the end of 1990 he had a working browser, a server and the first pages. The system was released beyond CERN during 1991 [6]. Its elements were modest: a simple markup language, a protocol for requesting files, and a uniform form of address. The address was the most consequential, since it allowed any document to point to any other without the consent of its owner or the cooperation of a central index.",
+    "Permission to use it was as important as design. On 30 April 1993 CERN made the protocol and code available without royalty [6]. The contrast with PostScript is worth noting. One standard spread through paid licences, supported by a firm whose income depended on them, while the other spread because no licence was needed. Gopher, a competing system of menus, still had nearly 7,000 servers by April 1994 but then stagnated. The graphical browser Mosaic, released in 1993, made the Web usable by people without technical training, and within a year of its appearance the number of sites had risen from dozens to thousands [6].",
+    "For publishing, the Web removed two traditional functions of the printer. It eliminated the print run, the decision about how many copies to make before demand is known. It also eliminated the physical channel of warehouses, vans and shops. What it did not supply was selection, editing, verification or payment. Publishers had bundled these services with the printed object and recovered their cost from its price. When copies became free, the services had to be financed by advertising, subscription, public funds or voluntary work, and many of the present difficulties of journalism follow from that separation.",
+    "The value of abolishing the print run can be estimated with a standard inventory model. Suppose that a copy costs 4 dollars to print, brings the publisher 12 dollars if sold and is worth nothing if unsold. The best quantity is the one for which the chance of selling the last copy printed just covers its cost, 4 / 12, or one in three. The publisher should therefore print enough to meet demand in two cases out of three, and must accept both frequent waste and occasional shortage. Digital printing of single copies to order, known as print on demand, avoids the gamble at the price of a higher unit cost. Suppose it costs 7 dollars. The publisher then earns 5 dollars on every copy instead of 8, but destroys none. For a title whose sales are uncertain or very slow this is often the better bargain, and it means that a book need never go out of print. The method also lowered the barrier for authors who publish their own work, because it requires no stock and little capital. These figures are illustrative, but the logic explains why printing to order has grown alongside the Web and not in opposition to it.",
+    "Publication on the Web is also continuous. A printed edition is a fixed statement that can be cited and compared. A web page can be corrected without trace, changed for different readers or withdrawn. The gain in accuracy when an error is repaired is matched by a loss of evidence that there was ever an error."
+   ]
+  },
+  {
+   "heading": "Electronic paper and the economics of the electronic book",
+   "blocks": [
+    "Reading at length on early screens was uncomfortable, and portable devices were limited by batteries. Electronic paper dealt with both problems by reflecting ambient light and by holding an image without power. An early version, Gyricon, was developed at Xerox in the 1970s with rotating two-coloured spheres roughly 75 to 106 micrometres in diameter. In the electrophoretic type, charged particles about one micrometre across move through oil between electrodes 10 to 100 micrometres apart. White titanium dioxide at the viewing side gives a light area, and particles driven to the back give a dark one [7]. The image is stable when the voltage is removed. A company called E Ink was founded in 1997 to develop a version in microcapsules, and Sony sold the first reader to use it in Japan in 2004 [7].",
+    "The first Amazon Kindle, of November 2007, cost 399 dollars and had a six-inch screen of 600 by 800 pixels with four levels of grey [8]. One screen image at two bits a pixel is 960,000 bits, or 120,000 bytes, small enough for a slow processor and a modest radio link. The device was less important than the shop connected to it. Wireless purchase joined catalogue, payment, delivery and reading in one system controlled by one firm.",
+    "The consequences appeared quickly. In 2009 Amazon held nearly 90 percent of the market for electronic books and sold many new titles at 9.99 dollars. Publishers feared that this price would become fixed in the minds of readers. Five of them agreed with Apple in 2010 to adopt an agency arrangement in which the publisher set the price, commonly 12.99 to 14.99 dollars for new titles, and the retailer kept 30 percent [9]. At 12.99 dollars this returned about 9.09 dollars to the publisher.",
+    "The change produced unusually clear economic evidence. Average prices for the publishers' electronic books rose by 18.6 percent, and their unit sales at major retailers fell by more than 10 percent, while sales by other publishers rose by 5.4 percent [9]. If the fall was close to 10 percent, revenue from readers would have changed by a factor of about 1.186 × 0.90 = 1.07, a gain of some 7 percent. Demand was sensitive to price but, over this short period, not strongly so. A federal court found in 2013 that Apple had taken part in a conspiracy to raise prices. The decision was upheld by a divided appeal court in 2015, and Apple paid 450 million dollars [9]. The case showed that cheap copies do not guarantee cheap books, because market structure still decides who sets the price.",
+    "Ownership changed too. In July 2009 Amazon removed two books by George Orwell from customers' devices after learning that the seller did not hold the rights. Purchasers were refunded, and the company apologised and later settled a lawsuit [8]. A printed book sold in error stays on its owner's shelf. The episode made visible what the licence terms already said, that access could be withdrawn by the supplier."
+   ]
+  },
+  {
+   "heading": "Keeping digital text alive",
+   "blocks": [
+    "Paper can survive neglect. Digital text generally cannot, because it depends on a chain of storage medium, drive, file format and software, and the loss of any link is enough to prevent reading. A standard example is the BBC Domesday Project of 1986, a multimedia survey of Britain stored on a special type of laser disc. By 2002 there was serious concern that it would become unreadable as the necessary drives and software grew scarce, and research teams had to recover it by transferring the data and imitating the original computer in software [12]. Data from NASA's Viking landings on Mars in 1976 were later found to be in an unknown format, whose authors had died or left the agency [12].",
+    "There are three basic defences. Migration converts files to current formats and accepts some change in appearance or behaviour. Emulation leaves the file alone and reproduces the old environment. Replication keeps several copies so that independent failures do not destroy the work. The mathematics of the last is instructive. Let p be the probability that one copy fails in a year.",
+    {
+     "eq": "P(loss in T years) = 1 − (1 − pⁿ)ᵀ  with yearly repair;   [1 − (1 − p)ᵀ]ⁿ  without repair",
+     "where": "n is the number of copies, T the number of years, and failures are assumed to be independent"
+    },
+    "Take p as 0.02 and three copies kept for a century. If every failure is found and repaired within the year, the chance of losing the work is about 1 − (1 − 0.000008)¹⁰⁰, or 0.08 percent. If nobody checks, each copy has an 87 percent chance of failing during the century, and the chance that all three fail is 0.867³, or about 65 percent. The number of copies is the same in both cases. What preserves the text is regular inspection and repair, which is an activity requiring a budget and an institution. The assumption of independence is also optimistic, since copies held by one organisation can be lost together through bankruptcy, error or attack.",
+    "Institutions that take on this work face a problem of selection that earlier libraries did not have in the same form. A printed book was chosen twice, once by its publisher and once by a librarian. Web pages are produced without either filter and change without notice, so an archive must decide by rule what to collect and how often. The Internet Archive, which has made the collection of web pages one of its main tasks, declared in 2013 that a digital dark age was already present [12]. Open and documented formats reduce the difficulty of reading what has been collected, but they do not decide what is worth collecting or who will pay for its care.",
+    "The present scale of loss can be measured. A study by the Pew Research Center found that 38 percent of a sample of web pages that existed in 2013 could not be reached ten years later. It also found that 54 percent of English Wikipedia articles sampled contained at least one broken reference link, and that 21 percent of government pages did so [10]. If disappearance followed a constant yearly rate, a loss of 38 percent in ten years would imply a rate of about 4.8 percent and a half-life of roughly 14.5 years. That is only an average, because pages differ greatly, but it is shorter than the life expected of even poor acidic paper."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: priority, persistence and the digital dark age",
+   "blocks": [
+    "Three disagreements deserve attention. The first concerns origins. Desktop publishing is commonly dated to 1985, and PostScript is credited to Warnock and Geschke, but the essential ideas had been developed over a decade by several people at Evans and Sutherland and at Xerox [3]. The commercial success of 1985 depended on price, licensing and timing as much as on invention. Similarly, Gyricon preceded E Ink by some twenty years, and photographic composition had been attempted before the Lumitype. In each case the name attached to the innovation is that of the group that made it work as a product.",
+    "The second concerns the fate of print. Predictions that electronic books would replace paper have so far been wrong. In a survey of American adults conducted in early 2021, 65 percent reported reading a printed book in the previous year and 30 percent an electronic one. A third read in both forms, and only 9 percent read digital formats alone [11]. These figures are based on what people say about their own reading and do not measure time or sales. They also do not separate kinds of book: reference works and newspapers have moved to the screen far more completely than novels have. The question whether print is dying is badly framed, because the answer differs by genre.",
+    "The third concerns memory. The computer scientist Vint Cerf warned in 2015 that files dependent on old technology were becoming harder to use, and proposed preserving samples of software and hardware as well as content. Critics, among them David Anderson and Jon Tilbury, regard talk of a digital dark age as alarmist and point to steady progress by archives [12]. Both positions have support. Celebrated cases of near loss are also cases of recovery, which suggests that the danger is manageable for material that somebody values. The link studies suggest that ordinary material, which nobody has chosen to keep, vanishes quickly [10].",
+    "The employment record offers a final caution about forecasts. The guide of 1947 could not foresee that its largest trades would almost disappear [2]. Nor did the occupation that seemed to replace them, the desktop publisher, remain large, since page layout became a routine part of other jobs. Each stage described in this chapter turned the specialised skill of the previous one into a function of a machine. The scarce resources that remain are editorial judgement, the trust of readers and the will to maintain what has been made."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Phototypesetting",
+   "def": "Composition of text by projecting images of characters on to photographic film or paper."
+  },
+  {
+   "term": "Page description language",
+   "def": "A formal language that specifies the text, shapes and images of a page independently of the device that will print it."
+  },
+  {
+   "term": "Raster image processor",
+   "def": "Hardware or software that converts a page description into the pattern of dots required by a particular printer."
+  },
+  {
+   "term": "Hinting",
+   "def": "Instructions stored with an outline font that keep stems and other features consistent when they are drawn at low resolution."
+  },
+  {
+   "term": "Electrophoretic display",
+   "def": "A reflective display in which charged pigment particles are moved through a fluid by an electric field and stay in place when power is removed."
+  },
+  {
+   "term": "Agency model",
+   "def": "A sales arrangement in which the publisher sets the retail price and the retailer receives a commission."
+  },
+  {
+   "term": "Migration",
+   "def": "Preservation of digital content by transferring it to newer media or converting it to newer formats."
+  },
+  {
+   "term": "Emulation",
+   "def": "Preservation by reproducing in software the behaviour of an obsolete computer system so that original files can run."
+  },
+  {
+   "term": "Link rot",
+   "def": "The gradual failure of hyperlinks as the pages to which they point are moved or removed."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why was sending a full page bitmap to the 1985 LaserWriter impractical for routine printing?",
+   "a": "The network would need about 37 seconds for a page that the engine could print in 7.5 seconds",
+   "wrong": [
+    "The printer could mark only characters and not individual dots",
+    "The bitmap was larger than any disk then available",
+    "The PostScript licence prohibited the use of bitmaps"
+   ],
+   "why": "A 300-dot page has about 8.4 million bits, and the link carried 230,400 bits a second; a text description is far smaller."
+  },
+  {
+   "q": "In the worked example of three copies kept for a century, what makes the greatest difference to survival?",
+   "a": "Yearly checking and repair of failed copies",
+   "wrong": [
+    "Storing the copies in a compressed format",
+    "Choosing a medium with a slightly lower price",
+    "Adding a more detailed catalogue description"
+   ],
+   "why": "With yearly repair the chance of loss is about 0.08 percent; with the same three copies left unchecked it is about 65 percent."
+  },
+  {
+   "q": "What happened after the five publishers moved to agency pricing in 2010?",
+   "a": "Their average electronic book prices rose and their unit sales fell",
+   "wrong": [
+    "Prices fell because retailers competed on commission",
+    "Sales rose sharply while prices stayed the same",
+    "Amazon's share rose from almost nothing to 90 percent"
+   ],
+   "why": "The court record cites an average price rise of 18.6 percent and a fall in units of more than 10 percent at major retailers."
+  },
+  {
+   "q": "What was the main effect of describing letters as outlines instead of stored bitmaps?",
+   "a": "One description could be rendered at any size and on devices of any resolution",
+   "wrong": [
+    "Printers no longer needed memory or a processor",
+    "Fonts could no longer be protected by licence",
+    "Letters became identical at every resolution without hinting"
+   ],
+   "why": "Curves defined by control points can be scaled and converted to dots by each device, although low resolutions still benefit from hinting."
+  }
+ ],
+ "discussion": [
+  "If the cost of copying is close to zero, on what basis should the price of an electronic book be set, and by whom?",
+  "Which is the greater risk to the record of the present: obsolete formats, commercial control of access or the absence of anyone responsible for ordinary material?",
+  "Did desktop publishing destroy the compositor's skill, move it into software or spread it among more people? What evidence would help to decide?"
+ ],
+ "sources": [
+  {
+   "title": "Phototypesetting",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Phototypesetting"
+  },
+  {
+   "title": "Employment Outlook in Printing Occupations (Bulletin 902, 1947)",
+   "publisher": "United States Bureau of Labor Statistics, via FRASER, Federal Reserve Bank of St. Louis",
+   "url": "https://fraser.stlouisfed.org/title/employment-outlook-printing-occupations-4351/fulltext"
+  },
+  {
+   "title": "PostScript",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/PostScript"
+  },
+  {
+   "title": "LaserWriter",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/LaserWriter"
+  },
+  {
+   "title": "Project Gutenberg (1971-2009), by Marie Lebert",
+   "publisher": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/cache/epub/31632/pg31632.html"
+  },
+  {
+   "title": "World Wide Web",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/World_Wide_Web"
+  },
+  {
+   "title": "Electronic paper",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Electronic_paper"
+  },
+  {
+   "title": "Amazon Kindle",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Amazon_Kindle"
+  },
+  {
+   "title": "United States v. Apple (2012)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/United_States_v._Apple_(2012)"
+  },
+  {
+   "title": "When Online Content Disappears",
+   "publisher": "Pew Research Center",
+   "url": "https://www.pewresearch.org/data-labs/2024/05/17/when-online-content-disappears/"
+  },
+  {
+   "title": "Three-in-ten Americans now read e-books",
+   "publisher": "Pew Research Center",
+   "url": "https://www.pewresearch.org/short-reads/2022/01/06/three-in-ten-americans-now-read-e-books/"
+  },
+  {
+   "title": "Digital dark age",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Digital_dark_age"
+  }
+ ]
+}

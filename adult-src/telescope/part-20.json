@@ -1,0 +1,336 @@
+{
+ "n": 20,
+ "title": "The Next Generation: Extremely Large Apertures, Survey Observatories and Non-Photonic Astronomy",
+ "when": "Today – 2040s",
+ "abstract": "What will telescopes be able to do by the 2040s, and what decides which of them are built? This chapter surveys the instruments now under construction or proposed: the 39-metre Extremely Large Telescope, the Giant Magellan Telescope and its stalled rival, the Roman Space Telescope launched in 2026, the Square Kilometre Array, the Habitable Worlds Observatory, and detectors of gravitational waves and neutrinos. It derives the scaling that makes large corrected apertures attractive, tests the published design figures against each other, and calculates why imaging an Earth-like planet is a problem of stability more than of size. It argues that the sequence of limits that shaped telescope history, from colour error to atmospheric blur, is now giving way to limits of cost, governance and continuity of funding. The chapter closes with the debate over concentration in a few very large projects and with a summary of four centuries of instrument design in terms of the constraints each step removed.",
+ "sections": [
+  {
+   "heading": "Why aperture still pays: the diffraction-limited case",
+   "blocks": [
+    "For most of the twentieth century a larger ground-based mirror gathered more light but gave no sharper image, because the atmosphere set the resolution. Adaptive optics changes that relation. When correction is good, the image of a star shrinks in proportion to 1/D while the light collected grows as D². The source is then seen against a smaller patch of sky. For a faint point source, with sky brightness as the main source of noise, the two gains combine.",
+    {
+     "eq": "t ∝ 1 / (A × D²) ≈ 1 / D⁴",
+     "where": "t is the exposure time to reach a given signal-to-noise ratio, A the collecting area and D the diameter, for a point source limited by background light and by diffraction"
+    },
+    "A telescope of 39.3 metres compared with one of 8.2 metres is 4.8 times as wide, so the ideal reduction in exposure time is 4.8⁴, or about 500. An observation that needs ten hours on the smaller instrument would take a little over a minute on the larger. This ideal applies only to point sources, only where correction is effective, and only if the detector and the sky behave as assumed. For extended objects such as nearby galaxies the gain is close to the ratio of areas, about 20. The scientific case for the largest telescopes is therefore strongest where targets are small and faint: planets close to their stars, individual stars in crowded or distant regions, and compact early galaxies.",
+    "The European Southern Observatory's Extremely Large Telescope (ELT), under construction at 3,046 metres on Cerro Armazones in Chile, is designed around this principle. Its primary mirror has a collecting area of 978 square metres, about 245 times that of the Hubble Space Telescope [1]. Its diffraction limit at 2.2 micrometres, 1.22 λ/D, is 0.014 arcseconds; the same angle is subtended by a one-euro coin at a distance of some 340 kilometres."
+   ]
+  },
+  {
+   "heading": "The Extremely Large Telescope as an engineered system",
+   "blocks": [
+    "The ELT began as a larger idea. ESO studied a 100-metre telescope, called OWL, and judged it feasible in principle but too complex and too costly at 1.5 billion euros. A 42-metre design followed, and in 2011 the diameter was cut to about 39 metres to save money [2]. The present budget is 1.45 billion euros [1], roughly the figure at which OWL had been rejected, though prices have risen in the meantime.",
+    "The mirror is assembled from 798 hexagons, each about 1.45 metres across and 5 centimetres thick, made of a glass-ceramic whose dimensions hardly change with temperature. Their positions are controlled by 2,394 actuators and 4,608 edge sensors [1, 2]. The numbers fit together. Three actuators for each of 798 segments give 2,394. Two sensors for every shared edge would require 2,304 shared edges, which is a plausible count for a filled annular pattern of this many hexagons. Measurements outnumber the movements to be controlled by nearly two to one, and this redundancy allows the system to average noise and to tolerate failed sensors. The alignment has to be held to tens of nanometres over the full width [1].",
+    "Maintenance is part of the design. The reflective coating degrades, so two segments are to be exchanged and recoated on every working day, with a set of 133 spares [2]. At that rate the whole stock of 931 pieces passes through the workshop in about 470 working days, or some two years. The mirror will never be uniformly new. It is a population of parts in continuous replacement, more like a railway than a lens.",
+    "The adaptive system is built into the telescope and not added to an instrument. Five mirrors carry the light. The first three form the image; the fourth, 2.4 metres across and only 2 millimetres thick, is reshaped by about 5,000 actuators up to 1,000 times per second; the fifth removes the motion of the image as a whole. Six laser guide stars supply reference light [2]. A simple estimate shows what this allows. Spread over the full aperture, 5,000 actuators correspond to one correction for every 0.56 metres of mirror. At a good site the width of a coherent patch of air is about 0.15 metres in visible light and grows as the 6/5 power of wavelength, so it reaches 0.56 metres near 1.5 micrometres. The ELT will thus be well corrected in the infrared and only partly in visible light. Correcting visible light equally well would need more than ten times as many actuators.",
+    "The first instruments show which questions were given priority. One is an infrared camera designed for the full resolution of the telescope, supported by a separate adaptive module that corrects a wider field with several mirrors. One is a spectrograph that records a spectrum for every point of a small image, so that motions and composition can be mapped within a distant galaxy. The third works at longer infrared wavelengths, where planets are less overwhelmed by their stars than in visible light. Instruments that observe many objects at once, or that measure velocities with extreme precision, are assigned to a second generation [2]. The order matters, because an instrument delayed by some years may meet a scientific field that has moved on, and because each occupies teams in several countries for a decade or more.",
+    "The rotating dome is about 80 metres high and weighs some 6,100 tonnes. ESO reported the dome structure complete in April 2025. Technical first light is planned for March 2029 and the first scientific observations for December 2030 [2]. Earlier plans had promised operation in 2024. These dates are targets, and experience suggests treating them as the earliest that are credible."
+   ]
+  },
+  {
+   "heading": "The American projects: design diversity and the problem of finance",
+   "blocks": [
+    "Two other telescopes of this class were developed in the United States by private consortia. The Giant Magellan Telescope (GMT), at Las Campanas in Chile, uses seven circular mirrors of 8.4 metres, cast at the University of Arizona. Together they collect light over 368 square metres [5]. The Thirty Meter Telescope (TMT), planned for Hawaii, follows the Keck approach with many small hexagons. The two designs divide the technical risk differently. With seven large mirrors there are few joints to align, but each piece takes years to make and its loss would be serious. With hundreds of small segments, production is repetitive and spares are cheap, but the control system is far larger.",
+    "Neither consortium could complete its telescope with private funds. The American astronomers' survey for the 2020s placed a national programme including both among its highest priorities on the ground. In February 2024 the National Science Board, which governs the National Science Foundation (NSF), set a ceiling of 1.6 billion dollars for any contribution to one or both. It noted that even this sum would take up most of the agency's construction budget for some years. At that time the GMT was estimated at 2.54 billion dollars, with more than 850 million committed by its partners. The partners of the TMT reported 2.0 billion in commitments and gave no total, since the cost depended on the date at which work could begin [4].",
+    {
+     "table": {
+      "caption": "Table 1. Principal large projects discussed in this chapter; costs are published estimates on different accounting bases and are not directly comparable [1, 2, 4, 5, 6, 7, 8]",
+      "head": [
+       "Project",
+       "Collecting element",
+       "Published cost",
+       "Status at the end of 2026"
+      ],
+      "rows": [
+       [
+        "ELT",
+        "39 m, 798 segments, 978 m²",
+        "€1.45 billion",
+        "Under construction; first light planned 2029"
+       ],
+       [
+        "GMT",
+        "7 mirrors of 8.4 m, 368 m²",
+        "$2.54 billion",
+        "In NSF final design phase; components in production"
+       ],
+       [
+        "Roman",
+        "2.4 m mirror, 0.28 square degree camera",
+        "up to $3.93 billion",
+        "Launched 30 August 2026"
+       ],
+       [
+        "SKA, first phase",
+        "about 200 dishes and 131,000 antennas",
+        "about A$3 billion",
+        "Under construction; science planned from 2032"
+       ],
+       [
+        "Habitable Worlds Observatory",
+        "6 to 8 m, concept",
+        "at least $11 billion",
+        "Technology development; launch proposed for the 2040s"
+       ]
+      ]
+     }
+    },
+    "In June 2025 the NSF advanced the GMT to its final design phase [5], and the TMT was left without that route to federal money. The decision had several grounds, among them the state of each site: work had begun in Chile, while in Hawaii it had been stopped by opposition discussed in the previous chapter. Advancement is a planning stage and not a promise of funds, and the agency's officials stressed that Congress decides [4]. Nearly one billion dollars of private money had been pledged to the GMT, and about 40 percent of its components were in production [5].",
+    "A comparison of cost per unit area looks tempting. The ELT's budget divided by its area gives about 1.5 million euros per square metre, and the GMT's about 6.9 million dollars. The numbers should not be taken at face value. Budgets differ in what they include, such as staff, instruments, contingency and the value of contributions in kind, and in the year whose prices they use. What the comparison does show is the advantage of an intergovernmental body. ESO has a treaty, regular subscriptions from its member states and the ability to commit for decades. The American projects had to raise capital while designing, and inflation worked against them during each year of delay."
+   ]
+  },
+  {
+   "heading": "Survey instruments: Roman and the Square Kilometre Array",
+   "blocks": [
+    "Not every major instrument seeks resolution. The Nancy Grace Roman Space Telescope has a mirror of 2.4 metres, the same size as Hubble's. It is one of the telescopes built for the American National Reconnaissance Office, which offered them to NASA in 2011 when they were no longer wanted. The optical system has a shorter focal length than Hubble's and its camera of about 300 megapixels covers 0.28 square degrees, about a hundred times the area seen by Hubble in one exposure [7]. A survey that would occupy Hubble for a century becomes possible in about a year.",
+    "The gift reduced the cost of the mirror and enlarged the rest of the mission, since a heavier telescope needs a larger spacecraft and rocket. NASA approved a development cost of 3.2 billion dollars and a maximum total of 3.934 billion. Administrations proposed to end or delay the project in several budgets, and Congress continued to pay for it [7]. Roman was launched on 30 August 2026 and reached the region of the L2 point by late November. The measured wavefront error of its main camera is 63 nanometres against 90 expected, and the first images were published on 7 December 2026 [7]. The main scientific programme is only beginning, so any statement about its results would be premature. Its aims are to measure the history of cosmic expansion through large samples of galaxies and supernovae, and to count planets by gravitational microlensing. It also carries an experimental coronagraph, which is important for the next section.",
+    "The Square Kilometre Array (SKA) applies the survey principle to radio waves. It consists of two instruments with a joint organisation, whose headquarters are at Jodrell Bank in England. In Western Australia about 131,000 simple antennas will receive from 50 to 350 megahertz. They are grouped in stations of 256, so the total corresponds to 512 stations. They do not move, and the direction of view is chosen by delaying and adding the signals. In South Africa about 200 dishes, including the 64 of the existing MeerKAT telescope, will work from 350 megahertz to 14 gigahertz. Construction started in December 2022, a first image from about 1,000 of the low-frequency antennas was made in March 2025, and science operation of the first phase is scheduled for 2032 [6].",
+    "The governance of the project is itself an innovation in radio astronomy. It is run by an intergovernmental organisation founded by seven countries in 2019, which had grown to fourteen members by June 2026. One founder of the earlier planning, New Zealand, withdrew in 2019 [6]. The presence of two host countries was itself a negotiated result. Rival bids came from Australia with New Zealand and from South Africa with eight other African countries. An advisory committee was reported to have found the South African bid stronger, and in May 2012 the project was divided between the two regions [6]. The division has a technical justification as well, since low and high frequencies need different kinds of antenna, but the sequence of events suggests that the engineering argument followed the political need for agreement.",
+    "The name records an ambition that has not been funded. The dishes of the first phase have a geometric area of about 21,000 square metres, a fiftieth of a square kilometre, and in 2014 the first phase was described as about 10 percent of the full capability [6]. An array of this type is as much a computer as a telescope. The signals from every pair of stations must be multiplied together, and the number of pairs among N stations is N(N − 1)/2. For 512 stations that is 130,816 pairs, each processed in thousands of frequency channels. Astronomers will generally not receive raw data, because they cannot be stored. Decisions made by software in the first seconds will determine what can be discovered later, which makes the software part of the scientific method."
+   ]
+  },
+  {
+   "heading": "Imaging another Earth: a problem of stability",
+   "blocks": [
+    "The Habitable Worlds Observatory is a NASA concept for a space telescope of 6 to 8 metres, working in ultraviolet, visible and near-infrared light, with the main purpose of imaging at least 25 planets that might be habitable and searching their spectra for gases such as oxygen and methane [8]. The brightness of such a planet in reflected light can be estimated.",
+    {
+     "eq": "C ≈ (g / π) × (Rp / a)²",
+     "where": "C is the ratio of planet light to starlight when the planet is half-lit, g the reflectivity (geometric albedo, about 0.2 for the Earth), Rp the planet's radius and a its distance from the star; the factor 1/π is for an idealised diffusely reflecting sphere"
+    },
+    "For the Earth and the Sun, Rp/a is 6,371 / 149,600,000, or 4.26 × 10⁻⁵. Its square is 1.8 × 10⁻⁹, and multiplication by 0.2/π gives about 1.2 × 10⁻¹⁰. The planet is ten billion times fainter than its star. From 10 parsecs, about 33 light-years, the two are separated by 0.1 arcseconds at most.",
+    "Each number has a consequence. A coronagraph, a system of masks that blocks starlight within the telescope, typically becomes effective at angles beyond about 3 λ/D. At 0.76 micrometres, the position of a strong oxygen band, a 6-metre mirror gives 0.078 arcseconds, so a planet at the Earth's distance from its star could be studied only out to about 13 parsecs. With 8 metres the limit would be about 17. The number of accessible stars increases with the cube of that distance, and this is why the diameter has such leverage on the expected harvest of planets. Light is also scarce. Allowing for losses, a 6-metre telescope would detect a photon from such a planet only about every half minute in a broad visible band, so a spectrum may require days or weeks of exposure.",
+    "The dominant difficulty, however, is stability. Starlight leaks through a coronagraph when the wavefront is imperfect. The leak can be reduced by deformable mirrors, but it returns if the telescope changes shape between corrections. Raphaël Pourcelot and colleagues used measurements of the actual motions of the James Webb telescope's segments to simulate a coronagraph of this type. If the correction loop ran 100 times per second, a telescope as stable as Webb would reach the required level of 10⁻¹⁰ only for stars brighter than magnitude 4. For fainter stars there is not enough light to measure and correct the errors in time. With stability ten times better, the method would work for stars down to magnitude 11 [9]. The study identifies wavefront stability as the key technological gap. It also shows that active control can take over some of the burden from the structure, a trade familiar from the Keck telescopes.",
+    "The cost is put at 11 billion dollars or more, with launch in the 2040s. Congress provided 150 million for the work in fiscal year 2026, while the administration's request for 2027 was 5 million [8]. Such swings do more harm than their size suggests, since technological development depends on teams that disperse when funding stops. A detection of oxygen would not end the matter either. Oxygen can be produced without life under some conditions, and the interpretation would depend on several gases together, on the type of star and on models of the planet's surface."
+   ]
+  },
+  {
+   "heading": "Messengers other than light",
+   "blocks": [
+    "Since 2015 it has been possible to observe events in the universe that emit no light. On 14 September of that year the two detectors of the Laser Interferometer Gravitational-Wave Observatory (LIGO) recorded a signal that rose in frequency from 35 to 250 hertz in about a fifth of a second. It matched the merger of two black holes of about 36 and 29 solar masses at a distance of about 410 megaparsecs, or 1.3 billion light-years. The remnant had about 62 solar masses. The difference, about three solar masses, was radiated as gravitational waves. The collaboration estimated that chance would imitate such a signal less than once in 203,000 years [10].",
+    {
+     "eq": "ΔL = h × L",
+     "where": "h is the strain (fractional change of length), L the arm length and ΔL the change in the difference between the arms"
+    },
+    "With a peak strain of 1.0 × 10⁻²¹ and arms of 4 kilometres, ΔL was about 4 × 10⁻¹⁸ metres, a few thousandths of the diameter of a proton. The measurement is possible because each mirror's surface is averaged over a very large number of atoms and photons, and because only changes in a certain band of frequencies are sought.",
+    "These instruments have an unusual property. A conventional telescope measures energy, which falls as the square of distance. A gravitational-wave detector responds to amplitude, which falls only as the distance itself. A tenfold gain in sensitivity therefore extends the range tenfold and the volume surveyed a thousandfold, whereas for a telescope limited by photon flux the same gain in flux sensitivity extends the range by only √10. Improvements in the instrument are rewarded far more strongly, and this explains the continuing investment in them.",
+    "Their weakness is direction. A single detector is sensitive to most of the sky at once and cannot say where a signal came from. Position is inferred from differences in arrival time. Two detectors separated by a light-travel time of about 10 milliseconds define only a ring on the sky, since every source on that ring gives the same delay, and differences in the strength of the signal then favour some parts of it. A third detector reduces the ring to one or two patches. A worldwide network is therefore a scientific necessity and not a matter of prestige, and the loss of one station, even for maintenance, can decide whether other telescopes are able to find the source.",
+    "Combination with light multiplies the value. On 17 August 2017 LIGO and the European detector Virgo observed two merging neutron stars about 134 million light-years away. A burst of gamma rays arrived 1.7 seconds later. The position was narrowed first to some 31 square degrees, and about 11 hours after the event an optical telescope found the source. Around 70 observatories followed it, and the joint paper had almost 4,000 authors. The event showed that such mergers produce heavy elements, and that gravitational waves and light travel at the same speed to within about one part in 10¹⁵ [11].",
+    "Neutrinos offer a third channel. They pass through matter that stops light and are not deflected by magnetic fields, so they point back to their origin. The same property makes them hard to detect. IceCube, at the South Pole, uses a cubic kilometre of clear ice as its target. More than 5,000 light sensors on 86 strings, between 1,450 and 2,450 metres down, record the faint flashes made when a neutrino strikes. It was completed in 2010 at a cost of 279 million dollars [12].",
+    "In 2013 the collaboration reported the first high-energy neutrinos from beyond the Solar System. Later came evidence for an active galaxy known as TXS 0506+056 as a source, at a significance of 3 to 3.5 standard deviations, for the galaxy NGC 1068, and in 2023 for emission from the plane of the Milky Way at 4.5 [12]. Particle physicists usually require 5 before claiming discovery, so these results are described as evidence. Five further strings were installed by early 2026, and Francis Halzen, who led the project from its beginnings, was awarded the Nobel Prize in Physics that year [12].",
+    "There remain wavelengths of ordinary radio light that no instrument on the ground can receive. The upper atmosphere reflects waves longer than about 10 metres back into space. The far side of the Moon is free of that barrier and shielded from terrestrial transmitters. One study, the Lunar Crater Radio Telescope, proposes a wire reflector 350 metres wide within a crater of more than 3 kilometres, to seek signals from the period before the first stars. It has received small study grants, 500,000 dollars in its second phase, and is a concept without approval or schedule [3]."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: concentration, continuity and discovery",
+   "blocks": [
+    "The first disagreement concerns concentration. Supporters of very large facilities point to the scaling laws. Some questions cannot be answered by any number of small telescopes, because resolution and contrast do not add up across separate instruments. Critics answer that a few large projects absorb budgets, lengthen careers' dependence on single decisions, and reduce the variety of approaches. Both sides can cite history. Many important results came from the largest instruments of their time. Others, including the first identification of a pulsar and the first planets found around ordinary stars, came from modest equipment used with a new idea.",
+    "The second concerns prediction. A project is approved for the questions that its proposers can state, but instruments are often remembered for something else. Quantitative goals such as 25 planets [8] are useful for design, since they fix the diameter and the lifetime. They are also a form of persuasion, and they rest on assumptions about how common such planets are. A sensible reading treats them as conditional statements: if the frequency of planets is as assumed, and if the instrument performs, then such a number should be observed. A null result would still be informative, because it would set a limit on how common such worlds are.",
+    "The third concerns how the history itself should be written. A familiar narrative presents an unbroken growth of aperture driven by curiosity. It omits cancelled designs such as OWL, projects without a site such as the TMT, and the dependence of civil astronomy on military optics that Roman embodies. An institutional history would put the treaty that founded ESO, the American ten-yearly surveys and the foundations of wealthy donors at the centre. A technical history would stress borrowed methods: detectors from computing, control theory from engineering, and lasers from physics laboratories. Each account explains some features and leaves others unexplained. Evidence for the recent period is also uneven, because the reasons for funding decisions are often recorded only in summary.",
+    "Continuity may prove to be the hardest requirement of all. The ELT is designed to work for more than 30 years [1]. Concepts for the 2040s are being developed by engineers who will have retired when the data arrive. No earlier generation of telescopes required so long a commitment before the first result."
+   ]
+  },
+  {
+   "heading": "Four centuries of removed constraints",
+   "blocks": [
+    "The history followed in these twenty chapters can be summarised as a sequence of limits. At each stage one constraint dominated, a technique removed it, and the improvement exposed the next. Table 2 sets out the pattern in simplified form.",
+    {
+     "table": {
+      "caption": "Table 2. Dominant constraints and the techniques that relaxed them; a schematic summary of this series, with current figures from [1, 9, 10]",
+      "head": [
+       "Dominant constraint",
+       "Principal remedy",
+       "Constraint exposed next"
+      ],
+      "rows": [
+       [
+        "Small field and blur of simple lenses, 1610s",
+        "Two convex lenses, long focal lengths",
+        "Unmanageable tube length"
+       ],
+       [
+        "Colour error, 1660s to 1750s",
+        "Mirrors; achromatic lenses",
+        "Tarnishing metal; size of glass discs"
+       ],
+       [
+        "Sagging of large lenses, 1890s",
+        "Silvered glass mirrors",
+        "Mass of thick mirrors"
+       ],
+       [
+        "Wasteful recording by eye and plate",
+        "Photography, then CCDs with up to 90 percent efficiency",
+        "Collecting area"
+       ],
+       [
+        "Mass of single mirrors, 1950s to 1980s",
+        "Thin, honeycomb and segmented mirrors with active control",
+        "Atmospheric blur"
+       ],
+       [
+        "Atmosphere",
+        "Adaptive optics; telescopes in space",
+        "Cost and access to sites"
+       ],
+       [
+        "Dependence on light",
+        "Interferometers with a strain sensitivity near 10⁻²¹; neutrino detectors",
+        "Low event rates; imprecise positions"
+       ]
+      ]
+     }
+    },
+    "The table simplifies, since several constraints acted at once and old techniques remained in use. Refractors were not abandoned when mirrors became better, nor did Hubble become obsolete when Webb was launched. Still, the pattern helps to explain why progress has come so often from outside astronomy. The removal of a constraint generally required a capability developed for some other purpose. It also suggests a question to ask of any proposed instrument: which limit does it remove, and which will then be exposed?",
+    "In the most recent stages the exposed limits are less physical than social. A mirror of 39 metres can be built. Whether it can be paid for, placed on land whose people consent, kept under a dark sky and supported for a generation are questions that no optical test will answer.",
+    "The first of these instruments remains within reach of any reader. A pair of binoculars marked 10 × 50 has lenses of 50 millimetres, collects about fifty times as much light as a dark-adapted eye with a pupil of 7 millimetres, and equals or exceeds in several respects the telescopes with which Galileo worked. On a steady support it shows the mountains of the Moon in relief along the line between day and night, and up to four satellites beside Jupiter, whose positions change from one evening to the next. Optical instruments must never be pointed at or near the Sun without a certified filter over the front of the lenses. With that one precaution, the observations that began this history can be repeated tonight by anyone with a clear sky who is prepared to go outside and look up."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Extremely large telescope",
+   "def": "An optical telescope with an effective aperture of more than about 20 metres."
+  },
+  {
+   "term": "Coronagraph",
+   "def": "An optical system that suppresses the light of a star so that faint objects close to it can be observed."
+  },
+  {
+   "term": "Contrast",
+   "def": "In exoplanet imaging, the ratio of the planet's light, or of residual starlight at its position, to the light of the star."
+  },
+  {
+   "term": "Geometric albedo",
+   "def": "The brightness of a body seen fully lit relative to a perfectly diffusing flat disc of the same size at the same distance."
+  },
+  {
+   "term": "Strain",
+   "def": "The fractional change in length produced by a passing gravitational wave, equal to change in length divided by length."
+  },
+  {
+   "term": "Multi-messenger astronomy",
+   "def": "The study of one cosmic event or source through more than one kind of signal, such as light, gravitational waves and neutrinos."
+  },
+  {
+   "term": "Gravitational microlensing",
+   "def": "Temporary brightening of a background star when the gravity of a foreground star, with or without planets, bends its light."
+  },
+  {
+   "term": "Correlator",
+   "def": "The processor in a radio array that multiplies together the signals of every pair of antennas or stations."
+  },
+  {
+   "term": "Final design phase",
+   "def": "The last planning stage for a major NSF facility before a decision on construction, which does not commit the agency to build it."
+  }
+ ],
+ "check": [
+  {
+   "q": "For a faint point source limited by sky background and diffraction, how does the exposure time depend on telescope diameter D?",
+   "a": "It falls approximately as 1/D⁴",
+   "wrong": [
+    "It falls approximately as 1/D",
+    "It does not depend on D",
+    "It rises as D²"
+   ],
+   "why": "Collected light grows as D², and the area of sky under the image shrinks as 1/D². The two effects combine."
+  },
+  {
+   "q": "According to the study based on Webb's measured stability, what is the key technology gap for imaging Earth-like planets?",
+   "a": "Wavefront stability",
+   "wrong": [
+    "The launch mass of mirrors",
+    "The storage capacity on board",
+    "The lack of target stars"
+   ],
+   "why": "With Webb-like stability a contrast of 10⁻¹⁰ was reached in simulation only for stars brighter than magnitude 4. A tenfold improvement extended this to magnitude 11."
+  },
+  {
+   "q": "Why does a tenfold gain in the sensitivity of a gravitational-wave detector increase the surveyed volume about a thousandfold?",
+   "a": "The detector responds to amplitude, which falls in proportion to distance",
+   "wrong": [
+    "Gravitational waves travel faster than light",
+    "The waves grow stronger as they travel",
+    "The detector's arms become ten times longer"
+   ],
+   "why": "Range increases tenfold, and volume is proportional to the cube of the range."
+  },
+  {
+   "q": "What did the National Science Board's decision of February 2024 establish?",
+   "a": "A ceiling of 1.6 billion dollars on NSF support for one or both giant telescopes",
+   "wrong": [
+    "Full funding for both the GMT and the TMT",
+    "The cancellation of the European ELT",
+    "The transfer of the TMT to Chile"
+   ],
+   "why": "The sum would have consumed most of the agency's construction budget, and made a choice between the projects likely."
+  }
+ ],
+ "discussion": [
+  "Should astronomers prefer one instrument able to answer a single profound question over ten that can answer many smaller ones? What evidence from the history of telescopes bears on the choice?",
+  "If oxygen and methane were found in the atmosphere of a distant planet, what further evidence should be required before announcing life?",
+  "Which constraint in Table 2 do you expect to dominate in 2050, and from which other field might its remedy come?"
+ ],
+ "sources": [
+  {
+   "title": "ELT Facts",
+   "publisher": "European Southern Observatory",
+   "url": "https://elt.eso.org/about/facts/"
+  },
+  {
+   "title": "Extremely Large Telescope",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Extremely_Large_Telescope"
+  },
+  {
+   "title": "Lunar Crater Radio Telescope",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lunar_Crater_Radio_Telescope"
+  },
+  {
+   "title": "NSF Likely to Drop One of Two Giant Telescopes From Consideration for Construction Funds (2024)",
+   "publisher": "American Institute of Physics, FYI",
+   "url": "https://www.aip.org/fyi/nsf-likely-to-drop-one-of-two-giant-telescopes-from-consideration-for-construction-funds"
+  },
+  {
+   "title": "Giant Magellan Telescope advances to National Science Foundation final design phase (2025)",
+   "publisher": "University of Arizona News",
+   "url": "https://news.arizona.edu/news/giant-magellan-telescope-advances-national-science-foundation-final-design-phase"
+  },
+  {
+   "title": "Square Kilometre Array",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Square_Kilometre_Array"
+  },
+  {
+   "title": "Nancy Grace Roman Space Telescope",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nancy_Grace_Roman_Space_Telescope"
+  },
+  {
+   "title": "Habitable Worlds Observatory",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Habitable_Worlds_Observatory"
+  },
+  {
+   "title": "JWST telemetry combined with active coronagraphy: raw contrast predictions for exoplanet imaging with the Habitable Worlds Observatory (R. Pourcelot et al., 2026)",
+   "publisher": "arXiv",
+   "url": "https://arxiv.org/abs/2608.28322"
+  },
+  {
+   "title": "Observation of Gravitational Waves from a Binary Black Hole Merger (LIGO Scientific Collaboration and Virgo Collaboration, 2016)",
+   "publisher": "arXiv / Physical Review Letters",
+   "url": "https://arxiv.org/abs/1602.03837"
+  },
+  {
+   "title": "GW170817",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/GW170817"
+  },
+  {
+   "title": "IceCube Neutrino Observatory",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/IceCube_Neutrino_Observatory"
+  }
+ ]
+}

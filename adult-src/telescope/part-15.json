@@ -1,0 +1,300 @@
+{
+ "n": 15,
+ "title": "Radio Astronomy: Noise, Aperture Synthesis and the Non-Thermal Universe",
+ "when": "1932 – 2022",
+ "abstract": "Radio astronomy began as an investigation of interference on telephone circuits and became the first successful extension of astronomy beyond visible light. This chapter asks how a field with hopelessly poor angular resolution came to produce the sharpest images in the science. It follows two connected problems, the detection of signals far weaker than the noise of the receiver and the recovery of fine detail from long waves, through the work of Karl Jansky, Grote Reber, the post-war radar groups, and the builders of large dishes and arrays. Worked examples cover receiver sensitivity, surface accuracy, the density of pulsars and the expected size of a black-hole shadow. The chapter argues that wide exploratory capability and careful attention to unexplained residuals produced the major discoveries, including the microwave background and pulsars. It ends with disputes over credit, the causes of the Arecibo collapse, and how far interferometric images depend on the assumptions used to make them.",
+ "sections": [
+  {
+   "heading": "The radio window and an engineering residual",
+   "blocks": [
+    "The atmosphere transmits radiation in two broad bands. One contains visible light, and the other extends over radio wavelengths from the millimetre range to some tens of metres. At the long end the limit is set by the ionosphere, which reflects low frequencies back into space; the lowest frequency at which astronomical observations have been made from the ground is about 15 MHz. At the short end water vapour absorbs increasingly, which is why millimetre observatories are placed on very high, dry sites [3]. The radio window spans a far greater range of wavelength than the optical one, but nothing in the astronomy of 1930 suggested that it would contain anything of interest. Stars, treated as hot bodies, should be extremely faint at such wavelengths.",
+    "The discovery was made in the course of applied research. Karl Jansky, who had a physics degree from the University of Wisconsin, joined Bell Telephone Laboratories in 1928 and was asked to identify sources of static that might disturb transatlantic telephone calls sent by short-wave radio. At Holmdel in New Jersey he built a directional antenna for 20.5 MHz, a wavelength of 14.6 m. It was about 30 m long and 6 m high, and it turned on wheels from a Ford Model T; its cost was later put at under $1,000 [1]. An antenna about two wavelengths long has a beam roughly 30 degrees wide, so the instrument could indicate the direction of a source only crudely. Its virtue was that it swept the horizon steadily and wrote its results on a chart, week after week.",
+    "Jansky divided the static into that of nearby thunderstorms, that of distant ones, and a weak steady hiss of unknown origin. The hiss rose and fell once a day, which at first suggested the Sun, but over some months the time of the peak drifted away from the Sun's position. The period was 23 hours 56 minutes, the rotation period of the Earth relative to the stars. A colleague with astronomical training, Albert Skellett, pointed out the significance of this figure [1]. The source was therefore fixed among the stars, and the maximum lay towards Sagittarius, the direction of the centre of the Galaxy. The argument rested on timing and not on angular resolution, and it is a good example of how a long, uniform record can compensate for a crude instrument.",
+    "The result was announced in April 1933, reported on the front page of the New York Times on 5 May, and published in Nature and in the journal of the American radio engineers. Jansky wished to continue but received little support either from astronomers, to whom the technique was foreign, or from his employer, for whom the matter was closed: the hiss was too weak to interfere seriously with telephone service [1]. In 1935 he suggested that the radiation came from interstellar matter, by thermal agitation of charged particles. The location was close to correct and the mechanism was not. The unit of flux density now used throughout the field, 10⁻²⁶ watt per square metre per hertz, bears his name [1]."
+   ]
+  },
+  {
+   "heading": "Reber and the evidence for a non-thermal sky",
+   "blocks": [
+    "Grote Reber, a radio engineer working for manufacturers in Chicago, took up the question at his own expense. In 1937 he completed a parabolic reflector of sheet metal about 9 m in diameter beside his house in Wheaton, Illinois. It could be tilted in elevation, and the rotation of the Earth supplied the other motion [2]. The choice of a paraboloid was deliberate. A reflecting dish works at any wavelength for which its surface is accurate, so the receiver at the focus could be exchanged without rebuilding the antenna.",
+    "His choice of frequencies followed from the physics then assumed. At wavelengths much longer than the peak of its spectrum, a hot body emits with an intensity proportional to the square of the frequency. If Jansky's hiss were thermal it should be far stronger at a high frequency, where a small dish also has a narrower beam. Reber therefore began at 3,300 MHz, at which the expected intensity was (3,300 / 160)², or about 425 times that at 160 MHz. He found nothing. He found nothing at 900 MHz either. In 1938 he tried 160 MHz and detected the Milky Way [2].",
+    "The two failures and the success together were more informative than the detection alone. The radiation grew weaker with increasing frequency, the opposite of thermal behaviour. Reber's low-frequency intensities could not be reconciled with a black body, and the explanation, synchrotron radiation from fast electrons spiralling in magnetic fields, was not established until the 1950s [2]. The discovery implied that a large part of the energy output of the Galaxy at radio wavelengths comes not from hot matter but from particles accelerated to nearly the speed of light, and it introduced a class of phenomena for which optical astronomy had offered little preparation.",
+    "Reber's first article in the Astrophysical Journal appeared in 1940, and his survey of the sky was completed in 1941 and extended in 1943. It showed separate maxima that were later identified with Cygnus A and Cassiopeia A [2]. For the better part of a decade he had almost no competitors. Why observatories failed to follow is still discussed. Part of the answer is a mismatch of skills, since astronomers knew optics and engineers had no professional reason to measure the sky; part is the depression and then the war. The war, however, supplied what had been missing. In February 1942 James Stanley Hey, analysing apparent jamming of British army radar, found that the source was the Sun, and by 1945 there were in Britain and Australia groups of physicists with radar experience, surplus equipment and an interest in new problems [3]."
+   ]
+  },
+  {
+   "heading": "Detecting a signal weaker than the noise",
+   "blocks": [
+    "Almost every radio observation is a measurement of a small change in a large noise. It is customary to express noise power as the temperature of a resistor that would produce it. The system temperature is the sum of contributions from the sky, the atmosphere, radiation from the ground leaking into the receiver, and the receiver's own electronics. The source normally adds a very small fraction of this total [4]. It is nevertheless detectable because noise can be averaged: independent samples of it fluctuate around a stable mean, and the uncertainty of the mean falls as the square root of the number of samples.",
+    {
+     "eq": "ΔT = T_sys / √(Δν · τ)",
+     "where": "ΔT is the smallest random fluctuation in measured temperature, T_sys the system temperature, Δν the bandwidth in hertz and τ the averaging time in seconds [4]"
+    },
+    "A teaching example from the National Radio Astronomy Observatory gives the scale. In a survey at 4.85 GHz with a 91 m telescope the system temperature was 60 K, the bandwidth 600 MHz and the averaging time 0.1 second. The product of the last two is 6 × 10⁷, whose square root is about 7,750, and the fluctuation is therefore 60 / 7,750, or 0.008 K. Sources adding only about 0.01 K, one part in 6,000 of the total, could be found with the help of repeated scans [4]. The formula also shows the three routes to better sensitivity: cooling the receiver, widening the band and observing for longer. A larger dish acts in another way, by raising the temperature contributed by the source.",
+    "The equation is an ideal, and its limits have often mattered more than its predictions. If the amplification of the receiver drifts by one part in a thousand, a 60 K system produces a false signal of 0.06 K, many times the random noise. Changes in atmospheric emission do the same, and so does the blended background of sources too faint and numerous to separate [4]. Much of the art of radio observation consists of comparisons that cancel such effects, by switching rapidly between the target and a neighbouring patch of sky or a reference load. Averaging for longer is useless once the remaining errors are systematic.",
+    "These considerations explain the character of the 1964 discovery at Bell Laboratories. Arno Penzias and Robert Wilson had the use of a horn antenna, built for satellite communication experiments, whose shape rejected radiation from the ground, and a reference load cooled with liquid helium. They could therefore attempt what few radio astronomers tried, an absolute measurement of the temperature of the sky. At 7.35 cm they found an excess that was the same in every direction and at all times, and it persisted after they had excluded known sources and removed the droppings of nesting pigeons. The published value was 3.5 K [8].",
+    "The interpretation came from elsewhere. At Princeton, about 60 km away, Robert Dicke's group had reasoned that a hot early universe would leave a cooled remnant radiation, and was preparing to look for it. After an indirect contact through the radio astronomer Bernard Burke the two groups published adjacent letters in 1965. The Bell paper reported an excess antenna temperature and only noted the Princeton explanation as a possible one [8]. The caution was proper, since a single wavelength cannot establish a thermal spectrum. Earlier hints existed. In 1941 Andrew McKellar had derived a temperature of about 2.3 K for interstellar molecules from their absorption lines, without seeing any cosmological meaning in it [8]. What distinguished the 1965 result was that an unexplained remainder was treated as a finding, and that a theory was available to receive it."
+   ]
+  },
+  {
+   "heading": "Large single dishes as engineering and as politics",
+   "blocks": [
+    "A larger reflector improves sensitivity and resolution together, but only if its surface remains accurate. The effect of random errors was worked out by John Ruze, and is the radio counterpart of the Strehl ratio in optics.",
+    {
+     "eq": "G = G₀ · exp( −(4π ε / λ)² )",
+     "where": "G is the actual gain, G₀ the gain of a perfect surface, ε the root-mean-square surface error and λ the wavelength"
+    },
+    "If ε is one-twentieth of a wavelength the exponent is -0.39 and the dish keeps 67 per cent of its ideal gain. A surface accurate to 3 mm thus performs at that level at 6 cm, and loses only 3 per cent at 21 cm. The tolerance is generous compared with that of an optical mirror, which explains how reflectors tens of metres wide could be built by bridge engineers. It also means that a telescope designed for long waves can be made useful at shorter ones by a better surface. Several large dishes have had a second and third career in this way.",
+    "The 76 m telescope at Jodrell Bank, promoted by Bernard Lovell of Manchester University, illustrates the interaction of science, design and finance. It was first planned with a surface of wire mesh for wavelengths of 1 to 10 m. The discovery in 1951 of the 21 cm line of interstellar hydrogen made a more accurate surface desirable, and the change to steel plate, together with rising prices, took the cost from an original grant of £335,000 to £700,000. Economies included the use of gun-turret bearings and racks from two scrapped battleships [5]. The instrument came into operation in 1957 under a cloud of debt. In October it proved to be the only telescope able to follow the rocket of Sputnik 1 by radar, and the last £50,000 was paid off in 1960 by Lord Nuffield and his foundation [5].",
+    "The episode is often told as a rescue by good fortune, and there is truth in that. It also shows a general feature of large radio facilities in the Cold War, that they were valuable to several patrons at once. The Arecibo telescope in Puerto Rico originated in a programme of the Advanced Research Projects Agency concerned with missile defence, for which the properties of the ionosphere had to be known. A contract with Cornell University was signed in 1959, and the observatory opened in November 1963. The reflector was a fixed spherical cap 305 m across lying in a natural limestone hollow, with movable receivers carried on a platform suspended 150 m above it by cables from three towers. In 1969 oversight passed from the Department of Defense to the National Science Foundation [6].",
+    "A spherical surface has no unique axis, so that moving the receiver can substitute for moving the dish. The price is spherical aberration, first dealt with by long line feeds and from 1997 by a system of correcting reflectors housed in a dome. Replacement of the original mesh by nearly 39,000 aluminium panels in the 1970s raised the usable frequency to about 5 GHz [6]. The telescope's radar measured the rotation of Mercury as 59 days in place of the accepted 88. Its great collecting area made possible the discovery of the first binary pulsar in 1974 and of planets orbiting another pulsar in the early 1990s [6]. None of these uses appears in the case originally made for the instrument."
+   ]
+  },
+  {
+   "heading": "Quasars and pulsars: position, time and scruff",
+   "blocks": [
+    "The poor resolution of early radio telescopes was a practical obstacle, since a source whose position is uncertain by a large fraction of a degree cannot be identified with an object on a photograph. For the source 3C 273 the problem was solved in 1962 by using the Moon as a knife edge. Cyril Hazard and colleagues at Parkes in Australia timed the disappearance and return of the signal as the Moon passed in front of it, and so found a precise position. Maarten Schmidt then took a spectrum of the star-like object at that place with the 200-inch telescope, and in 1963 recognised its emission lines as those of hydrogen displaced to the red by 15.8 per cent [12].",
+    "If the displacement was due to the expansion of the universe, the object was remote and far more luminous than an entire galaxy, but its small apparent size and variability implied a very compact source. Many astronomers found this combination incredible and looked for a different origin for the redshift. Edwin Salpeter and Yakov Zeldovich proposed in 1964 that matter falling towards a supermassive black hole might supply the energy, but general acceptance took until the 1980s [12]. Quasars are now regarded as the most luminous steady sources known [10].",
+    "The discovery of pulsars resulted from a telescope built to exploit quasars. Radio waves from very compact sources twinkle as they pass through the irregular plasma of the solar wind, and Antony Hewish at Cambridge designed an array to find such sources by their twinkling. It covered four and a half acres, with more than 1,000 posts carrying over 2,000 dipoles, and cost about £15,000. A small group that included the graduate student Jocelyn Bell built it over two years [9]. The method required repeated surveys of the sky with a short averaging time, about the opposite of the usual practice of averaging noise away. The equipment was thus, without intention, well suited to finding rapid pulses.",
+    "From July 1967 Bell operated the array and read about 96 feet of paper chart each day by eye. After some weeks she noticed a trace of what she called scruff, occupying a very small part of the record, that resembled neither a twinkling source nor interference and kept returning at the same position among the stars. A faster recording at the end of November showed pulses 1⅓ seconds apart. The group considered terrestrial interference, reflections from the Moon, unusual satellites and, not entirely seriously, an artificial signal from another civilisation. They looked for the Doppler shifts that an orbiting planet would produce and found only the motion of the Earth. Another telescope confirmed the pulses, and their dispersion in the interstellar gas placed the source beyond the solar system. By January there were four such objects [9].",
+    "The nature of the source follows from the period. A body held together by its own gravity cannot rotate so fast that material at its equator is thrown off.",
+    {
+     "eq": "ρ > 3π / (G · P²)",
+     "where": "ρ is the mean density, G the gravitational constant and P the rotation period"
+    },
+    "For P = 1.34 seconds the least density is about 8 × 10¹⁰ kg/m³, more than that of an ordinary white dwarf, about 10⁹, though the densest possible ones were not excluded at once. When the pulsar in the Crab Nebula was found to have a period of 0.033 second, the bound rose to about 10¹⁴ kg/m³, which only a neutron star can satisfy. Arecibo's measurement of that period in 1968 was accordingly important early evidence that neutron stars exist [6]. A simple mechanical argument turned a timing measurement into a statement about matter at nuclear density."
+   ]
+  },
+  {
+   "heading": "Interferometry and the synthesis of large apertures",
+   "blocks": [
+    "The resolution of an antenna is about its wavelength divided by its diameter. For a 76 m dish at 21 cm this is 0.0028 radian, or 9.5 arcminutes, worse than the unaided eye. An optical telescope 10 cm wide does better by a factor of several hundred. No steerable reflector could remove such a handicap. The solution was to abandon the continuous aperture.",
+    "A pair of antennas whose signals are multiplied together responds to one particular pattern of stripes on the sky, with a spacing equal to the wavelength divided by their separation as seen from the source. The measured strength and phase of the response give one component in the Fourier transform of the image, that is, in its analysis into simple waves. With many separations and orientations the image can be reconstructed. The first observation of this kind in radio astronomy was made near Sydney on 26 January 1946, when Ruby Payne-Scott, Joseph Pawsey and Lindsay McCready used a cliff-top radar and its reflection in the sea as the two elements. In a paper of 1947 they set out the principle that an image could be built up from such components. Martin Ryle's group at Cambridge began its own interferometry in the same year, 1946, and developed the method into a practical technique [3].",
+    "Rotation of the Earth does much of the work. As seen from a distant source, the line joining two fixed antennas turns and changes in length during the day, so that one pair samples a whole curve of components. An array of n antennas has n(n - 1) / 2 pairs. For the 27 dishes of the Very Large Array in New Mexico that is 351 [3]. Its sensitivity is that of the metal alone: 27 dishes of 25 m have the area of a single dish 130 m across. When the antennas are spread over 36 km they occupy only about one part in 77,000 of the area of the circle they imitate. Resolution has been bought cheaply, but nothing has been gained in the detection of extended, faint emission. Structures larger than the pattern of the shortest pair are not merely faint but missing from the data.",
+    {
+     "table": {
+      "caption": "Approximate resolution, wavelength divided by diameter or longest baseline, for instruments discussed in the text. Calculated; real beams differ by factors near one [1, 2, 3, 5, 6, 10]",
+      "head": [
+       "Instrument",
+       "Date",
+       "Aperture or baseline",
+       "Wavelength",
+       "λ / D"
+      ],
+      "rows": [
+       [
+        "Jansky's antenna",
+        "1932",
+        "30 m",
+        "14.6 m",
+        "28°"
+       ],
+       [
+        "Reber's dish",
+        "1938",
+        "9 m",
+        "1.87 m",
+        "12°"
+       ],
+       [
+        "Jodrell Bank",
+        "1957",
+        "76 m",
+        "21 cm",
+        "9.5 arcmin"
+       ],
+       [
+        "Arecibo",
+        "1963",
+        "305 m",
+        "21 cm",
+        "2.4 arcmin"
+       ],
+       [
+        "Very Large Array, extended",
+        "1980",
+        "36 km",
+        "21 cm",
+        "1.2 arcsec"
+       ],
+       [
+        "Event Horizon Telescope",
+        "2017",
+        "10,700 km",
+        "1.3 mm",
+        "25 microarcsec"
+       ]
+      ]
+     }
+    },
+    "The table spans nine orders of magnitude, from an instrument that could just distinguish one constellation from another to one that could, in principle, separate points about 5 cm apart at the distance of the Moon. No other branch of observation has improved its resolution so far in one lifetime. The advance depended on computing at least as much as on antennas, since the Fourier inversion of large data sets was impractical before electronic computers became available to astronomers."
+   ]
+  },
+  {
+   "heading": "An Earth-sized array and the shadow of a black hole",
+   "blocks": [
+    "When antennas are too far apart to be connected, each can record its signal against an atomic clock and the recordings can be combined later. This is very long baseline interferometry, in use for decades at centimetre wavelengths. The Event Horizon Telescope extended it to 1.3 mm, at which the atmosphere is less transparent and stable, receivers are noisier and dishes less efficient. In April 2017 eight stations at six places, from Hawaii to Spain and the South Pole, observed the galaxy Messier 87 on four days. Each was equipped with a hydrogen maser and recorded 32 gigabits per second. The atmosphere kept the signals coherent for only about ten seconds at a time [10].",
+    "The target was chosen by calculation. A distant observer should see a dark region, bounded by light that has almost been captured, whose size for a black hole without spin is fixed by its mass.",
+    {
+     "eq": "θ = 2√27 · G·M / (c² · d)",
+     "where": "θ is the angular diameter of the shadow in radians, M the mass of the black hole, d its distance, G the gravitational constant and c the speed of light"
+    },
+    "For 6.5 × 10⁹ solar masses the length GM/c² is 9.6 × 10⁹ km, and multiplication by 2√27, or 10.4, gives a diameter of 1.0 × 10¹¹ km. At 16.8 megaparsecs, 5.2 × 10²⁰ km, this subtends 1.9 × 10⁻¹⁰ radian, or 40 microarcseconds, a little more than the 25 microarcseconds that the array could resolve. Before the observation the mass was in dispute. Motions of stars gave about 6.2 × 10⁹ solar masses and motions of gas about 3.5 × 10⁹, for which the predicted shadows were about 38 and 21 microarcseconds. The published ring measured 42 ± 3, and implied 6.5 ± 0.7 × 10⁹ solar masses, in agreement with the stellar value [10].",
+    "The image itself required choices. The array measured a small part of the Fourier components needed, corresponding to scales between 25 and 160 microarcseconds, and without absolute phases. Infinitely many images are compatible with such data. The collaboration therefore used algorithms that prefer images that are positive, compact or smooth, compared two classes of method, and required that the ring appear independently of the analysis chosen [10]. The result is best understood as an inference with stated assumptions. This is true of all interferometric images, but it is unusually visible in this one. The object at the centre of our own Galaxy, whose image was released in May 2022, posed the additional difficulty that gas around a much smaller black hole changes its appearance within minutes, during a single observation."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: credit, collapse and images",
+   "blocks": [
+    "The award of the 1974 Nobel Prize in Physics to Hewish and Ryle, without Bell Burnell, has become the standard example in discussions of scientific credit. Fred Hoyle and others criticised it at the time. Her own account, given in a speech a few years later, was restrained. She said that \"demarcation disputes between supervisor and student are always difficult\", and that the supervisor bears the final responsibility for a project, and concluded that she was \"not myself upset about it\" [9]. Commentators since then have pointed out that the instrument's designer did not make the observation, that persistence with an anomaly was the decisive act, and that youth and sex affected how contributions were perceived. The disagreement is partly about facts and partly about whether a prize should reward the conception of a programme or the recognition of a discovery.",
+    "Similar questions arise elsewhere in this history. The contribution of the Sydney group to aperture synthesis was for a long time less well known than that of Cambridge, although the principle was published there in 1947 [3]. In the case of the microwave background, theoretical predictions made before 1964 had not led anyone to search with adequate equipment, and the discoverers did not at first claim to have found what the theorists predicted. Priority is easiest to assign when prediction, observation and interpretation coincide in one person, and radio astronomy offers few such cases.",
+    "The collapse of the Arecibo telescope on 1 December 2020 raises a question of engineering. An auxiliary cable installed for the upgrade of the 1990s pulled out of its end fitting on 10 August; a main cable failed in early November; and a second main cable brought the platform down on 1 December [6, 7]. The fitting was a steel cone in which the spread wires of the cable were embedded in cast zinc, a type in wide use and regarded as reliable. An investigation for NASA's Engineering and Safety Center concluded that the most probable cause of the first failure was a joint with low structural margin, whose zinc had slowly deformed under sustained load. The design rules had not explicitly considered either the stresses within the fitting or such time-dependent damage [7]. A telescope is an unusually severe test of a cable, because nearly all the load is permanent.",
+    "Other reports have stressed corrosion, wire breaks, the loss of experienced staff, storms and falling budgets, and the reasons why zinc should have crept so much faster at Arecibo than in bridges are still debated [6]. The question matters beyond this case. If the cause was a hidden weakness in a standard component, other structures need inspection. If it was neglect, the lesson concerns the financing of old facilities, for which operating money is always harder to raise than money for construction. The evidence supports elements of both.",
+    "Finally, the interpretation of the Messier 87 image has been contested. In 2022 Makoto Miyoshi, Yoshiaki Kato and Junichiro Makino analysed the public data independently and obtained a core with several bright features and a jet, with no ring. They attributed the ring to a narrow assumed field of view combined with gaps in the coverage of the array [11]. The collaboration's defence rests on the agreement between different algorithms and teams, on tests with artificial data, and on the simple observation that the strength of the signal falls to a minimum and rises again with increasing baseline, as expected for a ring [10]. Most specialists accept the ring. The dispute has nevertheless been useful. It was possible only because the data were released, and it draws attention to the fact that at the limits of resolution a picture is an argument, to be judged by the quality of its assumptions as well as by its appearance."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "System temperature",
+   "def": "The total noise power of a radio telescope and its surroundings, expressed as the temperature of a resistor giving the same power."
+  },
+  {
+   "term": "Jansky (Jy)",
+   "def": "A unit of flux density equal to 10⁻²⁶ watt per square metre per hertz."
+  },
+  {
+   "term": "Synchrotron radiation",
+   "def": "Non-thermal radiation emitted by electrons moving at nearly the speed of light in a magnetic field."
+  },
+  {
+   "term": "Baseline",
+   "def": "The separation between two antennas of an interferometer, which determines the angular scale that the pair measures."
+  },
+  {
+   "term": "Aperture synthesis",
+   "def": "The reconstruction of an image from measurements by many antenna pairs, giving the resolution of an aperture as large as the array."
+  },
+  {
+   "term": "Very long baseline interferometry",
+   "def": "Interferometry in which signals are recorded separately against atomic clocks and combined afterwards."
+  },
+  {
+   "term": "Pulsar",
+   "def": "A rotating, magnetised neutron star whose beamed emission is received as regular pulses."
+  },
+  {
+   "term": "Creep",
+   "def": "The slow, permanent deformation of a solid under a sustained load."
+  }
+ ],
+ "check": [
+  {
+   "q": "What evidence convinced Jansky that the steady hiss came from outside the solar system?",
+   "a": "Its daily peak recurred every 23 hours 56 minutes, the Earth's rotation period relative to the stars",
+   "wrong": [
+    "His antenna resolved the source into individual stars",
+    "It disappeared whenever the Moon was above the horizon",
+    "Its strength doubled at twice the frequency"
+   ],
+   "why": "A solar source would have kept a 24-hour period; the sidereal period shows a source fixed among the stars."
+  },
+  {
+   "q": "Why was Reber's failure at 3,300 MHz and success at 160 MHz significant?",
+   "a": "It showed that the emission was stronger at lower frequency, contrary to thermal radiation",
+   "wrong": [
+    "It proved that his dish had been built incorrectly",
+    "It showed that the Galaxy emits no radiation above 160 MHz",
+    "It demonstrated that the source was the Sun"
+   ],
+   "why": "Thermal emission at these wavelengths would rise as the square of frequency, so the high-frequency signal should have been far stronger."
+  },
+  {
+   "q": "A radio receiver has a system temperature of 60 K, a bandwidth of 600 MHz and an averaging time of 0.1 s. What is the ideal random fluctuation?",
+   "a": "About 0.008 K",
+   "wrong": [
+    "About 0.8 K",
+    "About 60 K",
+    "About 0.000001 K"
+   ],
+   "why": "60 divided by the square root of 6 × 10⁷, about 7,750, is about 0.008 K."
+  },
+  {
+   "q": "What does an array of small dishes fail to provide, compared with one filled dish as wide as the array?",
+   "a": "The collecting area of the filled dish",
+   "wrong": [
+    "Fine angular resolution",
+    "The ability to use the Earth's rotation",
+    "The ability to measure phase"
+   ],
+   "why": "Resolution depends on the longest baseline, but sensitivity depends on the total area of the antennas."
+  }
+ ],
+ "discussion": [
+  "Several major radio discoveries were made with equipment built for other purposes. Should funding agencies therefore favour general capability over specific scientific goals?",
+  "How should credit be divided between those who design an instrument, those who operate it and those who interpret its results?",
+  "What standard of evidence should be required before an image that depends on reconstruction algorithms is presented to the public as a picture?"
+ ],
+ "sources": [
+  {
+   "title": "Karl Guthe Jansky",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Karl_Guthe_Jansky"
+  },
+  {
+   "title": "Grote Reber",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Grote_Reber"
+  },
+  {
+   "title": "Radio astronomy",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Radio_astronomy"
+  },
+  {
+   "title": "Radiometers (National Radio Astronomy Observatory course notes)",
+   "publisher": "University of Wisconsin-Madison, Department of Physics",
+   "url": "https://www.physics.wisc.edu/courses/home/spring2020/407/SupplemetaryHandouts/random_noise_measurement_errors/Radiometers.pdf"
+  },
+  {
+   "title": "Lovell Telescope",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lovell_Telescope"
+  },
+  {
+   "title": "Arecibo Telescope",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Arecibo_Telescope"
+  },
+  {
+   "title": "Lessons Learned from the Arecibo Observatory Auxiliary M4N Socket Analysis and Implications for Future Observatory Designs",
+   "publisher": "NASA Technical Reports Server",
+   "url": "https://ntrs.nasa.gov/api/citations/20220009292/downloads/SPIE_Socket_Paper32.pdf"
+  },
+  {
+   "title": "Discovery of cosmic microwave background radiation",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Discovery_of_cosmic_microwave_background_radiation"
+  },
+  {
+   "title": "Little Green Men, White Dwarfs or Pulsars? (S. Jocelyn Bell Burnell)",
+   "publisher": "Cosmic Search, Big Ear Radio Observatory",
+   "url": "http://www.bigear.org/vol1no1/burnell.htm"
+  },
+  {
+   "title": "First M87 Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole",
+   "publisher": "The Astrophysical Journal Letters, arXiv",
+   "url": "https://arxiv.org/pdf/1906.11238"
+  },
+  {
+   "title": "The jet and resolved features of the central supermassive black hole of M 87 observed with EHT (Miyoshi, Kato and Makino)",
+   "publisher": "arXiv",
+   "url": "https://arxiv.org/abs/2205.04623"
+  },
+  {
+   "title": "Quasar",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Quasar"
+  }
+ ]
+}
