@@ -1,0 +1,352 @@
+{
+ "n": 7,
+ "title": "Heat, Measurement and the Separate Condenser: James Watt at Glasgow, 1763-1769",
+ "when": "1763 – 1769",
+ "abstract": "James Watt did not invent the steam engine. He diagnosed why the existing one was wasteful, and he devised an arrangement that removed the cause. This chapter reconstructs the diagnosis. It begins with a small teaching model of a Newcomen engine at the University of Glasgow, explains why a model exaggerates the heat losses of a full-size machine, and follows Watt's measurements of the volume, the pressure and the heat content of steam. It then sets out the contradiction those measurements exposed, between a cylinder that ought to stay hot and steam that has to be made cold, and shows how a separate condenser, an air pump, a closed cylinder and a steam jacket resolved it. A worked calculation tests the claim that the new engine halved the fuel of the best atmospheric engines. The final sections consider the patent of 1769, the unsuccessful trial at Kinneil, and three disputed matters: the kettle story, the debt to Joseph Black, and the dating of the idea.",
+ "sections": [
+  {
+   "heading": "An instrument maker among professors",
+   "blocks": [
+    "The improvement of the steam engine in the 1760s came from an unusual setting. James Watt, born at Greenock on 19 January 1736, was trained neither as a millwright nor as a mining engineer. His father was a merchant and shipowner who had also worked as a carpenter, builder and instrument maker, and the son learned to handle tools in the family workshop before going to London to study the making of mathematical instruments under John Morgan of Cornhill [6]. He was there for less than a year, far short of a normal apprenticeship, and returned to Scotland in poor health but with skills that few people in the country possessed [6].",
+    "Older biographies state that the Glasgow Corporation of Hammermen prevented Watt from opening a business because he had not served his time in the town [2][6]. That account has been questioned. The records are fragmentary, and Harry Lumsden's history of the Hammermen argued that Watt was in practice able to work and trade, so that the opposition, though real, may have been less absolute than the story suggests [7]. What is not in doubt is that the university gave him a place. The University of Glasgow employed him from 1756, at first to unpack and restore a collection of astronomical instruments that had been shipped from Jamaica, and it allowed him a workshop within the college and the style of Mathematical Instrument Maker to the University [4].",
+    "The position mattered for two reasons. The work itself trained him in accuracy: dividing scales, fitting small pistons and valves, and making apparatus on which other people's conclusions would depend. The setting also put him in daily contact with people who were asking quantitative questions about nature. They included John Anderson, the professor of natural philosophy; Joseph Black, who was developing a theory of latent heat; and John Robison, then a student and later a professor at Edinburgh [1][4]. Robison recalled that he had expected to find a workman and had found a philosopher, and that he was \"rather mortified at finding Mr. Watt so much my superior\" in the subjects he most prided himself on [2].",
+    "Watt was not a stranger to steam when the famous model reached his bench. In 1759 Robison suggested that steam might drive wheeled carriages, and Watt began a model with two tinplate cylinders, which did not work well and was laid aside when Robison went to sea [2]. In about 1761 or 1762 he made a second attempt, connecting a small syringe to a Papin digester, a closed vessel in which water could be heated above its normal boiling point. The syringe was a third of an inch in diameter, and the steam lifted a load of fifteen pounds [2]. He saw that such an engine could be made to work itself, and he put it aside because he judged the danger of bursting too great and the joints of the day too poor [1][2]. Here, some years before the condenser, are two themes of his later career: an understanding that strong steam could move a piston directly, and a settled reluctance to use it."
+   ]
+  },
+  {
+   "heading": "The model that would not run",
+   "blocks": [
+    "The university owned a working model of a Newcomen engine for use in the natural philosophy class. It had been a troublesome object. It had been sent to London, to the instrument maker Jonathan Sisson, and the university voted money to recover it [2]. In the winter of 1763 to 1764 Anderson asked Watt to put it in order [4]. Looking back in 1814, Watt wrote that \"I set about repairing it as a mere mechanician\" [4]. The phrase is worth attention, because it says that the inquiry which followed was not planned.",
+    "The cylinder was of brass, two inches in diameter with a stroke of six inches [1]. When Watt had repaired it he found that the engine would make only a few strokes and then stop. The boiler could not keep it supplied, although in proportion to the cylinder it was much larger than the boilers of real engines [1][2]. He could make it run only by reducing the load, shortening the column of water in the pump well below the standard for full-size engines [1]. Nothing was broken. The London maker had done his work, and the fault lay in the principle of the machine at that size [6].",
+    "Watt's first explanation was correct as far as it went. A small cylinder exposes much more metal to each unit of steam than a large one, and brass conducts heat more readily than the cast iron of colliery engines [1]. The geometrical part of the argument can be put precisely. If a cylinder has diameter D and length h, the ratio of its inner surface to its volume is as follows.",
+    {
+     "eq": "S/V = 4/D + 2/h",
+     "where": "S is the inner surface of the cylinder including both ends, V its volume, D its diameter and h its length. The first term comes from the curved wall and the second from the two ends."
+    },
+    "For the curved wall alone, the model with D equal to 2 inches has 2 square inches of metal for every cubic inch of steam. An engine with a 52-inch cylinder, such as the one John Smeaton built at Long Benton, has 4 divided by 52, or about 0.077. The model therefore presented some 26 times as much wall to each unit of steam. This is why a scientific toy could reveal what a colliery engine partly concealed. In a large engine the waste was hidden in a coal bill that everyone regarded as normal, and in the model it was so large that the machine stopped.",
+    "A lesser inquirer could have ended there and reported that models of this kind do not scale. Watt instead treated the scale effect as an exaggeration of a loss present in all such engines, and set out to measure it. That choice turned a repair into research. His first experiment was to change the material. He built an engine with a cylinder of wood, soaked in linseed oil and baked, 6 inches in diameter with a 12-inch stroke [1][3]. It used less steam, which supported his reasoning, but wood could not withstand the continued action of steam and was no practical answer [6]."
+   ]
+  },
+  {
+   "heading": "What Watt measured",
+   "blocks": [
+    "To know how much steam was being wasted, Watt needed to know how much was being used, and for that he needed facts that were not in print. The published estimates of the volume of steam were badly wrong, by John Farey's account, and better ones had been overlooked [1]. Watt filled a thin glass flask with steam at the pressure of the atmosphere and weighed it, then weighed it full of water and empty. He concluded that steam occupies about 1,800 times the volume of the cold water from which it is made [1]. The modern figure at atmospheric pressure is close to 1,670, so the measurement was in error by about eight per cent, a good result for a kitchen-scale apparatus in which a trace of moisture or air would spoil the answer.",
+    "He then made a boiler that showed how much water it lost in a given time [1]. Dividing the volume of steam produced by the number of strokes gave the steam used per stroke, and comparing this with the volume of the cylinder gave the loss. The result was that each stroke consumed three or four times as much steam as would fill the cylinder [1]. At the upper figure, three quarters of the steam, and so three quarters of the fuel, did nothing except warm metal that was about to be chilled again [3].",
+    "A rough calculation shows that the result is physically reasonable. The model's cylinder holds 18.85 cubic inches, or 309 cubic centimetres. Steam at atmospheric pressure has a density of about 0.6 grams per litre, so one filling weighs only about 0.18 grams. If the engine used three to four fillings, then 0.37 to 0.55 grams condensed uselessly at each stroke, releasing roughly 830 to 1,250 joules. Brass needs about 0.38 joules to warm one gram by one degree Celsius. If the inner face of the metal swung through 50 degrees, that heat would warm 44 to 66 grams of brass, which corresponds to a skin only 0.2 to 0.3 millimetres thick spread over the walls and ends. The swing of 50 degrees is an assumption chosen for illustration, but the conclusion is robust. A film of metal no thicker than a few sheets of paper was enough to swallow most of the steam.",
+    "A third measurement surprised him. The quantity of cold water needed to condense the steam was very large compared with the quantity of water in the steam itself. Suspecting an error, he tested the point directly by leading steam through a pipe into a jar of cold water at 52 degrees Fahrenheit until the water boiled and would condense no more. The water had gained about one sixth of its weight [1]. One pound of steam, in other words, could raise six pounds of water from 52 to 212 degrees, although the steam itself was at only 212 degrees and the thermometer gave no hint of the store of heat that it carried.",
+    "He also investigated how the pressure of steam changes with temperature. He measured it above the ordinary boiling point in a digester, plotted the results as a curve with temperature along one axis and pressure along the other, and extended the curve downward to estimate the pressures below boiling point that he could not conveniently measure [1]. To use a plotted curve as a tool of engineering inference was unusual at the time, and it supplied the second half of the diagnosis. The first half concerned heat lost to the walls. The second concerned the vapour that remained in the cylinder after condensation and pushed back against the piston."
+   ]
+  },
+  {
+   "heading": "Latent heat, and a calculation in Watt's manner",
+   "blocks": [
+    "Watt described the six-to-one result to Black. \"Being struck with this remarkable fact,\" he wrote, \"and not understanding the reason of it, I mentioned it to my friend Dr. Black, who then explained to me his doctrine of latent heat\" [2]. Black had reasoned by 1761 that heat supplied to melting ice or to boiling water does not raise the temperature but goes into the change of state [8]. He called this heat latent because a thermometer does not show it. In measuring the quantity for boiling water he arrived at about 830 on a scale of degrees Fahrenheit, where the modern value is about 967 [9].",
+    "Watt returned to the measurement with more care in 1781. Steam from a kettle was passed through a pipe into a pan holding 17,500 grains of water, which is two and a half pounds. The rise in temperature and the gain in weight were recorded, and half a degree was added to the rise to allow for heat taken by the pan [1]. The rule he used is an energy balance written in degrees.",
+    {
+     "eq": "L = W(t₂ − t₁)/w + t₂ − 212",
+     "where": "L is the latent heat, expressed as the number of degrees Fahrenheit by which the same quantity of heat would warm an equal weight of water; W is the weight of cold water; w the weight of condensed steam; t₁ and t₂ the first and final temperatures of the water, with the rise corrected for the pan."
+    },
+    "In the first experiment the water rose from 43.5 to 89.5 degrees, a corrected gain of 46.5, while the pan gained 760 grains. Multiplying 17,500 by 46.5 and dividing by 760 gives 1,070.7. Adding the final temperature of 89.5 gives 1,160.2, the total heat of the steam reckoned from zero on the scale, and subtracting 212 leaves 948 degrees. Farey prints 947.5, having rounded the quotient down to 1,070. The earlier jar experiment gives a similar answer by simpler arithmetic. Six pounds raised through 160 degrees is 960, and since the mixture ended at 212 nothing further need be added.",
+    {
+     "table": {
+      "caption": "Five of Watt's 1781 experiments on the heat of steam, using 17,500 grains of water in each. Temperatures are in degrees Fahrenheit and the gain includes the half-degree allowance for the pan. [1]",
+      "head": [
+       "Initial temperature",
+       "Final temperature",
+       "Corrected gain",
+       "Steam condensed (grains)",
+       "Latent heat found (degrees)"
+      ],
+      "rows": [
+       [
+        "43.5",
+        "89.5",
+        "46.5",
+        "760",
+        "947.5"
+       ],
+       [
+        "44.5",
+        "98",
+        "54",
+        "899",
+        "937.1"
+       ],
+       [
+        "47.5",
+        "87",
+        "40",
+        "642",
+        "965.3"
+       ],
+       [
+        "47",
+        "87.5",
+        "41",
+        "675",
+        "938.5"
+       ],
+       [
+        "45",
+        "85.5",
+        "41",
+        "664.2",
+        "953.6"
+       ]
+      ]
+     }
+    },
+    "The mean of the nine experiments he kept was 949.9 degrees. Because some heat escaped to the air during the four to six minutes of each trial, he judged the true value to be higher and adopted 960 [1]. That is within one per cent of the modern figure. It is also a reminder that Watt discarded two trials that gave much lower results, a decision which he reported openly and which modern practice would want justified. In present units the latent heat of steam at atmospheric pressure is about 2,260 kilojoules per kilogram, more than five times the heat needed to bring the same water from freezing point to boiling point.",
+    "For the engine builder the meaning was plain. Steam is expensive, because nearly all its heat has gone into making it steam at all. Every gram allowed to condense on a cold wall carries that whole investment away. Improvements had until then concentrated on the boiler and the furnace. Watt's measurements showed that the economical use of steam in the cylinder mattered more [1]."
+   ]
+  },
+  {
+   "heading": "The contradiction and its solution",
+   "blocks": [
+    "The facts now formed a dilemma. To avoid waste, the cylinder had to be as hot as the steam that entered it, about 212 degrees Fahrenheit. To obtain a good vacuum, the condensed steam had to be cooled to about 100 degrees or lower [1]. In a Newcomen engine both events took place in the same vessel, so neither condition could be met. Reducing the injection water saved steam but left warm water in the cylinder, whose vapour resisted the piston. Increasing it improved the vacuum, but the additional steam needed to reheat the metal grew faster than the power gained. Engine builders had settled by experience on a load of about seven pounds per square inch, less than half the pressure of the atmosphere, without knowing the reason [1].",
+    "Watt's solution was to separate the two events in space. According to the account he gave late in life to Robert Hart, he was walking on Glasgow Green on a fine Sunday afternoon and had gone \"as far as the herd's house, when the idea came into my mind that as steam was an elastic body it would rush into a vacuum\" [2]. If the cylinder were connected to a second vessel already emptied of air, the steam would flow into it and could be condensed there without cooling the cylinder. \"I had not walked further than the Golf-house when the whole thing was arranged in my mind\" [2].",
+    "The physical point deserves emphasis. Steam does not need to be pushed into the condenser. Where cold water condenses vapour the pressure falls almost to the vapour pressure of water at that lower temperature, and the steam in the hot cylinder expands toward the region of low pressure until nearly all of it has gone. The coldest part of a connected system of pure steam therefore sets the pressure of the whole. The cylinder can remain at the temperature of the boiler while its contents are at the pressure of the condenser.",
+    "Three further changes followed. A condenser fills with the water of condensation and with air, which enters dissolved in the boiler feed and through leaks, and air does not condense. Newcomen's engine expelled air by blowing steam through the cylinder at each stroke, a wasteful method that would have thrown away much of the gain. Watt considered draining the water down a pipe some 35 feet long and removing the air with a small pump, and then settled on a pump large enough to remove both, worked by the engine itself [1][2].",
+    "Next, water could no longer lie on top of the piston to seal it, since any drop entering the hot cylinder would boil and spoil the vacuum. Oil, wax and tallow would have to serve instead. Finally, the open top of the cylinder admitted cold air behind the descending piston. Watt closed the top with a cover, passed the piston rod through a packed opening, and let steam at about atmospheric pressure press on the piston in place of the air. He surrounded the cylinder with a case of steam to keep it hot [1]. He later said that once the idea of separate condensation had been started, the other improvements \"followed as corollaries in quick succession\", so that the invention was complete in his mind within a day or two [2].",
+    "The first apparatus used a brass syringe as the cylinder, less than two inches in diameter and ten inches long, with a condenser made of thin tin pipes standing in cold water and an air pump worked by hand. With steam below the piston and the condenser connected above it, the piston rose carrying a weight of 18 pounds [1][2]. Although it was a bench experiment and not an engine, it established that a hot cylinder and a good vacuum could exist together."
+   ]
+  },
+  {
+   "heading": "How much was saved?",
+   "blocks": [
+    "The saving had two separate causes, and they can be evaluated from Farey's figures. The first is the reduction of condensation in the cylinder. The second is the better vacuum, which allowed each filling of steam to carry a heavier load.",
+    {
+     "table": {
+      "caption": "Steam supplied per stroke compared with the capacity of the cylinder. The figures for the two Smeaton engines are measured volumes in cubic feet, and the others are ratios given by Farey. The last column is calculated from the ratio. [1]",
+      "head": [
+       "Engine",
+       "Capacity of cylinder",
+       "Steam per stroke",
+       "Ratio",
+       "Share of steam lost"
+      ],
+      "rows": [
+       [
+        "Glasgow model, 2-inch cylinder",
+        "about 0.011 cu ft",
+        "not stated",
+        "3 to 4",
+        "67 to 75%"
+       ],
+       [
+        "Smeaton's small experimental engine",
+        "2.34 cu ft",
+        "8.76 cu ft",
+        "3.7",
+        "73%"
+       ],
+       [
+        "Smeaton's Long Benton engine, 52-inch cylinder",
+        "133.3 cu ft",
+        "212.5 cu ft",
+        "1.6",
+        "37%"
+       ],
+       [
+        "Ordinary atmospheric engine of middle size",
+        "not stated",
+        "not stated",
+        "about 2",
+        "50%"
+       ],
+       [
+        "Watt's improved engine",
+        "not stated",
+        "not stated",
+        "about 1.25",
+        "20%"
+       ]
+      ]
+     }
+    },
+    "The table confirms the importance of size. The smaller of Smeaton's engines was almost as wasteful as the university's model, while the great engine at Long Benton lost a little over a third of its steam in this way. Its capacity here includes the unused space beneath the piston, and if that space is also counted as waste, the loss rises to about half. Watt's gain was therefore greatest in comparison with small or badly built engines and least in comparison with the largest and best.",
+    "The vacuum can be treated in the same way. In a well-managed Newcomen engine the water leaving the cylinder could not be kept below about 152 degrees Fahrenheit without excessive waste, and at that temperature its vapour exerts nearly 4 pounds per square inch. In Watt's engine the condenser could be held near 102 degrees, where the pressure is about 1 pound [1]. Modern vapour-pressure formulas give 3.9 and 1.0, so Farey's values are sound. The pressure available to move the piston is the difference between the two sides.",
+    {
+     "eq": "p(net) = p(above) − p(below)",
+     "where": "p(above) is the pressure on top of the piston, about 14.7 pounds per square inch, and p(below) is the pressure of the vapour left beneath it. The result is 10.8 for the Newcomen engine and 13.7 for the Watt engine, before friction, leakage and the weight of moving parts are allowed for."
+    },
+    "In practice the working loads were about 7 pounds per square inch for the older engine and 10 for the newer [1]. The fuel used for equal work then compares as follows, on the assumption that a given weight of coal raises the same weight of steam in both cases.",
+    {
+     "eq": "F(Watt)/F(Newcomen) = (R(W)/R(N)) × (P(N)/P(W))",
+     "where": "F is fuel per unit of work, R the number of cylinder fillings of steam used per stroke, and P the useful load on each square inch of piston. The subscripts W and N stand for the Watt and Newcomen engines."
+    },
+    "With R equal to 1.25 and 2, and P equal to 10 and 7, the ratio is 0.625 multiplied by 0.7, or 0.44. The new engine should need about 44 per cent of the fuel of a good atmospheric engine. This agrees with Farey's statement that the first Watt engines did the same work with less than half the fuel of the best atmospheric engines [1]. Most of the improvement, a factor of 0.625, comes from the saving of steam, and the remainder from the stronger vacuum.",
+    "Two different comparisons are often confused in later accounts. Smeaton judged his own engines to use about half the fuel of those in common use when he began his work, and he reckoned Watt's engine to use half the fuel of his. It follows that Watt's used about one quarter of the fuel of the common engine [1]. Statements that the separate condenser saved half the fuel and statements that it saved three quarters can both be right. They refer to different engines. The contracts that Watt's firm later made were calculated against the older and more wasteful type, a choice with obvious commercial consequences that belongs to the next chapter."
+   ]
+  },
+  {
+   "heading": "From principle to patent, 1765-1769",
+   "blocks": [
+    "The distance from a syringe to an engine proved long. Watt built a larger model in a hired cellar and another in a disused pottery near the Broomielaw. Its cylinder was five or six inches in diameter with a two-foot stroke, of copper hammered to shape, not bored, and in his words \"not very true\" [2][3]. It leaked badly and yet worked well enough to support the principle. Watt was used to small work in brass. The available craftsmen were blacksmiths and tinners, and he told his backer that \"My principal hinderance in erecting engines is always the smith-work\" [2].",
+    "Money was the other obstacle. Black lent what he could, and through him Watt was introduced to John Roebuck, a physician and industrial chemist who had been among the founders of the Carron ironworks in 1759 [2][12]. Roebuck had leased coal workings near Bo'ness on the Firth of Forth, where flooding was more than his Newcomen engine could manage, so his interest was practical as well as speculative [12]. In 1767 he took over debts of about £1,000 and undertook to pay for further experiments and for a patent, in return for two thirds of the property in the invention [2][3].",
+    "The patent, number 913, is dated 5 January 1769, and its specification was enrolled on 29 April [7]. It is described as a method of lessening the consumption of steam, and consequently of fuel, in fire-engines, that being the name then given to steam engines [1]. The text states principles and does not describe a particular machine. The cylinder is to be kept as hot as the steam, by a non-conducting case, by a surrounding jacket and by excluding anything colder. The steam is to be condensed in separate vessels kept as cold as the surroundings. Air and uncondensed vapour are to be drawn off by pumps worked by the engine. The expansive force of steam may be used to press on the piston, and where cold water is scarce the steam may be discharged to the open air. Further clauses cover a steam wheel, the use of partly cooled steam, and the sealing of pistons with oils, fats and other substances instead of water [1].",
+    "The generality of this wording was a strength and a weakness. It made evasion difficult, because any engine with a condenser apart from the cylinder fell within it. It also exposed the patent to the objection that it did not teach a competent workman how to build anything [1]. The Dictionary of National Biography observed that the clause on the rotary engine was of the haziest kind and that no drawings were attached to the specification [6]. Smiles and Thurston write as though drawings had been completed with it [2][3], but the printed text contains none, a point taken up from archival evidence in the next chapter. The question of sufficiency returned with great force in the courts of the 1790s.",
+    "Only after the patent had been granted was a substantial engine finished. It stood in an outhouse behind Kinneil House, Roebuck's residence, chosen for its water supply and its privacy. The cylinder, cast at Carron, was 18 inches in diameter with a stroke of 5 feet, and the engine was completed in September 1769, about six months after work on it had begun [2]. The pipe condenser did not work well, and the cylinder was so poorly made as to be almost useless. Watt packed the piston with cork, oiled rags, tow, old hat, paper and horse dung, and it still leaked [2].",
+    "Farey explains why this was a failure of manufacture and not of theory. The old engine tolerated an uneven cylinder because a layer of water covered the gaps. The new one had to be sealed dry, against a surface as hot as boiling water, and ridges in the metal soon destroyed the packing. If the packing was rammed tighter, the friction cancelled the saving [1]. The invention had moved the critical difficulty from the use of heat to the accuracy of large metalwork, a field in which no one in Scotland could yet help."
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "The best-known story about Watt is the least useful. In the kettle anecdote an aunt reproves the boy for spending an hour lifting the lid and catching the steam, and the scene was later interpreted as the germ of the engine. Samuel Smiles, who was generally ready to admire his subject, printed the tale and rejected the interpretation, thinking it \"more probably an afterthought borrowed from his subsequent discoveries\" [2]. The versions differ on Watt's age and on whose kettle it was, and the story may have been promoted by his son, James Watt junior, who was anxious to protect his father's reputation [7]. The story also misplaces the problem. That steam exerts pressure was known long before, and what Watt added concerned the economy of heat. He did use a kettle, but as a laboratory boiler [1][7].",
+    "The second debate concerns Joseph Black. After Black's death, Robison edited his lectures and dedicated them to Watt as Black's most illustrious pupil, declaring that Watt owed his improvements to Black's instruction [10]. The claim suited a belief that technology is applied science. Watt disagreed. He acknowledged Black's friendship and the explanation, but maintained that he had met the phenomenon in his own experiments, and that even if he had heard of the doctrine he had not attended to it [2]. Work by the historian Donald Fleming, summarised by John Lienhard, supports the view that the condenser did not derive from the theory [10].",
+    "A balanced judgement separates several questions. The discovery of latent heat belongs to Black. The observation that steam holds a surprising amount of heat was made by Watt independently, at a later date. The condenser itself follows from the waste caused by heating and cooling the walls, which would be a loss even if one knew nothing of latent heat. The theory did, however, explain the size of the loss and the quantity of cold water required, and it gave confidence that no trick of the boiler could avoid it. The influence of Black's circle on Watt's habits of measurement is harder to document, and may have mattered more than any single doctrine.",
+    "The date of the idea is a third point. Many modern accounts give May 1765 [7], and Smiles says only that it was in the spring [2]. The story of the walk rests on Hart's recollections of a conversation held many years afterwards, printed in 1859 [2]. There is a contemporary document that complicates it. In April 1765 Watt told James Lind that he had almost a certainty of success, having determined \"the quantity of steam destroyed by the cold of its cylinder\" in the old engine and in his own, and that his ought to raise water 44 feet with the steam that raised it 32 feet in the other [2]. The ratio of those heights, 1.375, would mean a saving of about 27 per cent. The letter does not say what the improvement was. Either the condenser had already been conceived by April, or Watt was then confident about some intermediate plan that he soon abandoned. The evidence cited here does not decide between these readings, and it is a reason to treat the exact month with caution.",
+    "Claims were also made for other inventors. Humphrey Gainsborough, a dissenting minister at Henley-on-Thames, was reported to have reached the idea of separate condensation independently and to have made a working model [11]. In 1776 he accused Watt of piracy [2]. The usual view is that Watt was the sole inventor of his own condenser [11]. Independent invention would not be surprising, since the waste in Newcomen's engine was visible to anyone who paid for its coal.",
+    "Finally, the physical evidence should not be asked to say too much. The model survives in the Hunterian Museum, and in 2019 it received an Engineering Heritage Award from the Institution of Mechanical Engineers [5]. The university notes that there is no evidence that Watt ever fitted a separate condenser to it [4]. It is the instrument that posed the question and not the one that answered it. In 1769 the answer existed as a patent, a set of measurements and an engine that leaked. To turn these into a dependable product required capital, a market and a method of boring large cylinders, none of which Watt could supply alone."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Separate condenser",
+   "def": "A vessel connected to the engine cylinder but kept cold, in which exhaust steam is condensed so that the cylinder itself can remain hot."
+  },
+  {
+   "term": "Latent heat",
+   "def": "The heat absorbed or released when a substance changes state without changing temperature. For steam at atmospheric pressure it is about 2,260 kilojoules per kilogram."
+  },
+  {
+   "term": "Air pump",
+   "def": "A pump, worked by the engine, that removes condensed water and incondensable air from the condenser and so preserves the vacuum."
+  },
+  {
+   "term": "Steam jacket",
+   "def": "An outer casing filled with steam that keeps the walls of the working cylinder near the temperature of the incoming steam."
+  },
+  {
+   "term": "Papin digester",
+   "def": "A closed, strong vessel in which water can be heated above its ordinary boiling point. Watt used one to study the pressure of steam."
+  },
+  {
+   "term": "Vapour pressure",
+   "def": "The pressure exerted by the vapour of a liquid at a given temperature. In an engine, warm water left in the condensing space sets a lower limit to the pressure there."
+  },
+  {
+   "term": "Initial condensation",
+   "def": "The loss of incoming steam as it condenses on cylinder walls that are cooler than itself."
+  },
+  {
+   "term": "Specification",
+   "def": "The written description of an invention that a patentee had to lodge, setting out what was claimed and how it was to be performed."
+  },
+  {
+   "term": "Surface-to-volume ratio",
+   "def": "The area of a vessel's walls divided by its capacity. It rises as the vessel becomes smaller, which is why small cylinders waste proportionally more heat."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why did the university's model waste a larger share of its steam than a colliery engine of the same type?",
+   "a": "Its small cylinder exposed far more metal surface to each unit of steam.",
+   "wrong": [
+    "Its boiler was smaller in proportion to the cylinder than in full-size engines.",
+    "It worked with steam at much higher pressure than full-size engines.",
+    "Its condenser was placed too far from the cylinder."
+   ],
+   "why": "Surface relative to volume varies inversely with diameter. The curved wall of a 2-inch cylinder offers about 26 times as much surface per unit volume as that of a 52-inch cylinder. The model's boiler was in fact proportionally large."
+  },
+  {
+   "q": "One pound of steam was found to heat about six pounds of water from 52 to 212 degrees Fahrenheit. What latent heat does this imply?",
+   "a": "About 960 degrees, on Watt's scale.",
+   "wrong": [
+    "About 212 degrees, on Watt's scale.",
+    "About 160 degrees, on Watt's scale.",
+    "About 1,800 degrees, on Watt's scale."
+   ],
+   "why": "Six pounds raised through 160 degrees gives 960 pound-degrees from one pound of steam. The mixture finished at 212 degrees, so the condensed steam gave up no additional heat by cooling."
+  },
+  {
+   "q": "On Farey's figures, what are the two sources of the fuel saving in Watt's engine?",
+   "a": "Less steam condensed on the cylinder walls, and a better vacuum that permitted a heavier load.",
+   "wrong": [
+    "Higher boiler pressure, and a longer piston stroke.",
+    "A more efficient furnace, and better quality coal.",
+    "A lighter beam, and a faster rate of working."
+   ],
+   "why": "Steam per stroke fell from about 2 to 1.25 cylinder fillings, and the useful load rose from about 7 to 10 pounds per square inch. Together these give a fuel ratio of about 0.44."
+  },
+  {
+   "q": "What does Watt's letter to James Lind of April 1765 contribute to the history of the condenser?",
+   "a": "It shows him confident of a large saving of steam in April, before the month usually given for the idea, without saying how it was to be achieved.",
+   "wrong": [
+    "It proves that Joseph Black supplied the idea of the separate condenser.",
+    "It contains the first full drawing of the condenser and air pump.",
+    "It shows that he had abandoned the engine until Roebuck offered to pay."
+   ],
+   "why": "The letter compares steam destroyed in the old engine and in his own but does not describe the improvement. It therefore raises a question about the traditional dating without settling it."
+  }
+ ],
+ "discussion": [
+  "Watt's diagnosis depended on a model that behaved badly. In what circumstances is a poorly scaling model more informative than one that reproduces full-size behaviour?",
+  "The 1769 specification claimed principles and gave little guidance on construction. What are the arguments for and against granting protection to an invention described in that way?",
+  "How should historians weigh a vivid account given late in life against brief letters written at the time, when the two do not fit together exactly?"
+ ],
+ "sources": [
+  {
+   "title": "A Treatise on the Steam Engine: Historical, Practical, and Descriptive (1827)",
+   "publisher": "John Farey, via Internet Archive",
+   "url": "https://archive.org/stream/treatiseonsteame01fareuoft/treatiseonsteame01fareuoft_djvu.txt"
+  },
+  {
+   "title": "Lives of Boulton and Watt (1865)",
+   "publisher": "Samuel Smiles, via Internet Archive",
+   "url": "https://archive.org/stream/livesofboultonwa00smil/livesofboultonwa00smil_djvu.txt"
+  },
+  {
+   "title": "A History of the Growth of the Steam-Engine",
+   "publisher": "Robert H. Thurston, via Project Gutenberg",
+   "url": "https://www.gutenberg.org/cache/epub/35916/pg35916-images.html"
+  },
+  {
+   "title": "James Watt and the University of Glasgow",
+   "publisher": "University of Glasgow",
+   "url": "https://www.gla.ac.uk/events/jameswatt/jwanduofg"
+  },
+  {
+   "title": "Model steam engine which inspired James Watt receives Engineering Heritage Award",
+   "publisher": "University of Glasgow, 2019",
+   "url": "https://www.gla.ac.uk/news/headline_666141_en.html"
+  },
+  {
+   "title": "Watt, James (1736-1819)",
+   "publisher": "Dictionary of National Biography, vol. 60, via Wikisource",
+   "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Watt,_James_(1736-1819)"
+  },
+  {
+   "title": "James Watt",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/James_Watt"
+  },
+  {
+   "title": "Joseph Black",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Joseph_Black"
+  },
+  {
+   "title": "Latent heat",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Latent_heat"
+  },
+  {
+   "title": "Engines of Our Ingenuity, No. 678: on Watt, Black and latent heat",
+   "publisher": "John H. Lienhard, University of Houston",
+   "url": "https://engines.egr.uh.edu/episode/678"
+  },
+  {
+   "title": "James Watt",
+   "publisher": "Grace's Guide to British Industrial History",
+   "url": "https://www.gracesguide.co.uk/James_Watt"
+  },
+  {
+   "title": "John Roebuck",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/John_Roebuck"
+  }
+ ]
+}

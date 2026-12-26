@@ -1,0 +1,343 @@
+{
+ "n": 5,
+ "title": "Savery's Fire Engine: Thermodynamics, Marketing and Patent Law in the First Commercial Steam Pump, 1698-1733",
+ "when": "1698 – early 1700s",
+ "abstract": "Thomas Savery's engine for raising water by fire, patented in 1698 and publicised in The Miner's Friend in 1702, was the first steam-powered machine offered for sale and put to regular use. It did not, however, drain the deep mines for which it was advertised. This chapter asks why. It reconstructs the working cycle from Savery's own text, separates the suction stroke from the pressure stroke, and calculates the limits that condensation temperature, joint strength and boiler dimensions placed on each. It then compares Savery's commercial claims with the few surviving performance figures, including John Smeaton's tests of 1774, which imply a thermal efficiency of about 0.6 per cent. A final group of sections treats the machine as a legal and commercial object. The patent, extended by statute to 1733, proved more durable than the hardware, because it obliged Thomas Newcomen's quite different engine to be marketed under Savery's rights.",
+ "sections": [
+  {
+   "heading": "The drainage problem as Savery framed it",
+   "blocks": [
+    "By the end of the seventeenth century the technology of mine drainage in England was mature, varied and expensive. Samuel Smiles, drawing on older Cornish writers, lists the sequence of methods: hand buckets in shallow workings, horse-driven whims or gins winding buckets up a shaft, rack-and-chain pumps in which an endless chain fitted with stuffed leather knobs was drawn up through a wooden pipe, and water wheels working sets of pumps [5]. Where a mine lay in a hillside, a drainage tunnel called an adit could be driven in from lower ground, but many workings had no such outlet. Cornwall had abundant water below ground and few large streams above it, so that water power was least available where it was most wanted [5].",
+    "Savery's pamphlet gives one of the few contemporary costings. He describes a Cornish work with three lifts of about eighteen feet each, carrying a column of water three and a quarter inches in diameter, where every pump had four men working eight-hour shifts at fourteen pence a man, at a total cost of forty-two shillings per day of twenty-four hours [1]. The arithmetic can be checked. Three lifts, three shifts and four men make thirty-six man-shifts; at fourteen pence each the bill is 504 pence, which is exactly forty-two shillings. Over a full year that is about £766 in wages, before repairs, to raise water some 54 feet. Water did not stop when ore prices fell, and the charge therefore behaved as a fixed cost. In the dialogue that closes the pamphlet Savery makes this point himself: it is the constant charge of carrying off what the springs bring in, he says, and not the single task of emptying a flooded shaft, that decides whether a mine is worth working [1].",
+    "This framing matters because it shows what was being sold. Savery did not claim to do something that horses and men could not do at all. He claimed to do it at two-thirds of the price. His offer was that the engine would raise for eight pence as much water as cost a shilling by the existing engines at coal pits, a saving that he expressed as £33 6s. 8d. in every £100 [1]. He added that some works spent three, six or even eight thousand pounds a year on drainage [1]. If those figures are even roughly right, the market was large, and a one-third reduction would have justified a considerable capital outlay.",
+    "Savery was well placed to see the problem. He came from a landed family at Shilstone near Modbury in Devon, had a good education, and was already an inventor when he turned to steam. In 1696 he had patented a machine for polishing glass or marble and a system of paddle wheels worked from a ship's capstan, the second of which the Admiralty dismissed after a hostile report by the Surveyor of the Navy [2]. That rebuff probably influenced his later conduct. With the steam engine he went first to the king, then to Parliament and the Royal Society, and only afterwards to the customers."
+   ]
+  },
+  {
+   "heading": "The working cycle of the 1702 engine",
+   "blocks": [
+    "The engine described in The Miner's Friend had two boilers, two condensing vessels called receivers, a suction pipe reaching down to the water, a force pipe rising to the point of delivery, and four non-return valves known as clacks [1]. A single hand lever, the regulator, sent steam from the larger boiler to one receiver or the other. A second hand control was a swivelling pipe, fed from a small cistern on the force pipe, which could be turned to pour cold water over the outside of either receiver [1]. There was no piston, no beam and no rotating part. The only things that moved were the valves, the lever and the water.",
+    "Consider one receiver through a complete cycle. Steam is admitted and drives out the air through the upper clack until the vessel is hot. The regulator is then moved, cutting off the steam, and cold water is poured on the outside. The steam condenses, the pressure inside falls, and the atmosphere pushes water up the suction pipe until the receiver is full. The regulator is moved back, steam presses on the surface of the water, and once its pressure exceeds the weight of the column in the force pipe the water is driven up and out. The second receiver performs the same operations half a cycle later, so that the delivery pipe runs almost continuously [1, 3].",
+    "Savery understood the two halves of this cycle in clear physical terms. He attributed the filling of the receiver to the external pressure of the atmosphere, adding that this was what was vulgarly called suction, and he described the steam as pressing \"with an elastic quality like air\" [1]. He also saw that steam would not condense indefinitely on the water it was pushing, because the surface layer soon became hot enough to stop the process. The attendant could follow the falling water level by touch and sight, since the copper was dry and too hot to handle above the line and cold and wet below it [1].",
+    "Two details show careful engineering. The first is the feed system. A boiler that supplies steam loses water, and in 1702 there was no pump to force fresh water into a vessel already under pressure. Savery's solution was the small second boiler. When the main boiler ran low, a fire was lit under the auxiliary, its pressure was allowed to rise above that of the main boiler, and the difference drove a charge of hot water across through a valve [1]. According to the pamphlet the main boiler took an hour and a half to two hours to sink by one foot, and one filling of the small boiler replaced that foot, so the engine need never stop for water [1]. The second detail is the gauge cock, a small tap on a pipe ending at a known depth in the boiler. If it delivered water, the level was above the pipe; if it delivered steam, the level was below. Thurston credits Savery with being the first to adopt it [4].",
+    "One detail is missing. Neither the pamphlet nor the later descriptions of Savery's own machines mention a safety valve, although Denis Papin had used one on his pressure cooker, the digester, in the early 1680s [3, 4]. John Farey, writing in 1827, suggested a partial excuse. If the regulator could never close both steam pipes at once, the boiler was always open to one receiver, and the pressure could not rise much above that of the water column in the force pipe [3]. The argument holds only while the engine is working and the passages are clear. The instructions for a smaller Savery engine at Kensington told the operator to draw the fire and open a cock before leaving, because steam left confined might burst the vessel [3]."
+   ]
+  },
+  {
+   "heading": "Limits of the suction stroke",
+   "blocks": [
+    "The first constraint on the machine is hydrostatic. The height to which the atmosphere can lift water into a receiver depends on the difference between the pressure outside and the pressure remaining inside.",
+    {
+     "eq": "h = (pₐ − pᵥ) / (ρ g)",
+     "where": "h is the greatest possible suction lift in metres, pₐ atmospheric pressure (about 101,325 Pa), pᵥ the pressure left in the receiver in Pa, ρ the density of water (about 1,000 kg/m³) and g the acceleration of gravity (9.81 m/s²)"
+    },
+    "With a perfect vacuum the result is about 10.3 metres, or 34 feet. A Savery receiver could not approach that figure, because the pressure in a vessel containing water and its vapour cannot fall below the vapour pressure at the coldest wetted surface, and it stays above even that value while warmer surfaces are still evaporating. The metal wall had just been heated by steam. External cooling had to extract that heat through the thickness of the copper, and any hot film of condensate would continue to give off vapour. The table shows how strongly the available lift depends on the effective temperature reached.",
+    {
+     "table": {
+      "caption": "Maximum theoretical suction lift against temperature inside the receiver, calculated from standard vapour pressures of water [8]; leakage, trapped air and pipe friction are ignored",
+      "head": [
+       "Temperature (°C)",
+       "Vapour pressure (kPa)",
+       "Lift (m)",
+       "Lift (ft)"
+      ],
+      "rows": [
+       [
+        "20",
+        "2.3",
+        "10.1",
+        "33"
+       ],
+       [
+        "40",
+        "7.4",
+        "9.6",
+        "31"
+       ],
+       [
+        "60",
+        "19.9",
+        "8.3",
+        "27"
+       ],
+       [
+        "70",
+        "31.2",
+        "7.2",
+        "23"
+       ],
+       [
+        "80",
+        "47.4",
+        "5.5",
+        "18"
+       ],
+       [
+        "90",
+        "70.2",
+        "3.2",
+        "10"
+       ]
+      ]
+     }
+    },
+    "These values agree well with what builders reported. Savery advised setting the engine about eighteen to twenty feet above the lowest water level in a mine, and allowed twenty-two to twenty-six feet as the practical limit when lowering the water in a flooded shaft [1]. A small engine at Kensington worked with a suction of sixteen feet, although its describer thought twenty-eight possible [3]. Farey recommended twenty-six feet instead of the theoretical limit on dynamic grounds: as the lift approaches the maximum, the pressure difference left over to accelerate the water becomes very small, the vessel fills slowly, and time is lost [3]. The recent study by Alessandro Nuvolari, Bart Verspagen and Nick von Tunzelmann gives twenty feet as the effective figure [6].",
+    "The practical consequence was severe. The engine could not stand at the surface and draw water from a deep shaft. It had to be installed underground, within about twenty-five feet of the bottom. Savery accepted this and described a chamber nine feet square cut into the side of the shaft, with a boarded floor on which ten or twelve people could stand, and a chimney carried up the shaft wall [1]. He even presented the underground furnace as an advantage, arguing that its draught would ventilate the workings and carry off dangerous gases [1]. Farey identified the greater hazard. If the engine stopped for a few days, the water would rise above the chamber, and the machine would be drowned with no means of recovering it except some other engine [3]. The device intended to protect the mine from flooding was itself among the first things that a flood would destroy."
+   ]
+  },
+  {
+   "heading": "Limits of the pressure stroke",
+   "blocks": [
+    "Above the receiver there was no such ceiling in principle, and Savery said so. He told his imaginary miner that the force was \"in a manner infinite and unlimited\" and would raise water five hundred or a thousand feet if vessels could be made strong enough to support the column [1]. In the same answer he settled for lifts of sixty, seventy or eighty feet, with several engines placed one above another in deeper mines [1]. The qualification is the important part of the sentence.",
+    "Each foot of water adds about 0.433 pounds per square inch, so a force pipe rising 64 feet above the receiver requires almost 28 pounds per square inch above atmospheric pressure, or close to three atmospheres in absolute terms. Farey regarded this as the limit of steady working, which with 26 feet of suction gave a total lift of about 90 feet for one engine [3]. The stress on a boiler can be estimated from the standard formula for a thin cylinder.",
+    {
+     "eq": "σ = p D / (2 t)",
+     "where": "σ is the circumferential (hoop) stress in the wall, p the internal gauge pressure, D the diameter and t the wall thickness, all in consistent units"
+    },
+    "Savery's largest boilers were between 24 and 30 inches in diameter [1]. Neither he nor his later commentators give a plate thickness, so the following is an illustration and not a reconstruction. If the copper were one-eighth of an inch thick, 28 pounds per square inch in a 30-inch vessel would produce a hoop stress of 3,360 pounds per square inch. That is a modest load for sound cold copper. The weakness lay in the seams, in the flat or flanged parts, and in the effect of heat.",
+    "The best evidence for this comes from John Theophilus Desaguliers, the experimental lecturer, who had known Savery's engine at the York Buildings waterworks beside the Thames. There, he wrote, Savery made steam \"eight or ten times stronger than common air\", hot enough to melt common soft solder and strong enough to blow open several joints, so that all of them had to be remade with spelter, a hard zinc-bearing solder [3]. The report is physically consistent. Saturated steam at eight atmospheres has a temperature of about 171 degrees Celsius, and at ten atmospheres about 181 degrees. The lowest-melting mixture of tin and lead melts at 183 degrees [9]. At those pressures the joints of the engine were being held at the edge of liquefaction while also carrying their greatest mechanical load. In a saturated-steam system pressure and temperature cannot be chosen independently, and any attempt to raise the lift therefore attacked the joints twice.",
+    "Desaguliers also noticed a less obvious penalty. Because fresh steam condenses on cold water, the boiler had to supply more pressure than the static head alone would suggest; he thought perhaps six times atmospheric pressure where three or four would balance the column [3]. Only when the surface had been warmed did the water begin to move. The operator who wanted speed therefore had a standing temptation to raise the pressure. An engine built by Desaguliers, which did have a safety valve, exploded some twenty-five years after it was erected when a workman hung a heavy plumber's iron on the valve lever, and the attendant was killed [4]. It is among the earliest recorded fatal boiler explosions, and its cause was the deliberate overloading of a protective device."
+   ]
+  },
+  {
+   "heading": "Fuel, work and efficiency",
+   "blocks": [
+    "Savery offered no measurement of fuel. He said that an engine lifting a three-inch column sixty feet needed a fireplace no more than twenty inches deep and fourteen or fifteen inches wide, that the cost at a colliery was of no account, and that consumption could not easily be stated because coals differed [1]. Farey, a careful reader, remarked that nothing could be calculated from such a statement [3]. Two later pieces of evidence allow more to be said.",
+    "The first is the engine at Campden House, Kensington, erected about 1712 for a Mr Balle and described by Richard Bradley in 1718. It had a single receiver holding thirteen gallons, filled four times a minute, and raised 52 gallons a minute through 58 feet, of which 16 were by suction and 42 by pressure. It cost about £50 [3]. Farey took the ale gallon of 10.2 pounds and obtained about 30,763 foot-pounds a minute, a little under one horsepower [3]. The reported fuel consumption, however, differs between versions. Bradley said half a peck, one-eighth of a bushel, for each working [3]. Later authors turned this into a bushel a day, and Smiles understood that to mean continuous running for twenty-four hours [5]. That reading cannot be right. Twenty-four hours at the stated rate is about 44 million foot-pounds, more than eight times what the best-measured engine of this class obtained from a bushel. At the measured rate, half a peck would have kept the Kensington engine going for about twenty minutes, enough to raise some 1,100 gallons to a cistern, which is a plausible daily task for a garden and household.",
+    "The second source is John Smeaton, who in 1774 tested two engines of Savery's type put up at Manchester to supply water wheels [3]. The first delivered 100 cubic feet a minute at a height of 14 feet and burned a bushel of 84 pounds of coal an hour. Its performance, expressed in the engineers' unit called duty, the weight of water raised one foot by a bushel of coal, was 5.25 million pounds; the second engine did slightly better [3]. Converting to modern terms requires an assumed heating value for the coal.",
+    {
+     "eq": "η = W / (m × H)",
+     "where": "η is thermal efficiency, W the useful work, m the mass of coal burned and H its heating value; here W = 5,250,000 ft·lb = 7.12 MJ, m = 84 lb = 38.1 kg and H is taken as 30 MJ/kg"
+    },
+    "The heat supplied is 38.1 × 30 = 1,143 megajoules, and the efficiency is 7.12 ÷ 1,143, or about 0.62 per cent. These were late engines, improved by several decades of experience and lifting by suction alone, so Savery's own machines are unlikely to have done better. Even so, a duty of five million was not absurdly low by the standards of the ordinary piston engines of the period, which explains why simple pumps of this kind stayed in use for small powers.",
+    "The Kensington figures also show that the waste was only partly a matter of poor workmanship. To push 60 litres of water out of the receiver against 42 feet of head, the vessel must be filled with steam at about 2.3 atmospheres. That is roughly 0.076 kilograms of steam, which takes about 200 kilojoules to raise from cold water. The useful work of the whole cycle is about 10.4 kilojoules. Even if no steam at all had condensed prematurely and the boiler had been perfect, efficiency could not have exceeded about five per cent, because the steam was used at full pressure to the end of the stroke and never allowed to expand. Everything else, the heating of wet copper, the warming of the water surface and the heat lost up the flue, reduced that ceiling by a further large factor."
+   ]
+  },
+  {
+   "heading": "Selling a new prime mover",
+   "blocks": [
+    "Savery's marketing was as original as his engine. Thurston contrasted his systematic advertising with the secrecy usual among inventors of the time [4]. The sequence began with a trial of a model before William III at Hampton Court, continued with a demonstration to the Royal Society on 14 June 1699, and ended with a published engraving and an explanation full enough for others to copy [1, 7]. In March 1702 a newspaper announced that engines could be seen working on Wednesday and Saturday afternoons at his workhouse in Salisbury Court, London [2]. The pamphlet likewise invited buyers to see what an engine would do before they contracted for it [1].",
+    "The Miner's Friend is addressed in turn to the king, to the Society and to the gentlemen adventurers, meaning the investors who shared the risk of a mine. It is frank about the reputation of projectors, a word then used for promoters of doubtful schemes, and it ends with a dialogue in which a miner raises objections one after another: muddy water, crooked shafts, narrow shafts, corrosive water, wear of valves, burning-out of boilers, explosive gas and price [1]. The form allowed Savery to answer hard questions in advance. It also preserves, indirectly, what practical men were actually worried about. The adequacy of the vessels against bursting is dealt with only by assertion: they were of hammered copper of sufficient thickness.",
+    "He was also careful about interests that might be injured. He assured the makers of horse gins that cheaper drainage would lead to more shafts, more timbering and therefore more work for carpenters, and he promised to employ local tradesmen in fitting his engines [1]. This is an early statement of an argument that has accompanied labour-saving machinery ever since.",
+    "The comparison with horses deserves close reading, because it is often presented as the origin of the horsepower. Savery wrote that an engine able to raise as much water as two horses working together would do the work for which ten or twelve horses must be constantly kept, since animals could work only in relays [1]. His unit was thus the size of the stable replaced and not the rate of work. By that convention a machine of two horsepower in the later sense could be sold as an engine of ten or twelve horses. Smiles credited him with introducing the term [5], but the fixed numerical definition belongs to James Watt's practice in the 1780s and is a different thing.",
+    "The surviving evidence of use points to country houses more than to mines.",
+    {
+     "table": {
+      "caption": "Reported engines of Savery's type and their performance or fate, from early descriptions as collected by later writers [2, 3, 4, 5]",
+      "head": [
+       "Site and date",
+       "Purpose",
+       "Reported figures or outcome"
+      ],
+      "rows": [
+       [
+        "Campden House, Kensington, about 1712",
+        "House and garden supply",
+        "52 gallons a minute raised 58 ft; cost about £50; worked for some 18 years"
+       ],
+       [
+        "York Buildings, London, early 1700s",
+        "Town water supply",
+        "Steam at 8-10 atmospheres; joints blown open; abandoned"
+       ],
+       [
+        "Broad Waters, Wednesbury, perhaps about 1705",
+        "Draining flooded coal workings",
+        "Engine torn apart by steam; scheme given up"
+       ],
+       [
+        "Desaguliers' engine, 1718",
+        "For the Czar of Russia",
+        "29 ft suction plus 11 ft forced; four strokes a minute"
+       ],
+       [
+        "Desaguliers' engine, Westminster, 1728-29",
+        "Raising water to a cistern",
+        "10 tuns an hour raised about 38 ft; cost £80"
+       ],
+       [
+        "Rigley's engine, Manchester, 1774",
+        "Supplying a water wheel",
+        "100 cubic ft a minute raised 14 ft; 5.25 million duty"
+       ]
+      ]
+     }
+    },
+    "Desaguliers' Westminster engine permits a rare direct comparison. In the same garden a Mr Jones built a small piston engine with a six-inch cylinder, using a boiler of the same size. It raised four tuns an hour into the same cistern, against ten for the Savery type, and cost £300 against £80 [3]. Per unit of output the piston engine was more than nine times as expensive. Desaguliers drew the correct conclusion, that friction and complexity penalise small piston engines while large ones gain in proportion [3]. The two designs therefore suited different scales. Savery's was the better machine at one horsepower, and the mines needed much more than that."
+   ]
+  },
+  {
+   "heading": "Improvement and survival of the type",
+   "blocks": [
+    "The engine did not disappear when its inventor died in May 1715. Desaguliers and the Dutch natural philosopher Willem 's Gravesande studied it in about 1716 and found by experiment with a model that one receiver could be emptied three times in the time that two were emptied once each, because holding back the steam between strokes allowed its pressure to recover. They concluded that an engine with a single receiver would raise more water, by Desaguliers' reckoning about a third more, for little more than half the cost [3]. Desaguliers then replaced the external shower with a jet of cold water sprayed inside the receiver, which condensed the steam far more quickly, and fitted a safety valve of Papin's pattern. Seven engines of this design were made, the first for the Czar of Russia [4].",
+    "Others attacked the contact between steam and water. In 1766 a patentee named Blakey proposed a floating layer of oil, and also a cushion of air, to separate them; neither proved satisfactory [4]. Farey later argued that the receiver should be made of thin copper backed with wood or charcoal, so that little metal had to be heated and cooled in each cycle [3]. His reasoning is notable because it is the same diagnosis of alternating temperature that Watt had applied to the piston engine.",
+    "The most successful later use was one that Savery had foreseen. His patent mentioned mill work, and his pamphlet described a mill standing beside a pond, with an engine lifting water to a rooftop cistern from which it fell on a wheel of 32 to 34 feet and returned to be used again [1]. He offered the plan especially for places where coal was cheap. In the 1770s Rigley built such engines in Manchester, and another ran for many years at Kier's works in St Pancras, London, where it consumed six or seven bushels of coal in twelve hours and developed between two and three horsepower [3]. The scheme multiplied the losses of the pump by those of the wheel, but it gave smooth rotation without any crank. The principle was revived again in the pulsometer, a two-chambered pump without a piston patented in 1872, in which an automatic valve replaced the man at the lever. It was valued in quarries because it tolerated dirty water, and was accepted as rather inefficient [10]."
+   ]
+  },
+  {
+   "heading": "The patent as an instrument of control",
+   "blocks": [
+    "The grant of July 1698 gave Savery the sole exercise for fourteen years of his invention for raising water and driving mill work \"by the impellent force of fire\" [2]. No specification was attached, since the custom of requiring one had not yet developed [3]. An Act passed in the following year added twenty-one years, so that protection ran to 1733 [2]. The combination of a broad purpose, an undefined mechanism and a term of thirty-five years was powerful. It covered an effect, raising water by fire, and not a particular arrangement of parts.",
+    "The rights were transferable, and they were traded. In Scotland the architect James Smith of Whitehill made an agreement with Savery in 1699 and obtained a parallel grant from the Scottish Parliament in 1701, claiming to have adapted the engine to a depth of 84 feet [2]. After Savery's death his English rights passed to a company, the Proprietors of the Invention for Raising Water by Fire, which licensed piston engines of Newcomen's design. Recorded charges reached £350 to £420 a year, and one colliery paid £200 a year together with half its net profits [2, 6].",
+    "The economic effect can be described but not isolated. John Kanefsky's updated list of engines, analysed by Nuvolari and his colleagues, contains 95 engines of the Savery and Newcomen types built between 1710 and 1733, about four a year, and 442 between 1734 and 1774, about eleven a year [6]. The acceleration after expiry is consistent with the view that royalties held back adoption. It is not proof. Skilled erectors were scarce at first, coal output was growing, and iron cylinders became cheaper during the same decades. The authors also note that the Proprietors ran a network of agents and licensees, which trained engine builders and spread knowledge of a difficult new machine [6]. A monopoly can restrict the number of licences while still organising the supply of skill."
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "Several questions about Savery remain open, and most of them arise from the kind of sources that survive. No engine exists, no accounts of his workshop are known in the literature used here, and much of the narrative depends on writers who published between 1718 and 1744 and who had interests of their own.",
+    "The first dispute concerns originality. Steam-driven mine drainage had been patented in Spain by Jerónimo de Ayanz in 1606 [11], and the Marquess of Worcester's Century of Inventions, printed in 1663, described a \"Water-commanding Engine\" [12]. Desaguliers alleged that Savery took the idea from Worcester and then bought up and burned copies of the book to hide the fact. Both Thurston and Smiles rejected the story as incredible, Smiles observing that the book had been in circulation for decades [4, 5]. Farey made the stronger technical point, that Worcester described only the expulsion of water by steam pressure and gave no sign of using condensation, which was the feature that made Savery's suction stroke possible [3]. Similarity of purpose is not evidence of copying. On the other hand, Worcester's text is too brief to prove what he had or had not built, and Savery himself did not discuss predecessors.",
+    "The stories about how Savery hit upon condensation are equally insecure. In one, reported by Desaguliers, he threw an empty wine flask on a tavern fire and then plunged its neck in water; in another, told by Stephen Switzer, who knew him, the object was a tobacco pipe [3]. Smiles states that Desaguliers did not believe the first [5]. By the 1690s the condensation of steam as a means of making a vacuum was in any case available in print, since Papin had published it in 1690 [3]. Such anecdotes are better evidence of how eighteenth-century writers expected inventions to happen than of what occurred.",
+    "Even basic facts are recorded inconsistently. The patent is dated 2 July 1698 in many modern accounts, but 25 July by Farey, Smiles and Thurston [2, 3, 4, 5]. The title Captain is explained by Farey as a courtesy given by Cornish miners, while Smiles cites a record of military engineers that lists Savery as an officer from 1702 [3, 5]. Whether his engine worked in any mine is contested. Smiles says that one was tried at the Wheal Vor tin mine in Cornwall and improved on the old methods [5]; Nuvolari and his co-authors think it highly likely that a Newcomen engine was erected at the same mine in 1710 [6], and an early engine there may have been attributed to either man. Desaguliers stated flatly that Savery \"could not succeed for mines\" [3].",
+    "The remaining question is one of judgement. To ask who invented the steam engine rewards the choice of a definition; it is more useful to ask what Savery's machine demonstrated. The Linda Hall Library's account points out that, strictly, the device was a pump and not an engine, since it drove no other machinery [7]. Farey, who admired it, thought that steam power would have remained of very limited use if the principle had not been improved upon [3]. Yet the machine established that fire could do sustained mechanical work for paying customers, that a workshop could be taught to make tight vessels, and that a stationary prime mover could be advertised, demonstrated, licensed and sold. The next step was to keep the condensation and discard the high pressure, by interposing a piston between the vacuum and the load."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Receiver",
+   "def": "In a Savery engine, the closed vessel that is alternately filled with steam, emptied by condensation to draw in water, and emptied of water by steam pressure."
+  },
+  {
+   "term": "Clack",
+   "def": "A simple non-return valve, usually a hinged or lifting brass flap, that allows water to pass in one direction only."
+  },
+  {
+   "term": "Surface condensation",
+   "def": "The condensing of steam by cooling the outside of the vessel that contains it, as opposed to spraying cold water into the steam."
+  },
+  {
+   "term": "Duty",
+   "def": "A traditional measure of engine performance: the weight of water in pounds raised one foot by burning a bushel of coal, commonly taken as 84 pounds for these tests."
+  },
+  {
+   "term": "Vapour pressure",
+   "def": "The pressure exerted by a vapour in equilibrium with its liquid at a given temperature, which sets the lowest pressure attainable by condensation."
+  },
+  {
+   "term": "Hoop stress",
+   "def": "The circumferential tension in the wall of a cylindrical pressure vessel, proportional to pressure and diameter and inversely proportional to wall thickness."
+  },
+  {
+   "term": "Spelter",
+   "def": "A zinc-bearing hard solder that melts at a much higher temperature than tin-lead soft solder."
+  },
+  {
+   "term": "Projector",
+   "def": "A seventeenth- and eighteenth-century term for a promoter of new schemes or inventions, often implying unreliability."
+  },
+  {
+   "term": "Adventurer",
+   "def": "An investor who took a share in the costs, risks and profits of a mine."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why did a Savery engine have to be installed deep inside a mine and not at the surface?",
+   "a": "Because condensation could draw water up only about 20 to 26 feet, so the receiver had to stand close to the water",
+   "wrong": [
+    "Because the patent forbade engines above ground",
+    "Because the boiler needed the higher air pressure underground to boil water",
+    "Because the beam had to hang directly in the shaft"
+   ],
+   "why": "Atmospheric pressure sets a limit of about 34 feet with a perfect vacuum, and residual vapour in the warm receiver reduced the practical figure to little more than twenty feet."
+  },
+  {
+   "q": "What does Smeaton's 1774 duty of 5.25 million pounds per 84-pound bushel imply, assuming coal of 30 MJ/kg?",
+   "a": "A thermal efficiency of about 0.6 per cent",
+   "wrong": [
+    "A thermal efficiency of about 6 per cent",
+    "A thermal efficiency of about 15 per cent",
+    "A thermal efficiency of about 0.05 per cent"
+   ],
+   "why": "The work is 7.12 MJ and the heat supplied about 1,143 MJ, giving a ratio of roughly 0.0062."
+  },
+  {
+   "q": "Why did raising the steam pressure at York Buildings threaten the joints in two ways at once?",
+   "a": "Saturated steam at higher pressure is also hotter, so the solder was softened while carrying a greater load",
+   "wrong": [
+    "Higher pressure steam contains more dissolved acid and more dissolved air",
+    "The higher pressure cooled the joints and made them brittle",
+    "The regulator reversed the flow of water through the joints"
+   ],
+   "why": "At eight to ten atmospheres steam is at about 171 to 181 °C, close to the 183 °C at which the lowest-melting tin-lead solder becomes liquid."
+  },
+  {
+   "q": "Which statement best describes the legal reach of Savery's patent?",
+   "a": "It covered raising water by fire in general terms, so Newcomen's different engine fell within it until 1733",
+   "wrong": [
+    "It covered only engines with two copper receivers",
+    "It expired in 1712, just as the first Newcomen engine was built",
+    "It protected the piston and cylinder described by Papin"
+   ],
+   "why": "The grant carried no specification and named an effect instead of a mechanism; an Act of 1699 extended the original fourteen years by twenty-one."
+  }
+ ],
+ "discussion": [
+  "Savery's engine failed in its advertised market and succeeded in a smaller one. How should historians weigh intended use against actual use when judging whether an invention was successful?",
+  "Would a requirement to file a precise specification in 1698 have speeded or slowed the development of steam power before 1733? What evidence could decide the matter?",
+  "The Miner's Friend is at once a technical description, a legal claim and an advertisement. How should each of those purposes affect the way its performance figures are used?"
+ ],
+ "sources": [
+  {
+   "title": "The Miner's Friend; Or, An Engine to Raise Water by Fire (1702, reprinted 1827)",
+   "publisher": "Thomas Savery, via Project Gutenberg",
+   "url": "https://www.gutenberg.org/cache/epub/46879/pg46879-images.html"
+  },
+  {
+   "title": "Thomas Savery",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thomas_Savery"
+  },
+  {
+   "title": "A Treatise on the Steam Engine: Historical, Practical, and Descriptive (1827)",
+   "publisher": "John Farey, via Internet Archive",
+   "url": "https://archive.org/stream/treatiseonsteame01fareuoft/treatiseonsteame01fareuoft_djvu.txt"
+  },
+  {
+   "title": "A History of the Growth of the Steam-Engine",
+   "publisher": "Robert H. Thurston, via Project Gutenberg",
+   "url": "https://www.gutenberg.org/cache/epub/35916/pg35916-images.html"
+  },
+  {
+   "title": "Lives of Boulton and Watt (1865)",
+   "publisher": "Samuel Smiles, via Internet Archive",
+   "url": "https://archive.org/stream/livesofboultonwa00smil/livesofboultonwa00smil_djvu.txt"
+  },
+  {
+   "title": "The early diffusion of the steam engine in Britain, 1700-1800: a reappraisal",
+   "publisher": "Nuvolari, Verspagen and von Tunzelmann, Cliometrica 5 (2011), open access",
+   "url": "https://www.iris.sssup.it/retrieve/dd9e0b31-bf88-709e-e053-3705fe0a83fd/SteamClioDiffusion.pdf"
+  },
+  {
+   "title": "Scientist of the Day: Thomas Savery",
+   "publisher": "Linda Hall Library",
+   "url": "https://www.lindahall.org/about/news/scientist-of-the-day/thomas-savery"
+  },
+  {
+   "title": "Vapour pressure of water",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vapour_pressure_of_water"
+  },
+  {
+   "title": "Solder",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Solder"
+  },
+  {
+   "title": "Pulsometer pump",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pulsometer_pump"
+  },
+  {
+   "title": "Jerónimo de Ayanz y Beaumont",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jer%C3%B3nimo_de_Ayanz_y_Beaumont"
+  },
+  {
+   "title": "Edward Somerset, 2nd Marquess of Worcester",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Edward_Somerset,_2nd_Marquess_of_Worcester"
+  }
+ ]
+}

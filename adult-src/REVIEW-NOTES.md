@@ -26,6 +26,9 @@ Reported by the writers. Nothing here has been confirmed yet.
 - steam-engine 12: says Papplewick's engine drove the machinery and gave independence from water; the local history says it supplemented the wheel and disappointed.
 - steam-engine 17: Turbinia "had not been invited"; the ASME/Tyne and Wear brochure says "tacit approval of all concerned".
 - steam-engine 20: Watt engines using "a quarter of the coal"; Crafts's figures give about 42%. Newcomen's 1712 engine as the first; Nuvolari et al. think Wheal Vor, 1710, highly likely.
+- steam-engine 06: no source found for "10 gallons a stroke".
+- steam-engine 07: "quarter of the coal" holds against common Newcomen engines, about half against Smeaton's best (see also chapter 20).
+- steam-engine 08: says Boulton and Watt took Jonathan Hornblower to court; the defendant was his brother Jabez, with Maberly (National Archives). "Roughly 496 engines" exceeds modern counts (449 or 479).
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -74,3 +77,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - steam-engine 18-20: some worked-example inputs are uncited (salt heat capacity, coal heating value, 94 lb bushel).
 - steam-engine 19: Fervo figures rest on a poorly sourced Wikipedia page; 2026 items will date.
 - steam-engine 20: Selgin and Turner read as abstract only; Boldrin and Levine, Jevons and Cipolla/Wrigley not read directly.
+- steam-engine 05-08: many sources were opened by direct download, not WebFetch.
+- steam-engine 05: Savery's patent date, 2 or 25 July 1698.
+- steam-engine 07: month of Watt's condenser idea (usually May 1765; an April letter already claims success).
+- steam-engine 08: Boldrin-Levine and Selgin-Turner known only from an excerpt and abstracts; Burke's opposition to the 1775 Act rests on Smiles alone. Engine totals must agree with chapter 09.
