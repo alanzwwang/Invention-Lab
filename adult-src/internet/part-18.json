@@ -1,0 +1,335 @@
+{
+ "n": 18,
+ "title": "Risk, Rights and Evidence Online: Authentication, Data Protection, False Information and Unequal Access",
+ "when": "Today",
+ "abstract": "Public discussion of online harm often consists of advice to individuals: choose better passwords, read the notice, check the source, spend less time. This chapter asks how far the evidence supports that approach, and which problems instead require changes to systems, markets or law. It considers five fields in turn. Research on authentication shows that rules placing the burden on memory have been counterproductive, and that protocols designed to resist deception do better than vigilance. The history of the cookie and of European data protection law shows how a technical default became a commercial system, and how difficult consent is to regulate. Studies of false news, manipulated images, harassment and wellbeing yield real but qualified findings, with correlation frequently stronger than demonstrated cause. Finally, the largest inequalities concern access itself, whether people lack a connection or are deliberately cut off. Throughout, attention is given to how each figure was obtained and what it cannot show.",
+ "sections": [
+  {
+   "heading": "Individual prudence and system design",
+   "blocks": [
+    "A driver can reduce the risk of an accident by driving carefully, but the decline of road deaths also owed a great deal to better roads, better vehicles and enforceable rules. The same distinction is useful for the Internet. Some harms are best reduced by personal habits, others by the design of services, and others by law. The question is always which party is able to act most effectively, and at what cost.",
+    "Advice to individuals has an obvious attraction. It is cheap to give, it respects freedom of choice, and it can be applied at once. It also has two weaknesses. It assumes that people will do repeatedly and correctly something that gives no visible reward, and it can transfer responsibility from an organisation that designed a service badly to a user who merely used it. The technical guidelines on digital identity of the American standards agency NIST illustrate a change of outlook. They define resistance to phishing as a property of a protocol that prevents the disclosure of secrets to an impostor without relying on the vigilance of the person being deceived [1].",
+    "That phrase states a general principle. If a system is safe only when millions of people make no mistake, it is not safe. A mistake that is certain to occur in a large population should be treated as a condition of the design, in the same way that an engineer treats wind on a bridge. This does not make personal judgement unnecessary. It means that judgement should be reserved for matters which machinery cannot decide, such as whether a claim is credible or a remark is cruel.",
+    "Evidence in this field also needs care. Many figures come from companies that sell protection, from surveys in which people report their own conduct, or from a single service at a single time. The sections that follow therefore state the method as well as the result."
+   ]
+  },
+  {
+   "heading": "Authentication: why the old rules failed",
+   "blocks": [
+    "A password is a shared secret between a person and a service. Its strength against guessing is commonly expressed as the logarithm of the number of equally likely possibilities.",
+    {
+     "eq": "H = L × log₂ N",
+     "where": "H is the strength in bits, L the number of independently and randomly chosen symbols or words, and N the size of the set from which each is chosen"
+    },
+    "The formula applies only to random choice, and there lies the difficulty. Eight characters chosen at random from the 94 printable symbols of a keyboard give 8 × 6.55, or about 52 bits. Four words chosen at random from a list of 7,776 give 4 × 12.9, also about 52 bits, and are easier to remember. But people do not choose at random. Faced with a rule requiring capitals, digits and symbols, they take an ordinary word, give it a capital letter, and add a digit and a punctuation mark at the end, as the NIST guidelines note [1]. The rule is satisfied, the user is annoyed, and an attacker who tries common patterns first gains nearly as much as before. A measure based on counting symbols has been met, while the quantity it was meant to represent, unpredictability, has hardly changed.",
+    "How much strength is needed depends on where the guessing takes place. A service receiving guesses through its ordinary login page can limit them. NIST sets a general ceiling of 100 consecutive failures on an account [1]. Against that limit a modest random password is ample, since 100 attempts among 2⁵² possibilities are negligible. The position changes if the service's stored records are stolen, because the thief can then test guesses privately at whatever speed the hardware allows.",
+    "Suppose, for illustration, a rate of ten thousand million guesses per second against records protected only by a fast mathematical function. On average half of the possibilities must be tried. The four-word phrase, with 3.7 × 10¹⁵ possibilities, would then last about two days. Six words give 2.2 × 10²³ possibilities and would last about 350,000 years. The service has an equal influence on the outcome. If it stores passwords with a deliberately slow function that cuts the rate a millionfold, the four-word phrase lasts for about 5,800 years. This is why the guidelines require passwords to be salted, meaning combined with a random value unique to each account, and processed by a suitable password hashing scheme [1]. A user cannot see whether this has been done.",
+    "The current rules reverse much of earlier practice. A password used alone should have at least 15 characters. Rules about mixtures of characters are prohibited, and so is compulsory periodic change, unless there is evidence of compromise. New passwords must be compared with a list of common and previously exposed ones. Services must allow password managers to fill in the field [1]. The reversal is instructive because the abandoned rules had seemed obviously prudent. They were adopted by analogy and habit, and survived for decades although they produced predictable behaviour."
+   ]
+  },
+  {
+   "heading": "The second factor and the limits of measurement",
+   "blocks": [
+    "Even a strong password can be disclosed to a false website, and this is why services add a second proof of a different kind, such as possession of a telephone or a small cryptographic device. Researchers at Microsoft examined accounts in the company's business directory service that had shown suspicious activity. They estimated that multifactor authentication reduced the risk of compromise by 99.22 per cent over the whole population studied, and by 98.56 per cent where the password was already known to have leaked. Dedicated applications performed better than codes sent as text messages [2].",
+    {
+     "eq": "E = 1 − (p₁ / p₀)",
+     "where": "E is the proportional reduction in risk, p₁ the rate of compromise among protected accounts and p₀ the rate among comparable unprotected accounts"
+    },
+    "The result is strong, but the word \"comparable\" deserves attention. Accounts were not assigned to protection by chance. An organisation which turns on a second factor may also train its staff and maintain its computers. Conversely, it may have done so because it was a frequent target. The authors used statistical methods and manual review to reduce such problems [2], and an effect this large is unlikely to be produced by them alone. A precise figure such as 99.22 should nevertheless be read as an estimate for one company's customers in one period, and not as a constant of nature. The study's authors also worked for the supplier of the service.",
+    "There is a structural reason why some second factors are weaker than others. A numerical code can be read out or typed into a false page, and the deceiver can pass it to the real service while it is still valid. NIST accordingly does not count one-time codes as resistant to phishing, however they are delivered. It treats delivery through the telephone network as a restricted method, because numbers can be transferred to another card [1].",
+    "The preferred alternative applies the public-key methods described in the previous chapter. A device creates a separate key pair for each service and signs a challenge which is bound to the authenticated domain name [1]. A false site has a different name, so the signature it obtains is useless elsewhere. No secret has been typed and nothing useful can be stolen from the service's records. This is the idea behind the credentials marketed as passkeys. In the version that can be copied between a person's devices through a commercial account, convenience is gained at some cost, since the security of all the credentials then depends on that account. The guidelines do not permit such copying at their highest level of assurance [1].",
+    "Recovery is the least satisfactory part of the subject. People lose telephones, change numbers and die. Every procedure for restoring access to a legitimate owner is also a possible route for an impostor, and a strict procedure will permanently exclude some of those it was meant to protect. No arrangement avoids this exchange between the two kinds of error. A bank can ask a customer to appear in person, but a free service with a thousand million users cannot."
+   ]
+  },
+  {
+   "heading": "From cookie to consent",
+   "blocks": [
+    "The Web's basic protocol treats each request as unrelated to the last. A shop therefore had no means of knowing that a visitor who had put an article in a basket was the same person who then asked to pay. In June 1994 Lou Montulli of Netscape proposed a remedy. The server would send a small piece of text, which the browser would store and return with later requests. The feature appeared in Netscape's browser in October of that year. Cookies were accepted by default and users were not told, and the public first heard of them through a newspaper article in February 1996 [3].",
+    "The invention was suitable for its purpose, but it had a consequence which was not central to it. A web page may include pictures or programs supplied by other companies, and those companies can set cookies too. A firm with material on thousands of sites can recognise the same browser on all of them. The Internet Engineering Task Force's working group identified the danger in 1996, and in February 1997 its specification, RFC 2109, stated that such third-party cookies should not be allowed, or at least should not be enabled by default. The two leading browser makers did not follow the recommendation [3].",
+    "This episode deserves more notice than it usually receives. The privacy problem was foreseen by engineers, in writing, before the business of online advertising had grown large. A voluntary standard was not enough to prevent it, because the parties who would have had to act had no reason to do so. The later cost was considerable. Several browsers, including Safari and Firefox, have blocked third-party cookies by default since 2020. Google, whose parent company depends on advertising, repeatedly postponed similar action in its Chrome browser and announced in July 2024 that it would offer users a choice instead [3].",
+    "Law approached the subject through consent. A European directive of 2002, amended in 2009, required agreement before information was stored on a user's equipment, and the General Data Protection Regulation, applied from 25 May 2018, raised the standard that agreement must meet [3, 4]. Consent must be specific, freely given and unambiguous, and must be as easy to withdraw as to give [4]. The visible result was the consent banner. Its quality has been measured. One study of 10,000 British websites found that only 11.8 per cent of the banners examined met minimal legal requirements. Another, covering 17,000 sites, found that 84 per cent did not offer refusal as easily as acceptance [3].",
+    "These figures suggest a wider difficulty with consent as an instrument. It presumes that a person has the time to consider each request, understands the use proposed and has a real alternative. None of these is generally true when dozens of requests arrive in a day. Defenders reply that the fault lies in weak enforcement of a sound rule, not in the rule. Others conclude that some practices should simply be forbidden, whether or not a button has been pressed. The two views lead to very different laws."
+   ]
+  },
+  {
+   "heading": "What data protection law has changed",
+   "blocks": [
+    "Consent is only one of six lawful grounds for using personal data under the Regulation. The others are contract, legal obligation, vital interests, public task and legitimate interests. Whatever the ground, the user of the data must observe general principles. Data should be collected for stated purposes, limited to what is needed, kept accurate, retained no longer than necessary and protected. Individuals may see, correct, move and in some circumstances erase information about themselves, and serious breaches must be reported to the authority within 72 hours [4].",
+    "The penalties were designed to be noticed by large firms. For the most serious infringements the maximum is the greater of a fixed sum and a share of turnover [4].",
+    {
+     "eq": "F_max = max(€20 million, 0.04 × T)",
+     "where": "F_max is the highest fine for infringing basic principles or rights and T the worldwide annual turnover of the undertaking in the preceding year"
+    },
+    "A company with a turnover of 100 million euros faces a maximum of 20 million, since four per cent would be only 4 million. A company with 50,000 million faces a maximum of 2,000 million. The two rules meet at a turnover of 500 million euros. Fines imposed in practice have usually been far below the ceiling, although Meta was fined 1,200 million euros over transfers of data to the United States [4].",
+    "Has the law achieved its aims? The most careful evidence concerns market behaviour. Garrett Johnson, Scott Shriver and Samuel Goldberg followed the outside technology suppliers used by more than 27,000 leading websites. In the week after enforcement began, sites' use of such suppliers fell by about 15 per cent for European users, which is what the law's authors would have wished. But sites were more likely to retain the largest suppliers, so the concentration of the market rose by about 17 per cent, to the benefit of companies such as Google and Facebook [5]. The overall changes had faded by the end of 2018, though the effect on advertising suppliers persisted [5].",
+    "Two readings are possible. On one, privacy law strengthens the largest firms, because they can afford compliance and already have a direct relationship with users. On the other, the early concentration reflected uncertainty and weak enforcement, and does not show what a mature regime would do. The time limit is important. A study of the first months can identify the immediate effect with some confidence, since little else changed on the same day. The further one moves from that date, the less certain it becomes that the law was the cause of any change. Estimates of the cost of compliance, which run to hundreds of thousands of millions of euros for European companies, are cited by critics [4]. They should be treated with greater caution, since they rest on projections and rarely attempt to value the benefit."
+   ]
+  },
+  {
+   "heading": "False news, synthetic images and the detection problem",
+   "blocks": [
+    "In 2018 Soroush Vosoughi, Deb Roy and Sinan Aral published the largest study then made of the spread of true and false stories. They examined about 126,000 chains of messages on Twitter between 2006 and 2017, shared more than 4.5 million times by about 3 million people. Six fact-checking organisations had judged the stories, and agreed with one another in over 95 per cent of the cases where they overlapped [6].",
+    "False stories were about 70 per cent more likely to be passed on, and true stories took about six times as long to reach 1,500 people. The difference was greatest for politics. It remained when automated accounts were removed, so the authors attributed it mainly to human choice [6]. They proposed that false stories are more novel, and people like to share what is new, but they said explicitly that they could not claim that novelty causes sharing [6].",
+    "Several limits follow from the method. The sample contains only stories that somebody thought worth checking, and an unremarkable truth is seldom checked. The study therefore compares contested claims, and does not show that falsehood in general outruns truth. It concerns one service, whose rules and population have since changed. Nor does it measure belief. Passing on a message is not the same as accepting it, and accepting it is not the same as acting on it. The common statement that lies travel faster than truth is thus a simplification of a sound but narrower result.",
+    "Manufactured images raise a related question: can people identify them? In a study by Sergi Bray, Shane Johnson and Bennett Kleinberg, 280 participants judged pictures of faces, some of them generated by a computer program. Overall accuracy was 62 per cent, where guessing would have given 50. Suggestions about what to look for did not significantly help. Participants were confident, and their confidence bore no relation to their accuracy [7]. The generator used in that study has since been surpassed, so there is little reason to expect better performance now.",
+    "The arithmetic of detection adds a further caution. Suppose that a detector, human or automatic, correctly identifies 90 per cent of false images and wrongly accuses 10 per cent of genuine ones, and that one image in a hundred is false. Of 10,000 images, 100 are false and 90 of these are caught. Of the 9,900 genuine images, 990 are wrongly accused. Only 90 of the 1,080 accusations, or about 8 per cent, are correct. The figures are invented, but the effect is general. When the thing sought is rare, a method that seems accurate will produce mostly false alarms. A second danger is that a public taught to doubt every picture may also dismiss genuine evidence of wrongdoing.",
+    "For these reasons attention has moved from inspecting the content to establishing its origin, for example by a digital signature applied when a photograph is taken or by asking which other independent sources report the same event. Provenance can show where a file came from. It cannot show that a scene was honestly presented, and the absence of a signature proves nothing about an ordinary picture."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: harassment, wellbeing and causation",
+   "blocks": [
+    "Harassment is among the better documented harms, though the size of the figure depends on the definition. The Pew Research Center questioned 1,316 American teenagers aged 13 to 17 in April and May 2022, and asked about six kinds of conduct [8].",
+    {
+     "table": {
+      "caption": "Experience of online harassment among American teenagers aged 13 to 17, survey of April-May 2022 [8]",
+      "head": [
+       "Kind of conduct",
+       "Share reporting it (%)"
+      ],
+      "rows": [
+       [
+        "Offensive name-calling",
+        "32"
+       ],
+       [
+        "Spreading of false rumours",
+        "22"
+       ],
+       [
+        "Unwanted explicit images received",
+        "17"
+       ],
+       [
+        "Constant questioning about whereabouts by someone other than a parent",
+        "15"
+       ],
+       [
+        "Physical threats",
+        "10"
+       ],
+       [
+        "Explicit images of them shared without consent",
+        "7"
+       ],
+       [
+        "At least one of the six",
+        "46"
+       ],
+       [
+        "More than one of the six",
+        "28"
+       ]
+      ]
+     }
+    },
+    "The headline figure of 46 per cent combines a single insult with a threat of violence, and the survey does not measure how much distress each caused. A narrower definition that required repetition would give a lower figure. Neither is wrong, but figures from studies with different definitions cannot be compared. The table's lower rows describe serious matters, some of them crimes in many countries, for which advice to ignore an unpleasant message is plainly inadequate. Respondents were more satisfied with the efforts of parents than with those of the companies: 66 per cent rated parents as good or excellent in dealing with the problem, and 25 per cent social media sites [8].",
+    "The effect of social media on mental wellbeing is more contested. A rare experiment on the subject was conducted by Hunt Allcott, Luca Braghieri, Sarah Eichmeyer and Matthew Gentzkow. They recruited 2,743 American users of Facebook and, among those willing to accept less than 102 dollars, paid a group chosen by chance to deactivate their accounts for four weeks before the elections of November 2018 [9]. The deactivated group gained about an hour a day, spent more of it with family and friends and also watching television alone, knew less about current news, and held somewhat less polarised opinions. Their index of subjective wellbeing rose by 0.09 of a standard deviation [9].",
+    "What does 0.09 mean? The standard deviation measures how widely individuals differ. If the two groups follow the familiar bell-shaped distribution, a person drawn from the deactivated group would report higher wellbeing than one drawn from the other group about 52.5 per cent of the time, instead of 50. That is a small effect for one person. The authors compared it with 25 to 40 per cent of the effect of psychological treatments such as self-help therapy [9], and small average effects may matter when hundreds of millions are exposed. The most instructive finding is another one. The ordinary correlation between heavier use and lower wellbeing in the same data was about 0.23 standard deviations, nearly three times the effect found by experiment [9]. Studies that merely compare heavy with light users can therefore exaggerate the influence of the service, presumably because unhappy people also use it more.",
+    "That experiment studied adults. For adolescents, a committee of the American National Academies reported in December 2023 that the evidence was not sufficient to conclude that social media causes changes in health at the level of the population. Research indicated that it could both harm and benefit young people, and studies often could not tell which came first, the use or the difficulty [10]. The committee noted plausible harms, among them the displacement of sleep and study, and also benefits, such as support for those facing illness or bereavement. It recommended standards for industry and better access to data for researchers, and did not favour a general prohibition [10].",
+    "Others regard this as excessive caution. They argue that waiting for conclusive proof has a cost, that the companies hold the relevant data, and that a precautionary limit on young children can be justified on present knowledge. Their critics reply that restrictions also have costs, including the loss of support for isolated young people and the collection of identity documents to verify age. The dispute is only partly about facts. It also concerns which error is worse, and who should carry the burden of proof."
+   ]
+  },
+  {
+   "heading": "Absence and interruption of access",
+   "blocks": [
+    "Most discussion of online harm assumes that people are online. The International Telecommunication Union estimated that about 6,000 million people used the Internet in 2025, or 74 per cent of the world's population, compared with 5,800 million a year earlier [11]. Some 2,000 million or more were therefore not using it.",
+    {
+     "table": {
+      "caption": "Estimated share of the population using the Internet, 2025 [11]",
+      "head": [
+       "Group",
+       "Share (%)"
+      ],
+      "rows": [
+       [
+        "World",
+        "74"
+       ],
+       [
+        "High-income countries",
+        "94"
+       ],
+       [
+        "Asia and the Pacific",
+        "77"
+       ],
+       [
+        "Arab States",
+        "70"
+       ],
+       [
+        "Landlocked developing countries",
+        "38"
+       ],
+       [
+        "Africa",
+        "36"
+       ],
+       [
+        "Least developed countries",
+        "34"
+       ],
+       [
+        "Low-income countries",
+        "23"
+       ]
+      ]
+     }
+    },
+    "The divide lies principally between rich and poor countries. It has several causes, and they require different remedies. Some people live beyond the reach of any network. More live within reach but cannot afford the service or a suitable device, lack electricity, lack instruction, or find little of use in their own language. Building masts helps the first group and may do nothing for the others. The definition matters here as well. Someone counted as a user may share a telephone and connect occasionally, and is not in the same position as a person with a fast connection at home. National estimates also depend on household surveys, which are infrequent in some of the poorest countries.",
+    "The divide has a compounding effect. When applications for work, benefits and education move online, those without access lose something they formerly had. A service that saves money for a public authority may thus impose a cost on its poorest clients. This is an argument for keeping other channels open, whatever the average rate of use.",
+    "Access may also be removed deliberately. The organisation Access Now, which campaigns against the practice, defines a shutdown as an intentional disruption of electronic communications that makes them inaccessible or effectively unusable for a population or place. It counted 313 in 52 countries in 2025, the highest number since its series began in 2016 [12]. The count includes slowing a network until it is useless and blocking particular services, as well as complete disconnection. Conflict, protest, elections and school examinations are among the usual occasions [12].",
+    "Governments commonly explain such measures as necessary to prevent violence or the spread of rumours. The practical objection is that an interruption also prevents people from checking a rumour, calling for help, paying a bill or reporting abuse, and that it falls on everyone in order to restrain a few. Access Now is an advocate as well as a source. Its total depends on local reporting and on how a prolonged event is divided into separate incidents. The figure is best regarded as a careful minimum compiled under a stated definition.",
+    "The five fields have a common pattern. In each, an early default was convenient to those who set it, whether it was a password rule, a cookie accepted in silence or a feed arranged to hold attention. Harm became visible only at scale, and the first response was to instruct the public. More durable improvements have come from altering the default itself. Personal care remains worthwhile, and in matters of truthfulness and decency nothing can replace it. But the evidence gives little support to the belief that instruction alone can compensate for poor design."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Multifactor authentication",
+   "def": "Verification of identity by at least two different kinds of proof, such as a remembered secret and a physical device."
+  },
+  {
+   "term": "Phishing resistance",
+   "def": "The property of a login protocol that prevents an impostor from obtaining a usable secret even if the user is deceived."
+  },
+  {
+   "term": "Salt",
+   "def": "A random value stored with each password record so that identical passwords produce different stored results."
+  },
+  {
+   "term": "Third-party cookie",
+   "def": "A small stored identifier set by a company other than the operator of the site being visited."
+  },
+  {
+   "term": "Data minimisation",
+   "def": "The principle that personal data should be limited to what is necessary for a stated purpose."
+  },
+  {
+   "term": "Base rate",
+   "def": "The frequency of a condition in a population, which strongly affects how often a positive test result is correct."
+  },
+  {
+   "term": "Standard deviation",
+   "def": "A measure of the typical spread of values around their average, often used as a unit for comparing effects."
+  },
+  {
+   "term": "Digital divide",
+   "def": "Systematic inequality between groups in access to, or effective use of, digital networks."
+  },
+  {
+   "term": "Internet shutdown",
+   "def": "An intentional disruption that makes electronic communications inaccessible or unusable for a population or place."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why do current NIST guidelines prohibit rules requiring mixtures of capitals, digits and symbols?",
+   "a": "People respond predictably, so the rules add little real strength",
+   "wrong": [
+    "Symbols cannot be stored safely",
+    "Short passwords are now considered sufficient",
+    "Password managers cannot generate symbols"
+   ],
+   "why": "Users tend to turn a common word into a common variant, which satisfies the rule but is easily guessed."
+  },
+  {
+   "q": "What did the study of more than 27,000 websites find in the week after European data protection rules were enforced?",
+   "a": "Use of outside suppliers fell while their market became more concentrated",
+   "wrong": [
+    "Use of outside suppliers rose sharply",
+    "Large suppliers lost the most business",
+    "No measurable change took place"
+   ],
+   "why": "Sites reduced their suppliers by about 15 per cent but tended to keep the largest, so concentration rose by about 17 per cent."
+  },
+  {
+   "q": "In the Facebook deactivation experiment, how did the experimental effect on wellbeing compare with the ordinary correlation?",
+   "a": "It was considerably smaller",
+   "wrong": [
+    "It was about three times larger",
+    "It was identical",
+    "It had the opposite sign"
+   ],
+   "why": "The experiment found 0.09 standard deviations against a correlation of about 0.23, which suggests that part of the correlation is not caused by use."
+  },
+  {
+   "q": "A detector is right 90 per cent of the time on both true and false images, and one image in 100 is false. Why are most of its accusations wrong?",
+   "a": "Genuine images are so numerous that errors on them outnumber the true detections",
+   "wrong": [
+    "The detector misses most false images",
+    "False images cannot be tested statistically",
+    "Accuracy above 50 per cent is impossible"
+   ],
+   "why": "Of 10,000 images, 90 false ones are caught but 990 genuine ones are accused, so only about 8 per cent of accusations are correct."
+  }
+ ],
+ "discussion": [
+  "When a person is deceived into disclosing a password, how should responsibility be divided among the person, the service and the makers of the login system?",
+  "Should some uses of personal data be prohibited even when an individual has agreed to them, and who should decide which?",
+  "What standard of evidence should be required before governments restrict young people's access to a communication service?"
+ ],
+ "sources": [
+  {
+   "title": "Digital Identity Guidelines: Authentication and Authenticator Management (SP 800-63B-4)",
+   "publisher": "National Institute of Standards and Technology",
+   "url": "https://pages.nist.gov/800-63-4/sp800-63b.html"
+  },
+  {
+   "title": "How effective is multifactor authentication at deterring cyberattacks? (L. A. Meyer and others, 2023)",
+   "publisher": "arXiv preprint, Microsoft researchers",
+   "url": "https://arxiv.org/abs/2305.00945"
+  },
+  {
+   "title": "HTTP cookie",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/HTTP_cookie"
+  },
+  {
+   "title": "General Data Protection Regulation",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/General_Data_Protection_Regulation"
+  },
+  {
+   "title": "Privacy and Market Concentration: Intended and Unintended Consequences of the GDPR (summary of the Management Science article)",
+   "publisher": "University of Colorado Boulder, Leeds School of Business",
+   "url": "https://www.colorado.edu/business/faculty-research/2023/10/05/privacy-and-market-concentration-intended-and-unintended-consequences-gdpr"
+  },
+  {
+   "title": "Study: On Twitter, false news travels faster than true stories (2018)",
+   "publisher": "Massachusetts Institute of Technology",
+   "url": "https://news.mit.edu/2018/study-twitter-false-news-travels-faster-true-stories-0308"
+  },
+  {
+   "title": "Testing Human Ability To Detect Deepfake Images of Human Faces (S. D. Bray, S. D. Johnson and B. Kleinberg)",
+   "publisher": "arXiv",
+   "url": "https://arxiv.org/abs/2212.05056"
+  },
+  {
+   "title": "Teens and Cyberbullying 2022",
+   "publisher": "Pew Research Center",
+   "url": "https://www.pewresearch.org/internet/2022/12/15/teens-and-cyberbullying-2022/"
+  },
+  {
+   "title": "The Welfare Effects of Social Media (H. Allcott, L. Braghieri, S. Eichmeyer and M. Gentzkow, 2019)",
+   "publisher": "Stanford University",
+   "url": "https://web.stanford.edu/~gentzkow/research/facebook.pdf"
+  },
+  {
+   "title": "New Report on Social Media and Adolescent Health (news release, 2023)",
+   "publisher": "National Academies of Sciences, Engineering, and Medicine",
+   "url": "https://www.nationalacademies.org/news/2023/12/to-minimize-harms-and-maximize-benefits-of-social-media-to-adolescent-health-new-report-recommends-setting-industrywide-standards-new-protections-against-harassment"
+  },
+  {
+   "title": "Facts and Figures 2025: Internet use",
+   "publisher": "International Telecommunication Union",
+   "url": "https://www.itu.int/itu-d/reports/statistics/2025/10/15/ff25-internet-use/"
+  },
+  {
+   "title": "#KeepItOn: fighting Internet shutdowns around the world",
+   "publisher": "Access Now",
+   "url": "https://www.accessnow.org/campaign/keepiton/"
+  }
+ ]
+}

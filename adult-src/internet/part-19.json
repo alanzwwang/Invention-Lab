@@ -1,0 +1,314 @@
+{
+ "n": 19,
+ "title": "Computation as a Utility: The Economics, Reliability and Energy Demand of Cloud Computing",
+ "when": "1999 – today",
+ "abstract": "Cloud computing is the supply of computing resources over a network, on demand and by measured use. This chapter asks why an idea discussed in the 1960s became a dominant industry only after 2006, and what followed from it. The explanation offered is mainly economic. Very large installations bought equipment and power more cheaply, spread the work of administrators over more machines, and combined customers whose demands did not rise together. Customers, for their part, could avoid paying for capacity that stood idle. The same concentration produced new kinds of failure, and two incidents at Amazon Web Services, in 2017 and 2025, show how faults in small administrative components spread through dependent systems. The chapter then examines connected devices, which extended the network to equipment that nobody maintains, and the demand for electricity and water, where measurements are incomplete and projections disputed. It concludes that the comparison with the electricity supply is illuminating but fails at several important points.",
+ "sections": [
+  {
+   "heading": "The definition and what it excludes",
+   "blocks": [
+    "The expression \"the cloud\" came from the custom, among engineers drawing network diagrams, of representing parts whose internal detail did not matter by the outline of a cloud. As a commercial term it invited vagueness, and by the late 2000s it was being applied to almost anything supplied over the Internet. In September 2011 the American standards institute NIST published a definition intended to limit the confusion [1].",
+    "The definition lists five essential characteristics. Customers obtain capacity by themselves, without negotiation with a member of staff. The service is reached over a network by ordinary devices. The supplier's resources are pooled among many customers, who generally do not know the exact location of the machines they are using. Capacity can be increased and released rapidly. And use is metered [1]. The combination matters more than any single item. A rented computer in a distant building is not a cloud service if it takes a month to order and is paid for by the year.",
+    "Three models of service are distinguished by what the customer controls. In software as a service, the customer uses a finished application and controls only its settings. In platform as a service, the customer supplies programs and the provider runs everything beneath them. In infrastructure as a service, the customer is given processing, storage and networks and installs an operating system as well as programs [1]. Salesforce, founded in 1999 to provide software for sales departments through a web browser, is an early commercial example of the first. The storage and computing services which Amazon introduced in 2006 are the standard example of the third [3].",
+    "These divisions are also divisions of responsibility, and many security failures occur because a customer mistakes the boundary. A provider of infrastructure protects its buildings, its hardware and the separation between customers. It does not normally correct a customer's own program or choose which files are open to the public. The more that is delegated, the less the customer must do and the less it can inspect."
+   ]
+  },
+  {
+   "heading": "The utility that failed to arrive",
+   "blocks": [
+    "The ambition to sell computing as electricity is sold dates from the era of time-sharing. In the 1960s a computer was so expensive that it had to be shared, and systems were devised to divide its attention among many people at terminals. It seemed natural to suppose that a few large installations would serve whole cities.",
+    "This did not happen, for reasons that help to explain the later success. Communication was slow and costly in relation to computing. The falling price of integrated circuits then altered the balance in favour of small machines, first the minicomputer and then the personal computer, which could be bought outright by a department or an individual. Economies of scale in the largest machines were overtaken by economies of mass production in the smallest. Moreover, a personal computer gave its owner control, a benefit which does not appear in a calculation of cost per operation.",
+    "By 2000 several of these conditions had been reversed. High-capacity links were common. Processors had become so powerful that a typical server used only a small part of its capacity. A technique called virtualisation allowed one physical machine to be divided into several apparent machines, each isolated from the others and running its own operating system. The boom of the late 1990s had also taught a few companies to operate many thousands of inexpensive computers as one system. In February 2009 a group at the University of California, Berkeley, summarised the position by describing cloud computing as the \"long-held dream of computing as a utility\" and argued that the building of extremely large data centres from ordinary components was the necessary condition for it [2].",
+    "Amazon was not an obvious pioneer. It opened some of its shop's functions to outside programmers in July 2002, and in 2003 began to plan a set of general components for storage, computing and databases. A queueing service appeared in a trial form in November 2004. Simple Storage Service, or S3, was released in March 2006, and Elastic Compute Cloud, or EC2, followed in August [3]. It is sometimes said that Amazon merely sold spare capacity left over from the Christmas season. That cannot be the whole explanation, since customers' machines are needed in December as well. The planned character of the components suggests a deliberate new business.",
+    "The significance lay in terms of sale as much as in engineering. The Berkeley authors observed that earlier hosting required a contract and a relationship with a salesman, whereas Amazon asked only for a credit card [2]. In early 2009 a small virtual machine cost 10 cents an hour and a gigabyte of storage 12 to 15 cents a month. A new machine was ready in two to five minutes [2]. At that price an experiment could be paid for out of a private pocket."
+   ]
+  },
+  {
+   "heading": "The economics of scale and variety",
+   "blocks": [
+    "Two separate mechanisms make the large supplier cheaper. The first is ordinary economy of scale. Estimates by the engineer James Hamilton, reproduced by the Berkeley group, compared a medium-sized installation of about 1,000 servers with a very large one of about 50,000.",
+    {
+     "table": {
+      "caption": "Estimated costs in 2006 of a medium-sized data centre (about 1,000 servers) and a very large one (about 50,000 servers), in US dollars [2]",
+      "head": [
+       "Item",
+       "Medium",
+       "Very large",
+       "Approximate advantage"
+      ],
+      "rows": [
+       [
+        "Network capacity, per Mbit/s per month",
+        "95",
+        "13",
+        "7 times"
+       ],
+       [
+        "Storage, per gigabyte per month",
+        "2.20",
+        "0.40",
+        "5.5 times"
+       ],
+       [
+        "Servers managed by one administrator",
+        "140",
+        "more than 1,000",
+        "7 times or more"
+       ]
+      ]
+     }
+    },
+    "The third line is the most suggestive. Large operators did not employ better administrators. They wrote programs which did the administrators' work, and the cost of writing them could be divided among a great many machines. This is why the advantage continued to grow after discounts on hardware had been exhausted.",
+    "The second mechanism is statistical. The Berkeley paper reported estimates that servers in ordinary data centres were on average only 5 to 20 per cent busy [2]. This did not indicate incompetence. For many services the peak load is two to ten times the average, and an owner must build for the peak. A provider which combines a shop busy in the evening, an office busy in the morning and a laboratory that can work at night will have a smoother total. The sum of many independent demands varies less, in proportion, than each demand alone. The same principle allowed telephone exchanges to serve many subscribers with few circuits, and it is the foundation of packet switching.",
+    "For the customer, the choice between owning and renting can be expressed simply. The peak determines what must be bought, and the average determines what is used.",
+    {
+     "eq": "r / c < 1 / U",
+     "where": "r is the rental price of one server-hour, c the cost of owning a comparable server for one hour, and U the average utilisation of owned servers, that is, average load divided by installed capacity; renting is cheaper when the condition holds"
+    },
+    "The Berkeley authors gave the following case. A service needs 500 servers at noon and 100 at midnight, with a daily average of 300. In a day it uses 300 × 24 = 7,200 server-hours. An owner must install 500, and so pays for 500 × 24 = 12,000. Utilisation is 0.6, and 1 / 0.6 is about 1.7. Renting is therefore cheaper even if the rental price is up to 1.7 times the cost of ownership [2]. The example omits the more important advantage of avoiding a wrong forecast. When a video service called Animoto became suddenly popular, its needs grew from 50 servers to 3,500 in three days [2]. No plan for purchase could have allowed for that, and after the surge the rented machines could be handed back.",
+    "The equation also shows when renting is unwise. A company whose machines are steadily occupied has a U near its practical limit, which the paper put at 0.6 to 0.8, because response becomes slow as capacity is approached [2]. If the rental price is then twice the cost of ownership, renting loses. The figures explain why some large and stable enterprises have kept, or returned to, equipment of their own, while new and uncertain ones seldom do. Time is another consideration. The report noted that 1,000 servers for one hour cost no more than one server for 1,000 hours [2]. For work that can be divided, a result available by lunchtime is worth more than the same result in six weeks."
+   ]
+  },
+  {
+   "heading": "Concentration and dependence",
+   "blocks": [
+    "Such advantages favour the largest suppliers, and the market became concentrated. In the first quarter of 2023 one estimate gave Amazon Web Services about 31 per cent of the world market for cloud infrastructure, Microsoft about 25 per cent and Google about 11 per cent. Amazon's cloud division had revenue of 128,700 million dollars in 2025 and an operating income of 45,600 million, a margin of about 35 per cent [3]. The figures suggest that competition has not reduced prices to cost.",
+    "One reason was foreseen in 2009. The Berkeley group ranked \"data lock-in\" second among the obstacles to the new industry. Stored data could not easily be moved, and the instructions by which programs address one supplier's services differed from another's, so customers were exposed to price increases, to unreliability and to the possible disappearance of the supplier [2]. The more useful a provider's special services are, the more a program depends on them. Moving then requires rewriting. Standard software that runs on any supplier's machines reduces this dependence, at the price of giving up some convenience.",
+    "A second consequence concerns information. A pooled service is one in which the customer has no exact knowledge of location, by definition [1]. Yet courts, tax authorities and privacy laws operate by territory. The answer has been to divide the service into regions, so that a customer can require its data to be kept in a given country or group of countries. The provider may still be subject to the law of the state where it has its headquarters. This conflict cannot be removed by engineering and has been a persistent subject of negotiation between the European Union and the United States.",
+    "Concentration has changed the ordinary traffic of the Internet as well. A measurement company that receives data from 177 network operators attributed 65 per cent of all traffic in 2022 to video, an increase of 24 per cent in volume over the year. Six companies accounted for nearly half of all traffic [12]. Such reports come from a commercial firm and depend on how traffic is classified, but the general conclusion that video predominates is widely shared. Most of this material does not cross the world on each viewing. Copies are placed in equipment close to the audience, often inside the premises of the access provider, so that a film travels a long distance once and a short distance many times. The network described in the early chapters, in which any computer might exchange packets with any other, now carries for the most part the output of a few very large publishers."
+   ]
+  },
+  {
+   "heading": "Redundancy and correlated failure",
+   "blocks": [
+    "A cloud provider promises that individual breakdowns will not be noticed. Its method is redundancy. If a component is available for a fraction a of the time, and n copies fail independently, the service is lost only when all have failed together.",
+    {
+     "eq": "A = 1 − (1 − a)ⁿ",
+     "where": "A is the availability of the whole, a the availability of one copy and n the number of copies, on the assumption that failures are independent and any one copy is enough"
+    },
+    "One machine available for 99.9 per cent of the time is out of service for nearly nine hours a year. Two independent copies give 1 − 0.001², or 99.9999 per cent, which is about 32 seconds a year. The result looks conclusive, and for the failure of disks and power supplies it is a fair approximation. The difficulty is the word \"independent\". Copies that run the same software, obey the same instruction or consult the same directory may fail together, and the formula then has no force. Large failures in cloud services are nearly always of this second kind.",
+    "On 28 February 2017 an engineer at Amazon was investigating a slow billing system for the storage service in the company's Northern Virginia region. At 9:37 in the morning, Pacific time, the engineer entered an authorised command to remove a few servers. One of its values was wrong, and a much larger number was removed. They supported two essential subsystems, one recording where each object was stored and the other assigning space for new ones. Both needed a complete restart. Normal operation returned at 1:54 in the afternoon, more than four hours later [4]. Amazon's own page for reporting the state of its services depended on the failed system, and could not be updated for the first two hours [4].",
+    "The published response is a useful document in the study of error. It did not dwell on the person. The tool was changed so that it removed capacity more slowly and refused to go below a safe minimum. Similar tools were examined, and work to divide the subsystem into smaller independent cells was brought forward, so that a failure would affect fewer customers and recovery would be quicker [4]. The principle is that a system in which one mistyped value can cause a national disturbance is defective, however careful its operators may be.",
+    "Eight years later the initial fault had no human operator at all. Shortly before midnight on 19 October 2025 an automatic system that maintained the network names of a database service in the same region reached a rare condition of timing. Two copies of a program were applying instructions. One, which had been delayed, applied an old plan over a newer one. The other then deleted the old plan as part of routine cleaning, and so removed every address belonging to the service [5]. The machines were running, but nothing could find them.",
+    "The name was restored in under three hours. The consequences lasted much longer, because other services had relied on the database for their own management. The system that starts new virtual machines had lost track of its hosts, and when the database returned it was overwhelmed by the effort of catching up. Automatic health checks then removed working equipment from service because new machines were not yet fully connected. Full recovery was declared at 2:20 the following afternoon, about fourteen and a half hours after the beginning [5]. Consumer services with no visible connection to one another, among them language lessons, messaging and games, were interrupted together [3].",
+    "Both incidents confirm a warning of 2009. The Berkeley authors had pointed out that a single company's management is itself a single point of failure, even if its buildings are widely separated, because they share software and procedures. They thought that the only plausible route to very high availability was to use more than one provider [2]. Few customers do so fully. It roughly doubles the engineering work and gives up the most convenient special services, to guard against an event lasting a few hours at a time. The decision may be rational for each firm. Whether it is acceptable for a society in which thousands of firms make the same choice is a different question, since they will all fail on the same day."
+   ]
+  },
+  {
+   "heading": "Unattended machines",
+   "blocks": [
+    "Cloud services gave small devices a place to send their data, and so encouraged the connection of equipment that is not ordinarily regarded as a computer. The earliest cases were local jokes with a serious point. At Carnegie Mellon University's computer science department, switches in a drinks machine allowed programmers to learn from their desks whether it held cold bottles, and a modification to a standard enquiry program made the information available over the ARPANET [6].",
+    "The date is a small exercise in the use of evidence. Many accounts, including standard reference articles, give 1982 [7]. The department's own compilation of recollections places the first version in the mid-1970s, on a PDP-10 computer, and says that the programs were rewritten for newer machines when that computer was retired in the early 1980s. But the principal contributor also admitted to being \"a little fuzzy about the dates\" [6]. The discrepancy may arise because 1982 refers to the second version. What is clear is that the idea of enquiring after an object over a network was in use well before it had a name. That name is usually credited to Kevin Ashton, who used \"Internet of Things\" in 1999 while working on radio identification tags at Procter & Gamble. An earlier use in a speech by Peter Lewis in 1985 has since been noticed, and Ashton appears to have arrived at the phrase independently [7].",
+    "Growth has been great but less than forecast. One industry estimate gave 16,600 million connected devices in 2023, whereas an earlier projection had expected 30,000 million by 2025 [7]. The more important question is who looks after them. A telephone is updated by its maker and replaced every few years. A camera or router costing a few tens of dollars may operate for a decade, made by a company that has no continuing income from it and may have ceased to exist.",
+    "The malicious program called Mirai, identified in August 2016, exploited this condition. It searched for connected cameras and home routers which still accepted the user names and passwords set at the factory, and it carried a list of more than 60 such combinations. The captured devices were used to flood chosen targets with traffic. An attack on a journalist's site on 20 September reached 620 gigabits per second, and one on 21 October against Dyn, a company providing domain name service, made many well-known sites unreachable [11]. The owners of the cameras lost little and generally noticed nothing. This is a clear instance of an external cost, meaning a harm that falls on people outside the transaction. Neither buyer nor seller had a reason to pay for prevention, which is why the remedy has been sought in regulation, such as rules against universal factory passwords.",
+    "The three men who pleaded guilty in December 2017 to offences connected with Mirai were sentenced to probation and community service [11]. The disproportion between the resources of the authors and the scale of the effect is characteristic of a network in which millions of identical machines share an identical fault. It is the reverse side of the economies described in section three."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: electricity, water and forecasts",
+   "blocks": [
+    "A data centre turns nearly all the electricity it consumes into heat, first in the computers and then in the plant that removes the heat. The usual measure of the second part is power usage effectiveness.",
+    {
+     "eq": "PUE = E_total / E_IT",
+     "where": "E_total is the energy entering the facility in a given period and E_IT the part delivered to computing equipment; a value of 1 would mean no overhead"
+    },
+    "Google reports an average of 1.09 for its large sites in 2025, against 1.20 for the six it first reported in 2008. It cites a survey in which the average for the whole industry was 1.54 [10]. For computing equipment drawing 100 megawatts throughout the year, the overhead is 9 megawatts in the first case and 54 in the last. The difference of 45 megawatts amounts to about 394 gigawatt-hours a year. On this evidence the movement of work from small machine rooms to large ones has saved a great deal of energy.",
+    "The ratio must nevertheless be read with care. It says nothing about whether the computers are doing anything useful. An idle server improves the figure if it draws more power while the cooling is unchanged. The ratio does not show where the electricity comes from, and it does not include water. Evaporative cooling uses less electricity than mechanical refrigeration but consumes water on the site, while air cooling saves water on the site and requires more electricity, whose generation may itself use water elsewhere [9]. A company can thus improve one published measure while another gets worse.",
+    "For totals, the most frequently quoted source is the International Energy Agency. It estimated that data centres used about 415 terawatt-hours in 2024, roughly 1.5 per cent of the world's electricity, and projected about 945 terawatt-hours in 2030 [9]. The first figure corresponds to an average power of 47 gigawatts. The projection implies growth of nearly 15 per cent a year for six years. Water consumption has been put at about 560,000 million litres a year [9].",
+    {
+     "table": {
+      "caption": "Published estimates of electricity use by data centres [8, 9]",
+      "head": [
+       "Area and year",
+       "Estimate",
+       "Nature of figure"
+      ],
+      "rows": [
+       [
+        "United States, 2014",
+        "58 TWh",
+        "retrospective model"
+       ],
+       [
+        "United States, 2023",
+        "176 TWh (4.4% of national use)",
+        "retrospective model"
+       ],
+       [
+        "United States, 2028",
+        "325 to 580 TWh (6.7 to 12%)",
+        "projected range"
+       ],
+       [
+        "World, 2024",
+        "about 415 TWh (1.5% of world use)",
+        "model"
+       ],
+       [
+        "World, 2030",
+        "about 945 TWh",
+        "central projection"
+       ]
+      ]
+     }
+    },
+    "The American figures were prepared by the Lawrence Berkeley National Laboratory and published by the Department of Energy in December 2024 [8]. They describe a load that had tripled in nine years, an average increase of 13 per cent a year. The range for 2028 is more informative than its midpoint, because the upper value is 1.8 times the lower and the date was then only four years away.",
+    "Why is there so much uncertainty about buildings that everybody can see? Operators treat consumption as confidential. Most published totals must therefore be calculated from estimated shipments of equipment, assumed power and assumed use, and different assumptions give different answers. Other estimates for the same recent years differ from the Agency's by hundreds of terawatt-hours [9]. Definitions vary as well, since some totals include the making of digital currency, the networks or the small machine rooms of ordinary firms, and others do not.",
+    "Behind the figures lies a disagreement about how to project. One school recalls that alarming forecasts have been made before and proved wrong, because efficiency improved and work moved to better facilities. Google, for example, reports more than three times as much computation for each unit of energy in 2025 as five years earlier [10]. The other school answers that those savings were in part a single gain, from closing inefficient rooms and filling idle servers, and cannot be repeated once the work has moved. In the United States large specialised facilities already accounted for 74 per cent of server energy in 2023 [9]. They add that artificial intelligence creates a new kind of demand. Training a large model occupies thousands of processors at nearly full power for weeks, and each later use requires further computation.",
+    "There is also the old question whether greater efficiency reduces consumption at all. If computing becomes cheaper, more will be used, and total consumption may rise although each operation needs less. Both effects are real. Their balance depends on how much additional use there is, and that cannot be deduced from engineering. What can be said is that a world share of 1.5 per cent hides a strong local concentration. A new facility may require as much power as a town, in a district whose grid was planned decades ago, and the resulting difficulties of supply and price appear there long before they are visible in world statistics."
+   ]
+  },
+  {
+   "heading": "How good is the comparison with electricity?",
+   "blocks": [
+    "The comparison with public electricity supply has guided discussion of this industry since its beginning, and it explains a good deal. In both cases private plant was replaced by central plant because of scale and because the demands of different customers do not coincide. In both, a fixed investment by the user became a running cost, and new businesses arose that could not have afforded plant of their own.",
+    "It is misleading in three respects. First, electricity is uniform. A motor does not need to be redesigned when the supplier changes, but a program may [2]. Second, a kilowatt-hour contains no information about the person who consumes it. A computing service holds the customer's correspondence, accounts and medical records, and the relation is one of custody and not merely of supply. Third, electricity companies were in most countries placed under public regulation, with obligations to serve and controlled prices, once their importance had become clear. Cloud providers have so far been governed chiefly by contract.",
+    "Whether the third difference will last is an open question. The failures of 2017 and 2025 affected many organisations that had not known of their dependence. Banks and hospitals are commonly required to show that they could survive the loss of a building or a supplier, and regulators have begun to ask what happens when the supplier is the same for all of them. The arguments for intervention are those once made about power companies. The arguments against it are that the technology is still changing quickly, that customers have benefited from falling costs, and that rules written for three existing giants may protect them from a fourth.",
+    "A final observation concerns the word itself. The outline of a cloud in an engineer's diagram meant that the contents could be ignored for the purpose in hand. That is a legitimate simplification for a person writing a program. It becomes an error if it is taken to mean that the contents do not exist. Behind the symbol are buildings, cables, cooling water, power contracts, and people who sometimes mistype a command."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Infrastructure as a service",
+   "def": "The rental of processing, storage and networking on which customers install their own operating systems and programs."
+  },
+  {
+   "term": "Virtualisation",
+   "def": "The division of one physical computer into several isolated apparent computers that can be assigned to different users."
+  },
+  {
+   "term": "Utilisation",
+   "def": "The proportion of installed capacity that is in use, averaged over a stated period."
+  },
+  {
+   "term": "Elasticity",
+   "def": "The ability to increase or release computing capacity quickly in response to demand."
+  },
+  {
+   "term": "Lock-in",
+   "def": "Dependence on one supplier that arises because the cost of moving data and rewriting programs is high."
+  },
+  {
+   "term": "Correlated failure",
+   "def": "The simultaneous loss of supposedly separate components because they share a cause, such as common software."
+  },
+  {
+   "term": "Power usage effectiveness",
+   "def": "The energy entering a data centre divided by the energy delivered to its computing equipment."
+  },
+  {
+   "term": "Botnet",
+   "def": "A group of devices taken over by malicious software and directed remotely without their owners' knowledge."
+  }
+ ],
+ "check": [
+  {
+   "q": "A firm's owned servers would be 50 per cent utilised on average. Below what rental price does renting become cheaper, by the simple comparison in this chapter?",
+   "a": "Twice the hourly cost of ownership",
+   "wrong": [
+    "Half the hourly cost of ownership",
+    "Exactly the hourly cost of ownership",
+    "Ten times the hourly cost of ownership"
+   ],
+   "why": "The condition is r / c < 1 / U, and 1 / 0.5 is 2, because an owner pays for idle hours as well as busy ones."
+  },
+  {
+   "q": "Why did the formula for redundant copies fail to predict the outage of October 2025?",
+   "a": "The failure was in shared management software, so the copies did not fail independently",
+   "wrong": [
+    "Too few copies of the data had been stored",
+    "The buildings lost electrical power",
+    "The formula applies only to storage"
+   ],
+   "why": "Automatic programs removed the network addresses of a whole service. Machines were intact but could not be found."
+  },
+  {
+   "q": "What does a power usage effectiveness of 1.5 mean?",
+   "a": "For each unit of energy used by computers, half a unit is used by the rest of the facility",
+   "wrong": [
+    "Half of the servers are idle",
+    "The facility uses 1.5 per cent of national electricity",
+    "Computers are 1.5 times as efficient as average"
+   ],
+   "why": "Total energy is 1.5 times the energy delivered to computing equipment, so the overhead is 0.5."
+  },
+  {
+   "q": "Why was the Mirai program able to capture so many devices?",
+   "a": "Many still accepted passwords set at the factory",
+   "wrong": [
+    "Their owners had deliberately offered them for hire",
+    "It could break modern encryption",
+    "They were all owned by one cloud provider"
+   ],
+   "why": "It tried a list of common factory credentials against connected cameras and routers whose owners had never changed them."
+  }
+ ],
+ "discussion": [
+  "Should the largest cloud providers be regulated as public utilities, and which obligations would be appropriate?",
+  "Who ought to bear the cost of keeping an inexpensive connected device secure for the whole of its working life?",
+  "What information about electricity and water should operators of data centres be required to publish, and what legitimate reasons might they have to object?"
+ ],
+ "sources": [
+  {
+   "title": "The NIST Definition of Cloud Computing (SP 800-145, 2011)",
+   "publisher": "National Institute of Standards and Technology",
+   "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf"
+  },
+  {
+   "title": "Above the Clouds: A Berkeley View of Cloud Computing (M. Armbrust and others, 2009)",
+   "publisher": "University of California, Berkeley, Technical Report UCB/EECS-2009-28",
+   "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2009/EECS-2009-28.pdf"
+  },
+  {
+   "title": "Amazon Web Services",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Amazon_Web_Services"
+  },
+  {
+   "title": "Summary of the Amazon S3 Service Disruption in the Northern Virginia Region (2017)",
+   "publisher": "Amazon Web Services",
+   "url": "https://aws.amazon.com/message/41926/"
+  },
+  {
+   "title": "Summary of the Amazon DynamoDB Service Disruption in the Northern Virginia Region (2025)",
+   "publisher": "Amazon Web Services",
+   "url": "https://aws.amazon.com/message/101925/"
+  },
+  {
+   "title": "History of the Computer Science Department Coke Machine",
+   "publisher": "Carnegie Mellon University",
+   "url": "https://www.cs.cmu.edu/~coke/history_long.txt"
+  },
+  {
+   "title": "Internet of things",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Internet_of_things"
+  },
+  {
+   "title": "DOE Releases New Report Evaluating Increase in Electricity Demand from Data Centers (2024)",
+   "publisher": "US Department of Energy",
+   "url": "https://www.energy.gov/articles/doe-releases-new-report-evaluating-increase-electricity-demand-data-centers"
+  },
+  {
+   "title": "Data center",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Data_center"
+  },
+  {
+   "title": "Power Usage Effectiveness",
+   "publisher": "Google Data Centers",
+   "url": "https://datacenters.google/efficiency/"
+  },
+  {
+   "title": "Mirai (malware)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mirai_(malware)"
+  },
+  {
+   "title": "Report: video accounted for 65 per cent of Internet traffic in 2022 (on Sandvine's Global Internet Phenomena Report)",
+   "publisher": "Tubefilter",
+   "url": "https://www.tubefilter.com/2023/01/20/sandvine-video-data-bandwidth-internet-traffic-report-streaming-video-youtube-netflix/"
+  }
+ ]
+}

@@ -1,0 +1,341 @@
+{
+ "n": 17,
+ "title": "Security on an Open Network: Public-Key Cryptography, Malicious Code and the Economics of Defence",
+ "when": "1970s – today",
+ "abstract": "The Internet was designed to deliver packets between cooperating institutions, and it carries no built-in proof of who sent a message or whether it was altered. This chapter asks how security was added afterwards, and why the result remains incomplete. It follows two lines of development. The first is mathematical: the discovery of public-key cryptography, made secretly in Britain and openly in the United States during the 1970s, and its use in the protocol that now protects most web traffic. The second is practical: the spread of self-propagating programs, the neglect of software repair, and the failure of institutions trusted to vouch for identity. The evidence suggests that the cryptography has generally been the strongest part of the system. The weaker parts have been implementation, administration and incentives, because those able to prevent a failure are often not those who pay for it. The chapter closes with two unsettled questions, state access to encrypted communications and the replacement of present algorithms before quantum computers threaten them.",
+ "sections": [
+  {
+   "heading": "An architecture without identity",
+   "blocks": [
+    "The Internet Protocol asks very little of the networks it joins. A packet carries a source address and a destination address, and routers forward it by examining the second. Nothing in this procedure establishes that the first is true. Early electronic mail worked in the same spirit, since the sending computer simply declared who the author was. These were reasonable economies in a research network of a few dozen sites, where the machines stood in guarded rooms and most users could be identified by a telephone call to their institution.",
+    "It would be wrong, however, to suppose that nobody noticed the weakness. In December 1973 Robert Metcalfe, then at Xerox's Palo Alto Research Center, circulated a short memorandum, RFC 602, under the title \"The Stockings Were Hung by the Chimney with Care\" [1]. He gave three reasons for concern. Sites used to controlling physical entry to a computer room had not taken precautions against remote users, and many people still chose passwords that were easy to guess. The terminal servers that admitted callers by telephone asked for no identification. And there was a culture in which breaking into a system was regarded as an entertaining challenge. Metcalfe reported that two major host computers had recently been crashed in suspicious circumstances, and that a third had lost its administrator password to two high school students in Los Angeles [1].",
+    "The memorandum matters for the history because it separates three problems which are still distinct. One is the behaviour of people, who choose convenience. The second is the design of an access point which does not ask who is calling. The third is motive. A mathematical method can address the second, but can do little about the others. Metcalfe's guess was that serious violations were more numerous than anyone knew and were increasing [1].",
+    "Why, then, was so little done? Part of the answer lies in the principle that the network should be simple and that demanding functions should be performed by the computers at its edges. On that view security was a matter for hosts. A further part lies in the state of knowledge. In 1973 there was no published method by which two computers with no earlier contact could establish a secret between them. Any general scheme of encryption would have needed a secure system for distributing keys to every pair of correspondents, and that was a task beyond the means of a research project.",
+    "Computer security is conventionally divided into three aims. Confidentiality means that only the intended parties can read the data. Integrity means that alteration can be detected. Availability means that the service can be used when needed. Authentication, the process of verifying a claimed identity, supports all three. The distinction is useful because the measures are not interchangeable. Encryption gives confidentiality, but does nothing for a hospital whose computers have been locked by an intruder, as section seven shows [3]."
+   ]
+  },
+  {
+   "heading": "The key distribution problem",
+   "blocks": [
+    "All cryptography before the 1970s, so far as was publicly known, required the communicating parties to share a secret beforehand. The secret might be a codebook, the setting of a machine or a string of digits, but it had to travel by some route that an enemy could not observe. James Ellis of the British signals intelligence agency GCHQ described the assumption in January 1970. It was \"generally regarded as self-evident\", he wrote, that some initial information must be known to the sender and recipient and kept from the interceptor [5].",
+    "Whitfield Diffie and Martin Hellman of Stanford University posed the same question in 1976 from a commercial direction. Private conversation between strangers was an ordinary event in business, they observed, and it was unrealistic to expect first contacts to wait while keys were sent by courier or registered mail. The cost and delay were \"a major barrier to the transfer of business communications to large teleprocessing networks\" [4]. The difficulty also grows faster than the network. If each pair of users needs its own key, the number of keys is given by a simple formula.",
+    {
+     "eq": "K = n(n − 1) / 2",
+     "where": "K is the number of separate secret keys needed and n the number of users, when every pair must be able to communicate privately"
+    },
+    "Fifty users need 1,225 keys, which a careful administrator could manage. One million users need 499,999,500,000, or about half a trillion. The usual remedy was a trusted centre that shared a key with every subscriber and issued temporary keys for each conversation. This reduces the number of keys to n, but creates an office which can read everything and whose failure stops all secure traffic. The need was therefore for a method in which the information exchanged beforehand could be public.",
+    "Ellis had already shown that the assumption was false, although only in principle. His starting point was a wartime Bell Telephone Laboratories proposal, reported in October 1944, for protecting speech on a short line. The recipient added noise to the line, and only the recipient could subtract it. An interceptor connected at the same point heard the mixture and could not separate it [5]. The essential feature was that the recipient took an active part in the encipherment. Ellis then constructed a digital equivalent from three enormous look-up tables. He was exact about its standing: the demonstration had \"only the status of an existence theorem\", and showed that such a system was theoretically possible, not that a practical form existed [5]. He called the idea non-secret encryption."
+   ]
+  },
+  {
+   "heading": "Exponentiation and the exchange of a secret",
+   "blocks": [
+    "Diffie and Hellman's paper, \"New Directions in Cryptography\", appeared in the IEEE Transactions on Information Theory in November 1976. It made two proposals. The more general was the public-key cryptosystem, in which enciphering and deciphering use different keys and the second cannot feasibly be computed from the first. The authors said plainly that how to build one was a problem \"still largely open\" [4]. The more specific was a complete method by which two people could agree on a secret while every message between them was overheard.",
+    "The method relies on arithmetic with remainders. Let q be a prime number and α a suitable starting number, both public. Each party chooses a private exponent and sends the other the result of raising α to that power and keeping the remainder after division by q.",
+    {
+     "eq": "K = (α^x)^y mod q = (α^y)^x mod q",
+     "where": "q is a public prime, α a public base, x and y the private exponents of the two parties, and K the secret they come to share; mod q means the remainder after dividing by q"
+    },
+    "A small example shows the mechanism, although the numbers are far too small to be secure. Take q = 23 and α = 5. One party chooses x = 6 and sends 5⁶ mod 23, which is 8. The other chooses y = 15 and sends 5¹⁵ mod 23, which is 19. The first computes 19⁶ mod 23 and the second 8¹⁵ mod 23. Both obtain 2. An observer knows 23, 5, 8 and 19, and must recover an exponent from them. This is called the discrete logarithm problem.",
+    "With large numbers the asymmetry becomes extreme. The paper considers a prime of 200 bits. Computing a public value takes at most 400 multiplications, while the best attack they allowed for would need about 2¹⁰⁰, or roughly 10³⁰, operations [4]. The authors were careful about what they had shown. If discrete logarithms were easy, the system would be broken. They had no proof of the converse, that difficult logarithms made it secure, although they could see no other line of attack [4]. This has been the ordinary condition of public-key cryptography since. Its security rests on problems which many capable people have failed to solve, not on proof that no solution exists.",
+    "The paper also described a related contribution. Ralph Merkle had independently studied how to distribute keys over an insecure channel, and had a method in which the attacker's cost rose as the square of the legitimate users' cost. It required so many potential keys to be transmitted that ratios of only about 10,000 to 1 were practical on the links of the day [4]. That margin was small, but the conceptual step was the same.",
+    "One defect must be noted, since much later engineering exists to correct it. The exchange proves nothing about identity. Two parties will certainly share a secret with whoever answered, but that may be an intermediary who has made separate exchanges with each of them and passes messages between the two. The paper's answer was a public file, in which each user's value would be recorded after a single appearance in person [4]. The practical difficulty of building a trustworthy public file for the whole world is the subject of section five."
+   ]
+  },
+  {
+   "heading": "Factoring as a foundation",
+   "blocks": [
+    "Ronald Rivest, Adi Shamir and Leonard Adleman of the Massachusetts Institute of Technology supplied the missing cryptosystem. They acknowledged that Diffie and Hellman's article had motivated them, \"since they presented the concept but not any practical implementation\" [6]. Their method, known by their initials as RSA, was publicly described in 1977 [7]. A message is represented as a number, raised to a public power, and reduced to its remainder modulo a public number n. That number is the product of two large primes, which are kept secret.",
+    {
+     "eq": "C = M^e mod n;  M = C^d mod n;  e × d ≡ 1 (mod (p − 1)(q − 1))",
+     "where": "M is the message as a number, C the ciphertext, n = p × q the public modulus, e the public exponent and d the private exponent; ≡ means that the two sides leave the same remainder"
+    },
+    "The authors' own illustration can be checked with a calculator. They took p = 47 and q = 59, so that n = 2,773 and (p − 1)(q − 1) = 46 × 58 = 2,668. With d = 157, the matching public exponent is e = 17, because 17 × 157 = 2,669, which is one more than 2,668. The first pair of letters in their sample sentence was encoded as 920. Raising 920 to the 17th power and taking the remainder modulo 2,773 gives 948, and raising 948 to the 157th power returns 920 [6].",
+    "The same operations run in the other order give a digital signature. If the holder of the private key applies d to a message, anyone can apply the public exponent and recover it, and nobody else could have produced it. The paper stressed that this is stronger than ordinary authentication, because the recipient can convince a third party, a \"judge\", that the sender signed [6]. Commerce needed this as much as it needed secrecy.",
+    "The security of the method depends partly on the difficulty of finding p and q from n. The authors presented estimates for the fastest algorithm they knew, on a computer performing one operation each microsecond. They recommended a modulus of about 200 decimal digits [6].",
+    {
+     "table": {
+      "caption": "Estimated work to factor a number with the fastest method known to the authors of RSA, at one operation per microsecond [6]",
+      "head": [
+       "Length of n (decimal digits)",
+       "Operations",
+       "Time"
+      ],
+      "rows": [
+       [
+        "50",
+        "1.4 × 10¹⁰",
+        "3.9 hours"
+       ],
+       [
+        "75",
+        "9.0 × 10¹²",
+        "104 days"
+       ],
+       [
+        "100",
+        "2.3 × 10¹⁵",
+        "74 years"
+       ],
+       [
+        "200",
+        "1.2 × 10²³",
+        "3.8 × 10⁹ years"
+       ],
+       [
+        "300",
+        "1.5 × 10²⁹",
+        "4.9 × 10¹⁵ years"
+       ],
+       [
+        "500",
+        "1.3 × 10³⁹",
+        "4.2 × 10²⁵ years"
+       ]
+      ]
+     }
+    },
+    "Later experience shows how such a table should be read. In 2020 a number of 250 digits, or 829 bits, was factored with about 2,700 years of computing on a single processor core, divided among many machines [7]. The formula behind the table, applied to 250 digits, gives about 1.9 × 10²⁶ operations and nearly six trillion years. Faster computers explain only part of the difference, since better algorithms explain much of the rest. The estimate had been correct for the method that was known. It could not allow for a method that was not. Minimum recommendations have accordingly risen to 2,048 bits, or 617 digits [7].",
+    "Mathematical strength is also not sufficient. A key made from badly chosen random numbers may share a prime with another key, and the simple procedure for finding a common divisor then exposes both. A study in 2012 broke about 0.2 per cent of the public keys it had collected in this way [7]. Other attacks have used the time taken by a decryption, or the error messages that a server returned [7]. In each case the theorem was sound and the machine that embodied it was not."
+   ]
+  },
+  {
+   "heading": "From theorem to padlock: certificates and the handshake",
+   "blocks": [
+    "Public-key operations are slow in comparison with conventional ciphers. The authors of RSA already suggested using their method to deliver a key for a conventional cipher, which would then protect the messages themselves [6]. Every widely used web connection still follows this hybrid plan. The protocol concerned, Transport Layer Security or TLS, descends from the Secure Sockets Layer created at Netscape in the 1990s for commercial use of the Web. Version 1.3 was published by the Internet Engineering Task Force in August 2018 [8].",
+    "The specification promises three properties to an application. The server is always authenticated, and the client may be. Data sent after the connection is established is visible only to the endpoints. It cannot be altered without detection [8]. The specification is equally clear about a limit. The length of the data is not hidden, so an observer can still learn something from the quantity and pattern of traffic unless it is padded [8]. The addresses of the computers are visible too, because routers must read them.",
+    "The most significant change in version 1.3 was a removal. In the older arrangement, a client could encipher a secret with the server's long-lived RSA key. Anyone who recorded such traffic, and obtained the server's private key years afterwards, could then read all of it. The new version abolished static RSA key exchange and requires a temporary Diffie-Hellman exchange [8]. The temporary values are discarded, and the long-lived key is used only for signing. This is called forward secrecy. It changes the consequence of a stolen key from the loss of an entire archive to the ability to impersonate the server until the theft is noticed.",
+    "Version 1.3 also completes its ordinary negotiation in one round trip between client and server, where a full negotiation in the previous version needed two. On a path with a round-trip time of 100 milliseconds this saves a tenth of a second at the start of each new connection. A further option, called zero round-trip or 0-RTT, permits a returning client to send data immediately. The specification warns that such data lacks forward secrecy and may be replayed by an attacker [8]. This is a clear example of performance bought with a defined loss of security, and it is documented so that designers can decide where the exchange is acceptable.",
+    "There remains the question of identity. Rivest, Shamir and Adleman foresaw that an intruder might forge messages pretending to come from the public file, and proposed that the file should sign every entry it sent out, with its own key delivered to each user in person [6]. The Web adopted a commercial version of that idea. A certificate is a signed statement that a particular public key belongs to a particular domain name. It is signed by a certificate authority, and browsers and operating systems are delivered with a list of the authorities they accept. In place of one public file there are many, any one of which can vouch for almost any name. The arrangement is as strong as its weakest member.",
+    "The Dutch authority DigiNotar demonstrated the point in 2011. On 10 July an intruder used its systems to issue a false certificate for Google. The company detected an intrusion on 19 July but did not disclose it. The false certificate came to public notice at the end of August, when it appeared on the networks of several Iranian Internet providers. At least 531 false certificates had been issued, and investigators identified about 300,000 Iranian users of Google's mail service as the main target [9]. Browser makers withdrew their trust. Dutch public services which depended on the company were disrupted, the government took over its operations on 3 September, and it was declared bankrupt on 20 September [9]. No cipher had been broken. An organisation had been, and its silence made the damage worse.",
+    "A certificate is also easily misunderstood. It establishes that a browser is connected to the holder of a domain name. It does not establish that the holder is honest. A fraudulent site with a plausible name can obtain a valid certificate for that name, and its connection to the victim will be properly encrypted. The method therefore defeats interception but not impersonation by suggestion, known as phishing, in which the victim is persuaded to deal with the wrong party. Metcalfe's first problem, human behaviour, remains outside the scope of the mathematics."
+   ]
+  },
+  {
+   "heading": "Code that spreads: the arithmetic of a worm",
+   "blocks": [
+    "Malicious software, or malware, is usually classified by how it spreads and what it does. A virus attaches itself to another program or document and depends on that being shared and run. A worm copies itself from machine to machine over a network without help. A Trojan horse is presented as something useful. Ransomware is defined by its purpose, which is to make files unusable and demand payment. The classes overlap, since a worm may deliver ransomware.",
+    "Worms are especially revealing about the Internet because their growth is limited only by the network itself. While nearly all vulnerable machines are still uninfected, each infected machine finds new ones at a constant rate, and the number grows exponentially.",
+    {
+     "eq": "N(t) = N₀ × 2^(t / T)",
+     "where": "N(t) is the number of infected machines after time t, N₀ the number at the start and T the doubling time; valid only while few of the vulnerable machines have been reached"
+    },
+    "The worm called Slammer or Sapphire, released shortly before 05:30 UTC on 25 January 2003, was measured with unusual care. It exploited a fault in a Microsoft database product and fitted into a single packet, so an infected machine did not have to wait for replies. In its first minute the infected population doubled about every 8.5 seconds. Within three minutes it was generating more than 55 million probes per second. At least 75,000 machines were infected, and over 90 per cent of the vulnerable machines had been reached within ten minutes [2].",
+    "A calculation explains why human reaction was irrelevant. To grow from one machine to 75,000 requires log₂ 75,000, or about 16.2, doublings. At 8.5 seconds each this is 138 seconds, or 2.3 minutes. The real outbreak took longer, because the traffic saturated network links and because fewer uninfected machines remained to be found. Even so, the epidemic was effectively complete before an administrator could have been woken, briefed and given access to a console.",
+    "The worm carried no destructive instructions. The harm came from congestion and from database servers going out of service, and included cancelled flights and failures of cash machines [2]. The flaw had been discovered in July 2002, and Microsoft had released a correction before the worm appeared [2]. The lesson is uncomfortable. Defence against a fast worm cannot begin when the worm does. It must consist of measures already in place, such as repair, filtering by firewalls that refuse unnecessary traffic, and the separation of networks so that one failure does not become general."
+   ]
+  },
+  {
+   "heading": "Repair as an institutional problem",
+   "blocks": [
+    "If corrections exist, why are they not applied? The best evidence comes from inquiries into actual failures. On 12 May 2017 the ransomware called WannaCry reached many countries, and among its victims were hospitals and general practices of the National Health Service in England. The National Audit Office, which examines public spending for Parliament, reported on the episode in October of that year [3].",
+    {
+     "table": {
+      "caption": "Effects of WannaCry on the National Health Service in England, as reported in October 2017 [3]",
+      "head": [
+       "Measure",
+       "Figure"
+      ],
+      "rows": [
+       [
+        "Hospital and other trusts affected",
+        "at least 81 of 236 (34%)"
+       ],
+       [
+        "Other health organisations infected",
+        "603, including 595 general practices"
+       ],
+       [
+        "Appointments recorded as cancelled",
+        "6,912"
+       ],
+       [
+        "Appointments estimated to have been cancelled",
+        "more than 19,000"
+       ],
+       [
+        "Emergency departments that diverted patients",
+        "5"
+       ],
+       [
+        "Organisations known to have paid the ransom",
+        "none"
+       ]
+      ]
+     }
+    },
+    "The figures were less instructive than the chronology. In 2014 the Department of Health and the Cabinet Office had written to trusts saying that they needed robust plans to move away from old software by April 2015. The Department was warned of the risk of cyber attack a year before the outbreak, and gave no formal written response until July 2017, after it had happened. In March and April 2017 the service's digital agency had issued critical alerts telling organisations to install the relevant correction [3]. The infected organisations had unpatched or unsupported systems. The auditors were also told that proper management of the firewalls facing the Internet would have protected organisations even if they had not patched [3].",
+    "The outbreak was contained because a security researcher activated a so-called kill switch, a domain name that the program consulted before it acted. Of the 37 trusts locked out of their devices, 32 were in two regions that had been struck before this happened [3]. The outcome therefore depended to a considerable extent on the time of day and on the initiative of someone outside the health service. The Department could not state what the disruption had cost [3].",
+    "There are legitimate reasons for delay. A hospital scanner may be certified only with a particular version of its software, and an update may stop a clinical program from working. Large organisations often lack a full list of the machines they own. Testing costs money at once, while the benefit is an event that does not occur. These reasons explain the neglect without removing it, and they point to management and budgets more than to technical ignorance.",
+    "Vendors have made repair more routine by automatic updating and by paying outsiders who report faults privately, an arrangement known as a bug bounty. Payment recognises that independent researchers have a valuable product to sell and that a vendor is not the only possible customer. That observation leads directly from engineering to economics."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: incentives, credit and state access",
+   "blocks": [
+    "In 2001 the Cambridge computer scientist Ross Anderson argued that insecurity was \"at least as much due to perverse incentives\" as to inadequate technique [10]. His central example was fraud involving cash machines. In the United States a bank had to prove that a customer who disputed a withdrawal was wrong. In Britain, Norway and the Netherlands the customer had to prove that the bank was. American banks suffered less fraud although they spent less on security, because the party able to improve the system was the one that lost money when it failed [10]. By the same reasoning, a computer owner has little motive to pay for protection when the principal victim of an infected machine is somebody else.",
+    "Anderson extended the argument to the market. Buyers cannot distinguish secure software from insecure software, so they will not pay more for it, and sellers who invest in quality are undercut. Where the first successful product captures the market, it is rational to release early and repair later [10]. Critics of a purely economic account may reply that some faults persist even where incentives are good, because complex programs exceed anyone's capacity to verify them. The two explanations are compatible, and the proportion between them is what is disputed.",
+    "His calculation of the advantage of attack deserves a careful look. Suppose that a product contains one million faults, each of which would be found on average once in a thousand million hours of testing. An attacker who tests for 1,000 hours a year will find about one. A defender with 10 million hours a year finds many more, but the probability that these include the attacker's particular fault is small. The paper prints 100,000 faults found and a probability of 10 per cent [10]. The stated inputs in fact give 10,000 and about 1 per cent, since 10⁷ hours divided by 10⁹ is 0.01. The slip does not damage the argument, and the corrected figure makes it stronger. The more serious objection concerns the assumption that faults are found at random. If different searchers tend to find the same ones, the defender's work is worth considerably more.",
+    "A second debate concerns credit. Clifford Cocks, a mathematician at GCHQ, described a system equivalent to RSA in an internal document of 1973, four years before the American publication. It remained classified until 1997 and was never deployed [7]. Ellis's paper of 1970 is earlier still, but proves only possibility [5]. If priority belongs to whoever first had the idea, it belongs to the British group. If invention includes disclosure, criticism and use, the argument for the Americans is strong, because the secret work contributed nothing to the public system. Most accounts now acknowledge both. The case is a useful warning about histories which rely on publications alone, since secret institutions leave no trace in them until they choose to do so.",
+    "The third debate is political. Police and intelligence agencies in several countries have asked that communications systems should be built so that encrypted material can be recovered under legal authority. In 2015 fifteen specialists, among them Diffie, Rivest and Anderson, examined such proposals in a report called \"Keys Under Doormats\" [11]. They stated that they took no issue with lawful surveillance orders as such. Their objections were that access would require abandoning forward secrecy, would add complexity that produces faults, and would create stores of keys attractive to attackers. They added the question of jurisdiction, because a facility made for one government would be demanded by others [11]. They could point to a precedent. For ten months in 2004 and 2005 unknown persons used the lawful interception functions in a telephone switch belonging to Vodafone Greece to listen to about 100 senior members of the Greek government, including the Prime Minister [11].",
+    "The opposing position is also substantial. Officials argue that a warrant which cannot be carried out leaves serious crimes unsolved, and that private companies should not decide the limits of public investigation. The authors of the report replied that agencies had gained more from the growth of digital records than they had lost to encryption, and that similar predictions of blindness in the 1990s had not been fulfilled [11]. Part of the disagreement is empirical, about the number of cases affected. Another part concerns values, and technical evidence cannot settle that. What engineers can say with some confidence is that no known design admits only authorised people."
+   ]
+  },
+  {
+   "heading": "Changing the foundations",
+   "blocks": [
+    "Both Diffie-Hellman and RSA depend on problems for which Peter Shor described an efficient quantum algorithm in 1994 [7]. A quantum computer large enough to run it on real keys was not publicly known to exist when the sources for this chapter were written, and estimates of when one might appear vary widely. Some experts have suggested that it could be within a decade [12]. The threat is not postponed until then, however. Traffic recorded today can be stored and deciphered later, so information that must remain secret for twenty years needs protection against the computers of twenty years hence. Forward secrecy does not help, since the recorded temporary exchange would itself be solved.",
+    "The American standards agency NIST began a public selection process in 2015. It assessed 82 algorithms from 25 countries and on 13 August 2024 issued three final standards [12]. FIPS 203 specifies ML-KEM, for establishing keys. FIPS 204 specifies ML-DSA, for signatures. Both rest on the mathematics of lattices. FIPS 205 specifies SLH-DSA, a signature method that uses a different approach based on hash functions and is intended as a reserve should ML-DSA prove vulnerable [12]. The reserve is a deliberate piece of policy. It concedes that the new problems have been studied for a shorter time than factoring, and that confidence in them could be misplaced.",
+    "The process differs strikingly from the events of the 1970s. The British discovery was made in secret, by three or four people, and had no public effect. The post-quantum standards were proposed openly, attacked openly over several years, and published with instructions for use. NIST advised administrators to begin the change at once, because complete integration takes time [12]. Earlier transitions support that advice. Obsolete methods survive for years in equipment that nobody has listed, for the same institutional reasons that left hospital computers unrepaired.",
+    "The record of half a century therefore permits a guarded conclusion. Cryptography has given an open network something that Ellis's contemporaries thought impossible: private and verifiable communication between strangers. It did so without changing the network, by placing the work at the edges. But it moved trust and did not abolish it. Users now rely on the authorities who sign certificates, the companies that write and repair the software, the administrators who install it, and their own judgement about whom they are dealing with. Most serious failures have occurred in those places."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Public-key cryptography",
+   "def": "A family of methods in which one key is published and a different, mathematically related key is kept private."
+  },
+  {
+   "term": "Discrete logarithm problem",
+   "def": "The task of finding the exponent x when a base, a prime modulus and the remainder of the base raised to the power x are known."
+  },
+  {
+   "term": "Digital signature",
+   "def": "A value computed with a private key that lets anyone holding the public key verify who approved a message and that it has not been altered."
+  },
+  {
+   "term": "Certificate authority",
+   "def": "An organisation trusted by browsers to sign statements linking a public key to a domain name or other identity."
+  },
+  {
+   "term": "Forward secrecy",
+   "def": "The property that later theft of a long-lived key does not reveal the content of earlier recorded sessions."
+  },
+  {
+   "term": "Worm",
+   "def": "A program that copies itself from one computer to another across a network without needing a person to run it."
+  },
+  {
+   "term": "Ransomware",
+   "def": "Malicious software that makes files or systems unusable and demands payment for restoring them."
+  },
+  {
+   "term": "Exceptional access",
+   "def": "A designed means by which authorities could obtain the readable content of communications that are otherwise encrypted."
+  },
+  {
+   "term": "Post-quantum cryptography",
+   "def": "Methods that run on ordinary computers but are designed to resist attack by quantum computers as well."
+  }
+ ],
+ "check": [
+  {
+   "q": "What did the exchange published by Diffie and Hellman in 1976 not provide by itself?",
+   "a": "Proof of the identity of the other party",
+   "wrong": [
+    "A secret shared by both parties",
+    "Resistance to a listener who hears every message",
+    "A way to work without a prior shared key"
+   ],
+   "why": "The exchange creates a secret with whoever answers, so an intermediary could take part unless the public values are authenticated."
+  },
+  {
+   "q": "Why did TLS 1.3 remove key exchange based on a server's long-lived RSA key?",
+   "a": "Later theft of that key would expose previously recorded traffic",
+   "wrong": [
+    "RSA signatures had been proved insecure",
+    "Certificate authorities refused to support it",
+    "It could not be combined with conventional ciphers"
+   ],
+   "why": "Temporary Diffie-Hellman values are discarded after use, which gives forward secrecy. RSA may still be used for signing."
+  },
+  {
+   "q": "What does the DigiNotar case of 2011 chiefly illustrate?",
+   "a": "One compromised certificate authority can undermine trust in many sites",
+   "wrong": [
+    "Factoring had become easy for criminals",
+    "Worms spread faster than people can respond",
+    "Free certificates are less secure than paid ones"
+   ],
+   "why": "The intruder obtained valid signatures from a trusted organisation, and no encryption algorithm was broken."
+  },
+  {
+   "q": "In Anderson's account, why did American banks suffer less cash machine fraud than British ones?",
+   "a": "They bore the burden of proof and the loss in disputes",
+   "wrong": [
+    "They spent far more on security",
+    "Their customers chose longer passwords",
+    "Their machines were not connected to networks"
+   ],
+   "why": "Liability rested with the party able to improve the system, so the money that was spent was spent effectively."
+  }
+ ],
+ "discussion": [
+  "Should software producers be legally liable for losses caused by faults they knew about, and how might liability affect small firms and volunteers who publish free software?",
+  "Does the ten-month interception in Greece show that exceptional access is unworkable, or only that one system was badly administered?",
+  "How should credit for an invention be divided between those who made it first in secret and those who published it later?"
+ ],
+ "sources": [
+  {
+   "title": "The Stockings Were Hung by the Chimney with Care (RFC 602, 1973)",
+   "publisher": "RFC Editor",
+   "url": "https://www.rfc-editor.org/rfc/rfc602"
+  },
+  {
+   "title": "The Spread of the Sapphire/Slammer Worm (2003)",
+   "publisher": "CAIDA, University of California San Diego",
+   "url": "https://www.caida.org/catalog/papers/2003_sapphire/"
+  },
+  {
+   "title": "Investigation: WannaCry cyber attack and the NHS (2017)",
+   "publisher": "National Audit Office, United Kingdom",
+   "url": "https://www.nao.org.uk/reports/investigation-wannacry-cyber-attack-and-the-nhs/"
+  },
+  {
+   "title": "New Directions in Cryptography (W. Diffie and M. Hellman, 1976)",
+   "publisher": "IEEE Transactions on Information Theory, copy at Stanford University",
+   "url": "https://ee.stanford.edu/~hellman/publications/24.pdf"
+  },
+  {
+   "title": "The Possibility of Secure Non-Secret Digital Encryption (J. H. Ellis, 1970)",
+   "publisher": "GCHQ/CESG report, copy at Crypto Cellar",
+   "url": "https://cryptocellar.org/cesg/possnse.pdf"
+  },
+  {
+   "title": "A Method for Obtaining Digital Signatures and Public-Key Cryptosystems (R. Rivest, A. Shamir and L. Adleman)",
+   "publisher": "Massachusetts Institute of Technology",
+   "url": "https://people.csail.mit.edu/rivest/Rsapaper.pdf"
+  },
+  {
+   "title": "RSA cryptosystem",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/RSA_cryptosystem"
+  },
+  {
+   "title": "The Transport Layer Security (TLS) Protocol Version 1.3 (RFC 8446, 2018)",
+   "publisher": "RFC Editor",
+   "url": "https://www.rfc-editor.org/rfc/rfc8446"
+  },
+  {
+   "title": "DigiNotar",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/DigiNotar"
+  },
+  {
+   "title": "Why Information Security is Hard: An Economic Perspective (R. Anderson, 2001)",
+   "publisher": "University of Cambridge Computer Laboratory",
+   "url": "https://www.cl.cam.ac.uk/~rja14/Papers/econ.pdf"
+  },
+  {
+   "title": "Keys Under Doormats: Mandating Insecurity by Requiring Government Access to All Data and Communications (2015)",
+   "publisher": "MIT CSAIL report, copy at schneier.com",
+   "url": "https://www.schneier.com/academic/paperfiles/paper-keys-under-doormats-CSAIL.pdf"
+  },
+  {
+   "title": "NIST Releases First 3 Finalized Post-Quantum Encryption Standards (2024)",
+   "publisher": "National Institute of Standards and Technology",
+   "url": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards"
+  }
+ ]
+}

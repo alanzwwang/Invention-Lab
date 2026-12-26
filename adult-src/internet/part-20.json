@@ -1,0 +1,317 @@
+{
+ "n": 20,
+ "title": "Extending and Governing the Network: Satellite Constellations, Protocol Change, Interplanetary Links and Contested Authority",
+ "when": "Today – the future",
+ "abstract": "Forecasts about the Internet have usually been wrong in detail, so this chapter examines instead the constraints within which its future will be decided. Four are considered. Orbital mechanics determines what a satellite network can offer, and why a low constellation must be large and continually replaced. The installed base determines how quickly protocols can change: the slow adoption of longer addresses and the hardening of older protocols show that success itself obstructs revision. The speed of light determines that communication with other planets needs a different architecture, now moving from experiment into use. Finally, institutions determine who may set rules. The chapter compares decision by rough consensus in the engineering community, the disputed oversight of names and numbers, and the reversals of American policy on equal treatment of traffic. It concludes that the technical design has proved more adaptable than the agreements on which it rests, and that the maintenance of those agreements is the main uncertainty.",
+ "sections": [
+  {
+   "heading": "How to think about a technological future",
+   "blocks": [
+    "In the 1990s several companies proposed to surround the Earth with hundreds of satellites and supply the Internet from orbit. The plans were abandoned after two satellite telephone companies, Iridium and Globalstar, went bankrupt [2]. A careful observer of 2002 might have concluded that the idea was refuted. Twenty years afterwards it was a large industry. Conversely, engineers who designed a new addressing system in the 1990s expected a transition within a decade or so, and a generation later it was still in progress [6].",
+    "Both errors had the same origin. The forecasters considered whether something was technically possible, when the outcome depended on cost, on the equipment already installed and on who would benefit from a change. Satellites succeeded when launching them became cheap. The new addresses succeeded slowly because the old ones could be shared. It is therefore more useful to ask which constraints will operate than to predict a result.",
+    "Some constraints are physical and permanent. A signal cannot exceed the speed of light, and a satellite at a given height must move at a particular speed. Some are economic and shift gradually. Others are institutional, and these can change suddenly when a court gives judgment or a government withdraws. The chapter proceeds in roughly that order, from what cannot be altered to what must be negotiated."
+   ]
+  },
+  {
+   "heading": "Low orbits and their arithmetic",
+   "blocks": [
+    "A communications satellite placed about 35,786 kilometres above the equator circles the Earth in the time the Earth takes to turn, and so appears stationary. Three can serve most of the inhabited world, and a ground antenna can be fixed permanently. The cost is delay. A request passes up and down, and the answer does the same.",
+    {
+     "eq": "t = 4h / c",
+     "where": "t is the least possible time for a request and its answer through one satellite directly overhead, h the height of the satellite and c the speed of light, about 299,800 km per second"
+    },
+    "For h = 35,786 kilometres the result is 0.48 seconds, before any delay in equipment or on the ground. For a satellite at 550 kilometres it is about 0.007 seconds. The real figure for a low network is several times greater, because the satellite is seldom overhead and the signal must still reach its destination, but the difference in kind remains. A conversation or an interactive program suffers noticeably from half a second and hardly at all from a few hundredths.",
+    "Low height has a price in numbers. A satellite at 550 kilometres completes an orbit in about 96 minutes and remains in view from one place for only a few minutes. Continuous service requires another to rise as it sets, everywhere at once. Many of them are at any moment above oceans and deserts, where there are few customers. The capacity of a constellation is spread nearly evenly around the globe, although demand is not, and this is its fundamental inefficiency compared with a cable.",
+    "SpaceX launched its first group of 60 Starlink satellites on 24 May 2019. By October 2026 about 11,150 were in orbit, roughly three quarters of all active satellites able to manoeuvre. Subscribers rose from 1 million in December 2022 to 13.6 million at the end of September 2026 [1].",
+    {
+     "table": {
+      "caption": "Growth of the Starlink service [1]",
+      "head": [
+       "Date",
+       "Reported subscribers"
+      ],
+      "rows": [
+       [
+        "February 2021",
+        "10,000"
+       ],
+       [
+        "December 2022",
+        "1.0 million"
+       ],
+       [
+        "December 2023",
+        "2.3 million"
+       ],
+       [
+        "December 2024",
+        "4.4 million"
+       ],
+       [
+        "December 2025",
+        "8.9 million"
+       ],
+       [
+        "September 2026",
+        "13.6 million (consumer subscribers)"
+       ]
+      ]
+     }
+    },
+    "The figures come from the operator, and the definition in the last line differs slightly from the others. They nevertheless establish that there is a large market. The size of the continuing expense is less often noticed. A filing by the company gave the useful life of a satellite as five to seven years [1]. To keep 11,150 in service with a life of five years, 2,230 must be replaced each year, or about six every day. The network resembles a fleet of vehicles more than a buried cable, which may work for 25 years. It is economic only for an operator with frequent and inexpensive launches, and it is no accident that the first to succeed was a manufacturer of rockets.",
+    "Which customers are best served follows from the geometry. A given satellite has a fixed capacity to divide among those beneath it. In thinly populated country, on ships and in aircraft, there are few to share, and no cable will be laid. In a city the same capacity would be divided among far too many. Low satellites therefore complement the terrestrial network. The great majority of traffic between continents continues to pass through optical fibre, whose capacity is larger by orders of magnitude. For the poorest of those without access, the price of the terminal is often a greater obstacle than coverage.",
+    "Satellites may also have an advantage over long distances. Light travels in glass at about two thirds of its speed in empty space. A signal between points 10,000 kilometres apart needs about 49 thousandths of a second in a perfectly direct fibre. If it is instead raised to a chain of satellites at 550 kilometres, passed between them by laser and brought down again, the path is longer, about 12,000 kilometres, but the time is about 40 thousandths. Actual cables are not direct, so the margin may be greater. The benefit matters to a few users, such as financial traders, and does not alter the comparison of capacity.",
+    "A last consideration is control. A cable system is usually owned by a group of companies and lands in countries whose laws apply to it. A constellation that serves many countries may be owned by one company and licensed by one government. For a district whose other links have been destroyed by a storm or a war, it may be the only means of communication, and the decisions of its owner then have the effect of public policy. Several governments have concluded that they need constellations of their own, and two Chinese projects each propose more than 13,000 satellites [2]."
+   ]
+  },
+  {
+   "heading": "A shared orbit",
+   "blocks": [
+    "Orbits are not owned, but they can be crowded. The European Space Agency's report for 2025 counted about 40,000 objects under regular observation, of which some 11,000 were working satellites. It estimated that more than 1.2 million fragments were larger than a centimetre, which at orbital speed is sufficient to disable a spacecraft, and more than 50,000 larger than 10 centimetres [3]. In the region around 550 kilometres the density of debris able to cause damage was now of the same order as the density of active satellites [3].",
+    "The concern is a chain of consequences. A collision produces fragments, and each fragment makes a later collision more likely. The report stated a wide scientific agreement that the quantity of debris would continue to grow even if all launches ceased, because fragmentation adds pieces faster than the thin upper atmosphere removes them. It concluded that preventing new debris was no longer enough and that existing objects must be brought down [3].",
+    "Low altitude is in part a protection. At 550 kilometres an abandoned satellite descends within several years, whereas at 1,000 kilometres it may remain for centuries. Compliance with rules for disposal has improved. About 90 per cent of rocket bodies in low orbits met the older requirement to re-enter within 25 years, and about 80 per cent the agency's stricter limit of five [3]. The remaining minority matters greatly, because the risk comes chiefly from large derelict objects.",
+    "Astronomers have borne another cost. One study found that the proportion of twilight images crossed by satellite trails at a survey telescope rose from under 0.5 per cent in late 2019 to 18 per cent in August 2021. For the Vera C. Rubin Observatory it was estimated that 30 to 40 per cent of exposures in the first and last hours of the night might be affected [2]. Operators have experimented with darker surfaces and changes of attitude. Radio astronomy has a separate difficulty, since a transmitter overhead cannot be avoided by choosing a different site.",
+    "Economists recognise the general form of this problem. Each operator receives the full benefit of an additional satellite and bears only a small part of the risk or loss imposed on others. International guidelines on debris exist but are largely voluntary [2]. National regulators license their own companies, and none is responsible for the whole. The early Internet avoided a similar difficulty because each network paid for its own links. Orbital space, like the radio spectrum, cannot be enlarged by adding another cable."
+   ]
+  },
+  {
+   "heading": "Why successful protocols are hard to change",
+   "blocks": [
+    "The original addresses of the Internet Protocol, version 4, have 32 bits, which permits 4,294,967,296 values. Version 6 has 128 bits, permitting about 3.4 × 10³⁸. The advantage is beyond dispute, yet in the first half of 2026 between 45 and 50 per cent of Google's users reached it by the newer protocol, and the share exceeded one half for the first time on 28 March of that year [6]. National figures were very uneven. In March 2026 one compilation gave 73 per cent for France and 72 for India, but 17 for Italy and 10 for Spain [6].",
+    "The explanation lies in incentives. The two versions cannot communicate directly. A network that adopts the new one must for a long time operate the old one too, and so pays twice for no immediate benefit, since every service worth reaching is still available by the old route. The benefit would come when everyone had changed, but nobody gains by going first. Meanwhile translation of addresses allowed many households, and later many thousands of mobile customers, to share a few old addresses. Countries with few old addresses and rapidly growing mobile networks had the strongest motive, which helps to explain India's position. Some engineers now think that the older version may persist indefinitely, since most traffic goes to a small number of large services in nearby data centres and universal addressing matters less than it did [6].",
+    "A second obstacle is called ossification. In principle, the devices within the network forward packets without examining the transport protocol. In practice, firewalls, address translators and devices installed to improve performance do examine it, and discard or alter what they do not recognise. A measurement in 2019 found that about a third of Internet paths contained a device which modified information belonging to the Transmission Control Protocol, and that 6.5 per cent had harmful effects of this type [7]. The cause is again collective. Each device was installed for a local reason, and together they fixed the protocol in the form it had when they were made.",
+    "The experience of Transport Layer Security shows how far designers had to go. Tests in 2017 revealed that some intermediate devices failed when they encountered the new version number. The final design of version 1.3 therefore imitates the outward appearance of version 1.2 [7]. A more radical remedy was adopted in QUIC, a transport protocol standardised in 2021. It is carried inside the simple User Datagram Protocol, which most devices pass, and it encrypts nearly all its control information, so that intermediate equipment cannot come to depend on it [7]. Another method, given the name greasing, is to send meaningless but legal values regularly, so that any device which cannot tolerate variety is discovered early [7].",
+    "This is a remarkable reversal. Openness of the packet had been regarded as a virtue which helped diagnosis and invention. Concealment is now used to preserve the freedom to change. It has a cost, since network operators lose information they had used to find faults and manage congestion, and authorities lose a point of observation. It also moves influence. When the transport protocol was part of the operating system, change required the cooperation of many suppliers. When it is part of an application, a company that controls both a leading browser and leading services can alter it within weeks."
+   ]
+  },
+  {
+   "heading": "Networks without a continuous path",
+   "blocks": [
+    "Communication with other planets removes an assumption on which the ordinary protocols were built. The distance between Earth and Mars varies between roughly 55 and 400 million kilometres, so that a signal takes between about 3 and 22 minutes in one direction. The Transmission Control Protocol sends a limited quantity of data and then waits for acknowledgement. Its rate cannot exceed the quantity permitted in transit divided by the time for a round trip.",
+    {
+     "eq": "R ≤ W / t_r",
+     "where": "R is the rate of transfer, W the largest quantity of unacknowledged data allowed (the window) and t_r the round-trip time"
+    },
+    "The protocol's original maximum window was 65,535 bytes. On a terrestrial path with a round trip of 0.1 seconds this allows 5.2 million bits per second. On a path to Mars at its greatest distance, with a round trip of about 44.6 minutes, it allows fewer than 200 bits per second, however powerful the transmitter. A later extension permits a window of about a thousand million bytes, which would raise the limit to some 3 million bits per second. But the loss of one packet would be learned only after three quarters of an hour, and the opening exchange would use an entire round trip before any data was sent. Moreover the link is often interrupted, because planets rotate and orbiting relays pass out of view.",
+    "In April 2007 a group including Vinton Cerf, Scott Burleigh, Adrian Hooke and Kevin Fall published an architecture for these conditions as RFC 4838. It listed the assumptions of the Internet that no longer held. Among them were that a path exists from end to end throughout a session, that errors can be repaired by prompt retransmission from the source, and that losses are relatively small [4]. The proposed answer is delay-tolerant networking. Data is assembled into self-contained units called bundles, large enough to be useful by themselves. Each node keeps a bundle in lasting storage until a suitable link appears and then passes it on. Opportunities to transmit are called contacts, and they may be continuous, scheduled, predicted or accidental [4]. For spacecraft many are calculable years in advance.",
+    "Responsibility for repair moves as well. In the Internet the source keeps a copy until the final destination has confirmed receipt. The 2007 architecture allowed a node along the way to accept custody of a bundle, so that the sender might release its storage and any repetition would take place over the last link only [4]. This is contrary to the principle that intermediate devices should keep no record of what passes through them. It resembles the older practice of telegraph and message-switching offices, and illustrates that principles of design belong to circumstances. When delay was small and memory costly, the memory was placed at the edges. When delay is great and unavoidable, it must be placed along the route.",
+    "How much storage is needed can be estimated. To repeat anything lost on a continuous link of 1 million bits per second to Mars at its greatest distance, the sender must retain all data sent during one round trip. This is 10⁶ × 2,676 seconds, divided by 8, or about 330 million bytes. The quantity is modest for a modern computer on Earth, though not trivial for one that must withstand radiation and use little power.",
+    "The method has passed from research to operation. NASA's PACE satellite, which observes the oceans and atmosphere, began in 2024 to use it for its routine engineering data, and about 34 million bundles have been sent without failure according to the agency. The service is now offered on both its Near Space Network and its Deep Space Network, and it is the foundation of the specification for communication around the Moon [5]. Uses on Earth have been proposed for remote districts, disaster areas and animals carrying sensors. Commercial demand there has been small, because it has usually been simpler to extend ordinary coverage. Its importance is likely to rest on space communication, where no substitute exists."
+   ]
+  },
+  {
+   "heading": "Decision without votes",
+   "blocks": [
+    "The rules of the network are published in a series called Requests for Comments, begun in 1969 as an informal means of distributing ideas quickly. The pioneers' own history describes free access to these documents as a key to the Internet's growth [11]. Their more formal successors are produced in the Internet Engineering Task Force, an organisation with an unusual constitution. It has no formal membership, anyone may take part, and its working groups do not decide by counting votes.",
+    "David Clark of the Massachusetts Institute of Technology supplied the well-known formula in 1992: \"We reject: kings, presidents and voting. We believe in: rough consensus and running code\" [9]. Its meaning was explained in a document of June 2014 by Pete Resnick. Consensus is rough, he argued, not when most people agree but when every objection has been considered and answered, even if the objector remains unpersuaded. A single person with a sound technical reason should be able to stop a large majority, and a hundred supporters without reasons should count for little. Humming, by which a meeting indicates its opinion, is a means of beginning a discussion and not of closing it [9].",
+    "The method has clear merits for technical questions. A protocol with a fault will fail whatever the size of the majority in its favour. Nobody is compelled to adopt a standard, so a decision that ignores serious opponents will probably not be used. There is also a sceptical view. Participation requires time, travel, command of English and an employer who pays, and participants from large companies in rich countries predominate. A chairman who judges whether an objection has been answered exercises power that is less visible than a vote. And the method has no answer when the disagreement concerns values, for example whether communications should be easy to intercept, since no quantity of technical reasoning settles it.",
+    "The formal position of a standard should also not be mistaken for its adoption. Many published specifications have never been widely used, while some practices in general use were standardised only afterwards. The phrase \"running code\" expresses this priority of experience over design. It also gives an advantage to those with the largest means of putting code into service. A company which operates a popular browser and popular sites can test a proposal on millions of people, and present the results to the meeting. The evidence is real and valuable, but not everyone is able to produce it."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: names, neutrality and synthetic content",
+   "blocks": [
+    "Most of the Internet works without a centre, but unique names and numbers require one list. This work was done for many years by Jon Postel. After his death in 1998 it passed to a new non-profit corporation, ICANN, under contract to the United States Department of Commerce [10]. Other governments objected that a resource used by everyone was supervised by one state. At the World Summit on the Information Society, held in two stages in 2003 and 2005, countries including Brazil, China and South Africa pressed for change. The compromise was an annual forum with no power to bind anyone [10].",
+    "The disclosures of 2013 about American surveillance renewed the pressure. The American government approved a plan of transition in June 2016, and its contract with ICANN ended on 1 October of that year [10]. Oversight was transferred to the community of companies, technical bodies, governments and civil organisations that use the functions. Interpretations differ. To supporters this multistakeholder arrangement is a new form of international cooperation, suited to a network mostly in private hands. To critics it conceals the influence of well-funded firms and gives a poor country no more than a seat in a large room. Advocates of an intergovernmental body reply that states at least represent populations. Their opponents point out that many of these states restrict expression at home. The disagreement concerns legitimacy, and evidence about technical performance cannot resolve it.",
+    "The dispute about network neutrality, a term introduced by the legal scholar Tim Wu in 2003, concerns whether an access provider may favour some traffic over other traffic. Its history in the United States is a study in unstable policy [8].",
+    {
+     "table": {
+      "caption": "Principal turns in United States policy on network neutrality [8]",
+      "head": [
+       "Date",
+       "Event"
+      ],
+      "rows": [
+       [
+        "August 2008",
+        "Regulator acts against Comcast for interfering with file-sharing traffic"
+       ],
+       [
+        "2010",
+        "Court rules against that action; the regulator then adopts general rules"
+       ],
+       [
+        "January 2014",
+        "Court annuls the main rules"
+       ],
+       [
+        "February 2015",
+        "Rules adopted again on a stronger legal basis, by 3 votes to 2"
+       ],
+       [
+        "December 2017",
+        "Rules repealed, by 3 votes to 2"
+       ],
+       [
+        "April 2024",
+        "Rules restored, by 3 votes to 2"
+       ],
+       [
+        "January 2025",
+        "Court holds that the regulator lacks the necessary authority"
+       ]
+      ]
+     }
+    },
+    "The repeated vote of three to two, following changes of administration, shows that the question had become one of party. The evidence presented was weaker than the assertions based on it. The repeal of 2017 relied partly on a decline of about 1,000 million dollars in investment between 2014 and 2015. Critics answered that decreases of that size had been common since 1996 and that a different selection of companies showed an increase [8]. Investment depends on so many influences that a single rule, in force for a short time, can hardly be isolated. On the other side, supporters predicted that repeal would produce widespread discrimination, and obvious cases have been few. That may indicate that the danger was exaggerated, or that providers were restrained by state laws and by the prospect that rules would return. Both sides made confident claims which the data could not support.",
+    "A newer question concerns the content of the network and not its transport. Programs can now generate text and images in unlimited quantity at small cost. One consequence was examined by Ilia Shumailov and colleagues, who studied what happens when language models are trained on material produced by earlier models. They reported an irreversible deterioration, named model collapse, in which the rarer features of the original data disappear first. They inferred that records of authentic human communication would become more valuable [12]. The result was obtained under particular conditions, and other researchers have questioned how far it applies when generated material is added to human material and does not replace it. The wider point is not in doubt. The open Web was built on the assumption that publishing had some small cost, and that a page usually represented somebody's effort. Search engines, encyclopaedias and readers all depended on that assumption, and it no longer holds."
+   ]
+  },
+  {
+   "heading": "The meaning of the open design",
+   "blocks": [
+    "What allowed a network of four computers in 1969 to become a system used by about three quarters of humanity? Several answers have been given in this series. One is modesty of design. Robert Kahn's rules for connecting networks required that no internal change should be demanded of any network which joined, that delivery should be only by best effort, that the gateways should retain no information about individual flows, and that there should be no global control of operations [11]. The network promised little, and so could be built from almost anything and used for purposes its designers had not foreseen.",
+    "A second answer stresses circumstances. The work was paid for by public agencies that did not require a profit, it was carried out in universities that published their results, and it became available commercially just as personal computers and optical fibre became cheap. On that account the design was good, but other designs might have succeeded in the same setting. Historians who study the competing networks of the 1970s and 1980s tend toward this second view, and engineers toward the first. The two are not exclusive.",
+    "Both answers carry a warning. The rule that intermediate devices keep no record is contradicted by address translators, by local copies of content and by the bundle nodes described above. The rule against global control is under strain from governments that wish to separate their national networks, and from the concentration of traffic in a few companies. None of these changes is irrational. Each solves a real problem. Together they could produce a system which retains the name and the protocols of the Internet, but in which a newcomer can no longer reach everyone without permission.",
+    "The authors of the pioneers' history, writing when commercial growth had only begun, thought that the most pressing question was not how the technology would change but how the process of change would be managed. If the Internet stumbled, they wrote, the reason would not be any want of \"technology, vision, or motivation\" but a failure to agree on a direction [11]. The evidence of this chapter supports their judgement. Longer addresses, encrypted transport, low satellites and links between planets were each achieved, slowly or quickly, once somebody had the means and a reason. Agreement on the use of orbits, the obligations of carriers and the authority of governments has been much harder to reach, and once reached has been less secure."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Low Earth orbit",
+   "def": "An orbit at a height of roughly 160 to 2,000 kilometres, in which a satellite circles the Earth in about one and a half to two hours."
+  },
+  {
+   "term": "Satellite constellation",
+   "def": "A coordinated group of satellites arranged so that at least one is in view of every place served."
+  },
+  {
+   "term": "Dual stack",
+   "def": "The operation of the older and newer versions of the Internet Protocol side by side on the same network."
+  },
+  {
+   "term": "Protocol ossification",
+   "def": "The loss of ability to change a protocol because equipment within the network depends on its existing form."
+  },
+  {
+   "term": "Window",
+   "def": "The largest quantity of data that a sender may have in transit without having received an acknowledgement."
+  },
+  {
+   "term": "Delay-tolerant networking",
+   "def": "An architecture in which self-contained units of data are stored at each node until a link to the next becomes available."
+  },
+  {
+   "term": "Rough consensus",
+   "def": "A method of decision in which all objections must be considered and answered, although unanimity is not required."
+  },
+  {
+   "term": "Multistakeholder governance",
+   "def": "An arrangement in which companies, technical bodies, civil organisations and governments share in making rules."
+  },
+  {
+   "term": "Network neutrality",
+   "def": "The principle that access providers should not block, slow or favour particular lawful traffic."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why must a low-orbit network contain so many satellites?",
+   "a": "Each is in view of a given place for only a few minutes",
+   "wrong": [
+    "Low satellites cannot carry solar panels",
+    "Radio signals travel more slowly at low altitude",
+    "Each satellite can serve only one customer"
+   ],
+   "why": "At about 550 km a satellite circles the Earth in some 96 minutes, so others must continually replace it overhead."
+  },
+  {
+   "q": "With a window of 65,535 bytes and a round trip of 44.6 minutes, what limits the rate of an ordinary TCP connection to about 200 bits per second?",
+   "a": "The sender must stop and wait for acknowledgement",
+   "wrong": [
+    "The transmitter is too weak",
+    "The addresses are too short",
+    "The atmosphere of Mars absorbs the signal"
+   ],
+   "why": "The rate cannot exceed the window divided by the round-trip time, whatever the capacity of the link."
+  },
+  {
+   "q": "Why does QUIC encrypt most of its control information?",
+   "a": "Partly to prevent intermediate devices from depending on it and so obstructing later changes",
+   "wrong": [
+    "To make packets smaller",
+    "To avoid the need for addresses",
+    "Because satellites cannot carry unencrypted data"
+   ],
+   "why": "Devices that inspect and alter older protocols have made those protocols difficult to extend."
+  },
+  {
+   "q": "In the account given in RFC 7282, when is rough consensus reached?",
+   "a": "When all objections have been considered and answered, even if some people still disagree",
+   "wrong": [
+    "When more than half of those present have voted in favour",
+    "When the chairman announces a preference",
+    "When every participant agrees"
+   ],
+   "why": "The number of supporters does not decide the matter. A sound unanswered objection prevents consensus even if only one person holds it."
+  }
+ ],
+ "discussion": [
+  "Should the right to place large numbers of satellites in orbit be allocated by an international body, and on what principle?",
+  "Is encryption of protocol information justified if it makes networks harder for their operators to manage?",
+  "Which decisions about the Internet are properly technical, and which should belong to elected governments?"
+ ],
+ "sources": [
+  {
+   "title": "Starlink",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Starlink"
+  },
+  {
+   "title": "Satellite internet constellation",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Satellite_internet_constellation"
+  },
+  {
+   "title": "ESA Space Environment Report 2025",
+   "publisher": "European Space Agency",
+   "url": "https://www.esa.int/Space_Safety/Space_Debris/ESA_Space_Environment_Report_2025"
+  },
+  {
+   "title": "Delay-Tolerant Networking Architecture (RFC 4838, 2007)",
+   "publisher": "RFC Editor",
+   "url": "https://www.rfc-editor.org/rfc/rfc4838"
+  },
+  {
+   "title": "Delay/Disruption Tolerant Networking",
+   "publisher": "NASA",
+   "url": "https://www.nasa.gov/communicating-with-missions/delay-disruption-tolerant-networking/"
+  },
+  {
+   "title": "IPv6 deployment",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/IPv6_deployment"
+  },
+  {
+   "title": "Protocol ossification",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Protocol_ossification"
+  },
+  {
+   "title": "Net neutrality in the United States",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Net_neutrality_in_the_United_States"
+  },
+  {
+   "title": "On Consensus and Humming in the IETF (RFC 7282, 2014)",
+   "publisher": "RFC Editor",
+   "url": "https://www.rfc-editor.org/rfc/rfc7282"
+  },
+  {
+   "title": "Internet governance",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Internet_governance"
+  },
+  {
+   "title": "A Brief History of the Internet (B. Leiner and others)",
+   "publisher": "Internet Society",
+   "url": "https://www.internetsociety.org/internet/history-internet/brief-history-internet/"
+  },
+  {
+   "title": "The Curse of Recursion: Training on Generated Data Makes Models Forget (I. Shumailov and others, 2023)",
+   "publisher": "arXiv",
+   "url": "https://arxiv.org/abs/2305.17493"
+  }
+ ]
+}

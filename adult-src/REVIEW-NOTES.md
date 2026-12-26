@@ -130,6 +130,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - computer 20: IBM's Sycamore rebuttal was 2.5 days; a 2024 estimate is about 6 seconds.
 - internet 06: the 8-bit network / 24-bit host split is the later 32-bit scheme; the May 1974 paper proposed 8 + 16 bits (24 in total).
 - internet 05: gives 3 May 1978 for the DEC mass mailing without mentioning that sources conflict (1, 2 or 3 May).
+- internet 19: dates the Carnegie Mellon Coke machine to 1982; the department's own history puts the first version in the mid-1970s, though its author is "a little fuzzy about the dates".
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -370,3 +371,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - internet 06: the 1977 demo route varies between accounts; total distance left out.
 - internet 07: transfer and cache examples are the writer's own illustrative calculations.
 - internet 08: 2026 adoption figures (DNSSEC, IPv6, routing-table size) come only from Wikipedia; IPv4 run-out dates use different criteria by registry; address-sharing examples are the writer's own calculations.
+- internet 17: many pages were read as summaries, not in full (applies to 17-20); the chapter openly corrects an arithmetic slip in Anderson's paper, so check that correction.
+- internet 18: MFA, deepfake and GDPR-concentration studies were read as abstracts or summaries only.
+- internet 19: IEA and water figures come via Wikipedia; the 65% video share via Tubefilter.
+- internet 20: Starlink and IPv6 figures are from Wikipedia and will date; uncited: QUIC's 2021 date, orbital decay times, criticism of the model-collapse study.
