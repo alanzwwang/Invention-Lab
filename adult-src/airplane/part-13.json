@@ -1,0 +1,310 @@
+{
+  "n": 13,
+  "title": "Military Demand, Mail Subsidy and the Ocean Record: Aviation as a System, 1914-1937",
+  "when": "1914 – 1937",
+  "abstract": "Between 1914 and 1937 the aeroplane changed from a sporting machine into an instrument of armies, postal administrations and publicity. This chapter asks what each of these patrons actually contributed. It argues that the war enlarged production and power far more than it altered basic design, that the American mail service built the ground organisation on which airlines later depended, and that the ocean flights tested range, weight and navigation at the edge of what was possible. Drag and power data from a NASA study are used to measure wartime progress. The timing problem of the synchronised gun and the range of the Spirit of St. Louis are worked through numerically. The careers of Bessie Coleman and Amelia Earhart show who was admitted to flying and on what terms. The final section examines disputed claims: the Fokker Scourge, the effect of the war on progress, the value of prizes, and Earhart's disappearance.",
+  "sections": [
+    {
+      "heading": "Reconnaissance first: what armies wanted from aircraft",
+      "blocks": [
+        "The popular memory of the air war of 1914-1918 is a memory of fighters. The military purpose of the air services was different. Laurence Loftin's technical history for NASA describes the two-seat army cooperation machine as the backbone of aerial activity in the war, and judges that it probably contributed more to military success than any other class of aircraft [1]. Its duties were to photograph trenches, report movements, correct the fire of artillery, attack troops on the ground and drop light bombs by day. The single-seat fighter existed largely to protect such machines and to destroy those of the enemy [1]. Air combat was therefore a contest over information. The side that could see the other's batteries could direct shells at them, and the side that could not see was firing by the map.",
+        "This order of priorities explains the design of the typical aircraft. A photographic aeroplane had to hold a fixed height and a straight track so that overlapping pictures could be made into a map, and while it did so it was an easy mark for guns on the ground. It had to be stable enough to serve as a platform and yet fast and agile enough to survive attack [1]. These demands conflicted. The British B.E.2c, designed around stability, shows the cost of settling the conflict in one direction only. With 90 horsepower and a gross weight of 2,142 pounds it reached about 72 miles per hour at 6,500 feet and had a service ceiling of 10,000 feet [1]. Against unarmed opposition that was adequate. Against an armed single-seater it was not.",
+        "The battle of Arras in April 1917 shows the system under strain. The British concentrated about 365 serviceable aircraft, of which roughly a third were fighters, against about 195 German machines, of which about half were fighters. They nevertheless lost between 245 and 275 aircraft during the month, while German losses were 66 [4]. Superior numbers did not bring superiority because the two sides were doing different work. The British were flying over enemy territory to photograph and to spot for the guns, and had to come to the same places at predictable times. German fighters could wait, assisted by a reporting network on the ground that directed them to where they were needed [4].",
+        "Training made the disparity worse. A British pilot could reach the front with about 35 hours in the air, where a German pilot typically had 90 to 100 [4]. On 13 April six R.E.8 aircraft sent without escort to photograph a defensive line were all lost; on the following day a stronger, escorted formation photographed the same line and returned complete [4]. The photographs were obtained in the end, which was what the army required. By the standard of losses in the air the month was a defeat. By the standard of support for the ground battle the judgement is less simple, and historians still weigh the two differently."
+      ]
+    },
+    {
+      "heading": "The synchronised gun as a problem in timing",
+      "blocks": [
+        "A pilot aims most naturally by pointing the whole aircraft, which requires a gun fixed to fire straight ahead. On a tractor aeroplane, with its propeller at the front, the line of fire crosses the propeller disc. Consider a two-bladed propeller turning at 1,200 revolutions per minute, the lower end of the range that Loftin gives for the rotary engines of the period [1]. A blade crosses the line of fire 40 times a second, or once every 25 milliseconds. The propeller turns through 7.2 degrees in each millisecond. If a bullet leaves the muzzle at about 800 metres per second and has one metre to travel to the propeller disc, it takes 1.25 milliseconds, during which the blade moves through 9 degrees. The interval is ample, provided that the moment of firing is controlled. A machine gun left to its own mechanism has no such discipline.",
+        {
+          "eq": "θ = 6 N d / v",
+          "where": "θ is the angle in degrees turned by the propeller while the bullet travels to it, N the propeller speed in revolutions per minute, d the distance from muzzle to disc in metres, v the bullet speed in metres per second; for N = 1,200, d = 1 and v = 800, θ = 9 degrees"
+        },
+        "The solution was to let the engine fire the gun. A cam driven by the engine sent an impulse through a rod to the trigger whenever the blades were clear, so that the weapon behaved as a rapidly operated single-shot gun. It is more accurate to say that the gear permitted firing at certain moments than that it interrupted firing at others. Early synchronised guns delivered about 400 rounds a minute, which means that a gear needed to fire them only once in every two or three turns of the propeller [2]. At 1,200 revolutions per minute the figure is exactly one round in three turns. Faster guns, of 800 to 1,000 rounds a minute, required an impulse at every revolution and left less margin for wear, vibration and defective ammunition [2].",
+        "The idea was older than the war. Franz Schneider, a Swiss engineer working in Germany, patented an arrangement that was published in 1914, although no working example is known to have followed. Raymond Saulnier in France built and tested a gear in 1914, but the Hotchkiss gun used was unsuitable for firing single shots on demand, and the experiments were dropped [2]. Early in 1915 Roland Garros used a cruder method, with steel wedges on the propeller blades to deflect the few rounds that would strike them. He was brought down on 18 April 1915, and his propeller reached the German authorities [2].",
+        "Anthony Fokker's company demonstrated its push-rod gear at Döberitz on 19 and 20 May 1915 [2]. The interval of a month since the capture encouraged the later story that Fokker had conceived and built the gear in 48 hours. That story appeared in a biography of 1929 and is not now accepted. The engineer Heinrich Lübbe and others in the company seem to have been at work before Garros was captured, and the first gear followed Saulnier's layout closely [2]. The achievement was real, but it was an achievement of development. It joined a known principle to a suitable gun, a rotary engine with an accessible drive, and a customer in a hurry.",
+        "Mechanical gears remained troublesome. Long rods expanded, flexed and wore, and British squadrons were still reporting propellers damaged by their own guns in November 1917 [2]. George Constantinesco, working in Britain with Major Colley, replaced the rod with pulses transmitted through a column of oil. The system was first tested in the air in August 1916. More than 6,000 sets were installed between March and December 1917 and about 20,000 between January and October 1918, and the type remained standard in British service until the late 1930s [2]. The hydraulic gear is less famous than Fokker's, yet by the measures of quantity and length of use it was the more important engineering product."
+      ]
+    },
+    {
+      "heading": "Measuring wartime progress",
+      "blocks": [
+        "How much better did aeroplanes become? Loftin's reconstruction allows the question to be put in figures. At maximum speed in level flight, thrust power equals drag multiplied by speed. If the drag caused by producing lift is neglected, which is reasonable at high speed, the drag is proportional to the square of the speed and to a quantity called the drag area, the zero-lift drag coefficient multiplied by the wing area. The maximum speed then varies as the cube root of engine power divided by drag area [1].",
+        {
+          "eq": "V_max ∝ (P / f)^(1/3),   f = C_D0 × S",
+          "where": "P is engine power, f the drag area, C_D0 the zero-lift drag coefficient, S the wing area"
+        },
+        {
+          "table": {
+            "caption": "Selected aircraft of 1915-1918: power in horsepower, weight in pounds, drag area in square feet, speed in miles per hour. Speeds are for sea level except those marked, which are for 6,500 feet [1]",
+            "head": [
+              "Aircraft",
+              "Power",
+              "Gross weight",
+              "Drag area",
+              "Maximum lift-drag ratio",
+              "Maximum speed"
+            ],
+            "rows": [
+              [
+                "Fokker E-III",
+                "100",
+                "1,342",
+                "12.61",
+                "6.4",
+                "87"
+              ],
+              [
+                "DH-2",
+                "100",
+                "1,441",
+                "10.71",
+                "7.0",
+                "93"
+              ],
+              [
+                "Nieuport 17",
+                "110",
+                "1,233",
+                "7.81",
+                "7.9",
+                "107 (6,500 ft)"
+              ],
+              [
+                "SPAD XIII",
+                "220",
+                "1,807",
+                "8.33",
+                "7.4",
+                "134 (6,500 ft)"
+              ],
+              [
+                "Fokker D-VII",
+                "185",
+                "2,112",
+                "8.93",
+                "8.1",
+                "124"
+              ],
+              [
+                "DH-4 (Liberty engine)",
+                "400",
+                "4,595",
+                "21.82",
+                "8.1",
+                "124"
+              ],
+              [
+                "B.E.2c",
+                "90",
+                "2,142",
+                "13.66",
+                "8.2",
+                "72 (6,500 ft)"
+              ]
+            ]
+          }
+        },
+        "The comparison of the first and fourth rows is instructive. The cube root of 100 divided by 12.61 is 1.99, and that of 220 divided by 8.33 is 2.98. The simple theory therefore predicts that the SPAD should be about 1.50 times as fast as the Fokker. The recorded speeds, 134 and 87 miles per hour, give a ratio of 1.54, although they refer to different altitudes. The SPAD had 2.2 times the power and about two-thirds of the drag area. If the Fokker had merely been given the SPAD's engine without any change in its drag, the cube-root law would have raised its speed by only 30 per cent, to about 113 miles per hour. Refinement of shape supplied the rest.",
+        "The table also shows what did not change. The maximum lift-drag ratio, the best single measure of aerodynamic efficiency, rose from about 6.4 to around 8 among these fighters. Wires, struts, open cockpits, fixed wheels and thin wings persisted. Designers generally believed that thick wing sections would have prohibitive drag, a mistaken view that may have come from wind tunnels too small and slow to reproduce flight conditions; only German designers applied thick sections successfully before the end of the war [1]. The war was thus a period of rapid improvement within a stable pattern. Loftin's section on the period records many experimental layouts, with one, two, three and even four sets of wings, but the braced biplane survived as the best compromise for the available materials [1]."
+      ]
+    },
+    {
+      "heading": "Junkers and the unprofitable virtue of metal",
+      "blocks": [
+        "The most important departure from the pattern came from Hugo Junkers. His J 1 of 1915 was a private demonstration, not a response to a military specification. It had no external bracing on its wings. The structure was made mainly of steel, with sheet panels stiffened by an inner layer of corrugated sheet, and the depth of the wing at its root was about three-quarters of the height of the fuselage [5]. Depth is what makes such a wing possible. The upper and lower surfaces resist bending as a pair, one in compression and one in tension, and the forces in them fall as the distance between them increases. A thin wing needs external wires to give it the same leverage.",
+        "After a short hop on 12 December 1915, in which a gust damaged a wingtip, the aircraft flew properly in January 1916. On 19 January it covered a seven-kilometre course at 170 kilometres per hour with a 120-horsepower engine, about 30 kilometres per hour faster than the Rumpler C.I, which had more power [5]. The clean shape accounted for the difference in speed. The weight of the steel accounted for a slow climb, and that was the quality for which critics condemned it. The empty weight was 920 kilograms out of a gross weight of 1,080 [5], so that structure and engine took 85 per cent of the total and left 160 kilograms for the pilot, the fuel and anything useful.",
+        "Aluminium alloy improved the bargain without reversing it. The later Junkers J-I, a different aircraft with a confusingly similar name, was an armoured biplane of which 227 were built. Its armour alone weighed 1,036 pounds, yet its maximum lift-drag ratio of 10.3 was the best among the wartime machines that Loftin analysed [1]. By contrast the all-metal D-I fighter had a poor ratio of 7.0, because corrugated skin increased the area exposed to the air by 20 to 40 per cent. Loftin concludes that braced wood and fabric still gave the lightest structure for a given strength in 1918 [1]. The advantages of metal were durability, resistance to sun and damp, and suitability for factory methods. These were worth little to a fighter expected to survive for weeks, and a great deal to a transport expected to earn money for years."
+      ]
+    },
+    {
+      "heading": "The Air Mail Service and the invention of the airway",
+      "blocks": [
+        "Scheduled air mail between New York, Philadelphia and Washington began on 15 May 1918 with Army pilots and training aircraft. The Post Office took over with its own pilots on 12 August [6]. The first year brought 1,208 flights and 90 forced landings, 53 of them attributed to weather and 37 to engine failure [7]. That is one forced landing in about 13 flights. The financial record was, briefly, favourable, with revenue of 162,000 dollars against costs of 143,000 [7]. The favourable result did not last. A route of a little over 200 miles gave the aeroplane too short a distance in which to beat a train running through the night from city centre to city centre, and the public was slow to pay a higher rate for a saving of a few hours [6].",
+        "The answer was distance. By 8 September 1920 the route reached San Francisco, but the mail was carried in aircraft by day and transferred to trains at night. Even so the journey was 22 hours quicker than by rail alone [6]. To save the remaining time it was necessary to fly in darkness. A demonstration on 22 and 23 February 1921, in which one pilot was killed and both of the westbound flights were stopped by weather, carried mail from San Francisco to New York in 33 hours and 20 minutes [6]. Jack Knight's flight through the night to Chicago became its emblem. Congress responded with 1,250,000 dollars for the service [6].",
+        "What followed was less dramatic and more significant. In 1923 the Post Office began to build a lighted airway, starting with the 885 miles between Chicago and Cheyenne. Along that section there were five regular landing fields, with emergency fields about every 25 miles between them. Fields were marked by revolving beacons on fifty-foot towers, visible for as much as 80 miles at the emergency fields and 150 at the regular ones. Between the fields 289 small flashing gas lights were placed three miles apart [6]. The spacing expresses a theory of risk. At 100 miles per hour an aircraft would pass a small light every 1.8 minutes and an emergency field every 15. A pilot whose engine failed, or who met fog, was never supposed to be far from a place to land, and a pilot who missed one light had others ahead.",
+        "Regular through service with night flying began on 1 July 1924 [6]. By 1926 a letter from New York to San Francisco passed through 15 stops and was handled by seven pilots in seven aircraft, since both were changed six times on the way [6]. The unit of performance was no longer the aeroplane but the relay, with its fields, lights, radio stations, spare machines and mechanics. When the service was handed over, the government transferred 17 equipped stations, 89 emergency landing fields and 405 beacons to the Department of Commerce [6]. The institution that the Post Office gave to commercial aviation was a road, not a vehicle.",
+        "The cost was carried partly by the pilots. The Postal Service's own history counts 34 airmail pilots who died between 1918 and 1927 [6]. Another account, prepared for the centennial of flight, states that at least half of the 40 pilots hired in 1918 were dead by 1920 [7]; the two figures are difficult to reconcile, and the second should be treated with caution. What is not in doubt is the conflict over who decided whether to fly. In July 1919 two pilots were dismissed after a refusal to take off in very poor visibility. A strike lasting three days led to an agreement that field managers should check conditions in the air [7]. It was an early settlement of a question that every airline still has to answer: whether the schedule or the judgement of the pilot has priority. By 16 July 1922 the service could report a year without a fatal accident [7].",
+        "An act of 2 February 1925 authorised the Postmaster General to contract with private carriers. The first commercial flight under contract took place on 15 February 1926, and by 1 September 1927 all air mail was carried by contractors [6]. The transfer was a subsidy as well as a sale of services. Until passenger traffic grew in the late 1930s, American airlines depended on mail payments for survival [6]. The arrangement carried its own danger. When contracts were cancelled in February 1934 after charges of collusion, the Army was ordered to fly the mail in severe winter weather with unsuitable equipment, and twelve of its pilots were killed [6]. The charges themselves were rejected by the Court of Claims in 1941 [6]."
+      ]
+    },
+    {
+      "heading": "Range, load and the Atlantic",
+      "blocks": [
+        "An ocean flight is first a problem of weight. The range of a propeller-driven aircraft depends on four things: the efficiency of the propeller, the fuel consumed for each unit of power, the lift-drag ratio, and the ratio of weight at the start to weight at the end. The relation is associated with the French designer Louis Breguet [9]. The logarithm in it expresses a simple fact, that the first part of the fuel is used chiefly to carry the rest.",
+        {
+          "eq": "R = 375 (η / c) (L/D) ln(W₁ / W₂)",
+          "where": "R is still-air range in statute miles, η propeller efficiency, c fuel consumption in pounds per horsepower-hour, L/D the lift-drag ratio, W₁ and W₂ the weights at start and finish; 375 converts horsepower to pound-miles per hour"
+        },
+        "The crossing by John Alcock and Arthur Whitten Brown on 14 and 15 June 1919 was a triumph of capacity. Their Vickers Vimy, a bomber too late for the war, carried 865 imperial gallons of fuel and two engines of up to 360 horsepower. It covered 1,890 miles in 15 hours and 57 minutes [8], an average of about 118 miles per hour over the ground, so the westerly wind must have helped a machine of modest speed. The failures on the way were failures of information. The wind-driven generator broke down and removed radio, intercom and heating. Fog hid the sea and the sky, and there were no gyroscopic instruments to show whether the aircraft was level [8]. Brown's navigation depended on occasional glimpses of the stars. The account that he climbed onto the wings to clear ice is not supported by anything he wrote himself [8].",
+        "Raymond Orteig's prize of 25,000 dollars, first offered in May 1919, was for a much harder flight, the 3,600 miles between New York and Paris [10]. Most competitors chose large machines with several engines and crews. René Fonck's Sikorsky, which cost 100,000 dollars, collapsed and burned on take-off in September 1926, killing two men. Noel Davis and Stanton Wooster died in a test flight in April 1927, and Charles Nungesser and François Coli disappeared in May [10]. The accidents had a common source, for the first two aircraft were overloaded or close to it. Multiple engines offered safety only if the aircraft could fly after one had stopped, and an aeroplane loaded to its limit with fuel could not be relied on to do so. A second and third engine then became extra opportunities for failure.",
+        "Charles Lindbergh's reasoning followed from this. The Ryan NYP had one Wright Whirlwind engine of about 220 horsepower, a weight without fuel of 2,150 pounds and a maximum gross weight of 5,135 [1]. The difference of 2,985 pounds had to cover petrol, oil, pilot and equipment. Allowing about 275 pounds for the last three leaves about 2,710 for petrol, more than half of the weight at take-off. Then W₁ divided by W₂ is 5,135 divided by 2,425, or 2.118, and its logarithm is 0.750. The best lift-drag ratio was 10.1 [1]. If we assume a propeller efficiency of 0.75 and a consumption of 0.50 pounds per horsepower-hour, which are representative values and not measurements from this aircraft, the equation gives 375 × 1.5 × 10.1 × 0.750, or about 4,260 miles. Loftin gives a still-air range of about 4,200 [1]. With a more realistic average lift-drag ratio of 9 the result is about 3,800 miles, still a little more than the distance.",
+        "The calculation shows how narrow the choice was. If the structure had been 400 pounds heavier and the fuel correspondingly less, the weight ratio would have fallen to 5,135 divided by 2,825, its logarithm to 0.598, and the range at the same average lift-drag ratio to about 3,030 miles, short of Paris. Omitting a radio, a sextant and a parachute [10] looks reckless until it is placed beside this arithmetic. The absence of a forward view had a similar logic, since the large main tank occupied the space ahead of the pilot [1]. Lindbergh took 33 and a half hours, on 20 and 21 May 1927 [10]. He was the first to fly alone and without stopping between the two cities. He was not the first to fly the Atlantic, which had been crossed without a stop eight years before."
+      ]
+    },
+    {
+      "heading": "Admission to the air: Coleman, Earhart and the uses of publicity",
+      "blocks": [
+        "The heroic literature of the period treats flying as open to talent. Entry in fact required money, instruction and acceptance by an institution. Bessie Coleman, born in Texas in 1892, could not find a school in the United States that would teach a Black woman. On the advice of Robert Abbott of the Chicago Defender she went to France, trained for about seven months at the Caudron brothers' school, and received her licence on 15 June 1921, the first African American woman to do so [11]. The licence did not bring employment. Exhibition flying was one of the few ways in which she could earn a living in the air. She returned to Europe for further training in 1922, and on 3 September of that year gave what the Smithsonian describes as the first public flight by a Black woman in the United States [11].",
+        "Coleman treated performance as a means towards a school for Black pilots. She refused a film role whose opening scene she found demeaning [11]. She died on 30 April 1926 during a practice flight in Florida, before the school existed. The institution came afterwards: William Powell organised the Bessie Coleman Aero Club and sponsored the first all-Black air show [11]. Her case is a reminder that a list of pioneers records who was allowed to compete, and that the cost of exclusion cannot be read from the list.",
+        "Amelia Earhart faced a different condition. Her first Atlantic crossing, in June 1928, was made as a passenger, and she said so plainly, describing herself as \"just baggage, like a sack of potatoes\" [12]. The celebrity that followed was manufactured before the achievement that would justify it. The solo flight of 20 and 21 May 1932, in a single-engined Lockheed Vega from Newfoundland to a pasture near Derry in 14 hours and 56 minutes, supplied that justification [12]. Publicity was also her finance. Endorsements, lectures and a sponsoring university paid for aircraft, and the flights in turn sustained the publicity. Purdue University gave 50,000 dollars towards the Lockheed Electra in which she set out to circle the world in 1937 [12].",
+        "The flight from Lae to Howland Island on 2 July 1937 brought together all the problems discussed in this chapter. The distance was about 2,556 miles and the expected time about 20 hours, with about 1,100 US gallons of fuel on board [12]. An error of one degree in the track over that distance displaces an aircraft by about 45 miles, so dead reckoning, or the estimation of position from speed, time and heading, could bring Earhart and her navigator Fred Noonan near the island but could not be trusted to bring them within sight of it. Radio was to provide the last correction. The Coast Guard cutter Itasca heard her voice clearly, but she could not hear the ship's voice transmissions, and the direction finder in the aircraft could not be tuned to the frequency on which she was speaking. When she received the ship's signal on 7,500 kilohertz, she was unable to obtain a bearing from it [12].",
+        "Her last message gave a line of position of 157 to 337 degrees [12]. Such a line lies at right angles to the direction of an observed body, here a bearing of 67 degrees, which fits a sighting of the rising sun in July. It would have told the crew how far east they had come, but not whether they lay north or south of the island. The equipment was adequate in principle. What failed was the system around it: brief instruction on a new receiver, frequencies not agreed in practice, and clocks on the two sides that differed by half an hour [12]. The contrast with the mail service, which had spent years making stations, procedures and aircraft work together, could hardly be stronger."
+      ]
+    },
+    {
+      "heading": "Evidence and debate",
+      "blocks": [
+        "Four disputes deserve attention. The first concerns the Fokker Scourge. Loftin repeats the established view that the results of the synchronised gun were spectacular, although he notes that the aircraft itself was not impressive [1]. The figures are more modest than the name. About 40 Fokker and similar monoplanes were in service by December 1915, spread over a long front. Recorded losses of the Royal Flying Corps from June 1915 to January 1916 were 120 aircraft in eight months, with the worst month, January, at 30 [3]. Politicians and journalists enlarged the crisis for purposes of their own, and Peter Grosz has argued that the losses say as much about British aircraft, training and tactics as about the Fokker [3]. The effect on behaviour was nevertheless real. From 14 January 1916 a British reconnaissance machine was to be accompanied by three others, and the flight was to be abandoned if they became separated [3]. A weapon that made one mission consume four aircraft had achieved something even when it shot nothing down.",
+        "A second dispute concerns claims of victories. Fighter pilots reported what they believed they had seen, often after a few seconds of confused movement. On 29 April 1917 British pilots claimed 11 German aircraft destroyed and 21 driven down out of control, while German records show the loss of four aircraft and a balloon [4]. The discrepancy need not imply dishonesty. An aircraft diving away with its engine running looked like an aircraft falling. It does mean that tables of individual scores should not be treated as statistics of loss, and that national records must be compared before any ratio is stated.",
+        "The third is whether the war advanced aviation. In favour, it trained pilots and mechanics, financed engines, and established factories. The 400-horsepower Liberty engine and the American-built DH-4, of which 4,846 were made [1], became the equipment of the mail service. Against, the table above shows only a small gain in aerodynamic efficiency, and the most promising structural idea, the unbraced metal wing, was a private venture that armies found too heavy. The end of fighting also cancelled American orders for 5,160 more DH-4s [1], and surplus machines competed with new designs in peacetime. Whether the war brought progress forward depends on what is counted. It greatly increased the number of people and engines. It did much less for the form of the aeroplane.",
+        "The same caution applies to prizes. The Orteig competition called forth investment well above its value, and Lindbergh's success drew capital and customers to aviation [10]. Yet the competition also killed six people before it was won, and across the spring and summer of 1927 long flights over water cost 21 lives among 40 pilots who attempted them [10]. Loftin observes that many of the companies founded in the enthusiasm soon failed in the Depression [1]. Those who favour prizes emphasise that one flight changed public belief. Those who favour public works reply that belief would have had little to act on without the beacons, fields and weather reports already in place. The two are probably complements, but the evidence of 1927 cannot separate them, because the lighted airway and the famous flight arrived within three years of each other.",
+        "The last concerns the loss of Earhart and Noonan. The American government concluded that they ran out of fuel and came down in the sea near Howland, and most historians agree [12]. Others propose that they followed the line of position south to Gardner Island, now Nikumaroro, while a third theory has them captured by Japanese forces [12]. Repeated expeditions have found no definitive trace of the aircraft at any of these places [12]. The proper statement is that the first explanation needs the fewest assumptions, that none is proved, and that the depth of the ocean near Howland, put at 17,000 feet or more [12], is itself a sufficient reason for the absence of evidence."
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "Army cooperation aircraft",
+      "def": "A military aircraft, usually a two-seater, that supports ground forces by observing, photographing, directing artillery and attacking targets near the front."
+    },
+    {
+      "term": "Synchronisation gear",
+      "def": "A mechanism driven by the engine that releases a gun's shots only at moments when the propeller blades are clear of the line of fire."
+    },
+    {
+      "term": "Drag area",
+      "def": "The zero-lift drag coefficient multiplied by the wing area, giving a single measure of the resistance of a complete aircraft."
+    },
+    {
+      "term": "Lift-drag ratio",
+      "def": "The lift of an aircraft divided by its drag at the same moment, a direct measure of how much thrust is needed to support a given weight."
+    },
+    {
+      "term": "Cantilever wing",
+      "def": "A wing that carries all its bending loads through its own internal structure and has no external struts or wires."
+    },
+    {
+      "term": "Lighted airway",
+      "def": "A route marked on the ground by beacons, lights and emergency landing fields so that it can be flown at night by eye."
+    },
+    {
+      "term": "Dead reckoning",
+      "def": "The estimation of present position from a known starting point using heading, speed, elapsed time and an allowance for wind."
+    },
+    {
+      "term": "Line of position",
+      "def": "A line on the chart, obtained from an observation of the sun, a star or a radio signal, somewhere along which the observer must be."
+    }
+  ],
+  "check": [
+    {
+      "q": "Why did the British lose more aircraft than their opponents at Arras in April 1917 although they had more machines?",
+      "a": "They had to fly repeated observation work over enemy territory, with less trained pilots, against concentrated fighters directed from the ground",
+      "wrong": [
+        "They had no aircraft fitted for photography and so could not find the front line",
+        "Most of their aircraft were heavy bombers intended for attacks on German cities",
+        "The German air service outnumbered them by about two to one in serviceable aircraft"
+      ],
+      "why": "The British had about 365 serviceable aircraft against about 195, but their task exposed corps aircraft over hostile ground and their new pilots had about 35 hours."
+    },
+    {
+      "q": "By the cube-root law, what happens to maximum speed if engine power is doubled and drag area stays the same?",
+      "a": "It rises by about 26 per cent",
+      "wrong": [
+        "It doubles",
+        "It rises by about 41 per cent",
+        "It rises by about 8 per cent"
+      ],
+      "why": "The cube root of 2 is 1.26. Because power needed rises with the cube of speed, extra power alone is an expensive way to go faster."
+    },
+    {
+      "q": "What was the chief lasting contribution of the Post Office's own air mail service?",
+      "a": "A working system of airways, landing fields, beacons, radio stations and night operating methods",
+      "wrong": [
+        "A profitable passenger business between New York and Washington",
+        "The first all-metal transport aircraft with an unbraced wing",
+        "A set of patents licensed to the first airlines"
+      ],
+      "why": "On transfer it passed on 17 equipped stations, 89 emergency fields and 405 beacons, which private carriers then used."
+    },
+    {
+      "q": "What did a line of position of 157 to 337 degrees fail to tell the crew of the Electra?",
+      "a": "How far north or south of Howland Island they were along the line",
+      "wrong": [
+        "Whether they had flown far enough east",
+        "The direction of the rising sun",
+        "Whether the line crossed the region of the island"
+      ],
+      "why": "A single line fixes position in one direction only. A second observation, or a radio bearing, was needed to find the place along it."
+    }
+  ],
+  "discussion": [
+    "Should the synchronisation gear be credited to the people who patented the principle, to those who first made it work in service, or to those who made it reliable in quantity?",
+    "The government built the airway and then handed the traffic to private contractors. What would a fair account of public and private contributions to early airlines look like?",
+    "Record flights killed many of those who attempted them. By what standard could a society decide whether a prize for such a flight is justified?"
+  ],
+  "sources": [
+    {
+      "title": "Quest for Performance: The Evolution of Modern Aircraft (NASA SP-468), by Laurence K. Loftin Jr., 1985",
+      "publisher": "NASA Technical Reports Server",
+      "url": "https://ntrs.nasa.gov/citations/19850023776"
+    },
+    {
+      "title": "Synchronization gear",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Synchronization_gear"
+    },
+    {
+      "title": "Fokker Scourge",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fokker_Scourge"
+    },
+    {
+      "title": "Bloody April",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bloody_April"
+    },
+    {
+      "title": "Junkers J 1",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Junkers_J_1"
+    },
+    {
+      "title": "Airmail: A Brief History",
+      "publisher": "United States Postal Service",
+      "url": "https://about.usps.com/who/profile/history/pdf/airmail.pdf"
+    },
+    {
+      "title": "Airmail 1918 to 1924: The Postal Service Flies the Mail",
+      "publisher": "U.S. Centennial of Flight Commission",
+      "url": "https://www.centennialofflight.net/essay/Government_Role/1918-1924/POL3.htm"
+    },
+    {
+      "title": "Transatlantic flight of Alcock and Brown",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Transatlantic_flight_of_Alcock_and_Brown"
+    },
+    {
+      "title": "Breguet range equation",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Breguet_range_equation"
+    },
+    {
+      "title": "Orteig Prize",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Orteig_Prize"
+    },
+    {
+      "title": "Bessie Coleman",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/explore/stories/bessie-coleman"
+    },
+    {
+      "title": "Amelia Earhart",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Amelia_Earhart"
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "n": 16,
+  "title": "Transonic and Supersonic Flight: Research Aircraft, Aerodynamic Theory and the Limits of Speed, 1940-2003",
+  "when": "1940s – 2003",
+  "abstract": "Between 1940 and 1970 the maximum speed of piloted aircraft rose about tenfold, yet the speed of ordinary air travel ceased to rise after 1960. This chapter explains both facts. It begins with the physics of compressible flow, showing why drag, stability and control deteriorated together near the speed of sound. It then treats the Bell X-1 as an instrument of research, and follows two general remedies, wing sweep and the area rule, from theory through wind tunnels to production aircraft. The X-15 illustrates how heating replaced wave drag as the governing problem at much higher speeds. The sonic boom is analysed as an unavoidable consequence of supersonic flight in ordinary conditions, and the Oklahoma City tests of 1964 as an early study of public tolerance. Concorde and the Tu-144 are assessed by their aerodynamics, fuel use and political origins. The final section considers disputed claims to the first supersonic flight, the cancelled British M.52 and the meaning of Concorde's commercial failure.",
+  "sections": [
+    {
+      "heading": "Compressibility and the transonic problem",
+      "blocks": [
+        "At low speeds air behaves almost as if its density were constant. A disturbance made by the nose or wing travels outward as a pressure wave at the speed of sound, far faster than the aircraft, and the flow ahead adjusts before the aircraft arrives. The approximation fails when the two speeds become comparable. The appropriate measure is the ratio between them, the Mach number.",
+        {
+          "eq": "a = √(γRT),   M = V / a",
+          "where": "a is the speed of sound, γ the ratio of specific heats (1.4), R the gas constant of air (287 joules per kilogram per kelvin), T the absolute temperature, V the speed of the aircraft and M its Mach number"
+        },
+        "Temperature is the only property of the atmosphere that matters in this expression. At 15 degrees Celsius the speed of sound is 340 metres a second, or 1,225 kilometres an hour. In the lower stratosphere, at about minus 56.5 degrees, it is 295 metres a second, or 1,062 kilometres an hour. An aircraft at a fixed Mach number therefore flies about 13 per cent more slowly at height than at sea level.",
+        "Trouble begins well below Mach 1. Air accelerates as it passes over a wing, so that the local flow may reach the speed of sound while the aircraft has not. The flight speed at which this first occurs is called the critical Mach number. Slightly above it shock waves form on the wing, and further increases produce large changes in lift, drag and pitching moment [1]. A shock is a very thin region in which pressure, density and temperature rise abruptly. Part of the energy of the flow is converted irrecoverably to heat, and this appears as wave drag. The pressure rise can also cause the slow layer of air near the surface to separate, with buffeting and loss of lift as the result.",
+        "During the Second World War these effects ceased to be theoretical. Pilots of diving fighters met them as failures of control. In the Lockheed P-38 the altered flow between wing and tail made recovery from a dive difficult, and a test pilot was killed in 1941 [4]. Propeller tips, moving faster than the aircraft, lost efficiency earlier still. Geoffrey de Havilland Jr. died in September 1946 when his tailless DH 108 broke up at about Mach 0.9 [4]. The danger came from the combination: drag rose, trim changed and the usual means of correction weakened, all within a small range of speed.",
+        "The expression \"sound barrier\" has been traced to a demonstration in 1935 by the British aerodynamicist W. F. Hilton, who used a chart of drag against speed to explain the rise to visitors [4]. It was a statement about drag and available power. Newspapers made it an object. Rifle bullets had long exceeded the speed of sound, and the V-2 rocket did so from 1942 [4]. What remained uncertain was whether a winged vehicle with a person aboard could pass through the transonic range under control and with the engines then available."
+      ]
+    },
+    {
+      "heading": "The X-1 as an experimental instrument",
+      "blocks": [
+        "The difficulty was made worse by a failure of method. Conventional wind tunnels gave unreliable results near Mach 1, because shocks from the model were reflected by the walls and the passage became choked. Engineers dropped weighted models from aircraft at 40,000 feet, fired others on rockets, and mounted small wings in the accelerated flow above the wing of a fighter [1]. Each method gave part of the answer. The Army Air Forces and the National Advisory Committee for Aeronautics, NACA, therefore decided in the last years of the war to obtain the data from a piloted aircraft built for no other purpose. It became the first of the long series of American X-planes [5].",
+        "The Bell X-1 was conservative in shape and radical in propulsion. The fuselage copied the form of a .50-calibre bullet, which was known to be stable at supersonic speed [5]. The wings were straight but thin. The first aircraft had a wing with a thickness of 8 per cent of its chord, and the second had one of 10 per cent [5], so that the programme could compare the effect of thickness in flight. Power came from a four-chamber rocket of 6,000 pounds of thrust. A rocket's output does not depend on the surrounding air, but its consumption is so great that the aircraft was carried to height beneath a B-29 and released.",
+        "The decisive contribution was made at the tail. At high subsonic speed shock waves formed near the hinge of a conventional elevator and deprived it of effect [4]. The aircraft also had a means of adjusting the angle of the whole horizontal tail, and this movable stabiliser gave Charles Yeager control through the transonic range [4]. All-moving tails have since become the normal solution [4]. The difference is easily explained. An elevator acts partly by changing the pressure over the fixed surface ahead of it. When the local flow is supersonic and a shock stands at the hinge, that influence cannot travel forward. Moving the entire surface does not depend on such an influence.",
+        "Work on the first aircraft began with glides in January 1946, and by June 1947 the manufacturer had shown that the design was sound up to Mach 0.8 [5]. After that, progress was by small steps. Yeager reached Mach 0.997 on 10 October 1947 and Mach 1.06 on 14 October, at about 43,000 feet [5]. Using the standard temperature for that height, the speed was about 1,126 kilometres an hour, in agreement with the 700 miles an hour usually quoted. The result was not announced by the Air Force until June 1948 [4]. The Collier Trophy for 1947 was shared by Yeager, Larry Bell as the manufacturer and John Stack of NACA [4]. That division recognised three necessary contributions: the pilot, the builder and the institution that had defined the question.",
+        "The flight did not prove that supersonic flight was practical. The X-1 had fuel for a few minutes under power and landed as a glider. It proved something narrower and more useful, that an aircraft could be controlled through the transonic range. The remaining problem was to do it with a jet engine, a military load and enough fuel to return."
+      ]
+    },
+    {
+      "heading": "Sweep: a theory that crossed frontiers",
+      "blocks": [
+        "One way to postpone the drag rise is to make the wing thinner. The disadvantages are structural weight, a smaller space for fuel, and less lift at low speed. Sweep offers another way. If a long wing is set at an angle to the stream, the flow may be divided into a component across the wing and one along its span. The component along the span has, ideally, no effect on the pressures. The wing behaves as if it were flying at the lower speed of the component across it [1].",
+        {
+          "eq": "M_swept = M_straight / cos Λ",
+          "where": "M_straight is the critical Mach number of the unswept wing, M_swept that of the same wing swept, and Λ the angle of sweep; the thickness ratio is measured at right angles to the leading edge"
+        },
+        "For a wing with a critical Mach number of 0.70, a sweep of 35 degrees gives 0.70 divided by 0.819, or 0.85. This is an upper limit. A real wing has a root and tips, near which the flow cannot divide in the simple way, and the formula therefore overestimates the benefit [1]. Sweep also has a price. The boundary layer drifts towards the tips, which tend to stall first and deprive the ailerons of their effect. The aircraft must land faster or carry more elaborate flaps.",
+        "Adolf Busemann presented the idea for supersonic flight in 1935 [1]. German wind-tunnel work from 1939 showed its value at high subsonic speeds. In the United States Robert T. Jones of NACA reached the same conclusion independently in January 1945, had it tested in March and published in May [2]. His proposal met with doubt until American investigators entered German laboratories. George Schairer of Boeing, who had heard of Jones's work before he left, found the test data at Brunswick and wrote to his company. Boeing chose 35 degrees for what became the B-47 bomber [2].",
+        "This was neither simple transfer nor simple independence. The Americans had the theory before they saw the German reports. What the reports supplied was experimental confirmation, and with it the confidence to redesign an aircraft on which a contract depended. The B-47 also placed its engines in pods below and ahead of the wing, partly because the Air Force had rejected engines in the fuselage as a fire risk [2]. The combination of swept wing and pods became the standard form of the large jet transport. The greatest use of supersonic research thus proved to be the improvement of aircraft that never fly supersonically."
+      ]
+    },
+    {
+      "heading": "The area rule and the slotted tunnel",
+      "blocks": [
+        "The second general remedy arose from a better instrument. In 1950 the 8-foot tunnel at Langley was put into operation with slots in the walls of its test section, which relieved the choking and allowed the Mach number to be varied continuously through 1 [1]. Tests of wings and bodies together now gave a surprising result. The wave drag of the combination was considerably greater than the sum of the drags of its parts [1]. A practice on which designers had relied for a generation, adding the drag of separate components, was invalid in the transonic range.",
+        "Richard Whitcomb, working at Langley, found the explanation in 1952, helped by a lecture in which Busemann compared transonic flow to a set of pipes of almost constant cross-section [3]. Near Mach 1 a stream tube can neither contract nor expand much. An obstruction therefore displaces the flow to a great distance on every side, and the flow at a distance responds to the total area blocked at each station, whether by wing, body or tail. The wave drag of an aircraft is close to that of a smooth body of revolution having the same distribution of cross-sectional area along its length [1]. The practical instruction is to make that distribution smooth, which often means narrowing the fuselage where the wing is attached.",
+        "The Convair F-102 supplied a severe trial. The prototype could not exceed Mach 1 in level flight, although it had been designed for Mach 1.2. After the fuselage had been indented and volume added at the rear, the aircraft reached its design speed [1, 3]. The result should not be exaggerated. Loftin observes that the F-102A remained underpowered and had a maximum of only about Mach 1.2 at 35,000 feet [1]. The area rule removed an avoidable penalty but did not remove wave drag.",
+        "Like the turbojet and the swept wing, the rule was found more than once. Otto Frenzl at Junkers recorded the principle in December 1943, and a patent followed in 1944. Dietrich Küchemann arrived at a similar shape by another route, and Wallace Hayes derived the result mathematically from 1947 [3]. Whitcomb's work was independent and, in Loftin's words, he was the one who \"first experimentally demonstrated\" the principle [1]. The phrase is well chosen. A theorem known to a few specialists differs in historical effect from a measured result placed before designers in urgent need of it."
+      ]
+    },
+    {
+      "heading": "From drag to heat: the cost of higher Mach numbers",
+      "blocks": [
+        "Once Mach 1 had been passed, records rose rapidly. Herbert Hoover and Howard Lilly of NACA both exceeded Mach 1 in the second X-1 in March 1948 [5]. Jacqueline Cochran, already among the most successful racing pilots of her time, became the first woman to exceed the speed of sound on 18 May 1953, in a Sabre borrowed from the Royal Canadian Air Force [4]. Fighters that were supersonic in level flight entered service in the same decade [1].",
+        "Loftin warns against misunderstanding those fighters. The dynamic pressure at Mach 2 is about five times that at Mach 0.9 at the same height, and the drag coefficient is higher, so that drag increases at least tenfold. The engine with its afterburner also uses two or three times as much fuel for each unit of thrust. Consumption by the hour may therefore be 20 to 30 times as great [1]. Since the aircraft covers the ground only 2.2 times as fast, the fuel used for each kilometre rises by a factor of about 9 to 14. For most of these machines supersonic flight was a brief dash within a subsonic mission.",
+        "At still higher speeds the controlling problem changes. Air brought to rest against a surface gives up its kinetic energy as heat.",
+        {
+          "eq": "T₀ = T (1 + (γ − 1) M² / 2)",
+          "where": "T₀ is the stagnation temperature, T the temperature of the undisturbed air in kelvin, γ the ratio of specific heats and M the Mach number"
+        },
+        "With outside air at minus 56.5 degrees Celsius, or 216.7 kelvin, the result at Mach 0.85 is minus 25 degrees Celsius. At Mach 2.02 it is about 120. At Mach 6.7 the simple formula gives nearly 1,900, although real air departs from the assumed constant properties at such temperatures and the skin remains cooler because it radiates heat and is heated only briefly. Heating depends on the square of the Mach number, and this explains why the choice of cruising speed is also a choice of material.",
+        {
+          "table": {
+            "caption": "Speed and temperature. The second column is the ideal stagnation temperature in air at minus 56.5 degrees Celsius, calculated here; the remaining facts are from the sources [1, 5, 6, 11]",
+            "head": [
+              "Aircraft and Mach number",
+              "Calculated temperature",
+              "Principal structure or remark",
+              "Purpose"
+            ],
+            "rows": [
+              [
+                "Subsonic jet transport, 0.85",
+                "-25 °C",
+                "Aluminium alloy; no heating limit",
+                "Transport"
+              ],
+              [
+                "Bell X-1, 1.06",
+                "-8 °C",
+                "Rocket; two aircraft with different wing thickness",
+                "Research, 1947"
+              ],
+              [
+                "Concorde, 2.02",
+                "120 °C",
+                "Aluminium alloy, limited to 127 °C",
+                "Transport, 1976-2003"
+              ],
+              [
+                "North American X-15, 6.7",
+                "about 1,900 °C (ideal gas)",
+                "Inconel X nickel alloy; ablative coating on the fastest flight",
+                "Research, 1959-1968"
+              ]
+            ]
+          }
+        },
+        "The North American X-15 was designed for that regime. Launched from a B-52 and powered by a rocket of 57,000 pounds of thrust, it used Inconel X, a nickel alloy that keeps its strength when hot, for its outer skin [6]. At great heights, where the air was too thin for control surfaces, small rockets controlled its attitude [6]. Three aircraft made 199 flights between 1959 and 1968. William Knight reached Mach 6.7, or 7,274 kilometres an hour, on 3 October 1967. In the following month Michael Adams was killed when his aircraft entered a spin at hypersonic speed and broke up [6].",
+        "The X-15 was a success on its own terms, since it was asked for knowledge and supplied it. Its data were used in the design of later aircraft and spacecraft [6]. It did not point towards a faster airliner. It showed instead how steeply the requirements rise."
+      ]
+    },
+    {
+      "heading": "The sonic boom as a public question",
+      "blocks": [
+        "An aircraft moving faster than its own pressure disturbances leaves them behind in a cone. The half-angle of the cone is the angle whose sine is 1 divided by the Mach number: 30 degrees at Mach 2, and less at higher speeds. Where the cone meets the ground, a listener hears an abrupt rise in pressure from the forward shock, a decline, and a second abrupt rise from the rear, often as two reports [7]. The boom is not an event that occurs once as the aircraft passes Mach 1. It accompanies the whole of the supersonic flight and sweeps the ground in a strip. A common rule gives the strip about one mile of width for each thousand feet of height [7], or about 50 miles for a transport at 52,000 feet.",
+        "The pressures are small by one standard and large by another. Concorde at Mach 2 produced about 93 pascals at the ground [7]. That is less than one thousandth of atmospheric pressure, and too little to harm a sound building. But the ear responds to rapid change, and an increase of this size in a few thousandths of a second is startling. Greater height weakens the boom, while greater weight strengthens it. A transport is necessarily heavy, so that the problem cannot be solved by flying a little higher.",
+        "The American government examined the public response directly. From 3 February to 30 July 1964, supersonic military aircraft flew over Oklahoma City, producing eight booms a day and 1,253 in all, most of them of 1 to 2 pounds per square foot, or about 48 to 96 pascals [8]. In a survey 73 per cent of residents said that they could live with eight booms a day indefinitely, and about one quarter said that they could not. About 15,000 people complained in a city of half a million [8].",
+        "The figures admit two readings. Officials could point to a large majority. Opponents could point out that one quarter of the population beneath every route would find the noise intolerable, in return for a benefit enjoyed by passengers passing overhead. The conditions were also limited. Residents knew that the trial would end, whereas the traffic of an airline network would not. An average of opinion was a poor measure of a burden imposed without consent. The tests supplied evidence of the scale of resistance, and the publicity helped to weaken the American supersonic programme, which Congress ended in 1971 [8, 9].",
+        "In 1973 the United States adopted the rule that has since prohibited civil aircraft from exceeding Mach 1 over its land. In July 2026 the Federal Aviation Administration published a proposal to replace the prohibition with a limit on the boom at the surface, set at 0.11 pounds per square foot [10]. That is about 5 pascals, roughly one eighteenth of the value given for Concorde. At the time of the source it was a proposal and not a final rule. Its significance lies in the change of principle, from a limit on speed to a limit on effect."
+      ]
+    },
+    {
+      "heading": "Concorde: the aerodynamics of an expensive hour",
+      "blocks": [
+        "The treaty that committed Britain and France to a supersonic airliner was signed on 29 November 1962. Its motives were mixed. The French government wished to challenge the American domination of civil aviation, and the British government hoped to demonstrate its loyalty to Europe while it sought to enter the Common Market [9]. The agreement had no easy means of withdrawal. When a later British government wished to cancel, it found that France could claim the cost of continuing alone [9]. The estimated cost was 70 million pounds in 1962 and nearly 300 million by 1964. The final amount was between 1.5 and 2.1 billion pounds in the money of 1976 [11].",
+        "As engineering, the aircraft was a remarkable reconciliation of opposites. The slender delta wing gave acceptable drag at Mach 2, and at low speed obtained lift from strong vortices at a high angle, for which the nose had to be lowered so that the pilots could see. As speed rose, the centre of pressure moved back by about 2 metres. Correcting this with control surfaces would have caused too much drag, and fuel was therefore pumped between tanks to move the centre of gravity [11]. Afterburning was used for take-off and for acceleration from Mach 0.95 to 1.7, but not in the cruise. The skin became so hot that the fuselage lengthened by as much as 300 millimetres [11].",
+        "The commercial weakness can be seen in one ratio. The efficiency of a cruising aircraft depends on lift divided by drag. For Concorde this was 11.5 at Mach 0.94 and 7.1 at Mach 2.04 [11], whereas the Boeing 707-320B achieved about 19 [1]. High speed compensates in part, because distance is covered sooner and the engine becomes more efficient. Multiplying the ratio by the Mach number gives a rough measure of aerodynamic range: 7.1 times 2.04 is about 14.6, and 19 times 0.83 is about 15.8. By that measure alone Concorde was only a little inferior. The greater loss lay in its load. Its maximum weight was 185 tonnes, of which as much as 96 tonnes, or 52 per cent, could be fuel [11]. One hundred passengers with their baggage, at 100 kilograms each, weigh 10 tonnes, about 5 per cent.",
+        "The consequence for the airline appears in fuel for each seat. With every seat filled, Concorde provided 15.8 passenger-miles for each gallon, compared with 33.3 for the Boeing 707, 46.4 for the 747 and 53.6 for the DC-10 [11]. It used about three times as much fuel as a 747 to carry one person one mile. The figures belong to the design, not to the oil crisis. Pan American rejected the aircraft in 1973 before the great increase in fuel prices, and TWA spoke of \"dismal economics\" [9]. Dearer fuel and restrictions on flight over land made a doubtful case hopeless. A market once forecast at 350 aircraft became 14 aircraft in the service of two national airlines, from a total of 20 built [9, 11].",
+        "Service began on 21 January 1976. The average crossing of the Atlantic took just under three and a half hours, compared with seven or eight by subsonic jet [11]. On 25 July 2000 an Air France Concorde leaving Paris ran over a metal strip dropped by another aircraft. A tyre burst, a piece of it struck the wing, a fuel tank ruptured and the escaping fuel caught fire; all 109 people aboard and four on the ground were killed [11]. Flights resumed in November 2001 with reinforced tanks and new tyres [9, 11]. The airlines withdrew the aircraft in 2003, citing low passenger numbers and rising maintenance costs, and the last commercial flight was made on 24 October [11].",
+        "The Soviet Tu-144 flew earlier, on 31 December 1968, and exceeded Mach 2 first, on 26 May 1970, but had a much shorter career. One crashed at the Paris Air Show on 3 June 1973, killing six people aboard and eight on the ground. Passenger service between Moscow and Alma-Ata began on 1 November 1977 and ended after 55 passenger flights in 1978, following frequent failures and a fatal accident to a test aircraft [12]. Its record suggests that the priority of a first flight, pursued as a matter of national standing, may be obtained at the expense of development."
+      ]
+    },
+    {
+      "heading": "Evidence and debate",
+      "blocks": [
+        "Was Yeager the first to fly faster than sound? Several earlier claims exist. Hans Guido Mutke said that he had done so in a Me 262 in April 1945. The claim rests on an airspeed indicator, an instrument that becomes seriously misleading near Mach 1 [4]. George Welch's claim is stronger. He is said to have exceeded Mach 1 in a dive in the prototype Sabre on 1 October 1947, and witnesses and instruments lend it support, but the flight was not properly monitored and is not officially recognised [4]. The careful statement is that Yeager made the first confirmed supersonic flight, and the first in level flight. A record is a judgement about evidence as well as a fact about motion.",
+        "A second dispute concerns the British Miles M.52, a turbojet aircraft with thin wings and an all-moving tail, which was cancelled before it flew. Some British accounts hold that its data were passed to the United States under an agreement for exchange that was not honoured, and that the X-1 depended on them [4]. A model of the M.52 did reach Mach 1.38 in 1948, so the design was sound in important respects. The extent of the debt is harder to establish. The X-1 had a different form of tail, with a conventional elevator on an adjustable stabiliser, a different engine and a straight wing. Similar requirements could lead to similar solutions, and resemblance alone does not show descent.",
+        "The third question is whether Concorde was a failure. As an investment it plainly was, since the governments never recovered the cost of development. British Airways nevertheless operated it profitably in later years as a service of luxury [11]. The statements are compatible. An airline may earn money with an aircraft whose development was paid for by others, and a profitable operation of seven aircraft does not justify the programme that built them. Those who defend the project point to European co-operation and technical experience. These benefits are real but difficult to value, and it is fair to ask whether a more ordinary aircraft would have yielded them at a lower price.",
+        "Finally, it is often said that public protest or American jealousy denied supersonic travel its future. Protest restricted the routes, and the prohibition over land removed a large part of the possible market. But the fuel figures would have remained even over an empty continent. A cautious conclusion is that noise, cost and range acted together, and that each made the others worse. A heavier aircraft with more fuel makes a louder boom, a louder boom confines the aircraft to the oceans, and oceanic routes demand more fuel. Subsonic designers faced no such circle. Every improvement in their engines could be converted into more seats, more distance or lower fares, and for most travellers these proved more valuable than the hours saved."
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "Mach number",
+      "def": "The speed of a body or flow divided by the local speed of sound."
+    },
+    {
+      "term": "Critical Mach number",
+      "def": "The flight Mach number at which the flow at some point on the aircraft first reaches the speed of sound."
+    },
+    {
+      "term": "Transonic flow",
+      "def": "Flow around a body in which subsonic and supersonic regions exist together, typically at flight speeds near Mach 1."
+    },
+    {
+      "term": "Shock wave",
+      "def": "A very thin region in a supersonic flow across which pressure, density and temperature rise abruptly."
+    },
+    {
+      "term": "Wave drag",
+      "def": "Drag caused by the formation of shock waves and the loss of useful energy within them."
+    },
+    {
+      "term": "Area rule",
+      "def": "The principle that transonic wave drag depends mainly on how smoothly an aircraft's total cross-sectional area varies along its length."
+    },
+    {
+      "term": "Stagnation temperature",
+      "def": "The temperature that moving air reaches when it is brought to rest without losing heat."
+    },
+    {
+      "term": "Lift-to-drag ratio",
+      "def": "Lift divided by drag, a measure of the aerodynamic efficiency of an aircraft in a given condition."
+    }
+  ],
+  "check": [
+    {
+      "q": "Why did adjusting the whole horizontal tail work on the X-1 when the elevator did not?",
+      "a": "A shock near the hinge stopped the elevator from influencing the surface ahead of it, whereas moving the whole surface did not depend on that influence",
+      "wrong": [
+        "The whole tail was powered by the rocket exhaust",
+        "The elevator had been removed to save weight before the flight",
+        "The larger surface was placed outside the atmosphere's thin air"
+      ],
+      "why": "Pressure changes cannot travel forward through locally supersonic flow, so a hinged surface loses much of its effect."
+    },
+    {
+      "q": "A straight wing has a critical Mach number of 0.72. What does the simple cosine rule give for a sweep of 30 degrees?",
+      "a": "About 0.83",
+      "wrong": [
+        "About 0.62",
+        "About 0.72, since sweep affects only drag",
+        "About 1.44"
+      ],
+      "why": "The cosine of 30 degrees is 0.866, and 0.72 divided by 0.866 is 0.83. Real wings gain less."
+    },
+    {
+      "q": "Which statement about sonic booms is correct?",
+      "a": "The boom is produced continuously and sweeps the ground beneath the whole supersonic part of the flight",
+      "wrong": [
+        "The boom occurs once, at the moment when the aircraft passes Mach 1",
+        "The boom is heard only by people directly ahead of the aircraft",
+        "The boom is caused by the ignition of the afterburner"
+      ],
+      "why": "The shock system travels with the aircraft, so each listener hears it as the cone passes."
+    },
+    {
+      "q": "What was the main reason that Concorde used so much fuel for each passenger?",
+      "a": "Its low lift-to-drag ratio and small payload meant that a great weight of fuel was carried for about 100 people",
+      "wrong": [
+        "Its afterburners were in use throughout the cruise",
+        "It was obliged to fly at low altitude over the ocean",
+        "Its engines were less powerful than those of earlier jets"
+      ],
+      "why": "Fuel could be 52 per cent of the maximum weight, while 100 passengers with baggage were about 5 per cent."
+    }
+  ],
+  "discussion": [
+    "When a survey finds that three quarters of a population can tolerate a nuisance, what weight should be given to the remaining quarter?",
+    "The X-1 and X-15 were built to answer questions, Concorde to carry passengers. How should the success of each kind of project be judged?",
+    "Would a treaty that allowed either country to withdraw easily from Concorde have led to a better outcome?"
+  ],
+  "sources": [
+    {
+      "title": "Quest for Performance: The Evolution of Modern Aircraft (NASA SP-468), by Laurence K. Loftin Jr., 1985",
+      "publisher": "NASA Technical Reports Server",
+      "url": "https://ntrs.nasa.gov/citations/19850023776"
+    },
+    {
+      "title": "Swept Wings",
+      "publisher": "U.S. Centennial of Flight Commission",
+      "url": "https://www.centennialofflight.net/essay/Evolution_of_Technology/swept_wings/Tech7.htm"
+    },
+    {
+      "title": "Area rule",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Area_rule"
+    },
+    {
+      "title": "Sound barrier",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sound_barrier"
+    },
+    {
+      "title": "First Generation X-1",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/first-generation-x-1/"
+    },
+    {
+      "title": "North American X-15",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/North_American_X-15"
+    },
+    {
+      "title": "Sonic boom",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sonic_boom"
+    },
+    {
+      "title": "Oklahoma City sonic boom tests",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Oklahoma_City_sonic_boom_tests"
+    },
+    {
+      "title": "The Concorde, by T. A. Heppenheimer",
+      "publisher": "U.S. Centennial of Flight Commission",
+      "url": "https://www.centennialofflight.net/essay/Aerospace/Concorde/Aero53.htm"
+    },
+    {
+      "title": "Enabling Supersonic Flight Over Land, July 2026",
+      "publisher": "Holland & Knight",
+      "url": "https://www.hklaw.com/en/insights/publications/2026/07/enabling-supersonic-flight-over-land-will-performance-based"
+    },
+    {
+      "title": "Concorde",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Concorde"
+    },
+    {
+      "title": "Tupolev Tu-144",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-144"
+    }
+  ]
+}

@@ -100,6 +100,8 @@ Reported by the writers. Nothing here has been confirmed yet.
 - airplane 19: F-16 as first production digital fly-by-wire; early F-16s were analogue (writer's memory: check).
 - rockets 18: "more than 25" flights per booster is out of date (now 37); credits cheaper launches mainly to reuse, but Jones's $2,720/kg uses expendable payload and predates routine reuse.
 - rockets 20: dates the $4.1 billion estimate to 2022; the Inspector General's report is November 2021.
+- airplane 13: Le Bourget crowd "roughly 150,000"; Smithsonian says about 100,000. The 16 km beacon spacing leaves out the first section's 3-mile gas beacons.
+- airplane 16: X-1 altitude 45,000 ft; NASA says about 43,000. Leaves out the FAA's July 2026 proposal.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -283,3 +285,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - rockets 18: Blackmore's paper is cited from a gwern.net copy.
 - rockets 19: Vaughan, Perrow and the 135-flight total are from memory, uncited: confirm or cite.
 - rockets 20: 5%-per-sievert cancer risk is from memory, uncited: confirm or cite; Chandrayaan-3's cost is approximate.
+- airplane 13: airmail pilot deaths (32-43).
+- airplane 14: DC-3 production and traffic share; Boeing 307 cabin pressure (2.5 psi).
+- airplane 15: first Comet service 2 May 1952 (Loftin says 5 May); first run of von Ohain's hydrogen engine (spring or September 1937).
+- airplane 16: X-1 altitude (42,000-45,000 ft, NASA's 43,000 used); the FAA overland supersonic rule was still only proposed in the July 2026 source.

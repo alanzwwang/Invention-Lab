@@ -1,0 +1,324 @@
+{
+  "n": 15,
+  "title": "The Gas Turbine and the Jet Transport: Invention, Propulsive Efficiency and Fatigue, 1930-1960",
+  "when": "1930 – 1960",
+  "abstract": "The turbojet was conceived independently in Britain and Germany within a few years, and by 1960 its descendants had begun to displace the piston engine from long-distance airlines. This chapter asks why an engine that wasted fuel at low speed nevertheless transformed air transport. It first sets out the thermodynamics of the gas turbine and shows why efficient compressors and heat-resisting turbines were the obstacle. It then compares the careers of Frank Whittle and Hans von Ohain, whose resources differed more than their ideas, and examines the wartime Jumo 004 as an engine designed around scarcity. The efficiency of propulsion is analysed to explain the turbofan. The Comet accidents are treated as a problem in fatigue, stress concentration and the interpretation of tests. Data for the Constellation, Comet, Tu-104 and Boeing 707 show that productivity, not speed alone, created the jet age. The final section considers disputes over priority, the Me 262, square windows and national decline.",
+  "sections": [
+    {
+      "heading": "The cycle and its difficulty",
+      "blocks": [
+        "A gas turbine performs continuously, in separate places, what a piston engine performs intermittently in one. Air is compressed, heated by burning fuel at nearly constant pressure, and expanded. A turbine extracts enough work from the hot gas to drive the compressor, and what remains is available as useful power. In a turbojet the remaining energy accelerates the exhaust, and the thrust is the reaction to that acceleration [1, 4]. The absence of pistons, valves and propeller makes the engine simple in outline. The simplicity is deceptive, because the device works only if its parts are already very good.",
+        "The reason lies in the size of the internal exchange. In an ideal cycle the thermal efficiency depends only on the ratio of pressures across the compressor.",
+        {
+          "eq": "η = 1 − r^(−(γ − 1)/γ)",
+          "where": "η is the ideal thermal efficiency, r the pressure ratio of the compressor, γ the ratio of specific heats of air, about 1.4"
+        },
+        "For a ratio of 3.14, that of the German Jumo 004 [5], the ideal value is 28 per cent. For 14, the figure that Loftin gives for an early turbofan, it is 53 per cent, and for 25, that of a later one, 60 per cent [1]. Real engines fall well below these limits. Even the modest ratio of 3.14 raises the temperature of air entering at 15 degrees Celsius by about 111 degrees in an ideal compressor. That corresponds to about 112 kilojoules for each kilogram, and more in a compressor with losses. The turbine must supply all of it before a single newton of useful thrust appears. If compressor and turbine each waste a quarter of the work passing through them, little or nothing is left over, and an engine of that kind may be unable to keep itself running.",
+        "Two remedies exist. One is to make the components more efficient, which in the 1930s was a matter of understanding the flow of air over rows of blades. The other is to raise the temperature at the turbine, so that each kilogram of gas carries more energy. That was limited by the strength of steel at red heat under great centrifugal load. A. A. Griffith, the government scientist who assessed Whittle's proposal, made exactly these points. He believed that the internal combustion turbine would be developed, but only after the performance of compressors and turbines had been greatly improved, and he described the design before him as impracticable with existing materials [2]. The judgement was discouraging and had serious effects. As a description of the technical position in 1930 it was not foolish."
+      ]
+    },
+    {
+      "heading": "Two inventors, two systems of support",
+      "blocks": [
+        "Frank Whittle entered the Royal Air Force as an apprentice and was selected for officer training at Cranwell. His thesis of 1928 discussed flight at high speed and great height and a form of jet propulsion in which a piston engine drove the compressor. The decisive step, taken soon afterwards, was to replace the piston engine with a turbine in the exhaust. He applied for a patent in January 1930 [2]. British Thomson-Houston, a maker of steam turbines, thought the scheme reasonable but would not spend the 60,000 pounds that it estimated for development. The Air Ministry did not consider the idea important enough to be kept secret, with the result that Whittle retained the rights and the specification could be published. In January 1935 the patent lapsed, because he could not afford the renewal fee of 5 pounds and the Ministry would not pay it [2].",
+        "Power Jets Limited, formed in March 1936, began with 2,000 pounds from the bankers O. T. Falk and Partners and an option on 18,000 more. Whittle, still a serving officer, was permitted to give the company six hours a week [2]. The first engine ran on 12 April 1937. The money came in small amounts: 250 pounds as an emergency loan, 2,500 from British Thomson-Houston, and in March 1938 a government contract for 5,000 [2]. The effect on the engineering was direct. A company that could afford one engine had to rebuild it after each failure, so that experiments that ought to have been run side by side were run in succession.",
+        "Hans von Ohain came to the problem as a physicist at Göttingen. He recalled that from about 1933 he had been troubled by the noise and vibration of piston engines and attracted by a process in which compression, combustion and expansion were continuous [3]. A mechanic, Max Hahn, built a demonstration model, which failed to run by itself but persuaded his professor to write to the manufacturer Ernst Heinkel. Von Ohain and Hahn joined Heinkel in April 1936 [3]. There the inventor had workshops, staff and an owner who wanted a high-speed aircraft for the sake of having one. To gain time the first test engine burned hydrogen, which avoided the difficulty of burning liquid fuel evenly in a small space. That separated the problem of the machinery from the problem of combustion, a piece of method as important as any component.",
+        "The Heinkel He 178 flew on 27 August 1939, the first aircraft to fly on turbojet power [3, 4]. Britain's Gloster E.28/39 followed on 15 May 1941, with a flight of about 17 minutes, and soon reached about 370 miles per hour at 25,000 feet [2]. The question of independence is sometimes treated as a mystery, but the record is reasonably clear. Von Ohain's patent attorney showed him one of Whittle's patents in 1935, and his own claims had to be narrowed because of it. He took it for a paper idea and did not know that Whittle was building an engine [3]. His design differed in structure. It is accurate to say that the two engines were independent developments, and inaccurate to say that neither man could have known of the other's thinking.",
+        "Von Ohain told Whittle after the war, \"If you had been given the money you would have been six years ahead of us\" [2]. The remark was generous and cannot be tested. It does identify the variable that differed most. The same basic concept, a centrifugal compressor joined to a turbine, was open to a competent engineer in either country. What was unequal was the willingness of an institution to pay for a series of failures."
+      ]
+    },
+    {
+      "heading": "Engines for war: the Jumo 004 and the W.1",
+      "blocks": [
+        "The first generation of engines shows two different answers to the question of what should be made difficult. Whittle's W.1 had a centrifugal compressor, a strong impeller that throws air outwards and tolerates rough treatment, but which makes the engine wide. It gave about 850 pounds of thrust while passing 20.6 pounds of air a second, and consumed 1.38 pounds of fuel an hour for each pound of thrust [7]. Dividing thrust by air flow, 3,800 newtons by 9.3 kilograms a second, gives a mean exhaust speed of about 410 metres a second on the ground. That speed is the source of both the thrust and the waste.",
+        "Anselm Franz at Junkers chose an axial compressor, in which air passes straight through successive rows of blades. The type is slender and capable of high pressure ratios, but each row can only raise the pressure a little and the whole is easily upset. Franz used eight stages to obtain a ratio of 3.14 to 1, and accepted moderate performance so that the engine could be produced soon [5]. The production version gave about 1,980 pounds of thrust.",
+        {
+          "table": {
+            "caption": "Early and later gas turbines: thrust in pounds force at sea level. Overall pressure ratio is given where the source states it [1, 5, 7]",
+            "head": [
+              "Engine",
+              "Type",
+              "Thrust",
+              "Pressure ratio",
+              "Remarks"
+            ],
+            "rows": [
+              [
+                "Power Jets W.1 (1941)",
+                "Centrifugal turbojet",
+                "850",
+                "about 3.8 in a later version",
+                "20.6 lb of air a second; dry weight 700 lb"
+              ],
+              [
+                "Jumo 004B (1944)",
+                "Axial turbojet, 8 stages",
+                "1,980",
+                "3.14",
+                "Service life 10-25 hours"
+              ],
+              [
+                "de Havilland Ghost (Comet 1A)",
+                "Turbojet",
+                "5,000",
+                "not stated",
+                "Four in the wing roots"
+              ],
+              [
+                "Pratt & Whitney JT3C (Boeing 367-80)",
+                "Two-spool turbojet",
+                "10,000",
+                "not stated",
+                "Civil version of the J57"
+              ],
+              [
+                "Pratt & Whitney JT3D (707-320B)",
+                "Turbofan, bypass ratio 1.43",
+                "19,000",
+                "about 14 for this class",
+                "Same gas generator as the J57"
+              ]
+            ]
+          }
+        },
+        "The most remarkable constraint on the Jumo was metallurgical. Prototype engines used nickel, cobalt and molybdenum in amounts that Germany could not provide in wartime production. The 004B replaced them with mild steel protected by an aluminium coating, and with hollow turbine blades made of an alloy of iron, manganese and chromium [5]. As a result an engine could be built in about 375 hours of labour, compared with 1,400 for a BMW 801 piston engine. It also lasted only 10 to 25 hours in service [5]. Considered as a machine this was a poor engine. Considered as an answer to a shortage of alloys, skilled labour and time it was a rational one. The comparison is a warning against judging engines by a single figure. Thrust, weight, consumption, life and cost cannot all be made excellent at once, and an engine reveals the priorities of the organisation that ordered it. A wartime air force could accept an overhaul after a few flights. An airline, which earns money only while the aircraft is in the air, could not, and the great growth in engine life after the war did as much for civil aviation as the growth in thrust.",
+        "The Messerschmitt Me 262 used two Jumos and could exceed 850 kilometres per hour, about 150 more than any Allied fighter in the European theatre. About 1,400 were built, but fewer than 100 were ready for operations at any one time [6]. The aircraft must also be remembered for how it was made. Fuselages were produced in tunnels at Gusen in Austria by concentration camp prisoners, and the estimates of deaths in the forced-labour details connected with the aircraft run to tens of thousands [6]. The history of its performance is incomplete without that of its production."
+      ]
+    },
+    {
+      "heading": "Why the turbojet wastes fuel, and what the fan does",
+      "blocks": [
+        "An engine that moves an aircraft must do two things in succession. It must turn the heat of the fuel into mechanical energy, and it must turn that mechanical energy into useful work on the aircraft. The first is measured by the cycle efficiency already discussed. The second is the propulsive efficiency, and for an idealised jet it has a simple form [1].",
+        {
+          "eq": "T = ṁ ΔV,   η_p = 2 / (2 + ΔV / V)",
+          "where": "T is thrust, ṁ the mass of air passing each second, ΔV the increase of speed given to it, V the speed of flight, and η_p the fraction of the added mechanical energy that propels the aircraft"
+        },
+        "Consider an aircraft at 250 metres a second that needs 50,000 newtons. A turbojet that adds 350 metres a second to the air must handle 143 kilograms each second. Its propulsive efficiency is 2 divided by 3.4, or 59 per cent, and the mechanical power required is 21.3 megawatts. If the same thrust is obtained by adding only 100 metres a second, the engine must handle 500 kilograms a second, but the propulsive efficiency becomes 83 per cent and the power required 15.0 megawatts. The saving is about 30 per cent. Nothing in the burning of the fuel has changed. The gain comes from leaving less energy behind in the air.",
+        "The turbofan applies this principle by using a second turbine to drive a fan, part of whose air passes around the hot core. The ratio of the air going round to the air going through is called the bypass ratio. Early turbofans of the 1960s had ratios between 1 and 2, and those of the large transports that followed between 4 and 6 [1]. The JT3D of the Boeing 707-320B used the same gas generator as the older JT3C but added a two-stage fan. In Loftin's comparison the addition improved overall efficiency by 13 per cent at a Mach number of 0.8 [1]. The slower exhaust also made less noise, a benefit that became more valuable as airports filled.",
+        "The equation also explains why the jet arrived first where speed mattered most. Efficiency depends on the ratio of ΔV to V. At low speed a turbojet is hopelessly wasteful, while at high speed the same exhaust is better matched to the flight. A propeller, which gives a small increase of speed to a large quantity of air, is excellent until its tips approach the speed of sound. Loftin calculates that the Boeing 747, with a bypass ratio near 5, flew with about the same overall efficiency as the piston-engined Super Constellation, but at about twice the speed [1]. The early jets had no such advantage. They bought speed with fuel, and an airline had to discover whether the exchange was worth making."
+      ]
+    },
+    {
+      "heading": "The Comet: commerce and structure",
+      "blocks": [
+        "The airlines of the United States preferred to wait. They saw engines with high operating temperatures, costly alloys, heavy consumption and a need for longer runways [10]. Britain had stronger reasons to act. Its makers had a lead in engines but little prospect of competing with American piston-engined airliners. The de Havilland Comet flew on 27 July 1949, and BOAC opened the first scheduled jet passenger service on 2 May 1952, from London to Johannesburg [8, 10]. The schedule from London to Tokyo fell from more than 86 hours on the airline's piston aircraft to 36 [8]. In the first year Comets carried 30,000 passengers, and it was calculated that the aircraft could make a profit with only 43 per cent of its seats filled [8].",
+        "The margin was thin in other respects. The Comet 1A weighed 115,000 pounds and had four engines of 5,000 pounds of thrust, a ratio of thrust to weight of only 0.17. It carried 44 passengers for 1,750 miles with a full payload [1]. Low thrust made weight the enemy, and the structure was made as light as calculation permitted. It also made take-off critical. If the nose was raised too far, drag rose and the aircraft would not accelerate; an aircraft was damaged beyond repair at Rome in October 1952, and another was destroyed at Karachi in March 1953 with the loss of 11 lives [1, 8].",
+        "Height added the decisive load. A jet is economical only in thin air, and the Comet was designed to keep a cabin altitude of 8,000 feet while flying at 40,000 [1]. In the standard atmosphere the pressures at those heights are about 75.3 and 18.8 kilopascals. The difference, 56.5 kilopascals or 8.2 pounds per square inch, was more than three times that of the Stratoliner of 1940. In an illustrative cylinder of 1.5 metres radius with a skin 0.9 millimetres thick, such a pressure produces a hoop stress of 56.5 × 1,500 ÷ 0.9, or about 94 megapascals. An aluminium alloy can bear several times as much without breaking. This comparison between average stress and static strength was, however, the wrong comparison."
+      ]
+    },
+    {
+      "heading": "Fatigue, concentration and the meaning of a test",
+      "blocks": [
+        "On 10 January 1954 the Comet G-ALYP broke up near Elba with the loss of all 35 people aboard. No definite cause was found, modifications were made against every likely one, and flights resumed on 23 March. On 8 April G-ALYY was lost near Naples with 21 people [8]. The fleet was grounded and the investigation passed to the Royal Aircraft Establishment at Farnborough under Arnold Hall. The Navy raised about 70 per cent by weight of the main structure of G-ALYP from the sea [8]. In parallel, a complete aircraft, G-ALYU, was placed in a tank and its cabin repeatedly filled with water under pressure. Water was used because it is almost incompressible and stores little energy, so that a rupture does not become an explosion that destroys the evidence.",
+        "The cabin failed on 24 June 1954 after 3,057 cycles, of which 1,221 had been real flights and 1,836 were simulated [8]. The crack began at a bolt hole near the corner of the forward escape hatch. In the wreckage of G-ALYP the origin was traced to a countersunk rivet hole near the corner of a cut-out for a direction-finding aerial in the cabin roof [8]. Fatigue is the growth of a crack under repeated loads, each of them too small to cause failure. A hole or corner forces the lines of stress to crowd around it. At the edge of a small round hole in a plate under simple tension the stress is three times the average, and near a corner that itself contains a row of rivet holes the effects combine. Cracks therefore start in small areas where the local stress is several times what a general calculation shows.",
+        "The figures reveal the statistical nature of the problem. The three aircraft had reached 900, 1,290 and 3,057 cycles, a range of more than three to one among machines built to the same drawings. The head of structures at Farnborough was not surprised, since experience suggested that the lives of similar parts could differ by as much as nine to one [8]. The investigators concluded that failures might be expected at any point between about 1,000 and 9,000 cycles [8]. A single specimen that survives for a certain time therefore proves very little about the weakest member of a fleet. An illustration makes the point. Suppose that the typical life is 3,000 cycles and that individual lives are spread over a range of nine to one, from one third to three times that figure. The limits are then 1,000 and 9,000, exactly those quoted by the investigators. An operator who retired each aircraft at 2,000 cycles, well inside the typical life, would still lose some of them. If a safe life is to be declared, it has to be a small fraction of the life of the specimen, or many specimens must be tested.",
+        "De Havilland had not neglected testing. The cabin had been designed to 2.5 times the working pressure, where the British rules required 2 [12], and a complete forward section had been taken through more than 16,000 cycles during development [8]. The company reasonably believed that it had been cautious. The error was to assume that generous static strength ensured long life under repeated load, and that the section tested represented every detail of the aircraft in service. The Court of Inquiry found that the Elba accident was caused by structural failure of the pressure cabin brought about by fatigue. For Naples, where the wreckage could not be recovered, it said only that the cause might have been the same [9]. The distinction is a model of careful inference.",
+        "The government accepted all the recommendations, which included further research into the design of pressure cabins and more intensive testing of aircraft with novel features. The minister told Parliament that future pressurised aircraft would generally have to pass tank tests like those at Farnborough [9]. Design changed in two ways. Skins were thickened and cut-outs strengthened, which lowered the stress. More important, designers began to assume that cracks would occur. A fail-safe structure provides alternative paths for the load, so that one broken member does not lead to the loss of the whole. The Comet's frames had not been strong enough to stop a running crack [8]."
+      ]
+    },
+    {
+      "heading": "Productivity and the American jets",
+      "blocks": [
+        "The Comet 4 opened the first transatlantic jet service on 4 October 1958. Pan American followed on 26 October with the Boeing 707 [10]. British priority lasted three weeks and had little commercial effect, for reasons that a table makes plain.",
+        {
+          "table": {
+            "caption": "Four long-range airliners compared. Speeds in miles per hour, weights in pounds; seats are the maximum given in the source. The last column is the product of seats and speed, calculated here [1]",
+            "head": [
+              "Aircraft",
+              "Gross weight",
+              "Seats",
+              "Cruising speed",
+              "Seat-miles an hour"
+            ],
+            "rows": [
+              [
+                "Lockheed L.1049G (piston)",
+                "133,000",
+                "91",
+                "331",
+                "30,100"
+              ],
+              [
+                "Comet 1A",
+                "115,000",
+                "44",
+                "490",
+                "21,600"
+              ],
+              [
+                "Tupolev Tu-104B",
+                "167,551",
+                "100",
+                "497",
+                "49,700"
+              ],
+              [
+                "Boeing 707-320B",
+                "336,000",
+                "189",
+                "550",
+                "104,000"
+              ]
+            ]
+          }
+        },
+        "The Comet 1A was half as fast again as the Super Constellation, but it had less than half the seats and produced less transport in an hour. The developed Boeing produced nearly three and a half times as much as the Constellation. Because crews, dispatch and capital charges are paid largely by time, output for each hour is what repays an expensive machine. Swept wings, engines hung in separate pods and a weight three times that of the Comet were the means. The pods deserve notice. Mounting engines in the wing roots, as on the Comet, reduced drag and asymmetry but placed them beside one another and beside the cabin. Pods placed well apart reduce the danger that the disintegration of one engine will damage another or the fuselage, a danger that was taken very seriously in 1950 [1]. They also leave the engine open to the mechanic and allow a larger model to be fitted later without rebuilding the wing.",
+        "Boeing's decision was a gamble made less severe by the state. Boeing had lost about 15 million dollars on an earlier airliner, its revenue was almost entirely military, and the profitability of a passenger jet was far from certain [11]. The prototype, model 367-80, was planned to demonstrate a military tanker as well as an airliner, and the Air Force was the first customer for the type. Pan American divided its order of October 1955 between 20 Boeings and 25 Douglas DC-8s, and used the competition to obtain what it wanted. Boeing widened the fuselage from the prototype's 132 inches first to 144 and then to 148 to match Douglas's six seats in a row [11]. These changes cost money and made the aircraft saleable.",
+        "Fares did not fall at once. On Pan American's first flight, with 111 passengers, a coach ticket cost 272 dollars, about the same as on a piston aircraft [10]. What passengers received was time and smoothness. For airlines the consequence was a race in which delay was more dangerous than expense. By 1961, three years after the first 707 service, jets were flying across the Atlantic and Pacific and on trunk routes in the Americas, Europe, Africa, Asia and Australia [10]."
+      ]
+    },
+    {
+      "heading": "Evidence and debate",
+      "blocks": [
+        "Priority in the jet engine depends on the question. Whittle was first to patent a practical turbojet and to run one, and von Ohain was first to see one fly. The sequence of dates is not in dispute, except that the first running of von Ohain's hydrogen engine is given as March or April 1937 in his own recollection and as September in Heinkel's diaries [3]. The earlier date would place it beside, or even before, Whittle's run of 12 April, though it was a demonstration engine on a special fuel and not self-contained in the same sense. Neither man's first design was the direct ancestor of the modern airliner's engine, which is axial and owes more to Franz's layout and to the two-spool engines developed by Pratt & Whitney from 1948 [4].",
+        "The second debate concerns the Me 262. Memoirs by Albert Speer and by the fighter commander Adolf Galland blamed Hitler's demand that it be used as a bomber for its late appearance. The more recent view is that the order delayed the first fighter unit by less than three weeks, and that the main obstacle was the unreliable engine with its short life [6]. The older story had an obvious attraction for its tellers, since it transferred responsibility from the technical and administrative system to one man. The engine evidence is stronger because it does not depend on anyone's memory.",
+        "The third is the belief that the Comet failed because its windows were square. The passenger windows were rectangular with rounded corners, the failure in G-ALYP began at an aerial cut-out, and that in G-ALYU at an escape hatch. The inquiry made no recommendation about the shape of windows [8]. The popular explanation contains a truth, since corners concentrate stress, but it converts a failure of method into a careless choice of shape. Even among specialists the contribution of details is unsettled. Punched rivet holes were long blamed, but there is no evidence that they are weaker in fatigue than drilled ones, and the thin edges left by countersinking are a more probable cause [8].",
+        "A fourth argument concerns the economic result. One reading holds that the accidents cost Britain leadership in airliners. Loftin's data suggest a more modest conclusion. The Comet 4 of 1958 was sound, but it was not competitive with the new American machines, and only 74 were built [1]. Even without the disasters, the first Comet was a small aircraft with a short range. The accidents removed four years of experience and sales, and gave rivals time and knowledge. They did not remove a large machine that was otherwise ready to compete with the 707.",
+        "Finally, the title of first jet airline has another claimant. The Soviet Tu-104 entered service in September 1956, between Moscow and Irkutsk, while every Comet 1 was grounded and before the 707 had flown with passengers. It is reasonable to describe it as the first sustained jet service [10], as distinct from the first scheduled one. The qualification is not a quibble. In the history of transport a service that continues matters more than a service that begins."
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "Turbojet",
+      "def": "A jet engine in which all the intake air passes through the compressor, combustor and turbine and leaves as a single hot exhaust."
+    },
+    {
+      "term": "Bypass ratio",
+      "def": "The mass of air that passes round the core of a turbofan divided by the mass that passes through it."
+    },
+    {
+      "term": "Overall pressure ratio",
+      "def": "The pressure at the outlet of an engine's compressor system divided by the pressure at its inlet."
+    },
+    {
+      "term": "Propulsive efficiency",
+      "def": "The fraction of the mechanical energy given to the airflow by an engine that is converted into useful work on the aircraft."
+    },
+    {
+      "term": "Axial compressor",
+      "def": "A compressor in which air flows parallel to the shaft through alternating rows of rotating and fixed blades, each raising the pressure slightly."
+    },
+    {
+      "term": "Metal fatigue",
+      "def": "The initiation and growth of cracks under repeated loads that would be harmless if applied only once."
+    },
+    {
+      "term": "Stress concentration",
+      "def": "A local increase of stress near a hole, corner or other abrupt change in the shape of a loaded part."
+    },
+    {
+      "term": "Fail-safe design",
+      "def": "Design in which the failure of any one structural member can be carried by others until the damage is found."
+    }
+  ],
+  "check": [
+    {
+      "q": "Why did a turbojet need an efficient compressor and turbine before it could work at all?",
+      "a": "The turbine must first supply the large work of compression, so losses can consume all the energy that would provide thrust",
+      "wrong": [
+        "The compressor has to supply the oxygen that the turbine burns as fuel",
+        "Without them the exhaust would be too cold to melt the nozzle",
+        "Inefficient parts would make the engine too light to stay on its mountings"
+      ],
+      "why": "Useful output is the difference between two large quantities. Modest losses in each can reduce it to nothing."
+    },
+    {
+      "q": "An engine adds 200 m/s to its airflow while flying at 200 m/s. What is its ideal propulsive efficiency?",
+      "a": "About 67 per cent",
+      "wrong": [
+        "50 per cent",
+        "About 83 per cent",
+        "100 per cent"
+      ],
+      "why": "With ΔV equal to V the formula gives 2 divided by 3, or 0.67."
+    },
+    {
+      "q": "What did the lives of 900, 1,290 and 3,057 cycles show about the Comet?",
+      "a": "That fatigue life varies widely between nominally identical structures, so one test specimen is a poor guide to the weakest aircraft",
+      "wrong": [
+        "That the water tank test had weakened the aircraft in a way that flight did not",
+        "That only aircraft flown in hot climates were affected",
+        "That the cabins failed at a fixed and predictable number of flights"
+      ],
+      "why": "The investigators expected failures anywhere from about 1,000 to 9,000 cycles."
+    },
+    {
+      "q": "Why was the Boeing 707-320B more productive than the Comet 1A?",
+      "a": "It combined slightly higher speed with more than four times as many seats",
+      "wrong": [
+        "It flew at twice the Comet's speed with the same number of seats",
+        "It needed no crew other than the pilots",
+        "It cruised lower, where the air is denser and lift is free"
+      ],
+      "why": "The product of seats and speed is about 104,000 seat-miles an hour, compared with about 21,600."
+    }
+  ],
+  "discussion": [
+    "Griffith's criticism of Whittle was technically reasonable and practically harmful. How should a public agency treat a proposal that is sound in principle but beyond present materials?",
+    "Which mattered more to the success of the Boeing 707: military orders, the lessons of the Comet, or the demands of Pan American?",
+    "How much testing is enough for a new kind of structure when its worst failure mode is not yet understood?"
+  ],
+  "sources": [
+    {
+      "title": "Quest for Performance: The Evolution of Modern Aircraft (NASA SP-468), by Laurence K. Loftin Jr., 1985",
+      "publisher": "NASA Technical Reports Server",
+      "url": "https://ntrs.nasa.gov/citations/19850023776"
+    },
+    {
+      "title": "Frank Whittle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Frank_Whittle"
+    },
+    {
+      "title": "Hans von Ohain",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hans_von_Ohain"
+    },
+    {
+      "title": "Jet Engines",
+      "publisher": "U.S. Centennial of Flight Commission",
+      "url": "https://www.centennialofflight.net/essay/Evolution_of_Technology/jet_engines/Tech24.htm"
+    },
+    {
+      "title": "Junkers Jumo 004",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Junkers_Jumo_004"
+    },
+    {
+      "title": "Messerschmitt Me 262",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Messerschmitt_Me_262"
+    },
+    {
+      "title": "Power Jets W.1",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Power_Jets_W.1"
+    },
+    {
+      "title": "De Havilland Comet",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/De_Havilland_Comet"
+    },
+    {
+      "title": "Comet Aircraft Accidents (Report of Inquiry), House of Commons, 16 February 1955",
+      "publisher": "Hansard, UK Parliament",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1955/feb/16/comet-aircraft-accidents-report-of"
+    },
+    {
+      "title": "The Opening of the Commercial Jet Era, by Asif Siddiqi",
+      "publisher": "U.S. Centennial of Flight Commission",
+      "url": "https://www.centennialofflight.net/essay/Commercial_Aviation/Opening_of_Jet_era/Tran6.htm"
+    },
+    {
+      "title": "Boeing 707",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_707"
+    },
+    {
+      "title": "BOAC Flight 781",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/BOAC_Flight_781"
+    }
+  ]
+}
