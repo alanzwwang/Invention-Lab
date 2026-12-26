@@ -1,0 +1,318 @@
+{
+ "n": 19,
+ "title": "Low-Carbon Generation: Conversion Limits, Learning Curves and the Cost of Variability",
+ "when": "1839 – today",
+ "abstract": "Water, wind, sunlight and nuclear fission can all produce electricity with little carbon dioxide, but they differ in physics, in cost structure and in what they ask of the grid. This chapter compares them on those three grounds. It derives the limits set by falling water, by the momentum of moving air and by the solar spectrum, and shows how close practice has come to each. It then asks why the price of photovoltaic modules fell by more than 99 percent while that of nuclear construction in several countries rose, and argues that size, repetition and the cost of capital explain more than any single discovery. Worked examples estimate the output of a large wind turbine, the effect of the discount rate on two capital-intensive technologies, the current consumed by a long submarine cable, and the cost of storage used daily or once a year. The final section sets out disputes over learning curves, accident statistics and the last tenth of decarbonisation.",
+ "sections": [
+  {
+   "heading": "A comparison of resources and records",
+   "blocks": [
+    "In 2024 low-carbon sources provided 40.9 percent of the world's electricity. Hydropower gave 14.3 percent, nuclear fission 9.0, wind 8.1 and solar 6.9 [1]. The order reflects age. Hydropower was mature by 1900, commercial nuclear stations date from the 1950s, and wind and solar became large only in the present century. It is changing fast: solar generation rose by 29 percent in that one year, and renewable sources together added a record 858 terawatt-hours [1].",
+    "Shares of energy conceal an important difference of kind. A power station is described by its capacity, the most it can deliver, and by its capacity factor, the ratio of the energy it produces in a year to what it would produce at full output throughout. The figures for the United States show how widely the second varies.",
+    {
+     "table": {
+      "caption": "Average capacity factors of utility-scale plants in the United States in 2025 [2], with the annual output of one gigawatt calculated from them",
+      "head": [
+       "Source",
+       "Capacity factor",
+       "Output of 1 GW (TWh per year)"
+      ],
+      "rows": [
+       [
+        "Nuclear",
+        "91.1%",
+        "8.0"
+       ],
+       [
+        "Geothermal",
+        "65.9%",
+        "5.8"
+       ],
+       [
+        "Hydroelectric",
+        "34.4%",
+        "3.0"
+       ],
+       [
+        "Wind",
+        "33.8%",
+        "3.0"
+       ],
+       [
+        "Solar photovoltaic",
+        "24.0%",
+        "2.1"
+       ]
+      ]
+     }
+    },
+    "A gigawatt of nuclear plant thus yields almost four times the energy of a gigawatt of solar panels in the same country, and headlines that compare capacities are misleading. The reasons for the low figures also differ. A solar plant is limited by night and cloud, a wind farm by weather, and a hydroelectric plant often by choice, since its operators hold water back for the hours when power is most valuable. Two plants with the same capacity factor may therefore be of very different use to a grid. This point, that energy, capacity and controllability are separate products, underlies most of the arguments discussed later.",
+    "\"Low-carbon\" also needs a definition. None of these sources burns fuel, but all require steel, concrete, silicon or enriched uranium, and making these releases carbon dioxide. A life-cycle assessment adds all such emissions and divides them by the electricity produced over the life of the plant. For solar power recent estimates range from about 23 to 82 grams of carbon dioxide per kilowatt-hour, depending mainly on the electricity used in the factories [12]. A coal-fired station emits around 1,000 grams from its chimney alone. The remaining emissions of solar panels are thus a debt incurred at the time of manufacture, and one that shrinks as the supply of electricity to the factories itself becomes cleaner. The result also explains why such figures go out of date quickly, and why old studies of solar panels should not be used to judge new ones."
+   ]
+  },
+  {
+   "heading": "Falling water: high efficiency, large consequences",
+   "blocks": [
+    "Hydropower is limited by quantity of water and height, not by conversion. The gravitational energy of the water is already mechanical, so there is no thermodynamic ceiling of the kind that restricts a steam plant, and large turbines and generators convert around 90 percent of it.",
+    {
+     "eq": "P = η ρ g Q H",
+     "where": "P is the electrical power in watts, η the overall efficiency, ρ the density of water (1,000 kg/m³), g the acceleration of gravity (9.81 m/s²), Q the flow in cubic metres per second and H the head, or height of fall, in metres"
+    },
+    "The Three Gorges Dam on the Yangtze, the largest power station in the world, has 32 main generators of 700 megawatts and two small ones of 50, for a total of 22,500 megawatts, and a rated head of 80.6 metres [3]. At an assumed efficiency of 93 percent, one main unit needs 700 × 10⁶ / (0.93 × 1,000 × 9.81 × 80.6), or about 950 cubic metres of water a second. All 32 together would take some 30,000, about the average flow of a very large river. The station's mean annual output of 95 terawatt-hours corresponds to a capacity factor of 48 percent, and the best year, 2020, gave nearly 112 terawatt-hours [3].",
+    "The formula explains the geography of the industry. Power is proportional to the product of flow and head, so the same output can come from a small stream falling a kilometre or a great river falling a few tens of metres. The second case requires an enormous dam and reservoir. At Three Gorges estimates of the number of people displaced run from 1.13 to about 1.4 million. The recorded cost is about 203 billion yuan, financed by a construction fund, the profits of an earlier dam, state and commercial loans, bonds and a surcharge of a few yuan per megawatt-hour on consumers in the provinces that would receive the power [3]. The reservoir also holds 22 cubic kilometres of storage for flood control, and in July 2010 a peak inflow of 70,000 cubic metres a second was reduced to 40,000 downstream [3]. Much of the silt that once reached the lower river now settles behind the wall. Costs and benefits of such size fall on different people, and a single price per kilowatt-hour cannot represent them."
+   ]
+  },
+  {
+   "heading": "Wind: the momentum limit",
+   "blocks": [
+    "A wind turbine cannot take all the kinetic energy of the air that approaches it, because air brought to rest would block the air behind. The maximum was derived independently by Frederick Lanchester in 1915, Albert Betz in 1919 and Nikolay Zhukovsky in 1920 [4]. They treated the rotor as a disk that slows the stream uniformly. Conservation of momentum shows that the speed at the disk is the mean of the speeds far upstream and far downstream, and the power is greatest when the air finally leaves at one third of its original speed.",
+    {
+     "eq": "P = ½ ρ A v³ C_p ;  C_p ≤ 16/27 ≈ 0.593",
+     "where": "ρ is the density of air (about 1.225 kg/m³), A the area swept by the rotor, v the wind speed far upstream and C_p the power coefficient, the fraction of the wind's power that is extracted"
+    },
+    "Large modern machines reach peak coefficients of 0.45 to 0.50, or 75 to 85 percent of the ideal [4]. Consider a rotor 220 metres in diameter, a size used offshore. Its area is 38,000 square metres. In a wind of 10 metres a second the power passing through that area is 23.3 megawatts; the Betz limit allows 13.8, and a coefficient of 0.47 gives 10.9. At 5 metres a second everything falls by a factor of eight, to 1.4 megawatts. The cube law is the central fact of wind power. It makes site selection critical, since a place with winds 10 percent stronger offers about 33 percent more energy, and it makes output volatile. It also explains why turbines limit their power in strong winds by turning the blades: equipment able to capture the rare gale would stand idle for the rest of the year.",
+    "Since aerodynamic efficiency is already close to its ceiling, progress has come from size. Area grows as the square of the diameter, and taller towers reach faster and steadier air. Mass, for a design simply enlarged in proportion, grows as the cube, so cost should overtake output beyond some size. Engineers have postponed that point with lighter blades, better control of loads and new materials, but the scaling law has not been abolished, and transport of blades by road sets a separate limit on land.",
+    "The Betz result is sometimes described as a law of nature that no device can break. It applies to its own assumptions: a single thin disk in an unconfined, uniform stream. Models with more than one disk or a varying velocity give somewhat higher bounds, and others that include curved flow give much lower ones. Claims that ducted turbines exceed the limit usually divide the output by the area of the rotor alone and leave out the larger area from which the duct collects air [4]."
+   ]
+  },
+  {
+   "heading": "Sunlight: the spectral limit and the silicon cell",
+   "blocks": [
+    "Edmond Becquerel observed in 1839 that light could produce a voltage between electrodes in a solution, but useful power came only with the semiconductor junction. At Bell Laboratories Daryl Chapin, Calvin Fuller and Gerald Pearson announced a silicon cell on 25 April 1954 with an efficiency of about 6 percent, against less than 1 percent for the older selenium cells and about 1 percent for a silicon device made there by Russell Ohl in 1940. They demonstrated it with a toy Ferris wheel and a radio transmitter [5]. The advance lay in forming the junction by diffusing impurities into the surface, where light is absorbed.",
+    "Seven years later William Shockley and Hans-Joachim Queisser calculated how far such a cell could go [6]. A photon with less energy than the band gap passes through without effect. A photon with more creates one electron-hole pair, and the excess above the gap becomes heat within about a trillionth of a second. A large gap wastes the red end of the spectrum and a small one wastes the blue, so there is an optimum. Under standard sunlight it is about 1.34 electronvolts, giving a maximum of about 33.7 percent for a single junction. Silicon, at 1.1 electronvolts, is close to it.",
+    "The budget for silicon is instructive. Of 1,000 watts falling on a square metre, about 190 belong to photons below the gap and about 330 are lost as excess energy, which leaves 480 before any other loss [6]. The cell must also emit some radiation if it absorbs, and its voltage is always less than the gap, which brings the ceiling to about 32 percent; allowing for Auger recombination, an unavoidable process in silicon, it is 29.4 percent. Good commercial cells reach about 24 percent [6]. Four fifths of the possible improvement has therefore been achieved, and the rest will be slow. The way past the limit is to stack materials with different gaps. Two layers could reach about 42 percent and three about 49, and in 2023 the firm LONGi reported a perovskite and silicon pair at 33.9 percent, slightly above the single-junction ceiling [6]. Whether perovskites can survive outdoors for decades remains to be shown."
+   ]
+  },
+  {
+   "heading": "Fission: dense fuel and residual heat",
+   "blocks": [
+    "Nuclear power belongs to a different family, that of heat engines. A neutron splits a nucleus of uranium-235, releasing about 200 million electronvolts and further neutrons that sustain the reaction. One kilogram of the isotope contains 2.56 × 10²⁴ atoms, so its complete fission yields 8.2 × 10¹³ joules, or 22.8 gigawatt-hours of heat. In a steam cycle with an efficiency of 33 percent this becomes about 7.5 gigawatt-hours of electricity. A one-gigawatt plant working at the American average of 91 percent [2] produces 8 terawatt-hours a year and therefore consumes little more than one tonne of fissile atoms. A coal station of the same output would burn over three million tonnes of coal.",
+    "This density shapes both the economics and the hazards. Fuel is a small part of the cost, and a reactor saves little by reducing its output, so operators prefer to run it continuously. That is the reason for its high capacity factor, and also why it fits awkwardly into a grid whose other plants have no fuel cost either. The waste is small in volume, since nothing is dispersed up a chimney, but it is intensely radioactive, and some of it must be isolated for many thousands of years.",
+    "The specific danger is that the heat cannot be turned off. When the chain reaction stops, the radioactive products of fission continue to decay, giving about 6 or 7 percent of the former heat at first and roughly half of one percent after a day. In a reactor of 3,000 megawatts thermal that is still about 15 megawatts, sufficient to boil away the cooling water and melt the core if circulation fails. This happened at Fukushima Daiichi in March 2011, when a tsunami disabled the emergency power supplies of reactors that had shut down correctly after the earthquake. Later designs rely more on natural circulation and stored water, which need no pumps for the first days.",
+    "Costs continue after closure. In the United States shutting down and dismantling a plant costs around 500 million dollars or more, and owners must set money aside for it during operation. The clean-up at Fukushima has been estimated at around 100 billion dollars, with the final figure unknown [9]. An owner's insurance cannot plausibly cover a sum of that kind, so the state bears the extreme risk whether or not it says so. Critics regard this as a hidden subsidy. Supporters reply that the damage done by fossil fuels in normal operation is not charged to their owners either."
+   ]
+  },
+  {
+   "heading": "Why solar became cheap and reactors did not",
+   "blocks": [
+    "Physics sets limits, but the history of cost is more surprising. The price of photovoltaic modules, in dollars of 2019, was 106 dollars per watt in 1976 and 0.38 in 2019 [7]. Over long periods it has followed a power law in the total quantity ever produced, known as a learning or experience curve.",
+    {
+     "eq": "p = p₀ (X / X₀)^(−b) ;  LR = 1 − 2^(−b)",
+     "where": "p is the unit price when cumulative production is X, p₀ the price at X₀, b an exponent fitted to data, and LR the learning rate, the fall in price for each doubling of X"
+    },
+    "Studies give an average learning rate of 20.2 percent for modules, and the data collected by Our World in Data imply 22.5 percent [7]. The difference seems small, but it compounds. A fall from 106 to 0.38 is a factor of 279. At 20.2 percent it requires 25 doublings, or a 33-million-fold increase in production. At 22.5 percent it requires 22 doublings and about a 4.6-million-fold increase. Since the starting quantity in 1976 was only 0.3 megawatts [7], the first would imply about 10,000 gigawatts by 2019 and the second about 1,400. Total solar capacity did not pass 2,000 gigawatts until 2024 [1]. The example shows how sensitive projections are to a parameter that is uncertain in the first decimal place.",
+    "A curve is a description, not an explanation. Goksin Kavlak, James McNerney and Jessika Trancik of the Massachusetts Institute of Technology took the module apart, so to speak, and attributed the fall of about 97 percent between 1980 and 2012 to specific changes in the device and its manufacture. Higher conversion efficiency was the largest, but six separate factors each contributed more than a tenth. At a higher level they assigned about 60 percent of the decline to policies that enlarged the market, such as feed-in tariffs and purchase obligations in several countries, and about 30 percent to public research, with economies of scale the leading mechanism in the most recent decade [8]. On this account Germany, Japan, Spain, California and China bought down the price for everyone.",
+    "Nuclear power shows the opposite. Flamanville 3 in France was estimated in 2007 at 3.3 billion euros and came on line in 2024 at an estimated 13.2 billion [9]. Arnulf Grubler, studying the French programme of earlier decades, described a case of negative learning, in which later reactors cost more than earlier ones. Against this, a study of 2016 found that trends differed greatly by country and period, with stable or falling costs in some, so escalation is not inherent in the technology [9]. The usual explanation is structural. Panels are identical objects made by the hundred million in factories, so a fault or an idea is found quickly and applied to the next batch. A reactor is a construction project, built on site every few years under rules that may change during the work, and the skills disperse between one project and the next. Coal power illustrates a third pattern, that of stagnation. Its cost hardly changed, from 111 dollars per megawatt-hour in 2010 to 109 in 2019 [7]. The plants are mature, their efficiency is bounded by the temperature that steel can bear, and a large part of the expense is fuel, which has to be mined and moved whatever the experience of the builder. Sunlight and wind have no such floor."
+   ]
+  },
+  {
+   "heading": "The price of capital and the meaning of cost",
+   "blocks": [
+    "Solar, wind, water and nuclear plants share one economic feature. Nearly all their cost is paid before the first kilowatt-hour is sold. For nuclear power the investment can account for 70 to 80 percent of the cost of electricity [9]. The interest or return required on that money therefore matters more than fuel, labour or even modest differences in efficiency. The standard measure, levelised cost, is the constant price that would just repay all expenses with interest over the life of the plant.",
+    {
+     "eq": "c = K · CRF / (8,760 · F) ;  CRF = r (1 + r)ⁿ / ((1 + r)ⁿ − 1)",
+     "where": "c is the capital part of the levelised cost per kilowatt-hour, K the capital cost per kilowatt, F the capacity factor, r the discount rate per year, n the life in years, and CRF the capital recovery factor"
+    },
+    {
+     "table": {
+      "caption": "Capital part of levelised cost, in dollars per megawatt-hour, calculated here for two illustrative plants; capacity factors as in [2], capital costs assumed",
+      "head": [
+       "Discount rate",
+       "Solar: $1,000 per kW, 30 years, F = 24.0%",
+       "Nuclear: $7,000 per kW, 60 years, F = 91.1%"
+      ],
+      "rows": [
+       [
+        "3%",
+        "24",
+        "32"
+       ],
+       [
+        "7%",
+        "38",
+        "62"
+       ],
+       [
+        "10%",
+        "50",
+        "88"
+       ]
+      ]
+     }
+    },
+    "The same machines produce electricity that is two to three times dearer when money costs 10 percent instead of 3. Published estimates confirm the sensitivity. One calculation reported by the Intergovernmental Panel on Climate Change gave 97 dollars per megawatt-hour for nuclear power at 10 percent and 42 at 1.4 percent [9]. A 60-year life adds little at high rates, because revenue in the distant future is discounted almost to nothing. Long-term contracts, state guarantees and regulated returns are thus not marginal details. By reducing risk to the lender they can change the cost more than years of engineering, and they move that risk to consumers or taxpayers. The scarcity of cheap finance also explains why solar power may cost more in a sunny poor country than in a cloudy rich one.",
+    "Levelised cost has a further defect. It treats every kilowatt-hour as equally valuable, although power at a still winter dusk is worth far more than power on a sunny spring noon. Wherever solar plants are numerous they depress the price in exactly the hours in which they produce, an effect already visible in midday prices in Germany [10]. The fiftieth gigawatt of solar earns less than the first, even if it costs less."
+   ]
+  },
+  {
+   "heading": "Moving power in time and space",
+   "blocks": [
+    "Variability can be reduced by averaging over a larger area, by combining sources, by shifting demand and by storage. Each has its own economics. Wind is often stronger in winter and sunshine in summer, so a mixture needs less support than either alone. In Denmark wind and solar together supplied about 69 percent of generation in 2024 [10], with the help of strong connections to neighbours that have hydropower.",
+    "Reliability is measured by capacity credit, the amount of controllable plant that a new source allows a system to do without. For a small quantity of wind power it is about equal to the capacity factor, because the output of a few turbines is one more independent uncertainty among many. As the share of wind grows the credit per turbine falls [10], since all the turbines in a region tend to be still at the same time, and the hours of greatest shortage become the hours without wind. A grid may therefore take most of its energy from wind and sun and yet retain almost all of its older power stations, which must be paid for although they seldom run. Whether that is wasteful depends on the comparison: a gas turbine used for a few hundred hours a year burns little fuel and costs less than many forms of storage.",
+    "Transmission over long distances has brought direct current back. An underground or submarine alternating-current cable is a long capacitor, charged and discharged with every cycle.",
+    {
+     "eq": "I_c = 2π f c V L",
+     "where": "I_c is the charging current in amperes, f the frequency, c the capacitance per kilometre, V the voltage between conductor and earth, and L the length in kilometres"
+    },
+    "For a three-phase 150-kilovolt cable, with 86.6 kilovolts to earth, and a typical capacitance of 0.2 microfarads per kilometre, the current at 50 hertz is 5.4 amperes per kilometre. Over 98 kilometres, the length of the first cable to the Swedish island of Gotland, it would reach about 530 amperes, a large part of what such a conductor can carry, before any useful power was delivered. A direct-current cable is charged once. This is why the Gotland link of 1954, at 100 kilovolts and 20 megawatts, used direct current, with mercury-arc converters developed under Uno Lamm at the Swedish firm ASEA [11]. The converters are expensive, so direct current pays only beyond about 50 kilometres under the sea and 600 to 800 on land. Losses on long overhead lines are about 3.5 percent per 1,000 kilometres, roughly half those of comparable alternating-current lines. A line of 1,100 kilovolts and 12 gigawatts in China, completed in 2018, runs for more than 3,000 kilometres [11].",
+    "Storage moves energy in time, and its cost depends on how often it is used. Suppose that a battery costs 200 dollars per kilowatt-hour installed, lasts 15 years, is financed at 7 percent and returns 90 percent of the energy put into it. Its annual cost is 22 dollars for each kilowatt-hour of capacity. Discharged fully every day, it adds 6.7 cents to each kilowatt-hour delivered. Discharged once a week it adds 47 cents. Used once a year, to carry summer sunshine into winter, it adds 24 dollars. The assumptions can be varied, but not the conclusion: cheap batteries solve the problem of the evening and do not solve the problem of the season. Prices of lithium-ion cells have fallen by about 99 percent since 1991, and utility-scale capacity reached about 124 gigawatts by the end of 2024, half of it added in that year [10]. Pumped hydroelectric storage returns about 80 percent [10] and has cheaper reservoirs, but few sites. For longer gaps the candidates are more transmission, hydropower, nuclear plants, stored fuels made with electricity, and gas with carbon capture, none of them both cheap and proven at the necessary scale."
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "The first dispute is about learning curves. The correlation of price with cumulative production is strong, but both change steadily with time, so a mere trend would fit almost as well. If experience causes the fall, early subsidies are investments that repay themselves. If outside progress causes it, waiting would be cheaper. The MIT study tried to escape the difficulty by modelling the cost of the device from its parts, and it supports the first view [8]. It covered modules only. Land, labour, permits and grid connection now make up much of the cost of a solar plant, and they do not follow the same curve.",
+    "The second concerns safety, where public perception and statistics diverge. Our World in Data divides deaths by energy produced. It obtains 24.6 deaths per terawatt-hour for coal, 18.4 for oil and 2.8 for gas, mostly from air pollution, against about 0.03 for nuclear power, 0.04 for wind and 0.02 for solar [12]. The nuclear figure assumes 433 deaths from Chernobyl in 1986 and 2,314 from Fukushima in 2011, nearly all of the latter caused by evacuation and stress. Higher estimates for Chernobyl exist, based on the assumption that very small doses cause cancers in proportion to dose across a large population. That assumption can be neither confirmed nor excluded by observation, because the predicted cases are too few to detect among ordinary cancers. Even if the toll were taken as ten or twenty times larger, the rate would remain well below that of coal. Deaths are not the only harm, however. The loss of homes, land and trust, and the very high cost of cleaning up, are real and are not in the figure.",
+    "Hydropower is a reminder of how one event can control an average. Its rate of 1.3 deaths per terawatt-hour falls to 0.04 if the failure of the Banqiao dam in China in 1975 is excluded [12]. Neither number is wrong. Rare disasters of great size make averages unstable, and the choice between them depends on whether such a failure is thought possible in the case under discussion.",
+    "The third dispute is about the end point. Most analysts agree that wind and solar can supply much more than at present; one estimate suggests 70 to 90 percent without storage or regional exchange, and more with 12 hours of storage [10], although such figures refer to favourable resource mixes and tolerate much curtailment, that is, deliberate waste of surplus output. The argument is over the remainder. Some hold that overbuilding cheap generation and adding transmission, storage and flexible demand will be least costly. Others hold that some firm low-carbon source, nuclear or other, lowers the cost of the last tenth even if it is expensive by itself, because it replaces plant that would be needed only a few days a year. The calculation of storage cost above shows why both can be reasonable. The answer depends on the future prices of technologies that have been built in very different numbers, and past experience with forecasts for solar power, which was underestimated, and nuclear power, which was overestimated, recommends humility."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Capacity factor",
+   "def": "The energy a plant produces in a period divided by what it would produce at full output for the whole period."
+  },
+  {
+   "term": "Head",
+   "def": "The vertical distance through which water falls to a turbine."
+  },
+  {
+   "term": "Betz limit",
+   "def": "The greatest fraction, 16/27, of the wind's kinetic power that an ideal single rotor in open flow can extract."
+  },
+  {
+   "term": "Shockley-Queisser limit",
+   "def": "The maximum efficiency of a solar cell with one junction, about 33.7 percent in standard sunlight."
+  },
+  {
+   "term": "Learning rate",
+   "def": "The percentage fall in unit price associated with each doubling of cumulative production."
+  },
+  {
+   "term": "Levelised cost of electricity",
+   "def": "The constant price per unit of energy that exactly repays the discounted lifetime costs of a plant."
+  },
+  {
+   "term": "Discount rate",
+   "def": "The annual percentage by which future costs and revenues are reduced to express them in present value."
+  },
+  {
+   "term": "Curtailment",
+   "def": "Deliberate reduction of the output of a wind or solar plant below what the resource would allow."
+  },
+  {
+   "term": "Charging current",
+   "def": "The current needed to charge and discharge the capacitance of an alternating-current cable in every cycle."
+  }
+ ],
+ "check": [
+  {
+   "q": "If the wind speed at a turbine working below its rated power doubles, how does the available power change?",
+   "a": "It increases eightfold",
+   "wrong": [
+    "It doubles",
+    "It increases fourfold",
+    "It increases by a factor of 16/27"
+   ],
+   "why": "Power is proportional to the cube of the wind speed, and 2³ = 8."
+  },
+  {
+   "q": "Why are nuclear and solar electricity both very sensitive to the discount rate?",
+   "a": "Most of their cost is paid before any electricity is sold",
+   "wrong": [
+    "Their fuel prices rise with the rate of interest",
+    "Their capacity factors fall when interest rates rise",
+    "Both depend mainly on the cost of labour during operation"
+   ],
+   "why": "Capital-intensive plants must repay a large initial sum with interest, so a higher rate raises the cost of each unit of energy."
+  },
+  {
+   "q": "Why did the 1954 Gotland link use direct current?",
+   "a": "An alternating-current cable of that length would use much of its capacity for its own charging current",
+   "wrong": [
+    "Direct current could be stepped up by a transformer without a converter",
+    "The island's lamps could run only on direct current",
+    "Direct-current converters were cheaper than transformers"
+   ],
+   "why": "Charging current is proportional to length, so long submarine cables favour direct current in spite of costly converters."
+  },
+  {
+   "q": "A technology has a learning rate of 20 percent. What is its price after three doublings of cumulative production, as a share of the original?",
+   "a": "About 51 percent",
+   "wrong": [
+    "40 percent",
+    "About 80 percent",
+    "About 13 percent"
+   ],
+   "why": "Each doubling multiplies the price by 0.8, and 0.8³ = 0.512."
+  }
+ ],
+ "discussion": [
+  "If one country's subsidies lower the price of a technology for the whole world, how should its cost and its benefit be counted?",
+  "Should a rare disaster such as the Banqiao failure be included in the average risk of hydropower when a new dam elsewhere is being assessed?",
+  "Is it better for a government to reduce the cost of capital for low-carbon plants or to put a price on carbon dioxide, and who bears the risk in each case?"
+ ],
+ "sources": [
+  {
+   "title": "Global Electricity Review 2025",
+   "publisher": "Ember",
+   "url": "https://ember-energy.org/latest-insights/global-electricity-review-2025/"
+  },
+  {
+   "title": "Electric Power Annual, Table 4.8.B: Capacity Factors for Utility Scale Generators Primarily Using Non-Fossil Fuels",
+   "publisher": "U.S. Energy Information Administration",
+   "url": "https://www.eia.gov/electricity/annual/html/epa_04_08_b.html"
+  },
+  {
+   "title": "Three Gorges Dam",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Three_Gorges_Dam"
+  },
+  {
+   "title": "Betz's law",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Betz's_law"
+  },
+  {
+   "title": "This Month in Physics History: April 25, 1954: Bell Labs Demonstrates the First Practical Silicon Solar Cell",
+   "publisher": "APS News, American Physical Society",
+   "url": "https://www.aps.org/publications/apsnews/200904/physicshistory.cfm"
+  },
+  {
+   "title": "Shockley-Queisser limit",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Shockley%E2%80%93Queisser_limit"
+  },
+  {
+   "title": "Why did renewables become so cheap so fast?",
+   "publisher": "Our World in Data",
+   "url": "https://ourworldindata.org/cheap-renewables-growth"
+  },
+  {
+   "title": "Explaining the plummeting cost of solar power",
+   "publisher": "MIT News",
+   "url": "https://news.mit.edu/2018/explaining-dropping-solar-cost-1120"
+  },
+  {
+   "title": "Economics of nuclear power",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Economics_of_nuclear_power_plants"
+  },
+  {
+   "title": "Variable renewable energy",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Variable_renewable_energy"
+  },
+  {
+   "title": "High-voltage direct current",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/High-voltage_direct_current"
+  },
+  {
+   "title": "What are the safest and cleanest sources of energy?",
+   "publisher": "Our World in Data",
+   "url": "https://ourworldindata.org/safest-sources-of-energy"
+  }
+ ]
+}

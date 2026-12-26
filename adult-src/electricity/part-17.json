@@ -1,0 +1,378 @@
+{
+ "n": 17,
+ "title": "Hazard, Cascade and Externality: The Costs of Electrification and Their Control",
+ "when": "1880s – today",
+ "abstract": "Electrical systems impose costs that do not appear on the customer's bill. This chapter examines them at five scales: current through a single body, failure of an interconnected grid, sulphurous smoke over a city or region, carbon dioxide in the global atmosphere, and artificial light in the night sky. It then considers the opposite cost, that of having no supply. The argument is that each problem became manageable only when somebody measured it and then attached the result to a rule, a standard or a price. Worked examples estimate the current through a person at mains voltage, the seconds available to rescue a falling grid frequency, the smoke concentration in London in December 1952, and the carbon cost of ending energy poverty. The chapter shows that the 2003 North American blackout was a failure of tree clearance, software and coordination more than of capacity, and that three apparently simple numbers, namely the deaths of 1952, the price of acid rain control and the count of people without electricity, depend heavily on definition.",
+ "sections": [
+  {
+   "heading": "Current through the body: a quantitative hazard",
+   "blocks": [
+    "The danger of electricity to a person is governed mainly by the current that flows, the path it takes and the time for which it lasts. At mains frequency an alternating current of about 1 milliampere (mA) can be felt. At about 10 mA through the arm the flexor muscles contract so strongly that a person may be unable to release a live object, the so-called let-go threshold. Above about 30 mA through the chest for more than a second, ventricular fibrillation becomes possible: the muscle fibres of the heart's main chambers contract without coordination and circulation stops [1]. Direct current is somewhat less dangerous by this measure. It is felt at about 5 mA, and fibrillation needs roughly 90 to 130 mA for the same duration [1].",
+    "Duration matters as much as magnitude, because the heart is vulnerable only during part of each beat. International guidance (the technical specification IEC 60479-1) therefore plots effects on a chart of current against time, not on a single scale. Its zones run from imperceptible current, through perception and reversible muscular contraction, to a region in which the probability of fibrillation is graded as up to 5 percent, 5 to 50 percent, and above 50 percent [1]. A safety limit is thus a statement about probability in a population. No current is certainly lethal at one value and certainly harmless just below it.",
+    "Voltage enters through the resistance of the body, which is neither constant nor linear. Most of it lies in the dry outer layer of skin, and that layer conducts better as the voltage rises, finally breaking down at a few hundred volts [1]. The published figures for a dry hand-to-hand path show the effect.",
+    {
+     "table": {
+      "caption": "Total body resistance, hand to hand, dry skin, 50 Hz, by share of the population with a lower value; the last column is calculated here for the median person [1]",
+      "head": [
+       "Touch voltage",
+       "5% are below",
+       "50% are below",
+       "95% are below",
+       "Median current"
+      ],
+      "rows": [
+       [
+        "25 V",
+        "1,750 Ω",
+        "3,250 Ω",
+        "6,100 Ω",
+        "8 mA"
+       ],
+       [
+        "100 V",
+        "1,200 Ω",
+        "1,875 Ω",
+        "3,200 Ω",
+        "53 mA"
+       ],
+       [
+        "220 V",
+        "1,000 Ω",
+        "1,350 Ω",
+        "2,125 Ω",
+        "163 mA"
+       ],
+       [
+        "1,000 V",
+        "700 Ω",
+        "1,050 Ω",
+        "1,500 Ω",
+        "950 mA"
+       ]
+      ]
+     }
+    },
+    {
+     "eq": "I = V / R(V)",
+     "where": "I is the current through the body, V the voltage across it, and R(V) the body resistance, which falls as V rises"
+    },
+    "At 220 volts the median person would carry 220 / 1,350 = 0.163 amperes, five times the approximate fibrillation threshold. Even someone at the resistant end of the distribution, at 2,125 ohms, would carry 104 mA. At 100 volts the median falls to 53 mA, less but still above the threshold. Low-voltage systems such as Japan's or North America's therefore reduce the risk without abolishing it. At 25 volts the median is about 8 mA, which explains why extra-low-voltage supplies are preferred in wet places, where skin gives much less protection. Two consequences follow. A lamp circuit carrying half an ampere has far more than enough current to kill, and the protective devices that guard wiring, set at 10 to 30 amperes, are about a thousand times too coarse to notice a person in the circuit.",
+    "The public health burden is moderate in rich countries but not trivial. One set of figures for the United States gives more than 30,000 injuries and about 1,000 deaths a year from electrical causes of all kinds. Fatality rates in the Nordic countries between 2007 and 2011 lay between 0.2 and 0.6 per million inhabitants a year, against 2.1 per million for electrocution in the United States in 1993 [1]. The periods and definitions differ, so the comparison is only indicative, but it suggests how strongly outcomes depend on installation practice."
+   ]
+  },
+  {
+   "heading": "Protection by imbalance, and the rise of private standards",
+   "blocks": [
+    "Early protective engineering was concerned with property. A fuse or an overcurrent circuit breaker opens when a conductor carries more than its insulation can stand, and so prevents fire. Connecting exposed metal to earth adds a second function: if a live conductor touches the case of an appliance, the fault becomes a heavy current through a low-resistance path, large enough to operate the fuse. Neither arrangement helps someone who touches a live conductor directly while standing on the ground. To the fuse, that person looks like a small lamp.",
+    "The solution was to measure a difference instead of a magnitude. In a residual-current device, known in North America as a ground-fault circuit interrupter, the outgoing and returning conductors pass together through a magnetic core. In a healthy circuit their fields cancel. If some current returns by another route, for example through a body to earth, the sum is no longer zero, a sensing winding produces a signal, and the contacts open [2].",
+    {
+     "eq": "I_res = I_line − I_neutral ;  trip if I_res ≥ I_set",
+     "where": "I_res is the residual (leakage) current, and I_set the rated sensitivity, commonly 30 mA in Europe and about 5 mA in North American personal-protection devices"
+    },
+    "The history shows how sensitivity was gained step by step. Core-balance schemes had operated at about 10 amperes, useful for plant but useless for people. In 1955 Henri Rubin, an engineer in Johannesburg, built a device for South African gold mines that worked at 525 volts and tripped at 250 mA. His magnetic-amplifier prototype of 1956 reached 12.5 to 17.5 mA, a level chosen to lie inside the fibrillation limits estimated by Charles Dalziel of the University of California, Berkeley. A few hundred 20 mA units were fitted in a mining village after an electrocution there. In 1961 Dalziel, with the Rucker Manufacturing Company, developed a transistorised version [2]. The physiological measurement came first, and the device was designed to fit it.",
+    "Residual-current protection has limits that matter for policy. It cannot distinguish a person connected between line and neutral from an ordinary load, it does not detect overloads or short circuits, and a mechanism that is never exercised can stick [2]. Sensitivity also has a cost. Damp insulation and heating elements leak a few milliamperes, so a device that is too sensitive, or that covers a whole building, trips without cause and invites removal. North American practice, which began with devices in the circuit breaker, moved towards individual socket outlets in the 1980s partly for this reason [2]. Regulation spread unevenly: South Africa required earth-leakage protection in homes from 1974, Austria from 1980, Germany for rooms with baths or showers from 1984, and Norway in new homes only from 2002 [2].",
+    "Standards for products had a different origin, in insurance. William Henry Merrill, an electrical engineer who had graduated from the Massachusetts Institute of Technology in 1889, went to Chicago in 1893 and set up a testing laboratory over a fire insurance patrol station with 350 dollars of equipment. It signed its first report on 24 March 1894, issued its first standard, on tin-clad fire doors, in 1903, and began labelling products in 1906 [3]. The institutional form deserves attention. Underwriters Laboratories was neither a government agency nor a manufacturer. Insurers bore the losses from bad products, could not inspect every purchase themselves, and had reason to pay for a trusted signal.",
+    "The model endured, with a change of character. Since 2012 testing and certification have been carried out by a for-profit company, which was listed on the New York Stock Exchange in April 2024 in an offering that raised about 950 million dollars, while non-profit bodies retain control and develop standards [3]. A certifier paid by the firms whose products it examines has an obvious conflict of interest, restrained by the value of its own reputation. The same tension exists in accountancy and credit rating, and the electrical case is one of the older and more successful examples."
+   ]
+  },
+  {
+   "heading": "Balance, inertia and the time available to act",
+   "blocks": [
+    "An alternating-current grid stores almost no electrical energy, so generation must match consumption continuously. Any mismatch is met at first by the kinetic energy of the rotating generators. When demand exceeds supply the machines slow, and since they are synchronised, the frequency falls everywhere in the connected system. The initial rate of fall follows from the energy balance of the rotors, in what engineers call the swing equation.",
+    {
+     "eq": "df/dt = − ΔP f₀ / (2 H S)",
+     "where": "df/dt is the rate of change of frequency in hertz per second, ΔP the shortage of generation in gigawatts, f₀ the nominal frequency, H the average inertia constant in seconds, and S the rating of the synchronous machines in operation in gigavolt-amperes"
+    },
+    "Consider an island of 20 gigawatts that separates from its neighbours in a 60-hertz system while importing 2 gigawatts, a tenth of its supply. With an average inertia constant of 4 seconds the frequency starts to fall at 2 × 60 / (2 × 4 × 20) = 0.75 hertz per second. In much of the north-eastern United States and Canada in 2003 the first block of customers was to be disconnected automatically at 59.3 hertz, and generators protected themselves from damage at about 57.5 hertz [4]. If nothing else intervened, the first limit would be reached in 0.9 seconds and the second in 3.3 seconds. Governors, and loads that draw less power at lower frequency, slow the fall in practice. The conclusion stands that no human operator can act in time once an island is seriously short of generation. The outcome is determined by relay settings chosen months earlier.",
+    "Three rules follow. First, the system is operated so that it can survive the loss of any single major component, the so-called N-1 criterion, and must be brought back to that condition, normally within 30 minutes, after each loss [4]. Second, automatic under-frequency load shedding deliberately disconnects a quarter or more of demand in stages, since a partial blackout is better than a total one [4]. Third, lines are protected by relays that infer a fault from local measurements of voltage and current. The last rule contains a trap. A relay that sees very high current at depressed voltage cannot always tell a distant short circuit from a healthy line that is carrying its neighbours' burden.",
+    "That trap caused the blackout of 9 November 1965. A backup relay on one of five 230-kilovolt lines running north from a generating plant in Ontario had been set to operate at 375 megawatts, and the staff did not know the setting. When the load rose past it the line opened, its power moved to the other four, and all of these tripped within 2.5 seconds. The resulting power swing broke up the network of New York and New England. More than 20,000 megawatts of load and 30 million people were affected, for up to 13 hours [4]. The relay did what it had been told to do. The error lay in a setting that had not been revised as loads grew, and in the absence of any body with a view of the whole interconnected system. The North American Electric Reliability Council was formed in 1968 as a direct result, as a voluntary body of the industry [4]."
+   ]
+  },
+  {
+   "heading": "14 August 2003: anatomy of a cascade",
+   "blocks": [
+    "The blackout of 2003 is the best documented in history, thanks to the report of a joint United States and Canadian task force. About 50 million people and 61,800 megawatts of load were cut off in eight states and Ontario. At least 265 power plants with more than 508 generating units shut down [4]. The popular summary, that lines overheated and sagged into trees on a hot day, is misleading, and the task force took some trouble to correct it.",
+    "The afternoon began with ordinary losses. At 13:31 a generating unit at Eastlake, Ohio, tripped. Shortly after 14:14 the alarm function in the control room of the utility FirstEnergy failed without announcing that it had failed. The main server and then its backup stopped, and for more than an hour the operators worked from displays that they did not know to be unreliable. The support staff knew of the server faults but not at first that the alarms were gone [4]. Information about the state of the grid was a safety system in its own right, and it had no alarm of its own.",
+    {
+     "table": {
+      "caption": "The three 345-kilovolt lines lost to tree contact in Ohio on 14 August 2003, and the line whose loss started the wider cascade [4]",
+      "head": [
+       "Line",
+       "Time (EDT)",
+       "Loading when it tripped",
+       "Cause"
+      ],
+      "rows": [
+       [
+        "Harding-Chamberlin",
+        "15:05:41",
+        "44% of rating",
+        "Contact with overgrown tree"
+       ],
+       [
+        "Hanna-Juniper",
+        "15:32:03",
+        "88% of rating",
+        "Contact with overgrown tree"
+       ],
+       [
+        "Star-South Canton",
+        "15:41:35",
+        "93% of emergency rating",
+        "Contact with overgrown tree (third contact)"
+       ],
+       [
+        "Sammis-Star",
+        "16:05:57",
+        "Overloaded",
+        "Relay read overload at low voltage as a distant fault"
+       ]
+      ]
+     }
+    },
+    "The loadings are the crucial evidence. The first line failed while carrying 44 percent of what it was rated to carry, at a temperature that could not have exceeded safe limits. The task force concluded that the contacts happened because the trees had grown too tall, and not because the conductors sagged abnormally [4]. One tree felled at a contact site was 42 feet high. This was a failure of maintenance, not of capacity. The company inspected its lines from the air twice a year, and its notes from 2001 and 2002 had recorded many trees that needed attention [4].",
+    "Each loss moved power on to the remaining lines, including the weaker 138-kilovolt network beneath them, until the Sammis-Star line opened just before 16:06. Here the relay problem of 1965 returned in a new form. The relay saw high current and low voltage, computed an apparent impedance within its reach, and tripped a line on which there was no fault. In the next five minutes thirteen further important lines in Ohio and Michigan opened in the same way. The investigators called these relays the common mode of failure that spread the cascade, and noted that every one of them operated according to its settings [4]. Protection designed line by line had become the mechanism of collapse for the whole.",
+    "An alternative existed. Modelling showed that disconnecting 1,500 megawatts around Cleveland and Akron before Sammis-Star failed could have prevented the wider event [4]. The economics of that choice are lopsided. Estimates put the cost of the blackout to the United States at 4 to 10 billion dollars [4]. Suppose, as a deliberately high assumption, that each kilowatt disconnected for the afternoon had cost local customers 100 dollars. Shedding 1,500 megawatts, or 1.5 million kilowatts, would have cost 150 million dollars, between 1.5 and 4 percent of the actual loss. Yet the operators who gave the order would have blacked out a city deliberately, on a forecast, with no proof afterwards that disaster had been averted. The task force saw the difficulty and recommended that operators who shed load under approved guidelines be shielded from liability and retaliation [4].",
+    "Its first recommendation was institutional: make reliability standards mandatory and enforceable, with penalties [4]. Compliance had been voluntary since 1968. The United States Congress provided for enforceable standards in the Energy Policy Act of 2005. The change marks a general lesson about interconnection. When a utility neglects its trees, part of the damage falls on people in other states who are not its customers, so neither its own profits nor its local regulator give it sufficient reason to be careful."
+   ]
+  },
+  {
+   "heading": "Smoke and sulphur: from London to the allowance market",
+   "blocks": [
+    "Combustion imposes costs on people who may not use the electricity at all. From 5 to 9 December 1952 cold, still air lay over London beneath a temperature inversion, a layer of warmer air that prevents vertical mixing. The fog was 100 to 200 metres deep. The Met Office estimates that 1,000 tonnes of smoke particles and 370 tonnes of sulphur dioxide were emitted into it each day [5]. A box model shows why that was so serious.",
+    {
+     "eq": "ΔC = E t / (A h)",
+     "where": "ΔC is the rise in concentration, E the emission rate, t the time, A the area of the city and h the depth of the mixed layer, assuming no wind and no deposition"
+    },
+    "Take an area of 1,500 square kilometres, roughly that of Greater London, and a depth of 150 metres. The volume is 2.25 × 10¹¹ cubic metres. One day's smoke, 1,000 tonnes or 10¹⁵ micrograms, adds about 4,400 micrograms per cubic metre, and one day's sulphur dioxide about 1,600. The real figures depended on deposition, slow drift and very uneven emission, but the order of magnitude is right to explain levels that Michelle Bell and Devra Davis found to be 5 to 19 times above modern standards and guidelines [6]. The same emissions into a breeze and a mixed layer ten times as deep would have been unpleasant and unremarkable. Meteorology set the date of the disaster, and the emissions made it possible.",
+    "Power stations were only one contributor. Domestic grates burned poor coal close to the ground, and the remedy, the Clean Air Acts of 1956 and 1968, was aimed mainly at black smoke and at a change to smokeless fuels in towns [5]. Electricity generation helped the city in one sense, by moving combustion from thousands of hearths to a few tall chimneys. It also exported the problem. Sulphur dioxide from tall stacks travels hundreds of kilometres, oxidises to sulphuric acid and falls on soils and lakes in other jurisdictions.",
+    "The American response became a famous experiment in economic regulation. Emissions of sulphur dioxide in the United States had been about 18.9 million tons in 1980. The Clean Air Act Amendments of 1990 set a national cap of 8.95 million tons a year for power plants, issued allowances of one ton each up to that cap, and let firms trade them. Large, dirty units entered in 1995 and most others in 2000, with a fine of 2,000 dollars for every excess ton [7]. The logic is that plants differ in the cost of control. If one can remove a ton for 150 dollars and another only for 700, a uniform rule forces both to act, whereas trade lets the first remove two tons and the second pay it, for the same total emission and a saving of 550 dollars.",
+    "Results exceeded forecasts. The Environmental Protection Agency put the cost at 1 to 2 billion dollars a year by 2010, about a quarter of what had first been predicted, while allowance prices ranged from under 100 dollars to a brief peak of about 1,600 dollars in 2005 [7]. How much of the credit belongs to trading is discussed in the last section. The principal finding is not disputed: a pollutant that could be measured at every stack by continuous monitors was cut far below its former level without disabling the industry."
+   ]
+  },
+  {
+   "heading": "Carbon dioxide: the externality without a filter",
+   "blocks": [
+    "Sulphur is an impurity in coal. Carbon is the fuel. Twelve tonnes of carbon burned completely must yield 44 tonnes of carbon dioxide, and the only ways to emit less per unit of electricity are to use a fuel with more hydrogen, to convert heat to work more efficiently, to capture the gas, or not to burn anything. The measured record of the United States shows how much the first two can do.",
+    {
+     "table": {
+      "caption": "United States utility-scale generation and carbon dioxide in 2023; the intensity column is calculated here from the first two [8]",
+      "head": [
+       "Source",
+       "Generation (TWh)",
+       "CO₂ (million tonnes)",
+       "Intensity (kg per kWh)"
+      ],
+      "rows": [
+       [
+        "Coal",
+        "675",
+        "709",
+        "1.05"
+       ],
+       [
+        "Natural gas",
+        "1,806",
+        "790",
+        "0.44"
+       ],
+       [
+        "Petroleum",
+        "16",
+        "18",
+        "1.1"
+       ],
+       [
+        "All sources",
+        "4,183",
+        "1,532",
+        "0.37"
+       ]
+      ]
+     }
+    },
+    "Coal supplied 16 percent of this electricity and caused 46 percent of the emissions. Gas was responsible for a little less than half as much per kilowatt-hour, because methane contains more hydrogen per unit of energy and because combined-cycle plants are more efficient. These are emissions at the stack. They leave out methane that escapes from wells and pipelines, a warming agent much stronger than carbon dioxide over a few decades, so the true advantage of gas is smaller than the table suggests and depends on leakage rates that are still disputed.",
+    "At world scale, power generation emitted a record 14.6 billion tonnes of carbon dioxide in 2024, according to the analysts at Ember. In the same year low-carbon sources supplied 40.9 percent of electricity, or 12,609 terawatt-hours [9]. Those two figures imply total generation of about 30,800 terawatt-hours and an average intensity near 0.47 kilograms per kilowatt-hour, higher than the American average because coal has a larger share elsewhere. The coexistence of record clean generation and record emissions is not a contradiction. Demand grew by 4 percent, faster than low-carbon supply could be added, and fossil generation filled the gap with a rise of 1.4 percent [9].",
+    "The contrast with sulphur explains the difficulty. Acid rain fell within a region that shared a government or at least a treaty partner, the damage appeared within years, and scrubbers or low-sulphur coal offered a cheap remedy. Carbon dioxide mixes through the whole atmosphere and persists for centuries, so each country bears nearly all the cost of its own reductions and receives a small part of the benefit. The physics of the pollutant shapes the politics of its control."
+   ]
+  },
+  {
+   "heading": "Light as a pollutant",
+   "blocks": [
+    "Artificial light that escapes upwards is scattered by air molecules and aerosols and returns as skyglow. It can be stated as a luminance, the brightness of a patch of sky. The natural moonless sky has about 174 microcandelas per square metre at the zenith. Fabio Falchi and colleagues combined satellite radiances with about 20,000 ground measurements and a model of atmospheric scattering to map the artificial addition over the whole Earth [10].",
+    "Their categories are ratios to nature. A sky counts as polluted when artificial light adds more than 14 microcandelas, or 8 percent, at the zenith. From about 688 microcandelas, some four times the natural background, the Milky Way is lost. Above 3,000, some 17 times the background, the eye no longer adapts fully to darkness. By these criteria about 83 percent of the world's people, and more than 99 percent of those in the United States and Europe, live under polluted skies; more than a third of humanity, including nearly 80 percent of North Americans, cannot see the Milky Way from home. In Singapore the whole population lives above the highest threshold [10].",
+    "The transition to efficient lamps complicates the picture. White light-emitting diodes at a colour temperature of 4,000 kelvin contain far more blue light than the sodium lamps they replace. Because short wavelengths scatter more strongly and because the dark-adapted eye is sensitive to them, the authors calculate that the same luminous output would make the sky about 2.5 times brighter to dark-adapted vision. The satellite sensor used for monitoring cannot see light below about 500 nanometres, so a conversion could register as an improvement while making the night brighter [10]. A technology that solves one externality, energy use, can thereby worsen another, and the instrument in use may hide the fact. Warmer colour, shielding and dimming are straightforward remedies, and unlike carbon dioxide the pollutant vanishes as soon as the source is turned off."
+   ]
+  },
+  {
+   "heading": "The cost of absence: measuring energy poverty",
+   "blocks": [
+    "In 2023, 666 million people had no electricity supply. Of these, 565 million, or 85 percent, lived in sub-Saharan Africa, against a share of 50 percent in 2010, and 84 percent of the world total was rural. The change in regional balance reflects success elsewhere: in Central and Southern Asia the number fell from 414 million to 27 million between 2010 and 2023. In sub-Saharan Africa about 35 million people were connected in 2023, but population growth absorbed all except 5 million of that gain [11].",
+    "These counts treat access as a yes-or-no condition, although a wire that is dead every evening is of little use for lighting. The World Bank's Energy Sector Management Assistance Program therefore proposed a scale of five tiers, judged by capacity, hours, reliability, quality, affordability, legality and safety [12]. Tier 1 requires at least 3 watts and 12 watt-hours a day, enough for a lamp and a telephone, for four hours a day of which one is in the evening. Tier 3 requires 200 watts and 1 kilowatt-hour a day for eight hours. Tier 5 requires 2 kilowatts, 8.2 kilowatt-hours and 23 hours of supply. In annual consumption the steps are 4.5, 73, 365, 1,250 and 3,000 kilowatt-hours [12].",
+    "The scale permits a useful calculation. Suppose that the 666 million people form about 133 million households of five. At Tier 3 they would use 133 million × 365 kilowatt-hours, or about 49 terawatt-hours a year, which is 0.16 percent of world generation. At Tier 5 the total would be 400 terawatt-hours, or 1.3 percent. Even if it were all generated at the present world average carbon intensity, Tier 5 supply would add about 190 million tonnes of carbon dioxide, again about 1.3 percent of the power sector's emissions, and Tier 3 a small fraction of that. The figures rule out the argument that ending household energy poverty is incompatible with climate policy. They do not include the industry and commerce that would accompany real development, which would need much more.",
+    "The obstacle is economic. A line to a scattered village has a high fixed cost, and customers who buy one kilowatt-hour a day cannot repay it at any ordinary tariff. Solar home systems avoid the line but supply the lower tiers. Whether to spend limited funds on giving many people a little power or fewer people a full connection is a political choice, which a single access percentage conceals."
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "The number of deaths in 1952 remains contested in detail. The figure of about 4,000, still given by the Met Office with the remark that the true toll may have been higher [5], covers the period around the fog. Mortality stayed high into the new year, and officials attributed that to influenza. Bell and Davis, re-examining the records in 2001, estimated about 12,000 excess deaths from December 1952 to February 1953 and rejected the claim that influenza accounted fully for the later increase [6]. The dispute is about method. An excess is a difference between observed deaths and those expected without the fog, so it depends on the choice of baseline years, on the date at which counting stops and on the treatment of an epidemic that was partly independent. The higher estimate is now widely accepted, but no analysis can identify which individuals the fog killed.",
+    "The emission figures deserve similar care. The Met Office states that the daily 370 tonnes of sulphur dioxide were converted into 800 tonnes of sulphuric acid [5]. By molecular weight, 370 tonnes can yield at most 370 × 98 / 64 = 567 tonnes of pure acid. The larger number may describe acid with its associated water, or may rest on another estimate of the sulphur, but it cannot be taken literally as pure acid from that quantity of gas. Widely copied numbers are not always mutually consistent.",
+    "Blackouts divide opinion on a deeper question. The 2003 task force noted that large outages in North America between 1984 and 1997 were more frequent than a normal distribution of sizes would predict [4]. One interpretation is that each had identifiable and preventable causes, such as untrimmed trees, and that better rules will reduce them. Another holds that a heavy-tailed distribution is characteristic of tightly coupled networks operated close to their limits for economic reasons: improvements in security are consumed by higher loading, and the risk of a very large event never disappears. The task force's own list of causes supports the first view, while its remarks about shrinking transmission margins [4] lend something to the second. The two are compatible, since the immediate causes of a particular cascade say little about the frequency of cascades in general.",
+    "Economists also debate what the sulphur programme proved. Costs fell well below forecasts, yet part of the reduction came from cheap low-sulphur coal, whose growing advantage led the Environmental Protection Agency to lower its estimate of the programme's own effect by a million tons [7]. A flexible cap allowed firms to exploit that opportunity, where a rule requiring scrubbers would not have done so. That is a genuine merit, but it is different from showing that trading alone created the saving. Those who present the case as a template for carbon markets, and those who dismiss it as good fortune, are both citing real parts of the evidence.",
+    "Finally, there is no agreed way to add up the costs surveyed here. Electrocution is counted in deaths, blackouts in dollars, smoke in statistical excess, carbon in tonnes, skyglow in luminance and poverty in households. Converting them to one currency requires a value for a life, a discount rate for the future and a judgment about whose losses count. The history suggests a more modest conclusion. In nearly every case control began when a harm was given a number that adversaries could check, whether a milliampere, a relay setting, a ton of sulphur or a watt-hour."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Let-go threshold",
+   "def": "The current, about 10 mA at mains frequency, above which muscular contraction may prevent a person from releasing a live conductor."
+  },
+  {
+   "term": "Ventricular fibrillation",
+   "def": "Uncoordinated contraction of the muscle fibres of the heart's ventricles, which stops effective circulation."
+  },
+  {
+   "term": "Residual-current device",
+   "def": "A switch that opens a circuit when the currents in its outgoing and returning conductors differ by more than a set amount."
+  },
+  {
+   "term": "Inertia constant",
+   "def": "The kinetic energy stored in a rotating generator at normal speed divided by its rating, expressed in seconds."
+  },
+  {
+   "term": "N-1 criterion",
+   "def": "The rule that a power system must be able to lose any single major component without exceeding its operating limits."
+  },
+  {
+   "term": "Load shedding",
+   "def": "The deliberate disconnection of some customers to restore the balance between generation and demand."
+  },
+  {
+   "term": "Externality",
+   "def": "A cost or benefit of an activity that falls on people who are not party to the transaction and is not reflected in its price."
+  },
+  {
+   "term": "Cap and trade",
+   "def": "Regulation that fixes total emissions and issues transferable allowances up to that total."
+  },
+  {
+   "term": "Carbon intensity",
+   "def": "The mass of carbon dioxide emitted for each unit of electricity generated."
+  },
+  {
+   "term": "Skyglow",
+   "def": "Brightening of the night sky caused by artificial light scattered back by the atmosphere."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why does an ordinary fuse or overcurrent breaker give little protection to a person who touches a live conductor?",
+   "a": "The dangerous current, tens of milliamperes, is far below the current at which such a device operates",
+   "wrong": [
+    "Such devices respond only to direct current",
+    "The body has too little resistance to carry any current",
+    "Such devices act only when the frequency of the supply falls"
+   ],
+   "why": "Fibrillation is possible above about 30 mA, while household overcurrent devices are set at many amperes; a residual-current device detects the small imbalance instead."
+  },
+  {
+   "q": "What did the 2003 task force conclude about the first three 345-kV lines that failed?",
+   "a": "They touched overgrown trees while loaded within their ratings",
+   "wrong": [
+    "They melted because they were loaded far above their emergency ratings",
+    "They were opened deliberately by operators to shed load",
+    "They were struck by lightning within a few minutes"
+   ],
+   "why": "The first line was at 44 percent of its rating, so the fault was inadequate tree clearance and not excessive sag from overload."
+  },
+  {
+   "q": "An island with 20 GVA of synchronous machines, H = 4 s and f₀ = 60 Hz suddenly lacks 1 GW. What is the initial rate of fall of frequency?",
+   "a": "About 0.38 Hz per second",
+   "wrong": [
+    "About 0.05 Hz per second",
+    "About 3 Hz per second",
+    "About 15 Hz per second"
+   ],
+   "why": "df/dt = 1 × 60 / (2 × 4 × 20) = 0.375 Hz per second, half the value in the worked example because the shortage is half as large."
+  },
+  {
+   "q": "Why can the replacement of sodium street lamps by white LEDs look like an improvement in satellite data when skyglow has increased?",
+   "a": "The sensor does not detect the blue light that white LEDs emit",
+   "wrong": [
+    "Satellites record only the area of cities and not their brightness",
+    "LED light travels only downwards",
+    "Sodium light is invisible to the human eye"
+   ],
+   "why": "The sensor is blind below about 500 nm, where white LEDs emit strongly and where scattering and night vision are both more sensitive."
+  }
+ ],
+ "discussion": [
+  "Should a grid operator who disconnects a city to prevent a possible cascade be legally protected even if later analysis shows that the cascade would not have occurred?",
+  "Which features of the sulphur dioxide programme could be reproduced in the control of carbon dioxide, and which depended on circumstances that cannot be repeated?",
+  "Is it better to report energy access as one percentage or as a distribution over tiers, and whose interests does each form of reporting serve?"
+ ],
+ "sources": [
+  {
+   "title": "Electrical injury",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Electrical_injury"
+  },
+  {
+   "title": "Residual-current device",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Residual-current_device"
+  },
+  {
+   "title": "UL (safety organization)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/UL_(safety_organization)"
+  },
+  {
+   "title": "Final Report on the August 14, 2003 Blackout in the United States and Canada: Causes and Recommendations",
+   "publisher": "U.S.-Canada Power System Outage Task Force, U.S. Department of Energy",
+   "url": "https://www.energy.gov/oe/articles/blackout-2003-final-report-august-14-2003-blackout-united-states-and-canada-causes-and"
+  },
+  {
+   "title": "The Great Smog of 1952",
+   "publisher": "Met Office",
+   "url": "https://weather.metoffice.gov.uk/learn-about/weather/case-studies/great-smog"
+  },
+  {
+   "title": "M. L. Bell and D. L. Davis, Reassessment of the lethal London fog of 1952",
+   "publisher": "Environmental Health Perspectives (2001), PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1240556/"
+  },
+  {
+   "title": "Acid Rain Program",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Acid_Rain_Program"
+  },
+  {
+   "title": "How much carbon dioxide is produced per kilowatthour of U.S. electricity generation?",
+   "publisher": "U.S. Energy Information Administration",
+   "url": "https://www.eia.gov/tools/faqs/faq.php?id=74&t=11"
+  },
+  {
+   "title": "Global Electricity Review 2025",
+   "publisher": "Ember",
+   "url": "https://ember-energy.org/latest-insights/global-electricity-review-2025/"
+  },
+  {
+   "title": "F. Falchi et al., The new world atlas of artificial night sky brightness",
+   "publisher": "Science Advances (2016), PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4928945/"
+  },
+  {
+   "title": "Tracking SDG 7: The Energy Progress Report 2025",
+   "publisher": "World Bank",
+   "url": "https://www.worldbank.org/en/topic/energy/publication/tracking-sdg-7-the-energy-progress-report-2025"
+  },
+  {
+   "title": "Beyond Connections: Energy Access Redefined (executive summary, 2015)",
+   "publisher": "World Bank, Energy Sector Management Assistance Program",
+   "url": "https://www.worldbank.org/content/dam/Worldbank/Topics/Energy%20and%20Extract/Beyond_Connections_Energy_Access_Redefined_Exec_ESMAP_2015.pdf"
+  }
+ ]
+}

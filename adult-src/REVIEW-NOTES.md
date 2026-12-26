@@ -39,6 +39,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - railways outline: "about 1 million km" of track is low (about 1.38 million route km); standard gauge about 60%, not 55%.
 - railways 13: credits the 1883 noon signal only to Allegheny; the Naval Observatory also sent signals. story.json says 25 countries at the 1884 conference, the chapter says 26.
 - railways 14: coupling casualties for 1902 (2,256) conflict with the FRA table (2,598).
+- electricity 17: says the 2003 lines sagged from heat; the task force blamed overgrown trees, not excessive sag. "Three-quarters" without power in sub-Saharan Africa is now 85% (2023): check what the figure measures.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -113,3 +114,8 @@ Reported by the writers. Nothing here has been confirmed yet.
 - railways 14: Tay death toll; Armagh check assumes rolling resistance of 1/200.
 - railways 15: First World War mobilisation left out; porter pay comes from a union survey.
 - railways 16: Moscow construction listed as "mixed methods".
+- electricity 17-20: most pages read as summaries, so check the short quotations.
+- electricity 17: the Met Office's 800 t of acid exceeds what 370 t of SO2 can yield (flagged in the text); 1,500 km2 and $100/kW are assumptions.
+- electricity 18: ABC coefficients and the efficacy example are illustrative; sources differ on who made LEDs for under 5 cents.
+- electricity 19: solar/nuclear capital costs, battery and cable inputs are assumed; decay-heat and uranium figures are uncited.
+- electricity 20: DOE's 2028 wording (325-580 TWh) is ambiguous, treated as a total; superconductor losses, EV mileage and lifetimes are assumed; NIF grid energy 300 or 400 MJ; Iberian details rest on Wikipedia.

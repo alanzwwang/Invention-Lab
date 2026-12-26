@@ -1,0 +1,291 @@
+{
+ "n": 18,
+ "title": "From Gas Discharge to Gallium Nitride: The Physics and Political Economy of Luminescent Light",
+ "when": "1907 – today",
+ "abstract": "An incandescent lamp must waste most of its energy, because light at its temperature is a by-product of heat. This chapter follows the two routes around that limit, electrical discharge in gases and recombination in semiconductors, and asks why each took decades to pass from laboratory effect to common lamp. It argues that the obstacles were seldom a lack of ideas. Discharge lamps waited for durable electrodes, phosphors and the settlement of patent positions; the blue light-emitting diode waited for a method of growing and doping one stubborn crystal. The chapter derives an energy balance for the fluorescent tube and the white LED, works through the recombination model used to describe the loss of efficiency at high current, and compares lamps by the cost of the light they deliver. It then examines efficiency regulation, evidence that some of the saving has been spent on more light, and disputes over the credit for the LED and the physical cause of efficiency droop.",
+ "sections": [
+  {
+   "heading": "Efficacy and the thermal ceiling",
+   "blocks": [
+    "Light sources are compared by luminous efficacy, the visible output in lumens for each watt of input. The lumen is weighted by the response of the human eye, so efficacy is a mixture of physics and physiology. For daylight vision the eye is most sensitive to green light at 555 nanometres (nm), where one watt of radiation gives 683 lumens [1]. That is the absolute ceiling, and only a pure green lamp could reach it. Light that the eye accepts as white must be spread over the spectrum, including regions of low sensitivity, and the practical limit for a white LED is usually put at 260 to 300 lumens per watt [1].",
+    {
+     "table": {
+      "caption": "Typical luminous efficacy of electric and flame sources, in lumens per watt of input [1]; the last column, calculated here, is the energy needed to produce one million lumen-hours at the middle of each range",
+      "head": [
+       "Source",
+       "Efficacy (lm/W)",
+       "kWh per million lumen-hours"
+      ],
+      "rows": [
+       [
+        "Candle",
+        "0.1 to 0.2",
+        "about 6,700"
+       ],
+       [
+        "Incandescent, 230 V",
+        "8 to 14",
+        "about 91"
+       ],
+       [
+        "Halogen",
+        "17 to 20",
+        "about 54"
+       ],
+       [
+        "Compact fluorescent",
+        "46 to 75",
+        "about 17"
+       ],
+       [
+        "Low-pressure sodium",
+        "100 to 200",
+        "about 7"
+       ],
+       [
+        "LED lamp, screw base, 230 V",
+        "75 to 217",
+        "about 7"
+       ]
+      ]
+     }
+    },
+    "The poor showing of the filament is not a defect of workmanship. A hot body radiates over a broad band whose peak moves to shorter wavelengths as its temperature rises. An ideal thermal radiator would be most efficient as a source of visible light near 6,300 degrees Celsius. Tungsten melts at 3,683 kelvin, and well below that point it evaporates, so most of what a filament emits is infrared [1]. A 100-watt lamp turns only about 5 percent of its input into visible light [2]. Better vacuum, gas filling, coiling and halogen chemistry each allowed a slightly hotter filament for the same life, but by the middle of the twentieth century the remaining gains were small. A large improvement required a source whose spectrum was not fixed by its temperature.",
+    "The alternative is luminescence, the emission of light by electrons that move between definite energy levels. The colour is then set by the size of the step. In convenient units the relation between photon energy and wavelength is as follows.",
+    {
+     "eq": "λ ≈ 1,240 / E",
+     "where": "λ is the wavelength in nanometres and E the photon energy in electronvolts (eV)"
+    },
+    "Green light at 555 nm corresponds to 2.23 eV, blue at 450 nm to 2.76 eV, and the ultraviolet line of mercury at 253.7 nm to 4.89 eV. These three numbers are sufficient to explain much of the history that follows."
+   ]
+  },
+  {
+   "heading": "Discharge lamps: electrodes, phosphors and patents",
+   "blocks": [
+    "Electricity passed through a gas at low pressure excites its atoms, which return to lower states by emitting light at characteristic wavelengths. The effect was familiar from the sealed Geissler tubes of the nineteenth century, but those were short-lived. Daniel McFarlan Moore demonstrated tubes two to three metres long in 1895, using carbon dioxide for white light or nitrogen for pink, at high voltage and with complicated equipment. Peter Cooper Hewitt's mercury-vapour lamp, patented in 1901, ran at low voltage and in standard sizes, but its light was blue-green and unsuitable for ordinary interiors [2].",
+    "Two difficulties stood in the way of a general-purpose lamp. The first was the electrode. Ions from the discharge strike it and knock atoms loose, a process known as sputtering, which destroys the metal and consumes the gas. Georges Claude, whose business in liquefied air gave him neon as a by-product, greatly reduced the damage with an improved electrode that he patented in 1915. Neon lighting was no more efficient than a filament, so it stayed in signs and advertising, but it proved that a gas lamp could last [2]. Albert Hull of General Electric filed a patent in 1927, issued in 1931, for an electrode that survived at the pressures needed in a fluorescent lamp [2].",
+    "The second difficulty was colour. Low-pressure mercury vapour is an efficient emitter, but mainly at 253.7 and 185 nm, in the ultraviolet [2]. A phosphor, a powder that absorbs short wavelengths and emits longer ones, can turn this into visible light. Jacques Risler patented fluorescent coatings for neon tubes in France in 1926. Friedrich Meyer, Hans-Joachim Spanner and Edmund Germer devised a low-voltage metal-vapour lamp in Berlin in 1927, which was never produced commercially. In 1934, prompted by a report from the physicist Arthur Compton of experiments at the separate British firm also called General Electric, a group under George Inman at the American company's Nela Park laboratory built a practical prototype. Sales began in 1938 in four tube sizes [2].",
+    "The energy balance of the finished lamp shows where its limit lies. About 85 percent of the energy delivered to the mercury column emerges as ultraviolet or visible light, a remarkably good figure. Then comes the phosphor. Each ultraviolet photon yields at best one visible photon, of about half its energy, and the difference is lost as heat. This is the Stokes loss, the largest single loss in the lamp [2].",
+    {
+     "eq": "η_Stokes = E_visible / E_uv = λ_uv / λ_visible",
+     "where": "η_Stokes is the greatest fraction of the ultraviolet energy that can appear as visible light when each photon absorbed yields one emitted"
+    },
+    "For emission centred on 555 nm the ratio is 253.7 / 555 = 0.46. Losses at the electrodes and in the ballast, the device that limits the current because a discharge does not limit its own, reduce the total further, and a complete lamp turns about 22 percent of its input into visible light [2]. That was still four times better than a filament. By 1951 fluorescent lamps produced more light in the United States than incandescent lamps did [2]. The calculation also shows why later development brought only gradual gains. The main loss is a consequence of using mercury, and no refinement of the tube removes it.",
+    "The commercial history is contested. General Electric held the principal patents, including those of Hewitt and Moore, and in 1939 paid 180,000 dollars for the Meyer, Spanner and Germer application. It has been argued that the company used its position to protect its filament business and that fluorescent lighting was delayed by perhaps 20 years, and the rival firm Sylvania fought its claims for years [2]. The argument is plausible but hard to test. No satisfactory electrode, phosphor and starting circuit existed together before the early 1930s, so a large part of any delay was technical."
+   ]
+  },
+  {
+   "heading": "Recombination: how a junction emits light",
+   "blocks": [
+    "In a semiconductor, electrons may occupy a filled valence band or, at higher energy, a nearly empty conduction band. The interval between them is the band gap. Impurities introduced deliberately supply either mobile electrons (n-type material) or vacancies called holes, which behave as positive charges (p-type). When current is driven through a junction between the two types, electrons and holes meet and recombine, and the energy given up is close to the band gap. In materials with a direct gap, such as gallium arsenide and gallium nitride, the transition can release a photon readily. In indirect materials, such as silicon and silicon carbide, it needs the simultaneous help of a lattice vibration, and light is rare.",
+    "The efficiency of a finished device can be written as a product, each factor of which has been the subject of a separate research effort [3].",
+    {
+     "eq": "WPE = ELE × IE × RE × LEE",
+     "where": "WPE is the wall-plug efficiency (light power out over electrical power in), ELE the photon energy divided by the energy supplied per electron, IE the fraction of electrons that reach the emitting layer, RE the fraction of these that recombine by emitting light, and LEE the fraction of the light that escapes from the chip"
+    },
+    "The last factor is less obvious than the others and shows how much depended on geometry. Semiconductors have a high refractive index, about 2.4 for gallium nitride, so light that strikes the surface at a shallow angle is reflected back inside. Only rays within about 25 degrees of the perpendicular escape into air. For light emitted equally in all directions, the fraction within that cone through one flat face is (1 − cos 24.6°) / 2, or 4.5 percent. A simple cube of material with perfect internal efficiency would therefore trap most of its light. Roughened surfaces, shaped substrates, reflective contacts and encapsulation in resin of intermediate index raised this factor many times over. None of these belongs to the popular story of the LED, but without them the discoveries in crystal growth would have had little value for lighting."
+   ]
+  },
+  {
+   "heading": "From crystal detectors to the red LED",
+   "blocks": [
+    "Henry Joseph Round of the Marconi company reported light from crystals of silicon carbide, then sold as the abrasive carborundum, in February 1907. He had noticed it while passing current through crystals used as radio detectors [4]. His note ran to two paragraphs and offered no theory. Oleg Losev, a technician at the Nizhny Novgorod radio laboratory in Soviet Russia, saw a greenish glow at a carborundum contact around 1924 and went much further. He tested whether the light was thermal by putting benzine on the crystal and finding that it evaporated no faster when the crystal glowed, concluded that the emission was cold, and proposed that it was the inverse of the photoelectric effect. He published from 1924 to 1941, and received a Soviet patent in 1929 for a light relay for communication [5].",
+    "His account was close to correct in principle, but he had neither the band theory of solids nor pure material. Silicon carbide has an indirect gap, which condemned his devices to feebleness [5]. Lack of formal education limited his career; he received a doctorate only in 1938 and died of starvation in the siege of Leningrad in January 1942. His work was little noticed for about half a century, although Kurt Lehovec and colleagues cited it, misspelling his name, in a paper of 1951 [5].",
+    "The compound semiconductors of the 1950s changed the position. Rubin Braunstein of the Radio Corporation of America reported infrared emission from gallium arsenide and related materials in 1955. At Texas Instruments James Biard and Gary Pittman observed efficient emission near 900 nm from gallium arsenide in the autumn of 1961 and filed a patent in August 1962. The Patent Office upheld their priority, on the evidence of their notebooks, against five other American laboratories, and the company announced the first commercial LED, an infrared device, in October 1962 [4]. In the same year several American laboratories were racing to make a semiconductor laser. At General Electric in Syracuse, New York, Nick Holonyak chose to work in the visible range. He grew an alloy of gallium arsenide and gallium phosphide in the ratio 60 to 40, and on 9 October 1962 showed a device that acted as a red laser at low temperature and as a red LED at room temperature [6].",
+    "The significance of the alloy went beyond one colour. If the band gap can be adjusted continuously by composition, emission wavelength becomes a design variable. Gallium arsenide phosphide was used in the first generation of commercial visible LEDs [6], which Monsanto began to mass-produce in 1968. Until then an LED had cost about 200 dollars. Fabrication by the planar process, borrowed from the integrated circuit, and cheaper packaging brought the price below five cents during the 1970s [4]. In 1972 George Craford, a former student of Holonyak, made red devices ten times brighter and produced the first yellow one [4]. These were indicators, valued for small size, reliability and low voltage. They competed with tiny filament lamps in instrument panels, not with room lighting. That market nevertheless paid for two decades of manufacturing experience."
+   ]
+  },
+  {
+   "heading": "Gallium nitride: thirty years on one material",
+   "blocks": [
+    "White light from LEDs needs a blue source, either to mix with red and green or to excite a phosphor. Blue at 450 nm requires a gap of at least 2.76 eV. Gallium nitride, with a direct gap of 3.4 eV that can be narrowed by adding indium, was the obvious candidate, and work on it began early. At the Radio Corporation of America Jacques Pankove and Ed Miller obtained blue electroluminescence from zinc-doped material in 1971. In 1972 Herbert Maruska and Wally Rhines at Stanford made a blue-violet device doped with magnesium, the impurity used in all commercial blue LEDs since [4]. The light was too dim to be useful, and most groups gave up.",
+    "Two materials problems were responsible. First, no crystal of gallium nitride was available on which to grow more of it. Sapphire was used as the base, but its atomic spacing differs considerably from that of the nitride, and the layer grown on it cracked and was full of defects. Isamu Akasaki, who had worked on the material since the late 1960s at Matsushita and from 1981 at Nagoya University, chose vapour-phase growth from metal-organic compounds. In 1985 his group, including the student Hiroshi Amano, obtained high-quality crystals by first depositing a thin buffer layer at low temperature [8]. The buffer supplies a multitude of similarly oriented nuclei that merge into a smooth film.",
+    "The second problem was the lack of p-type material. Magnesium should have provided holes, yet doped crystals remained insulating. In 1989 the Nagoya group found that irradiation with electrons activated the magnesium, and with it made the first gallium nitride LED with a true p-n junction [8]. The explanation came from Shuji Nakamura at the Nichia company in Tokushima. Hydrogen, present in the gases used for growth, was bonding to the magnesium and neutralising it. Simple heating would drive the hydrogen out, and unlike a scanned electron beam it could treat many wafers together [9]. It is a good example of an understanding of mechanism that turned a laboratory effect into a process.",
+    "The comparison of performance is stark. The first commercial blue LED, sold by the American firm Cree from August 1989, used silicon carbide and had an efficiency of about 0.03 percent at best. Nakamura's gallium nitride devices of 1993 reached about 10 percent [4], an improvement by a factor of about 300. White LEDs, made by coating a blue chip with a yellow-emitting phosphor of cerium-doped yttrium aluminium garnet, followed within a few years [4].",
+    "Nichia's part shows how corporate judgment can go wrong in both directions. The founder financed the project. Later management, concerned about cost and time, ordered Nakamura to stop, and he continued on his own initiative [9]. The company nevertheless owned the plant, paid the salaries and bore the risk, and it built the first large business on the result."
+   ]
+  },
+  {
+   "heading": "White light: an energy budget and the problem of droop",
+   "blocks": [
+    "A white LED repeats the logic of the fluorescent tube with better numbers. A blue photon of 2.76 eV converted to yellow light at 560 nm, 2.21 eV, keeps 80 percent of its energy, against 46 percent for the mercury line, and part of the blue light is used directly without conversion. Suppose a chip with a wall-plug efficiency of 60 percent, a phosphor and package that deliver 75 percent of the chip's light energy as white light, and a white spectrum that carries 330 lumens per watt of radiation. The efficacy is 0.60 × 0.75 × 330, or about 150 lumens per watt. These are illustrative inputs, but the result is close to the 145 lumens per watt that the United States Department of Energy reported for the best tubular LED replacements in its survey of 2018 products [10]. Laboratory devices have done far better, with 303 lumens per watt claimed in 2014 [4]. That such a figure lies slightly above the range usually quoted as the limit is not a violation of physics. The limit depends on the quality of white demanded: a spectrum that renders colours less faithfully, or has a cooler tint, can be concentrated where the eye is most sensitive.",
+    "The most stubborn loss concerns current. The efficiency of nitride LEDs is highest at a low current density and falls as the current rises, an effect called droop. Since a lamp maker wants as much light as possible from each square millimetre of costly crystal, droop is paid for either in energy or in material. The usual description adds three ways in which carriers can recombine [3].",
+    {
+     "eq": "RE = B n² / (A n + B n² + C n³)",
+     "where": "RE is the radiative efficiency, n the density of electrons and holes in the emitting layer, A the coefficient for recombination at defects, B for emission of light, and C for Auger recombination, in which the energy is passed to a third carrier in place of a photon"
+    },
+    "The peak lies where the first and third terms are equal, at n = √(A / C). Take as round illustrative values A = 10⁶ per second, B = 10⁻¹¹ cubic centimetres per second and C = 10⁻³⁰ in the corresponding units. The peak is at 10¹⁸ carriers per cubic centimetre, where the three terms are in the ratio 1 to 10 to 1 and RE is 83 percent. At ten times that density the ratio is 1 to 100 to 100, and RE falls to 50 percent. Light output has then risen 100 times, but the current has risen about 168 times. A lamp designer can avoid the loss by spreading the same current over a larger area of chip. As crystal became cheaper this was increasingly done, so falling manufacturing cost bought efficiency directly."
+   ]
+  },
+  {
+   "heading": "Regulating the bulb",
+   "blocks": [
+    "Why should governments intervene, if a better lamp repays its owner? Consider a lamp of 800 lumens. At 14 lumens per watt it draws 57 watts, and at 100 lumens per watt 8 watts. Used for 1,000 hours a year at an assumed price of 15 cents per kilowatt-hour, the two cost 8.57 and 1.20 dollars to run. A buyer who refuses to pay five dollars extra for the efficient lamp is passing up a saving of 7.37 dollars in the first year alone, a return of almost 150 percent on the money. Economists explain such behaviour by inattention, distrust of claims about lifetime, or divided incentives, as when a landlord buys the lamp and the tenant pays for the energy. Others reply that consumers may have good reasons, such as colour, dimming or rare use, which the calculation leaves out.",
+    "Regulation took the form of minimum efficacy, usually set at a level that ordinary filament lamps could not reach. Australia banned non-compliant retail sales from November 2009. The European Union removed frosted lamps and the most powerful clear ones in September 2009, then lowered the permitted wattage in stages to 2012, with mains halogen lamps following in 2016 and 2018 [11]. The United States legislated in 2007 for limits from 2012 and a second stage at 45 lumens per watt from 2020. Congress withheld money for enforcement of the first, an administration reversed parts of the second in 2019, its successor restored them in 2022, and most incandescent sales finally ended on 1 August 2023 [11].",
+    "The path was uneven because the early substitutes were imperfect. Compact fluorescent lamps contained mercury, warmed up slowly and were criticised for the quality of their light, and the opposition to the ban in several countries was partly a response to these faults. German sales of filament lamps rose by up to 150 percent in 2009 as customers stocked up [11]. The LED removed most of the objections. The order of events matters to any judgment of the policy: laws passed when only the compact fluorescent was ready ended by accelerating a different technology that legislators had not specified. A performance standard can do this, where a rule prescribing a particular lamp could not.",
+    "The American record shows the pace of change. In 2016 LEDs made up 14.9 percent of installed units in general lighting; by 2018 they were 30.0 percent, or 2.3 billion units. The estimated annual saving had reached 1,328 trillion British thermal units of primary energy, worth about 14.7 billion dollars, or roughly a third of the 3,953 trillion that the best products of 2018 could have saved if installed everywhere [10]. Outdoor lighting had moved fastest, with 69 percent penetration in parking garages, where lamps burn for long hours and a professional manager pays the bill."
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "Three questions remain open. The first is who invented the LED. Round has priority of observation, Losev of systematic study and of physical interpretation, the Texas Instruments group of efficient infrared devices, and Holonyak of a practical visible one. Some recent writers name Losev as the inventor outright [5]. The answer depends on whether invention means noticing an effect, understanding it or making it useful. The Nobel Prize in Physics of 2014 avoided the general question by honouring efficient blue LEDs in particular, and went to Akasaki, Amano and Nakamura. Holonyak called the decision insulting to other LED researchers [6]. The groups at RCA and Stanford, which had the right material and the right dopant in the early 1970s, were also unrewarded, although they had not solved the problem of efficiency. A university in the United States later won damages for a separate patent on nitride growth held by Theodore Moustakas of Boston [4], a reminder that several groups reached parts of the solution independently.",
+    "Reward inside the firm was disputed too. Nakamura sued Nichia in 2001, saying that he had received about 20,000 yen for a key patent. A district court awarded him 20 billion yen. On appeal the parties settled in 2005 for 840 million yen, then reported as the largest such payment by a Japanese company. Nichia answered that his bonuses and promotions had been worth about 62 million yen over 11 years, and that the patent in question was less important than claimed [9]. The case concerns a real difficulty in valuing one contribution within a long chain of complementary ones.",
+    "The second question is the cause of droop. Fitting the three-term model to measurements usually assigns the effect to Auger recombination. Joachim Piprek has pointed out that this is almost guaranteed by the model, since the cubic term is the only one that grows faster than the emission of light, so the fit will blame it whatever the true cause. The main rival explanation is leakage of electrons past the emitting layer. Direct experiments have reported energetic electrons of the kind that the Auger process should produce, but their interpretation is disputed, and simulations with either mechanism can be made to match the same data by adjusting parameters that nobody can measure independently [3]. The mechanism may also differ between devices. The lesson is general: agreement between a flexible model and an efficiency curve is weak evidence for the mechanism built into the model.",
+    "The third concerns consequences. The long-run record is of falling cost and rising use. Roger Fouquet and Peter Pearson estimated that a million lumen-hours in Britain cost the equivalent of about 34,000 pounds, in the money of 2000, around the year 1300; the same series, extended to 2023, ends at about 2.15 pounds, a fall by a factor of some 16,000. The average efficiency of British lighting rose from about 30 lumen-hours per kilowatt-hour in 1700 to about 25,000 in 2000 [7]. Figures for the medieval period rest on scattered prices of candles and tallow and are only indicative, but the direction is beyond doubt. If light becomes cheaper, people may use more of it, and the energy saved is smaller than expected. This is the rebound effect. Suppose that efficacy rises sixfold, so that energy should fall by 83 percent, but use grows by half. Energy then falls to 1.5 / 6, or 25 percent of its former level, a reduction of 75 percent, and the rebound is about one tenth of the expected saving. Evidence from space suggests that outdoors the effect has been larger. Christopher Kyba and colleagues found that the artificially lit area of the Earth grew by 2.2 percent a year from 2012 to 2016 and total radiance by 1.8 percent a year. In the median country lighting rose by 15 percent, close to the 13 percent growth of its economy, which they read as a large rebound at global scale [12].",
+    "The inference has limits that its authors state. The satellite sensor covers roughly 500 to 900 nm and misses the blue emission of white LEDs, so a city that changes its lamps may seem to dim, and the true growth in visible light is likely to be higher than measured [12]. In the other direction, radiance is not energy: brighter surroundings produced by more efficient lamps can still use less power, and growth in poorer countries includes the first lighting that some communities have had. The national estimate of savings [10] and the satellite record do not contradict each other. One counts energy avoided relative to a world of old lamps, the other counts light actually emitted. The LED has made light cheap enough for both to rise."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Luminous efficacy",
+   "def": "Visible light output, weighted by the sensitivity of the eye, per unit of electrical input, in lumens per watt."
+  },
+  {
+   "term": "Luminescence",
+   "def": "Emission of light by electronic transitions, not by the high temperature of the source."
+  },
+  {
+   "term": "Sputtering",
+   "def": "Erosion of an electrode by the impact of ions from the discharge."
+  },
+  {
+   "term": "Stokes loss",
+   "def": "The energy lost as heat when a phosphor absorbs a photon and emits one of longer wavelength."
+  },
+  {
+   "term": "Band gap",
+   "def": "The energy interval between the valence and conduction bands of a semiconductor, which sets the approximate photon energy of an LED."
+  },
+  {
+   "term": "Buffer layer",
+   "def": "A thin film grown at low temperature to allow a good crystal to form on a substrate of different atomic spacing."
+  },
+  {
+   "term": "Wall-plug efficiency",
+   "def": "The ratio of light power emitted by a device to the electrical power supplied to it."
+  },
+  {
+   "term": "Auger recombination",
+   "def": "Recombination of an electron and a hole in which the energy passes to a third carrier and no photon is emitted."
+  },
+  {
+   "term": "Efficiency droop",
+   "def": "The fall in efficiency of nitride LEDs as current density rises beyond a low optimum."
+  },
+  {
+   "term": "Rebound effect",
+   "def": "The part of an expected energy saving that is lost because a cheaper service is used more."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why does conversion by the phosphor cost a fluorescent lamp more energy than it costs a white LED?",
+   "a": "Mercury's ultraviolet photons carry about twice the energy of visible ones, whereas blue photons carry only slightly more",
+   "wrong": [
+    "Fluorescent phosphors absorb mainly infrared radiation",
+    "LED phosphors emit several visible photons for each blue one",
+    "The phosphor in an LED is kept at a much higher temperature"
+   ],
+   "why": "The best possible energy yield is about 46 percent from 253.7 nm to 555 nm, but about 80 percent from 450 nm to 560 nm."
+  },
+  {
+   "q": "What did Nakamura's group establish about magnesium-doped gallium nitride?",
+   "a": "Hydrogen was neutralising the magnesium, and heating could remove it",
+   "wrong": [
+    "Magnesium could never produce p-type material",
+    "Zinc was a better dopant than magnesium for blue LEDs",
+    "The sapphire substrate was donating electrons to the magnesium"
+   ],
+   "why": "Understanding the role of hydrogen allowed thermal annealing to replace slow electron irradiation."
+  },
+  {
+   "q": "In the ABC model with A = 4 × 10⁶ per second and C = 10⁻³⁰ cm⁶ per second, at what carrier density is radiative efficiency greatest?",
+   "a": "2 × 10¹⁸ per cubic centimetre",
+   "wrong": [
+    "4 × 10¹⁸ per cubic centimetre",
+    "2 × 10²⁴ per cubic centimetre",
+    "5 × 10¹⁷ per cubic centimetre"
+   ],
+   "why": "The peak is at n = √(A / C) = √(4 × 10³⁶) = 2 × 10¹⁸."
+  },
+  {
+   "q": "Why is a good fit of the ABC model weak evidence that Auger recombination causes droop?",
+   "a": "The cubic term is the only one in the model able to produce droop, so any fit will assign the effect to it",
+   "wrong": [
+    "The model omits recombination that emits light",
+    "The model applies only to silicon carbide",
+    "Droop has never been measured in actual devices"
+   ],
+   "why": "A model with a single term capable of producing an effect will attribute the effect to that term whatever its real cause."
+  }
+ ],
+ "discussion": [
+  "Did minimum efficacy standards correct a real market failure, or did they mainly bring forward a change that falling LED prices would have produced anyway?",
+  "How should credit be divided between those who first observed an effect, those who explained it and those who made it manufacturable?",
+  "If cheaper light leads to more light, should policy aim at efficiency, at total energy, or at the amount of light emitted outdoors?"
+ ],
+ "sources": [
+  {
+   "title": "Luminous efficacy",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Luminous_efficacy"
+  },
+  {
+   "title": "Fluorescent lamp",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fluorescent_lamp"
+  },
+  {
+   "title": "J. Piprek, Efficiency Models for GaN-based Light-Emitting Diodes: Status and Challenges (2020)",
+   "publisher": "arXiv",
+   "url": "https://arxiv.org/pdf/2011.05167"
+  },
+  {
+   "title": "History of the LED",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_the_LED"
+  },
+  {
+   "title": "Oleg Losev",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Oleg_Losev"
+  },
+  {
+   "title": "Nick Holonyak",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nick_Holonyak"
+  },
+  {
+   "title": "Light at Night (Max Roser and others, on the price and efficiency of lighting)",
+   "publisher": "Our World in Data",
+   "url": "https://ourworldindata.org/light"
+  },
+  {
+   "title": "Isamu Akasaki",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Isamu_Akasaki"
+  },
+  {
+   "title": "Shuji Nakamura",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Shuji_Nakamura"
+  },
+  {
+   "title": "Adoption of Light-Emitting Diodes in Common Lighting Applications (August 2020)",
+   "publisher": "U.S. Department of Energy",
+   "url": "https://www.energy.gov/eere/ssl/articles/2020-led-adoption-report"
+  },
+  {
+   "title": "Phase-out of incandescent light bulbs",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Phase-out_of_incandescent_light_bulbs"
+  },
+  {
+   "title": "C. C. M. Kyba et al., Artificially lit surface of Earth at night increasing in radiance and extent",
+   "publisher": "Science Advances (2017), PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5699900/"
+  }
+ ]
+}

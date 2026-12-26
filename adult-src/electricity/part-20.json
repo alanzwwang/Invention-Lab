@@ -1,0 +1,282 @@
+{
+ "n": 20,
+ "title": "The Prospective Grid: Electrification, Control, Frontier Technologies and the Interpretation of Electrical History",
+ "when": "Today – the future",
+ "abstract": "What can be said responsibly about the future of electricity? This chapter separates what follows from physics, what follows from present evidence and what is only expectation. It begins with the electrification of heat and road transport, where thermodynamics gives a large and calculable advantage, and with the renewed growth of demand from computing. It then examines digital control: the modest measured benefits of smart meters, and the lesson of the Iberian blackout of April 2025 that inverter settings can matter as much as generating capacity. Fusion and superconducting cables are assessed by complete energy accounts, not by headline results. The second half turns to history as evidence. Paul David's study of factory electrification and Thomas Hughes's analysis of technological systems suggest that the slow part of a transition is the reorganisation around a new machine and not its invention. The chapter closes with the limits of such analogies and with a judgment on how credit for electrical invention should be described.",
+ "sections": [
+  {
+   "heading": "Heat pumps and motors: the thermodynamic case for electrification",
+   "blocks": [
+    "Electricity displaced flame in lighting because it offered a better service. Its extension to heating and transport rests on a different advantage: work is a more valuable form of energy than heat, and can be used to move heat instead of generating it. A resistance heater turns one kilowatt-hour of electricity into one of warmth. A heat pump uses the same kilowatt-hour to drive a compressor, takes heat from air, ground or water at low temperature, and delivers it at a higher one. The ratio of heat delivered to work supplied is the coefficient of performance, and the second law of thermodynamics gives its upper limit.",
+    {
+     "eq": "COP_max = T_h / (T_h − T_c)",
+     "where": "COP_max is the greatest possible coefficient of performance, T_h the temperature at which heat is delivered and T_c the temperature of the source, both in kelvin"
+    },
+    "With an outdoor temperature of 0 degrees Celsius (273 K) and water at 35 degrees for underfloor heating (308 K), the limit is 308 / 35 = 8.8. For old radiators that need water at 55 degrees it is 328 / 55 = 6.0. Actual machines reach roughly 40 to 50 percent of these values, and typical air-source units deliver about 4 units of heat for each unit of electricity in moderate conditions, with a range of 1 to 4 below about minus 8 degrees [1]. The formula shows that the machine cannot be judged apart from the building. Larger radiators and better insulation lower the temperature required and raise the efficiency of every hour of operation.",
+    {
+     "table": {
+      "caption": "Carbon dioxide per kilowatt-hour of heat delivered, for different sources of electricity or fuel [1]",
+      "head": [
+       "System",
+       "Emission factor of the input (g/kWh)",
+       "COP or efficiency",
+       "Emission per kWh of heat (g)"
+      ],
+      "rows": [
+       [
+        "Heat pump, onshore wind power",
+        "11",
+        "4",
+        "3"
+       ],
+       [
+        "Heat pump, world average electricity, 2022",
+        "436",
+        "4",
+        "109"
+       ],
+       [
+        "Condensing gas boiler",
+        "201",
+        "0.9",
+        "223"
+       ],
+       [
+        "Heat pump, old lignite plant, poor performance",
+        "1,221",
+        "3",
+        "407"
+       ]
+      ]
+     }
+    },
+    "The table also gives a break-even rule. A heat pump with a coefficient of 3 emits less than a gas boiler wherever the electricity supply is below 3 × 223, or about 670 grams per kilowatt-hour, a condition now met in most of the world but not in the most coal-dependent grids. Heat pumps nevertheless provided only about 10 percent of the world's heating of buildings and water in 2021 [1]. The obstacles are the purchase price, the skill needed for good installation, and in many countries taxes and levies that make electricity several times dearer than gas for each unit of energy, which can cancel the physical advantage.",
+    "In road transport the comparison is between an electric motor, which often converts about 90 percent of its input into motion over a wide range of speeds, and a heat engine bound by the second law. From tank or battery to wheels, electric cars are about three times as efficient as those with combustion engines [2]. This gain survives even when the electricity comes from a thermal power station, though it is then much reduced, since the loss has been moved from the car to the station. One benefit of the move is permanent: a car bought today becomes cleaner as the grid does."
+   ]
+  },
+  {
+   "heading": "The arithmetic of new demand",
+   "blocks": [
+    "About one in four new cars sold in the world in 2025 was electric, counting plug-in hybrids, with 53 percent in China and 97 percent in Norway. Nearly 80 million were in use, three times the figure of 2022, although the share of all cars on the road is much smaller because vehicles last for many years [3]. What does this mean for the grid? Assume that each covers 12,000 kilometres a year at 0.18 kilowatt-hours per kilometre. The annual consumption is 2,160 kilowatt-hours a car and 173 terawatt-hours for the fleet, or between half and six tenths of one percent of the electricity generated in the world. Petrol cars covering the same distance at seven litres per 100 kilometres would burn about 600 terawatt-hours of fuel.",
+    "Energy is therefore not the main difficulty, even for a fleet ten times larger. Power is. If one tenth of those 80 million cars charged at the same moment at 7 kilowatts, the load would be 56 gigawatts, about that of a large European country. The effect is worst in local networks. A street transformer sized for an average evening demand of one or two kilowatts per house may be overloaded by a few neighbours who return at six o'clock and plug in. The same cars, charged after midnight or at noon under a solar surplus, would use existing equipment better and spread its fixed cost over more kilowatt-hours. Whether electrification raises or lowers the price of power depends to a large extent on timing.",
+    "Computing has added a load of another type. According to a study by the Lawrence Berkeley National Laboratory for the Department of Energy, data centres in the United States used 58 terawatt-hours in 2014 and 176 in 2023, or about 4.4 percent of national consumption. The study gives a range of 325 to 580 for 2028, or 6.7 to 12 percent [4]. The first interval corresponds to growth of 13 percent a year. The width of the second is as informative as its level. It reflects ignorance of how many specialised processors will be made, how heavily they will be used and how fast they will improve. Utilities must decide on power lines that last 50 years on the basis of a forecast that is uncertain by nearly a factor of two after four.",
+    "There is a precedent for error in both directions. Demand in rich countries grew quickly and steadily until the 1970s, and planners who extended the curve built plants that were not needed. Growth then almost ceased for about two decades from the middle of the 2000s, helped by the efficient lamps and appliances described in chapter 18. A generation of planners has worked without the experience of rapid expansion, and supply chains for large transformers have shrunk accordingly."
+   ]
+  },
+  {
+   "heading": "Smart meters and the evidence on flexible demand",
+   "blocks": [
+    "Since storage is costly, it is attractive to move demand to the hours when supply is plentiful. This requires that consumption be measured by the hour, that prices vary, and that someone or something respond. The smart meter provides the first. About 665 million were installed worldwide by 2017, and more than 86 million in the United States by the end of 2018. The European Commission put the investment for the European Union at 18.8 billion euros to 2020 [5].",
+    "Measured savings have been smaller than promised. A study published in 2013 found that households with immediate feedback reduced use by about 3 to 5 percent. In a pilot in the Chicago area fewer than 9 percent of households cut their consumption at peak times, and the total reduction was not statistically significant. A British parliamentary group estimated an average benefit of about 11 pounds a year for each household, and the national programme, which had cost about 11 billion pounds by March 2018, fell well short of its target for 2020 and was given four more years [5].",
+    "The result is not surprising. The value of an hour's shift for a washing machine that uses one kilowatt-hour is a few pence, less than most people think their attention is worth. The larger prizes are in the biggest loads, namely vehicles, water heaters, heat pumps and cooling, and in automation that does not require daily decisions. A car that needs 10 kilowatt-hours and is parked for 12 hours is flexible in a way that a cooker is not. The meter is therefore better regarded as infrastructure for later services than as a device that saves energy by itself. That argument is reasonable, but it is also unfalsifiable if the services are always said to be in the future.",
+    "Automation brings its own hazard. If thousands of devices receive the same price signal and respond at the same moment, they create a new peak in place of the old one. Modelling at the University of Bremen found that real-time prices could amplify fluctuations in demand [5]. Diversity, the fact that people do not all act together, is an unnoticed foundation of the electricity supply, and coordination can destroy it unless responses are deliberately staggered.",
+    "Two further objections concern power in the other sense. Detailed readings reveal when a house is occupied and sometimes which appliances are in use, and they have been sought by police and debt collectors. A meter with a remote switch allows a supplier to disconnect a customer or change the terms of payment without a visit; in Britain 3.2 million people were without power at some time in 2022 after prepaid credit ran out [5]. A network of switches that can be operated remotely is also a target for attack. Such risks can be reduced by design, for example by keeping detailed data in the home and encrypting commands, but they are questions of governance that no meter settles."
+   ]
+  },
+  {
+   "heading": "Inverters and the Iberian blackout of 2025",
+   "blocks": [
+    "Solar panels, batteries and most new wind turbines supply direct current or current of variable frequency, and are connected to the grid through power electronics. An inverter switches semiconductors thousands of times a second to form an alternating current. Most now in service are of the grid-following type: they measure the existing voltage wave and inject current in step with it. A rotating generator does more. Its mass resists changes of frequency, and by adjusting its magnetic field it supplies or absorbs reactive power, the oscillating exchange of energy with the network that supports voltage. As the share of inverters rises, these services, once obtained free from the machines, must be specified and paid for.",
+    "On 28 April 2025 the consequences of neglect became visible. At midday the peninsula was generating about 32 gigawatts for a demand of 25, exporting the rest, with solar plants giving about 59 percent of Spanish supply. Voltage had oscillated during the morning. Shortly before 12:33 voltage rose steeply in southern Spain, and protective equipment disconnected generators near Granada, Badajoz and Seville, removing about 2,200 megawatts. Many of the lost plants had been absorbing reactive power, or ceased to do so as they reduced output, so each loss raised the voltage and caused others. Frequency fell below 48 hertz within seconds, the links with France opened, and 31 gigawatts of load in Spain and Portugal were lost. Spain was fully restored by about 04:00 the next morning. At least eight deaths in the two countries were linked to the event [6].",
+    "Public debate immediately divided over renewable energy. The final report of the European network operators' expert panel, published in March 2026, was more precise. It identified fifteen contributing factors and stressed the control of voltage. Many renewable plants had been set to operate at a fixed ratio of reactive to active power. In this mode a sudden change in output causes a sudden change in voltage, and the plant makes no correction when the voltage departs from normal. The report also concluded that much greater inertia would not have prevented the loss of synchronism [6]. The Spanish government had pointed in addition to the small number of conventional plants scheduled that day to control voltage.",
+    "Compare the case with the blackout of 2003 discussed in chapter 17. That was a failure of low voltage, overload and ignorance in the control room; this was one of high voltage under light load, in an instrumented system observed in detail. The common element is that automatic equipment acted according to its settings, which had been chosen without regard to their combined effect. The remedy is mostly known. Inverters are capable of controlling voltage, and those of the grid-forming type can create a voltage wave of their own and imitate inertia. The obstacle was not that the hardware could not do it, but that rules did not require it or payments reward it. Technical standards again lagged behind the equipment they governed."
+   ]
+  },
+  {
+   "heading": "Fusion: complete energy accounts",
+   "blocks": [
+    "On 5 December 2022 the National Ignition Facility at Livermore, California, directed 2.05 megajoules of ultraviolet light from 192 laser beams at a target and obtained 3.15 megajoules of fusion energy [7]. It was the first controlled experiment to release more fusion energy than the light delivered. Later shots have done better, with 5.2 megajoules from 2.2 in February 2024 and 8.6 reported in 2025 [8]. The scientific importance is that the fuel heated itself: helium nuclei from the first reactions kept the rest burning, as theory had predicted for decades.",
+    "For electricity supply another account is needed. The pulse of 2.05 megajoules required about 300 megajoules from the grid, so the whole process returned about 1 percent of the electricity used [8]. The laser was conceived in the 1990s for research, including the maintenance of nuclear weapons without test explosions, and not for efficiency. The condition for a useful plant can be written simply.",
+    {
+     "eq": "G · η_d · η_e > 1",
+     "where": "G is the target gain (fusion energy divided by energy delivered to the target), η_d the efficiency of the laser or other driver in converting electricity, and η_e the efficiency of converting fusion heat to electricity"
+    },
+    "With a driver efficiency of 10 percent, which modern diode-pumped lasers have reached [8], and a thermal efficiency of 40 percent, the gain must exceed 25 merely to run the laser. For the laser to use no more than a quarter of the output, the gain must be 100, against 1.5 in 2022. A driver of 2.5 megajoules would then yield 250 megajoules of heat and 100 of electricity for each shot, so a gross output of one gigawatt would require ten shots every second, or 864,000 precisely made targets a day. The present facility was designed for a few shots a day at most. None of this is shown to be impossible, but the distance is measured in several orders of magnitude and not in a last step.",
+    "Magnetic confinement holds a thin, hot gas for a long time instead of compressing a pellet. The international ITER project in France aims at 500 megawatts of fusion heat from 50 megawatts absorbed by the plasma, a gain of 10. The systems that provide the 50 will draw about 320 megawatts of electricity, and the machine will not generate any [9]. If its heat were converted at 40 percent, the 200 megawatts obtained would be less than the heating systems consume. ITER is an experiment, designed to answer questions about burning plasma, and it should be judged as such. Its timetable illustrates the difficulty of projects that are unique and governed by seven partners. The first plasma, once planned for 2020, has given way to a schedule with full current in 2034 and operation with deuterium and tritium in 2039, at an official cost of 18 to 22 billion euros [9]. Private companies propose smaller devices with stronger magnets and much earlier dates. No such company has yet delivered net electricity.",
+    "Fuel is a further constraint. The easiest reaction combines deuterium, which is plentiful in water, with tritium, a radioactive form of hydrogen with a half-life of about 12 years that hardly occurs in nature. A plant would have to make its own by surrounding the plasma with lithium and capturing the neutrons that escape. Each reaction consumes one tritium nucleus and releases one neutron, so almost none may be wasted, and extra neutrons must be produced in the blanket by other reactions. Testing the breeding of tritium is one of the declared purposes of ITER [9]. The same neutrons damage the structure and make it radioactive, although the waste is much shorter-lived than spent fission fuel."
+   ]
+  },
+  {
+   "heading": "Superconducting cables: when zero is not zero",
+   "blocks": [
+    "Superconductors carry direct current without resistance below a critical temperature. The oxide materials discovered in 1986 and after work at the temperature of liquid nitrogen, 77 kelvin, and make cables practicable. One of the first in regular service was installed at Holbrook on Long Island, New York, and energised in April 2008. It is 610 metres long, works at 138 kilovolts, carries up to 2,400 amperes and is rated at 574 megavolt-amperes [10]. The figures are consistent, since for three phases √3 × 138 × 2.4 = 574.",
+    "The cable has no resistance but the installation has losses. Heat leaks in through the insulation, and alternating current causes small losses in the superconductor itself. Every watt that reaches the cold interior must be pumped out to ambient temperature. The theoretical minimum of work is (300 − 77) / 77, or 2.9 watts for each watt removed, and real refrigerators need perhaps 15. Suppose that 5 watts per metre enter the cold region. The refrigerators then draw 75 watts per metre at all times. A conventional copper cable with a conductor of 2,000 square millimetres in each phase dissipates about 150 watts per metre at 2,400 amperes, but only a quarter of that, 37 watts, at half load, because the loss follows the square of the current.",
+    {
+     "eq": "P_loss = 3 I² ρ / a",
+     "where": "P_loss is the loss per metre of a three-phase cable in watts, I the current in amperes, ρ the resistivity of copper (about 1.7 × 10⁻⁸ ohm-metres) and a the cross-section of each conductor in square metres"
+    },
+    "On these assumptions the superconductor saves half of the loss when the cable is full and wastes energy when it is half full. Most cables are seldom full. The advantage of the technology is consequently not efficiency but power density: a single narrow trench can deliver in a crowded city what would otherwise need several cables or a higher voltage and a new substation. The Holbrook project also showed the practical cost of complexity, as problems with refrigeration affected its operation until March 2009 [10]. A material that superconducted at ordinary temperature and pressure would change the calculation completely. Claims to have found one have so far not been confirmed independently."
+   ]
+  },
+  {
+   "heading": "The dynamo as precedent: why transitions are slow",
+   "blocks": [
+    "History offers one well-studied case of how long it takes for a general-purpose electrical technology to affect an economy. In 1990 the economist Paul David asked why computers seemed to have so little influence on productivity, and answered by looking at the electric motor [11]. In 1899, twenty years after the lamps of Swan and Edison, electric lighting was found in 3 percent of American homes, and electric motors provided less than 5 percent of the mechanical power used in factories. It took roughly two more decades for these shares to approach one half. Manufacturing productivity then rose sharply in the 1920s, forty years after the first central stations.",
+    {
+     "eq": "s(t) = 1 / (1 + e^(−k (t − t₀)))",
+     "where": "s is the share of potential users who have adopted at time t, t₀ the date at which the share is one half, and k the rate of diffusion per year"
+    },
+    "A logistic curve is the simplest description of such a process. If the share was 5 percent in 1899 and 50 percent in 1919, then k = ln 19 / 20 = 0.147 a year, and the curve would reach 90 percent about 15 years later, in 1934. The rate is that of a transition lasting some 30 years from one tenth to nine tenths. The formula is only a summary; it does not say what fixed the rate.",
+    "David's explanation is the valuable part. Early users replaced the steam engine by a large electric motor and kept the shafts and belts that carried power through the building. This group drive saved some fuel but left the factory as it was. The great gains came from the unit drive, a separate motor on each machine. Once heavy overhead shafting was unnecessary, factories could be light, single-storey buildings arranged according to the flow of materials, and one department could be stopped without stopping the rest. Such a change required new buildings, new engineers and architects, and lower power prices, which came with regulated regional utilities after about 1914 to 1917. Old plants that still worked were rationally kept in use. By David's statistical estimate, about half of the acceleration in manufacturing productivity growth in the 1920s was associated with the growth in capacity of electric motors [11].",
+    "The parallel with the present is suggestive. An electric car charged like a petrol car is filled, or a heat pump attached to radiators designed for a boiler, is a group drive: a new machine within an old arrangement. The larger effects should follow when buildings, tariffs and working hours are arranged around cheap power at noon. If so, transitions are governed by the lifetimes of buildings and equipment, perhaps 15 years for cars and boilers and 50 or more for houses and networks, and a policy that waits for each to wear out cannot be much faster than that. The argument has a hopeful counterpart. Places with little existing infrastructure have less to replace. As in David's account, where the fastest-growing industries electrified first because they were building new plants [11], regions now being connected for the first time can design homes, workshops and tariffs around solar supply and storage from the start, provided that they can obtain the capital."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: systems, inventors and forecasts",
+   "blocks": [
+    "How should the whole history surveyed in these chapters be interpreted? The older literature is organised by inventors. The most influential alternative is that of the historian Thomas Hughes, whose book Networks of Power, published in 1983, treated electrification as the growth of systems that include machines, firms, laws and finance. His term reverse salient describes a component that lags behind the rest and holds back the whole, and thereby attracts inventors to it. In Edison's direct-current system it was the short range of low-voltage distribution. The three-wire arrangement, other generator configurations and storage batteries relieved the problem without solving it, and the solution came from outside, in alternating current [12]. The concept applies well to the present: transmission permits, voltage control and seasonal storage are the reverse salients of a renewable grid.",
+    "The approach has critics. A method that asks what held a system back tends to find that every important invention answered a need, and passes over those that answered none, such as the light-emitting crystal of 1907. It may also make growth appear to have its own momentum, and so understate the choices of governments and of people who resisted. It has been noted too that studies of this kind long lacked any way of measuring how far a component lags [12]. Hughes's perspective is strongest for the period in which utilities became large and integrated, and it is less certain that it suits a grid of rooftop panels and independent traders.",
+    "On credit, the evidence in this series supports a definite position. The important steps were commonly made by several people working independently at about the same time: Swan and Edison with the carbon filament, Ferraris and Tesla with the rotating magnetic field, the engineers of Budapest and of Massachusetts with the practical transformer. This suggests that when the necessary knowledge and materials are available an invention does not depend on any one person. It does not follow that individuals were interchangeable. Edison's combination of lamp, generator, mains and meter in a commercial service, or Akasaki's persistence with a crystal that others had abandoned, changed dates and places. It is reasonable to say that such people determined when and where, and seldom whether.",
+    "The remaining dispute concerns analogy itself. David warned that the comparison should not be taken literally and that computers are not dynamos [11]. The transition of 1900 to 1930 was driven by users who gained a better service. The present one is driven partly by a harm, climate change, that adopters do not feel in their own accounts, and it must remove an old system as well as add a new one. In its favour, the components are made in factories at falling cost, information travels faster, and the grid already exists. These differences point in opposite directions, and historical rates cannot simply be extended.",
+    "What remains are statements of different strength. It is close to certain that heat pumps and electric motors use less energy than burners and engines for the same service, because that follows from thermodynamics. It is well supported that grids with a large share of inverters can be operated stably if voltage and frequency support are required of them, and that they can fail if not. It is an expectation, reasonable but unproven, that flexible demand will become cheap when it is automatic. It is a hope, supported by real experiments, that fusion will supply power in the second half of this century. Keeping these categories distinct is perhaps the most useful thing that the history of electricity can teach, since its archives contain at least as many confident errors as inventions."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Coefficient of performance",
+   "def": "The heat delivered by a heat pump divided by the work or electricity supplied to it."
+  },
+  {
+   "term": "Demand response",
+   "def": "Adjustment of electricity use in reply to prices or signals so as to match supply."
+  },
+  {
+   "term": "Reactive power",
+   "def": "The part of alternating-current power that oscillates between source and network without net transfer of energy, and that strongly affects voltage."
+  },
+  {
+   "term": "Grid-following inverter",
+   "def": "A converter that measures the existing network voltage and injects current in step with it."
+  },
+  {
+   "term": "Grid-forming inverter",
+   "def": "A converter that establishes a voltage wave of its own and can support the network's voltage and frequency."
+  },
+  {
+   "term": "Target gain",
+   "def": "In fusion, the energy released by the fuel divided by the energy delivered to the target or plasma."
+  },
+  {
+   "term": "General-purpose technology",
+   "def": "A technology used in many sectors whose full effect depends on complementary changes in equipment and organisation."
+  },
+  {
+   "term": "Unit drive",
+   "def": "A factory arrangement in which each machine has its own electric motor."
+  },
+  {
+   "term": "Reverse salient",
+   "def": "Thomas Hughes's term for a component whose slow development holds back an entire technological system."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why does a heat pump perform better with underfloor heating than with old, small radiators?",
+   "a": "The water can be cooler, so the difference in temperature that the machine must overcome is smaller",
+   "wrong": [
+    "Underfloor pipes convert electricity directly into heat",
+    "Floors take additional heat from the ground without using work",
+    "Radiators can be supplied only with direct current"
+   ],
+   "why": "The limit is T_h / (T_h − T_c), which rises as the delivery temperature falls."
+  },
+  {
+   "q": "What did the expert panel stress in explaining the Iberian blackout of April 2025?",
+   "a": "Weak control of voltage, including plants operating at a fixed power factor",
+   "wrong": [
+    "A cyberattack on the control room of the grid operator",
+    "A shortage of generating capacity at midday",
+    "Lack of inertia as the single decisive cause"
+   ],
+   "why": "The report listed many factors centred on voltage, and concluded that much higher inertia would not have prevented the loss of synchronism."
+  },
+  {
+   "q": "A laser fusion plant has a driver efficiency of 5 percent and a thermal efficiency of 40 percent. What target gain is needed just to supply its own laser?",
+   "a": "50",
+   "wrong": [
+    "2",
+    "8",
+    "20"
+   ],
+   "why": "The condition is G × 0.05 × 0.40 = 1, so G = 1 / 0.02 = 50."
+  },
+  {
+   "q": "According to Paul David, why did factory electrification take decades to raise productivity?",
+   "a": "The main gains required redesigned factories, and older plants were still worth using",
+   "wrong": [
+    "Electric motors were less efficient than steam engines until the 1920s",
+    "Factory owners were unaware of electric motors before 1914",
+    "Direct current could not be used to drive machinery"
+   ],
+   "why": "Group drive kept the old layout; unit drive allowed new buildings and flows, which came mainly with new investment after about 1914."
+  }
+ ],
+ "discussion": [
+  "If households gain only a few pounds a year from flexible demand but the system gains much more, how should the benefit be divided and who should control the devices?",
+  "Is public money better spent on fusion research, which may succeed late, or on faster deployment of technologies that already work?",
+  "Would the electrical history of the period from 1880 to 1930 have been substantially different without any one of its famous inventors?"
+ ],
+ "sources": [
+  {
+   "title": "Heat pump",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Heat_pump"
+  },
+  {
+   "title": "Electric vehicle",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Electric_vehicle"
+  },
+  {
+   "title": "Tracking global data on electric vehicles",
+   "publisher": "Our World in Data",
+   "url": "https://ourworldindata.org/electric-car-sales"
+  },
+  {
+   "title": "DOE Releases New Report Evaluating Increase in Electricity Demand from Data Centers (20 December 2024)",
+   "publisher": "U.S. Department of Energy",
+   "url": "https://www.energy.gov/articles/doe-releases-new-report-evaluating-increase-electricity-demand-data-centers"
+  },
+  {
+   "title": "Smart meter",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Smart_meter"
+  },
+  {
+   "title": "2025 Iberian Peninsula blackout",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2025_Iberian_Peninsula_blackout"
+  },
+  {
+   "title": "Lawrence Livermore National Laboratory achieves fusion ignition",
+   "publisher": "Lawrence Livermore National Laboratory",
+   "url": "https://www.llnl.gov/article/49306/lawrence-livermore-national-laboratory-achieves-fusion-ignition"
+  },
+  {
+   "title": "National Ignition Facility",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/National_Ignition_Facility"
+  },
+  {
+   "title": "ITER",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/ITER"
+  },
+  {
+   "title": "Holbrook Superconductor Project",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Holbrook_Superconductor_Project"
+  },
+  {
+   "title": "P. A. David, The Dynamo and the Computer: An Historical Perspective on the Modern Productivity Paradox",
+   "publisher": "American Economic Review 80 (1990), copy hosted at gwern.net",
+   "url": "https://gwern.net/doc/economics/automation/1990-david.pdf"
+  },
+  {
+   "title": "Reverse salient",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Reverse_salient"
+  }
+ ]
+}
