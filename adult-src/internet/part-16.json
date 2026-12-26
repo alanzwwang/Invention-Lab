@@ -1,0 +1,288 @@
+{
+ "n": 16,
+ "title": "Social Network Sites as Institutions: Network Effects, Advertising, Moderation and Evidence of Harm",
+ "when": "1997 – today",
+ "abstract": "Social network sites turned the audience of the Web into its principal supplier of content. This chapter asks why such services grew so quickly, how they were paid for, and what can be established about their effects. It begins with the definition proposed by boyd and Ellison and the contrasting histories of SixDegrees, Friendster, MySpace and Facebook, then examines network effects, the economics of advertising, the cost of video, and the American law that allowed firms to moderate without becoming publishers. A simple calculation shows why moderation at scale must produce many errors. The chapter then reviews studies of false news, ranked feeds, the Arab uprisings and adolescent health. Well-designed experiments generally find real but modest effects, and leave larger social questions open. The argument is that these services lowered the cost of publishing without lowering the cost of judgement, and that current disputes concern who should bear it.",
+ "sections": [
+  {
+   "heading": "From hosted pages to articulated networks",
+   "blocks": [
+    "The Web allowed anyone to publish, but in its first years only those with access to a server and some technical knowledge did so. Services such as GeoCities, which from the middle of the 1990s gave its members space for a personal page within themed districts called neighbourhoods, removed the first obstacle. By August 1998 it had more than 2 million members. In that month it also became the subject of the first case about Internet privacy brought by the American Federal Trade Commission. The Commission alleged that details described to members as optional and confidential, such as income and marital status, had been passed to third parties for marketing, and that information was being collected from children under misleading descriptions. The company settled without admitting a violation [2]. The bargain that would define later platforms, free service in return for information, was thus already visible, and already in dispute.",
+    "GeoCities arranged pages by subject. What followed arranged them by acquaintance. In a paper of 2007 that is still the usual starting point, danah boyd and Nicole Ellison defined a social network site by three properties. Users construct a profile within a bounded system; they list others with whom they share a connection; and they can view and move through these lists and those of other people. The authors stressed the third. Such sites did not mainly introduce strangers to one another. They made visible the connections that people already had [1].",
+    "By this definition the first recognisable example was SixDegrees, opened in 1997. It attracted millions of users and closed in 2000. Its founder believed that it was too early, since most people did not yet have many acquaintances online, and once a member had accepted requests there was little else to do. Friendster, opened in 2002, had the opposite trouble. It reached 300,000 users by word of mouth before the press noticed it in 2003, and its servers and databases then failed repeatedly under the load. The company also restricted its most active members and deleted invented profiles that many had enjoyed [1].",
+    "MySpace, begun in 2003, drew in users who were leaving Friendster, as well as independent musicians and their followers. It added features on request and tolerated the alteration of pages with fragments of code, a use that its designers had not planned. News Corporation bought it in July 2005 for 580 million dollars. Facebook began in early 2004 with a deliberate limitation, admitting only those with a Harvard e-mail address, and extended itself by stages to other universities, then to schools and companies in 2005, and then to everyone [1].",
+    "The restriction had two effects that were probably more important than any feature. Each new campus was a small population in which most people already knew many others, so that the service was useful there almost at once. And a verified institutional address discouraged pretence. boyd and Ellison observed that MySpace and Friendster suffered from what they called social collisions, when employers, former classmates and close friends met the same profile [1]. Facebook postponed that problem by growing through separate communities. It did not escape it."
+   ]
+  },
+  {
+   "heading": "The value and fragility of networks",
+   "blocks": [
+    "It is commonly said that the value of a network grows as the square of the number of its members. The statement, known as Metcalfe's law after the engineer Robert Metcalfe, rests on a count of possible connections [5].",
+    {
+     "eq": "N(n) = n(n − 1)/2 ≈ n²/2",
+     "where": "N is the number of possible pairs among n members"
+    },
+    "The count is correct, but the inference from it is doubtful. It treats every pair as equally valuable, although most members of a large network will never wish to communicate with most others. Bob Briscoe, Andrew Odlyzko and Benjamin Tilly argued in 2006 that, if the usefulness of each further contact declines, value should grow more nearly as n log n [5]. The difference is great. If membership rises from 1 million to 10 million, the first rule multiplies value by 100 and the second by about 11.7. Attempts to test the rules with financial data from Facebook and Tencent have reported a reasonable fit to the square law [5], but they use revenue or cost as a stand-in for value, and a rapidly growing firm can fit several curves.",
+    "Under either rule the total value increases faster than membership, and three consequences follow. A larger network attracts members from a smaller one even if its service is no better. The early period is precarious, because the benefit to the first arrivals is small. And the same mechanism operates in reverse. When some members leave, the network is worth less to those who remain, which gives them a reason to leave too. The decline of Friendster and later of MySpace in the United States was accordingly abrupt.",
+    "The histories also show that the relevant network is usually local. While Friendster lost its position in the United States it remained popular in the Philippines, Singapore, Malaysia and Indonesia [1]. A member there had no reason to follow Americans to another service. What matters is not the size of the whole membership but the presence of the particular people whom one wishes to reach. This helps to explain why several large networks can exist together, divided by country, age or purpose, despite the apparent logic of a single winner.",
+    "For a company the practical result is a strong incentive to grow before earning. For a regulator it is a difficulty: a user who objects to the conduct of a service cannot simply choose another, since the acquaintances are not transferable. The connection between members is an asset produced by the members and held by the firm."
+   ]
+  },
+  {
+   "heading": "Attention as a source of revenue",
+   "blocks": [
+    "Members pay nothing, so the money must come from elsewhere. Facebook's registration statement of February 2012, prepared when it first offered shares to the public, gives an unusually clear view of the economics of the period.",
+    {
+     "table": {
+      "caption": "Facebook's reported accounts before its public offering, in millions of US dollars [6]",
+      "head": [
+       "Year",
+       "Revenue",
+       "Costs and expenses",
+       "Share of revenue from advertising"
+      ],
+      "rows": [
+       [
+        "2009",
+        "777",
+        "515",
+        "98%"
+       ],
+       [
+        "2010",
+        "1,974",
+        "942",
+        "95%"
+       ],
+       [
+        "2011",
+        "3,711",
+        "1,955",
+        "85%"
+       ]
+      ]
+     }
+    },
+    "The number of people using the service at least once a month rose from 608 million at the end of 2010 to 845 million at the end of 2011, and in December 2011 an average of 483 million used it each day [6]. Dividing the revenue of 2011 by the average of the two monthly figures, 726.5 million, gives about 5.11 dollars for each user in the year. The cost on the same basis was about 2.69 dollars. Costs could be so low partly because the content, which a conventional publisher must commission and pay for, was supplied by the audience.",
+    "These figures explain much of what is sometimes attributed to malice or to genius. At five dollars a head, profit depends on scale and on the number of advertisements that can be shown, and this in turn depends on the time that members spend. The statement tells investors directly that a fall in engagement would make the service less attractive to advertisers and would harm revenue. It also warned that members were moving to mobile telephones, on which the company then earned almost nothing [6]. The subsequent redesign of such services around a continuous stream on a small screen, with advertisements among the items, was a response to that problem.",
+    "The arrangement is an example of what economists call a two-sided market. The firm serves two groups, members and advertisers, and sets the price to one in order to attract the other. A price of zero to members is not generosity, nor is it evidence that they are the product in any simple sense. It is the price at which the combined business is most profitable. It does mean that the usual signal of dissatisfaction, a refusal to pay, is missing. Members can express themselves only by using the service less.",
+    "The dependence on engagement also shaped measurement. A company can count at once whether a change causes people to stay longer. It cannot so easily count whether they are glad that they did. The two are likely to be related, but, as later experiments showed, they are not the same."
+   ]
+  },
+  {
+   "heading": "Video and the cost of an open door",
+   "blocks": [
+    "YouTube was founded in February 2005 by Chad Hurley, Steve Chen and Jawed Karim, all formerly of PayPal, and the first video was uploaded on 23 April. By December the site was receiving 8 million views a day, and by July 2006 about 100 million, with 65,000 new videos daily. Google bought it that October for 1.65 billion dollars in shares [7]. A company 20 months old had been valued at more than twice the price paid for MySpace.",
+    "The price reflected a problem as well as a success. Video consumes far more transmission capacity than text or photographs, and it was reported that in 2007 YouTube used as much as the whole Internet had used in 2000 [7]. An independent firm would have found such a cost hard to bear. A search company with its own data centres and an established advertising business could bear it. The most expensive forms of user publishing have accordingly tended to be concentrated in a small number of very large firms.",
+    "The rate of uploading soon passed the point at which inspection was conceivable. By 2011 it was 48 hours of video for each minute of time, and by November 2014 it was 300 [7]. The second figure means that 300 × 60, or 18,000, people would have had to watch simultaneously and without pause merely to see everything once. In shifts of eight hours, five days a week, that is about 75,600 full-time viewers, before any of them had made a decision.",
+    "The first severe conflict concerned copyright. Members uploaded recordings and broadcasts that they did not own. Viacom sued, and the company's position was that it removed material when notified and could not be expected to recognise infringement in advance. In June 2007 it began to test a system, later named Content ID, that compared uploads with a collection of reference files supplied by owners [7]. An owner whose work is found may block the video, observe its audience, or place advertisements on it and take the income.",
+    "The third option is the most interesting. It turned an unlawful copy into a licensed one after the fact and gave owners a reason to leave it in place. The system went well beyond what the law then required, and it moved decisions about lawful use from courts to an automatic comparison. A program can determine that two recordings match. It cannot determine whether a quotation is justified by criticism or parody. Private systems of enforcement of this kind can settle disputes in great numbers without the reasoning or the public record that a court would provide."
+   ]
+  },
+  {
+   "heading": "Liability and the arithmetic of moderation",
+   "blocks": [
+    "American law gave such companies exceptional freedom, for reasons that lie in two earlier cases. In 1991 a court held that CompuServe, which did not review its users' messages, was no more liable for them than a bookseller. In 1995 another court held that Prodigy was liable as a publisher, precisely because it did try to maintain standards. The lesson for a prudent firm was to exercise no supervision at all. Representatives Christopher Cox and Ron Wyden proposed a remedy, enacted in February 1996 as section 230 of the Communications Act. A provider is not to be treated as the publisher of what others supply, and it does not lose this protection by removing in good faith material that it finds objectionable [4].",
+    "The section is often described as a condition of neutrality. It is nearly the reverse, since its purpose was to allow firms to make editorial choices without incurring liability for whatever they had missed. In Zeran v. America Online in 1997 a federal appeals court read the immunity broadly, observing that the threat of a lawsuit over each of millions of messages would lead providers to restrict speech severely [4]. The protection has limits; it does not extend to federal crimes or to copyright. Critics from different political positions have since argued either that it lets firms neglect serious harm or that it lets them remove too much [4]. The two complaints call for opposite reforms, which is one reason why general revision has proved difficult.",
+    "Law decides who is responsible. It does not make moderation accurate, and here the obstacle is statistical. Suppose that 1 message in 1,000 breaks a rule, that an automatic detector recognises 95 per cent of such messages, and that it wrongly marks only 1 per cent of the innocent ones. These are assumed figures, and generous ones.",
+    {
+     "eq": "P(violation | flagged) = (0.001 × 0.95) / (0.001 × 0.95 + 0.999 × 0.01) ≈ 0.087",
+     "where": "the probability, by Bayes's rule, that a flagged message really breaks the rule"
+    },
+    "Of the messages flagged, fewer than 9 in 100 are violations. The rest are errors, produced not by a poor detector but by the rarity of what it seeks. On a service that handles 500 million messages a day, it would mark about 5 million innocent ones daily. The threshold can be raised, but more violations are then missed. Human review can correct mistakes, but the volume is again too great for thorough examination, and the reviewers must often understand a language, a joke and a local conflict in order to judge a single sentence.",
+    "Moderation at this scale is therefore a choice about the distribution of errors. A firm may prefer to remove too much or too little, and may choose differently for different subjects. It cannot choose to make no mistakes. Public argument often proceeds from individual examples of wrongful removal or wrongful tolerance, which will exist in large numbers under any policy."
+   ]
+  },
+  {
+   "heading": "Ranking, falsehood and what experiments show",
+   "blocks": [
+    "The most serious charge against social media is that the ranking of items by predicted engagement favours what is false or inflammatory. The best-known evidence on the spread of falsehood comes from Soroush Vosoughi, Deb Roy and Sinan Aral, who studied about 126,000 chains of reposting on Twitter between 2006 and 2017. The stories in them had been judged true or false by six fact-checking organisations, which agreed in more than 95 per cent of cases. False stories were 70 per cent more likely to be reposted, and true ones took about six times as long to reach 1,500 people [8].",
+    "Two features of the study are often overlooked. First, the difference persisted when automated accounts were removed, so that the cause was the behaviour of people [8]. Secondly, the comparison was between stories that had attracted the attention of fact-checkers. It does not show that most of what circulates is false, nor does it isolate the effect of ranking, because people chose what to repost. The authors suggested that falsehood has the advantage of novelty, and noted that they could not prove that novelty was the cause [8].",
+    "A direct test of ranking became possible in 2020, when academic researchers and the owner of Facebook and Instagram cooperated in experiments during the American election. Consenting users were assigned at random to a feed in simple order of time in place of the usual ranked one. They spent less time on the services and were less active, which confirms that ranking serves the commercial purpose for which it was designed. They saw more political material and more from untrustworthy sources, while on Facebook they saw less that was uncivil. Over three months there was no significant change in the polarisation of opinions, in feeling towards opponents, or in political knowledge [9].",
+    "The result disappoints both sides. It contradicts the view that a ranked feed is the main engine of political division, at least in the short term, and it contradicts the claim that ranking has no effect on what people see. It also has clear limits. Individuals were altered while the society around them was not. Three months is a brief period, and political attitudes had formed over many years, during which these services existed. An experiment of this type cannot measure how the services have changed journalism, parties or the conduct of politicians.",
+    "A different experiment removed the service altogether. Hunt Allcott and three colleagues recruited 2,743 American users of Facebook and paid a random group to deactivate their accounts for the four weeks before the election of November 2018. The change released about 60 minutes a day, of which part went to television and part to family and friends. Those who left knew less about the news, and differed less from their political opponents on questions of policy [10]. Knowledge and polarisation fell together, a combination that should trouble anyone who expects more information to produce agreement."
+   ]
+  },
+  {
+   "heading": "Protest and the state",
+   "blocks": [
+    "The uprisings that began in Tunisia at the end of 2010 were soon described as Facebook or Twitter revolutions. There was some basis for this. A survey found that nine in ten of the Egyptians and Tunisians questioned had used Facebook to organise protest or to spread awareness of it. Researchers at the University of Washington reported that messages about political change in Egypt rose from about 2,300 to about 230,000 a day in the week before President Mubarak resigned [11].",
+    "Comparison between countries weakens the simple form of the claim. In Bahrain about 88 per cent of the population was online, whereas in Yemen and Libya few people were. All three had uprisings [11]. If access were the cause, unrest should have varied with it. In Cairo mosques were a principal place of organisation, and film taken by participants reached most of its audience through satellite television channels, which selected and repeated it [11]. The new medium worked with older ones and depended on them.",
+    "Scholars have accordingly divided over emphasis. Philip Howard and his collaborators found that discussion online often preceded large protests and helped to shape political debate. Ekaterina Stepanova concluded that networks assisted mobilisation without playing an independent or decisive part. Others consider that the effect was exaggerated, and note that governments fell even where communication was cut [11]. Part of the difficulty is evidential. Messages on a public service are easily counted, while conversations in a workplace or a mosque are not, so that a history written from digital records will tend to find digital causes.",
+    "The Egyptian government's decision to close the national Internet and mobile telephone networks provides a natural, if uncontrolled, test. The protests continued. Zeynep Tufekci has argued that the closure may have strengthened them, since people unable to obtain news of their relatives went to Tahrir Square to look for them [11]. The conclusion that censorship fails would nevertheless be too hopeful. Total closure is conspicuous and expensive. Selective blocking and the observation of activists' accounts are neither, and a record of who knows whom, voluntarily assembled, is as useful to the police as to the organisers."
+   ]
+  },
+  {
+   "heading": "Children, health and age limits",
+   "blocks": [
+    "The age of 13, at which most services admit members, derives from the American Children's Online Privacy Protection Act of 1998, whose rule took effect on 21 April 2000. The Act requires verifiable consent from parents before personal information is collected from children under 13 by services directed to them, or by general services that know a user's age. The Commission has explained the limit by the greater vulnerability of younger children to marketing and their limited understanding of privacy [3]. It was therefore a rule about data and commerce. It was not based on a finding that social media are suitable at 13, and it was written before they existed in their present form.",
+    "The structure of the rule produces a predictable response. A general service has no duty to ask its users' ages, and if it does ask, it may rely on the answer [3]. To exclude younger children formally is much cheaper than to obtain consent from their parents. The result is a declared age limit that is widely known to be evaded.",
+    "Other countries have begun to regulate access itself. An Australian law passed in November 2024 and effective from 10 December 2025 requires designated services to take reasonable steps to prevent persons under 16 from holding accounts. The company bears the penalty, now up to 99 million Australian dollars, and the child and parents bear none. The first year has shown the difficulty of the task. Meta reported closing about 1.5 million accounts, but a report by the regulator in December 2026 found that 81 per cent of children below the limit still had access [14].",
+    "The evidence on harm is weaker than the confidence of either side in the debate. Amy Orben and Andrew Przybylski analysed surveys of more than 300,000 adolescents and parents in Britain and the United States and found that the use of digital technology accounted for at most 0.4 per cent of the variation in well-being [12]. That corresponds to a correlation of about 0.06, since the square root of 0.004 is 0.063. Associations in surveys cannot reveal direction: unhappy adolescents may use the services more. A small average can also conceal a considerable effect on a minority.",
+    "A committee of the American National Academies reached a similar position in December 2023. The evidence did not support the conclusion that social media cause changes in the health of adolescents at the level of the population, but there were identifiable means by which they might do harm, among them lost sleep, unfavourable comparison and compulsive use, and identifiable benefits, including support for isolated young people. The committee recommended standards for design, better handling of abuse and access to data for researchers, and did not favour a general ban [13]. Australia's decision was taken on precautionary and political grounds, which may be defensible, but it was not taken because the scientific question had been settled."
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "The deepest disagreement is about whether people's use of these services shows that they value them. In the deactivation experiment, participants demanded a median of 100 dollars and a mean of 180 to give up Facebook for four weeks. By the usual reasoning of economists, a service that costs nothing and is worth so much produces an enormous benefit. Yet those who gave it up reported slightly higher well-being, by about 0.09 of a standard deviation, some 80 per cent agreed that the break had been good for them, and several weeks later they were using the mobile application about 22 per cent less than the comparison group [10]. Either people misjudge what is good for them, or the measures of well-being omit something that they care about, such as being informed or being available to friends. The experiment cannot decide between these readings, and its authors urge caution in extending it to longer periods or to everybody at once.",
+    "A second debate concerns access to evidence. Most of the information needed to study these services belongs to the companies. The analysis of false news used archives supplied by Twitter, which also gave financial support, and one of the authors had been an executive of the company [8]. The election experiments required the cooperation of the owner of the services studied. Such arrangements do not invalidate results, and in both cases the relationship was disclosed. They do mean that the questions which can be asked are partly determined by the party under examination, which is why the National Academies made access for researchers a formal recommendation [13].",
+    "A third concerns novelty. Each of the anxieties described here has a precedent in the history of newspapers, cinema or television, and that history contains many alarms that later seemed excessive. The argument from precedent is useful but incomplete. Earlier media did not know the identity of each member of the audience, adjust themselves continually to his or her responses, or draw their content from the audience itself. Whether these differences of degree amount to a difference in kind is not something that the available evidence can yet determine.",
+    "What can be said with some confidence is more limited. Social media lowered the cost of publishing to nearly nothing and did not lower the cost of judgement. The functions once performed by editors, namely selection, verification and the acceptance of responsibility, have been divided among ranking systems, moderators, volunteers and readers. Much of the public argument about these services is an argument about which of them should perform each function, and who should pay."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Social network site",
+   "def": "A service in which users maintain profiles, list their connections, and can view and move through the lists of others."
+  },
+  {
+   "term": "Network effect",
+   "def": "A change in the value of a service to each user that results from a change in the number of other users."
+  },
+  {
+   "term": "Two-sided market",
+   "def": "A market in which a firm serves two interdependent groups, such as members and advertisers, and sets the price to one in order to attract the other."
+  },
+  {
+   "term": "Engagement",
+   "def": "A measure of how much users do on a service, such as time spent, items viewed, comments and reposts."
+  },
+  {
+   "term": "Content moderation",
+   "def": "The application of rules by a service to decide whether material supplied by users is removed, limited or left in place."
+  },
+  {
+   "term": "Base rate",
+   "def": "The frequency of a condition in a whole population, which strongly affects how often a positive test result is correct."
+  },
+  {
+   "term": "Ranked feed",
+   "def": "A sequence of items ordered by a program's prediction of a user's response and not by the time of publication."
+  },
+  {
+   "term": "Intermediary immunity",
+   "def": "Legal protection of a service from liability for material supplied by its users."
+  }
+ ],
+ "check": [
+  {
+   "q": "What, according to boyd and Ellison, distinguishes a social network site?",
+   "a": "Users can display their connections and move through those of others",
+   "wrong": [
+    "Its main purpose is to introduce strangers",
+    "Members publish pages arranged by subject",
+    "It is paid for by advertising"
+   ],
+   "why": "Profiles and lists of contacts were older. The visible, traversable network was the defining property, and most use concerned people already acquainted."
+  },
+  {
+   "q": "A detector catches 95 per cent of violations and wrongly flags 1 per cent of innocent messages. If 1 message in 1,000 is a violation, what share of flagged messages are violations?",
+   "a": "About 9 per cent",
+   "wrong": [
+    "About 95 per cent",
+    "About 99 per cent",
+    "About 50 per cent"
+   ],
+   "why": "In 1,000 messages it flags about 0.95 violations and 9.99 innocent messages. The low base rate, not poor accuracy, produces the errors."
+  },
+  {
+   "q": "What happened when consenting users were given a time-ordered feed during the 2020 American election?",
+   "a": "They spent less time on the services, but their political attitudes did not change significantly",
+   "wrong": [
+    "They became markedly less polarised",
+    "They saw fewer untrustworthy sources",
+    "They used the services more than before"
+   ],
+   "why": "The feed altered use and exposure, including more content from untrustworthy sources. No significant change was found in polarisation or political knowledge over three months."
+  },
+  {
+   "q": "What was the original purpose of the American limit at age 13?",
+   "a": "To control the collection of personal information from young children",
+   "wrong": [
+    "To certify that social media are safe for teenagers",
+    "To limit the time that children spend online",
+    "To prevent children from seeing advertisements of any kind"
+   ],
+   "why": "The 1998 Act requires parental consent before data are collected from children under 13. Many general services responded by formally excluding them."
+  }
+ ],
+ "discussion": [
+  "If the errors of moderation cannot be eliminated, who should decide whether a service errs towards removal or towards tolerance?",
+  "What kind of evidence would justify a legal age limit for social media, and should a government wait for it?",
+  "Would the ability to transfer one's connections to another service change the behaviour of the largest platforms?"
+ ],
+ "sources": [
+  {
+   "title": "Social Network Sites: Definition, History, and Scholarship (boyd and Ellison, 2007)",
+   "publisher": "Journal of Computer-Mediated Communication, Oxford University Press",
+   "url": "https://academic.oup.com/jcmc/article/13/1/210/4583062"
+  },
+  {
+   "title": "Internet Site Agrees to Settle FTC Charges of Deceptively Collecting Personal Information in Agency's First Internet Privacy Case (13 August 1998)",
+   "publisher": "US Federal Trade Commission",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/1998/08/internet-site-agrees-settle-ftc-charges-deceptively-collecting-personal-information-agencys-first"
+  },
+  {
+   "title": "Complying with COPPA: Frequently Asked Questions",
+   "publisher": "US Federal Trade Commission",
+   "url": "https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions"
+  },
+  {
+   "title": "Section 230",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Section_230"
+  },
+  {
+   "title": "Metcalfe's law",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Metcalfe%27s_law"
+  },
+  {
+   "title": "Facebook, Inc., Form S-1 Registration Statement (1 February 2012)",
+   "publisher": "US Securities and Exchange Commission, EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312512034517/d287954ds1.htm"
+  },
+  {
+   "title": "YouTube",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/YouTube"
+  },
+  {
+   "title": "Study: On Twitter, false news travels faster than true stories",
+   "publisher": "MIT News",
+   "url": "https://news.mit.edu/2018/study-twitter-false-news-travels-faster-true-stories-0308"
+  },
+  {
+   "title": "How do social media feed algorithms affect attitudes and behavior in an election campaign? (Guess et al., Science, 2023), abstract",
+   "publisher": "Center for Social Media and Politics, New York University",
+   "url": "https://csmapnyu.org/research/academic-research/how-do-social-media-feed-algorithms-affect-attitudes-and-behavior-in-an-election-campaign"
+  },
+  {
+   "title": "The Welfare Effects of Social Media (Allcott, Braghieri, Eichmeyer and Gentzkow, 2019)",
+   "publisher": "Stanford University (published in American Economic Review, 2020)",
+   "url": "https://web.stanford.edu/~gentzkow/research/facebook.pdf"
+  },
+  {
+   "title": "Social media's role in the Arab Spring",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Social_media%27s_role_in_the_Arab_Spring"
+  },
+  {
+   "title": "Technology use explains at most 0.4% of adolescent wellbeing",
+   "publisher": "Oxford Internet Institute",
+   "url": "https://www.oii.ox.ac.uk/technology-use-explains-at-most-0-4-of-adolescent-wellbeing/"
+  },
+  {
+   "title": "New report on social media and adolescent health: news release (December 2023)",
+   "publisher": "US National Academies of Sciences, Engineering, and Medicine",
+   "url": "https://www.nationalacademies.org/news/2023/12/to-minimize-harms-and-maximize-benefits-of-social-media-to-adolescent-health-new-report-recommends-setting-industrywide-standards-new-protections-against-harassment"
+  },
+  {
+   "title": "Online Safety Amendment (Social Media Minimum Age) Act 2024",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Online_Safety_Amendment_(Social_Media_Minimum_Age)_Act_2024"
+  }
+ ]
+}

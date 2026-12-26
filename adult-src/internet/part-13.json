@@ -1,0 +1,335 @@
+{
+ "n": 13,
+ "title": "The Physical Plant: Optical Fibre, Submarine Cables, Access Lines and Interconnection",
+ "when": "1960s – today",
+ "abstract": "The Internet's protocols are indifferent to the medium that carries them, but its cost, speed and vulnerability are not. This chapter asks how a global transmission plant came to be built and what limits it. It begins with the 1966 argument that glass was opaque because it was impure, and follows optical transmission through the interplay of loss, dispersion, amplification and the Shannon limit. It then examines submarine cables as engineered systems with measurable fault rates and an irreducible delay, the speculative investment of 1999-2001, access lines, and the largely unwritten agreements by which networks exchange traffic. Three findings emerge. Capacity has grown mainly by adding parallel channels, not by raising power. Resilience depends on independent routes more than on robust cables. Ownership has moved from telephone consortia to private speculators and then to a few content companies, whose effect on the system is disputed.",
+ "sections": [
+  {
+   "heading": "Loss, purity and the 1966 argument",
+   "blocks": [
+    "The case for optical communication was understood before there was any practical means of doing it. A carrier wave can be modulated over a bandwidth that is some fraction of its own frequency, and infrared light has a frequency near 200 terahertz, about a hundred thousand times that of a microwave radio link at 2 gigahertz. What was missing was a guide. In the early 1960s a typical glass fibre lost about 1,000 decibels per kilometre, whereas a coaxial cable lost 5 to 10 [4]. Because the decibel is logarithmic, that comparison is worse than it looks. A loss of 1,000 decibels per kilometre reduces the light to one hundredth of its power in the first 20 metres, and to one ten-thousandth in 40.",
+    {
+     "eq": "P(L) = P₀ × 10^(−αL/10)",
+     "where": "P₀ is the power launched, P(L) the power remaining after L kilometres, and α the attenuation in decibels per kilometre"
+    },
+    "Research at Standard Telecommunication Laboratories in Harlow, England, began in a group led by Antoni Karbowiak, who favoured a thin-film waveguide. Charles Kao joined the optical work in 1963 and was given the problem of attenuation. When Karbowiak left for a chair in Sydney at the end of 1964, Kao took over the programme, abandoned the thin-film plan, and divided the question with George Hockham. Hockham analysed the light lost through irregularities and bends in the guide; Kao examined the loss in the material itself [2].",
+    "The division mattered because it separated losses that were consequences of physics from losses that were consequences of manufacture. Kao collected samples from several glass makers and concluded that absorption by impurities, and not scattering in the glass as many physicists supposed, was responsible for most of the attenuation. Impurities can be removed. The two men estimated that the fundamental limit for glass lay below 20 decibels per kilometre, the level at which one per cent of the light survives a kilometre and at which a fibre system might compete with existing cable. Kao presented the result to the Institution of Electrical Engineers in London in January 1966, and the paper appeared in its Proceedings in July [2].",
+    "It is worth being exact about what had been shown. The paper did not demonstrate a low-loss fibre. It converted an apparently hopeless material into a specification, with a number attached, and named the step that would meet it. Reception was cool. On a visit to the United States in the spring of 1966 Kao failed to interest Bell Laboratories, and found more support in Japan. The first strong evidence came in 1969, when he and M. W. Jones measured the intrinsic loss of bulk fused silica at 4 decibels per kilometre [2]. A year later researchers at Corning made a titanium-doped silica fibre with a loss of 17 decibels per kilometre, and within a few years had reached 4 using germanium dioxide as the dopant [3].",
+    "Later progress was steady and then slowed against a physical floor. Loss had fallen from about 1,000 decibels per kilometre in 1965 to about 0.17 in 2005. In the best modern fibre, close to 0.14 decibels per kilometre at a wavelength near 1,560 nanometres, scattering from tiny density variations frozen into the glass accounts for about 0.12 and residual impurities for less than 0.005 [3]. Kao's culprit has in effect been eliminated; what remains is the scattering that the sceptics had emphasised, at a level thousands of times lower than the total they were looking at."
+   ]
+  },
+  {
+   "heading": "What a fibre does to a signal",
+   "blocks": [
+    "A fibre guides light because its core has a slightly higher refractive index than the cladding around it. In a typical telecommunications fibre the cladding is silica with an index of about 1.444 and the core is doped to about 1.4475, a difference of a quarter of one per cent [3]. A ray that meets the boundary at a sufficiently shallow angle is totally reflected. The range of angles accepted by the end of the fibre is expressed as its numerical aperture.",
+    {
+     "eq": "NA = √(n₁² − n₂²) = √(1.4475² − 1.444²) ≈ 0.10",
+     "where": "n₁ is the refractive index of the core and n₂ that of the cladding; NA is the sine of the largest acceptance angle in air, here a little under 6 degrees"
+    },
+    "The ray picture is only approximate at this scale. With a core of 8 to 10 micrometres and light of about 1.5 micrometres, the fibre supports a single pattern of propagation, or mode, and roughly a quarter of the light travels in the cladding as an evanescent wave [3]. Single-mode operation is the point of making the core so small. In a wide core, light can follow many paths of different length, so a short pulse launched at one end arrives as a smear. A narrow core removes that effect at the cost of requiring laser sources and very precise alignment at every joint.",
+    "Two impairments then remain. The first is attenuation. The second is chromatic dispersion: components of a pulse with different wavelengths travel at different speeds, so that pulses broaden and eventually overlap. The two did not favour the same wavelength. Ordinary silica fibre has little dispersion near 1.3 micrometres but its lowest loss near 1.55 [4]. The history of system design in the 1980s is largely the history of that conflict.",
+    {
+     "table": {
+      "caption": "Generations of terrestrial optical transmission systems, approximate commercial values [4]",
+      "head": [
+       "Generation",
+       "Period",
+       "Wavelength",
+       "Bit rate per fibre",
+       "Repeater spacing"
+      ],
+      "rows": [
+       [
+        "First",
+        "Late 1970s",
+        "about 0.8 µm",
+        "45 Mbit/s",
+        "up to 10 km"
+       ],
+       [
+        "Second",
+        "Early to late 1980s",
+        "1.3 µm",
+        "up to 1.7 Gbit/s (1987)",
+        "up to 50 km"
+       ],
+       [
+        "Third",
+        "About 1990",
+        "1.55 µm",
+        "2.5 Gbit/s",
+        "over 100 km"
+       ],
+       [
+        "Fourth",
+        "From the mid-1990s",
+        "1.55 µm, many channels",
+        "about 10 Tbit/s by 2001",
+        "optical amplifiers in place of most regenerators"
+       ]
+      ]
+     }
+    },
+    "The second generation accepted higher loss in return for low dispersion. The third moved to 1.55 micrometres and dealt with dispersion by other means, using lasers restricted to a single longitudinal mode and fibres designed to shift the point of minimum dispersion [4]. Each generation therefore bought distance between repeaters, and distance was the commercially important variable. A repeater was a powered electronic installation that had to be housed, supplied and maintained. Going from 10 kilometres between repeaters to 100 removes nine out of ten of them from a long route.",
+    "Modern receivers handle much of the remaining distortion by computation. Information is placed on the phase and polarisation of the light as well as on its strength; the receiver mixes the incoming signal with light from a local laser, digitises the result at high speed, and corrects the impairments by digital signal processing [4]. The complexity has migrated from the glass to the silicon at each end. One consequence is economic: a cable laid for one generation of terminal equipment can often carry much more traffic when only the terminals are replaced."
+   ]
+  },
+  {
+   "heading": "Amplifiers, wavelengths and the logarithm",
+   "blocks": [
+    "Until about 1990 a long optical link was a chain of short ones. At every repeater the light was detected, turned into an electrical signal, reshaped, and used to drive a new laser. Such a regenerator works at one bit rate and on one wavelength. If the operator wished to add a second wavelength, every regenerator on the route had to be duplicated.",
+    "The erbium-doped fibre amplifier removed that constraint. David Payne's group at Southampton and Emmanuel Desurvire at Bell Laboratories developed it in 1986 and 1987 [3]. A length of fibre containing erbium ions is energised by a pump laser, commonly at 980 nanometres, and signals passing through it near 1,550 nanometres are strengthened by stimulated emission without ever becoming electrical [4]. The amplifier is indifferent to the bit rate and it treats a whole band of wavelengths at once. That band happens to coincide with the region of lowest loss in silica. Submarine systems adopted the device from 1995 [1].",
+    "Wavelength-division multiplexing, the sending of many separately modulated wavelengths down one fibre, had been known earlier but became economical only when a single amplifier could serve all of them. A dense commercial system was introduced in June 1996. According to one account, capacity then doubled about every six months until systems of 10 terabits per second appeared in 2001 [4]. This was a change in the cost structure of long-distance transmission, since capacity could be added by installing equipment at the ends of a route already in the ground.",
+    "An amplifier is not free of cost. It adds noise, and the noise accumulates along a chain of them. The ultimate capacity of any noisy channel is given by the relation associated with Claude Shannon and Ralph Hartley [6].",
+    {
+     "eq": "C = B · log₂(1 + S/N)",
+     "where": "C is the greatest error-free rate in bits per second, B the bandwidth in hertz, and S/N the ratio of signal power to noise power"
+    },
+    "The relation has a strong practical moral. Capacity rises in proportion to bandwidth but only with the logarithm of signal power. Take a channel with S/N of 100. Each hertz supports log₂ 101, or 6.66 bits per second. Doubling the power raises this to log₂ 201, or 7.65, an improvement of 15 per cent for twice the energy. If the same doubled resource were put into a second channel, the improvement would be 100 per cent. In glass the case against brute power is stronger still, because intense light changes the refractive index of the fibre and distorts its own signal; this sets a ceiling on useful power in each fibre [1].",
+    "Submarine engineers have drawn the conclusion. A long cable is limited by the electrical power that can be fed to its amplifiers, so the question is how to divide a fixed supply. Suppose the power that gives one fibre an S/N of 100 is shared among several fibres, each otherwise identical. Two fibres at 50 yield 2 × 5.67 = 11.3 bits per second per hertz; four at 25 yield 18.8; eight at 12.5 yield 30.0, against 6.66 for the single fibre. The calculation is idealised, but it explains why designers have moved to what is called space-division multiplexing. Conventional systems had at most 8 fibre pairs, while newer cables have at least 12 and as many as 24 [1]."
+   ]
+  },
+  {
+   "heading": "Crossing the ocean",
+   "blocks": [
+    "The first optical cable across the Atlantic, TAT-8, entered service in 1988. A consortium led by AT&T, British Telecom and France Télécom paid an initial 335 million dollars for a system linking New Jersey with Cornwall and Brittany through an underwater branching unit on the continental shelf. It had two working fibre pairs, each modulated at 295.6 megabits per second to carry 280 of traffic, with regenerators in pressure housings about 40 kilometres apart [5]. A crossing of 6,000 kilometres at that spacing needs about 150 of them, each a sealed assembly of electronics and lasers which could be repaired only by lifting it from the sea bed.",
+    "The capacity was quoted as 40,000 telephone circuits, and the unit is revealing. TAT-8 was bought by telephone administrations to carry telephone calls. It was full within 18 months, and it was retired in 2002, when it had served for about 14 years [5]. It was not worn out. Submarine cables are designed for a minimum life of 25 years, but many are withdrawn earlier because they cost nearly as much to operate as a newer cable that carries far more [8]. MAREA, a cable between Virginia and Spain, is credited with a capability of 224 terabits per second [8]. That is 800,000 times the rate of one TAT-8 fibre pair, a ratio achieved in about three decades.",
+    "The deep-sea cable itself is modest in size. It is about 25 millimetres in diameter and weighs about 1.4 tonnes per kilometre. Heavier armour is used near the shore, and in water shallower than about 2,000 metres the cable is usually buried. Its electrical design is as important as the optical one. The amplifiers are connected in series along a central conductor and supplied with constant direct current from the shore stations, typically at 3,000 to 15,000 volts. Usually both ends contribute, one positive and one negative with respect to the sea [1]. At the upper figures quoted, 10,000 volts and 1.65 amperes, the whole ocean crossing runs on 16.5 kilowatts.",
+    "Delay is the property that no terminal upgrade can improve. Light in silica travels at about 200,000 kilometres per second [3]. The great-circle distance from London to New York is about 5,600 kilometres [1], so the least possible one-way delay in fibre is 28 milliseconds and the least round trip 56. The fastest commercial routes return a signal in just under 60 milliseconds [1], which means that they are already within a few per cent of the limit for glass. Any substantial improvement would need a different medium, not better engineering of this one.",
+    "A geostationary satellite provides the usual comparison. It orbits about 35,786 kilometres above the equator [13]. A signal must go up and come down, at least 71,572 kilometres at 299,792 kilometres per second, which takes 239 milliseconds; a request and its reply take 477 milliseconds, more than eight times the figure for the cable. Capacity widens the difference. A typical satellite has been credited with about 1 gigabit per second against terabits for a cable [1], and satellites account for 0.37 per cent of the international capacity of the United States as reported to its regulator [8]. Satellites retain a clear role where there is no cable or where one source must reach many scattered receivers."
+   ]
+  },
+  {
+   "heading": "Faults, repair and correlated risk",
+   "blocks": [
+    "Undersea cables break routinely. The industry's own analysis, presented by Andy Palmer-Felgate for the International Cable Protection Committee, gives an average of 199 faults a year between 2010 and 2024, with little trend although the total length of cable grew considerably [9].",
+    {
+     "table": {
+      "caption": "Attributed causes of submarine cable faults, industry data for 2010-2024 [9]",
+      "head": [
+       "Cause",
+       "Share of faults"
+      ],
+      "rows": [
+       [
+        "Fishing or anchoring, not further distinguished",
+        "44%"
+       ],
+       [
+        "Fishing",
+        "28%"
+       ],
+       [
+        "Anchoring",
+        "14%"
+       ],
+       [
+        "Geological event",
+        "7%"
+       ],
+       [
+        "Abrasion",
+        "4%"
+       ],
+       [
+        "Failure of the plant itself",
+        "3%"
+       ]
+      ]
+     }
+    },
+    "Human activity at the surface therefore accounts for 86 per cent. Popular interest in sharks is out of proportion to the evidence: trial cable laid off the Canary Islands in 1985 was indeed bitten [5], but industry records show no fault from fish bites between 2007 and 2014 [8]. The effective counter-measures have been burial and accurate charting. For cables in general the average was 3.7 faults per 1,000 kilometres per year between 1959 and 1979, and 0.44 after 1985, when burial had become common [1]. Dividing 200 faults by about 1.5 million kilometres now in service [8] gives about 0.13 per 1,000 kilometres per year, although the figures come from different bodies and should be compared only loosely.",
+    "A rough calculation shows what this means for a user of one cable. At 0.13 faults per 1,000 kilometres per year, a 6,000-kilometre system suffers about 0.8 faults a year. If a repair takes three weeks, which is an assumption for illustration, the cable is unavailable for about 17 days in an average year. Now suppose two such cables fail independently. The fraction of time for which both are out is the square of 0.046, or 0.0021, which is about 19 hours a year. A second route is worth far more than any plausible improvement to the first.",
+    {
+     "eq": "U₂ = U₁² = (0.8 × 21 / 365)² ≈ 0.0021",
+     "where": "U₁ is the fraction of the year for which one cable is out of service and U₂ the fraction for which two are out together, assuming that their failures are independent"
+    },
+    "The important word is independently. Cables follow the same shelves, straits and landing beaches, and one event can cut several. Tonga illustrates the other extreme, a country with one international cable. When the Hunga Tonga eruption severed it in January 2022, the islands lost most communication for several days and repair took weeks [1]. The rational response, a second cable, has to be paid for by a population too small to fill the first.",
+    "Repair is a logistical and legal operation as much as a technical one. Shore stations locate the break by sending test pulses and timing the reflections; a ship recovers each end with a grapnel, splices in extra cable, and lays the surplus in a loop on the sea bed [1]. Yet of 206 repairs in 2023, 44 per cent were in territorial waters and 54 per cent in exclusive economic zones, spread over 136 jurisdictions. The time taken to respond has more than doubled in ten years, and one repair took 947 days [9]. The typical repair is thus an activity for which some coastal state's permission or tolerance matters."
+   ]
+  },
+  {
+   "heading": "The bubble under the sea and after",
+   "blocks": [
+    "The ownership of cables has passed through three phases. Consortia of national telephone operators built nearly all systems until about 1997; TAT-8 alone had 35 participants. Each member was both an owner and a customer, and capacity was allocated by share. In the late 1990s private companies began to build cables speculatively and sell capacity to anyone. More than 22 billion dollars went into such ventures between 1999 and 2001, and several of the builders, among them Global Crossing and FLAG, then became bankrupt or were reorganised [1].",
+    "The error was one of forecasting. It was widely repeated that Internet traffic was doubling every three or four months. Andrew Odlyzko of AT&T Labs, writing in 2000 with traffic measurements that he and Kerry Coffman had assembled, showed that growth of that kind had occurred only briefly in 1995 and 1996, and that the durable rate was about 100 per cent a year [11]. The difference is a matter of simple compounding. Doubling every three months multiplies traffic by 16 in a year and by almost 17 million in six years. Doubling every year multiplies it by 64 over the same six.",
+    "Odlyzko pointed out that the more dramatic rate, applied to the known traffic at the end of 1994, would by 2000 have implied a continuous flow of about 1.5 megabits per second for every user in the world, at a time when most were connected by modems for less than an hour a day [11]. The data needed to refute the claim were available. They were not decisive because the claim was useful to those raising money, and because operators seldom disclosed their traffic. At the same time wavelength multiplexing was increasing the supply available from each fibre. Demand grew quickly, but supply grew faster.",
+    "The investors' losses were to some degree the users' gain, since bankrupt cables do not disappear. They are sold for less than they cost, and the new owner can set prices accordingly. That pattern, in which speculative finance overbuilds a network that later serves cheaply, is familiar from the railways, though it would be a mistake to treat it as costless.",
+    "In the third phase the largest customers became the builders. The combined share of Google, Meta, Microsoft and Amazon in the use of international submarine capacity rose from about 10 per cent to 71 per cent in a decade. Google is counted as an owner or part owner of about 33 cables and Meta of about 15 [12]. The change alters what a cable is for. A consortium cable connects national telephone networks at the places where their customers are. A content company's cable joins its own data centres, and much of the traffic is the replication of stored material between them. Such an owner has little need to sell capacity, and the effect of its spending on everyone else depends on how many fibre pairs it chooses to share."
+   ]
+  },
+  {
+   "heading": "The last mile and the exchange",
+   "blocks": [
+    "A user's experience is usually limited by the final kilometres. These lines are expensive for a reason unconnected with technology: a trunk cable is shared by millions, but an access line serves one household, and most of its cost lies in digging and ducts. The first broadband services therefore reused what was already buried. Digital subscriber line, developed from work at Bellcore and Bell Laboratories in the 1980s, sends data on a telephone pair at frequencies above the voice band. Joseph Lechleider's contribution was the insight that dividing capacity unequally between the two directions would more than double what could be achieved with an equal division, which suited households that receive more than they send [7].",
+    "Shannon's relation shows why this worked. The standard example of a telephone channel, 4 kilohertz wide with a signal 100 times stronger than the noise, has a capacity of 4,000 × 6.66, about 26.6 kilobits per second [6]. The copper pair itself was never so narrow; the restriction lay in the telephone system's filters and exchange equipment. Asymmetric lines use frequencies up to about 1.1 megahertz [7]. At the same signal-to-noise ratio that bandwidth would support about 7.3 megabits per second, which is of the same order as the 8 megabits that early systems delivered over about 2 kilometres.",
+    "Distance is the penalty. High frequencies fade quickly in copper, so the ratio of signal to noise is not constant across the band or along the line. The usual scheme divides the spectrum into about 255 separate channels, each 4,312.5 hertz wide, and loads each with as many bits as its own noise allows. Later variants exchange reach for speed: VDSL2 with cancellation of interference between pairs offers about 100 megabits per second at up to 500 metres, and G.fast about 1 gigabit per second at 100 metres [7]. Each step requires fibre to be brought closer to the house, until the logical conclusion is to replace the copper altogether.",
+    "Networks must also join one another. They do so by two kinds of contract. In transit, a customer pays a provider for access to the whole Internet. In peering, two networks exchange only the traffic destined for each other's customers, normally without payment. Internet exchange points are the shared switches at which many such connections are made at once [10]. If 500 networks each wished to connect to all the others by private cable, 500 × 499 / 2, or 124,750 links, would be needed; with a common switch, 500 ports are enough.",
+    "The legal form of these arrangements surprises most observers. A 2016 survey by Packet Clearing House examined 1,935,822 peering agreements reported by networks in 148 countries. Only 1,347, or 0.07 per cent, were written contracts, and 99.98 per cent had symmetric terms [10]. The parties rely on a common understanding of what is exchanged and on the ease of ending the relationship. The survey is voluntary and counts agreements, not traffic, so the few written or paid arrangements may involve very large networks and matter more than their number suggests. Even so, it indicates that much of the interconnection on which the Internet depends rests on custom and mutual interest."
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "The first dispute concerns credit. The usual account makes Kao the originator of fibre communication, and the Nobel Committee honoured him in 2009 [2]. Others contributed necessary parts. Hockham was co-author of the 1966 paper; Jun-ichi Nishizawa proposed optical fibres for communication in 1963 [4]; Corning's chemists produced the fibre; and amplifiers from Southampton and Bell Laboratories made it an ocean technology [3]. A defensible position is that Kao's distinctive contribution was diagnostic and strategic. He identified which loss could be removed, stated a target, and spent years persuading manufacturers to pursue it. Whether that constitutes invention depends on whether one thinks the decisive act was the idea, the material or the system.",
+    "A second dispute concerns measurement. The statement that some 95 to 99 per cent of intercontinental data goes by cable is repeated everywhere, but published figures are not all measuring the same thing. One estimate assigns less than 5 per cent to satellites and another about 0.5 [1], while the American regulator's 0.37 per cent refers to capacity and not to traffic [8]. Lengths of cable in service differ too, from about 1.5 million kilometres in one industry count [8] to as much as 2.7 million in another [9]. None of this threatens the conclusion that cables are overwhelmingly dominant. It is a warning against quoting decimal places.",
+    "A third concerns threat. Two cables in the Baltic were cut in November 2024, and the German defence minister said that sabotage should be assumed [1]. Such statements have drawn naval attention to infrastructure that had been largely ignored. The statistical record points another way: most faults are accidents of fishing and anchoring, and the rate has been steady [9]. The two views are compatible. Averages describe ordinary risk, whereas a deliberate attack would be designed to be simultaneous, and would exploit exactly the dependence between routes that the average conceals. Attribution is difficult because an anchor dragged on purpose leaves the same evidence as one dragged through negligence.",
+    "The last concerns the technology companies. One reading treats their cables as a concentration of power over a resource that was once shared by many operators, and the Australian Strategic Policy Institute has argued that this influence is not yet properly recognised [12]. Another stresses what they supply. Olivier Chatain, in a 2026 working paper, finds that the routes chosen by Google and Meta tend to avoid the established maritime chokepoints and to form alternative loops around the globe. He attributes this to the high value that advertising-funded businesses place on uninterrupted service, and concludes that the companies provide resilience while creating new forms of dependence [14].",
+    "The disagreement is not only about facts. Resilience can be measured in routes and repair times, but dependence is a question of who decides when those routes are shared, repaired or withdrawn. The history in this chapter suggests that the physical network has seldom been planned as a whole. It has been built in turn by telephone administrations, speculators and content companies, each for its own purposes, and the Internet has used whatever they left in place."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Attenuation",
+   "def": "The loss of signal power with distance, expressed for optical fibre in decibels per kilometre."
+  },
+  {
+   "term": "Chromatic dispersion",
+   "def": "The spreading of a light pulse because its component wavelengths travel through the glass at different speeds."
+  },
+  {
+   "term": "Single-mode fibre",
+   "def": "Fibre with a core so narrow, about 8 to 10 micrometres, that light can propagate in only one spatial pattern."
+  },
+  {
+   "term": "Erbium-doped fibre amplifier",
+   "def": "A length of optically pumped fibre containing erbium ions that strengthens a whole band of wavelengths near 1,550 nanometres without converting them to electricity."
+  },
+  {
+   "term": "Wavelength-division multiplexing",
+   "def": "The transmission of several independently modulated wavelengths of light through one fibre."
+  },
+  {
+   "term": "Space-division multiplexing",
+   "def": "An increase in capacity obtained by dividing power among more fibres or cores in place of raising the rate on each."
+  },
+  {
+   "term": "Transit",
+   "def": "A contract under which one network pays another for access to the whole Internet."
+  },
+  {
+   "term": "Peering",
+   "def": "An agreement by which two networks exchange traffic bound for each other's customers, usually without payment."
+  }
+ ],
+ "check": [
+  {
+   "q": "What was the central claim of Kao and Hockham's 1966 paper?",
+   "a": "Most of the loss in glass came from removable impurities, so loss below 20 dB/km was attainable",
+   "wrong": [
+    "They had drawn a fibre with a loss of 17 dB/km",
+    "Scattering made glass permanently unsuitable for long links",
+    "Optical signals should be sent through thin films instead of fibres"
+   ],
+   "why": "The paper separated material absorption from fundamental limits and set a target. Corning's fibre came four years later."
+  },
+  {
+   "q": "Why does dividing a fixed amplifier power among more fibres raise a submarine cable's total capacity?",
+   "a": "Capacity grows only logarithmically with signal-to-noise ratio but in proportion to the number of channels",
+   "wrong": [
+    "Light travels faster in fibres that carry less power",
+    "Each additional fibre lowers the voltage needed at the shore",
+    "Amplifiers add no noise when their power is reduced"
+   ],
+   "why": "In the Shannon-Hartley relation, power is inside the logarithm and bandwidth is outside it. More parallel paths are therefore a better use of limited power."
+  },
+  {
+   "q": "According to the industry data for 2010-2024, what caused most submarine cable faults?",
+   "a": "Fishing and ships' anchors",
+   "wrong": [
+    "Earthquakes and submarine landslides",
+    "Failure of amplifiers and other components",
+    "Shark bites"
+   ],
+   "why": "Fishing and anchoring together account for 86 per cent of faults, against 7 per cent for geological events and 3 per cent for equipment failure."
+  },
+  {
+   "q": "What did Odlyzko's analysis show about Internet traffic in the late 1990s?",
+   "a": "It was roughly doubling each year, not every three or four months",
+   "wrong": [
+    "It had stopped growing after 1996",
+    "It was growing faster than the industry believed",
+    "It could not be estimated in any way"
+   ],
+   "why": "The faster rate was real only for a short time in 1995 and 1996. Its repetition encouraged excessive building."
+  }
+ ],
+ "discussion": [
+  "Should small states with a single submarine cable be helped to build a second, and if so, by whom and on what terms?",
+  "Does the near absence of written peering contracts show that the interconnection market works well, or that its problems are hard to see?",
+  "Is it useful to describe Kao as the inventor of fibre-optic communication, given the roles of Hockham, Corning and the developers of the optical amplifier?"
+ ],
+ "sources": [
+  {
+   "title": "Submarine communications cable",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Submarine_communications_cable"
+  },
+  {
+   "title": "Charles K. Kao",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Charles_K._Kao"
+  },
+  {
+   "title": "Optical fiber",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Optical_fiber"
+  },
+  {
+   "title": "Fiber-optic communication",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fiber-optic_communication"
+  },
+  {
+   "title": "TAT-8",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/TAT-8"
+  },
+  {
+   "title": "Shannon-Hartley theorem",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Shannon%E2%80%93Hartley_theorem"
+  },
+  {
+   "title": "Digital subscriber line",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Digital_subscriber_line"
+  },
+  {
+   "title": "Submarine Cable Frequently Asked Questions",
+   "publisher": "TeleGeography",
+   "url": "https://www2.telegeography.com/submarine-cable-faqs-frequently-asked-questions"
+  },
+  {
+   "title": "Statistics on Subsea Cable Fault and Repair",
+   "publisher": "Submarine Cable Networks",
+   "url": "https://www.submarinenetworks.com/en/nv/insights/statistics-on-subsea-cable-fault-and-repair"
+  },
+  {
+   "title": "2016 Survey of Internet Carrier Interconnection Agreements (Woodcock and Frigino)",
+   "publisher": "Packet Clearing House, hosted by BEREC",
+   "url": "https://www.berec.europa.eu/sites/default/files/files/document_register_store/2016/11/BoR_%2816%29_237_PCH-Peering-Survey-2016.pdf"
+  },
+  {
+   "title": "Internet growth: Myth and reality, use and abuse (A. Odlyzko)",
+   "publisher": "AT&T Labs / University of Minnesota",
+   "url": "https://www-users.cse.umn.edu/~odlyzko/doc/internet.growth.myth.pdf"
+  },
+  {
+   "title": "Hyperscalers Are Carving up the Ocean Floor Into Private Internet Highways",
+   "publisher": "Internet Society Pulse",
+   "url": "https://pulse.internetsociety.org/blog/hyperscalers-are-carving-up-the-ocean-floor-into-private-internet-highways"
+  },
+  {
+   "title": "Types of orbits",
+   "publisher": "European Space Agency",
+   "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Types_of_orbits"
+  },
+  {
+   "title": "HEC Research Papers Series no. 1673 (Olivier Chatain), abstract",
+   "publisher": "HEC Paris / RePEc IDEAS",
+   "url": "https://ideas.repec.org/p/ebg/heccah/1673.html"
+  }
+ ]
+}

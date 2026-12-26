@@ -1,0 +1,337 @@
+{
+ "n": 14,
+ "title": "Unlicensed and Cellular Radio: Random Access, Spectrum Policy, IEEE 802.11 and Mobile Data",
+ "when": "1940s – today",
+ "abstract": "Wireless access to the Internet developed along two lines, low-power local networks in unlicensed bands and wide-area cellular networks in licensed ones. This chapter asks what had to be solved, technically and institutionally, before either could carry packets well. It examines the mathematics of random access in ALOHAnet, the military ancestry of spread spectrum, the American rule of 1985 that opened shared bands to unlicensed use, and the committee that produced IEEE 802.11. It then explains why echoes limit indoor data rates, how orthogonal carriers overcome them, and how a patent on that technique led to a leading judgment on the pricing of standards. A failed security design and the gradual conversion of cellular systems to packets complete the account. The argument is that no single inventor or country can be credited, because modulation, regulation, standardisation and certification were each necessary and came from different institutions.",
+ "sections": [
+  {
+   "heading": "Sharing a channel without a controller",
+   "blocks": [
+    "A radio channel is a single resource open to every transmitter within range. The usual ways of sharing such a resource, giving each user a separate frequency or a separate turn, are efficient when users transmit continuously and wasteful when they do not. The ALOHA project at the University of Hawaii, begun in September 1968, examined the second case. Terminals on the islands needed to exchange short bursts with a central computer. The system that began operating in June 1971 used two channels, each 100 kilohertz wide, in the ultra-high-frequency band. On one the central station broadcast to all users. On the other every terminal transmitted whenever it had something to send [1].",
+    "If two packets overlapped, both were spoiled, the central station sent no acknowledgement, and each terminal tried again after a random delay. The attraction of the scheme is that it needs no coordination whatever. Its price can be calculated. Assume that attempts, new and repeated, occur at random with an average of G in the time taken to send one packet. A packet survives only if no other begins during the packet time before it or the packet time that it occupies.",
+    {
+     "eq": "S = G · e^(−2G), with a maximum of 1/(2e) ≈ 0.184 at G = 0.5",
+     "where": "S is the average number of packets delivered per packet time and G the average number attempted; the factor 2 is the length of the vulnerable interval in packet times"
+    },
+    "A full packet consisted of a 32-bit header, 80 characters of 8 bits, and two 16-bit parity words, making 704 bits. At 9,600 bits per second it lasted about 73 milliseconds [1]. The greatest useful flow was 0.184 × 9,600, or about 1,770 bits per second. That looks poor until it is compared with the need. A terminal sending one full packet a minute produces fewer than 12 bits per second on average, so about 150 such terminals could in principle have shared the channel. Dividing it permanently among 150 users would have given each only 64 bits per second, and a packet would have taken 11 seconds to send. Random access traded capacity, which was not scarce, for delay, which users noticed.",
+    "Two refinements followed. If all stations start their packets only at the ticks of a common clock, partial overlaps disappear, the vulnerable interval is halved, and the maximum doubles to 1/e, or 36.8 per cent. If a small random-access channel is used only to request reserved time on a larger one, utilisation of around 80 per cent becomes possible [1]. This second arrangement has been the more influential in public networks. In cellular systems from GSM onward a telephone makes its first contact through a random-access channel of the ALOHA type and is then assigned resources by the network [1].",
+    "The same analysis shows a danger. If traffic rises beyond G = 0.5, the number of successful packets falls, more must be repeated, and the load grows further. Pure random access is therefore unstable without some rule that makes stations retreat when the channel is busy. Listening before transmitting, and lengthening the random delay after repeated failure, are the two rules on which later local networks came to rely."
+   ]
+  },
+  {
+   "heading": "Spread spectrum before civil use",
+   "blocks": [
+    "A second line of development came from military radio, where the problem was hostile interference. A signal confined to one narrow frequency is easily found and jammed. If the carrier moves from one frequency to another in a sequence known only to the two parties, an opponent must either disturb the whole band, which requires great power, or guess the sequence. Interference at any one frequency then damages only a small part of the message [2].",
+    "The patent granted on 11 August 1942 to Hedy Kiesler Markey, the film actress Hedy Lamarr, and the composer George Antheil applied this principle to the radio control of torpedoes. Transmitter and receiver carried identical perforated paper strips, driven by clock motors and released at the same instant, whose holes operated switches that changed the tuning. The specification observes that a player-piano roll with 88 rows would permit 88 frequencies, but the arrangement illustrated is smaller. Seven rows control the transmitter's tuning, and only four of the seven settings exist in the receiver. The other three are decoys: the operator can transmit on them to mislead an enemy, and a lamp shows when a genuine command may be sent [3].",
+    "Read as an engineering document, it is a careful solution to synchronisation, which is the hard part of any hopping system. It was not the first proposal of hopping itself. Jonathan Zenneck's textbook on wireless telegraphy described the changing of wavelengths on a set programme before the First World War and reported that Telefunken had tried it. Otto Blackwell, De Loss Martin and Gilbert Vernam patented a secrecy system using several randomly chosen frequencies in 1926, and Willem Broertjes another in 1932. The Polish engineer Leonard Danilewicz recalled that a proposal of his in 1929 had been dismissed by the general staff as 'a truly barbaric idea' [2].",
+    "Later development followed a different route, through classified research. In 1953 Paul Green at the Lincoln Laboratory of the Massachusetts Institute of Technology built one of the earliest systems of another type, in which the signal is spread by multiplying it with a rapid pseudo-random code. Such work remained largely secret from the 1950s to the 1970s, and the first comprehensive textbook, by Robert Dixon, appeared only in 1975 [4]. This secrecy has consequences for the historian, since the usual sign of influence, citation in the open literature, is missing for the decisive decades.",
+    "The transfer to civil use turned on a property that matters little to armies. A spread signal is not only hard to jam. It is also a tolerable neighbour, because its power is distributed over a wide band and no narrow channel receives much of it. It can therefore share spectrum with other users who have not been consulted. This was an argument that a regulator could use."
+   ]
+  },
+  {
+   "heading": "Regulation as an enabling technology",
+   "blocks": [
+    "In most countries radio spectrum had been managed by allocation: a band was assigned to a service, and a licence within it to an operator. In 1980 the MITRE Corporation prepared a study for the American Federal Communications Commission on civil uses of spread spectrum. The Commission opened two proceedings in 1981, one on general use and one on amateur radio. Michael Marcus, the engineer at the Commission most closely associated with the initiative, later recorded that Hewlett-Packard was supportive but that most of the industry was opposed [4].",
+    "Opposition was understandable. Existing licensees had paid, in money or effort, for protection from interference and saw no reason to share. Nor was there an evident market. In about 1979 the Japanese ministry had bought and tested a civil version of an American military set and had concluded that it had no practical civil value [4]. The Commission's compromise, proposed in 1983, was to use the bands set aside for industrial, scientific and medical equipment as a proving ground. These bands, among them one near 2.4 gigahertz, already contained the leakage of heating equipment and microwave ovens [8]. They were considered poor property, and those who used them could not complain much about additional noise.",
+    "The rules adopted on 9 May 1985 were brief in their essentials. A device might transmit at up to 1 watt, provided it used frequency hopping or a pseudo-random spreading code, and it might serve almost any application [4]. The contrast with the 1 milliwatt allowed to devices without spreading [2] made the new technique attractive at once: a thousandfold increase in permitted power was the reward for adopting a method that limited the harm. No operator needed a licence, and no permission was needed for a new use.",
+    "The results came slowly. According to Marcus the first real commercial product, a local network, appeared in 1988, three years after the rules. Growth in equipment approvals was then exponential. Some uses had not been expected at all, such as point-to-point links that undersold conventional licensed microwave and were popular with cellular operators, since they could be installed quickly and without paperwork [4].",
+    "The episode is instructive because the public authority chose neither a technology nor a winner. It specified the limits of interference and left the purpose open. It did not foresee the wireless local network as the main beneficiary. The usual economic objection to unlicensed use is that a free common resource will be overused. The reply, in this instance, was technical: low power restricts each user to a small area, and good access rules limit the damage that neighbours do to one another. How far the reply holds in a crowded apartment building is a question that every resident can test."
+   ]
+  },
+  {
+   "heading": "From products to a standard",
+   "blocks": [
+    "In 1991 engineers of NCR and AT&T at Nieuwegein in the Netherlands developed a wireless network intended at first for cashier systems, sold as WaveLAN and operating at 1 and 2 megabits per second. The practical difficulty was that no other maker's equipment could communicate with it. Bruce Tuch of Bell Laboratories and Vic Hayes of NCR approached the Institute of Electrical and Electronics Engineers about a common standard, and Hayes chaired the resulting working group, 802.11, for ten years [5].",
+    "The first standard appeared in 1997 and shows the marks of negotiation. It specified both a frequency-hopping and a direct-sequence version at 1 or 2 megabits per second [5]. Products of the two kinds could conform to the standard and still not communicate. Later amendments abandoned hopping, and in this sense the technique most often mentioned in popular histories of Wi-Fi was a branch that ended early.",
+    "The access method descends from ALOHA by way of Ethernet but differs from both. On a cable, a station can listen while it transmits and stop as soon as it hears a collision. A radio cannot easily do so, because its own signal is enormously stronger than any that arrives. Stations using 802.11 therefore try to avoid collisions: each listens before transmitting, waits a random interval, and relies on an acknowledgement to learn whether a frame was received. There remains the case of two stations that can each hear the access point but not each other, for which an optional exchange of short request and permission messages is provided [5].",
+    {
+     "table": {
+      "caption": "Selected generations of IEEE 802.11, theoretical maximum rates at the physical layer [5]",
+      "head": [
+       "Standard",
+       "Year",
+       "Band (GHz)",
+       "Widest channel (MHz)",
+       "Maximum rate (Mbit/s)",
+       "Transmission method"
+      ],
+      "rows": [
+       [
+        "802.11",
+        "1997",
+        "2.4",
+        "22",
+        "2",
+        "Direct sequence or frequency hopping"
+       ],
+       [
+        "802.11b",
+        "1999",
+        "2.4",
+        "22",
+        "11",
+        "Direct sequence with complementary code keying"
+       ],
+       [
+        "802.11a",
+        "1999",
+        "5",
+        "20",
+        "54",
+        "OFDM"
+       ],
+       [
+        "802.11g",
+        "2003",
+        "2.4",
+        "20",
+        "54",
+        "OFDM"
+       ],
+       [
+        "802.11n",
+        "2009",
+        "2.4 and 5",
+        "40",
+        "600",
+        "OFDM, up to 4 spatial streams"
+       ],
+       [
+        "802.11ac",
+        "2013",
+        "5",
+        "160",
+        "6,933",
+        "OFDM, up to 8 spatial streams"
+       ],
+       [
+        "802.11be",
+        "2024",
+        "2.4, 5 and 6",
+        "320",
+        "23,059",
+        "OFDM with multiple access, up to 8 spatial streams"
+       ]
+      ]
+     }
+    },
+    "The advertised figures are maxima for the radio link and not rates of useful delivery. Waiting intervals, acknowledgements and headers occupy much of the time. The 54 megabits per second of 802.11a yields in practice somewhere in the middle twenties [5], an efficiency below one half. The growth in the table comes from three sources: wider channels, more bits in each symbol, and several simultaneous streams from multiple antennas. Only the last is a genuine multiplication of what a given piece of spectrum can carry; the first consumes more of it, and the second demands a stronger signal and so a shorter range.",
+    "A standard on paper does not guarantee that products work together. In 1999 a group of companies formed an association to test and certify them. It engaged the branding firm Interbrand, which supplied the name Wi-Fi in place of the title of the standard, and the association later took the name for itself [8]. The name is a trademark, and permission to use it depends on certification. The arrangement separates two functions, the writing of specifications by engineers in an open committee and the enforcement of compatibility by an industry body, and has proved durable."
+   ]
+  },
+  {
+   "heading": "Echoes and orthogonal carriers",
+   "blocks": [
+    "Raising the data rate indoors is harder than it appears. A signal reaches the receiver directly and also by reflection from walls and furniture. A reflected path that is 30 metres longer arrives 100 nanoseconds late. If data are sent as a single stream of 20 million symbols per second, each symbol lasts 50 nanoseconds, so that such an echo falls on the second symbol after its own. The faster the stream, the more symbols each echo spoils. Increasing the transmitted power does not help, because the echo grows with the signal.",
+    "Orthogonal frequency-division multiplexing, or OFDM, changes the terms of the problem. The data are divided among many carriers, each modulated slowly, and the carriers are spaced at exactly the reciprocal of the symbol length, so that they can overlap in frequency and yet be separated completely at the receiver. Each symbol is preceded by a guard interval, filled with a copy of the symbol's own end, during which echoes may die away. Robert Chang of Bell Laboratories described the multiplexing scheme in 1966, and Weinstein and Ebert added the guard interval in 1971 [6]. The fast Fourier transform, a very economical method of computing the many carriers together, made it practicable on an integrated circuit.",
+    "The design of 802.11a can be reconstructed from a few numbers. Carriers are spaced at 312.5 kilohertz, which fixes the useful symbol at 3.2 microseconds, and a guard interval of one quarter adds 0.8 [6]. Of the 52 carriers in use, 4 are reference signals and 48 bear data. In the fastest mode each carries 6 bits per symbol, of which three quarters are information and the rest error correction.",
+    {
+     "eq": "R = 48 × 6 × (3/4) / (4.0 × 10⁻⁶ s) = 54 Mbit/s",
+     "where": "48 data carriers, 6 bits per carrier and symbol, a code rate of 3/4, and a total symbol time of 3.2 + 0.8 = 4.0 microseconds"
+    },
+    "The guard interval of 0.8 microseconds corresponds to an extra path of 240 metres, ample for a building. It costs one fifth of the available time. The method has another cost, since the sum of many independent carriers has occasional high peaks, and the transmitter's amplifier must be large enough to pass them without distortion [6]. An amplifier so arranged wastes power, which matters little for a box attached to the mains and a good deal for a portable telephone.",
+    "A further step turned the echoes to advantage. If transmitter and receiver each have several antennas, the paths between the different pairs are unlike one another when there are many reflections. The receiver can use the differences to separate signals sent at the same time on the same frequency. From 802.11n onward this accounted for a large part of the increase in rate [5]. The environment that had been regarded as the obstacle to indoor radio became a condition of its performance."
+   ]
+  },
+  {
+   "heading": "A patent, a standard and a price",
+   "blocks": [
+    "Among the groups working on the problem in the early 1990s was a team at the Commonwealth Scientific and Industrial Research Organisation, or CSIRO, the Australian government's principal research body. Its application for a United States patent was filed on 23 November 1993 and granted on 23 January 1996 as number 5,487,069. The patented technique was incorporated in 802.11a, and CSIRO undertook to license it for that revision on reasonable and non-discriminatory terms. It declined repeated requests to give the same undertaking for the later revisions g, n and ac, to which the patent was also essential [7].",
+    "Commercial history then took two turns. People from the research formed a company, Radiata, to make chips, and agreed in 1998 to pay CSIRO a royalty that declined with volume from 5 per cent of the price of a chip to 1 per cent. Cisco bought Radiata in 2001, continued the agreement until 2007, and paid just over 900,000 dollars in all. Meanwhile CSIRO offered other manufacturers a standard licence from 2004, at rates for prompt acceptance of between 1.40 and 1.90 dollars for each product sold. No one accepted it [7]. Litigation followed. Settlements with 14 companies in 2009 brought about 200 million dollars, and a second round completed in 2012 about 220 million [8].",
+    "The case against Cisco left a detailed appellate judgment on the question of value. Cisco agreed not to contest validity or infringement, so the trial of 2014 concerned money alone. CSIRO's expert proposed about 30.2 million dollars and Cisco's about 1.05 million, a ratio of nearly thirty to one. The trial judge rejected both models, took the parties' own earlier discussions as a guide, and awarded 16,243,067 dollars [7].",
+    "In December 2015 the Court of Appeals for the Federal Circuit accepted that general method but set the award aside. Once a technique has been written into a standard, every maker must use it, whether or not it was better than the alternatives available when the standard was written. Part of its apparent value is therefore the value of agreement as such. The court held that a royalty must reflect the contribution of the invention and exclude what is due to its adoption in the standard, and that this applies to any standard-essential patent, including one whose owner made no licensing promise [7].",
+    "The principle is clear, but its application is not. To estimate what the invention was worth before adoption one must ask what the committee would have chosen otherwise, and how much worse that would have been. The evidence is largely hypothetical. The two experts' figures differed so greatly because one began from the price of a chip and the other from the profit on a finished product, and no market existed that could show which was right."
+   ]
+  },
+  {
+   "heading": "A security design that failed",
+   "blocks": [
+    "The 1997 standard included a method of encryption whose name, Wired Equivalent Privacy, stated its aim. The ambition was modest, and the design did not achieve it. Each frame was encrypted with a stream of pseudo-random bits generated from the shared key joined to a 24-bit number sent in the clear. Such a cipher is secure only if the same stream is never used twice [9].",
+    "Twenty-four bits give 16.8 million values. If they are chosen at random, a repetition becomes more likely than not after about 5,000 frames [9], a result that follows from the same reasoning as the well-known problem of shared birthdays.",
+    {
+     "eq": "n₅₀ ≈ 1.18 × √(2²⁴) = 1.18 × 4,096 ≈ 4,800",
+     "where": "n₅₀ is the number of randomly numbered frames after which a repeated value has a probability of one half"
+    },
+    "Even with numbers used strictly in order, a busy network exhausts them. At 11 megabits per second, frames of 1,500 bytes take about 1.1 milliseconds each, so that the supply lasts about five hours. A more serious fault was published in August 2001 by Fluhrer, Mantin and Shamir, who showed that the way in which the key was combined with the number exposed the key itself to an eavesdropper. By 2005 agents of the Federal Bureau of Investigation could demonstrate the breaking of a protected network in three minutes with public tools. An interim replacement designed for existing hardware was announced in 2003, and the standard formally abandoned the original method in 2004 [9].",
+    "The causes were institutional as much as mathematical. The original system used a key of only 40 bits, the cipher was sound when used in other ways, and the errors lay in how the parts were joined [9]. The decisive scrutiny by cryptographers was published four years after the standard, when equipment was already in use. Openness of the specification did not prevent the mistake, but it did allow outsiders to find it, and the certification scheme then provided a means of requiring the remedy. Certification has since demanded conformity with the stronger successors [8]."
+   ]
+  },
+  {
+   "heading": "Cellular data and the all-packet network",
+   "blocks": [
+    "Wi-Fi covers a building; mobile telephony was designed to cover a country. Its founding principle is the reuse of frequencies, proposed by Douglas Ring of Bell Laboratories in 1947. Territory is divided into cells, neighbouring cells use different channels, and the same channels are employed again at a sufficient distance [10].",
+    {
+     "eq": "D = R · √(3N)",
+     "where": "D is the distance between cells using the same channels, R the radius of a cell and N the number of cells in a cluster among which all the channels are divided; for N = 7, D ≈ 4.6 R"
+    },
+    "The formula contains no absolute distance, and this is its importance. If the radius of every cell is halved, the pattern works exactly as before, but four times as many cells cover the same land and the total capacity is four times as great. Capacity can thus be bought with masts in place of spectrum. The physics of propagation presses in the same direction at higher frequencies: in one comparison a base station at 450 megahertz covers a radius of 48.9 kilometres and one at 2,100 megahertz only 12.0, so that about 16 times as many are needed for equal area [10]. Low frequencies are valued for coverage and high ones for capacity.",
+    "The first commercial networks, beginning in Tokyo in 1979, were analogue and carried voice; digital systems followed in 1991 [10]. Data were at first sent over a circuit held open and charged by the minute. The General Packet Radio Service, introduced commercially from 2000, placed packets in whatever time slots were momentarily unused and charged by volume. The theoretical rate was 56 to 114 kilobits per second, but experience in 2003 was nearer 32 to 40, with a round trip of 600 to 700 milliseconds [11]. The delay was longer than that of a geostationary satellite. The commercial change was perhaps greater than the technical one, since a user could now remain connected all day and pay only for what was sent.",
+    "Voice and data continued to use separate systems until the fourth generation. LTE, first offered to the public by TeliaSonera in Stockholm and Oslo on 14 December 2009, has a core network that carries only packets, using the Internet Protocol throughout. Its downlink uses OFDM, while its uplink uses a single-carrier variant that spares the telephone's battery. In its original form it could reach a peak of about 300 megabits per second in 20 megahertz with four antennas at each end [12]. Telephone operators, whose networks had been built for conversation, now had to provide voice as one application among others, and at first many simply returned their users to the older network for each call [12].",
+    "Demand came from the handset. Apple's first iPhone went on sale in the United States on 29 June 2007 for 499 or 599 dollars with a two-year contract. It was criticised for using a second-generation data service, but it could also use Wi-Fi, it had a capable browser, and just over a year later Apple opened a store for programs written by others [14]. The first device therefore depended on the two histories in this chapter at once, and the weaker cellular link made the presence of the unlicensed one all the more valuable.",
+    "Coverage is now very wide and still unequal. The International Telecommunication Union's 2025 report puts fifth-generation signals within reach of 55 per cent of the world's population and those of the fourth within reach of 93 per cent. In high-income countries the fifth generation covers 84 per cent of people, in low-income countries 4 per cent. About 312 million people have no mobile broadband signal at all [13]. Such figures describe the availability of a signal, not its use, which depends also on price, skill and the possession of a device."
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "The most familiar controversy concerns Lamarr. A common version of the story credits her with the invention of Wi-Fi. The evidence does not support this: her patent was not put into practice, there were earlier proposals of the same principle [2], later military systems grew from separate and classified work, and the successful versions of Wi-Fi do not hop. Marcus's own assessment is that spread spectrum, like the computer, probably has no single identifiable inventor [4]. The opposite error is to treat the patent as a curiosity. It is a competent design, and its neglect says something about who was expected to have technical ideas in 1942.",
+    "A second dispute is national. Australia, the Netherlands and the United States have each been described as the birthplace of Wi-Fi, and no agreement exists [8]. The claims refer to different things: an essential technique for high speed, an early product and the leadership of the committee, and the regulatory decision. OFDM itself was older than the CSIRO patent [6], a fact often used against the Australian claim. The reply is that the patent concerned a particular combination suited to indoor use, and that a suit in which the defendant agreed not to contest validity could not test the wider historical question [7]. A legal finding about ownership is not a finding about origins.",
+    "A third concerns policy. Advocates of unlicensed spectrum point to the 1985 decision as proof that openness produces innovation. Advocates of exclusive licences reply that cellular networks, which rest on them, have provided what Wi-Fi cannot, namely continuous coverage with managed interference over large areas. The comparison is imperfect because the two arrangements were applied to different powers, distances and bands. It is more accurate to say that they are complementary. The cellular operators themselves have used unlicensed links to relieve and connect their systems [4].",
+    "Underlying all three is a difficulty in the word invention. The wireless Internet required a theory of random access, a modulation method, a rule about spectrum, a committee, a certification mark and a pocket computer. Each came from a different kind of organisation, and several were in existence for decades before they were combined. An account that selects one of them as the decisive step will be simpler than the record allows."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Random access",
+   "def": "A method of sharing a channel in which stations transmit without prior allocation and recover from collisions by trying again."
+  },
+  {
+   "term": "Spread spectrum",
+   "def": "A family of techniques that distribute a signal over a band much wider than its information requires, by hopping between frequencies or by multiplying it with a fast code."
+  },
+  {
+   "term": "Unlicensed band",
+   "def": "A range of frequencies that anyone may use without an individual licence, provided the equipment meets limits on power and behaviour."
+  },
+  {
+   "term": "Multipath propagation",
+   "def": "The arrival of a radio signal at a receiver by several routes of different length, producing delayed copies."
+  },
+  {
+   "term": "OFDM",
+   "def": "Orthogonal frequency-division multiplexing, in which data are divided among many slowly modulated carriers spaced so that they do not interfere with one another."
+  },
+  {
+   "term": "Guard interval",
+   "def": "A short period before each symbol, longer than the expected echoes, during which delayed copies of the previous symbol die away."
+  },
+  {
+   "term": "Standard-essential patent",
+   "def": "A patent that must be used by any product conforming to a given technical standard."
+  },
+  {
+   "term": "Frequency reuse",
+   "def": "The repeated use of the same radio channels in cells far enough apart to keep interference acceptable."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why does slotted ALOHA have twice the maximum throughput of pure ALOHA?",
+   "a": "Starting only at clock ticks halves the interval in which another packet can cause a collision",
+   "wrong": [
+    "Each terminal is given a slot that no other may use",
+    "Packets are sent at twice the bit rate",
+    "The central station warns terminals before a collision occurs"
+   ],
+   "why": "In pure ALOHA a packet is vulnerable for two packet times. With slots only packets in the same slot collide, so the exponent falls from 2G to G."
+  },
+  {
+   "q": "What did the American rules of May 1985 permit?",
+   "a": "Unlicensed spread-spectrum devices of up to 1 watt in certain shared bands",
+   "wrong": [
+    "Exclusive national licences for wireless local networks",
+    "The use of OFDM at 5 gigahertz without power limits",
+    "Cellular operators to use military frequencies in peacetime"
+   ],
+   "why": "The rule limited power and required spreading but left the application open. Wireless local networks were one of several uses that followed."
+  },
+  {
+   "q": "How does the guard interval in OFDM protect against echoes?",
+   "a": "It lets delayed copies of one symbol fade before the useful part of the next begins",
+   "wrong": [
+    "It raises the transmitted power during each symbol",
+    "It moves the signal to a frequency with no reflections",
+    "It repeats every symbol so that errors can be outvoted"
+   ],
+   "why": "The 0.8 microseconds used in 802.11a accommodates path differences up to about 240 metres. The cost is one fifth of the transmission time."
+  },
+  {
+   "q": "What did the Federal Circuit decide in CSIRO v. Cisco in 2015?",
+   "a": "Damages must exclude the value that a patent gains merely from being adopted in a standard",
+   "wrong": [
+    "The CSIRO patent was invalid because OFDM was already known",
+    "Standard-essential patents may not earn royalties",
+    "Cisco had to pay the full sum proposed by CSIRO's expert"
+   ],
+   "why": "The court accepted the use of the parties' earlier discussions but vacated the award, because the trial court had not allowed for the effect of standardisation."
+  }
+ ],
+ "discussion": [
+  "Should regulators reserve more spectrum for unlicensed use, given that they cannot predict what it will be used for?",
+  "How might a court estimate the value that a patented technique would have had if a standards committee had chosen an alternative?",
+  "Why do popular histories prefer a single inventor for technologies such as Wi-Fi, and what is lost when they do?"
+ ],
+ "sources": [
+  {
+   "title": "ALOHAnet",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/ALOHAnet"
+  },
+  {
+   "title": "Frequency-hopping spread spectrum",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Frequency-hopping_spread_spectrum"
+  },
+  {
+   "title": "US Patent 2,292,387: Secret Communication System",
+   "publisher": "United States Patent Office, via Google Patents",
+   "url": "https://patents.google.com/patent/US2292387A/en"
+  },
+  {
+   "title": "Commercial Spread Spectrum Background (Michael J. Marcus, FCC)",
+   "publisher": "IEEE 802 LAN/MAN Standards Committee tutorial, 2004",
+   "url": "https://ieee802.org/802_tutorials/04-March/Revised-802-SS-talk.pdf"
+  },
+  {
+   "title": "IEEE 802.11",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/IEEE_802.11"
+  },
+  {
+   "title": "Orthogonal frequency-division multiplexing",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Orthogonal_frequency-division_multiplexing"
+  },
+  {
+   "title": "Commonwealth Scientific and Industrial Research Organisation v. Cisco Systems, Inc., No. 2015-1066 (opinion, 3 December 2015)",
+   "publisher": "US Court of Appeals for the Federal Circuit, via Justia",
+   "url": "https://cases.justia.com/federal/appellate-courts/cafc/15-1066/15-1066-2015-12-03.pdf"
+  },
+  {
+   "title": "Wi-Fi",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wi-Fi"
+  },
+  {
+   "title": "Wired Equivalent Privacy",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wired_Equivalent_Privacy"
+  },
+  {
+   "title": "Cellular network",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cellular_network"
+  },
+  {
+   "title": "General Packet Radio Service",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/General_Packet_Radio_Service"
+  },
+  {
+   "title": "LTE (telecommunication)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/LTE_(telecommunication)"
+  },
+  {
+   "title": "Facts and Figures 2025: Mobile network coverage",
+   "publisher": "International Telecommunication Union",
+   "url": "https://www.itu.int/itu-d/reports/statistics/2025/10/15/ff25-mobile-network-coverage/"
+  },
+  {
+   "title": "iPhone (1st generation)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)"
+  }
+ ]
+}

@@ -1,0 +1,334 @@
+{
+ "n": 15,
+ "title": "Commerce, Speculation and Commons-Based Production on the Early Web",
+ "when": "1994 – 2010s",
+ "abstract": "Between the mid-1990s and the 2010s the Web became a place of business, a subject of speculation and a means of producing goods without charge. This chapter asks how each was possible and how far each has been correctly understood. It considers the cost structure of online retailing, the reputation system by which eBay supported trade between strangers, and the theory of rapid growth that guided venture capital until 2000. Archival evidence shows that nearly half of dot-com firms survived for five years, and that generous funding did not improve their chances. The chapter then examines Linux, Apache and Wikipedia as institutions with their own rules, and the dispute over file sharing and music sales. It argues that the crash discredited a financial doctrine, not the underlying technology, and that the durable innovations of the period were largely methods of establishing trust and coordinating work among people who did not know one another.",
+ "sections": [
+  {
+   "heading": "What an online shop changed",
+   "blocks": [
+    "An online retailer in 1995 had few obvious advantages over a shop. Goods had still to be bought, stored, packed and delivered, and the customer had to wait. What differed was the cost of display. A physical bookshop pays rent for every title it shows, so it stocks those that sell often enough to justify the shelf. A catalogue in a database adds a title at almost no cost, and a central warehouse can keep one slow-selling copy to serve a whole continent in place of one in every town.",
+    "Erik Brynjolfsson, Yu Hu and Michael Smith measured the consequence. In the years they studied, Amazon offered over 23 times as many titles as a typical large Barnes and Noble store and 57 times as many as a large independent shop. Using the relation between a book's sales rank and its sales, they estimated how much readers would have had to be paid to give up access to the titles not found in shops. The answer for 2000 was between 731 million and 1.03 billion dollars, at least five times the gain that readers obtained from lower prices online [5]. The finding altered the usual argument about electronic commerce, which had concentrated on competition and price. The principal benefit was variety.",
+    "Such a benefit does not automatically become a profit. In his letter to shareholders for 1997, the year in which Amazon first sold shares to the public, Jeff Bezos reported that annual sales had risen from 15.7 to 147.8 million dollars and customer accounts from 180,000 to 1.51 million. He also stated plainly that growth would take priority over short-term profit. The company believed, he wrote, that 'scale is central to achieving the potential of our business model', and where the appearance of the accounts conflicted with the present value of future cash flows, 'we'll take the cash flows' [4].",
+    "The reasoning was respectable. Software, the web site and the design of the warehouse are costs incurred once and spread over all later orders, so the cost of each order falls as orders increase. A firm that expects this may properly sell at a loss at first. The difficulty is that the same words were available to firms for which it was not true. Where the main expense was the delivery of something heavy and cheap, each additional order added to the loss. From outside, and from the accounts of a company two years old, the two cases looked much alike.",
+    "The question of which activities truly had falling costs, and which merely had falling prices, runs through the whole period. It could not be answered from first principles. It was answered by experiment, at the expense of shareholders."
+   ]
+  },
+  {
+   "heading": "Trust between strangers",
+   "blocks": [
+    "eBay, which also began in 1995 [1], held no stock at all. It provided a place in which individuals sold to one another, and took a commission. Its problem was information. A buyer had to send money to a person never seen, for an object described only by its owner. Economic theory predicts that such a market may shrink to nothing: if buyers cannot tell honest sellers from dishonest ones they will offer only an average price, honest sellers will withdraw, and the average will fall further.",
+    "The company's remedy was a public record. After each transaction the two parties could rate one another, and the totals were shown beside the name. The mechanism has an obvious weakness. The person who leaves a comment bears the trouble and others receive the benefit, so that few might be expected to bother. In practice many did, though the comments were strikingly favourable. An early study cited by Paul Resnick and his colleagues found that sellers received negative comments only about 1 per cent of the time [6]. A record that is nearly always good might be thought to convey very little.",
+    "Whether it conveyed anything was difficult to establish from ordinary sales, since a seller with a long record usually differs from a beginner in skill, photographs and goods as well as in reputation. Resnick, Richard Zeckhauser, John Swanson and Kate Lockwood therefore conducted an experiment. An established dealer in old postcards, with favourable comments from more than 2,000 buyers, sold matched pairs of lots, one under his own name and the other under new names with little history. The contents, the form of description and the service were matched. Of 198 usable pairs, 63 per cent of lots were sold under the established name and 56 per cent under the new ones. Taking unsold lots into account, buyers paid 7.6 per cent more to the established seller in the working paper of 2002 [6].",
+    "The size of the figure deserves attention. It is large enough to make a good name an asset worth protecting, and so to discourage fraud by anyone who intends to continue trading. It is small enough to show that newcomers could enter the market at a tolerable cost. A supplementary experiment was less reassuring. New sellers with one or two negative comments obtained prices not measurably different from those of new sellers with none [6]. Buyers, it seems, relied on the total and did not examine the detail.",
+    "Reputation systems of this kind spread to other markets between strangers. They are a genuine institutional invention, since they replace part of what had been provided by inspection, by law and by personal acquaintance. They also belong to the company that keeps them. A seller's record on one site cannot be carried to another, and the asset that binds a seller to honest dealing binds the same seller to the platform."
+   ]
+  },
+  {
+   "heading": "Valuing what cannot yet be known",
+   "blocks": [
+    "Between 1995 and its peak of 5,048.62 on 10 March 2000 the Nasdaq Composite index multiplied several times; published accounts give increases of about 400 to 600 per cent, according to the starting date chosen. In 1999 alone it gained 85.6 per cent. By late that year the ratio of prices to earnings for the index exceeded 200 [1]. Such a figure cannot be justified by current profit. The debate is whether it could be justified by reasonable expectations of future profit.",
+    "The simplest model of a share price supposes that dividends grow for ever at a constant rate.",
+    {
+     "eq": "P = D / (r − g)",
+     "where": "P is the price of a share, D the next annual dividend, r the return that investors require and g the expected rate of growth, with g less than r"
+    },
+    "If r is 10 per cent and g is 3 per cent, a share is worth about 14.3 times its dividend. If g is 8 per cent it is worth 50 times. Suppose now that investors do not know which of the two rates will prevail and think them equally likely. The value is the average of the two results, about 32.1. That is considerably more than 22.2, the value obtained by first averaging the growth rates to 5.5 per cent. Uncertainty about growth therefore raises the price, because the gain in the favourable case exceeds the loss in the unfavourable one.",
+    "Lubos Pastor and Pietro Veronesi developed this idea into a formal argument that the late 1990s need not have been a bubble in the strict sense. They calculated how uncertain investors would have had to be about future profitability to justify the prices at the peak, and found the answer high but plausible. The same uncertainty would account for the violent daily movements of technology shares [3]. On this view prices later fell because the uncertainty was resolved unfavourably, not because it had been foolish.",
+    "Others found behaviour that is hard to reconcile with calculation of any kind. Studies reported that the addition of 'dot com' to a company's name raised its price, and that investors bought the shares of a subsidiary at prices higher than those implied by the shares of the parent that owned it. Eli Ofek and Matthew Richardson connected the decline with the expiry of agreements that had prevented insiders from selling [2]. If those who knew the companies best sold as soon as they were permitted, less informed buyers had been setting the price.",
+    "General conditions encouraged both kinds of investor. Interest rates had fallen and capital was plentiful, the American capital gains tax had been reduced in 1997, and use of the Internet was visibly growing [1]. Computer networks were also an unusually persuasive subject for speculation because the underlying judgement, that they would become a general instrument of commerce, was correct."
+   ]
+  },
+  {
+   "heading": "The doctrine of getting big fast",
+   "blocks": [
+    "A distinctive theory of competition guided much of the money. Its premise was that an Internet market would reward the first firm to achieve scale, because users attract other users and because fixed costs are spread. Its conclusion was that a new company should spend heavily to acquire customers before rivals did, and seek profit afterwards. Brent Goldfarb, David Kirsch and David Miller have traced this belief, which contemporaries called 'Get Big Fast', in the business press and in the pattern of investment. It was widespread until early 2000 although there was scant evidence that it applied to most Internet businesses [2].",
+    "Their material is unusual. They used the archive of a venture capital firm, containing 1,142 requests for funds. Because it holds applicants and not only successful ones, the sample includes the obscure companies that histories based on newspapers omit. They excluded those that never offered a product and followed the rest to the end of 2004.",
+    {
+     "table": {
+      "caption": "Survival of Internet firms to the end of 2004 by private equity funding received, from a venture capital archive [2]",
+      "head": [
+       "Funding group",
+       "Funding received",
+       "Firms",
+       "Survived or acquired",
+       "Survival rate"
+      ],
+      "rows": [
+       [
+        "No private equity",
+        "none",
+        "478",
+        "224",
+        "0.47"
+       ],
+       [
+        "59th to 74th percentile",
+        "up to about $1.1 million",
+        "110",
+        "45",
+        "0.41"
+       ],
+       [
+        "75th to 89th percentile",
+        "about $1.2 to 9.2 million",
+        "121",
+        "52",
+        "0.43"
+       ],
+       [
+        "90th to 94th percentile",
+        "about $9.4 to 25 million",
+        "39",
+        "19",
+        "0.49"
+       ],
+       [
+        "95th to 99th percentile",
+        "about $25 to 264 million",
+        "40",
+        "27",
+        "0.67"
+       ]
+      ]
+     }
+    },
+    "Two results stand out. First, nearly half of the firms survived, 367 of the 788 in the table. The five-year rate was close to 50 per cent, and the proportion of firms leaving each year was comparable with, or lower than, that found for the early automobile, tyre and television industries, though not penicillin. The common picture of universal failure is therefore wrong. Secondly, money made little difference. The apparent advantage of the richest group disappears once allowance is made for the date of foundation, since the largest sums went to firms that had started early, and early firms survived more often [2].",
+    "The authors draw an unexpected conclusion. If investors believed that each market had room for one large winner, they would finance a few firms lavishly and refuse the many modest businesses that could have lived on a small scale. Potential founders who shared the belief would not have started. The fault of the period may then have been too few companies, not too many [2]. They acknowledge that the evidence for this is indirect, resting largely on the comparison of survival rates between industries. It is nevertheless a useful corrective, because it separates two questions that are generally confused: whether shares were overpriced, and whether the businesses were worthless.",
+    "The same authors explain why the end was a collapse and not an adjustment. When the doctrine lost credibility, those who had entrusted money to venture capital funds could not tell whether the managers had learned from the error. It was safer to withdraw altogether. In the first quarter of 2000 about 490 Internet companies received venture finance; by the second quarter of 2002 the number had returned to the level of 1998, about 50 a quarter [2]. Good projects and bad lost their funds together."
+   ]
+  },
+  {
+   "heading": "Collapse and residue",
+   "blocks": [
+    "The Nasdaq index fell 78 per cent from its peak to October 2002, and the total loss of market value has been estimated at 5 trillion dollars [1]. The arithmetic of recovery is unforgiving. An investment that has lost 78 per cent must rise by a factor of 1/0.22, or about 4.5, to regain its former level. Failures with well-known names, among them Pets.com, which closed in November 2000 nine months after its flotation, stood for the whole in public memory. So did a sequence of accounting scandals at Enron, WorldCom and Adelphia in 2001 and 2002 [1], although those companies were not typical Internet ventures.",
+    "Losses were greater in telecommunications than in electronic shops. In the five years after the American Telecommunications Act of 1996, companies invested more than 500 billion dollars, mostly borrowed, in cables, switches and radio networks. When revenue failed to appear, holders of their bonds recovered little more than a fifth of what they had lent. In Europe, auctions of spectrum for third-generation telephones, including one in Britain that raised 22.5 billion pounds in April 2000, added to the burden [1]. A share that falls to nothing harms its owner. A debt that is not repaid can also harm the lender's other customers, which is one reason why economists regard borrowed speculation as the more dangerous kind.",
+    "What remained after the collapse was not only wreckage. Fibre stayed in the ground, trained people looked for new work, and techniques of online commerce had been tested at others' expense. Amazon reported its first quarterly profit for the last quarter of 2001. A fair assessment must include costs, however. Programmers lost employment on a scale that produced a general surplus of labour in the field, and enrolment in computing degrees fell noticeably [1].",
+    "Growth of electronic commerce itself was steady and slower than the forecasts of 1999 had implied. The American Census Bureau has published a quarterly estimate since the end of that year. In the third quarter of 2026 online sales were 347.3 billion dollars, adjusted for season, or 17.9 per cent of all retail sales, compared with 17.1 per cent a year earlier [13]. A quarter of a century after the crash, more than four fifths of American retail trade by value was still conducted by other means. The figure understates the influence of the Internet, since many purchases made in shops are now preceded by a search online, but it gives a sense of proportion that the rhetoric of the boom lacked."
+   ]
+  },
+  {
+   "heading": "Production without prices: Linux and Apache",
+   "blocks": [
+    "While companies were failing to earn money from the Web, much of the software on which it ran was being written by people who did not charge for it. On 25 August 1991 Linus Torvalds, then a student aged 21 in Helsinki, announced to a discussion group that he was writing an operating system kernel. The first version had about 10,000 lines of code. Its original licence forbade distribution for a fee; from early 1992 it was issued under the General Public License of the GNU project [8].",
+    "The change of licence was a decision about institutions. The GNU licence permits anyone to use, alter and sell the program, but requires that altered versions which are distributed be offered on the same terms. A contributor therefore knows that no company can take the work, improve it privately and sell it back as a closed product. The arrangement uses copyright law, a device for exclusion, to guarantee access.",
+    "Apache, the web server, was organised differently. When the author of the most popular early server left the American supercomputing centre at Illinois, those who depended on the program had only their own private corrections. In February 1995 eight of them formed a group to combine them. A release followed in April and version 1.0 on 1 December, and within a year Apache was the most widely used server, according to the survey company Netcraft [9]. The project's licence is permissive and allows closed derivatives. Its protection lay in its procedure. Changes were proposed on a mailing list, and during a release cycle needed three votes in favour and none against. A veto had to be accompanied by a convincing technical justification [9].",
+    "Economists were puzzled that skilled people should work without pay, and Josh Lerner and Jean Tirole offered an early analysis in 2000. They suggested that much of the behaviour could be explained by the economics of careers. A contribution to an open project is signed, public and open to inspection by experts, and is therefore a better proof of ability than work done inside a firm; the reward comes later in employment, finance or standing [7]. Users also gain directly from repairing a fault that troubles them. The Apache project's own explanation was more political. It argued that the protocols of the Web must not come under the ownership of any one company, and that a good free implementation was the surest way to prevent it [9].",
+    "The composition of the workforce changed as the software became valuable. IBM announced extensive support for Linux in 1999, and by February 2015 more than 80 per cent of kernel developers were being paid for the work [8]. For such firms the operating system is a cost and not a product. Sharing its maintenance with competitors is cheaper than each maintaining one alone, provided that none can appropriate the result. The licence supplies the assurance. What began as an activity outside the market thus became a means by which rival companies cooperate, and the volunteer of popular accounts is now a minority figure in the largest projects."
+   ]
+  },
+  {
+   "heading": "An encyclopaedia without editors",
+   "blocks": [
+    "Wikipedia, opened in January 2001, extended the method from software to prose. The analogy is imperfect. A program can be tested by running it, and a faulty change usually reveals itself; an incorrect date does not. The project replaced prior review with later correction. Anyone could alter an article, every earlier version was kept, and restoring a page took less effort than damaging it. Its rules demanded citation of published sources, so that authority was transferred from the writer to the reference.",
+    "The first widely noticed test of the result was published by the journal Nature in 2005. Specialists examined 42 pairs of articles on scientific subjects from Wikipedia and Encyclopaedia Britannica in a comparison that was intended to be blind. They reported 162 errors, omissions or misleading statements in Wikipedia and 123 in Britannica, and four serious errors in each [10]. That is an average of 3.9 for each article against 2.9, a ratio of about four to three.",
+    "Britannica replied that the study was 'fatally flawed'. It objected that some of the texts examined were excerpts or compilations, that the reviewers' judgements had not been checked, and that on Nature's own figures Wikipedia was a third less accurate. Nature rejected the complaint [10]. Both sides had a case. The ratio does favour Britannica. But the news lay in how small the difference was between a commercial work with a professional staff and one that anybody could alter, and which had been in existence for less than five years.",
+    "Later research has qualified the picture more than it has overturned it. Comparisons in particular fields have given results from excellent to poor. A 2008 study put the accuracy of a sample of historical articles at about 80 per cent, against 95 to 96 for other reference works, whereas an examination of pharmacological articles in 2014 found 99.7 per cent of statements accurate and 83.8 per cent of the expected content present [10]. Two generalisations are fairly secure. Omission is a commoner fault than falsehood, and quality depends on how many competent people take an interest in a subject. Since most editors are men, and contributors are unevenly distributed among countries, the interest is unevenly distributed too [10]. No central editor exists to notice what is missing."
+   ]
+  },
+  {
+   "heading": "Copying, music and the telephone",
+   "blocks": [
+    "Napster, released in June 1999 by Shawn Fanning, then an 18-year-old student, allowed users to copy music files from one another's computers. The files never passed through the company. Only an index of who possessed what was held centrally, and this proved to be decisive in law. Record companies sued in December. The Ninth Circuit Court of Appeals held in February 2001 that Napster had actual knowledge of specific infringement, profited from it, and could to some extent control it, so that it was liable for what its users did. It could not shelter behind the precedent that had protected manufacturers of video recorders. The service closed in July 2001 [12].",
+    "The legal result was clear and its effect was limited. Successors removed the central index, which had been the ground of liability, and copying continued. The case shows a recurrent interaction between law and design, in which a ruling on one structure becomes a specification for the next.",
+    "Whether copying caused the fall in recorded music sales after 2000 has been strongly disputed. The obvious comparison, that sales fell as copying rose, cannot settle it. Those who copied most were also those most interested in music, and other things changed at once, including the end of the period in which listeners replaced old records with compact discs. Felix Oberholzer-Gee and Koleman Strumpf, using records of actual downloads, found an effect on sales not distinguishable from zero. In a survey of the literature in 2010 they concluded that no more than about 20 per cent of the decline was due to sharing. They acknowledged that most studies found some displacement, and that one, by Stan Liebowitz, attributed more than the whole decline to it [11].",
+    "Their wider argument was that sales are the wrong measure. Copyright exists to encourage new work, and the number of albums issued each year had more than doubled since 2000, while spending on concerts had risen [11]. Critics may reply that a count of albums says nothing of quality, a point that the authors concede, or of who can earn a living. The income from concerts goes chiefly to established performers.",
+    "Telephony met a similar challenge without the same legal obstacle, since speech has no copyright. Skype, released on 29 August 2003, carried voice as packets between users' computers and charged nothing for a call from one to another.",
+    {
+     "table": {
+      "caption": "Skype's estimated share of international telephone traffic [14]",
+      "head": [
+       "Year",
+       "Share"
+      ],
+      "rows": [
+       [
+        "2005",
+        "2.9%"
+       ],
+       [
+        "2008",
+        "8%"
+       ],
+       [
+        "2010",
+        "13%"
+       ],
+       [
+        "2012",
+        "33%"
+       ],
+       [
+        "2014",
+        "about 40%"
+       ]
+      ]
+     }
+    },
+    "International calls had been priced far above their cost, and those profits had supported other parts of the telephone business. Skype did not need to defeat the telephone companies in general. It needed only to remove the most overpriced part of what they sold, using lines for which customers had already paid them."
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "The central dispute is whether the word bubble explains anything. Those who use it mean that prices departed from any defensible estimate of value, and they cite the behaviour of names, subsidiaries and insiders. Pastor and Veronesi answer that an estimate of value must include uncertainty, and that with enough of it the prices of early 2000 were possible [3]. The two positions are difficult to test against each other, because nobody recorded what investors believed about the distribution of future growth. A model can show that a belief would have justified a price. It cannot show that anyone held it.",
+    "A second question is whether waste of this kind is useful. Some writers hold that speculation finances infrastructure that prudent investors would refuse, and that society inherits it cheaply. The survival data complicate the claim. If the doctrine of rapid growth prevented smaller and sounder firms from being founded [2], then the period destroyed opportunities as well as capital, and these losses are by their nature invisible.",
+    "A third concerns the relation of the two economies described here. Open software and Wikipedia have been presented as an alternative to the market, and also as a subsidy to it, given that commercial firms use both without payment. The record supports neither view completely. Participants had mixed motives from the beginning [7], and companies became the main employers of kernel developers [8] without gaining ownership of the kernel. It is more precise to say that networks made it cheap to combine small contributions, and that several institutions, some with prices and some without, learned to do so.",
+    "The final caution concerns survivorship. Amazon and eBay are remembered because they succeeded, and their early decisions are read as foresight. Many firms made similar decisions and vanished. The archive of proposals used by Goldfarb and his colleagues is valuable precisely because it was not chosen for success, and few comparable collections exist for later periods."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Consumer surplus",
+   "def": "The difference between what buyers would have been willing to pay for something and what they actually paid."
+  },
+  {
+   "term": "Reputation system",
+   "def": "A public record of past transactions, compiled from participants' ratings, that helps strangers decide whom to trust."
+  },
+  {
+   "term": "Get Big Fast",
+   "def": "The belief that a new Internet firm should spend heavily to gain scale before its rivals and seek profit later."
+  },
+  {
+   "term": "Belief cascade",
+   "def": "A process in which decision makers follow the apparent conclusions of others in place of their own limited evidence."
+  },
+  {
+   "term": "Copyleft",
+   "def": "A licensing method that permits copying and alteration of a work on condition that distributed versions carry the same permissions."
+  },
+  {
+   "term": "Permissive licence",
+   "def": "A software licence that allows modified versions to be distributed under other terms, including closed ones."
+  },
+  {
+   "term": "Contributory infringement",
+   "def": "Liability for knowingly and materially assisting another person's infringement of copyright."
+  },
+  {
+   "term": "Survivorship bias",
+   "def": "The error of drawing conclusions only from cases that succeeded, because the failures left less evidence."
+  }
+ ],
+ "check": [
+  {
+   "q": "According to Brynjolfsson, Hu and Smith, what was the larger source of benefit to buyers of books online in 2000?",
+   "a": "Access to titles that ordinary shops did not stock",
+   "wrong": [
+    "Lower prices caused by competition",
+    "Faster delivery than a visit to a shop",
+    "The ratings given by other customers"
+   ],
+   "why": "They estimated the value of variety at 731 million to 1.03 billion dollars, at least five times the gain from lower prices."
+  },
+  {
+   "q": "What did the venture capital archive studied by Goldfarb, Kirsch and Miller reveal?",
+   "a": "About half of the firms survived, and private funding had little independent effect on survival",
+   "wrong": [
+    "Almost all dot-com firms failed within two years",
+    "Firms with the most funding failed most often",
+    "Only firms with no funding survived the crash"
+   ],
+   "why": "The rate of exit was comparable with that of the early automobile, tyre and television industries. The higher rate of the best-funded group reflected its earlier date of foundation."
+  },
+  {
+   "q": "In the simple growth model of share prices, why does uncertainty about growth raise the price?",
+   "a": "The gain in value if growth is high exceeds the loss if growth is low",
+   "wrong": [
+    "Uncertain firms are obliged to pay larger dividends",
+    "Investors require a lower return from uncertain firms",
+    "High growth and low growth change the price by equal amounts"
+   ],
+   "why": "Price is a convex function of the growth rate. With r at 10 per cent, the average of the values at 3 and 8 per cent growth is 32.1, against 22.2 at the average rate."
+  },
+  {
+   "q": "Why was Napster's central index important in the court case?",
+   "a": "It supported the findings that the company knew of infringement and had some power to control it",
+   "wrong": [
+    "It stored complete copies of every recording",
+    "It proved that users had paid for the music",
+    "It was itself a copyrighted work"
+   ],
+   "why": "The files moved directly between users, but the index gave the company knowledge and a degree of control. Later systems removed it."
+  }
+ ],
+ "discussion": [
+  "Was the investment of the late 1990s a waste of resources, given that much of the infrastructure was used later?",
+  "Should a seller's reputation on a commercial platform be the seller's property, and what would follow if it could be moved elsewhere?",
+  "Does the employment of most Linux kernel developers by companies weaken or confirm the claim that open source is a distinct mode of production?"
+ ],
+ "sources": [
+  {
+   "title": "Dot-com bubble",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dot-com_bubble"
+  },
+  {
+   "title": "Was There Too Little Entry During the Dot Com Era? (Goldfarb, Kirsch and Miller, working paper, 2006)",
+   "publisher": "University of Maryland, hosted by the American Economic Association",
+   "url": "https://www.aeaweb.org/annual_mtg_papers/2007/0107_1300_0904.pdf"
+  },
+  {
+   "title": "Was There a Nasdaq Bubble in the Late 1990s? (Pastor and Veronesi, 2004), abstract",
+   "publisher": "NBER Working Paper 10581, via RePEc IDEAS",
+   "url": "https://ideas.repec.org/p/nbr/nberwo/10581.html"
+  },
+  {
+   "title": "Amazon.com letter to shareholders, 1997 (reprinted)",
+   "publisher": "US Securities and Exchange Commission, EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000119312513151836/d511111dex991.htm"
+  },
+  {
+   "title": "Consumer Surplus in the Digital Economy (Brynjolfsson, Hu and Smith, 2003)",
+   "publisher": "MIT Sloan School of Management, DSpace@MIT",
+   "url": "https://dspace.mit.edu/handle/1721.1/3516"
+  },
+  {
+   "title": "The Value of Reputation on eBay: A Controlled Experiment (Resnick, Zeckhauser, Swanson and Lockwood, working paper, 2002)",
+   "publisher": "Hosted by Northwestern University",
+   "url": "https://collablab.northwestern.edu//CollabolabDistro/nucmc/ResnickZeckhauserSwansonAndLockwood-ReputationOnEbay-2002.pdf"
+  },
+  {
+   "title": "The Simple Economics of Open Source (Lerner and Tirole, 2000), abstract",
+   "publisher": "NBER Working Paper 7600, via RePEc IDEAS",
+   "url": "https://ideas.repec.org/p/nbr/nberwo/7600.html"
+  },
+  {
+   "title": "History of Linux",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_Linux"
+  },
+  {
+   "title": "About the Apache HTTP Server Project",
+   "publisher": "Apache Software Foundation",
+   "url": "https://httpd.apache.org/ABOUT_APACHE.html"
+  },
+  {
+   "title": "Reliability of Wikipedia",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Reliability_of_Wikipedia"
+  },
+  {
+   "title": "File Sharing and Copyright (Oberholzer-Gee and Strumpf, 2010)",
+   "publisher": "Innovation Policy and the Economy, NBER / University of Chicago Press (archived copy)",
+   "url": "https://www.gwern.net/doc/economics/copyright/2010-oberholzergee.pdf"
+  },
+  {
+   "title": "A&M Records, Inc. v. Napster, Inc.",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/A%26M_Records,_Inc._v._Napster,_Inc."
+  },
+  {
+   "title": "Quarterly Retail E-Commerce Sales, 3rd Quarter 2026",
+   "publisher": "US Census Bureau",
+   "url": "https://www.census.gov/retail/mrts/www/data/pdf/ec_current.pdf"
+  },
+  {
+   "title": "Skype",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Skype"
+  }
+ ]
+}

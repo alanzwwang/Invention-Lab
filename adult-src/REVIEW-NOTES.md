@@ -134,6 +134,9 @@ Reported by the writers. Nothing here has been confirmed yet.
 - smartphone 02: Cooper's patent is dated 1 September 1975; Google Patents gives 16 September.
 - smartphone 02: (possible) calls NTT 1979 the first commercial network; a Cambridge textbook cites Bahrain, May 1978.
 - smartphone 03: calls Holkeri prime minister on 1 July 1991; he left office on 26 April 1991.
+- internet 14: the frequency-hopping patent illustrates seven transmitter frequencies (four in the receiver); 88 is only a possibility it mentions.
+- internet 14: 5G coverage is 2024 data; ITU's 2025 figure is 55%.
+- internet 16: MIT's 2018 study covers fact-checked stories only, not all news.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -382,3 +385,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - smartphone 02: 1973 prototype weight; Motorola's development cost ($15M or $100M); Chicago launch 12 or 13 October 1983; Bahrain 1978 as first network (one source).
 - smartphone 03: claims about A5/1 key length rest on participants' recollections.
 - smartphone 04: Gartner's printed totals don't add up, so they were recalculated from the vendor rows; the explanations for the PDA's decline are partly the writer's own analysis.
+- internet 13: total cable length (1.5 or 2.7 million km, by source); the three-week repair is an illustrative assumption.
+- internet 14: 1985 FCC history rests mainly on Marcus's own slides.
+- internet 15: Nasdaq rise 400% or 600%, by source; Pastor-Veronesi and Lerner-Tirole read as abstracts only.
+- internet 16: Guess et al. read as an abstract; Australian figures are from Wikipedia and may change; moderation rates are illustrative.
