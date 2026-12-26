@@ -1,0 +1,297 @@
+{
+  "n": 15,
+  "title": "The Mechanisation of Presswork and Papermaking, 1800-1880",
+  "when": "1800 – 1880",
+  "abstract": "Between 1800 and 1880 printing changed from a hand craft limited by muscular effort into a continuous-flow industry. This chapter analyses the change as the successive removal of constraints. Iron hand presses improved leverage without altering the basic cycle; Friedrich Koenig's cylinder machine separated printing from human force; multiple-cylinder and type-revolving machines reduced the penalty of reciprocating motion; and stereotype plates with reeled paper finally removed the sheet feeder. Parallel changes in papermaking, from Louis-Nicolas Robert's moving wire to ground wood, supplied the material. Contemporary figures collected by Samuel Smiles and Robert Hoe are used to compare output, labour and capital cost, with attention to their inconsistencies. The chapter then examines fiscal policy, especially British taxes on paper, advertisements and newspapers, and the publishing formats that made high volume profitable. It concludes that mass print was not a direct result of one machine. It depended on complementary improvements in presses, plates, paper, distribution, tax law and demand, and the financial rewards seldom went to the original inventors.",
+  "sections": [
+    {
+      "heading": "The limits of the hand press and the iron response",
+      "blocks": [
+        "A hand press is a batch process in which each impression requires a complete cycle: ink the type, place the sheet, move the bed beneath the platen, apply pressure, withdraw the bed and remove the sheet. Because a platen presses the whole printed area at once, the force needed is proportional to that area. On wooden presses the available pressure and the stiffness of the frame commonly restricted the platen to about half a large sheet, so that one side needed two pulls. Samuel Smiles, writing in 1884 from information supplied by participants, put the capacity of a hand press at about 250 impressions an hour, or 125 sheets printed on both sides [1]. The Library of Congress gives 200 pulls an hour for the improved Stanhope press, equivalent to 100 copies of a two-sided newspaper [3].",
+        "Charles Mahon, third Earl Stanhope, had an iron press built at about the turn of the century; Robert Hoe's history gives 1798 and other accounts about 1800 [2, 3]. The frame was cast in one piece, and a system of compound levers was added to the screw. The mechanical principle is that work done by the operator over a long movement of the bar is delivered over a very short movement of the platen, so that force is multiplied near the point of contact. Iron did not deform as wood did, and a full-size platen became practicable. George Clymer of Philadelphia went further in his Columbian press by eliminating the screw in favour of levers, and toggle-jointed designs followed. Hoe states that his firm sold more than 6,000 Washington hand presses in seven sizes [2].",
+        "These machines improved quality, reduced fatigue and remained in use for small editions and proofs for generations. They did not greatly increase speed, because the time needed for inking, laying on and taking off the sheet was unchanged. This is an instance of a general rule in process engineering: improving one operation has little effect on the output of a sequence if another operation is limiting. The later history of the press can be read as the identification and removal of one bottleneck after another."
+      ]
+    },
+    {
+      "heading": "Koenig's machine and its economics",
+      "blocks": [
+        "Friedrich Koenig arrived in England in 1806, having failed to secure adequate support on the Continent. With the precision mechanic Andreas Bauer and with finance from the London printers Bensley, Taylor and Woodfall, he abandoned an early attempt to mechanise the platen and adopted a cylinder. The patent for this arrangement was taken out on 30 October 1811, and the machine was completed in December 1812 [1]. The flat type bed travelled beneath a rotating cylinder that carried the paper, while rollers distributed the ink. Contact at any instant was limited to a narrow strip. The total force was therefore much smaller than that needed for a complete platen impression, and it was applied progressively by a mechanism that could be driven by a steam engine.",
+        "John Walter II ordered two double machines for The Times. Installation took almost two years, and the issue of 29 November 1814 was the first produced on them. The newspaper reported that 'no less than 1100 sheets are impressed in one hour' [1]. Hoe, whose firm later competed in this market, gives a figure of about 800 an hour for the same installation [2]. The difference may reflect rated and sustained speed, or the single and double forms of the machine, since Koenig reported 800 impressions an hour for his earlier single-cylinder model [1]. It is safest to regard the gain as three to five times the rate of a hand press.",
+        "The machines were a substantial investment. Smiles records prices of £900 for a single machine, £1,400 for a double machine and £2,000 for a registering machine that printed both sides, with annual licence charges of £250, £350 and £500 [1]. The commercial case can be examined with a break-even condition.",
+        {
+          "eq": "Q* = (rK + L) / (cₕ − cₘ)",
+          "where": "Q* is the annual number of impressions at which hand and machine printing cost the same, r the annual rate for interest and depreciation, K the price of the machine, L the annual licence, cₕ the labour cost per impression by hand and cₘ the running cost per impression by machine"
+        },
+        "For a double machine, with an assumed 15 per cent for interest and depreciation, the fixed annual charge is 0.15 × 1,400 + 350, or £560. The licence was thus a larger burden than the machine. If the saving per thousand impressions was two shillings, or £0.1, about 5.6 million impressions a year would be required. The assumed rate and saving are illustrative, but the calculation explains why the first customer was a daily newspaper and why book printers hesitated. A daily with a circulation of several thousand could approach the threshold; a publisher producing editions of 750 copies could not.",
+        "Koenig's later career shows how weakly a patent protected a complex machine. He believed that Bensley was obstructing sales to competitors and would not support action against infringement. He left England in August 1817 and established a works with Bauer in a former monastery at Oberzell, near Würzburg. By 1829 it had made 51 machines for book printers and employed about 120 people [1]. The factory's success on the Continent, where conditions had earlier been unfavourable, depended on patient manufacture, training and maintenance more than on ownership of the original idea."
+      ]
+    },
+    {
+      "heading": "From reciprocation to rotation",
+      "blocks": [
+        "A flat bed must be accelerated, brought to rest and reversed at each impression. The kinetic energy of a heavy mass is repeatedly supplied and absorbed, which strains the machine and limits speed. One solution was to add impression cylinders so that the type served several sheets in a single passage. Augustus Applegath and Edward Cowper's four-cylinder machine for The Times gave between 4,000 and 5,000 sheets an hour [1]. The other solution was to place the type itself on a rotating cylinder, which removed the reversal altogether but introduced a new problem, since separate pieces of type had to be held against their tendency to fly outward.",
+        {
+          "eq": "a = ω² r = v² / r",
+          "where": "a is the acceleration needed to keep type moving in a circle, ω the angular speed in radians per second, r the radius of the cylinder and v its surface speed"
+        },
+        "Applegath's machine of 1848 used a vertical type cylinder 200 inches in circumference with eight impression cylinders. At 10,000 impressions an hour the main cylinder made 1,250 revolutions an hour, about 21 a minute. The radius was 200/(2π), or 31.8 inches (0.81 metres), and ω was 2.18 radians per second. The required acceleration is therefore 2.18² × 0.81, or about 3.8 metres per second squared, roughly 40 per cent of that due to gravity. A large cylinder at a low rotational speed was one means of keeping this load manageable. Smiles gives the output as about 10,000 an hour; Hoe claims a maximum of 8,000 [1, 2]. Hoe's figure again comes from a rival manufacturer.",
+        "Richard March Hoe's type-revolving machine, first installed at the Philadelphia Ledger in 1846, placed the type on a horizontal cylinder and secured it with wedge-shaped rules. Four, six, eight or ten feeders worked at impression cylinders arranged around it. Hoe's history gives about 2,000 sheets an hour for each feeder, or 20,000 for the largest model, and records production of about 175 machines [2]. Smiles credited the ten-cylinder version with 19,200 impressions an hour in theory and about 16,000 after stoppages, and reported that 35 were imported into Britain between 1856 and 1862 [1]. The distinction between theoretical and practical speed is important. The greater the number of attendants acting simultaneously, the greater the probability that one of them would interrupt the whole.",
+        {
+          "table": {
+            "caption": "Reported output of newspaper presses, and time to print 10,000 two-sided copies on one machine [1, 3]",
+            "head": [
+              "Machine",
+              "Approximate date",
+              "Impressions per hour",
+              "Time for 10,000 copies"
+            ],
+            "rows": [
+              [
+                "Hand press",
+                "1800-1814",
+                "250",
+                "80 hours"
+              ],
+              [
+                "Koenig cylinder",
+                "1814",
+                "1,100",
+                "18.2 hours"
+              ],
+              [
+                "Applegath and Cowper, four cylinders",
+                "1820s",
+                "4,000-5,000",
+                "4-5 hours"
+              ],
+              [
+                "Applegath vertical, eight cylinders",
+                "1848",
+                "10,000",
+                "2 hours"
+              ],
+              [
+                "Hoe type-revolving, ten cylinders",
+                "1850s",
+                "16,000 (sustained)",
+                "1.25 hours"
+              ],
+              [
+                "Walter web press",
+                "1868-1869",
+                "24,000 (12,000 complete copies)",
+                "50 minutes"
+              ]
+            ]
+          }
+        },
+        "The table assumes that both sides of each sheet are printed on one machine and ignores preparation. In practice newspapers printed the outer pages, which contained advertisements and older news, earlier in the evening. Time was critical because the value of news and the departure of the mail were both fixed by the clock. For a morning newspaper, speed allowed a later editorial deadline as well as a larger edition."
+      ]
+    },
+    {
+      "heading": "Stereotype, web and the removal of the feeder",
+      "blocks": [
+        "The type-revolving machine still required one attendant for every stream of sheets. Two developments dispensed with them. The first was the curved stereotype plate. A damp laminated paper matrix, usually called a flong, was pressed onto the composed page, dried, bent to a curve and used as a mould for molten type metal. The type itself no longer went to press. The Times began experiments with the Italian founder Dellagana in 1856. Plates could eventually be made in 25 minutes, and because the type was not worn by printing, Smiles reported that a fount might last twenty years instead of two [1]. Several identical plates could be cast from one matrix, so the same page could be run on more than one machine at the same time.",
+        "The second development was printing from a continuous web. William Bullock of Philadelphia received United States patent 38,200 on 14 April 1863, and his press, in operation by 1865, printed both sides and cut the paper into sheets. Its original rate was about 12,000 sheets an hour [11]; the New-York Tribune described early examples as producing 8,000 to 10,000 [3]. Bullock was injured on 3 April 1867 when his leg was drawn into the driving mechanism of a press being installed for the Public Ledger, and he died nine days later during surgery after gangrene had developed [11]. Unguarded belts and pulleys were common in mid-century factories, and the acceleration of machinery had not been accompanied by comparable attention to safety.",
+        "The Walter press, developed at The Times from 1862 and in service by the end of 1869, illustrates the characteristics of the mature system. A reel about four miles long supplied 5,500 sheets in about 25 minutes, and the cylinder surface moved at roughly nine miles an hour [1]. These figures can be checked against one another.",
+        {
+          "eq": "n = v / s",
+          "where": "n is the number of sheets per hour, v the speed of the web in feet per hour and s the length of paper used per sheet in feet"
+        },
+        "Four miles is 21,120 feet, so each sheet used 21,120/5,500, or 3.84 feet. Nine miles an hour is 47,520 feet an hour, and 47,520/3.84 gives about 12,400 sheets, close to the reported 12,000 complete copies. The agreement increases confidence in the source. It also shows that output now depended on the speed of a surface and not on the number of hands supplying sheets.",
+        "Once printing was continuous, folding became the limiting operation. Folders that struck the paper with a reciprocating blade could handle about 8,000 papers an hour, well below the capacity of a web press. In 1875 Stephen Tucker of the Hoe company patented a rotating folder that worked at about 15,000 [2]. The same replacement of reciprocation by rotation that had transformed the printing unit was thus repeated at the delivery end. Only when printing, cutting and folding ran at compatible speeds could the press be treated as a single machine converting a reel into finished newspapers.",
+        "The change in labour productivity was greater than the change in speed. According to Smiles a large Hoe machine required 18 men, whereas a Walter press needed three boys and half the time of an overseer [1]. At 16,000 one-sided impressions, equivalent to 8,000 complete copies, the Hoe machine produced about 440 copies for each worker-hour. The Walter press produced 12,000 with 3.5 workers, about 3,400 for each worker-hour, nearly eight times as many. A hand press operated by two men produced about 62. These comparisons exclude stereotypers, engineers and paper handlers, so the change for the establishment as a whole was smaller. They nevertheless identify where the saving occurred: in the skilled and semi-skilled labour of feeding and removing sheets."
+      ]
+    },
+    {
+      "heading": "Continuous paper",
+      "blocks": [
+        "High-speed printing would have been restricted by the supply of paper if manufacture had remained a matter of dipping individual moulds. In 1799 Louis-Nicolas Robert, employed at Saint-Léger Didot's mill at Essonnes, received a French patent for a machine that formed paper on a moving wire cloth. Disputes with Didot over ownership followed. Didot's brother-in-law John Gamble took the invention to England and obtained a patent in 1801, and the London stationers Henry and Sealy Fourdrinier financed its development. Bryan Donkin's improved machines were installed at Frogmore in Hertfordshire in 1803 and 1804 [4].",
+        "The machine reproduces in space what the hand papermaker did in sequence. A dilute suspension flows onto a moving wire, drains, and is then pressed and dried. Its essential task is the removal of water, and the quantities are surprising.",
+        {
+          "eq": "w = (1 − c) / c",
+          "where": "w is the mass of water accompanying each kilogram of dry fibre and other solids, and c the solids fraction by mass"
+        },
+        "On a modern machine the suspension leaving the headbox contains less than about 0.4 per cent solids [4], which means at least 249 kilograms of water for each kilogram of solids. At 25 per cent solids, on leaving the wire, 3 kilograms remain; after pressing to 40 per cent, 1.5 kilograms; in the finished sheet at 6 per cent moisture, about 0.06. Drainage by gravity and suction thus removes almost 99 per cent of the water, and pressing and heat remove the rest. Evaporation requires far more energy per kilogram than drainage or pressing, which is why designers try to leave as little as possible for the dryers. Although modern percentages cannot be projected back to 1803, the sequence and the physical reason for it are the same.",
+        "Improvement after the first machines was gradual but prolonged. One account gives a production speed of 25 feet a minute in 1827 and 550 in 1902 [6], a 22-fold increase over 75 years, or an average of about 4.1 per cent a year. Such growth came from better drainage, stronger pressing, steam drying and more accurate drives, none of which had the visibility of the original invention.",
+        "The effect on the paper trade was debated in Parliament when the Fourdriniers sought compensation. In April 1839 William Mackinnon, who had chaired a committee on the claim, told the Commons that paper duty had increased from £193,533 in 1800 to £833,832 in 1835, and estimated the public's gain over the period at £6 million [5]. These were advocate's figures. Duty is not a direct measure of output because rates changed, and not every increase can be attributed to one machine. The record is stronger on the inventors' difficulties. Richard Godson referred to nearly one hundred lawsuits with rival makers and a loss of £60,000. Mackinnon put expenditure at more than £40,000 [5]. Sources also differ on the date of bankruptcy, given as 1807 in the debate and 1812 elsewhere [5, 6]. Parliament eventually voted £7,000 in 1840 [6].",
+        "Sir Robert Peel opposed deciding such a claim by sympathy in the House, warning that large numbers of other inventors could present similar cases [5]. The debate stated a permanent question of innovation policy. A patent rewards an inventor only if it can be enforced at tolerable expense; a grant can correct an individual injustice, but creates incentives for petitions. The Fourdriniers' machine was a public success and, for them, a private failure."
+      ]
+    },
+    {
+      "heading": "The search for fibre",
+      "blocks": [
+        "Paper machines consumed more fibre, but the traditional supply of linen and cotton rags depended on the discarding of clothing and could not readily expand. Straw and esparto grass were used, but wood offered the largest reserve. Matthias Koops had made paper partly from wood by 1800 [7]. The difficulty was not the idea but an economical method of separating the fibres. Friedrich Gottlob Keller of Saxony recorded a plan in 1841 and had completed a grinder by 1844, pressing wood against a wet rotating stone. Charles Fenerty developed a comparable process in Nova Scotia independently at about the same time [7, 8].",
+        "Keller failed to secure government support and sold his interest to Heinrich Voelter for the equivalent of about £80. A Saxon patent was issued in both names in August 1845. When renewal was due in 1852 Keller could not pay his share, and Voelter became sole owner. He sold machines widely across Europe and the Americas, while Keller received no royalties [8]. The adoption of ground wood took place mainly from the 1860s, about two decades after the invention. The delay included improvement of the grinders, construction of mills near timber and water power, and learning how much stronger fibre had to be blended with the ground wood.",
+        "Mechanical and chemical pulps represent opposite compromises. Grinding retains nearly the whole of the wood, including lignin, the substance that binds the fibres, and produces a high yield of short, weak fibre that discolours. Chemical processes dissolve much of the lignin and leave longer and stronger fibres at a lower yield. By a modern rule of thumb, a ton of chemical printing paper needs about 24 trees and a ton of mechanical pulp about 12 [7]. Benjamin Tilghman patented a sulphite process in the United States in 1867, and commercial production began in Sweden about a decade later, following the work of Carl Daniel Ekman. Carl Dahl's sulphate or kraft process dates from 1879 [7]. By the end of the period covered here the technical basis of cheap newsprint was established: mostly ground wood, reinforced with a proportion of chemical pulp."
+      ]
+    },
+    {
+      "heading": "Taxation, formats and the creation of a mass market",
+      "blocks": [
+        "In Britain the price of print was affected by the state as directly as by machinery. Duties were levied on paper, on every advertisement and on each newspaper sheet, a group that opponents called the taxes on knowledge. The stamp was reduced from 4d to 1d in 1836 and abolished in 1855; the charge on advertisements ended in 1853; and paper duty, which had been 3d a pound before being reduced to 1½d in the later 1830s, was removed in 1861 [9]. The effect can be illustrated by the London works of William Clowes, which according to Smiles used about 45,000 pounds of paper a week [1]. At 3d a pound the duty would be £562 10s a week, and at 1½d £281 5s. On cheap publications, for which paper formed a high proportion of the cost, relief at this scale altered what could be sold for a penny.",
+        "The number of newspaper stamps issued provides an unusual measure of legal circulation. It rose from 16.1 million in 1801 to 26.2 million in 1824, 53.9 million in 1837 and 78.3 million in 1848 [9]. The implied average growth was about 2.1 per cent a year in the first interval, 5.5 per cent in the second and 3.4 per cent in the third. The highest rate is found in the interval that included the reduction in duty. The figures nevertheless omit the unstamped radical papers of the early 1830s, whose sellers accepted the risk of prosecution; nearly 800 people were imprisoned in the conflict [9]. Some of the apparent increase after 1836 was therefore a movement of readers from illegal to legal titles.",
+        "Clowes's business also shows how mechanisation altered book printing, which had been slower than newspapers to adopt steam. He installed steam presses in 1823 and faced a legal action from the Duke of Northumberland over their noise and smoke in the following year. At its height the firm had more than 500 direct employees, 25 steam presses and 28 hand presses, printed about 725,000 sheets a week, and held some 2,500 tons of stereotype plates [1]. The survival of hand presses beside steam machines indicates that the two served different lengths of run. The enormous stock of plates was a form of stored composition: a publisher could reprint a successful title in small quantities as demand appeared, without paying again for typesetting or keeping type standing. Plates therefore reduced the financial risk of an uncertain edition as well as increasing the rate of printing.",
+        "The American penny press developed without an equivalent stamp. Papers sold for one cent competed with established dailies at about six cents, and depended on advertising for much of their income [10]. This altered the publisher's objective. A subscription paper sold news to readers; a penny paper also sold readers to advertisers, so additional circulation had value even when the cover price contributed little. High-speed machinery and advertising were complementary. The machine lowered the cost of an extra copy, and advertising raised the revenue that copy could earn.",
+        "Books and magazines used similar methods to reduce the initial expense for the reader. The Penny Magazine, begun in 1832, reached about 200,000 copies [1]. Dickens's Pickwick Papers appeared between April 1836 and November 1837 in 19 issues, the last of them a double number [12]. Publication in parts divided a costly purchase into small payments, provided the publisher with cash before the work was complete, and allowed the size of each printing to respond to demand. It also changed literary labour, because an author had to supply measured instalments at regular intervals. Pickwick had been conceived as text to accompany sporting illustrations, but the relationship was reversed as the story became the chief attraction [12]."
+      ]
+    },
+    {
+      "heading": "Evidence and debate: machines, demand and credit",
+      "blocks": [
+        "The first dispute concerns causation. A technological account proceeds from faster machines to cheaper newspapers and then to a larger public. The order of events does not wholly support it. Koenig's machine was available from 1814, but for some years very few publishers had enough circulation to justify one. Demand from commercial cities, expanding education, postal and rail distribution, and changes in taxation enlarged the market in which the later machines were profitable. In the opposite direction, lower costs made possible publications that created new habits of reading. The most satisfactory description is one of cumulative interaction, in which the limiting factor moved from presses to paper, then to feeding, and by 1880 to composition.",
+        "A second dispute concerns the penny press. John Nerone's article of 1987, 'The Mythology of the Penny Press', questioned conventional claims about its uniquely working-class character, novelty and neutral reporting, while Michael Schudson has used the same papers to explain a changing idea of news [10]. Low price is easily documented; the social identity of readers is not. Editors' declarations about serving all classes are evidence of marketing as well as of practice.",
+        "A third subject is the reliability of the sources. Smiles relied on testimony from people associated with Koenig and The Times and favoured narratives of individual perseverance. Hoe wrote as head of a manufacturing company and gave its machines appropriate prominence. Their output figures differ for Koenig's and Applegath's machines. They can still be used if the interests of each author are recognised, if claimed maximum speeds are separated from working averages, and if internal checks such as the calculation for the Walter press are applied.",
+        "The question of invention itself is similarly complex. William Nicholson had patented a printing cylinder in 1790 but did not build a working press; Koenig produced an operating system. Robert, Didot, Gamble, the Fourdriniers and Donkin contributed respectively the initial design, ownership and connections, capital, and engineering. Keller and Fenerty reached ground wood separately, and Voelter organised its manufacture. In each case conception, demonstration and commercial diffusion were distinct achievements, often by different people. The hero of a patent record is not necessarily the person who made the technique usable, and the person who made it usable did not necessarily benefit.",
+        "The labour consequences were also uneven. When The Times introduced steam, the proprietor promised to maintain the wages of displaced pressmen until they found similar work, and the newspaper claimed that only eight positions had been lost while a larger number of people had been employed in building the machine [1]. This was the employer's account at a sensitive time. Over the following decades total employment in printing increased, but feeding became lower-paid work, often assigned to the young, before web presses removed much of it. Mechanisation created an expanding industry without guaranteeing that the same workers would gain from the expansion."
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "Platen",
+      "def": "The flat plate that presses paper against the inked type in a hand press or platen machine."
+    },
+    {
+      "term": "Forme",
+      "def": "The assembled type or plates locked together for printing one side of a sheet."
+    },
+    {
+      "term": "Impression cylinder",
+      "def": "A rotating cylinder that presses paper against the printing surface."
+    },
+    {
+      "term": "Perfecting",
+      "def": "Printing both sides of the paper during one passage through a machine."
+    },
+    {
+      "term": "Stereotype",
+      "def": "A solid metal printing plate cast from a mould taken from composed type."
+    },
+    {
+      "term": "Web",
+      "def": "A continuous length of paper fed to a press from a reel instead of as separate sheets."
+    },
+    {
+      "term": "Fourdrinier machine",
+      "def": "A papermaking machine that forms a continuous sheet by draining dilute pulp on a moving wire mesh."
+    },
+    {
+      "term": "Mechanical pulp",
+      "def": "Pulp made by grinding or refining wood, retaining most of its lignin and giving a high yield of relatively weak fibre."
+    },
+    {
+      "term": "Lignin",
+      "def": "The natural polymer that binds cellulose fibres in wood and contributes to the yellowing of paper."
+    }
+  ],
+  "check": [
+    {
+      "q": "Why does a cylinder press require less force at any instant than a platen press of the same sheet size?",
+      "a": "It presses only a narrow strip at a time",
+      "wrong": [
+        "It uses thinner paper",
+        "It prints without ink",
+        "It moves the type more slowly than a platen"
+      ],
+      "why": "For a given pressure the force depends on the contact area, which is a narrow line under a cylinder and the whole forme under a platen."
+    },
+    {
+      "q": "What combination removed the need for a separate attendant for each stream of sheets?",
+      "a": "Curved stereotype plates and paper supplied from a reel",
+      "wrong": [
+        "Wooden type and hand-inked rollers",
+        "Iron platens and larger screws",
+        "Lithographic stones and damp paper"
+      ],
+      "why": "Plates allowed a complete page to rotate securely, and the web fed itself continuously."
+    },
+    {
+      "q": "What happened to Keller's rights in ground-wood pulp in 1852?",
+      "a": "He could not pay his share of the renewal, and Voelter became sole patent holder",
+      "wrong": [
+        "The Saxon government bought them for public use",
+        "They were transferred to Charles Fenerty",
+        "A court ruled that Koops had invented the process"
+      ],
+      "why": "Keller lacked the money for renewal and received no royalties from the subsequent industry."
+    },
+    {
+      "q": "If a sheet has 25 per cent solids, how much water accompanies each kilogram of solids?",
+      "a": "3 kilograms",
+      "wrong": [
+        "0.25 kilograms",
+        "4 kilograms",
+        "25 kilograms"
+      ],
+      "why": "The ratio is (1 − 0.25)/0.25 = 3."
+    }
+  ],
+  "discussion": [
+    "Which removal of a bottleneck had the greatest effect on the cost of a newspaper by 1880, and what evidence would allow the contributions to be separated?",
+    "Should Parliament have compensated the Fourdriniers when other unsuccessful patentees received nothing?",
+    "How should historians use figures supplied by authors such as Smiles and Hoe, who had an interest in the reputation of particular inventors or companies?"
+  ],
+  "sources": [
+    {
+      "title": "Men of Invention and Industry (Samuel Smiles, 1884), chapters VI-VIII",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/files/725/725-h/725-h.htm"
+    },
+    {
+      "title": "A Short History of the Printing Press (Robert Hoe, 1902)",
+      "publisher": "Project Gutenberg",
+      "url": "https://gutenberg.org/cache/epub/63545/pg63545-images.html"
+    },
+    {
+      "title": "Printing Newspapers 1400-1900: A Brief Survey of the Evolution of the Newspaper Printing Press",
+      "publisher": "Library of Congress",
+      "url": "https://blogs.loc.gov/headlinesandheroes/2022/04/printing-newspapers-1400-1900/"
+    },
+    {
+      "title": "Fourdrinier machine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fourdrinier_machine"
+    },
+    {
+      "title": "Fourdriniers' Claim, House of Commons debate, 25 April 1839",
+      "publisher": "Hansard, UK Parliament",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1839/apr/25/fourdriniers-claim"
+    },
+    {
+      "title": "History of Paper-making",
+      "publisher": "Edward Lloyd (family history and research site)",
+      "url": "https://edwardlloyd.org/paper-making.html"
+    },
+    {
+      "title": "Pulp (paper)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pulp_(paper)"
+    },
+    {
+      "title": "Friedrich Gottlob Keller",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Friedrich_Gottlob_Keller"
+    },
+    {
+      "title": "Taxes on knowledge",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Taxes_on_knowledge"
+    },
+    {
+      "title": "Penny press",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Penny_press"
+    },
+    {
+      "title": "William Bullock (inventor)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/William_Bullock_(inventor)"
+    },
+    {
+      "title": "The Pickwick Papers",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Pickwick_Papers"
+    }
+  ]
+}
