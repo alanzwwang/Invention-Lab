@@ -102,6 +102,9 @@ Reported by the writers. Nothing here has been confirmed yet.
 - rockets 20: dates the $4.1 billion estimate to 2022; the Inspector General's report is November 2021.
 - airplane 13: Le Bourget crowd "roughly 150,000"; Smithsonian says about 100,000. The 16 km beacon spacing leaves out the first section's 3-mile gas beacons.
 - airplane 16: X-1 altitude 45,000 ft; NASA says about 43,000. Leaves out the FAA's July 2026 proposal.
+- vaccines 02: Herbert says Sudan's cloth-tying custom was not true inoculation.
+- vaccines 03: Newgate prisoners apparently already had pardons conditional on transportation.
+- vaccines 04: Bernoulli did not present his 1760 paper himself; others read it in Paris.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -293,3 +296,8 @@ Reported by the writers. Nothing here has been confirmed yet.
 - rockets 09-11: several short quotations come from page summaries: check them.
 - rockets 10: Gagarin's flight 106 or 108 minutes; Tereshkova's orientation problems disputed; Vostok 1 decay time (about 20 days) rests on Wikipedia alone.
 - rockets 11-12: Soyuz 1 parachute causes (both given); 400,000 Apollo workers is a rounded estimate; Apollo 8 orbit period 128.7 or 119.2 minutes (the text explains: recompute).
+- vaccines 01-04: most pages read as summaries, so check short quotations; 01 has 13 sources, 03 and 04 have 14.
+- vaccines 01: Muhlemann and Koch read as abstracts only. Smallpox transmissibility was left out after a search was refused: leave it out.
+- vaccines 02: Onesimus's origin; Chinese mortality figures.
+- vaccines 03: Boston totals conflict (5,759/5,889 cases; 247-282 inoculated); Newgate article read as abstract only.
+- vaccines 04: Sutton's figures are commercial claims; the Shippen letter's date (6 January or 6 February); Watson's trial location (Foundling Hospital) is from memory: confirm.
