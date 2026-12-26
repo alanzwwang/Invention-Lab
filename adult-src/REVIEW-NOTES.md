@@ -21,6 +21,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - steam-engine (chapters 1-4, find the exact place): Huygens describing his engine in detail in 1678; full manuscript description and trials date from 1673.
 - steam-engine 03: Worcester's Vauxhall engine presented as steam-powered; neither the Act nor visitors' accounts mention steam or fire.
 - steam-engine 02: implies antiquity lacked pistons and cylinders; Hero describes lathe-bored cylinders with pistons.
+- railways 12: 1.5 million bison "hides" shipped in 1872-73; Wikipedia says bison.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -56,3 +57,8 @@ Reported by the writers. Nothing here has been confirmed yet.
 - telescope 07: dimensions of Newton's reflector differ by source.
 - telescope 08: Dorpat lens date (1817 or 1819); how much Dollond knew of Hall's work before 1757.
 - steam-engine 01-04: Ayanz's trial performance (secondary sources only); when coal overtook wood in England (1619 or 1660s-70s); replica efficiency data from a hobbyist site; date and number of horses for the hemispheres; whether Newcomen knew of Papin's work; Papin's death (about 1712-1714).
+- railways 09-12: most pages read as summaries, so check the short quotations.
+- railways 09: efficiencies assume coal of 14,000 Btu/lb; ideal-cycle figures are the writer's estimates.
+- railways 10: Hertz, Klingel and cant examples use the writer's inputs; Gotthard deaths 177 or 171.
+- railways 11: mileage table leaves out the Midwest and West rows (figures were misplaced in the summary): open the source and complete it. Check citations for the first boiler explosion (June 1831) and Harrison's 1838 patent date.
+- railways 12: white workers' wages conflict (both given); rail cost per mile mixes Union Pacific prices with Central Pacific rail weight; Mercer's results rest on Wikipedia.
