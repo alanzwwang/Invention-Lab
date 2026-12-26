@@ -91,6 +91,9 @@ Reported by the writers. Nothing here has been confirmed yet.
 - airplane 04: Stringfellow's 30-yard factory flight; his son says the room was about 22 yards long (about 40 yards came later, at Cremorne).
 - airplane 10: "$2,500 for every mile per hour" leaves out that only full miles counted.
 - airplane 11: says French courts largely rejected the Wrights' claims; Wikipedia's articles disagree with each other.
+- airplane 06: the wing-warping box was a small paper tube box in Wilbur's testimony (no inner tube or customer); Chanute's letter named San Diego, Florida, South Carolina and Georgia, not Kitty Hawk.
+- airplane 07: "Smeaton 0.0033" is oversimplified; Wilbur used 0.004 for true wind speeds.
+- airplane 08: propellers with three spruce layers (the Smithsonian record says two pieces); engine request 180 lb, Orville wrote 200; "spring steel" shafts, Orville wrote tool steel.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -254,3 +257,6 @@ Reported by the writers. Nothing here has been confirmed yet.
 - airplane 10: 5 October 1905 flight 39:23 or about 38:03 (both given); Flyer III power about 20 hp or 35.
 - airplane 11: Airboat totals (1,205 passengers, 172 flights) don't fit 1-2 seat aircraft (the text says so).
 - airplane 12: Wright propeller efficiency 66% or about 82%; turning trouble, spiral stability and disorientation are uncited textbook reasoning.
+- airplane 05: 175 words over target; Lilienthal's claimed 9 degree glide, and the glider type in his fatal crash.
+- airplane 06-07: 1900/1901 wing areas; number of tunnel models; 1902 glide total (700 to over 1,000); who devised the rudder linkage.
+- airplane 08: first engine test 12 or 22 February 1903; wind on 17 December 20.5 or 24-27 mph (discussed).

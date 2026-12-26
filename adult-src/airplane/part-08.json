@@ -1,0 +1,346 @@
+{
+ "n": 8,
+ "title": "Sustained Flight Under Power: The Wright Flyer of 1903",
+ "when": "1903",
+ "abstract": "On 17 December 1903 a powered machine built by Wilbur and Orville Wright left level ground four times with a pilot aboard, the last time for 59 seconds. This chapter treats that morning as the end of an engineering programme and as a problem of historical evidence. It begins with the power budget: how much thrust the brothers expected to need, what engine that implied, and why propeller efficiency mattered as much as horsepower. It then follows the engine built with Charles Taylor, the propeller theory the brothers had to create, and the shaft failures that nearly cost them the season. Samuel Langley's Aerodrome, which failed twice in the same autumn with a far better engine, serves as a comparison. The flights are reconstructed from letters written within days and from Orville's later account, and the differences between those sources are examined. The final sections consider what modern analysis says about the machine's instability, how the news was received, and what the claim to be first does and does not mean.",
+ "sections": [
+  {
+   "heading": "A budget for power",
+   "blocks": [
+    "A glider pays for its flight with height. A powered airplane has to pay with thrust, and the first question for its designer is how much. By the end of the 1902 season the Wrights had the information needed for an estimate: wing tables from their wind tunnel, and measured performance from a full-sized glider. What they lacked was an engine, a propeller, and any reliable guide to either.",
+    "Their estimate was made as a chain of dependent quantities. The weight fixed the lift required. The lift, the wing area and the chosen angle fixed the speed. The speed and the shape of the machine fixed the resistance, and resistance multiplied by speed gave the power that had to reach the air. The first designs allowed a total weight of about 600 pounds (272 kg), including the operator and an engine of eight horsepower [1]. By the autumn of 1903 the stated design figures were a thrust of 90 pounds (400 newtons) for a machine of 630 pounds, with the propellers turning at 330 revolutions per minute. The editor of the brothers' papers notes that this thrust was considered enough for an airspeed of 24 miles per hour [3].",
+    "The power delivered to the air is thrust multiplied by speed, but an engine must supply more than that, because both the propellers and the transmission waste some of what they receive. In the units the Wrights used, one horsepower is 550 foot-pounds per second.",
+    {
+     "eq": "P = T × V / (550 × ηp × ηt)",
+     "where": "P is the engine power required in horsepower, T the thrust in pounds, V the airspeed in feet per second, ηp the efficiency of the propellers and ηt the efficiency of the chain transmission"
+    },
+    "The brothers' own figures can be put into this expression. A thrust of 90 pounds at 24 miles per hour, which is 35.2 feet per second, is 3,168 foot-pounds per second, or 5.76 horsepower of useful work. They calculated that their propellers would turn 66 per cent of the power received into useful work, and they allowed 5 per cent for loss in the chains [1]. The engine would therefore have to deliver 5.76 / (0.66 × 0.95), or about 9.2 horsepower. That is somewhat above the original specification of eight, which belonged to a lighter design, and comfortably below the twelve that the finished engine could sustain.",
+    "The same sum shows where the risk lay. If the propellers had been only half efficient, the requirement would have risen to about 12.1 horsepower, and the whole reserve would have disappeared. The Wrights believed that Hiram Maxim and Langley had obtained about a quarter less useful work from their screws than they themselves expected from theirs, since they put their own result at about one-third better [1]. A designer who did not know the efficiency of the propeller could not know whether the airplane would fly, however good the engine. This explains why two bicycle manufacturers spent several months of the winter on theory."
+   ]
+  },
+  {
+   "heading": "An engine from a bicycle shop",
+   "blocks": [
+    "The brothers first tried to buy. They wrote to builders of automobiles and engines asking for a motor that would develop eight horsepower and weigh no more than 200 pounds. Most were too busy. One firm offered an engine of 135 pounds rated at eight horsepower on a French system of rating, but its single cylinder was 4 inches in bore and 5 in stroke, and the Wrights judged that it could not give the claimed output [1]. Their reason was sound practice: published power ratings of the period, according to the engine historian Leonard Hobbs, were with few exceptions calculated from a formula and not measured [2].",
+    "They therefore made their own, with four cylinders of 4-inch bore and 4-inch stroke. A trial version in a simple temporary frame was running on the test block six weeks after the design was begun. Orville credited that speed largely to Charles Taylor, the mechanic who did all the machine work in their shop [1]. Taylor's part is best described as that of an exceptionally able builder working within a joint design. He had a lathe and a drill press driven by the shop's own stationary engine, and he worked from sketches [8].",
+    "The most original component was the body. Crankcase and water jackets for all four cylinders were a single casting in an alloy of 92 per cent aluminium and 8 per cent copper. Aluminium crankcases already existed in automobiles, and Hobbs is careful not to call the material itself new; what he regards as bold is the combination of so many functions in one light casting. The casting eliminated a large number of separate parts, and Dayton had good foundries to produce it [2]. Much else was simplified to the limit. Fuel ran by gravity from a small tank on a strut into an open-ended metal can, mixed with the incoming air, and passed over the hot wall of the crankcase, which completed its evaporation. A valve was set by hand for one operating condition. The inlet valves were opened by suction alone. There was no throttle, and the only means of adjusting output in flight was the timing of the spark [2].",
+    "Development was less smooth than the six-week figure suggests. According to one technical history the engine first ran on 12 February 1903, overheated and seized the next day, and was not running again until about June, after new castings had arrived in April [8]. Hobbs gives 22 February for the first test [2]. The completed motor gave 16 horsepower for a few seconds and fell to 12 within a minute as it became hot. The brothers were pleased, and only later understood that an engine of that size should have given more than twice as much [1].",
+    "The surplus was spent at once. With 12 horsepower the Wrights let the weight with operator rise towards 750 pounds, and used the difference to strengthen the wings and other parts [1]. The Smithsonian gives the completed machine an empty weight of 605 pounds and a gross weight of 750 pounds (341 kg) [6]. This decision had an effect that only became clear in camp: extra weight required extra thrust, and the reserve grew thin again."
+   ]
+  },
+  {
+   "heading": "The propeller as a rotating wing",
+   "blocks": [
+    "Ships had been driven by screws for most of the nineteenth century, and the brothers expected to borrow a theory from marine engineers and substitute air for water. They found that marine practice rested on empirical formulas, meaning rules fitted to past results with no explanation of why they worked. Such rules could not safely be carried into a different fluid. Nor did the Wrights have time for a long series of trials with full-sized propellers. They needed a method that would allow a good propeller to be calculated before it was carved [1].",
+    "Their starting point was that a propeller blade is a wing travelling along a spiral path. At any given radius a section of the blade moves sideways because of rotation and forward because the airplane is moving. Together these motions give the section a speed and a direction relative to the air, and once its angle to that direction is known, wing tables can supply the force. The force can then be separated into a part that pushes the airplane forward and a part that resists the engine.",
+    "The difficulty is that nothing in the problem is fixed. The tip moves much faster than the root, so each section needs a different setting, which is why the blade is twisted. The blades also set the surrounding air in motion, and this alters the angle at which they meet it. Orville described the state of the argument in 1908: the machine moved forward, the air flew backward, the propellers turned sidewise, and nothing stood still. After long debates each brother sometimes found that he had been converted to the other's opinion, with no more agreement than before. Several months passed before the reactions could be separated and calculated [1].",
+    "The result was a method that fitted a propeller to a particular airplane at a particular speed. The brothers rejected the idea of a best screw for all purposes [1]. They chose two large propellers in place of one small one. Two could act on a greater quantity of air, which is efficient because the same thrust can be obtained by giving a large mass of air a small change of speed. Turning them in opposite directions made the gyroscopic action of one cancel that of the other. Chains carried the power and were arranged to turn the two in opposite directions [1]. Hobbs argues that this was not simply a habit from bicycles. Chains were standard in automobiles, avoided heavy shafts and gears, and allowed the speed ratio to be changed by exchanging sprockets [2].",
+    "How good were the results? Wilbur's notebook of March 1903 gives 66 per cent for the prototype. Modern wind-tunnel tests of reproductions have found more than 75 per cent under the conditions of the first flights, with a peak of about 82 per cent [10]. The most direct contemporary check came in camp in November, when the propellers were run on the stationary machine and gave 132 pounds of thrust at 351 revolutions per minute. Orville reported to Taylor that this was exactly the thrust they had calculated for that speed [3]; Wilbur later put the agreement at within three or four pounds [5]. A static test does not measure efficiency in flight, but it was strong evidence that the method worked. Few parts of the 1903 machine were as far ahead of contemporary practice."
+   ]
+  },
+  {
+   "heading": "Langley's Aerodrome: the same weight, a different method",
+   "blocks": [
+    "While the Wrights were assembling their machine, a much better funded programme was reaching its end on the Potomac River. Samuel Pierpont Langley, an astronomer and Secretary of the Smithsonian Institution, had made a real advance in 1896, when an unpiloted steam-driven model with tandem wings flew 3,300 feet (1,005 m) in May and a second model about 4,790 feet in November. In 1898 the Board of Ordnance and Fortification of the War Department granted him 50,000 dollars to develop a machine that could carry a man [7].",
+    "The engine was the outstanding success of the project. Stephen Balzer of New York contracted to supply 12 horsepower, and his rotary engine gave about eight. Langley's assistant Charles Manly rebuilt it as a water-cooled engine with five fixed radial cylinders. It delivered 52.4 horsepower at 950 revolutions per minute and weighed about 4 pounds per horsepower even with its radiator and water [7]. By that measure it was almost four times as good as the Wright engine, whose 180 pounds gave 12 horsepower, or 15 pounds for each [8].",
+    {
+     "table": {
+      "caption": "Two piloted machines of 1903. Weights and dimensions from the Smithsonian object records [6][7]; Wright engine weight from [8]; government grant and Flyer cost from [7] and [10]. The final row is calculated.",
+      "head": [
+       "Feature",
+       "Langley Aerodrome A",
+       "Wright Flyer"
+      ],
+      "rows": [
+       [
+        "Gross weight with pilot",
+        "750 lb (340 kg)",
+        "750 lb (341 kg)"
+       ],
+       [
+        "Span",
+        "48 ft 5 in (14.8 m)",
+        "40 ft 4 in (12.3 m)"
+       ],
+       [
+        "Engine output",
+        "52.4 hp",
+        "About 12 hp"
+       ],
+       [
+        "Engine weight per horsepower",
+        "About 4 lb, with radiator and water",
+        "About 15 lb"
+       ],
+       [
+        "Launch",
+        "Catapult from a houseboat",
+        "60-ft rail on level sand, own power"
+       ],
+       [
+        "Preceding step",
+        "Unpiloted models",
+        "Hundreds of piloted glides"
+       ],
+       [
+        "Reported cost",
+        "More than $50,000",
+        "Less than $1,000"
+       ],
+       [
+        "Gross weight per horsepower",
+        "14.3 lb",
+        "62.5 lb"
+       ]
+      ]
+     }
+    },
+    "The table is a warning against judging an airplane by its engine. The two machines weighed the same with a pilot on board, and Langley's had more than four times the power. On 7 October 1903, near Widewater, Virginia, it left its houseboat and entered the river at an angle of about 45 degrees. On 8 December at Washington it collapsed as it was launched. Manly, who was the pilot on both occasions, was trapped briefly after the second attempt but was not injured [7].",
+    "Langley blamed the launching apparatus. His account of the second trial says that the rear of the machine was caught by part of the launching car, which broke the rear wings and left them without support [4]. Whatever the immediate cause, the plan of development was open to a wider objection. The project had passed from unpiloted models directly to a full-sized machine carrying a man over water [7]. There was no intermediate stage at which a pilot could learn to control it, or at which a weakness in the structure might have shown itself at small cost.",
+    "It would be unfair to dismiss Langley. His models had shown that sustained mechanical flight was possible, and his reputation had helped to make the subject respectable. His programme failed at the step the Wrights had made central, which was putting a person in the air early, cheaply and often."
+   ]
+  },
+  {
+   "heading": "The autumn of broken shafts",
+   "blocks": [
+    "The brothers left Dayton on 23 September and reached Kill Devil Hills two days later. A storm with winds above 75 miles per hour struck the camp as the parts arrived, and the following three weeks went into assembly, with gliding practice on the 1902 machine when the wind was suitable [1]. That practice mattered, since the pilots of the powered airplane would be people who had spent the autumn flying its predecessor.",
+    "The first run of the engine on the airplane exposed the weakest part of the design. Each explosion in a cylinder gave the transmission a sharp jerk, and the light flywheel did little to smooth it. The propeller shafts were steel tubes, much stronger than needed for a steady load, but stiff. They could not absorb shocks, and one failed. The shafts went back to Dayton for repair and returned on 20 November [1].",
+    "During the wait the brothers had time to doubt their figures. The machine now weighed more than 700 pounds. Chanute, who visited the camp in November, told them that engineers normally allowed a large fraction of the power for losses in transmission. The recorded figure varies: about 20 per cent in Orville's account of 1913, 25 to 30 per cent in his letter written that month, and 30 per cent in Wilbur's letter of December [1][3][5]. On any of these values the reserve was gone.",
+    "Two tests settled the matter. In the first the Wrights hung a drive chain over a sprocket with bags of sand on each side, loaded to match the working pull, and measured how much additional weight was needed to start it moving. The loss came to about 5 per cent, as they had assumed [1]. The second was the thrust test. The sprockets had repeatedly worked loose, and were finally fixed with the hard cement used for bicycle tyres. The propellers then reached 351 revolutions per minute and a thrust of 132 pounds [3]. Wilbur expected the resistance of the machine in flight to be only about 95 pounds, and concluded that they would have \"ample propulsion\" [4].",
+    "They also tested the structure, hanging the airplane by its wing tips and loading the front trussing to more than six times its normal strain, and mounted instruments to record each flight automatically: a stopwatch, an anemometer to measure distance through the air, and a counter for revolutions [4]. Then, on 28 November, another shaft was found to have cracked. Orville travelled to Dayton to make new ones, this time of solid tool steel and smaller in diameter, which would twist slightly and act as springs. He was back on 11 December [1]. The change is a good example of a principle that recurs in machine design: against shock, the ability to deflect can be worth more than strength."
+   ]
+  },
+  {
+   "heading": "14 December: a start without a flight",
+   "blocks": [
+    "The new shafts were fitted by Saturday 12 December, but there was too little wind to start from level ground. The airplane had no wheels. It rested on a small truck that ran along a wooden rail 60 feet (18 m) long, and in still air that distance was too short for it to reach flying speed. On Monday 14 December, with only a light breeze, the brothers took the machine to the slope of the largest hill, assisted by five men from the nearby lifesaving station. The rail was laid on an incline of 9 degrees [1].",
+    "Wilbur won the toss of a coin. The machine ran 35 to 40 feet, lifted, rose too steeply, lost speed and came down 105 feet away after three and a half seconds. A skid and several other parts were broken [1]. Writing to Chanute two weeks later, Wilbur attributed the outcome to his own handling: he had climbed too suddenly, and had then moved the front rudder too far when trying to recover speed [5].",
+    "The brothers did not count this as a flight, and their reasons show how they defined the word. The start was downhill, so gravity had contributed, and the landing was well below the starting point, so the trial proved nothing about whether the engine could keep the machine up [1]. A more ambitious publicist might have announced success. The Wrights recorded a useful test of the launching method, and spent two days on repairs."
+   ]
+  },
+  {
+   "heading": "17 December: four flights",
+   "blocks": [
+    "On Thursday the puddles in camp were frozen and the wind was blowing from the north at more than 20 miles per hour. The brothers waited until ten o'clock for it to fall, and then decided to try. A strong wind made control more dangerous, but it reduced the speed over the ground needed to take off and the speed at which the machine would strike the sand. The rail was laid on level ground near the camp. Five people came to watch and help: John Daniels, Will Dough and Adam Etheridge of the lifesaving station, W. C. Brinkley of Manteo, and a youth named Johnny Moore [1].",
+    "It was Orville's turn. At about 10:35 he released the wire, and the machine moved forward so slowly against the wind that Wilbur could keep pace beside the wing. It lifted after a run of about 40 feet. Daniels operated the camera as the machine reached the end of the rail at a height of about two feet [1][10]. The flight was erratic, since the front rudder was balanced too near its centre and tended to swing too far once it was moved. It ended with a sudden dart to the ground after 12 seconds, a little over 120 feet from the point where the machine had risen [1].",
+    {
+     "table": {
+      "caption": "The four flights of 17 December 1903. Pilots, times and distances over the ground from [1] and [10]; average ground speeds are calculated.",
+      "head": [
+       "Flight",
+       "Pilot",
+       "Time in the air",
+       "Distance over the ground",
+       "Average ground speed"
+      ],
+      "rows": [
+       [
+        "1, about 10:35",
+        "Orville",
+        "12 s",
+        "120 ft (37 m)",
+        "10.0 ft/s (6.8 mph)"
+       ],
+       [
+        "2, about 11:20",
+        "Wilbur",
+        "About 12 s",
+        "About 175 ft (53 m)",
+        "14.6 ft/s (9.9 mph)"
+       ],
+       [
+        "3, about 11:40",
+        "Orville",
+        "15 s",
+        "About 200 ft (61 m)",
+        "13.3 ft/s (9.1 mph)"
+       ],
+       [
+        "4, about 12:00",
+        "Wilbur",
+        "59 s",
+        "852 ft (260 m)",
+        "14.4 ft/s (9.8 mph)"
+       ]
+      ]
+     }
+    },
+    "The distances look small because they were measured over the ground. An airplane is supported by its motion through the air, and when it flies directly into a wind the two speeds are related simply.",
+    {
+     "eq": "d(air) = d(ground) + v(wind) × t",
+     "where": "d(air) is the distance flown through the air, d(ground) the distance measured over the sand, v(wind) the speed of the headwind and t the time in flight"
+    },
+    "For the first flight Orville took the wind as 35 feet per second. In 12 seconds this adds 420 feet to the 120 measured, giving 540 feet of travel through the air at 45 feet per second, or about 31 miles per hour [1]. For the fourth flight the brothers' readings just before the start were between 9 and 10 metres per second. At 9, or 29.5 feet per second, the wind adds 1,742 feet and the total is about 2,590 feet; at 10 the total is about 2,790 feet. Wilbur's flight was thus close to half a mile through the air.",
+    "During the third flight a gust from the right lifted the machine and tilted it, and Orville found the wing warping more effective than he expected. On the fourth Wilbur had the machine under much better control after the first 300 feet, and held a fairly steady course until the pitching returned at about 800 feet and it struck the ground. The frame of the front rudder was broken. As the group stood discussing the flight, a gust overturned the airplane. Daniels held on, was carried over with it, and was badly bruised. Ribs, engine and chain guides were damaged, and flying was over for the year [1]. The machine never flew again [6]. Its total time in free flight that day had been about 98 seconds."
+   ]
+  },
+  {
+   "heading": "How secure is the evidence?",
+   "blocks": [
+    "The flights are supported by several kinds of evidence that do not depend entirely on one another: a photograph, five named witnesses, letters and a telegram written at the time, later technical accounts, and an airplane that survives, although repaired. They also contain disagreements, and these are useful for judging the quality of the record.",
+    "The wind is the clearest case. Orville's account of 1913 says that the brothers' own hand instrument read 24 to 27 miles per hour before the first flight [1]. Wilbur's letter of 28 December 1903, written eleven days after the event, assigns 24 to 27 to the weather station at Kitty Hawk and says that their own instrument, held 4 feet above the ground, showed only 20.5 [5]. The telegram sent on the day gave a wind of 21 miles per hour and an average speed through the air of 31 [12]. With a wind of 20.5 the first flight would have had an airspeed of about 27 miles per hour instead of 31. Wind normally increases with height, so different readings are not necessarily in conflict, but airspeeds quoted to the nearest mile per hour claim too much.",
+    "The second issue is how narrow the margin really was. A thrust of 95 pounds at 31 miles per hour represents 7.9 useful horsepower. With propellers of 66 per cent efficiency and a chain loss of 5 per cent the engine would have needed about 12.5 horsepower, slightly more than it could sustain. With 75 per cent, nearer the modern measurements, the figure falls to about 11.0. The resistance in flight was not measured, so this calculation is only indicative. It nevertheless suggests that the propellers, which were better than their makers claimed, supplied part of the margin on which the flights depended. Orville's later calibration put the power used at Kitty Hawk at 12.05 horsepower [2].",
+    "The third issue is control. Fred Culick of the California Institute of Technology, who with Henry Jex analysed the Flyer from wind-tunnel tests of models, found it unstable in pitch. Its centre of gravity was about three-tenths of the way back along the wing, while the neutral point, the position ahead of which the centre of gravity must lie for stability, was near the leading edge. A disturbance of the nose therefore grew until the pilot corrected it. The analysis indicates that a pilot responding in proportion to the error could restrain that growth, although a slower oscillation remained [9]. The undulating path described in all the early accounts is what such a machine would be expected to produce.",
+    "Culick also concludes that there is no evidence that the brothers intended the airplane to be unstable. They adopted the forward surface for other reasons, had no theory of stability to guide them, and discovered the consequences in flight [9]. This qualifies a common statement that they deliberately chose instability in return for control. They certainly valued control above automatic stability, but the severity of the problem was not a design decision. It took two further seasons, in 1904 and 1905, to turn the Flyer into a practical airplane."
+   ]
+  },
+  {
+   "heading": "News, doubt and the meaning of first",
+   "blocks": [
+    "That afternoon Orville telegraphed his father. The message reported four successful flights from level ground on engine power alone, gave the longest as 57 seconds in error for 59, and asked him to inform the press [12]. The Dayton Journal declined the story because the flights were too short to be important. Meanwhile an operator passed the message to a newspaper in Virginia, which printed an account that was largely invention, and other papers copied it [10]. The brothers issued their own factual statement in January 1904, but it attracted little attention [10]. The first public knowledge of the flights was therefore mostly false, and later scepticism owed something to that fact as well as to the brothers' own growing secrecy.",
+    "The claim to priority needs careful wording. The Wrights were not the first people to fly: balloonists had done so since the eighteenth century, and Otto Lilienthal had made many glides. Nor were they the first to leave the ground in a powered airplane. Clément Ader's steam-driven Éole made a brief uncontrolled hop in 1890, and Maxim's enormous test machine lifted against its guard rails in 1894. What is generally accepted is that the flights of 17 December were the first by a heavier-than-air machine that were powered, sustained and controlled, with a pilot aboard [11]. Orville's own definition was close to this. He claimed a machine that had raised itself by its own power, had gone forward without losing speed, and had landed at a point as high as its start [1].",
+    "Each of those terms can be debated. Twelve seconds is a modest meaning of sustained. The aviation historian Charles Gibbs-Smith suggested a quarter of a mile through the air as a standard, while accepting that such criteria must remain partly a matter of opinion [11]. By that test the first flight, at about 540 feet, fails, and the fourth, at roughly 2,600 feet, passes with ease. This is one reason to treat the 59 seconds and not the famous 12 as the core of the case.",
+    "Rival claims have been made for Gustave Whitehead in Connecticut in 1901 and Richard Pearse in New Zealand in March 1903. The Whitehead case rests on a newspaper report, the inventor's letters, and statements gathered decades later that contradict one another; a respected yearbook endorsed it in 2013, but its publisher subsequently described this as the editor's own view, and the Royal Aeronautical Society has judged the claim not proven. Pearse did not himself claim to have flown before the Wrights, and his biographer Geoffrey Rodliffe did not credit him with fully controlled flight [11]. Neither case is supported by evidence comparable to that of Kitty Hawk.",
+    "The most damaging dispute came from the Smithsonian. In 1914 Glenn Curtiss, who was then fighting the Wrights' patent, rebuilt Langley's Aerodrome and made short flights with it at Hammondsport, New York [7]. The changes were substantial, yet the machine was afterwards displayed as having been capable of sustained free flight in 1903 [11]. Orville protested by lending the Flyer to the Science Museum in London in 1928. The Smithsonian set the record straight in its annual report for 1942, and the airplane came to Washington in 1948 [7]. The agreement then signed obliges the Institution to recognise the Wrights' priority, a clause that supporters of Whitehead have cited as a conflict of interest [11]. The criticism is fair as a point about institutions. It does not alter the evidence, which was created in 1903 and can be examined without the Smithsonian's opinion.",
+    "The importance of the Flyer lies in the way its parts were brought to the same level. The engine was ordinary, the structure light but conventional, and the stability poor. The wings and propellers had been calculated from measurements, the controls had been tested in the air, and the pilots knew how to use them. None of the brothers' rivals had all of these together."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Thrust",
+   "def": "The forward force produced by a propeller or other propulsive device, which must equal the resistance of the air in steady level flight."
+  },
+  {
+   "term": "Propeller efficiency",
+   "def": "The fraction of the power supplied to a propeller that appears as useful work, calculated as thrust multiplied by airspeed."
+  },
+  {
+   "term": "Transmission loss",
+   "def": "Power lost, mainly to friction, between the engine and the propellers; about 5 per cent in the Wrights' chain drive by their own test."
+  },
+  {
+   "term": "Static thrust",
+   "def": "The thrust of a propeller when the airplane is held still. It is greater than the thrust available from the same engine at flying speed."
+  },
+  {
+   "term": "Airspeed and ground speed",
+   "def": "Speed relative to the surrounding air and speed relative to the ground. In a direct headwind, airspeed is ground speed plus wind speed."
+  },
+  {
+   "term": "Power loading",
+   "def": "The weight of an airplane divided by the power of its engine; a low figure means more power is available for each unit of weight."
+  },
+  {
+   "term": "Neutral point",
+   "def": "The position along an airplane ahead of which the centre of gravity must lie if the machine is to be naturally stable in pitch."
+  },
+  {
+   "term": "Canard",
+   "def": "An arrangement with the smaller horizontal surface in front of the main wing, as in the Wright gliders and the Flyer of 1903."
+  },
+  {
+   "term": "Anemometer",
+   "def": "An instrument that measures the speed of the wind, or, when carried on an airplane, the distance travelled through the air."
+  }
+ ],
+ "check": [
+  {
+   "q": "A propeller system must produce 90 lb of thrust at 35.2 ft/s. Its efficiency is 66 per cent and the transmission loses 5 per cent. About what engine power is needed?",
+   "a": "9.2 horsepower",
+   "wrong": [
+    "5.8 horsepower",
+    "3.6 horsepower",
+    "16 horsepower"
+   ],
+   "why": "Useful power is 90 × 35.2 / 550 = 5.76 hp. Dividing by 0.66 × 0.95 gives about 9.2 hp."
+  },
+  {
+   "q": "Why did the solid steel shafts succeed where stronger tubular ones had failed?",
+   "a": "They could twist slightly and absorb the shocks from uneven firing",
+   "wrong": [
+    "They were wider and could carry a greater steady load",
+    "They were lighter and reduced the weight on the wings",
+    "They removed the need for sprockets and chains"
+   ],
+   "why": "The tubes were strong enough for a steady load but too stiff to absorb the jerks from the engine, while the thinner solid shafts had some spring."
+  },
+  {
+   "q": "What does the comparison between Langley's Aerodrome and the Wright Flyer show most clearly?",
+   "a": "A far better engine could not make up for weaknesses in structure and piloting experience",
+   "wrong": [
+    "The Aerodrome failed because it was much heavier than the Flyer",
+    "Both machines had about the same engine power",
+    "Langley had never flown a successful model of any kind"
+   ],
+   "why": "Both weighed about 750 lb with a pilot, and the Aerodrome had more than four times the power, yet it failed at both launches."
+  },
+  {
+   "q": "What did Culick's analysis find about the Flyer's behaviour in pitch?",
+   "a": "It was unstable, because its centre of gravity lay behind the neutral point",
+   "wrong": [
+    "It was stable, but the engine was too weak to climb",
+    "It was unstable because the brothers had deliberately designed it so",
+    "It was stable only when flying with the wind"
+   ],
+   "why": "The centre of gravity was about 30 per cent of the chord back while the neutral point was near the leading edge, so disturbances grew unless the pilot corrected them."
+  }
+ ],
+ "discussion": [
+  "Should the first airplane flight be dated by the 12-second flight, the 59-second flight, or the circling flights of 1904 and 1905? What definition does each choice imply?",
+  "Langley spent more than fifty times as much as the Wrights. Which features of his programme, other than money, best explain the difference in outcome?",
+  "The Smithsonian's agreement of 1948 requires it to recognise the Wrights' priority. How should museums handle conditions attached to important gifts?"
+ ],
+ "sources": [
+  {
+   "title": "Orville and Wilbur Wright, The Early History of the Airplane",
+   "publisher": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/cache/epub/25420/pg25420.txt"
+  },
+  {
+   "title": "Leonard S. Hobbs, The Wright Brothers' Engines and Their Design (Smithsonian Annals of Flight 5, 1971)",
+   "publisher": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/files/38739/38739-h/38739-h.htm"
+  },
+  {
+   "title": "Orville Wright to Charles E. Taylor, 23 November 1903",
+   "publisher": "Mississippi State University, Invention and Aviation History archive",
+   "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1903/Nov23-1903.html"
+  },
+  {
+   "title": "Wilbur Wright to George A. Spratt, 2 December 1903 (with editor's notes)",
+   "publisher": "Mississippi State University, Invention and Aviation History archive",
+   "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1903/Dec2-1903.html"
+  },
+  {
+   "title": "Wilbur Wright to Octave Chanute, 28 December 1903",
+   "publisher": "Mississippi State University, Invention and Aviation History archive",
+   "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1903/Dec28-1903.html"
+  },
+  {
+   "title": "1903 Wright Flyer",
+   "publisher": "Smithsonian National Air and Space Museum",
+   "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000"
+  },
+  {
+   "title": "Langley Aerodrome A",
+   "publisher": "Smithsonian National Air and Space Museum",
+   "url": "https://airandspace.si.edu/collection-objects/langley-aerodrome/nasm_A19180001000"
+  },
+  {
+   "title": "1903 Engine",
+   "publisher": "Wright Brothers Aeroplane Company (wright-brothers.org)",
+   "url": "https://www.wright-brothers.org/Information_Desk/Just_the_Facts/Engines_&_Props/1903_Engine.htm"
+  },
+  {
+   "title": "Fred E. C. Culick, What the Wright Brothers Did and Did Not Understand About Flight Mechanics - In Modern Terms (AIAA-2001-3385)",
+   "publisher": "American Institute of Aeronautics and Astronautics",
+   "url": "http://www.wrightflyer.org/wp-content/uploads/2012/10/Flight-Mechanics-In-Modern-Terms.pdf"
+  },
+  {
+   "title": "Wright brothers",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wright_brothers"
+  },
+  {
+   "title": "Claims to the first airplane flight",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Claims_to_the_first_airplane_flight"
+  },
+  {
+   "title": "Telegraph Key, Wright 1903 Flight",
+   "publisher": "Smithsonian National Air and Space Museum",
+   "url": "https://airandspace.si.edu/collection-objects/telegraph-key-wright-1903-flight/nasm_A19710854000"
+  }
+ ]
+}

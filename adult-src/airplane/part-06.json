@@ -1,0 +1,346 @@
+{
+ "n": 6,
+ "title": "Redefining the Problem: The Wright Control Programme and the Gliders of 1900 and 1901",
+ "when": "1878 – 1901",
+ "abstract": "Between the spring of 1899 and the autumn of 1901 Wilbur and Orville Wright turned a private interest into a research programme that differed from every other in progress. This chapter examines how they defined the problem, how the idea of twisting the wings arose, and what their first two full-size gliders actually showed. Its argument is that their early advantage lay less in superior theory than in a choice of priorities. They judged wings and engines to be nearly good enough, identified lateral control as the missing element, and set out to buy practice in the air as cheaply as possible. The gliders of 1900 and 1901 confirmed the control principle but fell far short of the calculated lift, and in 1901 revealed a new difficulty in turning. A worked reconstruction shows that several modest errors, multiplied together, are enough to explain a machine that gave only a third of what was expected. The chapter also considers how far the familiar story of 1899 rests on testimony given years later in patent suits.",
+ "sections": [
+  {
+   "heading": "The means and habits of two investigators",
+   "blocks": [
+    "The Wrights are often described as amateurs, which is true of their legal and financial position and misleading about their competence. Wilbur, born in 1867, and Orville, born in 1871, were sons of Milton Wright, a bishop of the Church of the United Brethren in Christ, whose duties moved the household about twelve times before it settled for good in Dayton, Ohio, in 1884. Neither brother received a high school diploma, although both had attended for the full or nearly full course. Wilbur's plan to study at Yale ended after a blow to the face in a hockey game in the winter of 1885-86, and he spent several years at home nursing his mother and reading [7]. Formal engineering training was therefore absent. Extended reading, clear expository writing and a habit of prolonged argument were not.",
+    "Their working lives supplied the rest. They ran a printing business from 1889, for which they built their own press, and produced a neighbourhood weekly and a short-lived daily paper [7]. In December 1892 they opened a shop to sell and repair bicycles, and in 1896 began to make their own brands, the Van Cleve and the cheaper St. Clair. Bicycles sold in those years for between about 40 and 100 dollars [10]. The trade gave them machine tools, experience with light tubes, spokes, chains and bearings, and a seasonal income. When Wilbur first wrote to Octave Chanute he explained that business confined his experiments to the months between September and January [3]. The rhythm of the whole programme, with building in summer and flying in autumn, came from the retail calendar.",
+    "It also came from the budget. Hiram Maxim was believed to have spent 100,000 dollars on his steam-powered test machine of the 1890s [1], and Samuel Langley was to receive 50,000 dollars of government money for his man-carrying aircraft [7]. The Wrights paid for everything themselves. Orville and Wilbur later wrote that they had begun with no thought of recovering the money, and had limited the outlay to what they could afford as recreation [1]. The surviving ledger records 5.50 dollars for books on flying in June 1899 and 2.53 dollars for freight when the parts of the first glider went east in September 1900 [5]. Cheapness was not only a constraint. It favoured small steps, repairable machines and questions that could be settled by a direct test.",
+    "The brothers traced their curiosity to a toy. In the autumn of 1878 their father brought home a helicopter of cork, bamboo and paper, driven by rubber bands, of the type developed by Alphonse Pénaud. They built copies, and found that the larger they made them the worse they flew, because, as they later understood, a machine of twice the linear size needed about eight times the power [1]. The episode is a childhood memory recorded thirty years afterwards, and it should not carry too much weight. Both brothers dated their serious interest to the reports of Otto Lilienthal's death in August 1896, and even then nearly three years passed before anything was done [1, 5]."
+   ]
+  },
+  {
+   "heading": "The letter of May 1899 and the state of the art",
+   "blocks": [
+    "On 30 May 1899 Wilbur wrote to the Smithsonian Institution. He said that he was about to begin a systematic study of flight, asked for the Institution's papers and a list of other works in English, and described himself as \"an enthusiast, but not a crank in the sense that I have some pet theories as to the proper construction of a flying machine\" [6]. The letter already contains two lasting ideas. Flight was a question of knowledge and skill, as in an acrobatic feat; and success would come from many independent workers adding to a common stock, to which he hoped to contribute his own part [6].",
+    "Richard Rathbun, the Assistant Secretary, replied within days. He sent four Smithsonian pamphlets, by Louis Mouillard, Lilienthal, Langley and Edward Huffaker, and recommended Langley's Experiments in Aerodynamics, Chanute's Progress in Flying Machines and the three volumes of the Aeronautical Annual [5]. In effect a public institution transferred most of the useful English-language literature to a bicycle shop for the price of postage and a few dollars. The exchange is a good example of what such institutions can do at low cost, and it qualifies the picture of two isolated men working from first principles.",
+    "What the brothers drew from the reading was a diagnosis. The flying problem, in Wilbur's later division, had three parts: wings able to support the load, engines and propellers able to drive it, and a means of balancing and steering the machine once in the air. He judged the first two to be already solved to a certain extent. Maxim's machine had shown in 1893 that enough lift and power could be had, and had failed when it came free because its operators could not control it. When balance and steering had been worked out, he said, the age of flying machines would have arrived, \"for all other difficulties are of minor importance\" [1].",
+    "As a forecast this was too optimistic, since both lift and propulsion later cost the brothers months of original work. As a guide to action it was excellent. It directed effort to the one element on which nobody else had concentrated, and it could be tested without an engine. It also explained the record of failures. Lilienthal had five hours of flying in five years, and Wilbur told Chanute in 1900 that even Methuselah could not have become an expert stenographer on one hour of practice a year. The method had to provide time in the air, and the control system had to use something stronger than the movement of the pilot's body [3].",
+    "The brothers parted from their predecessors on a further point. Most designers sought automatic stability: wings set in a shallow V, a low centre of gravity, a fixed tail set at a negative angle. The Wrights argued that such devices worked in calm air and made matters worse in wind, because the same forces that restored balance after a disturbance also allowed each gust to create one. They therefore chose to make the machine as indifferent as possible to gusts, to give up any natural tendency to right itself, and to leave balance to the operator [1]. That was an unusual decision, and one whose cost appeared later in machines that were tiring and difficult to fly. It is often connected with cycling, since a bicycle is likewise kept upright by a trained rider [7]."
+   ]
+  },
+  {
+   "heading": "Wing warping: idea, mechanism and evidence",
+   "blocks": [
+    "The central invention can be stated briefly. If the wing on one side is set at a greater angle to the oncoming air than the wing on the other, it lifts more, and the machine rolls. The restoring effect is obtained from the air itself, and so grows with wing area, span and speed in the same proportion as the disturbance it has to overcome.",
+    {
+     "eq": "M = ½ ρ V² · S · y · ΔC",
+     "where": "M is the rolling moment, ρ the density of air, V the airspeed, S the area of one half-wing, y the distance of its centre of lift from the centreline and ΔC the difference in lift coefficient between the two sides"
+    },
+    "A gust that strikes one side changes the lift in the same way, through V and the angle of the air, and its effect also scales with S and y. The ratio of control to disturbance is therefore roughly independent of size, whereas a pilot who shifts his weight has a fixed mass and a fixed reach. The brothers gave exactly this argument in 1908, when they said that the method seemed capable of expansion to an almost unlimited extent [1].",
+    "The first proposal, by Orville, was to mount the two wings on shafts and turn them in opposite directions through gears. Wilbur objected that the mechanism would be heavy and hard to fit into a sound structure [5]. The alternative came when he noticed that a square paper tube, held at its ends, could be twisted so that one end of each face tilted up and the other down, while the tube stayed stiff in other directions. Replace two faces by the wings of a biplane, keep the bracing across the front and back, and leave out the bracing that prevents the upper wing from moving fore and aft over the lower one, and the whole structure can be twisted in flight without losing its strength. Wilbur described this to Chanute on 13 May 1900, recommending that he try it with a cardboard tube two inches square and eight or ten inches long [3].",
+    "A kite tested the idea in the summer of 1899. It spanned about five feet and measured about 13 inches from front to back. Cords ran from the corners to two sticks held by the operator: tilting the sticks together moved the upper wing fore or aft and pitched the kite, and tilting them in opposite directions twisted the wings and rolled it. Wilbur flew it on the grounds of a seminary in Dayton, with a group of boys as the only witnesses. Orville, who was not there, recalled his brother's report that it answered promptly to the warping and always raised the wing with the larger angle. It also dived sharply enough, when the cords went slack, to send the boys to the ground [5].",
+    "The records behind this story deserve attention, because it is usually told with more precision than they support. No description from 1899 itself survives. Tom Crouch of the National Air and Space Museum, who reconstructed the events, found that the dates come mainly from depositions in patent suits more than ten years later, in which the brothers fixed the sequence by recalling the visits of their sister's friends and a camping trip. On that basis the twisted tube belongs to about 20 July and the kite to the last days of the month. Yet their father's diary records a grandson coming to see \"the flying machine\" on 7 July, about two weeks too early. Crouch suggests that the child may have come to look at pictures, but the difficulty remains [5].",
+    "The tube has changed as well. In popular accounts it is a box that had held a bicycle inner tube, shown to a customer [7]; in Wilbur's testimony it is simply a small square paper tube he was studying in the evening [5]; in the letter of 1900 it is an object the reader can make for himself [3]. None of this throws doubt on the invention, which the letter documents in Wilbur's own words. It does show how litigation shaped the record. The brothers were asked about conception and priority because those were the questions the law required, and what we know about the summer of 1899 is largely what lawyers wanted to know in 1912."
+   ]
+  },
+  {
+   "heading": "Choosing a method and a place",
+   "blocks": [
+    "Wilbur's original plan for obtaining practice was elaborate. He told Chanute that he would erect a tower about 150 feet high, pass a counterweighted rope over a pulley at the top, and let the wind hold the machine out from it like a kite, with the rope carrying part of the weight. In this way he hoped to remain in the air \"by the hour instead of by the second\" [3]. Chanute answered within four days. He supplied references to earlier experiments of the kind, warned that restraining ropes falsified results and could cause accidents, and recommended beginning on a sand hill. For steady sea breezes he named San Diego and Pine Island in Florida, noted that both lacked sand hills, and suggested that better sites might be found on the coast of South Carolina or Georgia [4].",
+    "The brothers then worked from published wind records. A machine flown as a kite needs a wind equal to its minimum flying speed, and they had calculated on about 18 miles per hour. The requirements were thus a frequent strong wind, open ground without trees, sand to soften landings, and hills for gliding. They wrote to the United States Weather Bureau, and Kitty Hawk on the Outer Banks of North Carolina was one of the promising places on its lists. A warm reply from the local weather station, and another from William Tate, the best-educated resident, settled the choice [9]. Privacy was welcome, but it was the wind table that led them there.",
+    "Isolation had costs. Kitty Hawk could be reached only by water, materials were hard to obtain, and the first glider was smaller than intended because suitable material could not be obtained. The design area of 200 square feet became 165 [1]. The brothers camped in a tent in 1900 and in 1901 put up a plain wooden shed of 16 by 25 feet near the Kill Devil Hills, four miles to the south, with end walls that hinged upward to form awnings [1].",
+    "The relationship with Chanute that began with the letter of May 1900 was important in several ways. He offered criticism, literature, introductions and later the loan of assistants, and he visited the camp in each of the next three autumns or summers. Wilbur's opening statement of principle, that he made no secret of his plans because he expected no profit from the first flying machine, and that the problem was too great for one man to solve alone in secret [3], also deserves notice. Within three years the brothers had applied for a patent, and within ten they were defending it in court. The change has often been held against them. It is fairer to say that in 1900 they had nothing to protect, and did not expect to."
+   ]
+  },
+  {
+   "heading": "The glider of 1900",
+   "blocks": [
+    "The first full-size machine followed Chanute's braced biplane of 1896 in structure, with three alterations that Wilbur listed: the front cross-member was moved to the extreme leading edge, all cross-pieces and ribs were enclosed in the cloth, and the wires were rearranged so that the whole truss could be tightened by shortening only two of them [1]. In control it was entirely different. The pilot lay prone, so that about one square foot of his body faced the wind instead of five, at a saving that Wilbur put at half a horsepower. The wings could be warped. There was no tail. A small horizontal surface stood ahead of the wings, and was intended both to steer in pitch and to counteract the wandering of the centre of lift on the main surfaces [1].",
+    {
+     "table": {
+      "caption": "The first Wright aircraft compared with the gliders they knew. Areas in the first three rows as quoted by Wilbur Wright; other published figures for the Wright machines differ slightly [1, 5, 8]",
+      "head": [
+       "Machine",
+       "Span (ft)",
+       "Wing area (sq ft)",
+       "Empty weight (lb)",
+       "Camber",
+       "Control"
+      ],
+      "rows": [
+       [
+        "Lilienthal normal glider",
+        "about 22-23",
+        "151",
+        "about 44",
+        "about 1 in 18-20",
+        "Body movement"
+       ],
+       [
+        "Pilcher Hawk type",
+        "not given",
+        "165",
+        "not given",
+        "not given",
+        "Body movement"
+       ],
+       [
+        "Chanute-Herring biplane, 1896",
+        "16",
+        "134",
+        "23",
+        "about 1 in 10",
+        "Body movement, sprung tail"
+       ],
+       [
+        "Wright kite, 1899",
+        "5",
+        "about 11",
+        "not given",
+        "slight",
+        "Warping, moving upper wing"
+       ],
+       [
+        "Wright glider, 1900",
+        "17.5",
+        "165",
+        "52",
+        "1 in 22",
+        "Warping, front elevator"
+       ],
+       [
+        "Wright glider, 1901",
+        "22",
+        "308 (290 by other accounts)",
+        "98",
+        "1 in 12, later reduced",
+        "Warping, front elevator"
+       ]
+      ]
+     }
+    },
+    "Assembled at Kitty Hawk in early October, it disappointed at once in one respect. According to the Lilienthal table the machine with a man aboard should have been supported in a wind of about 21 miles per hour at an angle of 3 degrees. The arithmetic can be reproduced: with the customary pressure constant of 0.005 pounds per square foot at one mile per hour, an area of 165 square feet and a tabulated ratio of 0.545, the lift at 21 miles per hour is 0.005 × 165 × 441 × 0.545, or 198 pounds, which matches a 52-pound machine and a pilot of about 145. In fact a wind of about 25 miles per hour was needed, and the angle was nearer 20 degrees than 3 [1].",
+    "The plan of practising by the hour, moored in a moderate wind, therefore collapsed. Most of the flying was done with the machine as an unmanned kite, worked by cords from the ground. This produced something new. The brothers loaded the kite with known weights and measured the pull on the line, so that they had lift and total resistance for a full-size aircraft. As far as they knew, nobody had done this before. The resistance was encouragingly small: 8.5 pounds of pull while supporting 52 pounds, which was less than had been predicted for the framework alone [1].",
+    "On one day in October, on the slope of the big Kill Devil Hill, Wilbur made about a dozen free glides into a wind of 14 miles per hour. Two helpers launched the machine by its wing tips, and he found that he could land lying down at more than 20 miles per hour without injury. The season gave about two minutes of piloted gliding in place of the hours intended [1]. It was nevertheless enough to support five conclusions, of which two mattered most: a front surface moved by the pilot controlled pitch promptly, and twisting the wings was a quicker and more effective way of holding lateral balance than moving the body. Other writers have been more cautious, noting that the warping was hardly tested in free flight that year [7]."
+   ]
+  },
+  {
+   "heading": "The glider of 1901 and the reversal of the centre of pressure",
+   "blocks": [
+    "For the second season the brothers tried to buy lift with size and curvature. The area was raised to 308 square feet, about twice that of the machines Lilienthal and Chanute had thought safe, and the camber was increased from 1 in 22 to 1 in 12, the value to which Lilienthal's table applied [1]. The party at Kill Devil Hills included Huffaker, lent and paid by Chanute, and George Spratt, a young man with medical training who had studied the behaviour of curved surfaces. Chanute himself came for a week in August [1, 2].",
+    "On 27 July, the first day of trials, the machine would not glide properly until the pilot lay nearly a foot behind the calculated position, and then it needed the full movement of the front elevator to prevent it from either diving or rearing. Twice it lost all headway in the air, the situation that had been so dangerous for Lilienthal. Each time it settled flat to the ground with the elevator hard over, which persuaded the brothers that a surface in front was safer than a tail [2]. The glides reached more than 300 feet, but the control was worse than in the previous year, and the reason was not obvious.",
+    "The explanation lay in the movement of the centre of pressure, the point where the total air force acts. On a flat plate it moves steadily forward as the angle to the wind is reduced. The front elevator had been designed on the assumption that a curved wing behaved in the same way. On a deeply curved wing, however, the forward movement stops at some small angle and reverses, because the air begins to strike the upper side of the leading edge. A wing pitched slightly down then receives a force further back that pitches it down still more. Huffaker and Spratt had suggested the possibility during assembly, and the brothers had at first thought their profile guarded against it [2].",
+    "They settled the matter by an experiment of some elegance. They removed the upper wing and flew it alone as a kite. In a light wind, at a large angle, it pulled upward on its rear cord; in a stronger wind and at a smaller angle it pulled horizontally; in a still stronger wind it pulled downward, which showed that the centre of pressure had passed behind the centre of gravity. The ribs were then braced to flatten the curve, and the old quality of control returned. Glides of 366 and 389 feet followed, and flights were made in winds of up to about 27 miles per hour [2]. The affair is a compact demonstration of method: a symptom, a rival hypothesis from colleagues, a test that isolated one component, and an adjustable structure that let the cure be applied in the field.",
+    "Warping now showed a defect of its own. In free flight the machine sometimes turned the wrong way. The wing with the greater angle was supposed to rise and the machine to turn toward the low side; instead, the wing with the greater angle met more resistance, lagged, lost speed and even sank [1]. Kite tests could not have revealed this, because a tethered machine is not free to swing. The effect is now called adverse yaw. Modern analysis attributes it partly to the extra drag that accompanies extra lift and partly to the rolling motion itself, which tilts the lift backward on the rising wing and forward on the falling one [12]. Without a vertical surface of any kind the glider had nothing to resist it. The brothers left North Carolina with the principle on which their whole programme rested in doubt."
+   ]
+  },
+  {
+   "heading": "One third of the lift: a reconstruction",
+   "blocks": [
+    "The disappointment most often quoted from 1901 is numerical. The machine and pilot together weighed 240 pounds. By calculation a wind of 17 miles per hour should have carried them at 3 degrees. In practice that wind would not support even the empty glider, 100 pounds, at that angle, and Wilbur estimated the lift at scarcely one third of the calculated amount [1]. The equation in use was as follows.",
+    {
+     "eq": "L = k · S · V² · c",
+     "where": "L is the lift in pounds, k the pressure on one square foot of flat plate at one mile per hour (the Smeaton coefficient), S the area in square feet, V the wind speed in miles per hour, and c the lift ratio from Lilienthal's table"
+    },
+    "Speaking in Chicago on 18 September 1901, before his own measurements were complete, Wilbur offered four explanations: the anemometer read nearly 15 per cent too high; the coefficient 0.005 was too large by at least 20 per cent; Lilienthal's ratio of 0.545 at 3 degrees was nearly 50 per cent greater than his own recent tests indicated; and two superposed wings gave less lift per square foot than one [1, 2]. The first three can be multiplied through.",
+    {
+     "table": {
+      "caption": "Reconstruction of the 1901 lift estimate at an indicated wind of 17 mph and an angle of 3 degrees, area 308 sq ft; inputs from Wilbur Wright's 1901 lecture, products calculated here [1, 11]",
+      "head": [
+       "Step",
+       "Value used",
+       "Lift (lb)",
+       "Share of original"
+      ],
+      "rows": [
+       [
+        "Original calculation",
+        "k = 0.005, V = 17, c = 0.545",
+        "243",
+        "100%"
+       ],
+       [
+        "True wind speed",
+        "V = 17 / 1.15 = 14.8",
+        "183",
+        "76%"
+       ],
+       [
+        "Smeaton coefficient reduced by 20%",
+        "k = 0.004",
+        "147",
+        "60%"
+       ],
+       [
+        "Lilienthal ratio reduced",
+        "c = 0.545 / 1.5 = 0.363",
+        "98",
+        "40%"
+       ],
+       [
+        "Same, with the later value of k",
+        "k = 0.0033",
+        "81",
+        "33%"
+       ]
+      ]
+     }
+    },
+    "The result is instructive. No single error is dramatic, but they all act in the same direction, and because speed enters as a square a 15 per cent error in the wind gauge costs almost a quarter of the lift. Before any allowance for the interference of the two wings, the estimate falls to about 98 pounds, just below the weight of the empty machine, and with the value of the coefficient that the brothers soon adopted it falls to one third, exactly the shortfall reported. This does not prove that each correction was right. It shows that the shortfall needed no mysterious cause.",
+    "Two cautions should be added. Modern accounts, including NASA's teaching material, stress a further factor: Lilienthal's data described short wings of roughly elliptical outline, and could not simply be transferred to the longer rectangular wings of the Wrights [11]. Moreover Wilbur himself reported that the discrepancy seemed much less marked when the machine was gliding than when it was held in the wind near the ground [2]. This suggests that part of the problem lay in the kite tests, in which the wind close to the surface was slower and more disturbed than the gauge showed.",
+    "The same lecture contained good news that is less often quoted. Lift alone does not decide how far a glider travels; the ratio of lift to resistance does. From the measured slope of the glides Wilbur calculated a total resistance of 40 pounds at 24 miles per hour for a weight of 240 pounds, a ratio of 6 to 1. The power needed to overcome 40 pounds at 35.2 feet per second is 1,408 foot-pounds per second, or 2.6 horsepower; he gave about 2⅓. He thought that an engine of 6 horsepower weighing 100 pounds would be enough for a powered machine, and that such engines were entirely practicable [2]. The glider was deficient in lift but aerodynamically efficient by the standards of the time."
+   ]
+  },
+  {
+   "heading": "Assessment and debate",
+   "blocks": [
+    "The brothers' mood at the end of August 1901 is part of the legend. On the journey home Wilbur is said to have told Orville that man would not fly in a thousand years. The remark reaches us through an authorised biography written long afterwards [7], and its wording cannot be checked. The documents of the time are less theatrical. The lecture delivered only a few weeks later is confident in tone, claims improvements in control and efficiency, and announces a new series of measurements already in progress [2]. Discouragement was probably real, but it lasted for days rather than months, and Chanute's invitation to speak did much to end it by obliging Wilbur to put the evidence in order.",
+    "How original was the control idea? The principle of altering the angle of the wing tips had been noticed by others who watched birds, and separate movable surfaces for lateral balance appear in several earlier proposals. The issue later occupied the courts for years. Two points are reasonably secure. First, the documents show no debt to an earlier device, and the brothers' own route from birds, through gears, to the twisted truss is coherent and partly recorded at the time [3, 5]. Second, what distinguished them was not the bare idea of tilting wing tips but its adoption as the governing requirement of a design, tested first on a kite and then at full size.",
+    "Biographers also disagree about the division of labour. Wilbur wrote in the first person singular in 1899 and early 1900, made all the free glides of 1900, conducted the correspondence and gave the lecture. James Tobin concludes that he was the leader from beginning to end [7]. The brothers always claimed equal credit, and after 1900 the letters say \"we\". Orville's part in the arguments, as Wilbur's own testimony about the kite indicates, was continuous even when Wilbur did the building [5]. Since the two lived in one house and settled most questions by talking, the record will never show who first said what, and the historian who needs a single inventor has to supply one.",
+    "Finally, the period raises a question about the use of authority. The brothers began, in their own words, with \"absolute faith in the existing scientific data\" and were driven to doubt one thing after another [1]. That was not contempt for their predecessors. In the same lecture that questioned Lilienthal's numbers, Wilbur said that Lilienthal had probably made the greatest contribution to the problem of flight that any one man had ever made [2]. What failed them in 1901 was not a bad authority but the practice of combining numbers from different sources without knowing the conditions under which each had been obtained. The remedy was to generate a complete and consistent set of their own, and that work, begun with a wheel mounted on a bicycle in the autumn of 1901, is the subject of the next chapter."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Wing warping",
+   "def": "Control in roll by twisting the wing structure so that the tips on the two sides meet the air at different angles."
+  },
+  {
+   "term": "Lateral balance",
+   "def": "The Wrights' expression for keeping an aircraft level in roll, that is, about its fore-and-aft axis."
+  },
+  {
+   "term": "Forward elevator (canard)",
+   "def": "A movable horizontal surface placed ahead of the wings to control pitch."
+  },
+  {
+   "term": "Smeaton coefficient",
+   "def": "The pressure of air on one square foot of flat plate facing a wind of one mile per hour, traditionally taken as about 0.005 pounds."
+  },
+  {
+   "term": "Centre of pressure reversal",
+   "def": "The backward movement of the centre of lift on a strongly curved wing when the angle to the air falls below a critical value."
+  },
+  {
+   "term": "Adverse yaw",
+   "def": "The tendency of an aircraft to swing its nose away from the intended turn when one wing is given more lift than the other."
+  },
+  {
+   "term": "Drift",
+   "def": "The nineteenth-century term for the resistance of a lifting surface, now called drag."
+  },
+  {
+   "term": "Anemometer",
+   "def": "An instrument that measures wind speed, in this case a hand-held gauge counting the turns of a small windmill."
+  },
+  {
+   "term": "Automatic stability",
+   "def": "The tendency of an aircraft to return to balanced flight after a disturbance without action by the pilot."
+  }
+ ],
+ "check": [
+  {
+   "q": "Which part of the flying problem did Wilbur Wright consider unsolved in 1901?",
+   "a": "Balancing and steering the machine in flight",
+   "wrong": [
+    "Building wings that could support a man's weight",
+    "Constructing an engine light enough to fly",
+    "Finding a fabric that air could not penetrate"
+   ],
+   "why": "He judged wings and engines to be already solved to a certain extent, and said that once balance and steering were worked out other difficulties would be minor."
+  },
+  {
+   "q": "Why does wing warping remain effective on larger aircraft when weight shift does not?",
+   "a": "Its restoring force comes from the air and grows with wing size and speed, as the disturbance does",
+   "wrong": [
+    "It needs no effort from the pilot at any size",
+    "It moves the engine as well as the pilot",
+    "It removes the need for a pitch control"
+   ],
+   "why": "A pilot's mass and reach are fixed, whereas the moment from warping scales with area, span and the square of speed."
+  },
+  {
+   "q": "How did the brothers show that the centre of pressure reversed on their 1901 wing?",
+   "a": "They flew the upper wing alone as a kite and watched the direction of pull on a cord",
+   "wrong": [
+    "They floated a scale model in a water channel",
+    "They asked the Weather Bureau to measure it",
+    "They photographed smoke passing over the wing"
+   ],
+   "why": "As the wind strengthened and the angle fell, the cord went from an upward pull to a downward pull, so the force had moved behind the centre of gravity."
+  },
+  {
+   "q": "If an anemometer reads 15 per cent too high, by about how much does it inflate the calculated lift?",
+   "a": "About 32 per cent",
+   "wrong": [
+    "About 7 per cent",
+    "About 15 per cent",
+    "About 60 per cent"
+   ],
+   "why": "Lift depends on the square of speed, and 1.15 × 1.15 is 1.32; the true lift is therefore about 76 per cent of the calculated value."
+  }
+ ],
+ "discussion": [
+  "The Wrights chose an aircraft that would not right itself, on the ground that a skilled pilot could do better. In what circumstances is it wise to design a system that depends on constant human skill?",
+  "Much of the evidence for 1899 comes from patent litigation. How should historians use testimony that is detailed, sworn and self-interested?",
+  "Would a well-funded institution have been more or less likely than two shopkeepers to identify control as the central problem?"
+ ],
+ "sources": [
+  {
+   "title": "Orville and Wilbur Wright, The Early History of the Airplane",
+   "publisher": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/cache/epub/25420/pg25420.txt"
+  },
+  {
+   "title": "Wilbur Wright, Some Aeronautical Experiments (1901), Smithsonian Report version, transcription",
+   "publisher": "Mississippi State University, Invention and Aviation History archive",
+   "url": "https://invention.psychology.msstate.edu/i/Wrights/library/Aeronautical.html"
+  },
+  {
+   "title": "Wilbur Wright to Octave Chanute, 13 May 1900",
+   "publisher": "Mississippi State University, Invention and Aviation History archive",
+   "url": "https://invention.psychology.msstate.edu/i/Wrights/library/Chanute_Wright_correspond/May13-1900.html"
+  },
+  {
+   "title": "Octave Chanute to Wilbur Wright, 17 May 1900",
+   "publisher": "Mississippi State University, Invention and Aviation History archive",
+   "url": "https://invention.psychology.msstate.edu/i/Wrights/library/Chanute_Wright_correspond/May17-1900.html"
+  },
+  {
+   "title": "Tom D. Crouch, The Experiments of 1899: Wilbur and Orville Wright Fly a Kite",
+   "publisher": "U.S. Centennial of Flight Commission (archived site)",
+   "url": "https://centennialofflight.net/wbh/1899.html"
+  },
+  {
+   "title": "Information, Please: Wilbur Wright's letter to the Smithsonian, 30 May 1899",
+   "publisher": "Wright Brothers Aeroplane Company",
+   "url": "https://www.wright-brothers.org/History_Wing/Wright_Story/Inventing_the_Airplane/Inkling_of_Idea/More_Info.htm"
+  },
+  {
+   "title": "Wright brothers",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wright_brothers"
+  },
+  {
+   "title": "Wright Glider",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wright_Glider"
+  },
+  {
+   "title": "The Wright Brothers at Kitty Hawk",
+   "publisher": "Smithsonian National Air and Space Museum",
+   "url": "https://airandspace.si.edu/stories/editorial/wright-brothers-kitty-hawk"
+  },
+  {
+   "title": "Wright Cycle Company",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wright_Cycle_Company"
+  },
+  {
+   "title": "Lift Equation of the 1900s",
+   "publisher": "NASA Glenn Research Center",
+   "url": "https://www.grc.nasa.gov/WWW/K-12/airplane/wrights/liftold.html"
+  },
+  {
+   "title": "Adverse yaw",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Adverse_yaw"
+  }
+ ]
+}

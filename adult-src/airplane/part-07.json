@@ -1,0 +1,358 @@
+{
+ "n": 7,
+ "title": "Measurement and Control: The Wright Wind Tunnel and the Glider of 1902",
+ "when": "1901 – 1902",
+ "abstract": "In the autumn of 1901 Wilbur and Orville Wright stopped flying and began to measure. This chapter uses their letters to Octave Chanute, including the raw readings they sent him in early 1902, to examine what they built, what they found, and how the results entered the glider of 1902. The main argument is that the wind tunnel's value lay in the design of its balances, which compared forces instead of measuring them, and in a programme that varied one feature at a time. A recalculation from the original data shows that Lilienthal's table was nearly right for a wing of his own shape and badly misleading for others. The familiar statement that the Smeaton coefficient was wrong is correct but incomplete, since the brothers' own preferred value depended on which wind speed was meant. The second half follows the control problem of 1902, in which a fixed tail made a known fault worse and a movable rudder linked to the wing warping cured it, giving command in pitch, roll and yaw.",
+ "sections": [
+  {
+   "heading": "From doubt to a test",
+   "blocks": [
+    "When Wilbur Wright spoke to the Western Society of Engineers in Chicago in September 1901, he could say that the glider of that summer had lifted scarcely a third of the calculated weight, and could list several possible reasons [1]. He could not say which was right. Three quantities had been multiplied together: a pressure constant inherited from the eighteenth century, a table of ratios measured by Otto Lilienthal, and a wind speed read from a hand-held instrument. A failure in flight could not separate them. What was needed was a test in which some of the unknowns cancelled out.",
+    "The first attempt, reported to Chanute on 6 October 1901, used a bicycle wheel mounted horizontally. A curved surface of 8 by 18 inches and a flat plate of 8 by 12 inches, two-thirds as large, were fixed to the rim so that the wind turned them in opposite directions. If Lilienthal's table was correct, the curved surface should have balanced the plate at an angle of 5 degrees. In a natural wind the readings were useless. The brothers therefore carried the wheel on a spar in front of a bicycle and rode at 12 to 15 miles per hour in nearly calm air, first one way and then the other. Balance came at 18 degrees, not 5 [2].",
+    "That looked like a verdict against Lilienthal, and at first Wilbur took it as one. He told Chanute that he was now absolutely certain the table was seriously in error, though less so than he had supposed. In the same letter, however, he reported something that would prove more important. Re-examining the Kitty Hawk figures, he had traced a large part of the discrepancy to the use of 0.005 for the pressure constant, or 0.13 in metric units. Langley's experiments gave about two-thirds of that, and so did those of the Weather Bureau and of William Dines in England. He saw no good reason for using more than 0.0033 [2].",
+    "He also described a second apparatus. A fan turning at 4,000 revolutions per minute blew air through a square trough that kept the current straight. In it stood a small vane carrying a flat plate on one side and a curved one on the other, each 1 by 3.25 inches. The vane settled at an angle that showed how much less inclination the curve needed to equal the lift of the plate. By turning the vane over and repeating the reading, the brothers eliminated errors due to unevenness of the current [2]. The device was crude, but it already contained the two principles of what followed: a controlled stream of air, and a null or balance method in which the thing measured is compared with a standard in the same stream at the same moment."
+   ]
+  },
+  {
+   "heading": "The tunnel and its balances",
+   "blocks": [
+    "By mid-October the trough had become a covered box with a glass top, and the improvised vane had been replaced by an instrument designed for the purpose [3]. The final tunnel was about six feet long, and the systematic tests lasted from October to December [12]. Wind tunnels were not new; several had been built in Europe since the 1870s. What was new was their use to produce a consistent set of design data for wings.",
+    "The hardest part was the air. A fan produces a swirling, pulsating stream. The flow was straightened by the means that Étienne-Jules Marey had used in his smoke photographs, which Chanute had shown them, and the speed was estimated at about 40 feet per second, or 27 miles per hour [3]. The brothers learned that even a person standing several feet downwind of an instrument in the open changed the reading according to which side he stood on [3]. Wilbur wrote in December that they had spent nearly a month obtaining a straight wind, and had finally produced a current whose direction did not vary by an eighth of a degree [5].",
+    "The lift balance deserves description, because it embodies the main idea. Two pairs of horizontal arms turned about the same two vertical axles, so that each pair and its crosspiece formed a parallelogram. One crosspiece carried the model wing, set at a chosen angle; because of the parallelogram the angle did not change when the arms swung, and it did not matter where along the wing the force acted. The other carried flat plates square to the wind. The lift of the model pushed the assembly to one side, and the pressure on the plates pulled it back into line with the wind. After an adjustment that returned the arms of the model to zero, the arms of the plates stood at an angle that was read from a protractor [3]. The balance of forces then gives the result at once.",
+    {
+     "eq": "L / R = sin θ,   so   c = (A_r / A) · sin θ",
+     "where": "L is the lift of the model, R the pressure on the reference plates, θ the angle read from the pointer, A_r the area of the reference plates, A the area of the model, and c the lift of the model as a fraction of the pressure on an equal flat plate facing the wind"
+    },
+    "Both L and R are proportional to air density and to the square of the speed, so both quantities vanish from the ratio. The brothers needed to know neither the exact speed nor the disputed pressure constant. In the final form of the instrument the plates had an area of 8 square inches, one-third more than the usual model of 6, so that the pointer would stay on the scale for strongly lifting surfaces [6]. A second balance, used for the final measurements of the direction of the force, gave the ratio of drag to lift [7].",
+    "A worked example from Wilbur's own instructions to Chanute shows the reduction. For surface number 1 at 12.5 degrees the pointer read 15 degrees. The sine of 15° is 0.2588; adding one-third gives 0.345. The square flat plate at that angle therefore lifted 34.5 per cent as much as it would have been pushed when facing the wind [6]. No measurement of speed, weight or force in pounds enters the calculation at any point.",
+    "Wilbur put the possible error of the tables at less than one part in twenty, and thought that about 2 per cent would cover the errors of mounting, reading and wind direction when surfaces were compared with one another. He distinguished these from what he called mere blunders, against which he wanted Chanute to check the arithmetic independently [5]. He also explained why the steel models were relatively thick, about 3 per cent of the width: a distortion too small to notice could spoil measurements of this delicacy [5]. These remarks show a clear understanding of the difference between random error, systematic error and mistake."
+   ]
+  },
+  {
+   "heading": "A programme of one variable at a time",
+   "blocks": [
+    "The brothers made between one and two hundred models from thin sheet steel, tested most of them quickly, and chose a few dozen for complete measurement [11]. Counts differ, with 30, 38 and nearly 50 all in print, because some authors count only the numbered single surfaces for which data survive and others include combinations of two or three [1, 11, 12]. Each selected surface was measured at 14 angles from 0 to 45 degrees on the lift balance and at 12 on the drag balance [6].",
+    "What made the series powerful was its structure. Models 1, 2 and 3 were flat plates of equal area with spans of one, four and six times their width. Models 4, 5 and 6 were square with circular curves of 1 in 12, 1 in 16 and 1 in 20. Models 7, 8 and 9 repeated the same three curves at a span of six widths. Models 10, 11 and 12 did so again with the highest point moved toward the front [11]. Any two neighbours differed in one respect only. Wilbur told Chanute that it had been a great advantage to measure systematic series rather than to work blindly on all sorts of shapes, since the general principles could be read directly from the charts [4].",
+    {
+     "table": {
+      "caption": "Lift ratio and best gliding angle for selected models, recalculated from the pointer readings and tangentials that Wilbur Wright sent to Chanute in January 1902; geometry from NASA [6, 11]",
+      "head": [
+       "Model",
+       "Shape",
+       "Span / width",
+       "Lift ratio at 5°",
+       "Lift ratio at 10°",
+       "Best gliding angle, surface alone",
+       "Equivalent lift / drag"
+      ],
+      "rows": [
+       [
+        "1",
+        "Flat",
+        "1",
+        "0.11",
+        "0.27",
+        "not listed",
+        "-"
+       ],
+       [
+        "3",
+        "Flat",
+        "6",
+        "0.32",
+        "0.61",
+        "not listed",
+        "-"
+       ],
+       [
+        "4",
+        "Arc, 1 in 12",
+        "1",
+        "0.35",
+        "0.52",
+        "about 12.4°",
+        "4.6"
+       ],
+       [
+        "7",
+        "Arc, 1 in 12",
+        "6",
+        "0.56",
+        "0.83",
+        "about 8°",
+        "7.1"
+       ],
+       [
+        "9",
+        "Arc, 1 in 20",
+        "6",
+        "0.51",
+        "0.84",
+        "about 6°",
+        "9.5"
+       ],
+       [
+        "12",
+        "Forward-peaked curve, 1 in 20",
+        "6",
+        "0.52",
+        "0.84",
+        "about 6°",
+        "9.5"
+       ]
+      ]
+     }
+    },
+    "Three findings stand out from the figures. The first is the effect of outline. At 5 degrees a flat strip six times as long as it is wide lifts almost three times as much as a square of the same area. Among curved surfaces the gain at that angle is smaller but still large. In modern terms the ratio of span to width, now called aspect ratio, controls how much of the wing suffers from the flow of air round its tips, and a low aspect ratio carries a heavy penalty in drag. Wilbur described the maximum lift as little altered by greater span, but as arriving at a smaller angle [4].",
+    "The second is the effect of curvature. A deep curve of 1 in 12 raised the lift slightly at small angles compared with 1 in 20, but its drag was considerably worse, so that the best glide was two degrees steeper. This was directly relevant to the glider of 1901, which had been built with the deep curve. The third concerns the position of the highest point. Moving it forward had a modest effect on lift but a valuable one on the behaviour of the centre of pressure, which reversed less violently, and thickening the front edge was better still in that respect [4]. The tests therefore bore on control as well as performance.",
+    "A more general rule emerged from tests of superposed and reshaped surfaces. Wilbur suspected that efficiency depended on the ratio of the maximum span to the area, and hardly at all on how the area was arranged behind that span. He concluded that two wings placed one above the other could be used to reduce the fore-and-aft depth of a machine without loss, but not its span [4]. This is close to a result that wing theory would confirm within two decades, namely that the drag caused by lift depends chiefly on the weight carried per unit of span. He reached it from steel strips a few inches long.",
+    "One surprise was tested by a separate experiment. The tables indicated that a square plate was pushed harder at 30 degrees than at 45, contrary to every earlier authority. To check, the brothers fixed two square plates to a vane at an angle of 80 degrees to each other. If their table was right, the vane should have been unable to point straight into the wind and should have swung over until one plate stood at a much larger angle than the other. It did so [1]. What they had found was the loss of lift beyond a critical angle, which would now be called stall. The test cost almost nothing, and used a different principle from the balance it was meant to check."
+   ]
+  },
+  {
+   "heading": "What was wrong with the old numbers?",
+   "blocks": [
+    "The usual summary is that Lilienthal's table was right and the Smeaton coefficient wrong. The letters allow a more exact statement. Wilbur's opinion of the table rose steadily. On 6 October it was seriously in error [2]. On 16 October he wrote that Lilienthal appeared very much nearer the truth than they had been disposed to think, though his machine's calculated lift was still about double what seemed reasonable, because of the constant [3]. By December he believed that Lilienthal was underestimated and would stand still higher when doubts about his discoveries had been cleared away [5].",
+    "The data support him. Model 31 copied Lilienthal's own profile and outline, a tapering elliptical wing with a span about 4.6 times its average width [7, 11]. The readings sent to Chanute give 26 degrees at an angle of 2.5 and 41 degrees at an angle of 5. Since this model had the same area as the plates, the lift ratio is simply the sine: 0.44 and 0.66. Lilienthal's table, according to the letter about the bicycle wheel, required 0.66 at 5 degrees, because a curved surface at that angle was to balance a plate two-thirds as large [2, 7]. The agreement is as close as either method allows. At 3 degrees interpolation gives about 0.48 against Lilienthal's 0.545, so that his values were somewhat high at the smallest angles, which is also what the brothers said.",
+    "The error was therefore largely one of transfer. A square or stubby surface with a similar curve gives far less. Model 4, square and curved 1 in 12, reaches only 0.35 at 5 degrees, about half of Lilienthal's figure. The two wings of the 1901 glider, with a span about three times their width and one above the other, lay between these cases. The brothers had used the right table for the wrong wing. The bicycle test had a similar flaw: its curved surface was only 2.25 times as long as it was wide, and its failure to match the table said as much about the shape of the model as about the table.",
+    "The pressure constant needs equal care. Its accepted value of 0.005 was too high. The modern figure, computed from air density and the drag of a flat plate, is close to 0.0033, and Wilbur's use of that number in October 1901 is rightly admired. But his reasoning was more complicated than the coincidence suggests. He recommended 0.0033 for speeds as indicated by their own type of anemometer, which he believed read about 10 per cent too high near 20 miles per hour. For true speeds he thought the Weather Bureau's figure of 0.004 the best available [3]. In January 1902 he told Chanute to compute glides with 0.004 [6], and he hoped at some later time to measure the constant himself [4]. The two values are nearly consistent with each other, since 0.004 divided by 1.1 squared is 0.0033.",
+    "The brothers did not, in short, discover the true constant in the tunnel. Their balance had been designed so that they did not need it there. They inferred it from other people's work and from full-size glides, and carried a reasonable uncertainty of some 20 per cent into the next design. Their real gain was to know the ratios for many shapes well enough that this single remaining uncertainty could be tolerated."
+   ]
+  },
+  {
+   "heading": "Scale, time and money",
+   "blocks": [
+    "Two limits on the work were not fully understood at the time. The first is scale. Flow over a wing depends on a quantity now called the Reynolds number, the product of speed and size divided by the kinematic viscosity of the air.",
+    {
+     "eq": "Re = V · l / ν",
+     "where": "V is the airspeed, l the width of the wing from front to back and ν the kinematic viscosity of air, about 1.5 × 10⁻⁵ m²/s"
+    },
+    "For a model 1 inch wide at 40 feet per second, or 12.2 metres per second, Re is 12.2 × 0.0254 / 0.000015, about 21,000. For the 1902 glider, with wings 5 feet wide and an airspeed of 19 miles per hour, or 8.5 metres per second, it is 8.5 × 1.52 / 0.000015, about 860,000. The full-size wing thus worked at about forty times the Reynolds number of the model. At very low values thin, sharply curved plates do comparatively well and thicker sections badly, so the tunnel tended to favour the thin wings that the brothers and many others then used. Wilbur noticed only that their full-size machines were as good as models of similar outline, and drew the comforting conclusion that the next would be too [7]. For thin wings it was sound enough. As a general guide to wing sections it later proved misleading.",
+    "The second limit was business. The experiments ended in December, when a period fixed in advance had expired, although questions remained open. At least two-thirds of Wilbur's time in the past six months, he said, had gone to aeronautics, and the shop needed attention [4]. Chanute, who understood both engineering and rich men, proposed approaching Andrew Carnegie for a stipend. Wilbur's reply was good-humoured and firm. A salary would be no objection if he gave up business altogether for science. To accept payment for part-time work would only encourage neglect of the shop, \"without bringing in enough to offset the damage resulting from a wrecked business\" [5].",
+    "The refusal had consequences. The brothers kept their independence, their priorities and, later, their secrecy. They also left the tables unpublished. Wilbur feared placing on Chanute the responsibility of printing them in a handbook before they had been tested by use, since every earlier experimenter in the field had made mistakes and one source of error might have escaped them [6]. In February he thought of publishing during the summer [7]. In 1908 the brothers still spoke of preparing the results for publication [1], and they did not do so in full. The most complete body of wing data in existence was for years a private asset."
+   ]
+  },
+  {
+   "heading": "The glider of 1902",
+   "blocks": [
+    "The third glider applied the results directly. NASA's account, following a letter to Chanute, says that its wing was not a copy of any single model but an average of the performance of numbers 9, 12 and 35 [11]. The wing area hardly changed from 1901. The outline changed completely.",
+    {
+     "table": {
+      "caption": "The three Wright gliders. Dimensions as given in modern accounts; area figures for 1901 vary between 290 and 308 sq ft [1, 12]",
+      "head": [
+       "Glider",
+       "Span (ft)",
+       "Width of wing (ft)",
+       "Span / width",
+       "Area (sq ft)",
+       "Empty weight (lb)",
+       "Camber",
+       "Vertical surface"
+      ],
+      "rows": [
+       [
+        "1900",
+        "17.5",
+        "about 5",
+        "3.5",
+        "165",
+        "52",
+        "1 in 20-22",
+        "None"
+       ],
+       [
+        "1901",
+        "22",
+        "7",
+        "3.1",
+        "290-308",
+        "98",
+        "1 in 12, flattened to about 1 in 19",
+        "None"
+       ],
+       [
+        "1902",
+        "32.1",
+        "5",
+        "6.4",
+        "305",
+        "112",
+        "1 in 20-24",
+        "Two fixed fins, then one movable rudder"
+       ]
+      ]
+     }
+    },
+    "The machine was finished at Kill Devil Hills on Friday 19 September, and two days later Wilbur reported nearly 50 cautious glides. One covered 140 feet at an angle of 7 degrees 10 minutes, with an airspeed of not more than 19 miles per hour and an angle to the air of about 7 degrees [8].",
+    "This gives a check on the whole chain of calculation. The machine and pilot weighed roughly 255 pounds. With 305 square feet and 19 miles per hour, the lift ratio required is 255 / (0.004 × 305 × 361), or 0.58, using the constant that Wilbur recommended for true speeds, and 0.70 with the lower one. Model 12, interpolated to 7 degrees, gives 0.67 for a single wing, and a biplane would give rather less. The prediction and the flight agree within the uncertainty of the speed. In 1901 they had differed by a factor of three. The estimate is rough, since the pilot's weight and the speed are known only approximately, but the improvement does not depend on fine margins.",
+    "Performance continued to improve with practice. On 23 September about 75 glides were made, and Wilbur judged the machine fully 3 degrees better than its predecessor [9]. When the season ended he gave the true minimum angle of descent as about six and a half degrees, which corresponds to a lift-to-drag ratio of about 8.8 [10]. The figure of 1901 had been about 6. Since the drag of the pilot, posts and wires was included, the wings themselves must have been better still."
+   ]
+  },
+  {
+   "heading": "The fixed tail, the spin and the rudder",
+   "blocks": [
+    "The new machine had a feature that reversed an earlier conclusion. In 1901 Wilbur had listed the elimination of tails among his findings. The wrong-way turning seen in that year's glides now persuaded the brothers to add two fixed vertical fins behind the wings. When the wing with the greater angle lagged and the nose began to swing, the fins, meeting the air at an angle, were expected to hold it straight. Early reports were enthusiastic. On 23 September Wilbur told Chanute that steering to right and left was now quite correct, with the machine always turning toward the low wing [9].",
+    "It was correct only part of the time. In some glides, when one wing dropped and the pilot warped to raise it, the machine slid toward the low side, the low wing slowed, and the glider swung round it and struck the sand while turning. The brothers called this well digging [12]. The mechanism can be reconstructed. A machine banked and not turning fast enough slips sideways toward its low wing. The slip brings the air against the side of the fixed fin, which turns the nose toward the low wing. That slows the low wing further relative to the high one. Warping to increase its angle adds drag on that same side, and slows it again. The remedy for the first fault thus fed the second. In 1908 the brothers said plainly that a fixed vertical vane had increased the trouble and made the machine absolutely dangerous [1].",
+    "The solution came in early October. Orville's diary for the night of 2 October records that he had \"studied out a new vertical rudder\" [12]. If the fin could be turned, the pilot could reduce or reverse the pressure on it when it was doing harm. The brothers then connected the rudder to the cradle at the pilot's hips that worked the warping, so that one movement operated both. The rudder turned so as to press against the side with less drag, balancing the unequal resistance of the warped wings [12]. The two fins became a single rudder.",
+    "The division of credit is reported by later writers as Orville's for the movable surface and Wilbur's for the connection. The contemporary record is thinner than the story, and the brothers claimed the result jointly. What matters technically is the understanding of function. Sailors steer with a rudder, and most aeronautical designers expected to do the same. In an aircraft the turn is made by banking, so that part of the lift pulls the machine round. The rudder serves to keep the nose aligned with the path. True controlled turns followed from 9 October [12].",
+    "With that change the machine could be controlled about all three axes: the front elevator for pitch, the warping for roll, the rudder for yaw. The application for a patent filed on 23 March 1903 described the glider and not a powered machine. The first version, which the brothers had written themselves, was rejected; with the help of an attorney the patent was granted on 22 May 1906. It claimed the setting of the wing tips at different angles by any suitable means, in combination with the rudder [12]. The breadth of that claim, which covered later hinged ailerons in American courts, made the solution of a gliding problem in 1902 the centre of a decade of litigation."
+   ]
+  },
+  {
+   "heading": "Practice, and how to judge the achievement",
+   "blocks": [
+    "The last ten days of the season contained more glides than all the weeks before. In two days the brothers made about 250, in winds of 9 to nearly 17 metres per second. The records were 622½ feet and 26 seconds [10]. They later gave the total as nearly 1,000 [1]; other estimates run from about 700 upward. At 10 to 15 seconds each, a thousand glides amount to three or four hours in the air between two men, comparable in a few weeks with what Lilienthal had accumulated in five years. An accident on 23 September had shown the need for it. Orville, attending to the warping for almost the first time, forgot the elevator; the machine reared up some 25 feet, slid off and was damaged, though he was unhurt [9].",
+    "Historians differ on the weight to give this season. Peter Jakab of the Smithsonian argues that the perfected glider of 1902 essentially represents the invention of the airplane [12]. On this view power was a remaining engineering task, and December 1903 a confirmation. The opposite case is that sustained flight had been the object from the start, that the propeller proved a research problem in its own right, and that no glider demonstrates the ability to stay up. The dispute turns on whether an invention is defined by its novel principle or by its complete performance, and it cannot be settled by more facts about 1902.",
+    "The control system also had limits that later accounts tend to pass over. Rigid coupling of rudder and warping was a compromise: it gave one fixed proportion between two actions that a pilot sometimes needs in different proportions. The brothers were to meet a further difficulty in tight circles, and did not entirely overcome it until 1905 [1]. Nor did the front elevator make the machine stable in pitch. What had been secured was sufficient control for a trained operator, which is less than safety and was nevertheless more than anyone else possessed.",
+    "It is equally easy to exaggerate the novelty of the method. Balances, tunnels, curved wings and parametric tests all had precedents. The distinctive feature was the closed loop. A discrepancy in flight led to a bench test, the test to a table, the table to a new machine, and the machine to a second discrepancy, this time in control, which was in turn traced and removed. The whole circuit took about fourteen months and was paid for by the sale and repair of bicycles. Before leaving camp in 1902 they were already at work on the general design of a new machine with a motor [1]. The numbers needed for its wings already existed. Those for its engine and propellers did not."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Null method",
+   "def": "A measuring technique in which an unknown quantity is balanced against a known one, so that common influences such as wind speed cancel out."
+  },
+  {
+   "term": "Aspect ratio",
+   "def": "The span of a wing divided by its average width, or more generally the square of the span divided by the area."
+  },
+  {
+   "term": "Parametric study",
+   "def": "A series of tests in which one design variable is changed at a time while the others are held constant."
+  },
+  {
+   "term": "Tangential",
+   "def": "The Wrights' term for the angle by which the resultant air force leans ahead of or behind the perpendicular to the wing chord."
+  },
+  {
+   "term": "Reynolds number",
+   "def": "A dimensionless quantity, speed times length divided by kinematic viscosity, that indicates whether flows at different scales are comparable."
+  },
+  {
+   "term": "Chord",
+   "def": "The straight line, or its length, from the leading edge to the trailing edge of a wing section."
+  },
+  {
+   "term": "Sideslip",
+   "def": "Motion of an aircraft partly sideways through the air, usually toward the lower wing in a bank."
+  },
+  {
+   "term": "Coordinated turn",
+   "def": "A banked turn in which roll and yaw are matched so that the aircraft neither slips inward nor skids outward."
+  },
+  {
+   "term": "Three-axis control",
+   "def": "Independent means of commanding rotation in pitch, roll and yaw."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why did the Wright lift balance not require an exact knowledge of the wind speed?",
+   "a": "It compared the model with flat plates in the same stream, so speed cancelled from the ratio",
+   "wrong": [
+    "The fan ran at a speed fixed by the Weather Bureau",
+    "Lift does not depend on the speed of the air",
+    "The speed was measured separately with an accurate anemometer"
+   ],
+   "why": "Both the lift of the model and the pressure on the plates vary with the square of speed, so their ratio, given by the sine of the pointer angle, is independent of it."
+  },
+  {
+   "q": "What did the test of model 31 show about Lilienthal's table?",
+   "a": "It was nearly correct for a wing of his own profile and outline",
+   "wrong": [
+    "It was wrong by a factor of three for every wing",
+    "It applied only to flat plates",
+    "It understated lift at all small angles"
+   ],
+   "why": "The recalculated ratio at 5 degrees is 0.66, the same as Lilienthal's; the error came from applying the table to wings of different shape."
+  },
+  {
+   "q": "Why did the fixed fins of the 1902 glider sometimes make matters worse?",
+   "a": "In a sideslip they turned the nose toward the low wing, which slowed that wing further",
+   "wrong": [
+    "They were too heavy and moved the centre of gravity back",
+    "They blocked the air reaching the front elevator",
+    "They stopped the wings from being warped at all"
+   ],
+   "why": "The slip pressed air on the side of the fin; the low wing lost speed and warping added more drag to it, so the machine swung round it into the sand."
+  },
+  {
+   "q": "A glider descends at a minimum angle of 6.5 degrees in still air. What is its approximate lift-to-drag ratio?",
+   "a": "About 8.8",
+   "wrong": [
+    "About 3.6",
+    "About 6.5",
+    "About 15"
+   ],
+   "why": "The ratio is 1 divided by the tangent of the glide angle, and tan 6.5° is about 0.114."
+  }
+ ],
+ "discussion": [
+  "The Wrights withheld their tables partly from caution and partly, later, from commercial interest. What obligations, if any, did they have to the field from which they had received so much?",
+  "Is the invention of the airplane better dated to October 1902 or December 1903? What definition of invention does each answer assume?",
+  "Wilbur refused outside funding because it might distort his commitments. How far does his argument apply to research today?"
+ ],
+ "sources": [
+  {
+   "title": "Orville and Wilbur Wright, The Early History of the Airplane",
+   "publisher": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/cache/epub/25420/pg25420.txt"
+  },
+  {
+   "title": "Wilbur Wright to Octave Chanute, 6 October 1901",
+   "publisher": "Mississippi State University, Invention and Aviation History archive",
+   "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1901/Oct6-1901.html"
+  },
+  {
+   "title": "Wilbur Wright to Octave Chanute, 16 October 1901",
+   "publisher": "Mississippi State University, Invention and Aviation History archive",
+   "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1901/Oct16-1901.html"
+  },
+  {
+   "title": "Wilbur Wright to Octave Chanute, 15 December 1901",
+   "publisher": "Mississippi State University, Invention and Aviation History archive",
+   "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1901/Dec15-1901.html"
+  },
+  {
+   "title": "Wilbur Wright to Octave Chanute, 23 December 1901",
+   "publisher": "Mississippi State University, Invention and Aviation History archive",
+   "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1901/Dec23-1901.html"
+  },
+  {
+   "title": "Wilbur Wright to Octave Chanute, 5 January 1902 (with lift and tangential data)",
+   "publisher": "Mississippi State University, Invention and Aviation History archive",
+   "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1902/Jan5-1902.html"
+  },
+  {
+   "title": "Wilbur Wright to Octave Chanute, 7 February 1902 (with further data)",
+   "publisher": "Mississippi State University, Invention and Aviation History archive",
+   "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1902/Feb7-1902.html"
+  },
+  {
+   "title": "Wilbur Wright to Octave Chanute, 21 September 1902",
+   "publisher": "Mississippi State University, Invention and Aviation History archive",
+   "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1902/Sep21-1902.html"
+  },
+  {
+   "title": "Wilbur Wright to Octave Chanute, 23 September 1902",
+   "publisher": "Mississippi State University, Invention and Aviation History archive",
+   "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1902/Sep23-1902.html"
+  },
+  {
+   "title": "Wilbur Wright to Octave Chanute, 3 November 1902",
+   "publisher": "Mississippi State University, Invention and Aviation History archive",
+   "url": "https://invention.psychology.msstate.edu/inventors/i/Wrights/library/Chanute_Wright_correspond/1902/Nov3-1902.html"
+  },
+  {
+   "title": "Wright 1901 Wind Tunnel Models",
+   "publisher": "NASA Glenn Research Center",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wind-tunnel-models/"
+  },
+  {
+   "title": "Wright brothers",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wright_brothers"
+  }
+ ]
+}
