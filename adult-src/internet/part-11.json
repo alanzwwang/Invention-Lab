@@ -1,0 +1,324 @@
+{
+ "n": 11,
+ "title": "Browsers as Platforms: Standards, Performance and Antitrust in the Commercial Web, 1993-2020",
+ "when": "1993 – 2000s",
+ "abstract": "The browser began as a reading program and became one of the most contested pieces of software in the world. This chapter asks how that happened, and what decided the contest. It follows NCSA Mosaic from a publicly funded laboratory to the companies that copied its approach, and then examines how features introduced by single vendors, among them inline images, cookies and scripting, became the common language of the Web. A section on performance shows why the original transfer protocol suited pages of many parts badly. The central case is the rivalry between Netscape and Microsoft, for which litigation left unusually detailed evidence, including usage data that permit a simple test of the effect of distribution agreements. The argument is that control of distribution mattered more than quality once quality had become comparable, and that formal standards worked best when they recorded agreements already forced by competition. The chapter closes with the later concentration of the market around one engine.",
+ "sections": [
+  {
+   "heading": "Mosaic: from research software to general product",
+   "blocks": [
+    "NCSA Mosaic was not the first browser, nor the first with a graphical interface, nor the first for Microsoft Windows. ViolaWWW and Erwise preceded it on Unix workstations, and Cello on Windows. It was written at the National Center for Supercomputing Applications (NCSA) of the University of Illinois by Marc Andreessen, then a student, and Eric Bina, a staff programmer, after a colleague had demonstrated ViolaWWW to their group [1]. The first public test version for the X Window System appeared on 23 January 1993 and version 1.0 on 21 April. Versions for Windows and the Macintosh followed during the year.",
+    "Contemporaries and historians agree that it changed the Web's public, but its features were for the most part already known. Three differences account for the effect. It displayed pictures in the same window as text. It was available on the three main types of desktop computer, so that an author could assume a similar view for most readers. And it was maintained by an institution. Mosaic has been described as the first browser to be built and supported by full-time programmers, which made it reliable and simple for a novice to install [1]. Enthusiasts had written the earlier programs, and most of them had moved to other work.",
+    "NCSA already had experience of this kind of distribution, since it had given away communications software for personal computers in the 1980s. The centre now received bug reports and requests by electronic mail and issued new versions quickly. By the middle of 1994 copies were being taken at a rate of about 50,000 a month [1]. The second Unix release, in November 1993, supported forms, by which a reader could send typed information to a server. The step deserves more notice than it usually receives. With forms, a page could be the front of a program, and ordering, searching and registration became possible.",
+    "The university kept ownership. Use was free for non-commercial purposes, the source code of the Unix version could be inspected, and companies had to buy a licence. The commercial rights were later handled by a firm named Spyglass. Mosaic was therefore never open source in the present sense [1], and this fact shaped what followed, since its authors could leave the university but could not take the program with them."
+   ]
+  },
+  {
+   "heading": "Inline images and the politics of a tag",
+   "blocks": [
+    "In February 1993 Andreessen wrote to the developers' mailing list proposing an optional element that would insert an image into a page, with the address of the picture as its argument. The discussion that followed is one of the best documented small decisions in the history of the Web. Berners-Lee preferred to extend the existing link element, which would have left the reader's software free to decide how an image was shown. Tony Johnson, author of the Midas browser, asked for a textual alternative for readers who could not see pictures. Others feared a separate element for every kind of medium [3].",
+    "Andreessen's message was less a question than an announcement, because he and Bina had already decided to include the feature [3]. Mosaic was distributed, authors used the element, and other browsers had to support it in order to display their pages. The element became part of the formal definition of HTML in 1995. The better argued alternatives arrived after the installed base.",
+    "The episode displays a mechanism that recurred for a decade. A standard for documents has two sets of adherents, authors and browser makers, and each is influenced by what the other already does. The first widely distributed implementation therefore has an advantage that later argument can seldom overcome. The process is fast and tests ideas in use. It also makes temporary omissions permanent. Text alternatives for images were requested in the first discussion but remained optional in practice for years, with lasting consequences for blind readers.",
+    "The image element had an economic effect that its author did not discuss. A picture is fetched by a separate request from whatever address the page names, and that address may belong to a third party. Advertising networks and usage counters were built on this property. A small technical convenience, the right to include parts from elsewhere, became the basis for an industry of measurement."
+   ]
+  },
+  {
+   "heading": "Public money and the question of credit",
+   "blocks": [
+    "NCSA was one of the centres supported by the National Science Foundation, and part of the money for its new projects came through the High Performance Computing Act signed on 9 December 1991. The act authorised about 600 million dollars for high-performance computing and a national research network [7]. Its principal sponsor was Senator Al Gore, who had taken up the subject after a 1988 report by a committee under Leonard Kleinrock. Andreessen later said of Mosaic that if it had been left to private industry 'it wouldn't have happened', at least not until years later [7].",
+    "Two claims should be separated. That federal funds paid for the institution in which Mosaic was written is a matter of record. That Mosaic would not otherwise have existed is a counterfactual. Several browsers had been written in 1992 without the act, and commercial interest was increasing. What public support plausibly added was time and quality: salaried programmers, three platforms at once and no requirement to charge. The act did not name browsers, and no one in Congress foresaw one. It is an example of support for a capability with an unplanned product.",
+    "The political sequel is well known and generally misreported. In a television interview in 1999 Gore said that he 'took the initiative in creating the Internet' [7]. The words were easily mocked and were soon replaced in circulation by the claim that he had invented it, which he did not say. Vint Cerf and Bob Kahn publicly defended his record as a legislator. A careful statement would be that he had no part in the technical design and an important one in the funding of its expansion."
+   ]
+  },
+  {
+   "heading": "Netscape and the economics of a nearly free product",
+   "blocks": [
+    "Andreessen left Illinois and in April 1994 founded a company with Jim Clark, formerly of Silicon Graphics, and with capital from the firm Kleiner Perkins. Many of the Mosaic programmers joined. They wrote a new browser that shared no code with the old [1]. A test version was issued on 13 October 1994, and in November the firm changed its name from Mosaic Communications to Netscape Communications to avoid a dispute over the trademark [4]. The first full version of Netscape Navigator appeared in December.",
+    "One early improvement was well matched to its users. Navigator showed text and pictures as they arrived and did not wait for a page to be complete, so that a reader with a slow modem had something to read within seconds. The total time was unchanged, but the delay that mattered to the reader was shorter. By early 1995 the program was reported to hold about three-quarters of the market [4, 12].",
+    "Netscape's pricing was ambiguous by design. Navigator was free for educational and non-profit use, and others were expected to pay after a trial. In practice many did not. The company earned money from corporate licences, from servers and from its own much visited web site. The logic is that of a market with two sides. Users of browsers value the pages available, publishers buy servers to reach users, and a low price on one side raises demand on the other. The browser became entirely free of charge only in January 1998 [4].",
+    "The share issue of 9 August 1995 gave the strategy a valuation. The price had been raised from 14 to 28 dollars before the sale. The shares touched 75 dollars during the first day and closed at 58.25, which valued the company at about 2.9 billion dollars [4].",
+    {
+     "eq": "first-day return = (58.25 − 28) / 28 ≈ 1.08;   shares ≈ 2.9 × 10⁹ / 58.25 ≈ 50 million",
+     "where": "prices are in US dollars; the second result is the approximate number of shares implied by the reported market value"
+    },
+    "A gain of 108 per cent in a day can be read in two ways. Investors placed an extraordinary value on a firm sixteen months old, and the firm sold its shares for less than half of what buyers would pay. The event is often used to mark the start of the dot-com boom. For the present subject its importance is that it announced to every established software company that the browser might be a business in its own right, or a threat to one."
+   ]
+  },
+  {
+   "heading": "Memory, behaviour and style",
+   "blocks": [
+    "Three additions of the mid-1990s turned the page into a medium for applications. The first was memory. HTTP treats each request as independent, so a server cannot tell that two requests come from the same visitor. The cookie, devised at Netscape by Lou Montulli [4], supplies the missing link. A server includes a short text with its response, the browser stores it, and the browser returns it with later requests to the same server. A shop can thus keep a basket under a session number. The mechanism is neutral as to purpose. If a page contains an image or script from another host, that host can set and read cookies of its own, and by appearing on many sites it can follow one browser among them. The formal specification of 2011 acknowledges the difficulty and declines to prescribe a remedy, noting also that blocking such cookies does not prevent cooperating servers from tracking by other means [11].",
+    "The second was behaviour. Brendan Eich designed a scripting language at Netscape in 1995. It was called LiveScript in the test release of September and JavaScript from 4 December, a name that associated it with Sun's Java, a different language [9]. Scripts could check a form before it was sent, alter the page and respond to the reader. Microsoft produced a compatible version of its own. Netscape submitted the language to the standards body Ecma in November 1996, and the first specification, under the name ECMAScript, was issued in June 1997 [9]. Standardisation in this case followed rapidly on rivalry, because authors would not willingly write every program twice.",
+    "The third was style. HTML described the function of text and said little about its appearance, which disappointed commercial designers. Browser makers responded with elements for fonts, colours and layout, and these mixed presentation with content. In October 1994 Håkon Wium Lie, at CERN, published a proposal for cascading style sheets, later developed with Bert Bos. Its distinctive idea was that a page's final form should result from combining the wishes of author and reader with the capacities of the device [8]. The proposal thus answered a question of authority as well as of layout.",
+    "Its adoption shows the gap that may separate a standard from its use. The World Wide Web Consortium approved the first level in December 1996. Microsoft's third browser, issued in August of that year, supported part of it. Netscape at first promoted a style language of its own based on JavaScript, and its fourth version supported many features so imperfectly that they were unusable. In November 1998 a campaign group published a list of the ten worst faults in Microsoft's implementation [8]. An independently written set of tests helped considerably, because it converted a dispute over interpretation into a list of cases that passed or failed."
+   ]
+  },
+  {
+   "heading": "What it costs to load a page",
+   "blocks": [
+    "The success of images exposed a weakness in the transfer protocol. In its original form HTTP used one TCP connection for each item. Each connection cost at least one round trip to open and another for the request and first reply, and each began at the low speed prescribed by TCP's congestion control. A page with N separate parts, fetched over k connections at once, therefore needs at least",
+    {
+     "eq": "T_min ≈ 2 · RTT · ⌈N / k⌉",
+     "where": "RTT is the round-trip time, N the number of items, k the number of simultaneous connections and ⌈ ⌉ means rounding up; time to transmit the data itself is extra"
+    },
+    "In 1997 members of the World Wide Web Consortium and others published measurements with a test page made from the elements of two commercial sites. It had 42 kilobytes of HTML and 42 images totalling 125 kilobytes, so 43 requests were needed. Between Massachusetts and California the round-trip time was about 90 milliseconds. With one connection at a time the formula gives 43 × 0.18 = 7.7 seconds of waiting, and with four at a time 11 × 0.18 = 2.0 seconds, before any allowance for the data.",
+    {
+     "table": {
+      "caption": "Retrieval of a test page of 43 items from one server, HTTP/1.0 compared with HTTP/1.1 using a single connection and pipelined requests [10]",
+      "head": [
+       "Network and task",
+       "Packets, HTTP/1.0",
+       "Packets, HTTP/1.1",
+       "Seconds, HTTP/1.0",
+       "Seconds, HTTP/1.1"
+      ],
+      "rows": [
+       [
+        "Local network, first visit",
+        "510",
+        "182",
+        "0.97",
+        "0.68"
+       ],
+       [
+        "Local network, revalidation",
+        "375",
+        "33",
+        "0.78",
+        "0.54"
+       ],
+       [
+        "Cross-country, first visit",
+        "566",
+        "214",
+        "4.17",
+        "2.33"
+       ],
+       [
+        "Cross-country, revalidation",
+        "389",
+        "35",
+        "2.96",
+        "1.10"
+       ]
+      ]
+     }
+    },
+    "The remedy was to keep one connection open and send requests along it without waiting for each reply. For a first visit across the country, elapsed time fell by 44 per cent and the number of packets by 62 per cent. For a return visit, in which the browser only asked whether its stored copies were still valid, packets fell by a factor of about eleven [10]. The larger saving is in packets, and it benefits the network as a whole and not only the user.",
+    "The same study found gains in content as well as protocol. Compression reduced the HTML from 42 to about 11 kilobytes. Twenty-two of the images were merely pictures of text or simple decoration, and could be replaced by style sheets in less than a quarter of the space, eliminating 22 requests [10]. The authors cautioned that their results depended on particular tests. The general lesson has held: the delay a user perceives on a fast line is governed largely by round trips, which distance sets and extra bandwidth does not reduce. Later revisions of the protocol pursue the same aim."
+   ]
+  },
+  {
+   "heading": "The first browser war as a natural experiment",
+   "blocks": [
+    "Microsoft entered the market with a program derived from Spyglass's Mosaic, for which it paid 2 million dollars at first and a further 8 million after a dispute [1]. Internet Explorer appeared in the summer of 1995. The findings of fact in the later antitrust case record that spending on its development exceeded 100 million dollars a year from 1995, with a further 30 million a year on marketing, and that the number of developers rose from five or six in early 1995 to more than a thousand in 1999. The first version was demonstrably inferior to Navigator. By the fourth, in late 1997, reviewers were evenly divided [5].",
+    "Microsoft's motive, as the court saw it, was not revenue from browsers. Navigator ran on many operating systems and offered programmers a set of functions that did not depend on Windows. If enough applications were written for it, the choice of operating system would matter less. The threat was to what the court called the applications barrier to entry: users prefer the system with most applications, and programmers write for the system with most users [6]. The browser was important as a possible route around that circle.",
+    "Negotiation came before exclusion. During June 1995 Microsoft's executives met those of Netscape and proposed a division of territory: Navigator for Windows 95 would rely on interfaces supplied by Microsoft, and Netscape would confine itself to additions built on top. The speed with which Netscape received technical information it needed was linked to its acceptance of this 'special relationship'. Netscape declined [5]. An internal message written later by a senior Microsoft executive states the difficulty that followed. Setting browser against browser was hard, since Netscape had some 80 per cent of users, and the company should therefore use the one thing its rival lacked, namely Windows [5].",
+    "Quality and price improved during the same years as distribution agreements, so their effects are hard to separate. The case supplies an unusual means of doing so. Microsoft had persuaded many Internet providers to promote its browser and limit distribution of the rival, but the severity of the terms varied. A firm called AdKnowledge recorded which browser was used by the customers of each provider.",
+    {
+     "table": {
+      "caption": "Internet Explorer's share of recorded page requests by type of provider, per cent [5]",
+      "head": [
+       "Subscribers of",
+       "January 1997",
+       "August 1998",
+       "Change, percentage points"
+      ],
+      "rows": [
+       [
+        "Providers without restrictions",
+        "about 20",
+        "about 30",
+        "10"
+       ],
+       [
+        "All Internet providers",
+        "22",
+        "49",
+        "27"
+       ],
+       [
+        "AOL and CompuServe (most severe terms)",
+        "22",
+        "87",
+        "65"
+       ]
+      ]
+     }
+    },
+    "All groups had access to the same browsers at the same price. If quality and price alone had operated, the change among unrestricted providers should have appeared everywhere. The difference is a rough estimate of the effect of the terms:",
+    {
+     "eq": "Δ = (87 − 22) − (30 − 20) = 55 percentage points",
+     "where": "the first bracket is the change among AOL and CompuServe subscribers and the second the change among subscribers of unrestricted providers; the method assumes that the two groups would otherwise have changed alike"
+    },
+    "The assumption may be challenged. AOL's customers were on the whole less experienced, and might have been readier to accept whatever was supplied. But that objection concerns the reason why distribution was effective and does not deny that it was. AOL received in return a place on the Windows desktop, which brought it about 970,000 new subscribers in a year, 11 per cent of its new business [5]. The exchange was between two forms of control over the first screen a user sees.",
+    "The usage figures were themselves contested. Microsoft's economic expert preferred surveys of consumers, which showed Navigator's share steady at about 55 per cent during 1997 while its rival gained at the expense of others. Recorded requests showed Navigator falling from 75 to 56 per cent in the same period. The judge preferred the recorded data, partly because they agreed with measurements at the University of Illinois and with the estimates on which Microsoft and AOL had based their own decisions. He also noted a bias in them: pages that AOL stored centrally were not counted when read again, so that Internet Explorer's true share in late 1998 was somewhat higher than the records showed [5]. For the historian the lesson is practical. A share of use is the product of a method, and series from different sources should not be joined without explanation."
+   ]
+  },
+  {
+   "heading": "The law's answer and its critics",
+   "blocks": [
+    "The Department of Justice and a group of states sued in May 1998. In November 1999 Judge Thomas Penfield Jackson found that Microsoft held monopoly power in operating systems for personal computers, and in 2000 he concluded that it had broken the law and ordered it to be divided. In June 2001 the Court of Appeals reached a mixed result. It upheld the central finding, that Microsoft had unlawfully maintained its monopoly, and it condemned practices such as restricting manufacturers, removing the browser from the list of programs that could be uninstalled, and mingling browser code with that of the operating system without justification. It reversed the finding of an attempt to monopolise the browser market, for want of proof that such a market had been defined and could be protected from entry. It sent back the claim of unlawful tying to be judged by weighing harms against benefits, and it annulled the order for division [6].",
+    "The settlement that followed required disclosure of certain technical interfaces and a period of supervision. By then the contest was over. Navigator's share of use had fallen from above 70 per cent in early 1996 to about 50 per cent in late 1998, while its rival's rose from about 5 to about 50 [5]. Internet Explorer passed 90 per cent early in the next decade [12]. AOL agreed in November 1998 to buy Netscape for shares then worth 4.2 or 4.3 billion dollars, depending on the source, and dissolved it in July 2003 [4, 5].",
+    "Interpretations differ on three points. The first is why Netscape lost. Its own errors were considerable, among them a rewriting of the program that took years and an uneven fourth version. The figures above show that distribution mattered greatly, but they do not show that a well managed Netscape would have failed. The second is whether consumers were harmed. They received a free and rapidly improving browser, and critics of the case held that rivals were using the law to obtain what they could not win. The court answered that the injury lay in the suppression of a threat to the monopoly in operating systems, whose effects could not be observed because the alternative never came into being. The appeal court allowed causation to be inferred where conduct appeared reasonably capable of making a significant contribution to monopoly power [6]. The third is whether the remedy achieved anything. Some hold that supervision restrained Microsoft while new firms grew, others that the result was decided by later changes of technology. The first claim is difficult to test, since nobody can observe how an unsupervised Microsoft would have behaved."
+   ]
+  },
+  {
+   "heading": "Standards after victory, and a new concentration",
+   "blocks": [
+    "Dominance did not bring stability of standards. In the early 2000s Internet Explorer's variant of JavaScript was the effective norm, and work on a fourth edition of the language stalled after Microsoft withdrew its cooperation [9]. Many sites were tested on one browser only. A de facto standard of this kind is convenient for authors, but it ties the medium to the plans of a single firm, which has less reason to invest once rivals are gone.",
+    "Competition returned from three sources. Netscape had released its source code in 1998, and the Mozilla project used it to produce Firefox, whose version 1.0 appeared on 9 November 2004 and which reached a share of about 24 per cent in 2010. Apple adapted an existing free engine for its Safari browser. Google issued Chrome on 2 September 2008, using Apple's engine at first with a new JavaScript system called V8 [12]. V8 translated scripts into machine instructions as they ran, and other makers were obliged to rebuild their own engines [9]. Google's interest was clear. Its services were delivered through browsers, so a faster browser enlarged what they could do.",
+    "Scripts also changed what a page was for. A technique for fetching small amounts of data without reloading the page had been available in Microsoft's browser for some years, and in 2005 the designer Jesse James Garrett gave the style of programming that used it the name Ajax. A large growth of shared script libraries followed [9]. Mail, maps and office documents could now be used in a browser with little interruption. The possibility that had alarmed Microsoft in 1995, that applications might be written for the browser and not for the operating system, was largely realised a decade later, in part with a component that Microsoft had itself introduced.",
+    "The World Wide Web Consortium, founded in 1994 with support from the European Commission and the American defence research agency, had set the pattern of formal standards: public drafts, a test of implementation and approval by members [2]. Its authority was limited by the wishes of those who had to write the software. In 2004 Mozilla and Opera, dissatisfied with its direction, formed a separate working group known as WHATWG [12], which now maintains the main HTML standard. Agreement also has its own politics. In 2017 the Consortium approved an interface for copy-protected video over strong opposition, and the Electronic Frontier Foundation resigned its membership [2]. A voluntary body cannot compel its largest members. It can offer them procedure and legitimacy.",
+    "By measured use Chrome passed Internet Explorer in 2012, and in 2019 it exceeded 70 per cent on personal computers. In 2020 Microsoft itself replaced its own engine with the one developed for Chrome [12]. The present position resembles that of 2001 in concentration, though not in structure. The dominant engine is open source and may be copied and altered by competitors, but decisions about its development, and hence about what the Web can do, are strongly influenced by one company whose revenue depends on advertising. Whether open code is a sufficient substitute for several independent implementations is disputed among engineers. The history given here suggests one test: how a new feature fares when the leading vendor wants it and the others do not."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Inline image",
+   "def": "A picture displayed within the text of a page, fetched by the browser through a separate request."
+  },
+  {
+   "term": "Cookie",
+   "def": "A small item of text that a server asks a browser to store and return with later requests, giving continuity to a stateless protocol."
+  },
+  {
+   "term": "Cascading style sheets (CSS)",
+   "def": "A language that specifies the appearance of a document separately from its content and combines rules from several origins."
+  },
+  {
+   "term": "ECMAScript",
+   "def": "The standardised form of the JavaScript language, first published by Ecma in June 1997."
+  },
+  {
+   "term": "Pipelining",
+   "def": "Sending several requests over one connection without waiting for the reply to each."
+  },
+  {
+   "term": "Applications barrier to entry",
+   "def": "The protection a dominant operating system gains because users want many applications and developers want many users."
+  },
+  {
+   "term": "Tying",
+   "def": "Making the supply of one product conditional on acceptance of another, judged in US law either as unlawful in itself or by weighing its effects."
+  },
+  {
+   "term": "Difference in differences",
+   "def": "A method that estimates an effect by comparing the change in an affected group with the change in a comparable unaffected group."
+  },
+  {
+   "term": "Browser engine",
+   "def": "The component that interprets HTML, CSS and scripts and produces the displayed page."
+  }
+ ],
+ "check": [
+  {
+   "q": "What do the AdKnowledge data suggest about Internet Explorer's rise between January 1997 and August 1998?",
+   "a": "It rose far more among providers bound by restrictive agreements than among unrestricted ones",
+   "wrong": [
+    "It rose equally in all groups, as better quality alone would predict",
+    "It fell among AOL subscribers after the 1996 agreement",
+    "It rose only among users of unrestricted providers"
+   ],
+   "why": "The share rose by 65 points among AOL and CompuServe subscribers but by about 10 points where no restrictions applied."
+  },
+  {
+   "q": "Why did HTTP/1.0 perform poorly for pages with many small images?",
+   "a": "Each item needed its own connection, adding round trips and repeated slow starts",
+   "wrong": [
+    "Images had to be converted to text before transfer",
+    "The protocol limited each page to one megabyte",
+    "Servers sent every image twice to detect errors"
+   ],
+   "why": "The 1997 tests showed that a persistent, pipelined connection greatly reduced both packets and elapsed time."
+  },
+  {
+   "q": "What did the Court of Appeals decide in June 2001?",
+   "a": "It upheld unlawful maintenance of the operating system monopoly but annulled the order to divide the company",
+   "wrong": [
+    "It cleared Microsoft of every charge",
+    "It confirmed the division of Microsoft into two companies",
+    "It upheld only the charge of attempting to monopolise the browser market"
+   ],
+   "why": "The court also reversed the attempted monopolisation finding and returned the tying claim for assessment under the rule of reason."
+  },
+  {
+   "q": "What was the distinctive idea of cascading style sheets?",
+   "a": "Combining the preferences of author and reader with the capacities of the device",
+   "wrong": [
+    "Giving authors exact control of every pixel on every screen",
+    "Replacing HTML with a printing language",
+    "Storing pages as pictures to preserve their layout"
+   ],
+   "why": "Lie's proposal made presentation the outcome of several sources of rules and not a decision of the author alone."
+  }
+ ],
+ "discussion": [
+  "Should widely used features be standardised before they are deployed or afterwards? Compare the image element, JavaScript and style sheets.",
+  "How should a court weigh a free and improving product against the possible loss of a competitor that might have weakened a monopoly?",
+  "Does an open-source engine used by most browsers remove the dangers of a monoculture, or only change who bears them?"
+ ],
+ "sources": [
+  {
+   "title": "Mosaic (web browser)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mosaic_(web_browser)"
+  },
+  {
+   "title": "World Wide Web Consortium",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/World_Wide_Web_Consortium"
+  },
+  {
+   "title": "The Origin of the IMG Tag",
+   "publisher": "The History of the Web",
+   "url": "https://thehistoryoftheweb.com/the-origin-of-the-img-tag/"
+  },
+  {
+   "title": "Netscape",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Netscape"
+  },
+  {
+   "title": "United States v. Microsoft Corp., Findings of Fact (5 November 1999)",
+   "publisher": "US Department of Justice",
+   "url": "https://www.justice.gov/atr/cases/f3800/msjudge.pdf"
+  },
+  {
+   "title": "United States v. Microsoft Corp., 253 F.3d 34 (D.C. Circuit, 2001)",
+   "publisher": "Public.Resource.Org",
+   "url": "https://law.resource.org/pub/us/case/reporter/F3/253/253.F3d.34.00-5213.00-5212.html"
+  },
+  {
+   "title": "High Performance Computing Act of 1991",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/High_Performance_Computing_Act_of_1991"
+  },
+  {
+   "title": "H. W. Lie and B. Bos, Cascading Style Sheets: The CSS Saga",
+   "publisher": "World Wide Web Consortium",
+   "url": "https://www.w3.org/Style/LieBos2e/history/"
+  },
+  {
+   "title": "JavaScript",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/JavaScript"
+  },
+  {
+   "title": "H. F. Nielsen et al., Network Performance Effects of HTTP/1.1, CSS1, and PNG (1997)",
+   "publisher": "World Wide Web Consortium",
+   "url": "https://www.w3.org/Protocols/HTTP/Performance/Pipeline.html"
+  },
+  {
+   "title": "RFC 6265: HTTP State Management Mechanism (A. Barth, 2011)",
+   "publisher": "RFC Editor",
+   "url": "https://www.rfc-editor.org/rfc/rfc6265.txt"
+  },
+  {
+   "title": "Browser wars",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Browser_wars"
+  }
+ ]
+}

@@ -137,6 +137,9 @@ Reported by the writers. Nothing here has been confirmed yet.
 - internet 14: the frequency-hopping patent illustrates seven transmitter frequencies (four in the receiver); 88 is only a possibility it mentions.
 - internet 14: 5G coverage is 2024 data; ITU's 2025 figure is 55%.
 - internet 16: MIT's 2018 study covers fact-checked stories only, not all news.
+- internet 09: "about 6,000" worm infections is stated as fact; the 1989 GAO report found no official count, and a Harvard researcher estimated 1,000-3,000.
+- internet 09: AOL's Usenet access: Wikipedia pages conflict (September 1993 or March 1994).
+- internet 12: Archie's 1990 date is the public release; Wikipedia also gives 1986.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -389,3 +392,6 @@ Reported by the writers. Nothing here has been confirmed yet.
 - internet 14: 1985 FCC history rests mainly on Marcus's own slides.
 - internet 15: Nasdaq rise 400% or 600%, by source; Pastor-Veronesi and Lerner-Tirole read as abstracts only.
 - internet 16: Guess et al. read as an abstract; Australian figures are from Wikipedia and may change; moderation rates are illustrative.
+- internet 09: source 5 (ee.lbl.gov, Jacobson paper) timed out on the last link check; it passed earlier. Recheck before release.
+- internet 10: 1990 budget currency (assumed Swiss francs).
+- internet 12: Brin and Page's storage table: 147.8 GB and 53.5 GB were supplied from memory because the scan is poor; check both. Google appeals status is as of early 2026.

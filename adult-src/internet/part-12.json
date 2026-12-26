@@ -1,0 +1,315 @@
+{
+ "n": 12,
+ "title": "Web Search: Information Retrieval, Link Analysis and the Economics of Attention, 1990 to the Present",
+ "when": "1990 – today",
+ "abstract": "Search is the means by which most people reach most of the Web, yet nothing in the Web's design provides for it. This chapter asks how search became possible at scale and why one firm came to dominate it. It begins with Archie, which indexed file names in 1990, and with the directories and early engines that followed. It then explains the technical core: crawling, the inverted index and ranking by the structure of links, using figures from the 1998 paper in which Sergey Brin and Larry Page described their Stanford prototype. A small worked example shows how PageRank behaves. The second half turns to manipulation, to the auction that pays for free search, and to recent antitrust findings about default settings and scale. The argument is that ranking quality explains Google's rise, while distribution and accumulated data help to explain its persistence, and that relevance, popularity and truth remain three different things.",
+ "sections": [
+  {
+   "heading": "Searching before the Web",
+   "blocks": [
+    "The Internet of 1990 had many public file archives and no catalogue. Archie, written by Alan Emtage at McGill University in Montreal, supplied one. It contacted a list of anonymous file servers, copied their directory listings, stored them locally and let users search the result. To avoid burdening the archives, it refreshed its listings only about once a month. It knew the names of files and nothing of their contents, so a user had to know, more or less exactly, what the file was called [1]. Its name is 'archive' without the letter v, and Emtage has denied any connection with the comic strip.",
+    "Archie is generally regarded as the first Internet search engine. The date deserves a note. The public release is given as 10 September 1990, but some accounts place an early version for local use in 1986 [1]. The difference is between a tool that helped one computing department and a service open to the network. At its height the service is said to have accounted for half of Montreal's Internet traffic, an early sign that searching is itself a heavy use of a network. In 1992 Emtage and Peter Deutsch formed a company to sell it.",
+    "Three features of Archie recur in all later systems. It separated the collection of information from the answering of questions, so that a query consulted a prepared local copy and not the network. It accepted that the copy would be out of date. And it took material from its owners without individual negotiation, on the understanding that what was public could be listed. The first is a principle of engineering, the second a compromise, and the third a social convention that has been contested ever since.",
+    "Menu systems such as Gopher received their own search tools, named Veronica and Jughead, before the Web overtook them. Each generation repeated the pattern: publication became easy, the quantity of material outgrew personal knowledge, and a separate service arose to make it usable."
+   ]
+  },
+  {
+   "heading": "Directories, robots and the first engines",
+   "blocks": [
+    "The growth of the Web after 1993 produced two rival methods. The first was classification by people. Yahoo began in January 1994 as a guide kept by two Stanford students, Jerry Yang and David Filo, and added a search of its own listings in 1995 [2]. A directory offers judgement and a clear arrangement. Its costs rise in proportion to the number of sites, since each must be examined, whereas the attention of a reader does not grow at all. Brin and Page later described such lists as subjective, expensive to build and maintain, slow to improve and unable to cover all esoteric subjects [5].",
+    "The second method was automatic. In June 1993 Matthew Gray at the Massachusetts Institute of Technology released a program that followed links from page to page in order to measure the Web, and it was probably the first web robot. JumpStation, by Jonathon Fletcher, combined collection, indexing and searching in December 1993 but recorded only titles and headings. WebCrawler, in 1994, allowed a search for any word in any page, and Lycos followed in July of that year [2]. ALIWEB took a different course, in which site owners supplied descriptions of their own pages. It depended on the diligence and honesty of owners, and it did not prosper.",
+    "AltaVista, opened to the public by Digital Equipment Corporation on 15 December 1995, showed what ample hardware could do. It was partly a demonstration of the company's computers. Its crawler gathered more pages than had been thought to exist, and it received 300,000 requests on its first day and more than 80 million a day by 1997 [4]. The subsequent history was one of ownership and not of technology. Compaq bought Digital in 1998 and sold most of AltaVista in 1999. The service was rebuilt as a general portal and sold again in 2003 for 140 million dollars, a small fraction of its valuation four years before. It closed in 2013 [4].",
+    "The demand can be estimated from figures quoted by Brin and Page. The World Wide Web Worm, an engine of 1994, had an index of about 110,000 documents and received some 1,500 queries a day. AltaVista claimed about 20 million a day in November 1997 [5]. The ratio is about 13,300 over some 43 months, which corresponds to a doubling roughly every three months. The comparison is between different services and gives only an order of magnitude, but it explains why designs that worked in one year failed in the next."
+   ]
+  },
+  {
+   "heading": "Crawling and the limits of courtesy",
+   "blocks": [
+    "A crawler starts with a list of known addresses, retrieves the pages, extracts the links and adds unknown addresses to the list. The principle is simple and the practice is not. Brin and Page called crawling the most fragile part of their system, because it interacts with hundreds of thousands of servers beyond the operator's control [5]. Pages are malformed, servers are slow, addresses are generated without end by programs, and owners object.",
+    "Their figures are instructive. Four crawlers working together could fetch more than 100 pages a second at best. About 26 million pages, including errors, were downloaded in roughly nine days. The last 11 million took 63 hours, or 48.5 a second [5]. Speed depends mainly on waiting. If a server takes a second to answer, a program that handled one page at a time would need 26 million seconds, about ten months, so each crawler kept some hundreds of connections open at once.",
+    "Waiting for name lookups was a particular burden, and each crawler therefore kept its own store of recent answers from the domain name system. Other difficulties were social. The servers visited in 1998 were run by tens of thousands of different people, and the authors reported almost daily messages from owners who were surprised that so many of their pages had been read, together with enquiries about copyright [5]. A program that behaves correctly by its own rules may still be an unexplained visitor to the person who pays for the server.",
+    "Restraint is as important as speed, since a crawler that sends requests rapidly to one server can prevent others from using it. In 1994 Martijn Koster proposed a convention by which a site publishes a file, robots.txt, stating which paths automated visitors should avoid. It was followed for almost three decades before the Internet Engineering Task Force published it as a formal standard in September 2022. The standard is explicit that the rules 'are not a form of access authorization' [10]. They are a request. A list of forbidden paths may even advertise what an owner hopes to hide.",
+    "The arrangement rested on an exchange. Engines copied pages without payment, and owners received visitors. That balance was tolerable because each side gained and because refusal was simple. It has become unsteady as search services increasingly answer questions directly, and as pages are collected to train language models whose users may never visit the source. A voluntary convention designed for one purpose is now expected to decide questions of property for which it was not intended."
+   ]
+  },
+  {
+   "heading": "The inverted index",
+   "blocks": [
+    "To examine every page at the time of a query would be hopeless. The solution is the inverted index, a structure much older than computing: the concordance of a book is an example. For each word it holds a list of the documents in which the word occurs, usually with positions and some indication of prominence, such as a title or large type. A query of two words then requires only two lists to be read and compared. The work of organisation is done once, in advance, and each question draws on it.",
+    "The published dimensions of the Stanford prototype give a sense of proportion.",
+    {
+     "table": {
+      "caption": "Storage in the 1998 Google prototype, in gigabytes, for about 24 million pages [5]",
+      "head": [
+       "Component",
+       "Size",
+       "Purpose"
+      ],
+      "rows": [
+       [
+        "Fetched pages, uncompressed",
+        "147.8",
+        "Original HTML"
+       ],
+       [
+        "Compressed repository",
+        "53.5",
+        "Stored copy of every page"
+       ],
+       [
+        "Short inverted index",
+        "4.1",
+        "Title and link-text occurrences, consulted first"
+       ],
+       [
+        "Full inverted index",
+        "37.2",
+        "All other occurrences"
+       ],
+       [
+        "Lexicon",
+        "0.293",
+        "List of words, kept in memory"
+       ],
+       [
+        "Document index",
+        "9.7",
+        "Status, location and title of each page"
+       ],
+       [
+        "Links database",
+        "3.9",
+        "Pairs of linked pages, used for PageRank"
+       ],
+       [
+        "Total without repository",
+        "55.2",
+        "Everything needed to answer most queries"
+       ]
+      ]
+     }
+    },
+    "The entire apparatus for searching the full text of 24 million pages occupied little more than the compressed pages themselves, and it fitted on the disks of a few inexpensive machines. The average page was about 6 kilobytes. The arrangement of data was governed by one physical fact. Moving the head of a disk took about 10 milliseconds, a figure that had improved little while processors and capacity had advanced greatly, so the design avoided such movements wherever it could [5]. Even so, most queries took between 1 and 10 seconds. The prototype was not fast. Its authors regarded speed as a problem already understood, and concentrated on the order of results.",
+    "The index also explains why size alone ceased to be a virtue. Two measures are used in information retrieval:",
+    {
+     "eq": "precision = (relevant documents returned) / (documents returned);   recall = (relevant documents returned) / (relevant documents in the collection)",
+     "where": "both are fractions between 0 and 1; if an engine shows 10 results, 6 of them relevant, out of 3,000 relevant pages in all, precision is 0.6 and recall 0.002"
+    },
+    "Traditional work on small, controlled collections sought to improve both. On the Web recall is almost irrelevant for a common query, because no reader will examine thousands of pages. What matters is precision among the first ten or twenty. Brin and Page noted that in November 1997 only one of the four leading commercial engines returned its own home page among the first ten results when asked for its own name [5]."
+   ]
+  },
+  {
+   "heading": "Links as evidence: PageRank",
+   "blocks": [
+    "The Stanford project proposed to use a kind of evidence that word counts ignore. A link is made by a person who has presumably judged the target worth mentioning, so the pattern of links resembles the pattern of citations in scholarship. A simple count would treat all links alike. PageRank weights each link by the importance of the page that makes it, and divides that importance among all the links on the page. The definition is circular but well behaved:",
+    {
+     "eq": "PR(A) = (1 − d)/N + d · [ PR(T₁)/C(T₁) + ... + PR(Tₙ)/C(Tₙ) ]",
+     "where": "T₁ to Tₙ are the pages linking to A, C(T) is the number of links leaving page T, N the number of pages in the collection and d a damping factor, usually 0.85; the 1998 paper printed the first term as (1 − d), without the division by N"
+    },
+    "The equation describes an imaginary reader who follows links at random and, with probability 0.15 at each step, abandons the path and begins again at a random page. The PageRank of a page is the fraction of time such a reader would spend there [6]. Mathematically it is the principal eigenvector of a modified matrix of links, and it can be found by starting with equal values and applying the formula repeatedly.",
+    "A collection of three pages shows the behaviour. Let A link to B and C, B link to C, and C link to A. With d = 0.85 the values settle at about 0.39 for A, 0.21 for B and 0.40 for C. C receives two links and leads. A receives only one, but it comes from C, which has no other link and so passes on its whole weight. B receives half the weight of A and comes last. A page's rank thus depends on who refers to it and on how selective they are, and not only on the number of references.",
+    "The damping factor makes the calculation practical. The influence of the starting values shrinks by at least a factor of 0.85 at each step, so that after 43 steps less than one-thousandth of the original error can remain. The original paper reported that a network of 322 million links converged acceptably in 52 iterations, and one half that size in about 45 [6]. The method therefore grows only slowly in difficulty as the Web expands.",
+    "PageRank was never the whole of the ranking. The prototype also attached the text of a link to the page it pointed to, on the reasoning that others often describe a page better than its author does. It could thereby return pages it had never fetched, and images or programs that contain no text. Position, type size and the closeness of query words to each other were also taken into account [5]. The combination, and not a single formula, produced the improvement users noticed.",
+    "The combination was deliberately balanced. For each matching document the prototype counted occurrences of different kinds at different distances, converted the counts through tables, and merged the outcome with PageRank in such a way that no single factor could have too great an influence. The authors admitted that the process had many adjustable parameters, that little time had been spent on tuning them, and that they had no formal evaluation by users, only their own experience and a system for collecting feedback [5]. The claim of superiority in the paper is therefore weaker than its later reputation suggests. It was confirmed by adoption and not by a controlled test."
+   ]
+  },
+  {
+   "heading": "Credit, precursors and the making of a company",
+   "blocks": [
+    "The idea of ranking by weighted reference has a long ancestry. Edmund Landau suggested an equivalent calculation for chess tournaments in 1895. Gabriel Pinski and Francis Narin applied it to scientific journals in 1976. In the 1990s several people came independently to the use of links. Robin Li introduced a link-based engine named RankDex in 1996 and later founded Baidu, Massimo Marchiori had proposed using links in ranking, and Jon Kleinberg developed a related method that distinguishes authorities from hubs [6]. Brin and Page cited several of these works. Their distinction lies in applying the idea to tens of millions of pages, in combination with full-text search, in a system people could use.",
+    "Public funds had a part here too. Brin held a fellowship of the National Science Foundation, and the project was supported through the Stanford digital library programme, whose sponsors included the Foundation, the defence research agency and NASA [5, 7]. The patent on PageRank belonged to Stanford University, which gave Google an exclusive licence in return for 1.8 million shares and sold them in 2005 for 336 million dollars [6].",
+    "The founders were at first reluctant to leave their studies and offered the system for sale. Excite declined it at a price reported as 1 million dollars and then 750,000. Google was incorporated on 4 September 1998, after an initial cheque for 100,000 dollars from Andy Bechtolsheim, and raised 25 million in June 1999. Its index held about 60 million pages at the end of 1998 [7]. The refusals look foolish in retrospect, but they reflected the common view of the time. Search was thought to be a commodity that brought visitors to a portal, and an engine that sent them away quickly seemed to be working against its owner.",
+    "Data of the time show how open the outcome was. In 2000 one audience survey found that 17.7 per cent of Internet users used AltaVista and 7 per cent used Google [4]. The rise of the better ranked service took several years, and it occurred in a market where changing one's search engine required nothing more than typing another address."
+   ]
+  },
+  {
+   "heading": "Paying for search: the auction",
+   "blocks": [
+    "Ordinary banner advertising paid poorly because it was shown without regard to interest. A search query is a statement of interest at the moment it arises, and that is its commercial value. In 1998 a company called GoTo, later named Overture, began to sell positions for particular search terms [2]. Google introduced advertisements linked to queries in 2000. Overture sued for infringement of a patent in 2002, and after Yahoo had acquired Overture the dispute was settled in 2004, when Google issued 2.7 million shares to Yahoo in return for a permanent licence [9]. The business model of the most successful company of the Web was in part another's invention.",
+    "Several advertisements may be shown for each query, and the higher positions attract more clicks. The usual mechanism is the generalised second-price auction. Advertisers state what they will pay for a click, they are ranked, and each pays an amount determined by the next bidder below:",
+    {
+     "eq": "pᵢ = bᵢ₊₁,   uᵢ = αᵢ (vᵢ − pᵢ)",
+     "where": "pᵢ is the price per click paid by the advertiser in position i, bᵢ₊₁ the next lower bid, αᵢ the relative rate of clicks in that position, vᵢ the value of a click to the advertiser and uᵢ the resulting gain"
+    },
+    "It resembles the familiar second-price auction for one object, in which bidding one's true value is the best course, but it does not share that property. Suppose two positions with relative click rates of 1 and 0.4, and three advertisers who value a click at 7, 6 and 1. If all bid truthfully, the first pays 6 and gains 1 × (7 − 6) = 1. By bidding 5 it falls to second place, pays 1 and gains 0.4 × (7 − 1) = 2.4 [8]. Advertisers therefore have reason to bid strategically, and stable outcomes need not be truthful ones. In practice engines also weight bids by the expected number of clicks and the quality of the advertisement, which rewards relevance and at the same time gives the engine discretion over prices.",
+    "Evidence from later litigation shows how such discretion may be used. The court in the American case described below found that Google had adjusted its auctions to raise the price of text advertisements, often by 5 to 15 per cent at a time, and had taken care that advertisers would mistake the increases for ordinary fluctuation [11]. An auction is commonly regarded as a neutral way of discovering a price. Where one seller designs the rules, sets the minimum and need not disclose changes, it is also an instrument of pricing.",
+    "The danger of the model was seen in advance. The 1998 paper complained that search had passed from universities to companies which published few technical details and that it had become 'advertising oriented' [5]. The formal separation of paid and unpaid results answers part of the objection. It does not remove the interest that an engine has in the proportion of the page given to each."
+   ]
+  },
+  {
+   "heading": "Manipulation and influence",
+   "blocks": [
+    "Once a position in the results had value, the evidence used for ranking came under attack. Words can be repeated at will, and links can be bought or manufactured. Groups of sites linking to one another, known as link farms, imitate the pattern of genuine esteem. In early 2005 engines introduced a mark by which a site can declare that a link should not count as a recommendation, chiefly to discourage advertising in the comments of weblogs, and from December 2007 Google began to penalise the sale of links [6]. The case illustrates a general difficulty with indicators. A measure based on spontaneous behaviour loses validity when people learn that they are being measured.",
+    "Secrecy is one response, for a published formula would be easier to exploit. The display of PageRank values to the public was withdrawn in 2016, although the quantity continued to be used internally [6]. The cost is that outsiders cannot readily distinguish an adjustment against manipulation from one that favours the engine's own interests. Openness and resistance to abuse are both reasonable demands, and they conflict.",
+    "Whether ranking influences opinion is disputed. In 2015 Robert Epstein and Ronald Robertson reported five randomised experiments with 4,556 undecided voters in the United States and India, in which rankings were arranged to favour one candidate. Preferences moved towards that candidate, by a proportion that varied from about 37 to 63 per cent in the American samples and was about 11 per cent in India during an actual campaign, and few participants noticed the bias [12]. The authors offered a model of the largest margin that could be affected:",
+    {
+     "eq": "W = i × u × VMP = 0.80 × 0.10 × 0.25 = 0.02",
+     "where": "W is the margin as a fraction of all voters, i the share with Internet access, u the undecided share of these and VMP the proportional shift among the undecided; the values are the authors' example"
+    },
+    "The study shows that order affects judgement under experimental conditions. It does not show that any engine has acted in this way, and it has clear limits: one exposure, stated intentions in place of votes, volunteers recruited in part online, and a test engine without competing sources of information. The weaker effect in a real campaign suggests that existing knowledge reduces susceptibility. A related fear, that personal adjustment of results encloses each user in a separate world of opinion, has received only limited empirical support [2]. The sound conclusion is modest. A high position confers attention and some credibility, and neither is evidence that a statement is true."
+   ]
+  },
+  {
+   "heading": "Defaults, scale and the evidence from court",
+   "blocks": [
+    "In October 2020 the United States Department of Justice and a number of states brought an action against Google. After a trial in 2023, Judge Amit Mehta held in August 2024 that the company had unlawfully maintained monopolies in general search and in general text advertising [3]. His opinion on remedies, dated 2 September 2025, summarises the evidence. Google's share of American queries rose from 80 per cent in 2009 to 89.2 per cent in 2020 and was nearly 95 per cent on mobile devices. Agreements that made its engine the preset choice covered about half of all American queries. Its payment to Apple alone was estimated at 20 billion dollars for 2022 [11].",
+    "Two mechanisms were stressed. The first is default bias: people seldom alter a setting they were given. The second is a cycle of scale. More queries reveal which results users choose, this knowledge improves ranking, and better ranking and more advertising revenue pay for further distribution. Google received nine times as many queries a day as all its rivals together and nineteen times as many on mobile devices. The interaction data it collects in 13 months would take Microsoft 17.5 years to gather. The advantage is largest for rare queries, which a smaller engine may never have seen before [11].",
+    {
+     "eq": "17.5 years / 13 months = 210 / 13 ≈ 16",
+     "where": "the result is the approximate ratio of Google's rate of collecting user-interaction data to Microsoft's, implied by the court's figures"
+    },
+    "Google replied that it already held four-fifths of the market before the period in question and had won that position by quality. The court accepted that scale could not be explained wholly by the agreements, and that the company was widely regarded as offering the best service. It held nevertheless that the agreements had closed a substantial part of the market. The remedies were correspondingly limited. Exclusive agreements were forbidden, and certain index and interaction data must be made available to qualified competitors, but the company was not required to sell its Chrome browser or barred from paying for placement, since an abrupt end to payments would harm the firms that receive them [11]. Both sides appealed against parts of the outcome, and the matter remained unsettled in early 2026 [3].",
+    "The findings bear on a historical question. The success of Google between 1998 and about 2004 is well explained by better results in an open market. Its stability afterwards may owe as much to distribution and accumulated data. The two explanations are not alternatives, for quality produced the income that bought defaults, and defaults produced the data that sustained quality. Economists differ over the weight of each, and the disagreement cannot be settled by observation alone, since no large market has been without such agreements for long enough to serve as a comparison.",
+    "International comparison offers a partial check. Google has about nine-tenths of recorded use worldwide, but Yandex leads in Russia with about 73 per cent, and Baidu held about 59 per cent in China in early 2024 [2]. Language, regulation and national policy differ so much among these countries that they cannot serve as controlled cases. They do show that scale in one language or territory can support a separate leader, and that dominance is not a purely technical result.",
+    "A further uncertainty is technical. During the remedies hearing the court gave much attention to generative language models, which compose an answer in place of a list. It found that they were not yet close to replacing search engines but had changed the prospects of competition [11]. Such systems often depend on a conventional index for current facts, so the older machinery persists beneath them. What changes is the relation to sources. A ranked list shows the reader that several documents exist and leaves the choice open. A composed answer performs the choice, and may be mistaken in ways that are harder to see. The task that Archie left to its users, to judge what had been found, has not disappeared, though it has become easier to overlook."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Crawler",
+   "def": "A program that retrieves pages automatically and follows their links in order to discover others."
+  },
+  {
+   "term": "Inverted index",
+   "def": "A data structure that lists, for each word, the documents and positions in which it occurs."
+  },
+  {
+   "term": "Precision",
+   "def": "The proportion of returned documents that are relevant to the query."
+  },
+  {
+   "term": "Recall",
+   "def": "The proportion of all relevant documents in a collection that a search returns."
+  },
+  {
+   "term": "PageRank",
+   "def": "A measure of a page's importance computed from the importance and selectivity of the pages that link to it."
+  },
+  {
+   "term": "Damping factor",
+   "def": "The probability, usually set at 0.85, that the imaginary reader in the PageRank model follows a link instead of jumping to a random page."
+  },
+  {
+   "term": "Link farm",
+   "def": "A group of sites that link to one another mainly to raise their position in search results."
+  },
+  {
+   "term": "Generalised second-price auction",
+   "def": "A method of selling several ranked positions in which each winner pays a price set by the next lower bid."
+  },
+  {
+   "term": "Default bias",
+   "def": "The tendency of users to keep a preset choice even when changing it is easy."
+  }
+ ],
+ "check": [
+  {
+   "q": "In the three-page example, why does page A rank well above page B although each receives exactly one link?",
+   "a": "A's link comes from the high-ranked page C, which has no other links to share its weight with",
+   "wrong": [
+    "A contains more words than B",
+    "A was the first page to be crawled",
+    "A links to more pages, and outgoing links raise a page's own rank directly"
+   ],
+   "why": "PageRank depends on the rank of the linking page divided by the number of its outgoing links; B gets only half of A's weight."
+  },
+  {
+   "q": "Why is recall of little practical importance for a common web query?",
+   "a": "Far more relevant pages exist than any reader will examine",
+   "wrong": [
+    "Search engines index every page, so recall is always complete",
+    "Recall can be measured only for pages with images",
+    "Recall depends on the speed of the user's connection"
+   ],
+   "why": "Readers look at only the first few results, so precision at the top of the list matters most."
+  },
+  {
+   "q": "What is the status of a robots.txt file according to the 2022 standard?",
+   "a": "A request that crawlers are asked to honour, not a form of access control",
+   "wrong": [
+    "A legal contract binding on every visitor",
+    "A technical barrier that blocks unauthorised programs",
+    "A payment system for access by search engines"
+   ],
+   "why": "The standard states that the rules are not access authorisation; real protection needs other measures."
+  },
+  {
+   "q": "What did the court's 2025 remedies opinion in the Google search case require?",
+   "a": "An end to exclusive agreements and the sharing of certain data with qualified competitors",
+   "wrong": [
+    "The sale of the Chrome browser and the Android system",
+    "A complete ban on payments to device makers",
+    "Publication of the full ranking formula"
+   ],
+   "why": "The court refused to order divestiture or a general ban on payments but restricted exclusivity and ordered limited data sharing."
+  }
+ ],
+ "discussion": [
+  "Should a dominant search engine be obliged to publish its ranking criteria, given that disclosure would also assist those who wish to manipulate results?",
+  "If better quality attracts users and users' behaviour improves quality, at what point does a merited lead become an obstacle to competition?",
+  "What do search engines and language models owe to the authors whose pages they copy, and can a voluntary convention such as robots.txt express it?"
+ ],
+ "sources": [
+  {
+   "title": "Archie (search engine)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Archie_(search_engine)"
+  },
+  {
+   "title": "Search engine",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Search_engine"
+  },
+  {
+   "title": "United States v. Google LLC (2020)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/United_States_v._Google_LLC_(2020)"
+  },
+  {
+   "title": "AltaVista",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/AltaVista"
+  },
+  {
+   "title": "S. Brin and L. Page, The Anatomy of a Large-Scale Hypertextual Web Search Engine (1998)",
+   "publisher": "Computer Networks and ISDN Systems, copy at Stanford University",
+   "url": "https://snap.stanford.edu/class/cs224w-readings/Brin98Anatomy.pdf"
+  },
+  {
+   "title": "PageRank",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/PageRank"
+  },
+  {
+   "title": "History of Google",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_Google"
+  },
+  {
+   "title": "Generalized second-price auction",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Generalized_second-price_auction"
+  },
+  {
+   "title": "Google Ads",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Google_Ads"
+  },
+  {
+   "title": "RFC 9309: Robots Exclusion Protocol (2022)",
+   "publisher": "RFC Editor",
+   "url": "https://www.rfc-editor.org/rfc/rfc9309.txt"
+  },
+  {
+   "title": "United States v. Google LLC, Memorandum Opinion on remedies (2 September 2025)",
+   "publisher": "US District Court for the District of Columbia, via GovInfo",
+   "url": "https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_20-cv-03010/pdf/USCOURTS-dcd-1_20-cv-03010-3.pdf"
+  },
+  {
+   "title": "R. Epstein and R. E. Robertson, The search engine manipulation effect (SEME) and its possible impact on the outcomes of elections (2015)",
+   "publisher": "PNAS, via PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4547273/"
+  }
+ ]
+}

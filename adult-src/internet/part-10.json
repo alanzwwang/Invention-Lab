@@ -1,0 +1,295 @@
+{
+ "n": 10,
+ "title": "Hypertext Meets the Internet: Design Choices, Compromises and Ownership in the Making of the World Wide Web, 1945-1993",
+ "when": "1945 – 1993",
+ "abstract": "The World Wide Web was a late arrival in two established fields. Hypertext had been discussed since 1945 and demonstrated since the 1960s, and the Internet had been running TCP/IP for years when Tim Berners-Lee wrote his first proposal at CERN in 1989. This chapter asks why a system built by a few people in a physics laboratory succeeded where richer designs had not spread. It examines the earlier tradition, the information problem described in the 1989 proposal, the resources requested in 1990, and the technical core of addresses, transfer protocol and markup. The argument is that the decisive choices were subtractions: no central index, no guarantee that links would work, no retained state in servers and, from 1993, no licence fee. Each removed a cost of joining. Each also left a lasting defect, and the chapter measures one of them, the decay of links, and reviews disagreements about credit, dates and causes.",
+ "sections": [
+  {
+   "heading": "An application on a network, not the network",
+   "blocks": [
+    "Precision about terms is needed at the outset. The Internet is a set of interconnected networks that move packets between addressed computers. The World Wide Web is an information system that uses it: a body of documents and services, identified by a uniform kind of address, retrieved by a common protocol and connected by links. Electronic mail, file transfer and remote login preceded the Web on the same network and did not depend on it. Berners-Lee has himself been careful on the point, noting that the Internet had existed for about a decade and a half when he created the Web, and assigning its foundations to Vint Cerf, Bob Kahn, Paul Baran, Paul Mockapetris and others [5].",
+    "The distinction is technical as well as historical. When a browser retrieves a page, the domain name system converts a host name to a numerical address, TCP provides an orderly stream of bytes, and IP forwards packets. None of these layers knows that a hypertext document is being carried. The Web's designers therefore had nothing to negotiate with network operators. A new application could be introduced by any two people willing to run the programs, one at each end. That property, usually called the end-to-end principle, explains how a small group in Geneva could offer a worldwide service without authority over a single router.",
+    "What the Internet lacked in 1989 was uniformity at the level of information. A user who wanted a document had to know which machine held it, what program reached that machine, how to log in, which commands were understood and how the files were arranged. The network joined computers, but every collection of information remained a separate system. The Web addressed that gap, and its novelty should be judged there."
+   ]
+  },
+  {
+   "heading": "The hypertext tradition before CERN",
+   "blocks": [
+    "The usual starting point is Vannevar Bush's essay 'As We May Think' of July 1945. Bush described a desk, the memex, in which an individual would keep a library on microfilm. He assumed a future linear reduction of 100, and since the area of a page falls with the square of the linear ratio, the bulk of a library would fall by a factor of 10,000 [7]. Capacity was not his main point. He objected to the artificiality of indexes, in which each item has one place that must be reached by rule, and contrasted them with a mind that 'operates by association'. The user of a memex would join two items by a single action, build a named trail through many items and give copies of the trail to others [7].",
+    "Bush's priority is qualified by historical research. Michael Buckland has shown that Emanuel Goldberg, managing director of Zeiss Ikon in Dresden, designed a photoelectric microfilm selector by 1927, obtained an American patent for it in December 1931 and demonstrated a prototype. Bush's own selector was built at the Massachusetts Institute of Technology between 1938 and 1940. The two machines worked on different optical principles, and Buckland thinks it probable that Bush did not know the details of Goldberg's work [8]. The Belgian bibliographer Paul Otlet had also published in 1934 a scheme for consulting linked documents at a distance [9]. The association of documents by machine was thus an international interest of the 1930s, and Bush's essay is best seen as its most influential statement.",
+    "Digital work began in the 1960s. Ted Nelson published the word 'hypertext' in 1965. The Hypertext Editing System, built at Brown University in 1967 by Andries van Dam's group with Nelson, ran on commercial equipment. Douglas Engelbart's NLS at the Stanford Research Institute joined linked text to shared editing and was shown publicly in December 1968 [9]. During the following two decades the field acquired products as well as prototypes: ZOG and its successor KMS from Carnegie Mellon, Intermedia at Brown, NoteCards at Xerox, Guide for personal computers, and Apple's HyperCard in August 1987. The first academic conference on hypertext met in November of the same year [9].",
+    "These systems were mature in ways that the early Web was not. Several displayed links in both directions, kept different kinds of link, or managed versions. Their limitation was scope. Nearly all assumed one machine, one organisation or one compatible software package. Nelson's Project Xanadu was the exception, for it was conceived as a universal publishing system with permanent links, visible from either end, and automatic payment for quotation. It was supported by the software company Autodesk from 1983 until 1992 but did not produce a public service during that time [10]. At the end of the 1980s hypertext researchers had good models of linking without a network, and network engineers had a network without links."
+   ]
+  },
+  {
+   "heading": "The information problem at CERN",
+   "blocks": [
+    "Berners-Lee's document of March 1989, 'Information Management: A Proposal', is not a manifesto for a global medium. It is an analysis of loss in one institution. CERN's staff were connected by projects that crossed its formal hierarchy, and many were visitors. With two years a typical length of stay, he wrote, 'information is constantly being lost'. Often it had been recorded and simply could not be found [1].",
+    "The proposal examines two common remedies and rejects both. Trees, such as directory structures and hierarchies of topics, have the advantage of giving each item a unique name, but they do not correspond to actual relations, since a person or a component belongs to several structures at once. Keywords fail for a social reason: two people rarely choose the same ones. His alternative was a network of nodes joined by links, in which a keyword could itself be a node to which related items pointed [1]. He had built such a system for private use in 1980, a program called Enquire that recorded the connections among people, software and equipment in a control system.",
+    "More original than the use of links was the list of practical requirements. Access had to be remote, because CERN was distributed. It had to work across different types of computer. The system had to allow existing databases to be joined 'without requiring any central control or coordination'. Private annotations should be possible. Plain text on a 24 by 80 character screen would do for the moment. Copy protection and elaborate security were considered secondary in a laboratory where exchange mattered more than secrecy [1].",
+    "The architecture followed from these conditions. If information providers and users had different machines, then a separate program for every combination would be impossible to maintain. A single intermediate protocol reduced the task:",
+    {
+     "eq": "programs needed without a common protocol: S × C;   with one: S + C",
+     "where": "S is the number of distinct kinds of information server and C the number of distinct kinds of user computer; for S = 6 and C = 5 the totals are 30 and 11"
+    },
+    "The gain grows with variety. It is the same argument that favours an intermediate network protocol, now applied one level higher. A gateway, a server that generated hypertext from an existing database, could present old material without converting it. The proposal therefore offered something useful before anyone had written a new document, which mattered greatly for a system whose value depended on content."
+   ]
+  },
+  {
+   "heading": "Resources, staff and the first implementation",
+   "blocks": [
+    "The 1989 paper estimated that two people working for six to twelve months would complete a first phase [1]. There was no formal approval. The document was circulated again in May 1990, and in September the group leader, Mike Sendall, agreed to the purchase of a NeXT workstation and allowed Berners-Lee to use it for a hypertext system [3]. The arrangement was modest and informal, and it is a reminder that CERN never established the Web as a major programme.",
+    "A second proposal, dated 12 November 1990 and signed jointly with Robert Cailliau of another division, was written for managers. It asked for four software engineers and a programmer. Phase one, to be finished in three months, would provide browsers for simple terminals and several computer types and servers for existing information. Phase two, to be complete at six months, would allow readers to create links and documents. Equipment was put at about 50,000, apparently in Swiss francs, for one workstation of each supported kind, with some 30,000 more for licences, visits and consultancy [2]. If five people worked for six months, the labour amounts to 30 person-months, or two and a half person-years. Even at full strength, the project was small beside the physics experiments it served.",
+    "The proposal also defined its boundaries. It excluded new converters between document formats, any compulsory word processor, research into sound and video, and sophisticated authorisation of users. It named commercial hypertext products and their prices, which shows that buying had been considered [2]. This discipline made completion possible. It also meant that security and payment were absent from the original design and had to be added later by others.",
+    "Work moved faster than approval. Berners-Lee began a browser and editor on the NeXT in October 1990 and called it WorldWideWeb. By Christmas it could be demonstrated, together with a server and a second browser by Nicola Pellow, then a student on placement, which displayed text line by line and could run on almost any computer [3]. The two programs represent different ideas of the reader. In the first, a page could be edited and linked in the window where it was read. The second was for reading only. Because very few institutions owned a NeXT, the second type spread, and later browsers followed it. The conception of the Web as a medium in which readers also wrote was not refuted. It was lost in portability.",
+    "Cailliau's role is often simplified in one direction or the other. Berners-Lee's account describes him as the first convert after Sendall, who looked for money, recruited students, dealt with management, wrote a browser for the Macintosh and organised the first international conference, and it also states plainly that the invention was not his [5]. A fair summary is that the design had one principal author, while the project that carried it out of the laboratory had several contributors."
+   ]
+  },
+  {
+   "heading": "Addresses, transfer and markup",
+   "blocks": [
+    "Three specifications formed the core. The first and most important was the address, now called a Uniform Resource Locator. It contains a prefix that names an access method, a host name and a path. Since the prefix may be something other than 'http', an address could refer to existing file archives or news services without change to them. The double slash before the host name was borrowed from the file system of Apollo workstations, and Berners-Lee has since regretted it as clumsy [5]. The important property is that the whole reference is a short string of printable characters, so it can be sent by mail, printed in an article or placed in a document of any type.",
+    "The second was the Hypertext Transfer Protocol. The version in use in 1991, afterwards numbered 0.9, can be described in a paragraph. The client opened a TCP connection to the host, by default at port 80. It sent one line consisting of the word GET, a space and the document address. The server replied with text in the hypertext format and closed the connection, and the closure marked the end of the document. There was no version number, no status code and no description of the content. An error message was an ordinary page, which only a human reader could recognise as an error [4].",
+    "The protocol was stateless: the server had no obligation to remember anything about a client after closing the connection [4]. Statelessness makes a server simple to write, allows any request to be repeated safely after a failure, and limits the memory consumed by each user. The cost is that a sequence of actions, such as filling a shopping basket, has no representation in the protocol, and mechanisms for continuity had to be added later.",
+    "The simplicity also had a cost in time. Each document needed a new connection, and opening one takes a full exchange of packets before the request can be sent. The minimum delay is approximately",
+    {
+     "eq": "T ≈ 2 · RTT + L / R",
+     "where": "RTT is the round-trip time in seconds, L the length of the document in bits and R the data rate in bit/s; name lookup, server processing and TCP slow start are ignored"
+    },
+    "For a page of 10,000 bytes, or 80,000 bits, at 14,400 bits per second with a round trip of 0.2 seconds, the transfer takes about 5.6 seconds and the exchanges 0.4. On such a line the overhead hardly mattered. On a path that carried 10 megabits per second with the same round trip, the transfer would take 0.008 seconds and the exchanges fifty times as long. A design that suited slow links and pages without pictures became inefficient when links grew faster and pages acquired many separate parts.",
+    "The third element was the Hypertext Markup Language, a set of simple marks that identify headings, paragraphs, lists and links within ordinary text. Markup described the function of a passage and left its appearance to the browser, so one file could serve both a graphical workstation and a character terminal. Text-based formats had a further advantage that Roy Fielding, later an editor of the protocol standards, has stressed: developers could inspect and test every part with common tools, and authors could write pages with the editors they already had [6]. Imitation was easy, and early users learned largely by looking at one another's files.",
+    "The division of labour between the two programs was equally important. The 1990 proposal assigned storage to the server and assigned display, link-following and the choice among available formats to the client. Servers were to stay simple, and no server needed to know that any other existed [2]. Capacity could therefore be increased by adding machines, without a registry or a plan. Fielding adds that a system of this kind must assume that old and new versions will run side by side, since nobody can order everyone to upgrade on the same day, and that extensibility is what prevents a simple first version from becoming a permanent limit [6]. The later history of HTTP bears this out: version 1.0 added headers, status codes and content types while remaining able to answer the one-line requests of 1991."
+   ]
+  },
+  {
+   "heading": "The unguaranteed link",
+   "blocks": [
+    "In most earlier hypertext systems a link was a record in a database that the system controlled, so that deleting a document could also remove or repair the links to it. On the Web a link is only text inside the document that makes it. The target is not informed and need not exist. This is the point on which hypertext specialists were most critical, and it was a deliberate choice.",
+    "Fielding's analysis gives the reasons. In a system crossing many organisations no authority can insist that all components be available or honest. Keeping back-pointers from each document to everything that cites it would require storage proportional to its popularity, which the owner cannot control. Authors must be able to write a reference to something that is temporarily unreachable or not yet written, and a document with a broken reference must still be readable [6]. He called the resulting condition 'anarchic scalability'. The Web tolerates local failure so that no failure is general.",
+    "Nelson drew the opposite conclusion. His project's statement holds that the Web 'trivialises our original hypertext model with one-way ever-breaking links and no management of version or contents' [10]. As a description this is accurate. The issue is whether a system with the missing guarantees could have been adopted by many thousands of independent institutions, each of which would have needed to accept common software and continuing obligations.",
+    "The cost can now be estimated. In a study published in 2024, the Pew Research Center tested a sample of web pages collected between 2013 and 2023. Of those sampled from 2013, 38 per cent were no longer accessible in October 2023, while for pages collected in 2023 the figure was already 8 per cent. About 11 per cent of the reference links examined on Wikipedia were dead [12]. If pages disappeared at a constant proportional rate, the 2013 result would imply a half-life of",
+    {
+     "eq": "t½ = t · ln 2 / (−ln S) = 10 × 0.693 / 0.478 ≈ 14.5 years",
+     "where": "t is the elapsed time in years and S the surviving fraction, here 0.62; the constant rate is an assumption for illustration"
+    },
+    "The assumption is certainly too simple. A constant rate of this size would remove less than 5 per cent of pages in a year, so the 8 per cent already lost from the newest group indicates that many pages vanish early while others are durable. The measure is also conservative, since a page whose content has been replaced still counts as present [12]. For scholarship, law and journalism, which rely on citations that can be checked, this is a structural weakness. Web archives repair part of the damage, but they do so from outside the original design."
+   ]
+  },
+  {
+   "heading": "Diffusion, 1991 to 1993",
+   "blocks": [
+    "The line-mode browser was released to a limited group in March 1991, and the software became available on CERN's central machines on 17 May. In August the files were offered by anonymous transfer and announced on Usenet. On 12 December 1991 Paul Kunz installed the first server outside Europe at the Stanford Linear Accelerator Center [3]. Particle physicists formed a suitable first public. They were spread over many countries, they shared data and preprints, and they already had network access and technical skill.",
+    "For about a year growth was slow. A list from 3 November 1992 has only 26 servers considered reasonably reliable. Several browsers with windows and menus appeared for the X Window System, among them Erwise from Finland, Viola and Midas, most of them the work of students or individual enthusiasts [3]. After that, growth accelerated.",
+    {
+     "table": {
+      "caption": "Recorded growth of the early Web, from the chronology kept by the World Wide Web Consortium [3]",
+      "head": [
+       "Date",
+       "Known or registered servers",
+       "Share of NSF backbone traffic"
+      ],
+      "rows": [
+       [
+        "November 1992",
+        "26",
+        "not given"
+       ],
+       [
+        "January 1993",
+        "about 50",
+        "not given"
+       ],
+       [
+        "March 1993",
+        "not given",
+        "0.1%"
+       ],
+       [
+        "September 1993",
+        "not given",
+        "1%"
+       ],
+       [
+        "October 1993",
+        "over 200",
+        "not given"
+       ],
+       [
+        "June 1994",
+        "over 1,500",
+        "not given"
+       ]
+      ]
+     }
+    },
+    "Two independent series can be compared. From about 50 servers in January 1993 to 1,500 in June 1994 is a factor of 30 in seventeen months, which corresponds to a doubling time of about three and a half months. The load on CERN's first server is reported to have risen a thousandfold in the three years to June 1994 [3], a doubling time of about 3.6 months. The agreement suggests a steady exponential process already under way before the wide release of graphical browsers for ordinary personal computers in the autumn of 1993, although it does not show that growth would have continued without them.",
+    "The absolute figures need caution. Servers had to be known to be counted, small servers were easily missed, and one server might hold a single page or a large database. The share of backbone traffic measures bytes on one American network and not use. In the early 1990s the Web was also only one of several candidates. Gopher, developed at the University of Minnesota, offered ordered menus that were easier for a beginner to follow, and file archives, news and mail were more familiar than either."
+   ]
+  },
+  {
+   "heading": "Giving the software away",
+   "blocks": [
+    "The legal position of the Web was uncertain until 1993. Its programs had been written by employees of an intergovernmental laboratory, and the announcement of 1991 described them as free to use but did not remove CERN's rights. Firms considering investment had reason to hesitate. In February 1993 the University of Minnesota announced licence fees for Gopher, and the Consortium's chronology records that many users turned to the Web in consequence [3].",
+    "On 30 April 1993 two CERN directors signed a statement releasing three components, the basic line-mode client, the basic server and the library of common code, into the public domain. In it CERN 'relinquishes all intellectual property rights to this code, both source and binary' [11]. Cailliau did much of the preparatory work, and by Berners-Lee's account the effort to persuade the management took about eighteen months [5].",
+    "The scope of the document was narrower than its reputation. It covered particular software and not the idea of the Web, the use of the name or programs written by others. In practice this was enough, because the protocols were openly described and no fee could now be attached to the reference programs. Nor did the policy last in the same legal form. When a new version of the CERN server was prepared in 1994, François Flückiger and the laboratory's legal service chose to retain copyright and issue an open licence. It allowed free use and modification in perpetuity, but it required attribution and prevented anyone else from claiming ownership [11]. Public domain status had maximised freedom at the price of all control, and the licence recovered a minimum of control in order to protect that freedom.",
+    "The economic reasoning is that of network goods. The benefit of adopting a communication system rises with the number of other adopters, so any initial fee is multiplied in its effect. It discourages one user and reduces the value to all the rest. Berners-Lee has put it as a condition of success: the decision to make the Web open was necessary for it to be universal, and under his own total control it 'would probably not have taken off' [5]. CERN gave up possible revenue from a product with few users in 1993. The choice looks costly only in the light of growth that a fee might have prevented."
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "Three questions divide accounts of the Web's origin. The first concerns invention. In one view the Web was simply an implementation, less capable than its predecessors, of ideas belonging to Bush, Engelbart and Nelson. In another, the combination was the invention. Berners-Lee's own testimony supports a middle position. He came to Bush's essay and to Nelson's work in the course of his own, and considered Engelbart's system the closest to the Web's design [5]. The direct ancestor was his notebook program of 1980, whose main defect was that it could not link to anything outside itself. Similarity between ideas does not establish descent, and lists of forerunners tend to imply a continuity that participants did not experience.",
+    "The second concerns dates. The Web may be assigned to March 1989 (proposal), to the end of 1990 (working client and server), to May 1991 (general release at CERN), to August 1991 (public announcement) or to April 1993 (free software). Each corresponds to a different idea of what an invention is. The common statement that the Web became public on 6 August 1991 rests on a newsgroup message of that day. The chronology shows availability widening gradually through the year, with no single opening [3].",
+    "The third concerns causes. Explanations that stress technical design point to uniform addresses and tolerance of failure. Those that stress institutions point to free release and to the mistake made with Gopher licensing. Others give the greatest weight to graphical browsers, treated in the next chapter. The evidence cannot separate these influences cleanly, because the fee announcement, the first test version of the Mosaic browser and CERN's release all fell between February and April 1993. The exponential growth visible before then argues against any account that begins with a single event in 1993. The small absolute numbers at that date argue equally against treating success as assured.",
+    "It is also worth recording what the original scheme did not achieve. The 1990 plan intended readers to add links and documents of their own within six months [2], and the first browser was an editor. For most of the following decade the Web was used as a publishing medium in which a minority wrote and the majority read. The later appearance of weblogs, collaborative encyclopaedias and social platforms restored writing, but usually inside services owned by particular companies. Whether those services fulfil the plan of 1990 or replace it with something nearer to the closed systems it was meant to connect remains an open question."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Hypertext",
+   "def": "Text containing references that a reader can follow directly by machine to other passages or documents."
+  },
+  {
+   "term": "Memex",
+   "def": "The microfilm desk imagined by Vannevar Bush in 1945, in which a user would join documents into named trails."
+  },
+  {
+   "term": "Uniform Resource Locator (URL)",
+   "def": "A printable string that identifies a resource by access method, host and path."
+  },
+  {
+   "term": "HTTP",
+   "def": "The Hypertext Transfer Protocol, the request-and-response rules by which a client obtains resources from a web server."
+  },
+  {
+   "term": "Stateless protocol",
+   "def": "A protocol in which a server is not required to retain information about a client between requests."
+  },
+  {
+   "term": "Gateway",
+   "def": "In the early Web, a server program that generated hypertext from an existing database or service."
+  },
+  {
+   "term": "Markup language",
+   "def": "A notation in which marks inserted in a text identify the function of its parts."
+  },
+  {
+   "term": "Link rot",
+   "def": "The gradual loss of working references as target pages are moved or removed."
+  },
+  {
+   "term": "Public domain",
+   "def": "The legal condition of a work in which no one holds exclusive intellectual property rights."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why did the 1989 proposal reject both tree structures and keywords as the main way to organise information?",
+   "a": "Trees cannot represent overlapping relations, and different people choose different keywords",
+   "wrong": [
+    "Both needed more storage than CERN's computers possessed",
+    "Both had been patented by commercial software companies",
+    "Neither could be displayed on a character terminal"
+   ],
+   "why": "Berners-Lee argued that real relations form a network and that keywords are unreliable because vocabularies differ."
+  },
+  {
+   "q": "How did an HTTP 0.9 client know that a document was complete?",
+   "a": "The server closed the connection",
+   "wrong": [
+    "The server sent the length before the document",
+    "The server returned a success code after the text",
+    "The client counted the links in the document"
+   ],
+   "why": "The 1991 protocol had no headers or status codes, so the closing of the TCP connection marked the end."
+  },
+  {
+   "q": "Which reason does Fielding give for not storing back-pointers from a page to all pages that cite it?",
+   "a": "The number of references grows with public interest and lies outside the owner's control",
+   "wrong": [
+    "Back-pointers cannot be written in plain text",
+    "The domain name system already records them",
+    "They would reveal the physical location of the server"
+   ],
+   "why": "A server cannot be made responsible for storage that increases with its popularity across independent organisations."
+  },
+  {
+   "q": "What did CERN's statement of 30 April 1993 place in the public domain?",
+   "a": "The basic line-mode client, the basic server and the common code library",
+   "wrong": [
+    "All web browsers written up to that date",
+    "The name 'World Wide Web' and its logo",
+    "The NeXT operating system and its tools"
+   ],
+   "why": "The statement applied to three named software components; later CERN versions were issued under an open licence with copyright retained."
+  }
+ ],
+ "discussion": [
+  "Would a hypertext network with guaranteed two-way links and version control have been possible at the scale of the Internet, and who would have had to pay for it?",
+  "CERN is funded by governments and gave up its rights in the Web software. Should publicly funded institutions do so by default, or does the later use of an open licence suggest a better rule?",
+  "If link decay is a consequence of the freedom to publish without permission, whose responsibility is it to preserve the public record on the Web?"
+ ],
+ "sources": [
+  {
+   "title": "T. Berners-Lee, Information Management: A Proposal (March 1989, May 1990)",
+   "publisher": "World Wide Web Consortium archive",
+   "url": "https://www.w3.org/History/1989/proposal.html"
+  },
+  {
+   "title": "T. Berners-Lee and R. Cailliau, WorldWideWeb: Proposal for a HyperText Project (12 November 1990)",
+   "publisher": "World Wide Web Consortium archive",
+   "url": "https://www.w3.org/Proposal.html"
+  },
+  {
+   "title": "A Little History of the World Wide Web",
+   "publisher": "World Wide Web Consortium",
+   "url": "https://www.w3.org/History.html"
+  },
+  {
+   "title": "The Original HTTP as Defined in 1991",
+   "publisher": "World Wide Web Consortium",
+   "url": "https://www.w3.org/Protocols/HTTP/AsImplemented.html"
+  },
+  {
+   "title": "T. Berners-Lee, Frequently Asked Questions",
+   "publisher": "World Wide Web Consortium",
+   "url": "https://www.w3.org/People/Berners-Lee/FAQ.html"
+  },
+  {
+   "title": "R. T. Fielding, Designing the Web Architecture: Problems and Insights (dissertation, chapter 4, 2000)",
+   "publisher": "University of California, Irvine",
+   "url": "https://ics.uci.edu/~fielding/pubs/dissertation/web_arch_domain.htm"
+  },
+  {
+   "title": "V. Bush, As We May Think (Atlantic Monthly, July 1945, archival copy)",
+   "publisher": "World Wide Web Consortium archive",
+   "url": "https://www.w3.org/History/1945/vbush/vbush-all.shtml"
+  },
+  {
+   "title": "M. K. Buckland, Emanuel Goldberg, Electronic Document Retrieval, and Vannevar Bush's Memex",
+   "publisher": "University of California, Berkeley",
+   "url": "https://people.ischool.berkeley.edu/~buckland/goldbush.html"
+  },
+  {
+   "title": "History of hypertext",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_hypertext"
+  },
+  {
+   "title": "Project Xanadu",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Project_Xanadu"
+  },
+  {
+   "title": "Licensing the Web",
+   "publisher": "CERN",
+   "url": "https://home.cern/science/computing/the-birth-of-the-web/licensing-web/"
+  },
+  {
+   "title": "When Online Content Disappears (17 May 2024)",
+   "publisher": "Pew Research Center",
+   "url": "https://www.pewresearch.org/data-labs/2024/05/17/when-online-content-disappears/"
+  }
+ ]
+}
