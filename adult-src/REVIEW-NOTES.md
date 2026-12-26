@@ -52,6 +52,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - electricity 10: the 1883 Patent Office ruling was a separate interference, not patent 223,898.
 - electricity 11: household electron drift is about 0.02-0.5 mm/s, not 1 mm/s; "up to 2,500 hours" before Phoebus is disputed.
 - electricity 12: Pearl Street's district was about one-sixth of a square mile (Howell and Schroeder), not one; Edison's biographers date Appleton 15 August, not 30 September.
+- telephone 17: says each of a city's two carriers started with 666 channels; that was the total for both, about 333 each (832 later, 416 each).
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -146,3 +147,8 @@ Reported by the writers. Nothing here has been confirmed yet.
 - electricity 09: Swan's 1878 conductor (rod or thread); the 1889 appeal reversal is known only from search summaries: open a source or remove it.
 - electricity 11: UK lamp life before 1925 (the 1951 Commission contradicts Krajewski); lamp-life cost table is the writer's model.
 - electricity 12: Holborn closure (1884 or 1886); Pearl Street opening customers (59, 82 or 85); copper table is the writer's calculation: recompute.
+- telephone 17-20: most pages read as summaries, so check details.
+- telephone 17: prototype weight varies by source (flagged); 0.02 erlang per subscriber is an assumption.
+- telephone 18: MoU signatory counts conflict (flagged); SMS, M-Pesa and GSM totals rest on Wikipedia; Japan's 2001 3G launch is not in the cited sources.
+- telephone 19: Skype and Iridium figures rest on Wikipedia; 2026 items will date; path loss and Doppler are the writer's calculations: recompute.
+- telephone 20: cable capacities rest on Wikipedia; 33% annual growth assumes 64 kbit/s per channel; the 1990s date for near-limit codes is uncited.

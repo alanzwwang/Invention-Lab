@@ -1,0 +1,341 @@
+{
+ "n": 17,
+ "title": "From Single-Site Radiotelephony to Frequency Reuse: Spectrum, Traffic and Regulation in the Making of Cellular Service",
+ "when": "1946 – 1983",
+ "abstract": "Public mobile telephony began in the United States in 1946, and an outline of cellular frequency reuse existed inside Bell Laboratories by the end of 1947. Commercial cellular service nevertheless reached American customers only in October 1983, after Japan. This chapter asks why. It first uses traffic theory to show that single-transmitter systems were trapped by arithmetic: a handful of channels cannot serve more than a few dozen or a few hundred subscribers at tolerable blocking. It then derives the capacity gain from reuse, and shows that the gain is small in a newly built network and appears mainly when cells are split. Location, handoff, frequency synthesis and computer control had to mature before the scheme was practical. Finally the chapter examines the regulatory record from 1947 to 1981 and the competing explanations for delay. Technical immaturity accounts convincingly for the 1950s, but much less well for the decade after 1971. Estimates of what that delay cost are large, uncertain and dependent on contestable assumptions.",
+ "sections": [
+  {
+   "heading": "The single-transmitter system and its limits",
+   "blocks": [
+    "The Bell System's Mobile Telephone Service opened in St. Louis on 17 June 1946, operated by Southwestern Bell with radio equipment made by Motorola [3]. Its novelty lay in the connection rather than in the radio. American police forces had been using radio-equipped cars since 1928, and by 1934 there were 194 municipal and 58 state police systems serving more than 5,000 vehicles [2]. Those were closed dispatch networks. The new service joined a vehicle to the public telephone network, so that a subscriber could in principle reach any telephone, and any telephone could reach the subscriber.",
+    "The engineering followed the pattern of broadcasting. A powerful transmitter on a high tower or rooftop covered a radius of 20 to 30 miles, and a channel could not be used again for a different call within about 50 miles [2]. The mobile unit weighed about 80 pounds and imposed a serious load on the car's electrical system [3]. Calls in both directions passed through a mobile operator. Charges in the late 1940s were about 15 dollars a month plus 30 to 40 cents for a local call, and by 1948 roughly 5,000 customers in almost 100 cities and highway corridors were placing about 30,000 calls a week [4]. That is an average of only about six calls per customer per week, a sign of how far price and congestion restrained use.",
+    "St. Louis began with six channels, and interference between neighbouring channels soon reduced the number to three [3]. Scarcity was not peculiar to that city. Joel Engel, who joined the Bell Laboratories mobile group in 1967, recalled that the telephone companies had eleven channels in the 150 MHz band, but that Newark, Belle Meade, Hempstead and White Plains all interfered with Manhattan. The eleven had to be divided among them, which left Manhattan with three [1]. A second band near 450 MHz offered twelve more, but the economics were so poor that few such systems were built [1].",
+    "The Improved Mobile Telephone Service of the mid-1960s automated the arrangement without altering its geometry. A tone marked an idle channel, scanning receivers settled on it, and the subscriber could dial and be dialled directly [2]. Speech became fully duplex, which means that both parties could talk at once, in place of push-to-talk operation [4]. Units still weighed about 40 pounds [3]. Demand remained so far above supply that the Bell companies rationed service to 40,000 subscribers nationally, and in New York City 2,000 subscribers shared twelve channels, with typical waits of thirty minutes to place a call [4]. Frenkiel notes that people with an important need, such as doctors, received preference, so that an ordinary applicant's position on a waiting list could actually worsen with time [2]."
+   ]
+  },
+  {
+   "heading": "Traffic theory: why a few channels are nearly useless",
+   "blocks": [
+    "The severity of the shortage is easy to underestimate, because the usefulness of a group of channels does not grow in simple proportion to its size. The standard tool is the Erlang B formula, developed for wired exchanges. It assumes that calls arrive at random at a constant average rate and that a call finding every channel busy is lost and does not return [11].",
+    {
+     "eq": "B = (Eᵐ / m!) / Σᵢ₌₀ᵐ (Eⁱ / i!)",
+     "where": "B is the probability that a new call is blocked, m the number of channels and E the offered traffic in erlangs, equal to the call arrival rate multiplied by the average call duration"
+    },
+    "One erlang is the traffic that would keep one channel continuously occupied. Suppose, for illustration, that each subscriber generates 0.02 erlang in the busy hour, equivalent to 72 seconds of talking, and that the operator will accept 2 per cent blocking. Three channels can then carry about 0.60 erlang of offered traffic, or about 30 subscribers. Twelve channels can handle about 6.6 erlangs, or about 330 subscribers. Quadrupling the channels has multiplied the capacity by eleven. Engineers call this effect trunking efficiency: a large pool absorbs random clusters of calls that would swamp a small one.",
+    "The same formula makes the New York figures intelligible. If 2,000 subscribers offered 0.02 erlang each, the total would be 40 erlangs on twelve channels, and about 71 per cent of attempts would fail even on the generous assumption that nobody tried again. Real callers did try again, which makes matters worse. The assumed traffic per subscriber is a teaching value and not a measurement, but the conclusion is robust. Halving it still leaves 20 erlangs competing for twelve channels.",
+    {
+     "table": {
+      "caption": "Offered traffic and subscribers supportable at 2 per cent blocking, calculated from the Erlang B formula with an assumed 0.02 erlang per subscriber [11]",
+      "head": [
+       "Channels in one group",
+       "Offered traffic (erlangs)",
+       "Offered traffic per channel",
+       "Subscribers"
+      ],
+      "rows": [
+       [
+        "3 (Manhattan, 150 MHz telephone-company channels)",
+        "0.60",
+        "0.20",
+        "about 30"
+       ],
+       [
+        "12 (New York, mid-1960s)",
+        "6.6",
+        "0.55",
+        "about 330"
+       ],
+       [
+        "44 (one AMPS cell, seven-cell pattern)",
+        "34.7",
+        "0.79",
+        "about 1,730"
+       ],
+       [
+        "312 (all voice channels of one 1983 carrier at a single site)",
+        "297.7",
+        "0.95",
+        "about 14,900"
+       ]
+      ]
+     }
+    },
+    "Two remedies follow from the table. One is more spectrum, which gives each site a larger and more efficient group. The other is to use the same spectrum more than once in the same city. The first was blocked for two decades by the allocation of the frequencies to other services. The second required a different kind of network. The two were not alternatives in practice, because reuse divides the available channels among cells, and dividing a dozen channels among seven cells would have left each with one or two. A cellular system therefore needs a wide band before it is worth building at all, a point that shaped the whole regulatory history."
+   ]
+  },
+  {
+   "heading": "The cellular idea and its authorship",
+   "blocks": [
+    "Reuse of frequencies in separated places was not a new thought in 1947. Engel makes the point forcefully: channels had been reused across the country since the first days of broadcasting, and existing mobile telephone systems were, in concept, cellular systems with very large and non-contiguous cells. He avoided claiming to have been present at the beginning because, in his words, \"there really is no identifiable beginning to the cellular concept\" [1].",
+    "What was new was the proposal to reuse channels inside a single metropolitan area, over contiguous small zones, so that a moving vehicle remained in service throughout. The internal Bell Laboratories document usually cited is a memorandum by Douglas H. Ring, dated December 1947, with a contribution by his colleague W. Rae Young. It could not be implemented at the time, since neither the control technology nor the spectrum was available [4]. Frenkiel adds an important nuance. In 1947 the small coverage area was put forward primarily so that low-power radios could be used, and only by about 1958 were small cells and channel reuse being discussed together as the means of raising the number of simultaneous calls per channel [2]. On that reading the 1947 work supplied a geometry, and the argument from capacity matured later.",
+    "The working system owed more to a later group. Richard Frenkiel and Philip Porter were already considering reuse within a city when Engel joined them in 1967, and Young, then a senior figure, led the systems engineering group formed around the three [1]. Porter proposed placing base stations at alternate corners of the hexagonal cells, each with three directional antennas radiating into the three cells that met there. Frenkiel devised a method of splitting cells that allowed growth without sudden jumps in cost [1]. Another laboratory engineer, Amos Joel, applied in December 1970 for a patent on a switching arrangement that preserved a call as the vehicle passed from one coverage area to the next. The patent issued in May 1972, and its text acknowledges that earlier schemes had provided full service within a cell without maintaining it between cells [7].",
+    "Outside work mattered as well. Engel credits a Japanese team led by Y. Okumura with comprehensive measurements of radio propagation at the relevant frequencies, and records that Okumura visited Bell Laboratories to discuss them. His bibliography also lists papers of 1969 to 1971 by L. Schiff and H. Staras, one of them in RCA's own engineering journal [1]. The cellular system is best described as a design assembled by several groups over a quarter of a century, not as an invention with a date."
+   ]
+  },
+  {
+   "heading": "Geometry, interference and the arithmetic of reuse",
+   "blocks": [
+    "Hexagons are a planning convention. Real coverage is irregular, but hexagons fill a plane without gaps and approximate the circular reach of an antenna. If the available channels are divided into N sets, and each set is given to one cell in a repeating cluster of N cells, the nearest cells using the same set are separated by a distance fixed by geometry [10].",
+    {
+     "eq": "D = R × √(3N)",
+     "where": "D is the distance between the centres of the nearest cells using the same channels, R the radius of a cell measured from centre to corner, and N the number of cells in the repeating cluster"
+    },
+    "For the seven-cell cluster chosen by Bell Laboratories, D is about 4.6 times R. The significance lies in the ratio and not in the absolute distance. As a first approximation, received power near the ground falls as some power n of distance, often taken as about four in built-up areas. A receiver at the edge of its cell is at distance R from the wanted transmitter and roughly D from each of six interfering ones, so the ratio of signal to interference can be estimated as follows.",
+    {
+     "eq": "S/I ≈ (D/R)ⁿ / 6",
+     "where": "S/I is the ratio of wanted to interfering power, n the path-loss exponent, and 6 the number of nearest co-channel cells in a hexagonal layout with omnidirectional antennas"
+    },
+    "With n equal to 4 and N equal to 7, the ratio is 73.5, or about 18.7 decibels. With a cluster of four it falls to 24, or about 13.8 decibels. Because only the ratio D/R appears, the same quality is obtained whether cells are ten miles across or one. That is the fundamental property of a cellular plan. The interference budget sets the cluster size once, and capacity can then be increased by shrinking the whole pattern. Directional antennas such as Porter's improve matters further, since a sector receives from only some of the interfering sites.",
+    "A numerical example shows both the power of the idea and an awkward feature. In 1983 the Federal Communications Commission gave each of two carriers in a market 20 MHz [5]. A channel 30 kHz wide in each direction [9] therefore yields 333 two-way channels per carrier and 666 for the pair. If 21 are reserved for control, 312 remain for speech, and a seven-cell plan gives about 44 to each cell. A hexagonal cell of 10 miles radius, the size used in the Chicago trial [1], covers about 260 square miles, so eight of them cover about 2,080. From the table, eight cells support about 277 erlangs. One very powerful site with all 312 channels would have supported about 298. At the outset, then, the cellular network carries no more traffic than a single tower with the same spectrum, because the division into sevenths and the loss of trunking efficiency cancel the benefit of reuse.",
+    "The advantage arrives with growth. Bell Laboratories planned to split busy cells to half their radius, and then to half again [1]. Halving the radius quarters the area, so 32 cells of 5 miles would support about 1,110 erlangs over the same territory, and 128 cells of 2.5 miles about 4,440, corresponding on the earlier assumption to some 222,000 subscribers. No additional spectrum has been used. The cost has been paid instead in sites, and Frenkiel put the price of a complete cell site, with land, tower, building, antennas, links and backup power, at as much as a million dollars [2]. Cellular engineering thus converts a problem of spectrum into a problem of capital."
+   ]
+  },
+  {
+   "heading": "What had to be invented between the memorandum and the network",
+   "blocks": [
+    "Small cells create a control problem that a single transmitter does not have. The system must find a vehicle that could be anywhere in the city, assign it a channel, monitor its signal, decide that another base station would serve it better, choose a free channel there, instruct the mobile to retune, and rearrange the connection in the exchange, all without disturbing the conversation. The Bell design used separate paging and control channels to locate mobiles by signal strength, assign voice channels and perform the transfer from cell to cell known as handoff [1].",
+    "Several of the necessary components did not exist when the design was begun. A mobile set of the 1960s held its frequency with a quartz crystal in a small heated enclosure, one for each channel. That was tolerable for a dozen channels and absurd for hundreds. The solution, a digital frequency synthesizer able to generate any channel on command, was only then emerging from the laboratory. So was the microprocessor, on which the logic in the mobile unit would depend [1]. In the exchange, stored-program control, meaning a switching machine directed by software, supplied the central intelligence needed for locating and handoff, and minicomputers could run the complex base stations [2].",
+    "Engel admits that there was real concern within the laboratories about whether the proposal was feasible, and that success required several emerging technologies to mature at the moments when they were needed [1]. Support came from an unexpected quarter. When a treaty restricted anti-ballistic missile systems, a department of microwave engineers released from that work was reassigned to build the first cellular radio prototypes [1].",
+    "Field evidence accumulated in stages. In 1969 a system with nine zones and six channels was tested on the Metroliner trains along the 225-mile route between New York and Washington, a one-dimensional version of reuse and handoff in public service [3]. Small experimental installations followed. In December 1971 AT&T filed with the Commission a technical report describing what became the Advanced Mobile Phone Service, or AMPS [1]. In July 1978 trials began near Chicago with ten cells and 135 car telephones [3]. The published design changed little over that period. Frenkiel thought it remarkable that the final system remained so similar to the first proposal after so many years of controversy, although the delay did allow microprocessors to be incorporated [2].",
+    "A separate line of radio history is often attached to this one. The patent granted in 1942 to Hedy Lamarr and George Antheil described changing the frequency of a radio-controlled torpedo's command link in a pattern shared by transmitter and receiver, in order to defeat jamming. Frequency hopping had earlier antecedents, including Jonathan Zenneck's account, published in 1908, of a scheme that Telefunken had tried, and a 1932 patent by Willem Broertjes [12]. Its purpose was security for one link, not the reuse of channels by many subscribers. AMPS did not hop, and nothing in the participants' accounts suggests that the cellular concept drew on it. The patent belongs to the ancestry of later spread-spectrum radio, a family that includes some digital mobile systems, but not to that of the first cellular networks."
+   ]
+  },
+  {
+   "heading": "Motorola, portability and the politics of a demonstration",
+   "blocks": [
+    "Motorola's position was complicated. It manufactured vehicle equipment for AT&T, but its more profitable business was private dispatch radio for fleets, which a powerful common-carrier system threatened to displace [4]. Engel remembers the company leading the equipment makers' opposition to assigning a large block of spectrum to the telephone carriers [1]. Thomas Hazlett, a critic of the regulatory process, likewise lists Motorola among the interests that slowed cellular, and observes that it misjudged its own future [6].",
+    "The handheld telephone was part of that campaign as well as a technical achievement. On 3 April 1973 a team led by Martin Cooper demonstrated a portable cellular telephone in New York. The prototype, at 45 ounces or about 1.28 kilograms by one account, gave about thirty minutes of talking on a charge [4]. Cooper telephoned Engel at Bell Laboratories, a courtesy with an obvious competitive edge. Published weights vary from about 0.9 to 2 kilograms, probably because sources confuse different prototypes and the later commercial product, so no exact figure should be pressed. The event was not the first mobile telephone call, since car service was 27 years old. It was the first public call from a handheld cellular telephone, made through a base station installed for the occasion.",
+    "The accompanying patent, filed on 17 October 1973 and granted in September 1975, shows what portability demanded of a network [8]. A telephone run from a small battery transmits far less power than a base station, so the outward path reaches further than the return path. Motorola's answer was to scatter additional receivers around each transmitter, often near the edges of the cell, and to select whichever heard the portable best. The base could also instruct the portable to reduce its power when the signal was stronger than necessary, which saved the battery and limited interference, and the transmitter could be switched off during silences [8]. Control of mobile transmit power by the network, in much more refined forms, has been a feature of cellular engineering ever since.",
+    "The demonstration embodied a commercial claim: that a telephone number should belong to a person. Bell's engineering had been organised around vehicles, for sound reasons of power and antenna height, and early service was indeed predominantly an automobile service with trunk-mounted radios [2]. Frenkiel, writing later from the Bell side, conceded the importance of the difference. A car telephone, he argued, was still a location-based device, whereas a call to a pocket telephone is a call to a particular person who may be anywhere [2]."
+   ]
+  },
+  {
+   "heading": "The regulatory record, 1947 to 1983",
+   "blocks": [
+    "The chronology is not in serious dispute. The Bell System asked for 40 MHz for an urban mobile system in 1947 and was refused on the ground that no suitable frequencies were available [2]. In 1949 the Commission considered the band from 470 to 890 MHz and reserved it for ultra-high-frequency television [2]. A renewed Bell request in 1958, for 764 to 840 MHz, produced no action [2]. Only in 1968, when it was plain that the television channels in the upper part of the band were sparsely used, did the Commission open Docket 18262 and invite proposals for much more efficient mobile systems [1].",
+    "There followed what Frenkiel calls a decade-long battle among parties with an interest in the status quo. Broadcasters resisted losing frequencies. Manufacturers feared new systems and competitors, fleet operators wanted conventional channels, and the small radio common carriers, which competed with the telephone companies for mobile subscribers, feared domination by the Bell System. The future customers, being unaware of the proposal, had no lobby at all [2].",
+    {
+     "table": {
+      "caption": "Principal steps from proposal to service in the United States [1, 2, 3, 4]",
+      "head": [
+       "Year",
+       "Event",
+       "Consequence"
+      ],
+      "rows": [
+       [
+        "1947",
+        "Bell System requests 40 MHz for urban mobile service",
+        "Refused; frequencies said to be unavailable"
+       ],
+       [
+        "1949",
+        "470 to 890 MHz reserved for television",
+        "Upper channels remain little used"
+       ],
+       [
+        "1958",
+        "Second Bell request, 764 to 840 MHz",
+        "No action for ten years"
+       ],
+       [
+        "1968",
+        "Docket 18262 opened",
+        "Channels 70 to 83 considered for mobile use"
+       ],
+       [
+        "1971",
+        "AT&T files its cellular design",
+        "Contest over who may operate it"
+       ],
+       [
+        "1978",
+        "Trial system near Chicago",
+        "Technical and market test"
+       ],
+       [
+        "1981",
+        "Final order",
+        "Two licences in each market"
+       ],
+       [
+        "1983",
+        "Commercial service in Chicago",
+        "Operator-by-operator launch follows"
+       ]
+      ]
+     }
+    },
+    "The hardest question was market structure. The Commission at first regarded cellular service as a natural monopoly, a market in which one supplier is cheaper than two [6]. The engineering lent this view some support. Dividing the spectrum reduces the channels in each cell, wastes trunking efficiency, and spreads the fixed cost of each site over fewer customers. Bell argued in the 1970s that a single operator with all the spectrum would reduce cost per user by a factor of more than two, an argument Frenkiel considered correct but unsuccessful [2]. The Commission finally preferred rivalry to lowest cost. Its 1981 decision divided the cellular band equally between the local telephone company and a non-wireline competitor, and required that telephones work with either system [2].",
+    "Licensing consumed further time. A wireline applicant seldom faced a rival for its half, but in large cities there were several candidates for the other. Comparative hearings threatened to become interminable. Applicants were encouraged to form partnerships, and later licences were awarded by lottery [5]. Service opened in Chicago in October 1983. Within months the Bell System itself had been broken up, and its cellular operations passed to the regional companies [2]. Engel's own essay gives 1984 for the start of commercial service, which conflicts with the other sources and appears to be a slip of memory [1].",
+    "Other countries had moved sooner. The first Japanese system was installed in Tokyo in 1979 [2], and Scandinavian carriers also began before the United States. Engel suggests that by filing its report AT&T had placed the design in the public domain and that foreign administrations quickly used it [1]. That overstates the case if it is taken to mean that they copied AMPS, for the Japanese and Nordic systems were distinct standards. It is a fair statement about the general architecture, which was common knowledge by then."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: what caused the delay, and what did it cost",
+   "blocks": [
+    "Three explanations compete. The first is technical. No feasible method of handing calls between cells existed in 1947, mobile sets could not tune to hundreds of channels, and engineers at Bell Laboratories were still doubtful around 1970 [1]. American Heritage's historical account similarly stresses computing power, batteries and circuit size [3]. The second is regulatory: the spectrum was withheld, first in favour of television and then by indecision. The third concerns organised interests, which used an open administrative procedure to postpone an outcome that each feared for different reasons.",
+    "The disagreement is partly about which period is being explained. Hazlett, an economist, argues that spectrum policy delayed the service by roughly four decades, and points out that television was allotted 59.2 per cent of the relevant spectrum in 1949 against 4.7 per cent for land mobile radio [6]. This counts from the first proposal, and it implies that generous allocation in the late 1940s would have drawn forth the missing technology. That is a counterfactual claim, meaning a statement about what would have happened otherwise, and the evidence for it is indirect. Jerry Hausman of the Massachusetts Institute of Technology makes the narrower claim that the technology was ready by the early 1970s and that Commission indecision cost seven to ten years [5]. Engel, a participant, speaks of a thirteen-year delay after the 1971 filing and thinks it ironic that a policy intended to promote competition held back innovation [1].",
+    "The narrower claim is the stronger one. The 1971 design is close to the one deployed, Tokyo had service in 1979, and nothing in the engineering record required another four years in Chicago. Even so, a 1973 launch would have met expensive components. Frenkiel's observation that the interval allowed microprocessors to influence the design [2] suggests that an earlier system would have been costlier and cruder. Participants' memoirs also need care. Engel and Frenkiel were Bell engineers writing decades later, and both naturally present the outcome as a triumph of design over obstruction.",
+    "Hausman attempted to price the loss. Using subscriber and price data from the thirty largest American markets for 1989 to 1993, he estimated a demand curve and from it the consumer surplus, the difference between what users would have been willing to pay and what they did pay. For 1994 this gave about 24 to 50 billion dollars a year [5]. Transferring the result to 1983 under less favourable assumptions, he obtained annual losses of 33.5 billion dollars if prices were half as high again, and 16.7 billion if demand were also halved, both in 1994 dollars [5].",
+    "Those numbers indicate an order of magnitude and little more. The larger 1994 estimate has a standard error of 22.6 billion dollars. A discussant of the paper observed that, because measured demand was inelastic, an unrestricted calculation gave an infinite value, so that the answer rests on an assumption about how much the keenest user would pay. The same commentator noted that possible effects on the prices of ordinary telephone service were left out [5]. It is also doubtful that a demand curve fitted to the early 1990s, when handsets were small and networks extensive, describes customers of 1973. The conclusion that survives these objections is qualitative. When a new service is withheld altogether, consumers lose the whole of its value, and that is typically far more than they lose from imperfect pricing once it exists.",
+    "Forecasting failure belongs in the same account. A study by McKinsey for AT&T in the early 1980s predicted 900,000 American subscribers by 2000. The figure was reached in 1987, and the actual total in 2000 was about 109 million [4]. Regulators who thought mobile telephony a luxury were therefore not unusually blind. The company with the best information shared their view, and nobody involved in the long contest seems to have understood how much was at stake."
+   ]
+  },
+  {
+   "heading": "What was achieved by 1983",
+   "blocks": [
+    "The first-generation system was a hybrid. Its voice channels were analogue, using frequency modulation in which the radio frequency varies with the speech waveform, while its control signalling was digital [2]. It was expensive. In 1983 a car telephone cost about 2,500 dollars and a portable about 4,000, before any charge for calls [4]. Motorola's commercial DynaTAC, about two pounds in weight and the size of a brick, was portable only in the sense that it fitted in an attache case [2].",
+    "It also had weaknesses that followed directly from analogue transmission. Conversations could be overheard with an ordinary scanning receiver. Because identifying numbers were transmitted without protection, they could be captured and copied into other telephones, a fraud known as cloning, which was costing carriers millions of dollars in the 1990s [9]. The problem became severe enough that many operators refused service to visitors from other networks, defeating the national roaming that the Commission's common standard had been written to secure [2]. Capacity, too, proved less ample than expected. Hausman records severe congestion in Los Angeles and New York by the late 1980s, even after each carrier's allocation had been raised from 20 to 25 MHz in 1986 [5].",
+    "Yet the architecture endured. Every later generation has altered the modulation, the coding and the switching while keeping the principle that a limited band can be used again and again if the network keeps track of its users and manages interference. Engel concluded that all subsequent advances still rest on the reuse of frequencies in many small cells within a contiguous area [1]. The next stage, treated in the following chapter, applied digital processing to the speech itself, and in Europe joined that technical change to a deliberate programme of common standards."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Frequency reuse",
+   "def": "The assignment of the same radio channels to several cells far enough apart that their mutual interference remains acceptable."
+  },
+  {
+   "term": "Handoff",
+   "def": "The transfer of a call in progress from one cell's base station and channel to another's as the user moves."
+  },
+  {
+   "term": "Erlang",
+   "def": "A unit of telephone traffic equal to one circuit occupied continuously; offered traffic is the call arrival rate multiplied by the mean call duration."
+  },
+  {
+   "term": "Trunking efficiency",
+   "def": "The tendency of a large group of shared channels to carry more traffic per channel than a small group at the same blocking probability."
+  },
+  {
+   "term": "Cluster",
+   "def": "A group of neighbouring cells that between them use every available channel set once, repeated across the service area."
+  },
+  {
+   "term": "Cell splitting",
+   "def": "The replacement of a congested cell by several smaller ones in order to reuse its channels more often per unit of area."
+  },
+  {
+   "term": "Radio common carrier",
+   "def": "A small American mobile communications firm, independent of the telephone companies, licensed to offer mobile telephone or paging service."
+  },
+  {
+   "term": "Frequency synthesizer",
+   "def": "A circuit that generates any of many precise radio frequencies on command from a common reference, removing the need for one crystal per channel."
+  },
+  {
+   "term": "Consumer surplus",
+   "def": "The difference between the most that buyers would have paid for a service and the amount they actually paid."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why does a newly built seven-cell network with large cells offer little more capacity than one tower using the same spectrum?",
+   "a": "Dividing the channels among seven cells, and the lower trunking efficiency of small groups, offsets the gain from reuse until cells are split",
+   "wrong": [
+    "Because hexagonal cells leave large gaps between them",
+    "Because handoff occupies most of the voice channels",
+    "Because the signal-to-interference ratio falls as cells are added"
+   ],
+   "why": "In the worked example eight cells carry about 277 erlangs against about 298 for a single site; splitting the cells multiplies capacity without new spectrum."
+  },
+  {
+   "q": "In the approximation used here, what determines the co-channel interference ratio?",
+   "a": "The ratio of reuse distance to cell radius, and so the cluster size",
+   "wrong": [
+    "The absolute transmitter power alone",
+    "The number of subscribers in each cell",
+    "The width of each radio channel"
+   ],
+   "why": "Since only D/R appears in the expression, the whole pattern can be shrunk without changing the interference ratio."
+  },
+  {
+   "q": "What did the Federal Communications Commission decide in its final cellular order of 1981?",
+   "a": "To license two carriers in each market, one of them the local telephone company",
+   "wrong": [
+    "To give the whole band to AT&T",
+    "To return the band to television",
+    "To sell licences to the highest bidder"
+   ],
+   "why": "The Commission abandoned its earlier natural-monopoly view and split the cellular band equally between wireline and non-wireline carriers."
+  },
+  {
+   "q": "Which criticism most directly affects Hausman's estimate of the cost of delay?",
+   "a": "Measured demand was inelastic, so the result depends on an assumed maximum price that users would pay",
+   "wrong": [
+    "The study used Japanese prices",
+    "The study omitted the period before 1947",
+    "The study assumed that cellular service was never introduced"
+   ],
+   "why": "With inelastic demand the unrestricted calculation gives an infinite value, so an assumption about the highest willingness to pay is needed."
+  }
+ ],
+ "discussion": [
+  "If the Commission had granted 40 MHz for mobile service in 1947, which of the missing technologies would probably have been developed sooner, and which would not?",
+  "The Commission accepted higher engineering costs in exchange for two competing carriers. What evidence would show whether that was a good exchange?",
+  "How should historians weigh the memoirs of engineers who took part in a regulatory dispute against the economic studies written later by outsiders?"
+ ],
+ "sources": [
+  {
+   "title": "The Early History of Cellular Telephone (Joel S. Engel)",
+   "publisher": "WINLAB, Rutgers University",
+   "url": "https://www.winlab.rutgers.edu/~narayan/Course/Wireless_Revolution/The%20Early%20History%20of%20Cellular%20Telephone.doc"
+  },
+  {
+   "title": "A Brief History of Mobile Communications (Richard Frenkiel)",
+   "publisher": "WINLAB, Rutgers University",
+   "url": "https://www.winlab.rutgers.edu/~narayan/Course/Wireless_Revolution/vts%20article.pdf"
+  },
+  {
+   "title": "The Cell-Phone Revolution",
+   "publisher": "American Heritage",
+   "url": "https://americanheritage.com/content/cell-phone-revolution"
+  },
+  {
+   "title": "Your Engineering Heritage: The Foundations of Mobile and Cellular Telephony (Sheldon Hochheiser, 2012)",
+   "publisher": "IEEE-USA InSight",
+   "url": "https://insight.ieeeusa.org/?p=695"
+  },
+  {
+   "title": "Valuing the Effect of Regulation on New Services in Telecommunications (Jerry A. Hausman, 1997)",
+   "publisher": "Brookings Papers on Economic Activity: Microeconomics",
+   "url": "https://www.brookings.edu/wp-content/uploads/1997/01/1997_bpeamicro_hausman.pdf"
+  },
+  {
+   "title": "We Could Have Had Cellphones Four Decades Earlier (Thomas W. Hazlett, 2017)",
+   "publisher": "Reason",
+   "url": "https://reason.com/2017/06/11/we-could-have-had-cellphones-f/"
+  },
+  {
+   "title": "US Patent 3,663,762: Mobile communication system (Amos E. Joel Jr., 1972)",
+   "publisher": "Google Patents",
+   "url": "https://patents.google.com/patent/US3663762A/en"
+  },
+  {
+   "title": "US Patent 3,906,166: Radio telephone system (Martin Cooper and others, 1975)",
+   "publisher": "Google Patents",
+   "url": "https://patents.google.com/patent/US3906166A/en"
+  },
+  {
+   "title": "Advanced Mobile Phone System",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Advanced_Mobile_Phone_System"
+  },
+  {
+   "title": "Cellular network",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cellular_network"
+  },
+  {
+   "title": "Erlang (unit)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Erlang_(unit)"
+  },
+  {
+   "title": "Frequency-hopping spread spectrum",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Frequency-hopping_spread_spectrum"
+  }
+ ]
+}

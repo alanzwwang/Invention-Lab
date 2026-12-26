@@ -1,0 +1,302 @@
+{
+ "n": 20,
+ "title": "Information, Institutions and Credit: What the History of the Telephone Explains",
+ "when": "Ancient times – today",
+ "abstract": "This closing chapter asks what general conclusions the history of telecommunication will support. It first restates the subject in the terms of Claude Shannon's theory of 1948, which gives fire signals, telegraphs, telephones and packet networks a common measure, and uses that measure to compare the Atlantic cables of 1858 with those of the present. Capacity between Europe and America has grown at about a third per year since 1956, but the theory also shows that growth of this kind has always required new media, not only better methods. The chapter then considers three historical questions: why invention so often occurred in several places at once, whether a regulated monopoly was good for research, and how the value of a network depends on its size. In each case a popular account proves too simple. The final sections identify recurring features of the story, and set out what the available evidence cannot establish.",
+ "sections": [
+  {
+   "heading": "A common description for unlike systems",
+   "blocks": [
+    "For most of its history telecommunication had no general theory. Telegraph engineers spoke of words per minute, telephone engineers of clarity and distance, and radio engineers of range. Each measured what mattered in a particular system, and there was no way to say whether a telephone circuit carried more or less than a telegraph line, or how much more a line might carry if it were better used.",
+    "Shannon's paper, published in two parts in the Bell System Technical Journal in July and October 1948, supplied a common description. It built on work by Harry Nyquist and Ralph Hartley at the same company in the 1920s. Its opening pages define a communication system as five parts: a source that produces a message, a transmitter that turns it into a signal, a channel that carries the signal, a receiver that reverses the operation, and a destination. A sixth element, noise, disturbs the channel [1].",
+    "The decisive step was a renunciation. Messages usually have meaning, Shannon observed, but the \"semantic aspects of communication are irrelevant to the engineering problem\" [1]. What matters is that the actual message is one selected from a set of possible messages, and that the system must work for any of them. Information could then be measured by the number of possibilities, on a logarithmic scale. With logarithms to base two the unit is the binary digit, or bit, a term that Shannon attributed to John Tukey [1].",
+    "The description fits systems that Shannon did not discuss. A warning beacon has a source with two messages. Chappe's semaphore and the Morse telegraph select from a longer list, by way of a code. The telephone at first seems different, because it does not select from a list at all, but reproduces a continuously varying pressure. Shannon showed that this case belongs to the same theory. A continuous signal of limited bandwidth, received with some noise, can be distinguished from others only to a finite extent, and so conveys a finite number of bits each second. The distinction between writing and speech at a distance, which had seemed fundamental in 1876, becomes a difference of rate."
+   ]
+  },
+  {
+   "heading": "The limit and what it means",
+   "blocks": [
+    "The most celebrated result concerns a channel of given bandwidth subject to random noise. Shannon proved that there is a definite maximum rate, and that below it, by sufficiently elaborate coding, errors can be made as rare as one pleases. Above it they cannot [1].",
+    {
+     "eq": "C = W × log₂(1 + P/N)",
+     "where": "C is the capacity in bits per second, W the bandwidth in hertz, P the average power of the received signal and N the power of the noise in that bandwidth"
+    },
+    "An ordinary telephone channel provides a convenient example. Suppose that it passes 3,100 hertz and that the signal is a thousand times as powerful as the noise, a ratio of 30 decibels. The capacity is 3,100 multiplied by the base-two logarithm of 1,001, or about 30,900 bits per second. The result explains why modems on analogue lines improved for decades and then stopped at about that level. Engineers had not run out of ingenuity. They had approached a boundary set by the channel.",
+    "The formula also shows which remedies are powerful. Capacity increases in direct proportion to bandwidth but only logarithmically with power. At a ratio of 1,000 to 1, doubling the power adds about one bit per second for each hertz, or 10 per cent, whereas doubling the bandwidth, if the ratio is kept constant, doubles the capacity. The history of the subject can be read as a search for bandwidth: from the few hertz of an early submarine cable to the thousands of a telephone circuit, the millions of a coaxial cable and the many trillions of an optical fibre.",
+    "A second result concerns redundancy. Shannon estimated that ordinary English is about 50 per cent redundant, meaning that roughly half of what is written is fixed by the structure of the language and half is freely chosen [1]. Redundancy wastes capacity, which is why telegraph codes and speech coders try to remove it. It also protects the message, which is why a misspelled telegram can be understood and why digital systems add calculated redundancy after removing the natural kind. The practice described in earlier chapters, from phrases repeated on a drum to error-correcting codes in a mobile telephone, is thereby seen as one trade-off governed by one theory.",
+    "The same estimate gives a sense of how much of a telephone signal is, strictly, words. Twenty-six letters and a space would carry about 4.75 bits each if all were equally likely, so at 50 per cent redundancy ordinary text carries about 2.4. A person speaking 150 words a minute, at an average of six characters a word including the space, therefore utters text at about 36 bits per second. The standard digital telephone channel uses 64,000, nearly 1,800 times as many, and the first digital mobile coder 13,000. The difference is not simply waste. It carries the identity of the speaker, mood, emphasis, hesitation, and the sound of the room. This is the most precise available answer to the question of what the telephone added to the telegraph. It did not send words faster in any fundamental sense. It sent a great deal that a written message leaves out, and it did so without requiring either party to know a code.",
+    "It would be wrong to suppose that theory led practice. Every system from the telegraph to the coaxial cable had been designed without it, and Shannon's proof shows that good codes exist without saying how to construct them economically. Practical codes that came close to the limit appeared only in the 1990s. The theory's immediate service was to tell engineers what was not worth attempting."
+   ]
+  },
+  {
+   "heading": "Measuring a century and a half of capacity",
+   "blocks": [
+    "The Atlantic crossing offers the best continuous series, because the same route has been served by every generation of technology. The cable of 1858 passed signals at about 0.1 words per minute and failed within weeks. The cable of 1866 managed about eight words per minute, an eightyfold improvement on its predecessor [2]. Telephone service by long-wave radio began in 1927 at a price of 9 pounds for three minutes, and the first telephone cable, TAT-1, opened in September 1956 with 36 channels, one of which was given over to telegraphy [3].",
+    {
+     "table": {
+      "caption": "Capacity of selected transatlantic cables, as reported [2, 3, 4]",
+      "head": [
+       "Year in service",
+       "Cable",
+       "Medium",
+       "Reported capacity"
+      ],
+      "rows": [
+       [
+        "1858",
+        "First Atlantic telegraph",
+        "Insulated copper, no repeaters",
+        "about 0.1 words per minute"
+       ],
+       [
+        "1866",
+        "First durable Atlantic telegraph",
+        "Insulated copper, no repeaters",
+        "about 8 words per minute"
+       ],
+       [
+        "1956",
+        "TAT-1",
+        "Coaxial cable with valve repeaters",
+        "36 channels, later 51"
+       ],
+       [
+        "1988",
+        "TAT-8",
+        "Optical fibre",
+        "40,000 telephone channels"
+       ],
+       [
+        "2001",
+        "TAT-14",
+        "Optical fibre, several wavelengths",
+        "3.2 Tbit/s"
+       ],
+       [
+        "2018",
+        "MAREA",
+        "Optical fibre",
+        "160 Tbit/s"
+       ],
+       [
+        "2022",
+        "Grace Hopper",
+        "Optical fibre",
+        "352 Tbit/s"
+       ]
+      ]
+     }
+    },
+    "The units change, and conversion requires an assumption. If one telephone channel is taken as 64,000 bits per second, the ordinary digital standard, TAT-1's original 36 channels correspond to about 2.3 million bits per second, and the 352 trillion of the Grace Hopper cable to about 5.5 billion telephone channels. The ratio is about 150 million over 66 years.",
+    {
+     "eq": "g = (C₂ / C₁)^(1/t) − 1",
+     "where": "g is the average annual growth rate, C₁ and C₂ the initial and final capacities, and t the number of years; (1.53 × 10⁸)^(1/66) − 1 ≈ 0.33"
+    },
+    "The average is thus about 33 per cent a year, equivalent to a doubling roughly every two and a half years. The figure compares the largest cables of each date and says nothing about how fully they were used. Nor was the progress smooth. The 1866 cable and TAT-1 are separated by 90 years in which transatlantic cables carried telegraphy only. Speech could not cross by cable until amplifiers could be placed on the sea floor and trusted to remain there for decades. When a medium approached its limits, growth resumed only with a different medium.",
+    "Improvement within a medium was nevertheless significant, and TAT-1 itself supplies an example. Narrowing each channel from 4 to 3 kilohertz raised the number to 48, and further equipment added three more. In 1960 a system called time assignment speech interpolation began to exploit the pauses in conversation. Because each party is silent for much of a call, a path left idle by one speaker could be lent for a moment to another, and the capacity for speech rose to 72 circuits [3]. The cable on the sea floor had not been altered. The gain came from noticing that the traffic contained less information than the circuits had been built to carry, which is the principle of modern compression applied with the electronics of the 1950s.",
+    "Two further observations moderate the triumphal impression. First, the greatest single change for users may have been the earliest. Before 1866 the ocean imposed a delay measured in days, and after it a delay measured in minutes or hours. Nothing since has altered the timing of news so much, although each increase in capacity widened the group of people who could afford to benefit. Secondly, most of the present capacity does not carry conversation. Speech is limited by the number of people and the hours in a day. If every one of eight billion people talked at once at 8,000 bits per second, the total of 64 trillion bits per second would fill less than a fifth of one modern cable. For practical purposes the problem that defined telephony, the shortage of paths for voices, has been solved between the places that such cables connect."
+   ]
+  },
+  {
+   "heading": "Who invented the telephone, considered as a question",
+   "blocks": [
+    "The question has been approached in this series through documents, instruments and lawsuits. It is worth asking finally what kind of question it is. Mark Lemley, a scholar of patent law, has argued that the lone inventor is largely a myth, and that most important technologies were developed at nearly the same time by two or more groups working independently [6]. The telephone is among the standard examples.",
+    "Its evidence is familiar. Philipp Reis demonstrated an instrument in Frankfurt in 1861 that transmitted musical tones and, by some accounts, imperfect speech. Antonio Meucci filed a caveat in 1871 and allowed it to lapse. Elisha Gray submitted a caveat describing a liquid transmitter on 14 February 1876, the day on which Bell's application was filed. Bell's patent was granted on 7 March, and his first clearly documented transmission of an intelligible sentence followed on 10 March [5]. Resolutions and motions have since been passed by legislatures. In 2002 the United States House of Representatives honoured Meucci's work, and the Canadian Parliament replied within days by affirming Bell [5]. Neither body examined evidence as a court or a historian would, and neither changed any legal right.",
+    "The word invention covers several achievements that need not belong to one person: conceiving that speech could be sent electrically, stating the principle by which it could be done, making an instrument that did it, making one that worked well enough to sell, and organising a service. Charles Bourseul has a claim to an early published statement of the idea. Bell has the best documented claim to the principle of a current varying in the form of the sound, combined with a demonstration. Edison, Hughes, Berliner and others improved the transmitter on which practical service depended. To ask for a single name is to compress five questions into one.",
+    "Simultaneity does not mean that individuals were interchangeable. It suggests that by the 1870s the components were available to many people: batteries, electromagnets, a telegraph industry in search of greater capacity, and published studies of sound. Those conditions made a telephone probable within some years. They did not determine that it would be presented as an instrument for conversation, protected by an unusually broad patent, or developed by a leasing company. Gray, the more experienced electrician, regarded speech as a curiosity beside multiple telegraphy. The difference in judgement about what the thing was for mattered as much as the difference in dates.",
+    "A similar pattern recurs later. The automatic exchange, the loading coil, the cellular network and the optical fibre all have disputed or divided origins. Engel's remark that the cellular concept has no identifiable beginning [12] could be applied with small changes to most of the developments in this series."
+   ]
+  },
+  {
+   "heading": "A laboratory paid for by telephone calls",
+   "blocks": [
+    "From 1925 the Bell System concentrated its research in Bell Telephone Laboratories. By 1950 the organisation employed about 6,000 people, a third of them scientists and engineers of professional rank, which was about one per cent of the entire scientific and engineering workforce of the United States [8]. Its products included the transistor, information theory, the solar cell and the first formulation of cellular reuse.",
+    "The transistor shows how a practical need and a wide mandate could combine. The network depended on vacuum tubes, which wore out, and on mechanical switches, which were slow. In 1945 William Shockley was asked to form a group to study solids, encouraged by the executive Mervin Kelly, who wanted replacements for both. On 16 December 1947 John Bardeen and Walter Brattain obtained amplification from two gold contacts on a piece of germanium, after an earlier design of Shockley's had failed and their investigation of the failure had led them to study surfaces [7]. The result was announced on 30 June 1948, on the eve of the publication of the first part of Shannon's paper.",
+    "It is tempting to conclude that monopoly was good for science. The argument has substance. A regulated company could recover research costs through the rates it charged, could expect to use almost any improvement somewhere in its network, and was under no pressure to show results within a year. It could also afford mistakes. The opposite case is equally substantial. A firm that controls its market decides which improvements will be used, and may delay those that would make its equipment obsolete. It may also deny them to others.",
+    "A study by Martin Watzinger and colleagues provides unusual evidence on the last point. In 1956 the Bell System settled an antitrust case by agreeing to license all its existing patents without royalty, while remaining intact and confined to telecommunications. Some 7,820 patents, about 1.3 per cent of all those in force in the United States, became freely available at once [8]. The authors compared later citations of these patents with citations of similar ones. Innovation building on Bell's patents increased by about 17 per cent in the first five years. More than two thirds of the increase came from young or small companies and individual inventors, and practically none of it was in telecommunications equipment, where Bell's own operating companies continued to buy from Bell's own factory [8].",
+    "Both halves of the finding matter. Bell Laboratories generated knowledge of great value beyond telephony, and much of that value was released only when the law obliged the company to share it. In the field that the company controlled, access to patents was of little use without access to customers. The conclusion is not that monopoly helps or harms innovation in general, but that the terms on which knowledge leaves a dominant firm can matter as much as the resources with which it was produced. The estimate has the usual limits. Patent citations are an imperfect measure of innovation, and the result depends on the comparison patents being truly comparable.",
+    "The transistor followed a slightly different path that supports the same reading. With the antitrust suit pending since 1949, Bell's managers were reluctant to appear restrictive. In April 1952 they invited more than 100 representatives of 40 companies to a nine-day symposium on the new device, and 30 firms afterwards took licences for an advance payment of 25,000 dollars. Royalties, 5 per cent of the selling price in 1950, were reduced to 2 per cent in 1953 [8]. The spread of semiconductor technology thus owed something to legal pressure as well as to scientific openness, although the authors note that some managers favoured sharing because they expected to learn from improvements made elsewhere. Motives of this kind are difficult to separate after the event, and the documents do not require a single explanation."
+   ]
+  },
+  {
+   "heading": "The value of a network and the behaviour of its owners",
+   "blocks": [
+    "A telephone is useless alone. The observation is commonly given numerical form in Metcalfe's law, which states that the value of a network is proportional to the square of the number of its users, because each can be connected with every other. Bob Briscoe, Andrew Odlyzko and Benjamin Tilly have argued that this overstates the case, since most of the possible connections in a large network are never used. If each user's correspondents are ranked by importance, and the second is worth half as much as the first, the third a third as much, and so on, the value to one user grows only as the logarithm of the total [9].",
+    {
+     "eq": "V₁ ∝ n²; V₂ ∝ n × ln(n)",
+     "where": "V₁ is the value of a network of n users under Metcalfe's law and V₂ its value under the proposal of Briscoe, Odlyzko and Tilly"
+    },
+    "The difference is large. When a network of 100,000 members doubles, the first rule makes it four times as valuable and the second about 2.1 times [9]. Under both rules a network gains value faster than it gains members, so large networks have an advantage. Under the first the advantage is overwhelming, and under the second it is moderate.",
+    "The authors use telephone history as a test. If Metcalfe were right, two networks of equal size would double their combined value merely by interconnecting, and it would be irrational to refuse. Yet in the early twentieth century the Bell companies and independent firms competed in the same American neighbourhoods without connecting their subscribers, and interconnection took about two decades to arrive, helped by political pressure [9]. The larger network evidently believed that it had little to gain from the smaller, or that refusal would attract the smaller network's customers. The same calculation was repeated by electronic mail services in the 1980s.",
+    "The proposed rule is itself an approximation. It assumes a particular distribution of interest among correspondents, measured in no telephone network of the period, and it treats a subscriber as valuing only calls that are made. Many people have kept a telephone chiefly for a call that they hoped never to make. The more secure lesson is about incentives. Interconnection is most valuable to society and to small networks, and least attractive to the dominant network that must agree to it. That is why it has repeatedly been secured by regulation, treaty or a common standard, and rarely by the unforced decision of the largest party."
+   ]
+  },
+  {
+   "heading": "Recurring features",
+   "blocks": [
+    "Four features recur often enough to be described as findings, with the reservation that they were selected by looking backwards. The first is that new systems entered through the needs of old ones. The telephone emerged from attempts to send several telegraph messages over one wire. Digital transmission was adopted to relieve crowded cables between exchanges, long before anyone wished to send data to homes. Cellular radio was a remedy for congestion in car telephones. The most consequential uses were seldom those that justified the first expenditure.",
+    "The second is that improvements in one part exposed limits in another. Better transmitters made longer lines useful, and longer lines required amplifiers. Cheap transmission moved the bottleneck to switching. In cellular systems abundant electronics made spectrum the scarce resource, and small cells then made sites and electrical power scarce. The history looks like steady advance only when the changing location of the difficulty is ignored.",
+    "The third is the importance of agreements. Codes, numbering plans, signalling tones, frequency allocations and the operating rules of the mobile systems were negotiated, often slowly, among parties with conflicting interests. A physical link without a shared convention conveys nothing. Negotiation also carried costs, for a standard protects the assumptions of those present when it was written, including mistaken ones about security or about who the users would be.",
+    "The fourth is that access has expanded unevenly. There were an estimated 9.2 billion mobile subscriptions in 2025, or 112 for every 100 people, but in low-income countries the figure was 70 and in Africa 92 [11]. Such averages conceal individuals with several subscriptions and individuals with none. At every stage, from the telegram to the smartphone, a service was described as universal some time before it became so. The gap has been closed by falling cost in some cases, by cross-subsidy or public obligation in others, and in some cases not at all.",
+    "To these may be added a feature that is easily missed because it concerns absence. Technologies that lost have mostly disappeared from memory, and with them the reasons for which competent people supported them. Optical telegraphs had no wire for a saboteur to cut. Operators could take a message, find a doctor or explain a delay, which no early automatic exchange could do. Copper lines carried their own power. In each case the replacement was better by the measures then considered important, chiefly cost, speed and capacity, and worse by some other measure that was noticed only afterwards. A history that records only gains will be a poor guide to the next replacement, since the relevant question is usually which functions of the existing system have never been written down."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: how much did the telephone change",
+   "blocks": [
+    "The largest claims are the least secure. The telephone has been credited with creating the skyscraper, the suburb, the modern corporation and the emancipation of women, and blamed for the decline of letters and of privacy. Each statement identifies a real association. None can be established by observing that the two things occurred together. Tall buildings also needed steel frames and lifts, and suburbs needed trams and motor cars. A careful historian asks what would have been different if the telephone had arrived twenty years later, and usually has to admit that the answer is conjectural.",
+    "Economists have tried to do better by exploiting accidents of timing: places that were connected earlier than others for reasons unrelated to their prosperity. The studies of patent licensing discussed here and of mobile coverage discussed in a previous chapter are of this kind. They give credible answers to narrow questions, such as the effect of the 1956 settlement on later patents. They do not add up to an estimate of the effect of the telephone on society, and it would be a mistake to present them as if they did.",
+    "The survival of sources introduces another distortion. The Bell System kept excellent archives, employed historians and engineers who wrote about its work, and appeared in court often enough to leave thousands of pages of testimony. Independent companies, equipment workers, operators outside the largest cities and telephone administrations in poorer countries are less well documented, at least in the languages and libraries most used by English-speaking authors. Accounts of telephone history, including this one, therefore lean towards the United States and towards one company. National traditions pull in other directions. Reis is honoured in Germany and Meucci in Italy [5], and a history written from Tokyo or Stockholm would give more space to the systems that opened there while American regulators were still deliberating [10].",
+    "Retrospective memoirs raise a further problem. Participants tend to remember the path that succeeded and to describe rival proposals as obstruction. Frenkiel, whose own account of cellular history is notably even-handed, remarks that its participants probably draw differing conclusions from the same events [10]. The appropriate response is to use such accounts for what the writer did and saw, and to look elsewhere for the motives of opponents.",
+    "What can be said with confidence is more modest and still considerable. In 1840 a private person could not exchange words with someone beyond earshot faster than a messenger could travel. By 1940 it was routine in wealthy countries and possible between continents at great expense. Today it is within reach of most adults, at a cost that is negligible for some and significant for others. The physical principle on which this rests was understood by the 1870s and its theoretical limit by 1948. The longer and less predictable work lay in switching, manufacture, finance, law and agreement. That is the main reason why the history of the telephone cannot be told as the history of an instrument."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Channel capacity",
+   "def": "The highest rate at which information can be sent through a given channel with errors made as rare as desired."
+  },
+  {
+   "term": "Bit",
+   "def": "The unit of information equal to one choice between two equally likely alternatives."
+  },
+  {
+   "term": "Redundancy",
+   "def": "The portion of a message that is determined by the structure of its language or code and so could in principle be omitted or used to correct errors."
+  },
+  {
+   "term": "Bandwidth",
+   "def": "The range of frequencies that a channel can carry, measured in hertz."
+  },
+  {
+   "term": "Signal-to-noise ratio",
+   "def": "The power of a received signal divided by the power of the noise that accompanies it."
+  },
+  {
+   "term": "Simultaneous invention",
+   "def": "The independent development of similar inventions by different people at about the same time."
+  },
+  {
+   "term": "Compulsory licensing",
+   "def": "A legal requirement that a patent owner allow others to use an invention, with or without payment."
+  },
+  {
+   "term": "Metcalfe's law",
+   "def": "The proposition that the value of a communication network is proportional to the square of the number of its users."
+  },
+  {
+   "term": "Interconnection",
+   "def": "The linking of separately owned networks so that the users of each can communicate with the users of the other."
+  }
+ ],
+ "check": [
+  {
+   "q": "According to Shannon's formula, which change increases capacity more at a high signal-to-noise ratio?",
+   "a": "Doubling the bandwidth while keeping the ratio constant",
+   "wrong": [
+    "Doubling the signal power",
+    "Doubling the length of the message",
+    "Doubling the number of users"
+   ],
+   "why": "Capacity is proportional to bandwidth but only logarithmic in power; at 30 decibels, doubling the power adds only about 10 per cent."
+  },
+  {
+   "q": "What did the 1956 settlement with the Bell System show, according to Watzinger and colleagues?",
+   "a": "Free access to patents raised innovation outside telecommunications but not within it",
+   "wrong": [
+    "Free access to patents had no effect in any industry",
+    "Innovation rose only among large established companies",
+    "Bell Laboratories immediately ceased research"
+   ],
+   "why": "Follow-on innovation rose by about 17 per cent, mostly among young and small firms in fields where Bell did not control the customers."
+  },
+  {
+   "q": "Why do Briscoe, Odlyzko and Tilly reject Metcalfe's law?",
+   "a": "It assumes that all possible connections are equally valuable",
+   "wrong": [
+    "It assumes that networks can never interconnect",
+    "It ignores the cost of telephones",
+    "It applies only to radio networks"
+   ],
+   "why": "Most connections in a large network are rarely or never used, so value should grow more slowly than the square of the membership."
+  },
+  {
+   "q": "What does the calculation of transatlantic capacity since 1956 imply?",
+   "a": "Average growth of about 33 per cent a year between the largest cables of each date",
+   "wrong": [
+    "A constant capacity until 2001",
+    "Growth of about 3 per cent a year",
+    "A capacity limited to 36 channels until fibre was replaced"
+   ],
+   "why": "A ratio of about 150 million over 66 years corresponds to doubling roughly every two and a half years."
+  }
+ ],
+ "discussion": [
+  "Is it more useful to teach the history of technology through named inventors or through institutions, and what does each approach conceal?",
+  "Could a laboratory like Bell's be sustained today without a monopoly to finance it, and on what terms should its discoveries be shared?",
+  "Shannon excluded meaning from the engineering problem. Which present difficulties in communication arise from what he left out?"
+ ],
+ "sources": [
+  {
+   "title": "A Mathematical Theory of Communication (Claude E. Shannon, 1948, reprinted with corrections)",
+   "publisher": "Bell System Technical Journal, copy at Harvard University",
+   "url": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf"
+  },
+  {
+   "title": "Transatlantic telegraph cable",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Transatlantic_telegraph_cable"
+  },
+  {
+   "title": "TAT-1",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/TAT-1"
+  },
+  {
+   "title": "Transatlantic communications cable",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Transatlantic_communications_cable"
+  },
+  {
+   "title": "Invention of the telephone",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Invention_of_the_telephone"
+  },
+  {
+   "title": "The Myth of the Sole Inventor (Mark A. Lemley, 2012)",
+   "publisher": "Michigan Law Review",
+   "url": "https://repository.law.umich.edu/mlr/vol110/iss5/1/"
+  },
+  {
+   "title": "1947: Invention of the Point-Contact Transistor",
+   "publisher": "Computer History Museum",
+   "url": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"
+  },
+  {
+   "title": "How Antitrust Enforcement Can Spur Innovation: Bell Labs and the 1956 Consent Decree (Watzinger, Fackler, Nagler and Schnitzer, 2017)",
+   "publisher": "Working paper, copy at Yale University",
+   "url": "https://economics.yale.edu/sites/default/files/how_antitrust_enforcement.pdf"
+  },
+  {
+   "title": "Metcalfe's Law Is Wrong (Briscoe, Odlyzko and Tilly)",
+   "publisher": "IEEE Spectrum",
+   "url": "https://spectrum.ieee.org/metcalfes-law-is-wrong"
+  },
+  {
+   "title": "A Brief History of Mobile Communications (Richard Frenkiel)",
+   "publisher": "WINLAB, Rutgers University",
+   "url": "https://www.winlab.rutgers.edu/~narayan/Course/Wireless_Revolution/vts%20article.pdf"
+  },
+  {
+   "title": "Facts and Figures 2025: Subscriptions",
+   "publisher": "International Telecommunication Union",
+   "url": "https://www.itu.int/itu-d/reports/statistics/2025/10/15/ff25-subscriptions/"
+  },
+  {
+   "title": "The Early History of Cellular Telephone (Joel S. Engel)",
+   "publisher": "WINLAB, Rutgers University",
+   "url": "https://www.winlab.rutgers.edu/~narayan/Course/Wireless_Revolution/The%20Early%20History%20of%20Cellular%20Telephone.doc"
+  }
+ ]
+}

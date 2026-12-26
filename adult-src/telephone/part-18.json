@@ -1,0 +1,327 @@
+{
+ "n": 18,
+ "title": "Digital Cellular as Standard and Infrastructure: GSM, Text Messaging and the Unequal Spread of Mobile Service",
+ "when": "1990s – 2000s",
+ "abstract": "In 1990 the world had little more than ten million mobile telephone subscribers; at the start of 2001 it had over 725 million, and today subscriptions outnumber people. This chapter examines the second-generation systems through which that expansion occurred, concentrating on GSM, the European digital standard. It asks how speech was turned into a protected stream of bits, what digital transmission did and did not gain in capacity, and why a committee of state telephone administrations produced the dominant standard when larger and apparently more flexible markets did not. The answer combines engineering choices with diplomacy, a binding commitment to a launch date, and economies of scale. The chapter then considers the weaknesses built into GSM security, the unplanned success of the Short Message Service, and the arrival of mobile service in regions with few fixed lines. Evidence that mobile telephones raise incomes is real but specific to place, and the best-known estimates are disputed.",
+ "sections": [
+  {
+   "heading": "Why a second generation was needed",
+   "blocks": [
+    "By the mid-1980s cellular telephony had proved itself commercially and had begun to show its limits. The first systems carried speech as analogue frequency modulation, one conversation to each radio channel. In the United States a common national standard existed, and the pressing problem was capacity. Frenkiel, who had been responsible for systems engineering on the American network, observed that the cost of a cellular system lies mainly in its cell sites, which could cost as much as a million dollars each, and that the cost per user therefore depends on how many conversations each site can carry [6]. Any method that placed three conversations where one had been would divide the largest element of cost by about three.",
+    "In Europe the problem was fragmentation. No fewer than nine analogue standards competed there in the early 1980s, including the Nordic system NMT and the British TACS. France had attempted joint analogue projects with Britain and with Germany, and both had failed as governments protected domestic manufacturers [1]. A telephone bought in one large country was generally useless in the next. Each national market was too small to support cheap equipment, and roaming, the use of a subscription on another operator's network, was confined to small groups of countries such as the Nordic area.",
+    "These different starting points produced different programmes. American planners wanted new digital systems to fit into existing frequency bands and to raise capacity. European planners were prepared to use a new band and wanted common features, security and continental roaming [6]. The distinction explains much that later appeared to be a matter of superior or inferior technology. GSM was never designed primarily as the most economical user of spectrum. It was designed so that one telephone would work everywhere that signed the agreement."
+   ]
+  },
+  {
+   "heading": "Spectrum before standards: how Europe obtained its band",
+   "blocks": [
+    "The groundwork was laid by spectrum managers and not by telephone engineers. In 1966 the International Union of Railways asked CEPT, the conference of European postal and telecommunications administrations, for frequencies that trains could use across borders. Nine years passed before 21 pairs of frequencies were approved. During that slow negotiation the frequency specialists began to consider public networks as well, encouraged by a Swedish proposal of 1973 [2]. The World Administrative Radio Conference of 1979 in Geneva then added mobile services to the international allocation around 900 MHz, an opportunity that would not have recurred for some time [2].",
+    "An allocation was only a permission. When delegates from nine countries met in Paris in October 1980 their expectations diverged widely. The Nordic administrations foresaw as many as 200,000 mobile customers by 1990. British officials did not expect that number before 2000. Many of those present thought that practical digital speech lay ten to fifteen years ahead [2]. CEPT nevertheless accepted a mandate for a common system in November 1982, and the working group took the French name Groupe Special Mobile, from which the initials GSM derive. Thomas Haug chaired it [3].",
+    "Its objectives were spectrum efficiency, international roaming, low costs for terminals and base stations, good speech quality, and compatibility with ISDN, the digital form of the fixed network then being planned [1]. France and Germany began joint trials in 1984, and Italy and Britain subsequently joined them [3]. In 1986 field tests compared the competing radio techniques, and the group settled on digital transmission with time division [1]."
+   ]
+  },
+  {
+   "heading": "Inside the radio interface",
+   "blocks": [
+    "Time division multiple access allows several telephones to use one radio frequency in rapid rotation. GSM divides its band into carriers 200 kHz apart. Each carrier transmits 270.833 thousand symbols per second, and each symbol conveys one bit [5]. Time on the carrier is cut into slots of 0.577 milliseconds, each long enough for 156.25 symbols, and eight slots make a frame lasting 4.615 milliseconds [4, 5]. A telephone transmits in one slot of the eight and is silent for the other seven, during part of which it can listen to neighbouring cells.",
+    "Speech must be compressed to fit. The fixed digital network used 64,000 bits per second for one conversation, a rate that was impractical for a radio link [1]. The original GSM full-rate coder needed 13,000. It worked by modelling the voice as a filter excited by a series of pulses and sending the parameters of the model in place of the waveform [1, 4]. The resulting stream was then deliberately enlarged again. Each 260-bit block of coded speech, representing 20 milliseconds, was expanded to 456 bits by adding redundancy that let the receiver correct errors [5].",
+    {
+     "eq": "260 bits / 0.020 s = 13,000 bit/s; 456 bits / 0.020 s = 22,800 bit/s",
+     "where": "The first figure is the speech-coder rate and the second the rate after error-control coding, so about 43 per cent of the transmitted speech bits are protection"
+    },
+    "The 456 bits equal four bursts of 114 payload bits. The system interleaves them, scattering neighbouring bits across several bursts, so that the loss of one burst to a momentary fade damages many blocks slightly and none fatally [5]. The arrangement reflects the central insight of digital radio. An analogue channel reproduces whatever noise it encounters. A coded channel can conceal a moderate amount of damage completely, at the price of failing abruptly when the damage passes a threshold.",
+    "Time division introduces a difficulty absent from earlier systems. Radio signals from distant telephones arrive later than those from near ones, and a late burst would overlap the following slot. The base station therefore instructs each telephone to transmit slightly early, by an amount that is revised as it moves. The limit on this correction sets a hard limit on cell size, normally 35 kilometres [4]. The arithmetic can be checked from the symbol rate.",
+    {
+     "eq": "t = 2d / c = (2 × 35,000 m) / (3.0 × 10⁸ m/s) ≈ 233 μs",
+     "where": "t is the round-trip delay, d the distance from telephone to base station and c the speed of light; at 270.833 symbols per millisecond this is about 63 symbol periods"
+    },
+    "A command able to specify a delay of up to 63 symbols, the largest number that can be written with six binary digits, accordingly reaches about 35 kilometres. Beyond that distance a telephone may receive a perfectly strong signal and still be unable to place a call. It is an instructive example of a boundary imposed by a clock and not by power.",
+    "The remaining task was to know where to send an incoming call. A network cannot page every cell in a continent, so it divides its territory into location areas, and a telephone that is switched on but idle reports when it passes from one area into another. When a call arrives, the network pages only the cells of the area last reported. To hinder the tracking of individuals, the telephone is normally addressed by a temporary identity, issued over the encrypted link and changed from time to time, in place of its permanent one [7]. The scheme balances two costs. Large areas mean few reports but many wasted paging messages, while small areas mean the reverse. Its social consequence was considerable: for the first time a public telephone network had to maintain a continuously updated record of the approximate whereabouts of every subscriber who might be called."
+   ]
+  },
+  {
+   "heading": "What digital transmission gained",
+   "blocks": [
+    "It is often said that digital systems multiplied capacity. The statement needs qualification. Eight conversations on a 200 kHz carrier require 25 kHz each, against 30 kHz for the American analogue system. The raw improvement is only a factor of 1.2. Frenkiel makes the same point: GSM used more bits per second for speech than the American time-division standard, doubled the rate again with coding, and so provided about as many channels per megahertz as the systems it replaced [6].",
+    "The advantage lay in robustness. Because coded speech tolerates more interference, the same frequency can in principle be used again at a shorter distance. Suppose that a network has 124 carriers, the number in the original 25 MHz band [1], and so 992 time slots. If the frequencies are divided among seven cells, each cell receives about 142 slots. If the pattern can be tightened to four cells, each receives 248, before slots used for control are subtracted. The gain of 1.75 comes entirely from the change in reuse pattern. Frenkiel cautioned that it was difficult to establish how far such theoretical gains had been realised in practice [6].",
+    "The American time-division system, by contrast, fitted three conversations into each existing 30 kHz channel, and its rival, code division multiple access or CDMA, let many users occupy a wide channel simultaneously, separated by mathematical codes. A study prepared in association with the International Telecommunication Union in 2001 reported claims of ten to fifteen times the capacity of the analogue system for CDMA, and described it as regarded in the industry as the superior radio technique [1]. Such figures depended on idealised conditions and came from a period of intense commercial advocacy. What is not in doubt is that GSM prevailed in the market without possessing the most efficient radio interface.",
+    "Other benefits of digital operation were less often advertised. The base station can order a telephone to reduce power when the signal is strong, and the transmitter is idle for most of each frame, so the battery lasts longer. The same integrated circuits perform coding, encryption and control, and their cost fell with production volume. Above all, once speech is data, the network can carry other data. The consequences of that change were hardly noticed in the 1980s.",
+    "The original provision for data was in fact a weakness. GSM had been designed as the wireless counterpart of a circuit-switched network, so a data connection occupied a time slot for its whole duration, at no more than 9,600 bits per second, or 14,400 with improved coding [1]. That suited facsimile and suited interactive use of the Internet badly, because a circuit lies idle while the user reads. The General Packet Radio Service, added at the end of the 1990s, let several users share slots and occupy them only while sending or receiving. Its theoretical maximum was 171,200 bits per second, which early equipment did not approach, and the promised working range was 56,000 to 114,000 [1]. Third-generation systems, first opened commercially in Japan in 2001, and LTE, launched in Stockholm and Oslo in December 2009 [3], completed the inversion. In LTE there is no separate circuit-switched part at all, and speech becomes one application among many on a packet network. The voice service for which cellular systems had been created thus became a small and undemanding part of their traffic."
+   ]
+  },
+  {
+   "heading": "The politics of a common standard",
+   "blocks": [
+    "The outcome was in doubt until quite late. Having accepted time division, the participants divided over how wide each carrier should be. France and Germany supported a broadband design in which their manufacturers Alcatel and SEL had invested. The Nordic countries supported a narrower one favoured by Ericsson and Nokia. At a meeting in Madeira in February 1987 a large majority, including Britain and Italy, preferred the narrow design, but CEPT worked by unanimity and the two largest continental states could block it [1].",
+    "The deadlock was broken by ministers. In Bonn in May 1987 the governments of France, Germany, Italy and Britain backed a single standard, aimed for services by 1991 and called for a memorandum of understanding among operators [3]. The European Community in June adopted a directive reserving frequencies at 900 MHz in every member state [1]. On 7 September 1987 the memorandum was signed in Copenhagen. Sources disagree about how to count its signatories. The GSM History archive gives thirteen operators from twelve countries [3], while Selian lists fifteen signatories from thirteen countries, a total that includes the British government department [1].",
+    "The memorandum mattered because it solved a problem of coordination. No operator would order a network without telephones, no manufacturer would design telephones without networks, and no country gained from roaming until others had joined. A collective promise to open service by a stated date made each participant's investment less risky for the rest. Selian's account goes so far as to say that without it no network would have been established [1]. That is a counterfactual judgement, although a plausible one.",
+    "Economists describe the situation as one of network effects, in which the value of a product to each user depends on how many others have adopted it. Markets with strong network effects tend to settle on one technology, but they may take a long time to do so, or settle on several incompatible ones in different places, as had happened with analogue cellular systems in Europe. A public commitment can shorten the process. The risk is that the commitment will be made to an inferior design. In this case the hazard was reduced because field trials had preceded the decision, and because the ministers settled the choice of principle and left the specification to engineers. The financial exposure was not evenly shared. In 1992 about 90 per cent of the roughly 1.2 billion dollars so far invested in GSM had come from equipment manufacturers [1], which gave them a powerful reason to see that service actually began.",
+    "Institutional change helped. In 1988 and 1989 the technical work moved from CEPT, a club of state administrations, to the new European Telecommunications Standards Institute, in which manufacturers and operators sat on equal terms with governments [1]. Most of the first-phase specifications appeared in 1990. The timetable then slipped at the last stage. Networks were ready in 1991, and service in Finland is conventionally dated from that year, but there was no agreed procedure for approving handsets, and telephones were scarce until interim approvals were arranged in 1992 [3]. The first roaming agreement, between Telecom Finland and Vodafone, was signed in June 1992 [1].",
+    {
+     "table": {
+      "caption": "Growth in GSM subscribers worldwide, rounded [1, 4]",
+      "head": [
+       "Year",
+       "Subscribers",
+       "Context"
+      ],
+      "rows": [
+       [
+        "1993",
+        "about 1 million",
+        "70 members from 48 countries in the association"
+       ],
+       [
+        "1995",
+        "about 10 million",
+        "Service outside Europe expanding"
+       ],
+       [
+        "1998",
+        "over 100 million",
+        "Members in more than 100 countries by the previous year"
+       ],
+       [
+        "2001",
+        "over 500 million",
+        "World total of all mobile systems about 725 million at the start of the year"
+       ],
+       [
+        "2004",
+        "over 1 billion",
+        "Specifications maintained by the 3GPP partnership since 2000"
+       ],
+       [
+        "2008",
+        "over 3 billion",
+        "Third-generation networks already open"
+       ]
+      ]
+     }
+    },
+    "From 1993 to 2008 the number of subscribers grew by a factor of about 3,000, equivalent to an average of about 70 per cent a year compounded over fifteen years. Growth of that kind fed on itself. Large production runs lowered the price of handsets and base stations, which brought in further operators, each of which made roaming more valuable. The United States meanwhile allowed licensees to choose their technology when it auctioned new spectrum in the mid-1990s [1]. Frenkiel judged that the resulting contest between standards created uncertainty abroad and undoubtedly contributed to GSM's success, while perhaps also leaving American industry in a strong position in CDMA, on which third-generation systems drew [6]."
+   ]
+  },
+  {
+   "heading": "Security by design, and its limits",
+   "blocks": [
+    "GSM was the first cellular system to treat security as a serious design problem. Its analogue predecessors had practically no protection and suffered from eavesdropping, cloning and theft of calls [7]. The new system placed a secret number in a removable smart card, the Subscriber Identity Module or SIM, and kept a copy in the home network. When a telephone requests service the network sends it a random number. The card combines this with the secret and returns a response, and the network compares the response with its own calculation. The secret itself is never transmitted, so that recording the exchange does not enable a thief to copy the subscription [7]. The same calculation supplies a temporary key for encrypting the radio link.",
+    "The design also reflected its period. Cryptography was politically sensitive in the 1980s, and civilians were not generally permitted strong versions. The stated aim was therefore modest: a mobile call should be about as secure as a fixed-line call. Only the radio path was protected, and the rest of the network was left open [7]. The principal cipher, A5/1, was subject to export restriction, and a deliberately weaker one, A5/2, was created for use further afield. Both were kept secret [7].",
+    "Secrecy did not hold. The ciphers were reconstructed from an actual telephone in 1999. In 2003 Elad Barkan, Eli Biham and Nathan Keller showed that the weaker cipher could be broken in less than a second on a personal computer from a few dozen milliseconds of intercepted traffic, and extended their analysis to the stronger one [7]. A structural fault made matters worse. The telephone proves its identity to the network, but the network does not prove its identity to the telephone, so a false base station can pose as a genuine one [7]. Third-generation systems introduced authentication in both directions and longer keys [4].",
+    "Two lessons are commonly drawn. The first is that systems intended to last for decades should not rely on the secrecy of their methods. The second is that deliberate weakness spreads. Because telephones supporting the weak cipher could be induced to use it, its existence endangered conversations on networks that had chosen a better one [7]. Against this, the practical achievement should be acknowledged. For most subscribers in the 1990s, the casual eavesdropping and wholesale cloning that had plagued analogue service became far more difficult."
+   ]
+  },
+  {
+   "heading": "Text messaging: an accidental service",
+   "blocks": [
+    "The Short Message Service was conceived in 1984 in the Franco-German cooperation on GSM by Friedhelm Hillebrand and Bernard Ghillebaert, and was approved in outline by the main group in June 1985 [8]. Its economy was ingenious. Cellular networks need signalling channels to page telephones and set up calls, and these are often idle. A message short enough to fit the existing signalling format could be carried with little additional equipment. The format allowed 140 octets, or groups of eight bits [8].",
+    {
+     "eq": "140 × 8 = 1,120 bits; 1,120 / 7 = 160 characters",
+     "where": "A seven-bit alphabet allows 160 characters in 140 octets; a sixteen-bit alphabet, needed for many scripts, allows 1,120 / 16 = 70"
+    },
+    "The comparison with speech is striking. A full message contains as many bits as 0.086 second of full-rate coded speech. The capacity that it consumed was therefore very small, although the channel on which it travelled was itself limited, and signalling overheads are ignored in this estimate. Prices bore little relation to that cost. Text messaging earned the industry about 115 billion dollars worldwide in 2010, when 6.1 trillion messages were sent [8]. Division gives an average of nearly two American cents each, for a service whose wholesale cost was assessed by the Australian regulator in 2015 at a small fraction of a cent.",
+    "The first message was sent on 3 December 1992, when Neil Papworth, an engineer with Sema Group, used a computer to send the words \"Merry Christmas\" to a handset on Vodafone's British network. A commercial person-to-person service followed in Finland in 1993 [8]. Demand was at first negligible. In 1995 the average GSM customer sent 0.4 messages a month, and by the end of 2000 the average was 35 [8]. Several conditions had to be met before habit could form: handsets able to compose text, agreements that allowed messages to pass between rival networks, and prepaid accounts through which young customers could be charged small sums [3].",
+    "Contemporary analysts recognised that nobody had foreseen this. Selian remarked in 2001 that the success of the service could not have been predicted at its launch [1]. The episode is often told as proof that users determine what a technology is for. The interpretation is fair if it is not pushed too far. Users could exploit the facility only because engineers had made it universal, mandatory in the standard and independent of any one operator, and its price was set by companies with every reason to discover how much customers would pay."
+   ]
+  },
+  {
+   "heading": "Mobile service where there were few lines",
+   "blocks": [
+    "A fixed network requires a separate pair of wires for each subscriber, laid in advance of demand. A cellular network serves everyone within range of a mast, shares its capacity among them, and requires a large investment only where traffic justifies it. In countries where fixed networks had reached only the cities, the mobile telephone was frequently the first telephone. The combination of competing operators and prepaid cards was already recognised by 2001 as the force behind growth in developing countries [1]. Prepayment removed the need for a bank account, a fixed address or a credit check, and it relieved the operator of the risk of unpaid bills.",
+    "The term leapfrogging is commonly applied to this process. It is accurate about access lines and misleading about everything else. Masts require electricity, roads, maintenance and high-capacity links to exchanges. Service also remains uneven. The International Telecommunication Union estimated 9.2 billion mobile subscriptions in 2025, or 112 for every 100 inhabitants, with 142 per 100 in high-income countries and 70 in low-income countries [11]. Since one person may hold several subscriptions, the number of people who own a telephone is a better measure of inclusion.",
+    {
+     "table": {
+      "caption": "Share of people aged 10 and over who own a mobile telephone, ITU estimates for 2025 [12]",
+      "head": [
+       "Group",
+       "Ownership"
+      ],
+      "rows": [
+       [
+        "World",
+        "82 per cent"
+       ],
+       [
+        "High-income economies",
+        "over 95 per cent"
+       ],
+       [
+        "Low-income economies",
+        "53 per cent"
+       ],
+       [
+        "Africa",
+        "66 per cent"
+       ],
+       [
+        "Men, worldwide",
+        "87 per cent"
+       ],
+       [
+        "Women, worldwide",
+        "78 per cent"
+       ]
+      ]
+     }
+    },
+    "Kenya's M-Pesa showed that such networks could support services beyond communication. A trial supported by a British government development grant began in 2005 as a means of repaying small loans. Participants used it for other purposes, and it was redesigned as a system for sending money before its commercial launch by Safaricom in March 2007. About 17 million accounts had been registered by 2012 [10]. It relied on text-based menus, a SIM application and a network of agents who exchanged cash for electronic credit, and not on any advanced telephone."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: did mobile telephones reduce poverty",
+   "blocks": [
+    "The most influential study concerns fish. Robert Jensen followed sardine prices in fifteen beach markets of northern Kerala, India, for almost five years from 1996, as mobile coverage arrived in three regions at different times. Before coverage, boats usually landed at the nearest market, so that one beach might have a glut while another went short. Afterwards crews could telephone buyers while still at sea. Price differences between markets narrowed sharply almost at once, profits rose by about 8 per cent, and consumers paid about 4 per cent less [9]. The staggered introduction made the design persuasive, because each region served as a comparison for the others.",
+    "Janaki Srinivasan and Jenna Burrell returned to the region in 2012 and conducted 80 formal interviews. They found no reason to reject the essential result. They did question what had been learned from it. Northern Kerala had safe landing places along the coast, and a history of cooperatives and collective action had loosened the credit ties that bind fishers elsewhere to one buyer. Those conditions gave crews the freedom to choose among markets, and without it price information would have been of little use [9]. They also found that many workers valued the telephone chiefly for safety, coordination and maintaining relationships, benefits that a study of prices could not record.",
+    "The dispute about M-Pesa is sharper. In 2016 Tavneet Suri and William Jack reported in Science that access to the service had lifted about 194,000 households, or 2 per cent of the Kenyan total, out of poverty. A 2019 paper by Milford Bateman and co-authors alleged serious errors and omissions in the analysis [10]. Critics also note the cost of transfers under a near-monopoly. One report of 2013 put the charge for sending 1.50 dollars in Kenya at about 0.30 dollars, roughly ten times that in Tanzania, where competition was stronger [10]. High benefits and high charges are not contradictory, since a service may be far better than the alternatives and still extract much of the gain for its owner.",
+    "A similar caution applies to the history of standards. GSM is regularly cited as proof that governments should impose a single technology, and American experience as proof that they should not. Each case is a single observation with many causes. European success depended on an unused band, a shared political project and the timing of digital electronics. Later events suggest that the lesson does not transfer automatically. In 2000 Britain and Germany raised 22.5 billion pounds and 98.8 billion marks from auctions of third-generation licences [1], for a standard agreed in advance, and commercial use developed more slowly than the bidders had assumed. Agreement on technology is evidently valuable, but it cannot establish what customers will want."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "GSM",
+   "def": "The European second-generation digital cellular standard, originally named after the Groupe Special Mobile and later interpreted as Global System for Mobile Communications."
+  },
+  {
+   "term": "Time division multiple access",
+   "def": "A method by which several users share one radio frequency by transmitting in turn in short, regularly repeated time slots."
+  },
+  {
+   "term": "Code division multiple access",
+   "def": "A method by which many users transmit simultaneously over the same wide channel and are separated at the receiver by distinct codes."
+  },
+  {
+   "term": "Interleaving",
+   "def": "The reordering of coded bits before transmission so that a brief loss of signal produces scattered errors that can be corrected."
+  },
+  {
+   "term": "Timing advance",
+   "def": "The instruction that makes a distant telephone transmit early so that its burst reaches the base station within the correct slot."
+  },
+  {
+   "term": "SIM",
+   "def": "A removable smart card that stores a subscriber's identity and secret key and performs the calculations used to authenticate the account."
+  },
+  {
+   "term": "Roaming",
+   "def": "The use of a subscription on a network other than that of the operator that issued it."
+  },
+  {
+   "term": "Price dispersion",
+   "def": "The variation in price of the same good between different markets at the same time, often used as a sign of poor information or costly trade."
+  },
+  {
+   "term": "Memorandum of understanding",
+   "def": "The 1987 agreement by which European operators committed themselves to introducing compatible GSM networks by a common date."
+  }
+ ],
+ "check": [
+  {
+   "q": "What limits a normal GSM cell to a radius of about 35 kilometres?",
+   "a": "The largest timing correction that the network can command",
+   "wrong": [
+    "The curvature of the Earth",
+    "The number of SIM cards on the network",
+    "The size of the error-correcting code"
+   ],
+   "why": "A round trip of 70 kilometres takes about 233 microseconds, or about 63 symbol periods, which is the maximum timing advance."
+  },
+  {
+   "q": "Where did most of GSM's potential capacity gain over analogue systems come from?",
+   "a": "Tolerance of interference, which allowed closer reuse of frequencies",
+   "wrong": [
+    "An eightfold increase in conversations per megahertz",
+    "Transmitting speech without any error protection",
+    "Using much more powerful handsets"
+   ],
+   "why": "A GSM channel needs about 25 kHz against 30 kHz, so the raw gain is small; tighter reuse accounts for the rest."
+  },
+  {
+   "q": "What was the structural weakness in GSM authentication?",
+   "a": "The network did not have to prove its identity to the telephone",
+   "wrong": [
+    "The secret key was broadcast with every call",
+    "The SIM card could not be removed",
+    "The encryption covered the whole network and slowed it"
+   ],
+   "why": "Authentication ran in one direction only, so a false base station could impersonate a real one."
+  },
+  {
+   "q": "What did Srinivasan and Burrell add to Jensen's findings on Kerala?",
+   "a": "They showed that the gains depended on fishers already being free to choose among markets",
+   "wrong": [
+    "They showed that prices had not in fact converged",
+    "They showed that telephones were never used at sea",
+    "They showed that consumers paid higher prices"
+   ],
+   "why": "They accepted the market-efficiency result but tied it to local geography, credit relations and collective organisation."
+  }
+ ],
+ "discussion": [
+  "Would GSM have succeeded if the memorandum of 1987 had set no launch date? What kind of evidence could settle the question?",
+  "Text messages were priced far above their cost for many years. Was this a failure of competition, a reasonable way of recovering fixed costs, or both?",
+  "When a development study is rigorous but local, how should a government decide whether to act on it elsewhere?"
+ ],
+ "sources": [
+  {
+   "title": "From 2G to 3G: The Evolution of International Cellular Standards (Audrey N. Selian, 2001)",
+   "publisher": "arXiv, paper for the TPRC conference",
+   "url": "https://arxiv.org/pdf/cs/0110046"
+  },
+  {
+   "title": "The origins of GSM spectrum",
+   "publisher": "GSM History, archive of Stephen Temple",
+   "url": "https://www.gsmhistory.com/history/story/gsm-spectrum-origins/"
+  },
+  {
+   "title": "GSM timeline",
+   "publisher": "GSM History, archive of Stephen Temple",
+   "url": "https://www.gsmhistory.com/history/timeline/"
+  },
+  {
+   "title": "GSM",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/GSM"
+  },
+  {
+   "title": "Um interface",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Um_interface"
+  },
+  {
+   "title": "A Brief History of Mobile Communications (Richard Frenkiel)",
+   "publisher": "WINLAB, Rutgers University",
+   "url": "https://www.winlab.rutgers.edu/~narayan/Course/Wireless_Revolution/vts%20article.pdf"
+  },
+  {
+   "title": "Instant Ciphertext-Only Cryptanalysis of GSM Encrypted Communication (Barkan, Biham and Keller)",
+   "publisher": "Journal of Cryptology, author's copy at Bar-Ilan University",
+   "url": "https://u.math.biu.ac.il/~nkeller/gsm41-journal.pdf"
+  },
+  {
+   "title": "SMS",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/SMS"
+  },
+  {
+   "title": "On the Importance of Price Information to Fishers and to Economists (Srinivasan and Burrell, 2015)",
+   "publisher": "Information Technologies and International Development, via eScholarship",
+   "url": "https://escholarship.org/content/qt1xz4s5wk/qt1xz4s5wk.pdf?t=soa41g"
+  },
+  {
+   "title": "M-Pesa",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/M-Pesa"
+  },
+  {
+   "title": "Facts and Figures 2025: Subscriptions",
+   "publisher": "International Telecommunication Union",
+   "url": "https://www.itu.int/itu-d/reports/statistics/2025/10/15/ff25-subscriptions/"
+  },
+  {
+   "title": "Facts and Figures 2025: Mobile phone ownership",
+   "publisher": "International Telecommunication Union",
+   "url": "https://www.itu.int/itu-d/reports/statistics/2025/10/15/ff25-mobile-phone-ownership/"
+  }
+ ]
+}

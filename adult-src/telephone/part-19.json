@@ -1,0 +1,324 @@
+{
+ "n": 19,
+ "title": "Telephony without the Telephone Network: Packet Voice, the Retirement of Copper and Service from Orbit",
+ "when": "2000s – the future",
+ "abstract": "The telephone network was for a century a separate system, engineered end to end for one purpose. Since about 2000 speech has become an application carried on general packet networks, and the older network is being dismantled. This chapter asks what is gained and lost in that substitution. It analyses packet telephony through its delay budget and header overhead, and uses Skype to show how a service could grow without owning a network. It then examines the retirement of copper lines, in which properties that users never paid for explicitly, such as power supplied from the exchange and a known address, have had to be recreated by regulation. Satellite service to ordinary handsets is assessed with a simple link calculation and early measurements, which show it to be valuable and narrowly limited. Finally the chapter considers sixth-generation planning, automatic captioning and environmental cost, separating published commitments and measured results from forecasts.",
+ "sections": [
+  {
+   "heading": "From circuits to packets",
+   "blocks": [
+    "A conventional telephone call reserved a path for its whole duration. In the digital form of that system each direction occupied 64,000 bits per second from the moment of connection until one party hung up, whether or not anyone was speaking. The arrangement was wasteful of capacity and generous in quality. Once a circuit had been set up, no other traffic could interfere with it, and its delay was constant and small.",
+    "A packet network makes the opposite bargain. Speech is cut into short segments, each segment is sent in a packet with an address, and packets from many sources share the same links. The Internet offers no inherent guarantee that a packet will arrive, that it will arrive in order, or that it will arrive in time [1]. Voice over Internet Protocol, or VoIP, is the set of methods that make conversation possible on such a network in spite of this.",
+    "The idea is older than the commercial Internet. Danny Cohen demonstrated packet speech in 1973, and in 1974 a real-time conversation was held over the ARPANET, the American research network, using linear predictive coding to reduce speech to about 2,400 bits per second. The User Datagram Protocol, created in 1977, was intended for real-time traffic of this kind [1]. It omits the retransmission of lost packets that makes ordinary data transfer reliable, because a repeated syllable that arrives late is worth less than none. Commercial software followed in 1995, and the principal signalling standard for setting up calls, the Session Initiation Protocol, in 1999 [1].",
+    "Each speech packet therefore carries its own instructions for reassembly. The Real-time Transport Protocol, the usual container, begins with a header of twelve octets that includes a sequence number, from which the receiver can detect loss and restore order, and a timestamp recording when the first sample was taken [3]. The protocol's specification is candid about its limits. It neither ensures timely delivery nor guarantees quality of service, and relies on other layers to do so [3]. Quality in packet telephony is therefore a statistical property of the network at a given moment and not a feature that the telephone company has built into a circuit."
+   ]
+  },
+  {
+   "heading": "The delay budget and the price of a header",
+   "blocks": [
+    "Conversation depends on timing. The International Telecommunication Union advises that one-way delay from mouth to ear should preferably be below 150 milliseconds, at which most applications are essentially unaffected, and that networks should not be planned for more than 400 milliseconds [2]. Beyond a few hundred milliseconds people begin to speak at once, stop, and begin again. Designers accordingly treat delay as a budget from which every component must draw.",
+    "Several items are unavoidable. The coder must wait until it has collected a full segment of speech, typically 10 or 20 milliseconds. Light in optical fibre takes about 5 microseconds for each kilometre, or 50 milliseconds for 10,000 kilometres [2]. Routers add small and varying waits. Finally, because packets arrive irregularly, a variation known as jitter, the receiver holds them briefly in a buffer before playing them at a steady rate. A larger buffer rescues more late packets and adds more delay, so the setting is always a compromise. For planning, the ITU suggests counting half of the buffer's peak delay, so that a buffer able to absorb 50 milliseconds of variation contributes 25 [2].",
+    {
+     "table": {
+      "caption": "One-way delay for speech, planning values from ITU-T Recommendation G.114 [2]",
+      "head": [
+       "Path or element",
+       "Approximate one-way delay"
+      ],
+      "rows": [
+       [
+        "Optical fibre, per 1,000 km",
+        "5 ms"
+       ],
+       [
+        "Satellite at 400 km altitude, propagation only",
+        "12 ms"
+       ],
+       [
+        "Satellite at 36,000 km altitude, propagation only",
+        "260 ms"
+       ],
+       [
+        "Packet call within a region, 5,000 km or less",
+        "under 150 ms"
+       ],
+       [
+        "Packet call between regions, 10,000 km",
+        "about 225 ms"
+       ],
+       [
+        "Packet call on the longest reference path, 27,500 km",
+        "just over 300 ms"
+       ]
+      ]
+     }
+    },
+    "The table shows that packet telephony is slower than the circuits it replaced, though tolerably so if the network is well designed. It also shows why a geostationary satellite, whose propagation time alone exceeds the preferred limit, was never a comfortable medium for conversation.",
+    "The second cost is overhead. A packet sent every 20 milliseconds must carry addresses and control information whatever the size of its contents. The Internet Protocol header in its older version occupies 20 octets, the User Datagram Protocol header 8 and the real-time header 12, a total of 40.",
+    {
+     "eq": "R = 8 × (P + H) / T",
+     "where": "R is the bit rate on the network, P the speech payload in octets, H the header length in octets and T the interval between packets in seconds"
+    },
+    "With uncompressed 64,000-bit speech, P is 160 octets and the rate becomes 80,000 bits per second, so that one fifth of the traffic is header. With a coder of 8,000 bits per second, P is only 20 octets, and the rate becomes 24,000. The speech has been compressed eightfold, but the traffic has fallen by a factor of only 3.3, because two thirds of what is sent is now address and control information. Sending packets less often improves efficiency and increases delay. There is no setting that is best in every respect, which is why networks with scarce capacity, such as cellular radio, compress the headers as well.",
+    "Loss is the third variable. With a packet every 20 milliseconds there are 50 packets in each second, so a loss rate of 1 per cent removes a segment about once every two seconds. A single gap of that length is short compared with a syllable, and the receiver can usually hide it by repeating or extrapolating the preceding sound, a technique called packet loss concealment. The same average rate is far more damaging when losses come together. Ten consecutive missing packets remove a fifth of a second, enough to destroy a word, and no plausible extrapolation will restore it. Congestion tends to produce exactly such clusters. For that reason an average loss figure is a poor guide to how a call will sound, and network designers prefer to mark voice packets for priority at congested points so that bulk transfers wait instead [1]. The remedy works inside one organisation's network. It is much harder to secure across the open Internet, where no single operator controls the whole path."
+   ]
+  },
+  {
+   "heading": "Skype and the separation of service from network",
+   "blocks": [
+    "Skype demonstrated the commercial consequence. Founded in 2003 by Niklas Zennstrom and Janus Friis, with software written in Estonia by Ahti Heinla, Priit Kasesalu, Jaan Tallinn and Toivo Annus, it offered free calls between its users anywhere [4]. It could do so because it bore almost none of the costs of carriage. Customers had already paid for Internet access, and in the original design their own computers did much of the work. Machines with adequate capacity acted as supernodes that helped others to find one another and to connect across the address-translating devices found in homes and offices [4].",
+    "Its share of international calling minutes was estimated at 2.9 per cent in 2005, 13 per cent in 2010 and 40 per cent in 2014 [4]. Those percentages should be read with care, since some of the minutes were calls that would never have been made at the earlier price. Even so, they mark the collapse of a long-standing source of revenue. International calls had traditionally been priced far above cost and had helped to pay for local service. A competitor able to set the marginal price at zero removed the subsidy without being responsible for what it had supported.",
+    "The later history is a corrective to the idea that a service without a network is free of constraints. Supernodes raised concerns about privacy and performance for the users whose machines had been enlisted. Microsoft, which bought the company in 2011 for 8.5 billion dollars, moved the supernodes to its own data centres in 2012, and by 2017 had replaced the peer-to-peer design with a centralised one [4]. The change suited mobile telephones, whose batteries and connections were unfit to serve strangers. It also restored something resembling a telephone company, with central equipment, operating costs and visibility of traffic. Skype was closed in May 2025 in favour of another Microsoft product [4].",
+    "By then its methods had become ordinary. Speech on fourth- and fifth-generation cellular networks is itself carried in packets, though over managed networks that reserve priority for it. The important distinction is no longer between telephony and the Internet. It lies between managed voice, in which one operator controls the path and can promise quality, and over-the-top voice, in which an application takes whatever the network happens to provide."
+   ]
+  },
+  {
+   "heading": "Retiring the copper network",
+   "blocks": [
+    "The older network is being withdrawn for reasons of maintenance more than of fashion. The British government's explanation is that the analogue system has reached the end of its serviceable life and that manufacturers no longer make the parts required to repair it. Service incidents reported to the regulator rose by 20 per cent between 2022 and 2023, and the hours of service lost to customers by 60 per cent [5]. The industry announced its intention to retire the network in 2017. Most customers are expected to have moved to digital lines by the end of January 2027, with an interim service until 2030 for those who have no broadband connection [5].",
+    "Customers had been leaving in any case. The United States measures this through a national health survey, because statisticians who conduct interviews by telephone need to know whom they can no longer reach. In the second half of 2024, 78.0 per cent of American adults lived in homes without a landline and had a mobile telephone of their own [6]. The proportion was close to 89 per cent for those aged 25 to 29 and 57.9 per cent for those aged 65 and over.",
+    {
+     "table": {
+      "caption": "Telephone service in the households of American adults, per cent [6]",
+      "head": [
+       "Period",
+       "Wireless only",
+       "Landline and wireless",
+       "Landline only",
+       "No telephone"
+      ],
+      "rows": [
+       [
+        "July-December 2022",
+        "72.6",
+        "25.4",
+        "1.3",
+        "0.6"
+       ],
+       [
+        "July-December 2023",
+        "76.0",
+        "22.2",
+        "1.3",
+        "0.5"
+       ],
+       [
+        "July-December 2024",
+        "78.7",
+        "19.8",
+        "0.9",
+        "0.5"
+       ]
+      ]
+     }
+    },
+    "A network with high fixed costs and falling membership faces an awkward arithmetic. The cost of keeping an exchange, its batteries and its cables in order hardly changes when half of the subscribers leave, so the cost for each remaining subscriber approximately doubles. Those who remain are disproportionately old, or live where mobile coverage is poor. The last users of a declining network are thus those least able to pay for it and those with the fewest alternatives, and a purely commercial decision to close it will conflict with the obligations under which it was built. In Britain the statutory entitlement to a telephone line survives, but it no longer implies a copper one [5].",
+    "The survey also shows how incomplete the measure of dependence can be. Only about one adult in a hundred lived in a home with a landline and no mobile telephone at the end of 2024, a share that is close to that of adults with no telephone of any kind [6]. It would be easy to conclude that the landline had ceased to matter. But a fifth of adults still lived in homes that had both, and the survey does not ask why they kept the older one. Poor indoor reception, an alarm system, fear of power cuts, habit and an inclusive broadband contract are all possible reasons, and they imply very different consequences when the line is changed. A planner who counted only the households with no alternative would underestimate the problem, while one who counted every remaining line would exaggerate it. This is why the British programme has tried to identify vulnerable customers individually, by asking local authorities and alarm providers to share data with the telephone companies [5]."
+   ]
+  },
+  {
+   "heading": "Hidden functions: power, location and alarms",
+   "blocks": [
+    "Large technical systems acquire functions that nobody specified as requirements. The clearest example is electrical power. An analogue line carried low-voltage current from batteries at the exchange, so a simple corded telephone continued to work when the local electricity supply failed. A digital line carries no such power. The handset and the router depend on the household supply, and both stop in a power cut unless a backup has been provided [5]. The resilience of the old service was a by-product of the way Bell's successors had chosen to energise transmitters. Customers valued it without knowing that it was optional.",
+    "Regulators have had to decide how much of it to restore. Ofcom's guidance is that providers should offer at least one means of reaching the emergency services for a minimum of one hour during a power cut, free of charge to customers who are at particular risk because they depend on the landline [5]. One hour is a modest figure beside the endurance of a large exchange battery and generator. It reflects a judgement about the typical length of interruptions and about cost, and assumes that most people have a mobile telephone. The assumption is weakest in a prolonged and widespread failure, when mobile masts lose power as well.",
+    "Location is the second hidden function. A copper pair ended at a known address, and an emergency operator could be shown it automatically. A packet telephone may be connected anywhere. American rules require providers to pass on a registered address with an emergency call, but the information is only as good as the customer's diligence in updating it, whereas mobile calls can be located with the help of satellite positioning [1].",
+    "The third concerns equipment that uses the line without a human caller. Monitored pendants for elderly or disabled people, known in Britain as telecare, were designed for analogue lines, and some do not work reliably over digital ones or during a power cut. In December 2023 the main British providers agreed a charter of protections for such customers, and a body of about thirty organisations was formed in January 2024 to coordinate the work [5]. The episode shows how the cost of a transition can fall outside the accounts of those who decide on it. The operator saves the cost of maintaining exchanges, while local authorities, alarm companies and users have to identify, test and replace devices that had worked for years."
+   ]
+  },
+  {
+   "heading": "Service from orbit: the arithmetic of a weak signal",
+   "blocks": [
+    "Mobile masts cover most people but a much smaller part of the Earth's surface. Satellites can cover the remainder, and their difficulties are physical and economic. Iridium, which opened in November 1998, uses 66 operational satellites in six nearly polar planes about 780 kilometres high. The original company filed for bankruptcy after nine months. In a sale completed in 2001 its system, burdened with more than 4 billion dollars of debt, changed hands for 25 million [7]. The technology worked, and continued to work under its new owners, who reported 2.6 million subscribers in 2026 [7]. The failure lay in the timing of the investment. A constellation must be almost complete before it can offer continuous service, so nearly all of the capital is spent before the first substantial revenue, and during those years terrestrial networks had spread into the places where business travellers went.",
+    "Low orbit removes most of the delay of geostationary satellites, but the satellites cross the sky in minutes. Recent systems aim to serve unmodified telephones, which transmit at a fraction of a watt through small antennas. The strength of the challenge can be estimated from the free-space loss between two antennas.",
+    {
+     "eq": "L = 20 log₁₀(4πdf / c)",
+     "where": "L is the free-space path loss in decibels, d the distance, f the frequency and c the speed of light, with all quantities in SI units"
+    },
+    "At 1.99 GHz, a frequency used for the American service, the loss over 5 kilometres is about 112 decibels and over 500 kilometres about 152. The satellite, a hundred times more distant, receives one ten-thousandth of the power, a disadvantage of 40 decibels that must be recovered mainly by a very large antenna in orbit and by accepting a low data rate. A satellite at 500 kilometres also moves at about 7.6 kilometres per second. A signal from a satellite approaching near the horizon would be shifted in frequency by the Doppler effect by nearly 50 kilohertz, far more than a terrestrial telephone expects, so the network must correct for it in advance.",
+    "Early measurements agree with this picture. A Spanish group analysed more than a million readings collected from telephones in the United States between October 2024 and April 2025, during the trial of the Starlink service with T-Mobile. The median received signal was 24 decibels weaker than that of terrestrial networks. From the measured ratio of signal to noise and interference the authors estimated a capacity of about 4 million bits per second for each beam outdoors, rising to perhaps 12 million if more spectrum and power were authorised [8]. The whole beam shares that amount. At 24,000 bits per second for a packet voice call, 4 million bits would support at most about 170 simultaneous conversations over a beam that covers a large area, before any allowance for signalling or lost packets. A single urban cell site offers far more to a far smaller area.",
+    "The proper conclusion is that satellites extend coverage and do not replace masts. The authors of the study describe the service as complementary, and found it used chiefly in national parks and thinly populated counties [8]. Its social value may nevertheless be large, because the first message from a place with no service is worth much more than an additional megabit in a city. The regulatory questions are difficult. The service reuses a terrestrial operator's frequencies from space, and in the United States rival operators objected formally to a relaxation of the limits on stray emissions, which the regulator granted conditionally in March 2025 [8]."
+   ]
+  },
+  {
+   "heading": "The sixth generation as a planning process",
+   "blocks": [
+    "Mobile generations are partly technical and partly administrative. The label 6G has no fixed meaning until requirements and an evaluation procedure exist, and these are the responsibility of the ITU, which calls the project IMT-2030. Its framework was approved in November 2023. Twenty minimum performance requirements were drafted by February 2026, and candidate technologies are to be submitted between February 2027 and February 2029 [9]. Commercial systems are widely expected around 2030, but at the date of writing no 6G standard exists, and any product so described is a prototype or an advertisement.",
+    "The framework lists six uses: immersive communication, massive communication, highly reliable communication with low latency, ubiquitous connectivity, integration with artificial intelligence, and integrated sensing, in which radio signals are used to detect objects as well as to convey messages [9]. The last three depart from the purposes of earlier generations. Coverage, sustainability and resilience appear among the declared principles, which reflects criticism that previous generations concentrated on peak speeds in places already well served.",
+    "One technical question will influence how far those principles are met. Higher frequencies offer wide unused bands and therefore high data rates, and the ITU approved a report in 2024 on the feasibility of using bands above 100 GHz [9]. The formula given earlier shows the penalty. Between simple antennas of the kind assumed there, a signal at 100 GHz suffers about 29 decibels more loss than one at 3.5 GHz over the same distance, a factor of roughly 800 in power. Highly directional antennas can recover much of this along a clear path, but walls, foliage and the user's own hand remain serious obstacles. Such bands therefore suit short links in busy places and do nothing for rural coverage, which depends on low frequencies and on satellites. A single generation label will consequently describe several quite different services, and announcements of peak speed will say little about what most subscribers receive.",
+    "Experience recommends caution about forecasts of use. Third-generation networks were promoted for video calling, which became common only a decade later and through applications that the operators did not control. Text messaging had been an afterthought. Holographic calling, often cited as an application of 6G, exists as laboratory demonstrations and specialised installations, and whether many people will want it is unknown. A more robust expectation is that speech will account for a negligible proportion of the traffic and a considerable proportion of the importance."
+   ]
+  },
+  {
+   "heading": "Captions, translation and unequal accuracy",
+   "blocks": [
+    "Once speech is processed as data it can be transcribed, and a telephone conversation becomes accessible to people who cannot hear it. Text relay through a human operator had offered this for decades, at the cost of speed and privacy. Automatic captioning removes the intermediary. Its usefulness depends on accuracy, normally expressed as the word error rate.",
+    {
+     "eq": "WER = (S + D + I) / N",
+     "where": "S, D and I are the numbers of words substituted, deleted and inserted by the system, and N is the number of words actually spoken"
+    },
+    "Averages can conceal large differences. In a study published in 2020, Allison Koenecke and colleagues tested systems from Amazon, Apple, Google, IBM and Microsoft on recorded interviews with 42 white and 73 Black American speakers. The mean error rate was 0.19 for the white speakers and 0.35 for the Black speakers, and every system showed a gap of similar proportions. About 23 per cent of the segments from Black speakers were transcribed so poorly as to be practically useless, against 1.6 per cent of the others [10]. By comparing identical phrases the authors traced the disparity mainly to the acoustic part of the systems, which suggests too little training material from the affected speakers. They also acknowledged that the two groups had been recorded in different regions [10].",
+    "The systems tested have since been superseded, and the figures should not be quoted as present performance. The structural point stands. Bell's transmitter was indifferent to accent, because it copied the wave. A recogniser embodies assumptions about how people speak, and can therefore serve some callers worse than others while appearing to function perfectly to its designers. Automatic translation compounds the difficulty, since an error in recognition is passed to the translator and may emerge as a fluent sentence that nobody said. For medical or legal conversations that failure is more dangerous than an obvious breakdown."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: resilience and material cost",
+   "blocks": [
+    "Two disagreements run through these changes. The first concerns resilience. Advocates of packet networks point out that they route around damage and can be duplicated cheaply. Critics reply that telephony, data, payments and alarms now share the same fibres, routers and power supplies, so that failures once independent have become common to all. Both claims are correct. Diversity within the packet network has increased, while diversity between networks has decreased. If two independent systems each fail for one hour in a thousand, both will be out together for about one hour in a million. If they share a power supply that fails for one hour in a thousand, the protection offered by the second disappears.",
+    "Shared dependence is visible at the global scale. Submarine cables carry over 99 per cent of international data exchanges, and between 150 and 200 faults occur each year, about three a week. Fishing gear and anchors are leading causes [12]. Most faults are invisible to users because traffic is diverted. The risk lies in places served by one or two cables, and in deliberate damage timed to defeat the diversions. Attribution in suspected cases has proved difficult, and public claims often run ahead of the evidence.",
+    "The second disagreement concerns material cost. The world produced about 62 million tonnes of electronic waste in 2022, of which 22.3 per cent, or some 13.8 million tonnes, was documented as properly collected and recycled. The total is projected to reach 82 million tonnes in 2030 [11]. Telephones are a small part of that by weight, since the category includes all electrical equipment from refrigerators to toys, and statistics for the whole should not be presented as if they described handsets. Networks add their own burden each time a generation is replaced. On the other side of the account, the closure of old exchanges and copper lines saves electricity, and the recovered copper has value.",
+    "How these effects balance is not known with confidence. Published estimates of the energy used by communications differ according to where the boundary is drawn, whether data centres and user devices are included, and whether electricity is attributed to each unit of traffic or treated as a nearly fixed cost of being ready to serve. The last question matters most. A network that consumes much the same power whether it is busy or idle cannot be made greener by asking people to make fewer calls. It can be improved only by equipment that rests when it is not needed and by keeping equipment in service for longer. The same conclusion holds for telephones, and it conflicts with the business models of most of the firms that sell them."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Packet switching",
+   "def": "The division of information into addressed units that share network links and are forwarded independently."
+  },
+  {
+   "term": "Voice over Internet Protocol",
+   "def": "The transmission of speech as packets over networks that use the Internet Protocol."
+  },
+  {
+   "term": "Jitter",
+   "def": "Variation in the arrival times of packets that were sent at regular intervals."
+  },
+  {
+   "term": "De-jitter buffer",
+   "def": "Memory at the receiver that holds packets briefly so that speech can be played at a constant rate."
+  },
+  {
+   "term": "Over-the-top service",
+   "def": "An application delivered across networks that its provider neither owns nor controls."
+  },
+  {
+   "term": "Public switched telephone network",
+   "def": "The interconnected circuit-switched telephone systems of the world, historically based on copper subscriber lines."
+  },
+  {
+   "term": "Low Earth orbit",
+   "def": "An orbit at an altitude below about 2,000 kilometres, in which a satellite circles the Earth in roughly 90 to 130 minutes."
+  },
+  {
+   "term": "Doppler shift",
+   "def": "The change in received frequency caused by relative motion between transmitter and receiver."
+  },
+  {
+   "term": "Word error rate",
+   "def": "The number of substituted, deleted and inserted words in an automatic transcript, divided by the number of words spoken."
+  },
+  {
+   "term": "IMT-2030",
+   "def": "The International Telecommunication Union's name for the requirements and process that will define sixth-generation mobile systems."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why does reducing a speech coder from 64,000 to 8,000 bits per second not reduce packet traffic eightfold?",
+   "a": "Each packet still carries the same fixed headers",
+   "wrong": [
+    "The packets must be sent eight times as often",
+    "The Internet duplicates every compressed packet",
+    "The receiver converts the speech back to 64,000 bits per second"
+   ],
+   "why": "With 40 octets of header every 20 milliseconds, the rate falls from 80,000 to 24,000 bits per second, a factor of 3.3."
+  },
+  {
+   "q": "Why did a corded analogue telephone work during a local power cut?",
+   "a": "The exchange supplied current over the copper line",
+   "wrong": [
+    "The telephone contained a long-life battery",
+    "The voice of the caller generated all the power needed",
+    "Telephone wires were connected to a separate household circuit"
+   ],
+   "why": "Digital lines carry no power from the exchange, so routers and handsets need a local supply or a backup."
+  },
+  {
+   "q": "What did the measurements of the Starlink service to ordinary telephones suggest?",
+   "a": "Useful but limited capacity, about 4 million bits per second for each beam",
+   "wrong": [
+    "Capacity equal to that of urban cell sites",
+    "A stronger median signal than that of terrestrial networks",
+    "That the service worked only with specially modified telephones"
+   ],
+   "why": "The median signal was 24 decibels weaker than terrestrial signals, and the authors regarded the service as complementary."
+  },
+  {
+   "q": "What is the status of 6G at the end of 2026?",
+   "a": "Requirements have been prepared, but candidate technologies have yet to be submitted",
+   "wrong": [
+    "A final standard was approved in November 2023",
+    "Commercial service has replaced 5G in most countries",
+    "The ITU has abandoned the project"
+   ],
+   "why": "The framework dates from 2023, and submissions are scheduled from February 2027 to February 2029."
+  }
+ ],
+ "discussion": [
+  "Who should pay to replicate useful properties of an old network, such as power during a blackout, that customers never explicitly purchased?",
+  "Is a communications system made safer by several independent networks or by one network with many alternative routes?",
+  "Should automatic captions be offered for important conversations if their accuracy is known to differ between groups of speakers?"
+ ],
+ "sources": [
+  {
+   "title": "Voice over IP",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Voice_over_IP"
+  },
+  {
+   "title": "Recommendation G.114: One-way transmission time (2003)",
+   "publisher": "International Telecommunication Union",
+   "url": "https://www.itu.int/rec/T-REC-G.114-200305-I/en"
+  },
+  {
+   "title": "RFC 3550: RTP, A Transport Protocol for Real-Time Applications",
+   "publisher": "RFC Editor",
+   "url": "https://www.rfc-editor.org/rfc/rfc3550"
+  },
+  {
+   "title": "Skype",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Skype"
+  },
+  {
+   "title": "UK transition from analogue to digital landlines",
+   "publisher": "UK Government",
+   "url": "https://www.gov.uk/guidance/uk-transition-from-analogue-to-digital-landlines"
+  },
+  {
+   "title": "Wireless Substitution: Early Release of Estimates from the National Health Interview Survey, July-December 2024",
+   "publisher": "US National Center for Health Statistics, CDC",
+   "url": "https://stacks.cdc.gov/view/cdc/174608"
+  },
+  {
+   "title": "Iridium Communications",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Iridium_Communications"
+  },
+  {
+   "title": "Direct-to-Cell: A First Look into Starlink's Direct Satellite-to-Device Radio Access Network (Garcia-Cabeza and others, 2025)",
+   "publisher": "arXiv",
+   "url": "https://arxiv.org/pdf/2506.00283v5"
+  },
+  {
+   "title": "IMT-2030",
+   "publisher": "International Telecommunication Union",
+   "url": "https://www.itu.int/en/ITU-R/study-groups/rsg5/rwp5d/imt-2030/Pages/default.aspx"
+  },
+  {
+   "title": "Racial disparities in automated speech recognition (Koenecke and others, 2020)",
+   "publisher": "Proceedings of the National Academy of Sciences, via PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7149386"
+  },
+  {
+   "title": "The Global E-waste Monitor 2024",
+   "publisher": "ITU and UNITAR",
+   "url": "https://ewastemonitor.info/the-global-e-waste-monitor-2024/"
+  },
+  {
+   "title": "Launch of international advisory body to support resilience of submarine telecom cables",
+   "publisher": "International Telecommunication Union",
+   "url": "https://www.itu.int/en/mediacentre/Pages/PR-2024-11-29-advisory-body-submarine-cable-resilience.aspx"
+  }
+ ]
+}
