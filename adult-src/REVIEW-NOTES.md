@@ -40,6 +40,9 @@ Reported by the writers. Nothing here has been confirmed yet.
 - railways 13: credits the 1883 noon signal only to Allegheny; the Naval Observatory also sent signals. story.json says 25 countries at the 1884 conference, the chapter says 26.
 - railways 14: coupling casualties for 1902 (2,256) conflict with the FRA table (2,598).
 - electricity 17: says the 2003 lines sagged from heat; the task force blamed overgrown trees, not excessive sag. "Three-quarters" without power in sub-Saharan Africa is now 85% (2023): check what the figure measures.
+- telephone 02: "well under an hour"; sources say within about an hour.
+- telephone 03: O'Reilly v. Morse dated 1853; decided on 30 January 1854.
+- telephone 04 (and story.json keyFacts): the Queen's message taking about 16 hours to send; Hunt says that included an interruption for cable work, Wikipedia gives 67 minutes, with 16 hours for the confirmation copy.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -119,3 +122,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - electricity 18: ABC coefficients and the efficacy example are illustrative; sources differ on who made LEDs for under 5 cents.
 - electricity 19: solar/nuclear capital costs, battery and cable inputs are assumed; decay-heat and uranium figures are uncited.
 - electricity 20: DOE's 2028 wording (325-580 TWh) is ambiguous, treated as a total; superconductor losses, EV mileage and lifetimes are assumed; NIF grid energy 300 or 400 MJ; Iberian details rest on Wikipedia.
+- telephone 01: about 100 words over target; torch and pigeon timings are labelled assumptions; Inca daily distances disputed; Armada beacon rules rest on one local-history page.
+- telephone 02: sources conflict on Chappe speeds; wage-bill estimate is the writer's illustration.
+- telephone 03: Vail/Morse code credit disputed; open/closed-circuit remark is uncited.
+- telephone 04: cable resistance, capacitance and tree counts are the writer's calculations: recompute. Cotton table uses the 2013 working paper, not the published 2018 version.

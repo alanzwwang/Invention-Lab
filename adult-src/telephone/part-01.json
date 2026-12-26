@@ -1,0 +1,314 @@
+{
+ "n": 1,
+ "title": "Signalling before Electricity: Capacity, Latency and Cost in Pre-Industrial Communication",
+ "when": "Ancient times – 1700s",
+ "abstract": "Before electricity, a society that wanted news to outrun ordinary travel had two choices: improve the carriage of messages, or abandon carriage and send a signal. This chapter asks what each choice could deliver and why neither displaced the other. It treats beacon chains, coded torches, drummed speech, courier relays and pigeons as engineering systems with measurable latency, capacity, reliability and cost, and tests the ancient claims with simple calculations. Visual chains were extremely fast but usually carried a few bits, agreed beforehand. Polybius saw this limit clearly and described an alphabetic remedy whose cost in labour was high. Drummed speech achieved open-ended expression by exploiting the structure of language and adding deliberate redundancy. Couriers carried any content, at a few hundred kilometres a day at best, and needed the taxing power of a state. The surviving evidence is uneven: literary, administrative and experimental sources often disagree, and several famous performance figures are weaker than their frequent repetition suggests.",
+ "sections": [
+  {
+   "heading": "Two ways to beat the traveller",
+   "blocks": [
+    "Every system in this chapter is an answer to the same constraint. Unless something else is arranged, information moves at the speed of whoever carries it. Two strategies can improve on that. The first keeps the message as a physical object, or as words in a messenger's memory, and speeds up the carrier by dividing the journey among fresh runners, riders or animals. The second leaves the object at home and transmits only a distinction that an observer at a distance can perceive: a fire where there was none, two torches instead of three, a high drum note instead of a low one. The first strategy is transport. The second is signalling in the strict sense, and it is the ancestor of the telegraph and the telephone.",
+    "The difference matters because the two strategies fail in opposite ways. A courier can carry a treaty, a ledger or a map, and the length of the document hardly alters the time of arrival. A beacon can cross a province in the time a horse needs to cross a parish, but the message must already have been imagined by both parties. The historian Polybius, writing in the second century BCE, put the point with unusual precision. Occurrences are unlimited, he argued, while pre-arranged signals are few, so most events were \"beyond the competence of the fire signals to convey\" [1]. He added that unexpected events are exactly those that call for immediate action, which means that a simple beacon is weakest where it is needed most [1].",
+    "Four quantities allow these systems to be compared. Latency is the delay between dispatch and receipt. Capacity is the amount of information that can be conveyed in a given time. Reliability is the probability that the message arrives and is understood correctly. Cost covers the people, animals, fuel and buildings that must be maintained whether or not anything happens. Modern information theory supplies the unit for the second. In Claude Shannon's formulation of 1948, the information delivered by a signal depends on how uncertain the receiver was before it arrived, and is measured in bits when logarithms are taken to base 2 [4].",
+    {
+     "eq": "H = −Σ pᵢ log₂ pᵢ",
+     "where": "H is the entropy, or average information per signal, in bits; pᵢ is the probability of the i-th possible message"
+    },
+    "The formula clarifies what a warning beacon does. Suppose, for illustration, that on any given night the chance of an alarm is one in a thousand. The average information conveyed by the state of the hilltop is then only about 0.011 bit per night, because nearly every night merely confirms what everyone expected. On the night the fire appears, however, that one signal carries log₂ 1,000, or about 10 bits, of surprise. Even so, all of it is spent on a single proposition. The fire can overturn an expectation, but it cannot say where, how many, or what to do next. Those details have to be supplied by prior agreement or by a second channel."
+   ]
+  },
+  {
+   "heading": "Beacon chains: geometry and arithmetic",
+   "blocks": [
+    "Fire signalling was routine in Greek warfare by the fifth century BCE. Herodotus reports beacons on the island of Sciathus that warned the Greek fleet at Artemisium, and says that the Persian commander Mardonius planned to tell Xerxes, at Sardis, of the capture of Athens by a line of fires across the islands. Thucydides mentions night signals that warned the Peloponnesians at Corcyra of an approaching Athenian fleet [2]. These are incidental remarks in accounts of campaigns, and for that reason they are better evidence of ordinary practice than the most celebrated passage on the subject, the chain of fires from Troy in the Agamemnon of Aeschylus, which belongs to a tragedy about a legendary war [2].",
+    "The physical limits of such a chain can be worked out from geometry. Because the Earth is curved, a fire is visible only if the straight line from flame to eye clears the ground between them. Ignoring the bending of light by the atmosphere, the distance to the horizon from a height h is given by the following approximation, and two raised stations can see each other if the sum of their horizon distances exceeds their separation.",
+    {
+     "eq": "d ≈ √(2Rh)",
+     "where": "d is the distance to the horizon, R the Earth's mean radius (about 6,371 km) and h the height above the intervening surface, all in the same units"
+    },
+    "Take the best documented long chain of the Middle Ages. In the ninth century a line of beacons linked the fortress of Loulon, near the Cilician Gates in southern Anatolia, to the lighthouse of the Great Palace in Constantinople. It was about 720 km long. Stations in the open country of central Asia Minor stood more than 97 km apart, while in the more broken landscape of Bithynia the interval fell to about 56 km [3]. For two stations of equal height 97 km apart, each must see to a horizon 48.5 km away. The formula gives h = 48.5² ÷ (2 × 6,371) = 0.185 km, or about 185 m above the intervening land. Refraction would reduce this somewhat. The figure is easily met by mountains rising from a plateau, which explains why the named stations are mostly peaks.",
+    "Clearing the horizon is necessary but not sufficient. The fire must also be bright enough to be noticed through tens of kilometres of air, and distinguishable from a shepherd's fire, a burning field or a rising star. Haze removes long links first. This is one reason why Greek chains appear to have used shorter spacings, typically about 20 miles, or 32 km [2].",
+    "The number of stations determines both speed and fragility. The Byzantine sources name nine points on the main line, counting both ends, and hence eight links with an average length of 90 km [3]. Modern experiments suggest that a signal could travel the whole line within an hour [3]. The light itself takes a few thousandths of a second. Practically all the delay is human: seeing the fire, being sure of it, and getting one's own pile to burn high enough to be seen. An hour divided by eight links allows about seven and a half minutes for each, which is plausible only if fuel was dry, laid ready and constantly watched.",
+    "Reliability behaves differently, because the links are in series. If each works independently with probability p, a chain of n links works with probability pⁿ. With p = 0.95, eight links succeed about 66 per cent of the time and twenty links about 36 per cent. Raising p to 0.99 lifts the eight-link figure to about 92 per cent. A chain is therefore governed by its worst station and its worst weather. Human failure could also be deliberate. In the First Macedonian War, Philip V organised fires from Phocis, Euboea and Peparethos to his observation post on Mount Tisaeus, but at Oreus the warning came too late because the commander of the garrison had turned traitor [2]."
+   ]
+  },
+  {
+   "heading": "Enlarging the vocabulary: water clocks and torches",
+   "blocks": [
+    "Greek writers on warfare recognised that the hard problem was not distance but meaning. The earliest surviving technical solution is attributed to Aeneas Tacticus, in the fourth century BCE, and is known from the long extract in Polybius. Two parties prepared identical earthenware vessels, three cubits deep and one cubit across, each with a cork float carrying an upright rod. The rod was divided into sections three fingers wide, and on each section was written a likely military event, such as the arrival of cavalry, of ships or of grain. The vessels had equal outlets, tested beforehand to run at the same rate. At a torch signal, acknowledged by a torch from the other side, both outlets were opened. When the desired line on the sender's rod had sunk to the rim, a second torch told the receiver to stop the flow and read the same line on the other rod [1].",
+    "In modern terms the apparatus encodes a message as an interval of time. The torch has only two states, but the duration between two signals can take as many distinguishable values as there are marks on the rod. Its accuracy depends on two clocks running at the same rate, not on their showing the same hour, because each transmission begins with a fresh synchronising signal. The weakness Polybius identified was not mechanical. The list was closed: nobody could write on the rod everything that might happen, and even a correct message such as \"cavalry\" did not say how many or where [1].",
+    "The Byzantine chain used a related idea on a much larger scale. Its design is credited to Leo the Mathematician, in the reign of Theophilos (829-842). Matching water clocks stood at the two terminals, a separate event was assigned to each of twelve hours, and the hour at which the first beacon was lit identified the event [3]. Twelve equally likely messages amount to log₂ 12, or about 3.6 bits, for one fire. The gain was bought with waiting time. If an event occurred at a random moment, the frontier commander had to delay, on average, half of a twelve-hour cycle until its assigned hour came round, a far greater delay than the passage of the fire itself. Since the transit could take a substantial part of an hour, the receiving station also had to allow for it when deciding which hour was meant. These inferences follow from the reported design; the sources do not describe how such difficulties were handled in practice.",
+    "The most radical proposal is the last one Polybius describes, invented by Cleoxenus and Democleitus and developed by himself. The 24 letters of the Greek alphabet are divided among five tablets. The sender raises between one and five torches on the left to indicate the tablet, and then between one and five on the right to indicate the letter within it. A fence ten feet long and about as high as a man conceals the torches when they are lowered, and the observer uses a sighting instrument with two tubes to keep left and right distinct [1]. Any sentence can now be sent, including one that nobody expected. The code has moved from the level of events to the level of the alphabet, which is the step that the electric telegraph would take again some two thousand years later.",
+    "Polybius also understood economy of expression. His example is a report that about a hundred soldiers have deserted to the enemy, which he shortens to a statement that a hundred Cretans have deserted, noting that the number of letters falls by more than half without loss of information [1]. In the English translation the reduction is from 60 letters to 27. The arithmetic of effort explains his concern. Averaged over the 24 letters, the scheme needs 70 ÷ 24, or about 2.9, torches on each side, close to six for each letter. The shortened message in English would require about 157 individual torch displays. If a trained crew needed half a minute for each letter, which is an assumption and not an ancient figure, 27 letters would occupy 13.5 minutes. Eight successive stations, each copying the whole message before passing it on, would need 108 minutes.",
+    "That is still far faster than any horse over several hundred kilometres, so slowness alone does not explain why no permanent alphabetic torch network is known from antiquity. The more convincing obstacles are practical. Counting separate torches demands much shorter spacings than noticing a single blaze, because the lights must be resolved as distinct points and not merely detected. The stations would therefore be more numerous, and each needed literate, drilled crews. Polybius himself conceded that the method required close attention and a large number of torches, and insisted that its users practise in advance [1]. A usable telescope, which would relax the spacing problem, did not exist until the seventeenth century."
+   ]
+  },
+  {
+   "heading": "Beacons as administration: the Han frontier and Tudor England",
+   "blocks": [
+    "A beacon chain is often pictured as a technology of hilltops and flames. Surviving administrative evidence shows that it was chiefly a technology of supervision. The clearest case is the frontier of Han China. The archaeologist and explorer Aurel Stein, who surveyed the western extension of the border defences near Dunhuang, cited a record that General Ma Cheng, reorganising the northern border in 38-43 CE, placed fire-signal stations ten li apart, which Stein put at roughly two and a half miles, or four kilometres. He observed that this agreed well with the distances he had measured between towers on the earlier western line [12].",
+    "Four kilometres is far less than the horizon would allow. Such close spacing makes sense if the towers were also guard posts, if signals more complicated than a single blaze had to be read, and if the chain had to work in dust and haze. It also multiplied the labour. Wooden records from the stations list the duties of the garrison: watching, building defences, and gathering fuel for the signal fires, a difficult task where towers stood miles from the nearest scrub [12].",
+    "Stein also found quantities of horse dung at each tower, which confirmed the written references to relays of mounted messengers. He concluded that optical signalling could not guarantee rapid warning at all times, nor communicate important particulars, and therefore had to be paired with riders. A Chinese poem he quoted makes the same point: an order arrives by relay horse to report a siege, while on the snow-covered hills \"the signal fires could raise no smoke\" [12]. The two channels were complements. The fire supplied the alarm, and the rider supplied the content.",
+    "English arrangements in the year of the Spanish Armada, 1588, show another way of drawing more meaning from fire: graded signals. In the East Riding of Yorkshire, coastal beacons stood in groups of three and inland beacons in pairs. One burning beacon on the coast meant that suspicious ships had been seen, and it did not oblige the inland stations to respond. Two on the coast and one inland meant a large fleet with apparent hostile intent, at which every man was to make himself ready. All three on the coast, and both inland, meant a landing, at which the militia marched [11]. Groups of townships maintained the beacons and the fuel. Two watchers served by day and three by night, and they were to be reliable householders over thirty years of age [11].",
+    "The rules look fussy until one considers the cost of error. An alarm that calls out the militia removes farmers from their fields and exposes a district to disorder. Suppose, as an illustration, that a real landing has one chance in a thousand on a given night, that watchers would detect it nine times out of ten, and that they raise a false alarm on one night in a hundred. The probability that a lit beacon signifies a real landing is then 0.0009 ÷ (0.0009 + 0.00999), or about 8 per cent. More than nine alarms in ten would be false, even with watchers who are wrong only one night in a hundred. A graded system reduces the damage, because the weakest and most error-prone signal triggers the least expensive response. The requirement of mature and responsible watchers addresses the same problem from the human side."
+   ]
+  },
+  {
+   "heading": "Drummed speech and the use of redundancy",
+   "blocks": [
+    "Drummed languages solve the problem of vocabulary in a manner quite unlike the alphabetic torch. They do not encode writing. They reproduce selected acoustic features of speech itself. Many African languages are tonal, meaning that the pitch pattern of a word helps to determine its meaning; Yoruba, for example, distinguishes three principal tones [6]. An hourglass drum whose cords are squeezed under the arm can follow these pitches and the rhythm of a sentence, although it cannot reproduce vowels or consonants [6]. The listener receives a kind of skeleton of the utterance and must rebuild the rest from knowledge of the language.",
+    "Much is lost in this reduction, because numerous words share the same skeleton. John F. Carrington, an English emigrant to Africa who published The Talking Drums of Africa in 1949, showed how drummers compensated. Short words were embedded in longer conventional phrases. One recorded rendering of \"come back home\" instructs the hearer to make the feet and legs come back the way they went, and to plant them in the village which belongs to us [6]. Transmission may take about eight times as long as speaking the plain sentence, over distances of roughly 4 to 5 miles, or 6 to 8 km [6]. Linguists call the technique enphrasing, and it appears to be present in all known drummed speech systems [5].",
+    "To an engineer this is recognisable as redundancy: extra symbols, predictable from the others, that protect the message against ambiguity and noise. Natural speech already contains a good deal of it. The drummer discards one kind, the detailed sound of vowels and consonants, and restores another kind at the level of phrases. Speed is sacrificed to secure intelligibility, as it is by error-correcting codes in modern digital links.",
+    "The most detailed measurements come from outside Africa. The Bora of the north-west Amazon, a community of about 1,500 people in Colombia and Peru, use pairs of large slit drums called manguaré, which carry messages between settlements up to 20 km apart [5]. In a study published in 2018, Frank Seifart and colleagues analysed 169 drummed messages from five speakers. A typical message contained about 15 words and 60 beats, sounded at two pitches near 140 and 95 Hz [5]. The researchers found that the pauses between beats fell into four classes, corresponding to the intervals between successive vowels in the spoken words. The differences between classes were small, on the order of 20 thousandths of a second, yet listeners could use them [5].",
+    "One of their tests is easily restated in terms of information. Among 18 personal names of three syllables, tone produced only two distinct patterns, which left on average nine candidates for each. Rhythm produced seven patterns and left about 2.5 [5]. Reducing 18 equally likely candidates to nine is a gain of one bit; reducing them to 2.5 is a gain of log₂ (18 ÷ 2.5), or about 2.8 bits. On this small sample, then, rhythm contributed nearly three times as much information as tone. The finding corrects a long tradition of describing talking drums simply as tone transmitters."
+   ]
+  },
+  {
+   "heading": "Courier relays: the arithmetic of organised transport",
+   "blocks": [
+    "For documents and complicated orders there was no substitute for carriage, and several empires built relays to speed it up. The principle is that a fresh carrier for each stage allows the message to move day and night. If L is the length of a stage, v the speed of the carrier and t the time lost at each exchange, the average speed is as follows.",
+    {
+     "eq": "V = L / (L/v + t)",
+     "where": "V is the average speed of the message, L the stage length, v the running or riding speed, t the delay at each handover"
+    },
+    "Short stages permit a higher v, since a sprinter need not save strength, but they increase the number of handovers and the number of staff. The Inca system in the Andes, which had no horses, lay at the short extreme. Most chroniclers put the runners' posts, or chaskiwasi, about half a league apart, or some 2.5 km, although Polo de Ondegardo gave one and a half leagues, about 7.5 km [7]. Each post had at least four men, and the crews were changed every month [7]. A modern test between Jauja and Bonbón found that young local runners without special training could cover a kilometre in about four minutes and maintain that pace for some 5 km [7].",
+    "These figures allow a consistency check. At 15 km an hour, a 2.5 km stage takes ten minutes. A daily total of 240 km, a figure often quoted, requires 96 stages in 24 hours, or 15 minutes for each, which leaves a margin of five minutes for the handover, for steep ground and for darkness. A total of 300 km a day, the upper value given in modern summaries [7], requires 120 stages at 12 minutes each and leaves only two minutes. The lower figure is comfortable and the higher one is possible but tight. Ondegardo, a colonial official who had seen the system at work, reported about 35 leagues in a day and a night [7], or roughly 175 km if the league is taken as 5 km. That is probably the safest guide to routine performance.",
+    "The same numbers reveal the price. A line of 1,000 km with posts every 2.5 km and four men at each needs 1,600 runners on duty at any moment. With monthly rotation it consumes 19,200 person-months of labour in a year, before counting the food supplied from state storehouses. The Inca could meet this demand because subjects owed labour to the state. Once that obligation was disrupted by conquest, the service decayed: Martín de Murúa wrote in 1613 that the old punctuality had gone and that journeys now ran five or six leagues, from one large inn to the next [7].",
+    "Mounted systems used longer stages. Herodotus lists 111 stages on the Achaemenid Royal Road between Sardis and Susa, a distance of about 2,500 km, which an ordinary traveller would cover in some 90 days [8]. Of the royal couriers he says that men and horses were posted at intervals, that neither snow, rain, heat nor darkness hindered them, and that the message passed from one to the next like the torch in a Greek relay race [8]. Modern books often state that the couriers needed nine days. That would mean about 278 km a day, or some twelve stages, and it is a reasonable estimate for continuous riding, but the passage in Herodotus praises the speed without stating a total. Independent confirmation that the institution existed comes from administrative tablets found at Persepolis, which refer to the horse-changing service by its Persian name, pirradazish [8].",
+    "Rome's cursus publicus, established under Augustus, was a different compromise. Normally the same traveller continued throughout and changed animals and vehicles, so that he could be questioned on arrival, but had to rest. The historian Procopius says that a day's journey comprised five to eight stages, with forty horses kept at each. A modern reconstruction makes a stage about 12.4 km [9]. On those figures 1,000 km of road needed about 81 stages and more than 3,200 horses. Recorded speeds were modest. The accession of Pertinax on 1 January 193 took a little over 63 days to become known in Alexandria by the winter land route of about 3,177 km, some 50 km a day, although an urgent rider could cover 160 km or more [9].",
+    "Costs fell on the provinces, which had to supply animals, vehicles and maintenance as a compulsory public service, and access was controlled by personal permits. The permits were abused, forged and stolen. The emperor Julian (361-363) tried to restrict the right of issue so severely that the rule proved unworkable [9].",
+    {
+     "table": {
+      "caption": "Pre-electric systems compared. Speeds are reported or derived values under favourable or typical conditions, not guaranteed performance [3, 5, 6, 7, 8, 9, 10]",
+      "head": [
+       "System",
+       "Evidence",
+       "Speed or range",
+       "Content",
+       "Main burden"
+      ],
+      "rows": [
+       [
+        "Byzantine beacon line, 9th century",
+        "Byzantine chronicles; modern trials",
+        "About 720 km within 1 hour",
+        "One of 12 agreed messages",
+        "Watchers and fuel at every station"
+       ],
+       [
+        "African talking drums",
+        "Carrington's book of 1949 and later accounts",
+        "About 6-8 km per drum",
+        "Open speech, about 8 times slower than talking",
+        "Skilled drummers; shared language"
+       ],
+       [
+        "Bora slit drums",
+        "Recordings analysed in 2018",
+        "Up to 20 km",
+        "Open speech, about 60 beats per message",
+        "Shared conventions"
+       ],
+       [
+        "Inca runners",
+        "Spanish colonial reports; modern test",
+        "About 175-300 km per day",
+        "Speech, cords, small parcels",
+        "At least 4 runners every few km"
+       ],
+       [
+        "Persian royal couriers",
+        "Herodotus; Persepolis tablets",
+        "About 278 km per day if the 9-day estimate is right",
+        "Documents and speech",
+        "Horses, riders, 111 stages"
+       ],
+       [
+        "Roman state post",
+        "Procopius; dated inscriptions",
+        "About 50-80 km per day; 160 km or more in emergencies",
+        "Documents and officials",
+        "Up to 40 horses per stage"
+       ],
+       [
+        "Pigeons, Catalina Island, 1894-1898",
+        "Commercial records",
+        "48 miles (77 km) in about 1 hour",
+        "One small written sheet",
+        "Lofts, and transport of birds to the point of release"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "heading": "Pigeons: a fast channel in one direction",
+   "blocks": [
+    "The homing pigeon occupies a middle position. It carries a written text, so its vocabulary is unlimited, and it moves much faster than a horse. Roman use goes back more than two thousand years. In the seventeenth century the English naval chaplain Henry Teonge described a regular merchant pigeon service between Iskenderun and Aleppo, and early in the nineteenth century the Dutch government set up a civil and military pigeon system in Java and Sumatra with birds obtained from Baghdad [10].",
+    "The constraint is directional. A bird returns to its own loft and nowhere else, so each route requires birds bred at the destination and carried by ordinary transport to the point of departure. The capacity of the system is fixed in advance by the number of birds already moved, and once they have been released the channel is closed until more are delivered. In modern terms it is a one-way link with a finite stock of transmissions.",
+    "Reliability was managed by duplication. The best statistics are later than the period of this chapter, but the birds had not changed. During the siege of Paris in 1870-71, despatches were sent repeatedly by different birds, one of them 35 times. The service on Catalina Island, California, in the 1890s sent three copies of each message and lost only two letters in three seasons [10]. The reasoning is the reverse of the beacon chain. Independent birds are links in parallel, so failure requires all of them to fail. If each has only a 30 per cent chance of arriving, an assumed figure, ten birds carrying the same text give a probability of 1 − 0.7¹⁰, or about 97 per cent, that at least one gets through."
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "The history of early signalling rests on sources of very different kinds, and disagreements usually arise from giving them equal weight. The first difficulty is literary evidence. The fires in Aeschylus show that an Athenian audience could understand a long relay of beacons. They do not show that one ran from Troy to Argos. Similar caution applies to a treatise once attributed to Aristotle, which claims that Persian beacon chains let the king learn of events throughout Asia on the same day [2], and to Diodorus, who describes men with powerful voices shouting messages from post to post across Persia. The historian of the ancient world Jona Lendering remarks that the latter cannot be confirmed and may be either a real achievement of organisation or a flattering invention [8].",
+    "The second difficulty is hostile evidence. Several Byzantine chroniclers say that Michael III shut down the beacon line because news of an invasion had threatened to spoil his chariot racing. Modern scholars generally dismiss this as propaganda written under the Macedonian dynasty, which had replaced him. If there is anything behind the story, it may be a reduction of the system as the Arab threat receded [3]. The physical line is also uncertain. Several named stations have not been securely located, and one summit is identified differently by different authorities [3]. Statements about its spacing and speed thus depend partly on a reconstructed route, and modern trials demonstrate what was possible, not what was regularly achieved.",
+    "A third debate concerns numbers in colonial sources. Chroniclers of the Inca disagree by a factor of six about the spacing of posts, from a quarter of a league to one and a half leagues, and they credit different rulers with founding the service [7]. Part of the variation may be real, since terrain differed and a survey published in 2006 found that small relay posts were not present on every Inca road [7]. Part of it reflects informants, copying and uncertain units.",
+    "In linguistics, the argument is about mechanism. Earlier descriptions treated tone as the essence of drummed speech and gave little attention to rhythm; one study of Bora had even denied that rhythm mattered. The 2018 analysis reverses that conclusion for Bora [5]. How far it holds elsewhere is not settled, because few traditions have been recorded with comparable precision and many are disappearing. Only about 20 manguaré drums were still in existence at the time of the study [5].",
+    "Finally, historians differ about the story into which these systems are fitted. A narrative that leads from beacons to telephones makes earlier methods look like imperfect versions of later ones. An alternative reading, supported by the pairing of fires with riders on the Han frontier, holds that each was well suited to a particular administrative purpose. A government that needed only to know whether to mobilise did not need sentences from a hilltop, and it may have regarded a richer system as an unjustified expense."
+   ]
+  },
+  {
+   "heading": "What remained unsolved",
+   "blocks": [
+    "By the eighteenth century the elements of a better system had existed separately for a long time. Alphabetic coding was in Polybius. Synchronised timing was in Aeneas. Permanent, staffed chains had been maintained in China and Byzantium, and supervised watches in England. Deliberate redundancy was built into drummed languages. What was missing was a combination of speed, open vocabulary, all-weather operation and two-way traffic at a price that some institution was prepared to pay every day of the year.",
+    "The comparison also corrects a common assumption that pre-industrial communication was uniformly slow. A warning could cross Anatolia in about an hour [3]. The deeper limitation was a trade-off: the faster the channel, the less it could say, unless large numbers of trained people were employed at short intervals. The telescope, which reduced the number of stations needed for complex signs, and a bureaucratic state at war, which supplied the payroll, would alter that bargain in the France of the 1790s. Electricity, when it came, removed the dependence on daylight and clear air, but it inherited the older problems of coding, relaying, error and cost that the systems in this chapter had already exposed."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Latency",
+   "def": "The delay between the moment a message is dispatched and the moment it is received."
+  },
+  {
+   "term": "Entropy (information theory)",
+   "def": "The average uncertainty removed by a message from a given source, measured in bits when logarithms to base 2 are used."
+  },
+  {
+   "term": "Redundancy",
+   "def": "Predictable or repeated content that carries no new information but helps a receiver to detect or resolve errors and ambiguity."
+  },
+  {
+   "term": "Enphrasing",
+   "def": "The replacement of short, ambiguous words in drummed speech by longer conventional phrases."
+  },
+  {
+   "term": "Tonal language",
+   "def": "A language in which the pitch pattern of a syllable or word helps to distinguish its meaning."
+  },
+  {
+   "term": "Chaskiwasi",
+   "def": "A small relay post on the Inca roads at which runners waited to take over messages."
+  },
+  {
+   "term": "Cursus publicus",
+   "def": "The Roman state transport and courier service, restricted to permit holders and largely supplied by provincial communities."
+  },
+  {
+   "term": "Series system",
+   "def": "An arrangement in which every component must work for the whole to work, so that its reliability is the product of the individual reliabilities."
+  }
+ ],
+ "check": [
+  {
+   "q": "What was Polybius's central criticism of ordinary fire signals and of the device of Aeneas Tacticus?",
+   "a": "They could convey only events that had been anticipated and agreed in advance",
+   "wrong": [
+    "They could not be seen from more than a few kilometres away",
+    "They required both parties to be able to read Persian",
+    "They were slower than mounted couriers over long distances"
+   ],
+   "why": "Polybius argued that possible events are unlimited, while prepared signals are few, and that unexpected events are the ones needing urgent action."
+  },
+  {
+   "q": "A chain has eight independent links, each of which works with probability 0.95. What is the approximate probability that the whole chain works?",
+   "a": "66 per cent",
+   "wrong": [
+    "95 per cent",
+    "40 per cent",
+    "88 per cent"
+   ],
+   "why": "In a series system the probabilities multiply, and 0.95 raised to the eighth power is about 0.66."
+  },
+  {
+   "q": "What did the 2018 study of Bora drummed messages show?",
+   "a": "Rhythm, in the length of pauses between beats, carried much of the distinguishing information",
+   "wrong": [
+    "Only the loudness of beats mattered to listeners",
+    "The drums spelled out words by an alphabetic code",
+    "Tone alone was enough to identify nearly every name"
+   ],
+   "why": "In a sample of 18 names, tone gave two patterns while rhythm gave seven, narrowing the choice much further."
+  },
+  {
+   "q": "Why did duplication work so well for pigeon messages?",
+   "a": "Independent birds act in parallel, so a message is lost only if all of them fail",
+   "wrong": [
+    "Birds flying in a group can carry a heavier text",
+    "Each bird corrected errors in the text carried by the others",
+    "Several birds could be sent to several different destinations"
+   ],
+   "why": "Parallel links fail only when every one fails, whereas beacon stations in series fail when any one does."
+  }
+ ],
+ "discussion": [
+  "If a government could afford either a faster beacon chain or a slower but fully expressive courier relay, which circumstances should decide the choice?",
+  "How should historians use modern experiments, such as test runs or trial beacon chains, when ancient performance claims cannot be checked directly?",
+  "Is it helpful or misleading to describe drummed speech and torch codes in the vocabulary of modern information theory?"
+ ],
+ "sources": [
+  {
+   "title": "The Histories of Polybius, Vol. II, translated by Evelyn S. Shuckburgh (Book X, chapters 43-47)",
+   "publisher": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/cache/epub/44126/pg44126-images.html"
+  },
+  {
+   "title": "Phryctoria",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Phryctoria"
+  },
+  {
+   "title": "Byzantine beacon system",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Byzantine_beacon_system"
+  },
+  {
+   "title": "Entropy (information theory)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Entropy_(information_theory)"
+  },
+  {
+   "title": "Reducing language to rhythm: Amazonian Bora drummed language exploits speech rhythm for long-distance communication (Seifart, Meyer, Grawunder and Dentel, 2018)",
+   "publisher": "Royal Society Open Science, via PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5936885/"
+  },
+  {
+   "title": "Talking drum",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Talking_drum"
+  },
+  {
+   "title": "Chasqui",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Chasqui"
+  },
+  {
+   "title": "Royal Road (Jona Lendering)",
+   "publisher": "Livius.org",
+   "url": "https://www.livius.org/articles/concept/royal-road/"
+  },
+  {
+   "title": "Cursus publicus",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cursus_publicus"
+  },
+  {
+   "title": "Pigeon post",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pigeon_post"
+  },
+  {
+   "title": "Lighting the Holderness beacons for the Spanish Armada",
+   "publisher": "Scarborough Maritime Heritage Centre",
+   "url": "https://scarboroughsmaritimeheritage.org.uk/article.php?article=28"
+  },
+  {
+   "title": "Ruins of Desert Cathay, Vol. 2, p. 217 (M. Aurel Stein, 1912)",
+   "publisher": "National Institute of Informatics, Digital Silk Road Project",
+   "url": "https://dsr.nii.ac.jp/toyobunko/VIII-5-B2-8/V-2/page/0217.html.en"
+  }
+ ]
+}

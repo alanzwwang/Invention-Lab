@@ -1,0 +1,340 @@
+{
+ "n": 4,
+ "title": "Submarine Telegraphy and the Atlantic Cable: Signal Theory, Project Failure and Market Integration, 1850-1866",
+ "when": "1850 – 1866",
+ "abstract": "Between 1850 and 1866 the electric telegraph was extended from narrow channels to the Atlantic Ocean. This chapter examines why that extension was difficult and what was learned from it. A submerged cable stores charge along its whole length, so that a sharp signal applied at one end emerges at the other as a slow swell. William Thomson showed in the mid-1850s that the delay rises with the square of the length, and that it can be reduced by using more copper and more insulation. The promoters of the first Atlantic cable chose a small core, manufactured it in haste, and operated a damaged line with unsuitable apparatus. It failed within weeks in 1858. The chapter compares the core of 1858 with that of 1866, assesses the dispute between Thomson and the company's electrician, Wildman Whitehouse, and considers the commercial use of the successful cables. It concludes with statistical evidence that faster information reduced price differences between Liverpool and New York and increased the trade in cotton.",
+ "sections": [
+  {
+   "heading": "From channel crossings to an ocean project",
+   "blocks": [
+    "A telegraph wire on land needs little insulation. Air surrounds it, and leakage occurs mainly at the poles. A wire in the sea is surrounded by a conductor, and must be insulated along every metre. Early experimenters used what was to hand. Samuel Morse sent signals through a wire in New York Harbor in 1842, protected with tarred hemp and india rubber, and Charles Wheatstone made a similar trial in Swansea Bay in the following year [6]. Neither covering was a satisfactory basis for a long line.",
+    "The material that made submarine telegraphy practicable was gutta-percha, the latex of trees of the genus Palaquium in south-east Asia. William Montgomerie, a surgeon in the service of the East India Company, brought it to the attention of European users in the early 1840s [6, 7]. Chemically it is a relative of natural rubber, made from the same repeating unit joined in a different geometry [7]. In use it had two valuable properties: it could be softened by heat and pressed around a wire, and it insulated well under water. Werner Siemens and others exploited it in the late 1840s, and in 1849 Charles Walker of the South Eastern Railway tested about 3 km of coated wire in the sea off Folkestone [6].",
+    "The first cable between England and France, laid by John Watkins Brett's company in August 1850, was a copper wire coated with gutta-percha and nothing else. It was not a success, but it preserved the concession granted by the French government. The cable of September 1851 had a protective covering and became a working link [6]. Two functions were thereby separated, and nearly all later designs respected the distinction. The core carries the signal. The armour carries the mechanical load during laying and resists abrasion afterwards. Lines to Ireland, Belgium and the Netherlands followed in 1853, and in April 1855 a cable was laid across the Black Sea from Varna to the Crimea for the use of the British army [6].",
+    "These lines were short, or lay in moderate depths. The Atlantic required about 2,000 miles of continuous cable, in water more than two miles deep, with no intermediate station [1, 2]. The project began with an American businessman, Cyrus Field, who had made a fortune in the paper trade while still young and knew little of the technical obstacles. He was encouraged by the oceanographer Matthew Maury, who reported that soundings showed a favourable sea bed, and by Morse, who assured him that a current could be sent through a wire of the necessary length [1]. Neither had real experience of submarine cables [1]. The Atlantic Telegraph Company was formed in Britain in October 1856. Field supplied about a quarter of the capital, and the British government offered an annual payment of £1,400 as well as ships [2]."
+   ]
+  },
+  {
+   "heading": "Why a cable blurs a signal",
+   "blocks": [
+    "A submarine cable is electrically a long, thin capacitor. The copper conductor is one plate, the sea water and armour are the other, and the gutta-percha is the dielectric between them. Before a voltage applied at one end can produce a steady current at the other, the intervening capacitor has to be charged, and the charging current must flow through the resistance of the copper. When the key is released, the stored charge has to drain away by the same path. The engineer Latimer Clark noticed the effect on underground and submarine lines in the early 1850s, and Michael Faraday made it widely known in 1854 [1, 3]. Contemporaries called it retardation.",
+    "Thomson, professor of natural philosophy at Glasgow, worked out the theory in 1854 in correspondence with George Stokes. He treated the voltage in the cable as Joseph Fourier had treated temperature in a solid bar [3]. In modern notation the equation is one of diffusion.",
+    {
+     "eq": "∂²v/∂x² = R·C·∂v/∂t",
+     "where": "v is the voltage at distance x and time t, R the resistance and C the capacitance of the cable per unit length"
+    },
+    "Diffusion has no single speed of travel. Some effect appears at the far end almost at once, but it is minute, and it grows to a maximum only after a time that depends on the square of the distance. If a steady voltage is switched on at one end of a very long cable, the current passing a point at distance L reaches its maximum at the time given below. If the voltage is applied only for an instant, the voltage at that point reaches its peak in one third of that time [3].",
+    {
+     "eq": "t = R·C·L² / 2",
+     "where": "t is the time at which the current at distance L is greatest, L the distance along the cable, and R and C the resistance and capacitance per unit length"
+    },
+    "The square has a simple physical explanation. If the length is doubled, the total resistance doubles and so does the total capacitance. The charging time depends on their product, which is therefore four times as large. The same formula shows two remedies. The first is a thicker conductor, which lowers R. The second is thicker insulation, which lowers C, though only gradually, because capacitance depends on the logarithm of the ratio of the outer to the inner diameter of the insulation.",
+    "Thomson applied the result to existing experience. The Varna cable was about 300 miles long and carried no more than about five words a minute. An Atlantic cable of the same gauge would be more than six times as long, so the retardation would be about 36 times as great [1]. Five words a minute divided by 36 is about 0.14, or one word in seven minutes. To recover even the speed of the Black Sea line by enlarging the core in proportion would have required about 36 times as much copper and gutta-percha per mile [1]. As the historian Bruce Hunt observes, few investors could follow the differential equations, but the multiplication was within anyone's reach [1]. The law of squares was therefore a financial argument as well as a physical one.",
+    "The theory had limits. Thomson neglected the magnetic inductance of the cable and the leakage through its insulation [3]. For slow signals in a long cable of high resistance, these omissions matter little. They matter a great deal for telephone frequencies and overhead lines, and Oliver Heaviside later complained that engineers had taken a formula for one special case as a general statement about the speed of electricity [3]."
+   ]
+  },
+  {
+   "heading": "Whitehouse, Thomson and the design of the first core",
+   "blocks": [
+    "The law was challenged by Wildman Whitehouse, a surgeon in Brighton who had become a skilled electrical experimenter. In 1855 and 1856 he reported measurements on long underground and submarine wires which, he said, showed retardation increasing only slightly faster than the length. He undertook to demonstrate the \"fallacy\" of the law of squares, and argued that enlarging the conductor would make signalling slower [1]. This was welcome news to the promoters, who appointed him electrician to the company.",
+    "The exchange that followed in the Athenaeum was more than a contest between a scientist and an amateur. Thomson replied that Whitehouse had not measured the quantity to which the law applied. The time for a detector to respond depends on its sensitivity and on the way in which the current is applied, so a series of readings can depart from proportion to the square without contradicting the equation [1]. He also conceded a practical point. With suitable methods of sending and receiving, a cable of ordinary thickness might pass a distinct letter every 3.5 seconds. He calculated that this would amount to 200 messages of 20 words in a day, and that at 30 shillings a message the return on a capital of £1 million would be reasonable [1]. The arithmetic can be checked: 200 messages at £1.50 is £300 a day, or about £110,000 in a full year, a gross return of 11 per cent. Whitehouse treated the letter as a surrender.",
+    "The company, however, had raised only £350,000 [1]. The design was settled in about ten days by Field, Brett and Charles Tupper, none of whom was a cable engineer. They chose a core of stranded copper weighing 107 lb per nautical mile, with three coats of gutta-percha to a total diameter of three-eighths of an inch, under an armour of eighteen strands of iron wire. Their report did not discuss its electrical qualities [1]. Whitehouse, who wanted thicker insulation and a lighter outer covering, was overruled. When he asked for three further months to test samples, Field, by his account, answered \"Pooh, nonsense\" [1]. The company's engineer, Charles Bright, later said that he had favoured almost four times as much copper [1].",
+    "Behind the haste lay a commercial calculation. Brett admitted afterwards that the promise of a cable in 1857 had been a matter of policy, needed to attract subscribers [1]. Laying was considered possible only in the summer months, so that a delay of three months in testing would have cost a year. The schedule therefore determined the experiments that could be carried out, instead of the reverse.",
+    "Manufacture produced one important discovery. Thomson tested samples of copper wire and found that the product of one supplier conducted almost twice as well as that of another, though both were sold as copper [1]. Differences of this kind arise mainly from impurities in the metal. Since resistance enters the retardation directly, buying the better metal was equivalent to almost doubling the cross-section. When extra cable was ordered, the company specified conductivity in the contract, apparently for the first time, and the price rose only from £40 to £42 a mile [1]. Few improvements in the history of engineering have been so cheap: a 5 per cent increase in cost bought up to twice the conductance."
+   ]
+  },
+  {
+   "heading": "The expeditions of 1857 and 1858",
+   "blocks": [
+    "No available ship could carry the whole cable, which weighed about 1.1 tons per nautical mile [2]. It was divided between the American frigate Niagara and the British warship Agamemnon. The first attempt started from Ireland in August 1857, and ended when the cable parted in deep water after 335 miles had been paid out [1]. Before the ships left, tests through the full 2,500 miles, joined in harbour at Queenstown, had given a result that ought to have caused alarm: about twenty words in sixteen minutes, with the cable dry and in good order [1].",
+    "The insulation was not in good order for long. Part of the cable had lain in unusually hot sun at Greenwich, where the gutta-percha softened and many miles had to be replaced. In the following winter it was stored in open sheds at Devonport, because the tanks built to hold it under water leaked. Heat allowed the conductor to sink away from the centre of the insulation, in places leaving only a thin layer between the copper and the outside. Repeated cutting and splicing for experiments added further points of weakness, and there was no opportunity to test the cable under water, where defects would have shown themselves [1].",
+    "The ships sailed again in June 1858 with a new plan, to splice in mid-ocean and steam in opposite directions. Agamemnon was nearly lost in a storm in which ten men were badly injured. After several breaks the ships returned, and the company's directors divided. Its chairman proposed to sell the remaining cable and wind up the business. Field and another director, Curtis Lampson, gained approval for one more attempt [1]. The splice was made on 29 July and both ends were landed on 5 August 1858. Shares with a nominal value of £1,000, which had fallen to £340, rose above £900 [1].",
+    "It is important to distinguish between laying a cable and operating one. The mechanical problem had been solved, though by a narrow margin and after repeated breaks. The electrical problem had not. Signals could be detected at both ends from the first day, but almost no messages could be read."
+   ]
+  },
+  {
+   "heading": "Three weeks of service and the diagnosis of failure",
+   "blocks": [
+    "Whitehouse had designed a system in which large induction coils, five feet long and producing voltages in the thousands, would drive a pulse through the cable to work a relay and a recording instrument [1]. The relays did not respond. The longest word received wholly on a relay in Ireland was \"be\" [1]. The signals that were read came through an instrument of Thomson's, a galvanometer in which a tiny mirror with magnets attached to it hung inside a coil of wire. A lamp shone on the mirror, and a moving spot of reflected light showed the deflection on a scale [1, 12]. The principle of the reflecting galvanometer was older: Johann Poggendorff had developed one in 1826, and Hermann von Helmholtz had used another [12]. Thomson's contribution was to reduce the mass of the moving parts so far that a weak and slowly changing current could be followed as it changed, without waiting for it to reach its final value.",
+    "The message from Queen Victoria to President Buchanan has become the standard illustration of the cable's slowness, and it is commonly misreported. It contained 98 or 99 words, depending on the method of counting [1, 2]. Its transmission is often said to have taken sixteen hours or more, which would be one word every ten minutes. Hunt points out that the interval included a long interruption while the shore end was being worked on, and that the time spent sending was far shorter [1]. Another account gives 67 minutes for the original transmission and sixteen hours for a confirming copy sent back [2]. At 67 minutes the rate was about 1.5 words a minute. At sixteen hours it was 0.1. The first is a reasonable measure of what the cable could do on a good day, and the second describes a line that required constant repetition and repair.",
+    "The condition of the line could be inferred from the behaviour of the current at its ends. Suppose that the insulation is defective at one point near Ireland. The current arriving there divides between the fault and the rest of the conductor, in inverse proportion to their resistances.",
+    {
+     "eq": "I₂ / I₁ = F / (F + S)",
+     "where": "I₁ is the current reaching the fault, I₂ the current continuing along the cable, F the resistance of the fault, and S the resistance of the remaining cable"
+    },
+    "Take a fault with a resistance equal to 10 miles of cable, situated 10 miles from the Irish station on a line of 2,000 miles. For a current coming from Newfoundland, F and S are both 10, and one half continues to the receiver. For a current leaving Ireland, S is 1,990, and the fraction that continues is 10 / 2,000, or 1/200 [1]. A single defect can therefore make a cable appear fairly healthy in one direction and nearly dead in the other. The same reasoning enabled electricians to estimate the position of a fault from resistance measurements without raising any cable.",
+    "Whitehouse believed that the damage was close to the shore, and arranged on his own authority for part of it to be raised. He was dismissed on 17 August, and the board's stated ground was insubordination [1]. Thomson's measurements placed the main fault between about 200 and 400 miles west of Ireland, in water too deep for repair at that time [1]. The line carried several dozen more messages under his supervision. Two government dispatches of 31 August cancelled the movement of two regiments from Canada and saved about £50,000 [1]. After 1 September only isolated words were received. In all, 732 messages had passed [2]. One summary puts the traffic at 4,359 words in 23 days, against a cost of about $1.2 million [11]. The quotient is about $275 for each word."
+   ]
+  },
+  {
+   "heading": "Responsibility and debate",
+   "blocks": [
+    "Who was to blame? The traditional account made Whitehouse the culprit. An untrained enthusiast had rejected sound theory and destroyed the cable with excessive voltage. The surviving evidence supports parts of this and qualifies the rest. Hunt judges that the high-voltage coils most likely made matters worse in a cable that was already faulty [1]. The faults had been introduced by hurried manufacture, exposure to heat, careless storage and repeated handling. Whitehouse was responsible for the apparatus and for some of the handling. He also encouraged the promoters to believe that a larger conductor was unnecessary. He was not responsible for the timetable, however, and he had asked in vain for thicker insulation and for more time to test.",
+    "There is also a question about what the dispute shows. One reading makes it a victory of mathematical physics over empirical practice. Yet Whitehouse was an empirical worker with much careful data, and Thomson succeeded partly as a maker of instruments. A more useful contrast concerns methods of measurement. Whitehouse relied on units and devices of his own, which others could not easily compare with theirs. Thomson worked towards shared standards of resistance and current, so that a test in a factory at Greenwich had the same meaning as one on board ship or in Ireland [1]. It was this portability that commercial engineering required.",
+    "A public inquiry gave the lesson an institutional form. After a cable in the Red Sea had also failed, the Board of Trade and the Atlantic Telegraph Company appointed four members each to a joint committee in 1859. Wheatstone, William Fairbairn, Cromwell Varley and Latimer Clark were among them, and Field, Whitehouse and Thomson gave evidence [5]. The findings were presented in April 1861. The committee concluded that the failures were \"due to causes which might have been guarded against\", and predicted that a cable properly made, tested and laid could be expected to work for years. It also called for standard units of electrical measurement [5]. The verdict was simultaneously a criticism of the promoters and a reassurance to future investors, since a preventable failure is one that need not be repeated.",
+    "The question remains open whether caution would have served the enterprise better. The committee's logic implies that a year of testing would have saved the capital. A defender of Field might reply that investors would not have supported a slower project, and that the failed cable proved the principle to governments and the public. The second argument cannot be tested, and it has the weakness that it would excuse almost any failure. The Red Sea losses show at least that premature construction was a general problem of the industry, not a peculiarity of one company."
+   ]
+  },
+  {
+   "heading": "The cable of 1865-1866",
+   "blocks": [
+    "The new design reflected the inquiry and the experience of cables laid in the meantime. The core contained almost three times as much copper, of high purity, and more than half as much again of insulation, applied in four layers alternating with a sealing compound. The armour consisted of steel wires, each wrapped in preserved hemp, and the finished cable was nearly twice as heavy as its predecessor [2].",
+    {
+     "table": {
+      "caption": "The Atlantic cable cores compared. Weights are from [2]; the electrical quantities are calculated here for pure copper, a gutta-percha density of 970 kg per cubic metre, a dielectric constant of 3.0 and a length of 3,700 km",
+      "head": [
+       "Quantity",
+       "1858",
+       "1866",
+       "Ratio"
+      ],
+      "rows": [
+       [
+        "Copper, lb per nautical mile",
+        "107",
+        "300",
+        "2.8"
+       ],
+       [
+        "Gutta-percha, lb per nautical mile",
+        "261",
+        "400",
+        "1.5"
+       ],
+       [
+        "Copper, kg per km",
+        "26",
+        "73",
+        "2.8"
+       ],
+       [
+        "Resistance, ohms per km (calculated)",
+        "5.9",
+        "2.1",
+        "0.36"
+       ],
+       [
+        "Capacitance, microfarads per km (calculated)",
+        "0.105",
+        "0.129",
+        "1.22"
+       ],
+       [
+        "Time R·C·L²/2, seconds (calculated)",
+        "4.3",
+        "1.9",
+        "0.43"
+       ],
+       [
+        "Whole cable, kg per km",
+        "550",
+        "980",
+        "1.8"
+       ]
+      ]
+     }
+    },
+    "The calculation illustrates both the merits and the limits of the theory. The resistance falls in proportion to the copper. The capacitance rises slightly, because the insulation was not increased as much as the conductor. The time constant is therefore reduced by a factor of about 2.3. The dielectric constant assumed is at the upper end of the published range of about 2.6 to 3.0 [7], but the ratio between the cables does not depend on it. The copper of 1858 was of mixed quality, so the true improvement was probably larger, though by less than a further factor of two.",
+    "The new cable nevertheless worked at eight words a minute, which is usually described as eighty times the speed of the old [2]. Theory accounts for only a small part of this. Compared with the 1.5 words a minute of the Queen's message, the ratio is between five and six, which is much closer to what the cores would suggest once better instruments and practice are allowed for. The remaining factor represents the difference between a sound cable and a failing one. The famous comparison is therefore mainly a measure of reliability, not of the law of squares.",
+    "The second change was the ship. Great Eastern, designed by Isambard Kingdom Brunel, was 692 feet (211 m) long and had been a commercial failure as a passenger liner. Some of its saloons were removed to make room for cable tanks [8]. The new cable weighed 35.75 hundredweight per nautical mile [2], so that the 2,300 nautical miles taken on board in 1865 amounted to about 4,100 long tons. A single hull made the mid-ocean splice unnecessary, and with it the need to coordinate two vessels in uncertain weather. It also meant that the cable could be connected to the shore from the beginning of the voyage.",
+    "Capital was reorganised as well. In 1864 the contractor Thomas Brassey and the textile merchant John Pender brought new money and commercial weight to the project [2]. The owners of the ship accepted payment in cable shares worth $250,000, conditional on success [8]. This arrangement placed part of the risk on those best able to control it, in contrast with 1857, when the promoters had set the timetable and the subscribers had borne the loss.",
+    "The first voyage left Ireland in July 1865 and lost the cable on 2 August, after 1,062 nautical miles had been laid [2]. The second left on 13 July 1866 and landed the cable at Heart's Content in Newfoundland on 27 July. The expedition then returned to the lost cable, which lay at a depth of about 2.5 miles (4 km). It was found by navigation and grappling, slipped away repeatedly, and was finally raised in early September, spliced and completed on 7 September [2]. For operators the recovery was as significant as the landing. It showed that a cable could be repaired in the deep ocean, and that it had remained sound after a year on the bottom. It also provided a second line, so that one fault would no longer sever the connection."
+   ]
+  },
+  {
+   "heading": "Traffic, prices and the value of a day",
+   "blocks": [
+    "The first tariff was $10 a word with a minimum of ten words, so that the cheapest message cost $100, equal to about ten weeks' pay for a skilled worker [4]. Private correspondence was practically excluded. About nine-tenths of the messages concerned business, and users reduced their bills with commercial codes in which one word stood for a phrase [4]. The company had capacity to spare. In three months of 1867 the cables carried 2,772 commercial messages, around 30 a day, and earned about $2,500 a day while using only about 5 per cent of their capacity. When the price for ten words was cut to $46.80, average daily revenue rose to $2,800 [4]. A reduction of about half in the price had thus left the income slightly higher, which implies that demand was responsive to price. Since the cost of an additional message on an idle cable was close to zero, the reduction was clearly profitable.",
+    "What was the information worth to the economy as a whole? Claudia Steinwender used the opening of the cable as a natural experiment in the cotton trade. The date was determined by engineering events and could not be anticipated by merchants, and newspapers in each port recorded when foreign prices arrived. That makes it possible to measure the delay directly. Before the cable, news from New York reached Liverpool after an average of about ten working days, with a range of 7 to 15 depending on ships and weather. Afterwards the average was 1.3 [10]. The sample covers 301 working days before the connection and 304 after it.",
+    {
+     "table": {
+      "caption": "The New York-Liverpool cotton market in the years before and after the cable, from the 2013 working paper [10]",
+      "head": [
+       "Measure",
+       "Before",
+       "After",
+       "Change"
+      ],
+      "rows": [
+       [
+        "Mean information delay, working days",
+        "10.03",
+        "1.31",
+        "−8.72"
+       ],
+       [
+        "Mean price difference, pence per lb",
+        "2.23",
+        "1.93",
+        "−13.6 per cent"
+       ],
+       [
+        "Standard deviation of price difference, pence per lb",
+        "1.71",
+        "0.81",
+        "−53 per cent"
+       ],
+       [
+        "Mean daily exports, lb",
+        "184,614",
+        "255,072",
+        "+38 per cent"
+       ],
+       [
+        "Standard deviation of daily exports, lb",
+        "216,098",
+        "314,942",
+        "+46 per cent"
+       ]
+      ]
+     }
+    },
+    "The pattern has a clear economic interpretation. A merchant who shipped cotton on the basis of old prices would sometimes send too much and sometimes too little. With recent news, shipments could follow demand, so prices differed less between the ports while the quantities shipped varied more. The greater volatility of exports is thus a sign of better adjustment and not of disorder. The published version estimates the gain in efficiency as equivalent to the removal of a tariff of 6 per cent [9]. The earlier working paper had put it at 10 per cent [10]. The revision is a reminder that such figures depend on a model of supply, demand and storage, while the fall in the dispersion of prices is observed directly. The year before the cable was also the first year after the American Civil War. The author tests for irregular supplies and other explanations and finds that the result remains [10], but a single episode in a single commodity cannot measure the effect of telegraphy on all trade.",
+    "There was another account to settle, which does not appear in the companies' books. Gutta-percha was obtained by felling wild trees that took decades to mature and yielded about 16 lb each [7]. At 400 lb per nautical mile, a cable of 2,300 nautical miles would have consumed the product of about 57,500 trees. This figure is an estimate and ignores waste, but it indicates the scale. Harvesting on these terms was not sustainable, and supplies collapsed later in the century. Polyethylene replaced the material from about 1940 [7]. The historian John Tully has linked the demand from cable makers to the clearing of forests, and notes that manufacturers paid little attention to the circumstances of its extraction [2].",
+    "Competition and technique then expanded the system. A French cable was opened in 1869, methods of sending two and then four messages at once over a line were introduced in the 1870s, and by 1900 there were 15 Atlantic cables [4]. The early cables contained no amplifiers. The first transatlantic cable to be fitted with them was the telephone cable of 1956 [2]. The central lesson of 1850 to 1866 outlasted the technology: a communication channel has a measurable capacity, set by its physical construction, and money spent on understanding it before manufacture is worth more than force applied afterwards."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Retardation",
+   "def": "The delay and spreading of a telegraph signal caused by the charging of a cable's capacitance through its own resistance."
+  },
+  {
+   "term": "Law of squares",
+   "def": "Thomson's result that the time for a signal to develop at the far end of a cable is proportional to the square of the cable's length."
+  },
+  {
+   "term": "Capacitance",
+   "def": "The electric charge stored by a pair of separated conductors for each volt of difference between them."
+  },
+  {
+   "term": "Gutta-percha",
+   "def": "A natural latex that softens when heated and was used as the standard insulation for submarine cables until the mid-twentieth century."
+  },
+  {
+   "term": "Core",
+   "def": "The electrically active part of a cable, consisting of the conductor and its insulation without the outer armour."
+  },
+  {
+   "term": "Mirror galvanometer",
+   "def": "A sensitive current detector in which a beam of light reflected from a small moving mirror shows the deflection."
+  },
+  {
+   "term": "Fault",
+   "def": "A point at which damaged insulation allows current to escape from the conductor to the surrounding water."
+  },
+  {
+   "term": "Natural experiment",
+   "def": "A study that uses an external event, not controlled by the researcher, to compare conditions with and without a particular cause."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why does doubling the length of a submarine cable increase the signal delay about four times?",
+   "a": "Total resistance and total capacitance both double, and the delay depends on their product",
+   "wrong": [
+    "The current travels at half the speed in deeper water",
+    "The battery voltage has to be shared between two cables",
+    "The armour becomes four times as heavy"
+   ],
+   "why": "The charging time is proportional to resistance multiplied by capacitance. Each is proportional to length, so the product is proportional to its square."
+  },
+  {
+   "q": "What does the comparison of the 1858 and 1866 cores suggest about the often quoted eightyfold increase in speed?",
+   "a": "Most of it reflects the difference between a failing cable and a sound one",
+   "wrong": [
+    "It is fully explained by the additional copper",
+    "It resulted from amplifiers placed along the later cable",
+    "It was caused by the shorter route of the later cable"
+   ],
+   "why": "The calculated time constant improved by only about 2.3 times, so better instruments and above all sound insulation must account for the rest."
+  },
+  {
+   "q": "On what stated ground was Wildman Whitehouse dismissed in August 1858?",
+   "a": "Insubordination, after he acted without the board's authority",
+   "wrong": [
+    "Rejection of the law of squares",
+    "Selection of a conductor that was too thin",
+    "Failure to attend the Queen's message"
+   ],
+   "why": "The board treated the matter as one of conduct. The faults in the cable had several other causes."
+  },
+  {
+   "q": "Why did cotton exports become more variable after the cable opened, while price differences became less variable?",
+   "a": "Merchants could adjust shipments quickly to recent news of demand",
+   "wrong": [
+    "Storms made steamship crossings less regular",
+    "The cable company limited the number of messages",
+    "Tariffs on cotton were changed every month"
+   ],
+   "why": "When information is current, quantities respond to changes in demand, and gaps between the two markets are closed sooner."
+  }
+ ],
+ "discussion": [
+  "Was the 1858 cable a wasteful mistake or a necessary demonstration, and what evidence could help to decide between these views?",
+  "Whitehouse had extensive experimental data and Thomson had a mathematical theory. How should a board of directors without technical training have weighed their advice?",
+  "Should the environmental cost of gutta-percha be included in an assessment of the benefits of the Atlantic telegraph, and how might it be valued?"
+ ],
+ "sources": [
+  {
+   "title": "Wildman Whitehouse, William Thomson, and the First Atlantic Cable (Bruce J. Hunt, Imperial Science, chapter 2)",
+   "publisher": "Cambridge University Press",
+   "url": "https://www.cambridge.org/core/product/28CC0EE56CCC49F8170F92A364BBBEF9/core-reader"
+  },
+  {
+   "title": "Transatlantic telegraph cable",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Transatlantic_telegraph_cable"
+  },
+  {
+   "title": "Law of squares",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Law_of_squares"
+  },
+  {
+   "title": "How the early cable was used",
+   "publisher": "PBS American Experience",
+   "url": "https://www.pbs.org/wgbh/americanexperience/features/cable-how-early-cable-was-used"
+  },
+  {
+   "title": "Committee of inquiry into the Atlantic cable",
+   "publisher": "PBS American Experience",
+   "url": "https://www.pbs.org/wgbh/americanexperience/features/cable-committee-inquiry"
+  },
+  {
+   "title": "Submarine communications cable",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Submarine_communications_cable"
+  },
+  {
+   "title": "Gutta-percha",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gutta-percha"
+  },
+  {
+   "title": "SS Great Eastern",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/SS_Great_Eastern"
+  },
+  {
+   "title": "Real Effects of Information Frictions: When the States and the Kingdom Became United (abstract; Claudia Steinwender, American Economic Review, 2018)",
+   "publisher": "Centre for Economic Performance, London School of Economics",
+   "url": "https://cep.lse.ac.uk/_NEW/PUBLICATIONS/abstract.asp?index=6419"
+  },
+  {
+   "title": "Information Frictions and the Law of One Price: When the States and the Kingdom Became United (Claudia Steinwender, working paper, 2013)",
+   "publisher": "University of Nottingham conference papers",
+   "url": "https://www.nottingham.ac.uk/gep/documents/conferences/2013/postgraduate-conference/papers/claudia-steinwender.pdf"
+  },
+  {
+   "title": "History of the U.S. Telegraph Industry",
+   "publisher": "EH.Net, Economic History Association",
+   "url": "https://eh.net/encyclopedia/history-of-the-u-s-telegraph-industry/"
+  },
+  {
+   "title": "Mirror galvanometer",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mirror_galvanometer"
+  }
+ ]
+}

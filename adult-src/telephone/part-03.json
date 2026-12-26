@@ -1,0 +1,280 @@
+{
+ "n": 3,
+ "title": "The Electric Telegraph as Technology, Code and Enterprise in Britain and the United States, 1837-1866",
+ "when": "1830s – 1860s",
+ "abstract": "Several working electric telegraphs appeared within a few years of 1837, drawing on the same body of physics. This chapter asks why they developed into such different systems and institutions. In Britain, the needle telegraph of William Cooke and Charles Wheatstone grew from railway signalling and displayed letters directly, at the cost of several wires. In the United States, the recording telegraph of Samuel Morse and Alfred Vail reduced the line to one wire and an earth return and placed the complexity in a code and in trained operators. The chapter examines the electrical behaviour of long circuits using Morse's own measurements of 1843, the efficiency of variable-length coding, the failed experiment in Post Office ownership, the rise of Western Union, and the consequences for railways, markets and patent law. It argues that the telegraph's lasting novelty was less the transmission of electrical signals than the separation of communication from transport, organised as a commercial service.",
+ "sections": [
+  {
+   "heading": "Simultaneous invention and different problems",
+   "blocks": [
+    "In 1837 patents for electric telegraphs were sought on both sides of the Atlantic. William Fothergill Cooke and Charles Wheatstone obtained British protection for a needle system [4]. Samuel Morse gave notice of his recording telegraph in the United States, where the main patent was issued on 20 June 1840 [7]. Carl August Steinheil was building lines in Munich in the same years, and Pavel Schilling's needle telegraph was already several years old [5]. Coincidence on this scale is not mysterious. The battery, the electromagnet, the multiplying coil and an understanding of how to match them to a long wire had all become available within a short period, and the expansion of railways and trade had created people who needed them.",
+    "The inventors nevertheless began from different practical problems. Cooke, a former army officer, looked for customers among railway companies. Wheatstone was a professor at King's College London with experience of measuring electrical effects in long wires, and had little interest in business. The partnership combined commercial drive with scientific knowledge, but the partners disagreed over credit, and the matter went to arbitration, with the engineer Marc Isambard Brunel acting for Cooke and the chemist John Frederic Daniell for Wheatstone [4]. The settlement recognised both contributions, and Cooke later bought out Wheatstone's interest in return for royalties [4, 11].",
+    "Morse was a professional painter who conceived his plan during an Atlantic crossing in 1832. He imagined a machine that would write. In a letter of September 1837 to the Secretary of the Treasury he stressed two advantages over the optical telegraphs that the government was then considering: his would work at any hour and in any weather, and it would leave a record even if no one were present to receive the message [2]. The idea of a permanent record shaped the design more than any consideration of speed.",
+    "Both teams depended on Joseph Henry's work on electromagnets and long circuits. Morse encountered difficulty after a few hundred yards of wire until Leonard Gale, a chemistry professor who knew Henry's publications, advised a battery of many cells and an electromagnet with many turns [7]. The later quarrel about how far Morse acknowledged this help is a dispute about credit and not about whether the help was given."
+   ]
+  },
+  {
+   "heading": "The needle telegraph and the railway",
+   "blocks": [
+    "The five-needle instrument patented in 1837 was designed for users without special training. A set of magnetic needles stood in a row across a diamond-shaped grid of letters. Two needles were deflected at a time, one to the left and one to the right, and their directions intersected at the intended letter. The number of symbols available follows from simple counting.",
+    {
+     "eq": "S = x(x − 1)",
+     "where": "S is the number of distinct symbols and x the number of needles, when one needle turns left and a different one turns right"
+    },
+    "Five needles therefore give 5 × 4 = 20 symbols. Six letters, C, J, Q, U, X and Z, had to be omitted [4]. The advantage was that a railway clerk could read the message from the dial. The disadvantage was the number of wires: five for the needles, and a sixth when a common return was added [4]. On a long route the wire, its insulation and its supports made up most of the capital cost, so an instrument that simplified the operator's task made the line expensive.",
+    "The first commercial installation, on the Great Western Railway, covered 13 miles (21 km) from Paddington to West Drayton in 1838. When the original wires deteriorated and the line was extended to Slough in 1843, simpler instruments were substituted [4, 5]. A two-needle version needed three wires, and a one-needle version only two. In each case a code of successive left and right movements replaced the direct indication of letters. The single-needle instrument proved so durable that about 15,000 sets were in use at the end of the nineteenth century and some survived on railways into the 1930s [4]. British practice thus moved along the same path as American practice, from many wires and little skill to few wires and more skill, although by a different route.",
+    "Railways gave the telegraph a protected strip of land, a customer and a purpose. In 1842 Cooke published a plan for dividing a line into sections that could be occupied by one train at a time, with permission exchanged by telegraph [4]. This is the principle of block working. It converted the telegraph from a means of reporting events into a means of preventing them. The system was only as safe as its rules. In August 1861 two trains collided in the Clayton Tunnel near Brighton, killing 21 people and injuring 176, although signalmen at both ends had a telegraph. The agreed messages could state that a train was in the tunnel or that the tunnel was free, but could not express that two trains had entered [12]. The computer scientist Gerard Holzmann treats the accident as a failure of protocol: the instruments worked, but the vocabulary lacked a message for a situation that nobody had foreseen [12].",
+    "Public awareness came from a criminal case. On 1 January 1845 a description of John Tawell, suspected of murder, was sent from Slough to Paddington while he was on the train, and he was followed on arrival and arrested [4]. The message referred to his dress as that of a \"Kwaker\", because the instrument had no Q [4]. The episode is often recounted as an anecdote. It also marks a legal and social change, since a railway passenger could no longer assume that he was travelling faster than information about him."
+   ]
+  },
+  {
+   "heading": "The American system: one wire, a register and a relay",
+   "blocks": [
+    "Morse's early apparatus used movable type to open and close a circuit and a pendulum to mark a moving strip of paper. Alfred Vail, who joined in 1837 with mechanical skill and access to his family's ironworks in New Jersey, helped to turn it into a compact and reliable instrument [7]. In the mature form the operator pressed a key, an electromagnet at the far end attracted an iron armature, and a lever pressed a steel point into a paper tape driven by clockwork [1]. A short closure made a dot and a longer one a dash.",
+    "Vail's own description of 1845 shows how the first line used the earth as a conductor. Copper plates were buried at Baltimore and Washington, so that a current that travelled one way in the wire returned through the ground. Vail stressed that half of the circuit was thus provided without metal, and that two wires with a common earth could work as two independent circuits, supplied from one battery [1]. Steinheil had put an earth return into service in Germany in 1838 [5]. For a long line the saving was close to half the cost of the conductor.",
+    "How far would a signal travel? In August 1843, before building the line, Morse arranged tests with 100 Grove cells and up to 160 miles of copper wire wound on reels. The current was judged by the volume of gas released from water in a minute, which is proportional to the current [1]. His figures can be compared with the prediction of Ohm's law for a battery with a fixed internal resistance.",
+    {
+     "eq": "I(L) = I₀ / (1 + L/a)",
+     "where": "I(L) is the current with a length L of wire in circuit, I₀ the current with no added wire, and a the length of wire whose resistance equals the internal resistance of the battery"
+    },
+    {
+     "table": {
+      "caption": "Morse's measurements of August 1843 compared with Ohm's law, taking I₀ = 5.20 and a = 1.23 miles. The unit is cubic inches of gas per minute [1]",
+      "head": [
+       "Wire in circuit (miles)",
+       "Measured",
+       "Calculated",
+       "Fraction of the original current, measured"
+      ],
+      "rows": [
+       [
+        "0",
+        "5.20",
+        "5.20",
+        "100 per cent"
+       ],
+       [
+        "4",
+        "1.20",
+        "1.22",
+        "23 per cent"
+       ],
+       [
+        "10",
+        "0.57",
+        "0.57",
+        "11 per cent"
+       ],
+       [
+        "20",
+        "0.30",
+        "0.30",
+        "6 per cent"
+       ],
+       [
+        "50",
+        "0.094",
+        "0.125",
+        "2 per cent"
+       ]
+      ]
+     }
+    },
+    "The agreement up to 20 miles is within about two per cent, using a single adjustable constant. The shortfall at 50 miles may reflect the difficulty of measuring such a small quantity of gas, or leakage between the reels. The table explains why telegraph builders were first alarmed and then reassured. The current drops steeply over the first few miles, because the wire quickly comes to dominate the resistance of the circuit. After that, doubling the distance only halves the current. A sensitive receiver with many turns can operate on the small remainder. In a separate trial the full battery moved the lever strongly through all 160 miles of wire [1]. Once the public line was working, a test showed that two cells were enough to operate it between Washington and Baltimore, where eighty had been in use [1]. Early builders, uncertain of the theory, had provided a very large margin.",
+    "The arrangement of the battery also had running costs. In the first circuits current flowed continuously while the line was idle, and signals were made by interrupting it, so that zinc was consumed whether or not there was traffic. Vail preferred an arrangement in which the battery acted only while a key was pressed, which made it last longer [1]. The alternative, a closed circuit, had the merit that a break in the line announced itself at once. American lines came to favour continuous current and many European lines the intermittent kind, a difference of engineering judgement about whether material or vigilance was the scarcer resource.",
+    "The physicist and chemist John William Draper contributed an explanation that Vail reprinted. He argued that the quantity of electricity diminished according to a logarithmic curve as the wire became longer [1]. His practical conclusion, that the loss became slight at great distances, was encouraging, but his mathematics was mistaken: the data follow the reciprocal law that Ohm had published in 1827. The passage is a useful reminder that a working telegraph was built by people whose electrical theory was still unsettled.",
+    "When a line became too long for direct working, the solution was the relay. Morse's patent specification described circuits combined in sequence, each with its own battery. The incoming current in one circuit needed only to close a contact in the next. In legal argument the interval was put at about 15 to 20 miles [9]. Improved batteries, wire and insulation soon allowed longer sections. The importance of the device was that distance ceased to be a limit in principle and became an item of expenditure."
+   ]
+  },
+  {
+   "heading": "The code and the operator",
+   "blocks": [
+    "Morse's first intention was to transmit only numbers, which would be looked up in a dictionary of words, much as the French optical telegraph had done. An alphabetic code replaced this scheme by about 1840 [6]. The new code gave the shortest signals to the commonest letters. According to the usual account, Vail estimated the frequency of letters from the quantity of each type kept by a newspaper printer in Morristown, New Jersey [6].",
+    "The value of this step can be measured with the later International code, in which a dash lasts as long as three dots, the space within a letter one dot and the space between letters three [6]. If the 26 letters occurred equally often, the average letter would occupy about 8.2 units, not counting the space that follows. Weighted by their actual frequency in English, the average is about 6.1. Including the three-unit space, the saving is about 19 per cent (9.1 units instead of 11.2). On a busy line, this amounted to almost a fifth more traffic from the same wire and staff. The relation of speed to the length of a dot is now expressed by a standard word of 50 units.",
+    {
+     "eq": "t = 1,200 / W",
+     "where": "t is the duration of one dot in milliseconds and W the speed in words per minute, for a standard word of 50 units"
+    },
+    "At 20 words a minute a dot lasts 60 milliseconds. A reader of paper tape had no difficulty with such intervals, but operators soon found that they could recognise letters by listening to the machine. From 1848 some American lines employed \"sound\" operators, and the recording register gave way to a simple sounder [5]. The change was unplanned and somewhat ironic. Morse had valued the written record as the distinguishing merit of his system, yet working practice discarded it in favour of a trained ear.",
+    "Early speeds were modest. A committee report printed by Vail put the ordinary rate at about thirty letters a minute for each wire, or five words a minute at six letters to a word. Six wires could be erected for a little under $500 a mile [1]. Skilled Morse operators later achieved 20 words a minute or more, while competing machines offered higher rates. Royal House's printing telegraph was advertised at 2,600 words an hour, about 43 a minute, although it demanded better wire and insulation [3, 5].",
+    "The American code contained some spaces inside letters and more than one length of dash. In 1848 Friedrich Gerke in Germany simplified it to two elements. His version was adopted in Germany and Austria in 1851, and most of it was incorporated into the international standard of 1865 [6]. North American land lines retained the older form. For decades, therefore, an operator trained in one system could not work the other, and a cost of the first successful standard was that it became difficult to replace."
+   ]
+  },
+  {
+   "heading": "Public experiment, private monopoly",
+   "blocks": [
+    "Congress appropriated $30,000 on 3 March 1843 for a trial line between Washington and Baltimore [2]. An initial attempt to bury the wires was abandoned, and they were carried on poles beside the railway. On 1 May 1844, before the line was complete, Vail sent word that the Whig convention in Baltimore had nominated Henry Clay, and the news arrived about an hour ahead of the train [8]. The formal opening took place on 24 May, when Morse sent the text \"What hath God wrought\", chosen by Annie Ellsworth, from the Capitol [8].",
+    "The line was then run as a government service. In March 1845 Congress voted $8,000 for its maintenance under the Post Office, and public business began on 1 April at a quarter of a cent for each character [2]. The results were discouraging. In the first four days there was one paid message. In the first six months the line cost $3,244.99 and earned $413.44, or about 13 cents for each dollar spent [2]. A single link between a political capital and a port, with no connections beyond them, offered few people a reason to use it.",
+    "The Postmaster General, Cave Johnson, had mocked the project when he was a congressman. He now drew an unexpected conclusion. He doubted that the telegraph could ever pay, but believed it too powerful to be left in private hands, where it might \"rob the many of their just advantages, and concentrate them upon the few\" by assisting speculation [2]. Congress was unwilling to spend more. It authorised a lease or sale in 1846, and in April 1847 the line passed to the Magnetic Telegraph Company [2]. American telegraphy became private by default as well as by conviction. Morse himself had wanted the government to buy his rights [2].",
+    "Private construction was rapid and disorderly. Amos Kendall, Morse's business manager, sold licences region by region, while rivals built with the House patent of 1846 and the chemical recorder patented by Alexander Bain in 1849 [3]. By 1851 the Census reported 75 companies and 21,147 miles of wire [3]. Competing firms on the route between New York and Buffalo reduced rates by more than half [3]. At the same time, a message from Boston to St Louis might cross the lines of five companies, none of which accepted responsibility if it was lost or corrupted [3].",
+    "Consolidation followed. Connecting lines merged to control quality over long routes, and competing lines merged to control prices. Six regional groups formed a cartel in 1857, and by 1866 Western Union had absorbed its last two major rivals [3]. The economist Tomas Nonnenmacher identifies both efficiency and market power as causes [3]. The later figures show that these are not alternatives. Between 1867 and 1900 the company's annual traffic rose from 5.8 million to 63.2 million messages, about 7.5 per cent a year, while the average charge fell from $1.09 to 30 cents [3]. Over the same period some 30 to 40 cents of each dollar of revenue was net profit [3]. Customers paid less each decade, and still paid far more than cost.",
+    "Britain followed a different sequence, but the service was again priced for business. In 1851 a message of 20 words sent more than 100 miles cost ten shillings. By 1855 the charge had fallen to four shillings, at a time when a weaver might earn about ten shillings and sixpence a week [11]. One inland telegram therefore represented more than a third of a weekly wage. The Electric Telegraph Company, established in 1846 by Cooke and the financier John Lewis Ricardo, was the first formed to offer telegraphy to the public [11]. Of 64 telegraph companies founded before 1870, about 68 per cent failed [11]. The leading firms adopted a common tariff in 1865, and the inland companies were transferred to the Post Office in 1870 [11]. The cost was much greater than expected, partly because the planners had overlooked the need to compensate railways for rights of way, and the state service, required to keep prices low and extend to small offices, never made a profit [11]. The two countries thus arrived at opposite solutions to the same problem, a network whose value increased with its size but whose size conferred power over its users."
+   ]
+  },
+  {
+   "heading": "Crossing a continent",
+   "blocks": [
+    "The first transcontinental line shows the economics of extending a network into thinly populated country. The Pacific Telegraph Act of 1860 authorised a federal payment of up to $40,000 a year, and California offered a further $6,000 a year. Hiram Sibley of Western Union was the only bidder left after competitors withdrew [10]. One company built west from Nebraska under Edward Creighton and another built from the Pacific side. The route required about 27,500 poles and 2,000 miles (3,200 km) of single iron wire. It was joined at Salt Lake City and completed on 24 October 1861 at a cost of about half a million dollars [10].",
+    "These numbers imply approximately 14 poles and $250 for each mile. The subsidy was worth 8 per cent a year on the capital, before any private message had been sent. The opening tariff was a dollar a word, although the Act had contemplated a much lower charge [10]. At such a price the line served governments, newspapers and large merchants. The pony relay that had carried mail in about ten days announced its closure two days after the wires met [10], but the telegraph did not replace the post for ordinary correspondence. It removed the small, extremely urgent and highly paid part of the traffic.",
+    "A similar division held on shorter routes. In the early 1850s ten words from New York to Washington cost 55 cents by telegraph, compared with three cents for a letter, yet some Wall Street firms sent nearly as many telegrams as letters [2]. The ratio of prices, about 18 to 1, is a rough measure of what a day was worth to a dealer in securities or cotton."
+   ]
+  },
+  {
+   "heading": "What rapid information changed",
+   "blocks": [
+    "The clearest evidence of economic effect comes from comparison of prices. In 1846 movements in the wheat and corn markets at Buffalo followed those at New York by about four days. After the two cities were connected in 1848, prices moved together [3]. The gap had represented the time that a trader's letter took to travel, and during that interval anyone with earlier news could profit from it. When the gap closed, the opportunity did not vanish but moved: advantage now belonged to those with the best telegraph service and codes, and to the exchanges at the centre of the network. By 1910 the New York Stock Exchange accounted for two-thirds of stock trades in the country [3].",
+    "Railways gained a different benefit. From 1851 American companies used the telegraph to direct train movements, and so could run more trains on single track [3]. The alternative was to lay a second track. An estimate of 1893 placed the cost of double-tracking the national system at $957 million, compared with Western Union's entire book capitalisation of $123 million [3]. The comparison is imperfect, because not every single-track line needed doubling, but it indicates the scale on which information could be substituted for physical capital.",
+    "Newspapers formed cooperative arrangements to divide the expense of telegraphic reports, among them the Associated Press, whose origins lie in the later 1840s [3]. The pooling of news reduced its cost and also made it more uniform, since papers of different political sympathies printed the same dispatches. In Britain the Electric Telegraph Company sold a news service to 120 newspapers by 1854 [11].",
+    "The telegraph also created an occupation. Offices employed boys as messengers and young men, and increasingly women, as operators. The Electric Telegraph Company recruited women from 1855 at 10 to 30 shillings a week. Trainees had to reach eight words a minute, and were unpaid during a period of about six weeks [11]. Such work was better rewarded than sewing at home, but less well than skilled male trades such as typesetting. Telephone companies would later draw on the same labour market and on many of the same assumptions about discipline, speech and pay."
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "The oldest controversy concerns who invented the telegraph. Morse defended a claim to priority for decades and described his opponents in extreme terms. The surviving evidence supports a more limited statement. He was not the first to send electrical signals, to propose an alphabetic code or to use a single wire. He and his collaborators produced the first economical recording system that could be extended by relays, and they persisted until it was built. The share due to Vail is harder to determine. Several writers have credited him with the alphabetic code, and he certainly contributed to the instruments and compiled the first detailed account of them, but the patents were Morse's, and Vail's own book of 1845 presents the whole system as \"that plan invented by Professor Morse\" [1, 6, 7]. Anyone who assesses his share has to weigh later attributions against his published words, bearing in mind that a business partner had reasons not to weaken the patent.",
+    "The courts had to decide a related question: how much could an inventor own? In O'Reilly v. Morse, decided on 30 January 1854, the Supreme Court upheld Morse as inventor of his system but rejected his eighth claim [9]. In that claim he had sought rights over the use of electromagnetism, \"however developed for marking or printing intelligible characters\" at a distance. Chief Justice Roger Taney held that this was too broad, because it would cover methods that Morse had neither invented nor described [9]. Justice Robert Grier dissented on this part of the decision. The ruling allowed others to devise different telegraphs, and the distinction between a principle and its application was to be tested again in the telephone litigation of the 1880s.",
+    "Economic historians debate the scale and the character of the benefits. The convergence of prices is well documented, but faster information does not automatically increase wealth. Nonnenmacher notes the argument that rapid news could encourage speculation and manipulation, and that part of the investment in obtaining it earlier than others was a contest for the same profits [3]. This is a version of Cave Johnson's warning. Others stress coordination: railways, meat packers and national distributors could plan in ways that had been impossible. Both effects were present, and their relative size depends on the industry and period examined.",
+    "A last question is whether the telegraph should be regarded as revolutionary. It is commonly said to have separated communication from transportation for the first time. Beacons and semaphores had done so for a few messages and a few governments. The electric telegraph did it as a service open to those who could pay, in any weather, for any text. That qualification is important. Its users were chiefly firms, the press and the state, and the charge, the need to visit an office and the presence of two operators who read every word kept it from ordinary conversation. The technical limit was equally clear: a key can only open or close a circuit. To transmit a voice, the current itself would have to vary continuously, and nothing in the equipment described in this chapter could make it do so."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Needle telegraph",
+   "def": "A telegraph in which currents deflect one or more magnetic needles to indicate letters or coded movements."
+  },
+  {
+   "term": "Earth return",
+   "def": "The use of the ground as one side of an electrical circuit, which allows signalling with a single wire."
+  },
+  {
+   "term": "Block working",
+   "def": "A railway operating method in which a section of track may be occupied by only one train at a time, with entry controlled by signals between stations."
+  },
+  {
+   "term": "Sounder",
+   "def": "A telegraph receiver whose electromagnet produces audible clicks from which a trained operator reads the message."
+  },
+  {
+   "term": "Variable-length code",
+   "def": "A code that assigns shorter signals to common symbols and longer signals to rare ones, which reduces the average length of messages."
+  },
+  {
+   "term": "Network effect",
+   "def": "The increase in a service's value to each user as more users or places are connected."
+  },
+  {
+   "term": "Claim (patent)",
+   "def": "The part of a patent that defines the legal limits of the invention protected."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why did the five-needle telegraph omit six letters of the alphabet?",
+   "a": "Five needles used in pairs could produce only twenty distinct symbols",
+   "wrong": [
+    "The British Post Office prohibited rarely used letters",
+    "The omitted letters required more battery power",
+    "Railway messages never contained those letters"
+   ],
+   "why": "One needle turned left and another right, so there were 5 × 4 = 20 combinations."
+  },
+  {
+   "q": "What do Morse's 1843 measurements show about current in a long wire?",
+   "a": "It falls steeply at first and then approximately in inverse proportion to distance",
+   "wrong": [
+    "It remains constant until a critical distance and then disappears",
+    "It falls by the same amount for every added mile",
+    "It increases when more wire is added"
+   ],
+   "why": "Once wire resistance greatly exceeds that of the battery, doubling the length roughly halves the current."
+  },
+  {
+   "q": "Why did the Supreme Court reject the eighth claim of Morse's patent?",
+   "a": "It covered all uses of electromagnetism for writing at a distance, including methods he had not invented",
+   "wrong": [
+    "It had been copied from Cooke and Wheatstone's patent",
+    "It described a machine that could not be made to work",
+    "It was filed after the patent had expired"
+   ],
+   "why": "The Court held that a claim to every means of achieving the result was broader than the invention described."
+  },
+  {
+   "q": "What was the main electrical and economic advantage of an earth return?",
+   "a": "It removed the need for a second conductor over the whole route",
+   "wrong": [
+    "It made relays unnecessary at any distance",
+    "It prevented rain from affecting overhead wires",
+    "It allowed voice signals to be sent through telegraph instruments"
+   ],
+   "why": "Current returned through the ground, so the line needed about half the wire."
+  }
+ ],
+ "discussion": [
+  "Was Cave Johnson's case for public ownership of the telegraph strengthened or weakened by the later history of Western Union and of the British Post Office?",
+  "The needle and Morse systems divided work differently between equipment and operators. Which present-day technologies involve a similar choice?",
+  "How should credit be distributed between the person who conceives a system, the person who makes it work and the person whose earlier research made it possible?"
+ ],
+ "sources": [
+  {
+   "title": "The American Electro Magnetic Telegraph (Alfred Vail, 1845)",
+   "publisher": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/cache/epub/61533/pg61533-images.html"
+  },
+  {
+   "title": "Telegraph: Early Postal Role (USPS Historian)",
+   "publisher": "United States Postal Service",
+   "url": "https://about.usps.com/who/profile/history/pdf/telegraph.pdf"
+  },
+  {
+   "title": "History of the U.S. Telegraph Industry (Tomas Nonnenmacher)",
+   "publisher": "EH.Net Encyclopedia, Economic History Association",
+   "url": "https://eh.net/encyclopedia/history-of-the-u-s-telegraph-industry/"
+  },
+  {
+   "title": "Cooke and Wheatstone telegraph",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cooke_and_Wheatstone_telegraph"
+  },
+  {
+   "title": "Electrical telegraph",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Electrical_telegraph"
+  },
+  {
+   "title": "Morse code",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Morse_code"
+  },
+  {
+   "title": "Samuel Morse",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Samuel_Morse"
+  },
+  {
+   "title": "Morse's Telegraph in the Capitol",
+   "publisher": "United States Senate Historical Office",
+   "url": "https://www.senate.gov/artandhistory/senate-stories/morses-telegraph-in-the-capitol.htm"
+  },
+  {
+   "title": "O'Reilly v. Morse",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/O%27Reilly_v._Morse"
+  },
+  {
+   "title": "First transcontinental telegraph",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/First_transcontinental_telegraph"
+  },
+  {
+   "title": "Electrical telegraphy in the United Kingdom",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Electrical_telegraphy_in_the_United_Kingdom"
+  },
+  {
+   "title": "Design and Validation of Computer Protocols, Chapter 1: Introduction (Gerard J. Holzmann, 1991)",
+   "publisher": "Prentice Hall; copy hosted by Chennai Mathematical Institute",
+   "url": "https://www.cmi.ac.in/~madhavan/courses/verification-2011/holzmann-book-1991/ch1.pdf"
+  }
+ ]
+}

@@ -1,0 +1,284 @@
+{
+ "n": 2,
+ "title": "State Semaphores and the Electromagnetic Foundations of Telegraphy, 1790-1835",
+ "when": "1790s – 1830s",
+ "abstract": "Two developments between 1790 and 1835 made electrical communication possible, and they had almost nothing to do with each other. The first was institutional. The optical telegraph built by Claude Chappe and his brothers in France, with its Swedish, British and Prussian counterparts, showed that a government could run a permanent long-distance network with codebooks, protocols, salaried operators and budgets. The second was experimental. Between Volta's pile of 1800 and Faraday's induction ring of 1831, physicists learned to maintain a current, detect it, convert it into mechanical force and drive it through long wires. This chapter analyses both. It measures the performance of semaphore lines, examines why they were expensive and fragile, and explains through a simple circuit model why early experimenters believed that an electromagnetic telegraph could not work over distance and how Joseph Henry's matching of battery, line and coil removed the objection. It also reviews disputes over priority, transmission speeds and accidental discovery.",
+ "sections": [
+  {
+   "heading": "A war, a republic and a network",
+   "blocks": [
+    "Proposals for visual telegraphs were old by the time one was built. Robert Hooke gave the Royal Society a detailed scheme in 1684, using large characters displayed in a frame and read by telescope, but nobody adopted it [1, 2]. In 1767 the Anglo-Irish landowner Richard Lovell Edgeworth experimented with relayed pointers in order to win a wager on a horse race [2]. The missing element was not an idea. It was a customer willing to pay for buildings, instruments and staff along an entire route, and to go on paying them.",
+    "The French Republic became that customer in 1793. It was at war on several frontiers and faced revolt at home, while its enemies were poorly coordinated with one another [2]. Claude Chappe (1763-1805) had held church benefices that supported a private physics laboratory until the Revolution abolished them. From 1790 he worked with his brothers on long-distance signalling [4]. They tested several methods. The first public demonstration, on 2 March 1791, covered about 16 km between Brûlon and Parcé [2, 4]. Experiments then persuaded them that the angle of a rod could be recognised at a distance more easily than the presence or absence of a panel [2]. A trial over 26 km succeeded on 12 July 1793, and on 4 August the National Convention approved a line from Paris to Lille, near the northern front [3].",
+    "The line, about 230 km long, entered service in 1794. In August it reported the recapture of Le Quesnoy and then of Condé-sur-l'Escaut from Austrian forces, within about an hour according to most accounts [2, 4]. A courier would have needed about ten hours [4]. The military value of saving nine hours on a victory report was small. The political value was considerable, since the government had demonstrated that it could know, and announce, events on the frontier on the same day.",
+    "Expansion followed the needs of the state. A line to Strasbourg, with 50 stations over 488 km, was completed in 1798, and Brest was connected in 1799 [2, 3]. Under Napoleon the network was carried to Venice and Amsterdam in 1810 and to Mainz in 1813 [4]. By 1844 there were 534 towers linking 29 cities over more than 5,000 km [3]. Figures of about 556 stations given for the system's peak probably reflect a slightly different date or method of counting [1, 4]. The routes radiated from Paris, and only Paris and the remote terminal of a line could originate a message [2]. The topology expressed an administrative doctrine: the provinces were to be connected with the capital, not with each other."
+   ]
+  },
+  {
+   "heading": "The Chappe machine as an information channel",
+   "blocks": [
+    "Each station had a mast carrying a beam called the regulator, 4.6 m long and 0.35 m wide, with an arm called an indicator at either end, 2 m long and 0.30 m wide [3]. In the system as standardised, the regulator took two signalling positions and each indicator seven, giving 2 × 7 × 7 = 98 combinations. Six were reserved for service signals and 92 were used for correspondence [3]. These were employed in pairs. The first symbol selected one of 92 pages in a codebook, the second one of 92 entries on that page, so that two symbols could represent any of 8,464 words or phrases [2, 3].",
+    "Operators watched the neighbouring stations by telescope. The choice of dimensions can be checked with elementary optics. An object of width w at a distance d subtends a small angle, which a telescope multiplies by its magnifying power.",
+    {
+     "eq": "θ = M × w / d",
+     "where": "θ is the apparent angle in radians, M the magnification, w the width of the object and d its distance; 1 radian is about 206,265 arcseconds"
+    },
+    "An indicator 0.30 m wide seen from 15 km, near the upper end of the usual spacing of 5 to 15 km, subtends 0.30 ÷ 15,000 = 0.00002 radian, or about 4 arcseconds. That is far below the limit of ordinary eyesight, which is roughly 60 arcseconds. The telescopes had magnifications between 30 and 65 [3]. At 30 times, the arm appears about 124 arcseconds wide, which is comfortably resolvable in clear air, and its 2 m length appears nearly seven times greater. The system thus worked with a modest margin at its longest spacings. Haze or shimmering air could consume that margin, and for this reason the spacing had to be chosen for ordinary days and not for the best ones.",
+    "The operating protocol was as important as the hardware. Setting a symbol was divided into steps. The operator first placed the arms in a neutral form while positioning the regulator, then displayed the symbol and waited until the next station had copied it, and finally turned the regulator to vertical or horizontal to mark completion [2]. Each symbol was in this way acknowledged station by station, and a fast station could not overrun a slow one. In present-day language the design included error detection and flow control. The operators checked the copy made by the station beyond them, but were not told what the message meant, because the codebooks were held only at the terminals and divisional stations [2, 3].",
+    "The arrangement also allowed many symbols to be in transit at the same time. Once a station had passed on one symbol it could accept the next, so that a line of fifteen stations behaved as a pipeline and not as fifteen successive retransmissions of a complete text. Its performance can be described by two parameters.",
+    {
+     "eq": "T = nτ + (m − 1)s",
+     "where": "T is the total time for a message, n the number of stations, τ the delay at each station, m the number of symbols and s the interval between successive symbols"
+    },
+    "One set of reported figures gives nine minutes for the first symbol to pass 15 stations on the Lille line and about 32 minutes for a complete message of 36 symbols [2]. The first figure implies τ = 540 ÷ 15 = 36 seconds. The remaining 23 minutes for 35 further symbols imply s = 1,380 ÷ 35, or about 39 seconds. The two values are close to one another, as they should be if human copying limits both. If every station had instead waited to receive the entire message before sending it onward, the same text would have needed about 15 × 36 × 39.4 seconds, or nearly six hours.",
+    "The information rate was low by any later standard. A choice among 92 symbols is worth log₂ 92, or 6.5 bits. At one symbol every 39 seconds, that is about 0.17 bit per second. Other sources give two or three symbols a minute as typical, with errors increasing at the higher speed, which corresponds to 0.22-0.33 bit per second [2]. Gerard Holzmann, a specialist in protocol design, estimated roughly 0.5 bit per second on more optimistic assumptions [1]. The codebook made much better use of the channel than these figures suggest, because a single pair of symbols could stand for a whole phrase."
+   ]
+  },
+  {
+   "heading": "Alternative designs in Sweden, Britain and Prussia",
+   "blocks": [
+    "News of the French telegraph spread quickly, and other states produced solutions that differed in instructive ways. In Sweden Abraham Niclas Edelcrantz tried pivoting arms and then abandoned them for a frame of ten shutters. Nine were read as a three-digit number in base eight and the tenth served as a prefix, giving 2¹⁰ = 1,024 possible codes [2]. His first demonstration took place on 1 November 1794. The apparatus let an operator prepare the next symbol while the previous one was being repeated by the following station, and then set all the shutters simultaneously with a pedal [2]. Edelcrantz published a treatise in 1796 that set out not only the machine but the rules of conversation: signals for a request to speak, for readiness, for repetition, for faster or slower sending and for the condition \"cannot see\" [1].",
+    "The British Admiralty adopted a six-shutter frame proposed by Lord George Murray in 1795. The first line, with 15 sites between London and Deal, could pass a message in about 60 seconds, and 65 sites were in use by 1808. The stations closed in 1816, after the war [2]. Their successor was a semaphore with two movable arms, which had proved easier to see than shutters. The line of 15 stations between London and Portsmouth worked from 1822 until 1847, transmitting in under eight minutes in good conditions [2]. Britain's networks were naval instruments, limited to connections between the Admiralty and its anchorages. They were allowed to lapse when the strategic need weakened.",
+    "Prussia came late, with a line from Berlin to Koblenz completed in 1833. It introduced a notable procedure. Every hour the terminal station had to send either a real message or an explicit statement that there was no news, and intermediate stations could insert their own traffic by replacing the empty message [2]. The regular signal confirmed that the whole line was working. An operator who hears nothing cannot distinguish peace from a broken link, and the Prussian rule removed the ambiguity at the cost of extra work.",
+    {
+     "table": {
+      "caption": "Principal optical telegraph systems. Bit rates are calculated from the number of codes and the reported time per symbol [1, 2, 3]",
+      "head": [
+       "System",
+       "Display",
+       "Usable codes",
+       "Reported time per symbol",
+       "Approximate rate"
+      ],
+      "rows": [
+       [
+        "France, Chappe",
+        "Beam with two arms",
+        "92 for text, plus 6 for service",
+        "20-30 s",
+        "0.2-0.3 bit/s"
+       ],
+       [
+        "Sweden, Edelcrantz",
+        "Ten shutters",
+        "1,024",
+        "8-10 s",
+        "1.0-1.25 bit/s"
+       ],
+       [
+        "Britain, Murray",
+        "Six shutters",
+        "64",
+        "About 5 s",
+        "About 1.2 bit/s"
+       ]
+      ]
+     }
+    },
+    "The table shows that the French machine was not the fastest. Its rivals set all their elements at once, and their symbols were easily written down as numbers. The French system prevailed in scale because it had the most determined sponsor, not because it had the best code. A similar gap between technical merit and extent of adoption would recur throughout the history of telecommunications."
+   ]
+  },
+  {
+   "heading": "Labour, budgets, weather and fraud",
+   "blocks": [
+    "An optical telegraph is mostly payroll. More than nine-tenths of the French personnel were tower operators, who worked every day of the year, were paid about the same as building labourers, and were fined for mistakes [3]. The British naval officer Norwich Duff, visiting a station in 1819, recorded a wage of 25 sous a day for a shift that in July ran from half past three in the morning until half past eight in the evening. Each minute that a signal was left unanswered cost the two men five sous [2]. Five minutes of inattention therefore cancelled a day's pay.",
+    "From these data the scale of the wage bill can be estimated. At 20 sous to the franc, 25 sous a day for 365 days is about 456 francs a year. Two operators at each of 534 towers would then have cost some 487,000 francs annually, before counting inspectors, repairs and administration. This is an illustration built from an 1819 wage and an 1844 station count, not a figure from the accounts. It is nevertheless of the same order as the recorded operating cost of 434,000 francs in 1799-1800, when the network was much smaller [2]. The money bought a channel that was occupied by one message at a time and was idle every night.",
+    "The state tried to economise. Napoleon reduced the budget by 150,000 francs in December 1800, and the line towards Lyon was closed for a time [2]. Chappe proposed commercial uses, including commodity prices and news, but the only one accepted was the transmission of results of the national lottery, which frustrated swindlers who had been selling tickets in the provinces after the draw in Paris [2, 4]. Later the number of operators at many towers was cut from two to one [3]. The refusal to sell capacity was a choice about information as well as revenue. A government that allowed private messages would have had to give up its advantage in receiving news first.",
+    "Weather was the most severe technical constraint. The system could not operate at night, and experiments with lamps on the arms failed [2, 4]. Fog, rain and snow stopped it by day. In April 1809 fog delayed an order from Napoleon to Marshal Berthier until the 16th, by which time other instructions had arrived by courier in a different sequence, and the result was confusion about the concentration of the army [4]. In the Netherlands a shutter line of the 1830s was unusable on an average of about twenty days a year [1], which corresponds to an availability of roughly 95 per cent of days. For a long chain, the probability that every link is clear at the same moment is lower. If 15 links were each open 95 per cent of the time and conditions were independent, all would be open only 46 per cent of the time. Weather in neighbouring districts is strongly correlated, so the true figure would be better, but the calculation shows why divisional stations were given authority to decode and store messages until the view cleared.",
+    "The system also produced an early case of network fraud. Between 1834 and 1836 the brothers François and Louis-Joseph Blanc, of Bordeaux, paid telegraph staff near Tours to insert prearranged errors into official traffic. The errors told an accomplice whether prices on the Paris exchange had risen or fallen, well before the news arrived by ordinary means [2, 3]. The choice of Tours is revealing. Inspectors at that divisional station corrected messages, so any mark introduced earlier would have been removed [2]. The fraud used the procedure for correcting errors as a map of where errors would survive. The brothers were held in prison before trial but were acquitted on the main charge, because no law covered the conduct, although they were fined for bribery [3]. In 1837 France enacted a prohibition on private telegraph networks [4]. The principle that telegraphy was a state monopoly was thus extended in law before the electric telegraph arrived, and it would shape that technology's introduction in France."
+   ]
+  },
+  {
+   "heading": "From spark to current: Volta's pile",
+   "blocks": [
+    "Electrical signalling had been proposed long before the means were adequate. A letter signed only \"C.M.\" in the Scots Magazine in 1753 described a set of wires, one for each letter, that would move light balls by static charge [1, 11]. In 1816 Francis Ronalds built a working electrostatic telegraph with some 13 km of wire in his family's garden at Hammersmith, using synchronised revolving dials so that a single line could serve for all letters. The Admiralty, which he approached that summer, replied that telegraphs of this kind were \"wholly unnecessary\" [11]. Ronalds's published account of 1823 is notable for predicting that induction would retard signals in a buried line [11], a problem that became critical with submarine cables thirty years later.",
+    "Static electricity was poorly suited to the task. Friction machines yield very high voltages but tiny quantities of charge, which leak away through damp air and imperfect insulation. What was needed was a source with a modest voltage that could deliver current continuously. Alessandro Volta announced one in a letter to the Royal Society dated 20 March 1800. His pile consisted of discs of zinc and copper or silver, stacked in pairs and separated by cloth or card soaked in brine [5]. A zinc-copper pair in brine gives about 0.76 volt when no current is drawn, and the voltages of successive pairs add, so that a stack of ten yields about 7.6 volts [5].",
+    "Volta attributed the effect to the contact of unlike metals and regarded the liquid as little more than a conductor. Others, including Humphry Davy, showed that chemical reaction was essential: zinc is consumed, and hydrogen is released at the copper [5]. The disagreement had practical consequences. If mere contact produced the current, the source might be inexhaustible. If chemistry did, then current had to be paid for in metal and electrolyte, and the design of a better battery was a chemical problem. Early piles lost strength quickly in use, partly because of the hydrogen and partly because zinc could dissolve even when no current was being drawn. A telegraph service would require cells that remained constant for weeks, and these were not developed until the later 1830s.",
+    "The first proposals to use the pile for signalling relied on chemistry at the receiving end as well. In 1809 Samuel Thomas von Sömmerring constructed a telegraph with as many as 35 wires, each ending in a tube of acid, where bubbles of hydrogen marked the selected letter. It could operate over a few kilometres [11]. The number of conductors condemned it as a commercial proposition. A single wire is expensive to buy, insulate and support, and thirty-five of them cost nearly thirty-five times as much."
+   ]
+  },
+  {
+   "heading": "From current to motion: Ørsted, Schweigger, Sturgeon",
+   "blocks": [
+    "The event that redirected the field was the discovery, announced by Hans Christian Ørsted in 1820, that a current deflects a nearby compass needle. Further experiments a few months after his first observation showed that the magnetic influence circles the wire [6]. For signalling, the importance was immediate. A needle could be moved from a distance, without chemical decomposition and without sparks. Pierre-Simon Laplace suggested the application almost at once, and André-Marie Ampère presented the idea in the same year, proposing a pair of wires and a needle for each letter [6, 11].",
+    "Two improvements increased the mechanical effect of a given current. The first was Johann Schweigger's multiplier, a coil of many turns surrounding the needle, so that the same current acted repeatedly. The second was the electromagnet, made by William Sturgeon in the mid-1820s: a varnished horseshoe of iron with about 18 turns of bare copper wire. It weighed about 200 grams and could support about 4 kg [7]. Because the wire was uninsulated, neighbouring turns could not be allowed to touch, and only one open layer was possible [7].",
+    "The strength of an electromagnet depends chiefly on the product of current and number of turns, the quantity now called magnetomotive force and measured in ampere-turns [7]. Joseph Henry, a teacher at the Albany Academy in New York State, saw that insulating the wire itself, instead of the iron, would allow the turns to be wound closely and in many layers. By 1831 he had built a magnet that held 750 pounds (340 kg) with a battery of modest size [8]. Another, of a similar design, held 2,063 pounds, or 936 kg [7]. Large magnets impressed audiences. The more consequential result came from his study of how the winding ought to be connected."
+   ]
+  },
+  {
+   "heading": "Why distance seemed impossible, and why it was not",
+   "blocks": [
+    "In 1825 the English mathematician Peter Barlow tested Ampère's proposal and found that the effect on a needle fell off so quickly with the length of wire that he could not make it work beyond about 200 feet, or 61 m. He pronounced the scheme impractical [11]. The experiment was sound, but the general conclusion was not. His result described one combination of battery, wire and indicator. The relationship that explains it is the circuit law published by Georg Ohm in 1827, which was slow to become familiar to English-speaking experimenters.",
+    {
+     "eq": "I = nE / (nr + R + C)",
+     "where": "I is the current, n the number of cells in series, E the voltage and r the internal resistance of each cell, R the resistance of the line and C that of the receiving coil"
+    },
+    "Consider an illustrative case with modern units. Copper wire 1 mm in diameter has a resistance of about 21.6 ohms per kilometre. Take one cell of 0.76 volt with an internal resistance of 0.5 ohm and a receiver of 20 turns with a resistance of 0.2 ohm. With negligible line resistance, the current is 0.76 ÷ 0.7, or about 1.1 amperes, and the magnet receives nearly 22 ampere-turns. Insert a circuit containing 1 km of wire and the current falls to 0.76 ÷ 22.3, or 0.034 ampere, and the excitation to 0.68 ampere-turn. This loss of about 97 per cent is the kind of collapse that would have discouraged any experimenter.",
+    "Now change the two ends and leave the line alone. Ten cells in series supply 7.6 volts with an internal resistance of 5 ohms. A receiver of 1,000 turns of fine wire might have a resistance of 20 ohms. The current is 7.6 ÷ (5 + 21.6 + 20) = 0.163 ampere, and the excitation is 163 ampere-turns, some 240 times greater than before. The added resistance of the coil hardly matters, because the line already contributes a comparable amount, while the extra turns multiply the magnetic effect. A coil of this kind would be useless with a single large cell on a short circuit, where its resistance would throttle the current.",
+    "Henry reached this result by experiment, without the benefit of established units. He distinguished \"quantity\" circuits, with large currents, from \"intensity\" circuits, with high voltages, and worked out how a battery and coil should be matched. A historical account by the American Institute of Physics credits him with an independent, preliminary form of Ohm's law [8]. With a single battery, several coils in parallel gave the best effect. With many cells in series, a single long coil was better, and this combination made signalling over long wires practicable [9]. In 1831 he demonstrated it by ringing a bell at a distance through a wire [9]. Reports of the length used range from about 1,000 feet to more than a mile, and the precise figure is less important than the principle.",
+    "In 1835 Henry added the electromagnetic relay [9]. A weak current in a long line moves a light armature, which closes a second circuit supplied by a local battery. The long line then has only to operate a switch, and the energy for useful work is provided where it is needed. The relay does electrically what the operator of a Chappe tower did with eyes and hands: it receives a faint signal and reissues it at full strength. This comparison should not be pressed too far, since the telegraph operator also checked for errors, but it identifies the function that every long-distance network has had to perform."
+   ]
+  },
+  {
+   "heading": "Induction and the prototypes of the 1830s",
+   "blocks": [
+    "Michael Faraday's discovery of electromagnetic induction in 1831 completed the set of basic effects. His first published account describes a welded ring of soft iron, six inches in external diameter, with separate coils on two sides. One coil was joined to a battery of ten pairs of plates, and the other to a galvanometer. When contact was made the needle moved strongly and then returned to rest although the battery remained connected. When contact was broken it moved in the opposite direction [10]. The Royal Institution dates the successful experiment to 29 August 1831, and records that the coils required about ten working days to wind and insulate [12].",
+    "The essential finding was that change, not the mere presence of a current or magnet, produces electricity in a neighbouring conductor. In telegraphy this offered a source of signals that needed no battery, because a coil moved over a magnet generates a pulse whose direction depends on the direction of motion. In telephony it would become fundamental, since a vibrating magnetic circuit generates a current that varies with the vibration.",
+    "Several experimenters soon combined these elements. Baron Pavel Schilling, a Russian diplomat, showed a telegraph with six galvanometer needles and a keyboard in 1832, and later reduced the number of wires from eight to two by using combinations of deflections as a code [11]. In 1833 Carl Friedrich Gauss and Wilhelm Weber ran a wire about 1,200 m long over the roofs of Göttingen between scientific buildings. They used a two-valued code of left and right movements, and when they replaced the battery by induction pulses their speed rose from two letters a minute to seven [11]. The code is the important advance. By sending successive binary signals along one circuit, they exchanged time for copper, and the cost of a line ceased to depend on the size of the alphabet.",
+    "None of these systems became a public service. Schilling died in 1837, before a line approved by the Russian government could be built, and the Göttingen telegraph was an aid to research [11]. What they lacked was the thing the Chappe network possessed: an organisation with a reason to pay for routine operation. The two halves of this chapter met only when the electric telegraph found its own institutional customers, above all the railways."
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "Even simple facts about the optical telegraph are contested. The number of semaphore positions is given as 98 when the regulator is counted in two signalling attitudes, as 196 when it is counted in four, and as 256 when all theoretical positions at intervals of 45 degrees are included [1, 2, 3]. These are answers to different questions, and only the first describes the standard code of the working system.",
+    "Speeds are the most frequently inflated claims. A newspaper report of 1823 gave two minutes from Lille to Paris through 22 stations and three minutes from Calais through 33 [4]. Two minutes for 22 stations allows 5.5 seconds for each. The same modern account that quotes the report puts the working time at 20-30 seconds for each symbol at each station [4], which would require at least seven minutes. The earlier figures of nine minutes through 15 stations are much more consistent with that rate [2]. The short times may describe the passage of a single prearranged signal under ideal conditions, or they may simply be publicity. They should not be cited as the delivery time of a despatch. A message sent from Paris to Toulouse in August 1838 took two and a half hours [3].",
+    "Priority is a second area of dispute. Rivals accused Chappe of taking his idea from earlier military signalling. He was ill and depressed, and he took his own life in January 1805 [1, 3, 4]. The plagiarism charge misses the point, since visual signalling had many ancestors and Chappe's achievement was a complete operating system. The same distinction applies to electricity. Henry observed induction independently, but Faraday published first and investigated it systematically, so the discovery of mutual induction is conventionally credited to him, while Henry is honoured for self-induction, the effect of a changing current on its own circuit [9]. Neither convention implies that one copied the other.",
+    "The third debate concerns chance. Ørsted is often said to have noticed the moving needle by accident during a lecture. Historical research has rejected this version, since he had been looking for a connection between electricity and magnetism since 1818, although he was at first puzzled by what he found [6]. The legend is attractive because it makes discovery look effortless. The record suggests a prepared investigator who needed further months of work to understand an effect that he had been expecting in a different form.",
+    "A final question is whether the optical telegraph hastened or delayed its electrical successor. It trained governments to value rapid communication and established the administrative model. It also created interests to be defended. In France the decision to replace it came only in 1846, the first electrical instruments there were designed to imitate the positions of the Chappe arms, and the last semaphore message was sent in the mid-1850s [2, 3]. Opponents argued that miles of unguarded wire could be cut by anyone, whereas towers could be defended [2]. The objection was reasonable given the experience of a government that had known several revolutions. It was overcome because the electric telegraph worked at night, in fog, and, on early British evidence, at about one-tenth of the operating cost [1]."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Optical telegraph",
+   "def": "A chain of stations that relay visual symbols, usually formed by movable arms or shutters and read through telescopes."
+  },
+  {
+   "term": "Codebook",
+   "def": "A numbered list of words and phrases that allows a short signal to represent a longer expression."
+  },
+  {
+   "term": "Flow control",
+   "def": "A rule that prevents a sender from transmitting faster than the receiver can accept."
+  },
+  {
+   "term": "Voltaic pile",
+   "def": "The first battery able to supply a continuous current, made of stacked pairs of unlike metals separated by an electrolyte."
+  },
+  {
+   "term": "Ampere-turn",
+   "def": "The unit of magnetomotive force, equal to one ampere flowing through one turn of a coil."
+  },
+  {
+   "term": "Internal resistance",
+   "def": "The opposition to current within a battery itself, which reduces the voltage available to the external circuit."
+  },
+  {
+   "term": "Relay",
+   "def": "A device in which a weak incoming current operates a switch controlling a separate and stronger local circuit."
+  },
+  {
+   "term": "Electromagnetic induction",
+   "def": "The production of a voltage in a conductor by a changing magnetic field."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why could a Chappe line deliver a 36-symbol message in about 32 minutes when each station needed over half a minute to copy a symbol?",
+   "a": "Successive symbols travelled along the line at the same time, as in a pipeline",
+   "wrong": [
+    "Every station worked from the same codebook and guessed the rest of the text",
+    "The stations displayed several symbols simultaneously on separate masts",
+    "Couriers carried half of the symbols between divisional stations"
+   ],
+   "why": "Each station could accept a new symbol as soon as the previous one had been copied, so station delays were added once and not once for every symbol."
+  },
+  {
+   "q": "What allowed Henry to signal over long wires where Barlow had failed?",
+   "a": "A battery of many cells in series combined with a receiving coil of many turns",
+   "wrong": [
+    "A single very large cell connected to a coil of very few turns",
+    "Replacing copper wire by iron wire of the same size",
+    "Using static electricity in place of a voltaic current"
+   ],
+   "why": "When line resistance is large, higher voltage maintains the current, and the additional turns multiply its magnetic effect at little cost."
+  },
+  {
+   "q": "What did Faraday's iron-ring experiment of 1831 show?",
+   "a": "A current appears in the second coil only when the current in the first is changing",
+   "wrong": [
+    "A steady current in one coil produces a steady current in the other",
+    "Iron generates electricity whenever it is warmed",
+    "A battery is unnecessary for magnetising iron"
+   ],
+   "why": "The galvanometer moved when contact was made or broken, in opposite directions, and rested while the current was constant."
+  },
+  {
+   "q": "Why did the Blanc brothers have false signals inserted near Tours and not in Paris?",
+   "a": "Inspectors at the Tours divisional station would have corrected errors inserted earlier",
+   "wrong": [
+    "Tours was the only city with its own stock exchange",
+    "The codebooks were printed in Tours",
+    "Signals could be sent at night only south of Tours"
+   ],
+   "why": "Messages were checked and corrected at the divisional station, so only errors introduced after that point would reach Bordeaux."
+  }
+ ],
+ "discussion": [
+  "Was the refusal of the French state to open the optical telegraph to commerce a missed economic opportunity or a rational protection of its own interests?",
+  "The Swedish and British shutter systems signalled faster than the French one. What does the wider extent of the French network suggest about how technologies succeed?",
+  "To what extent should Barlow's negative report be regarded as good science, given the knowledge available in 1825?"
+ ],
+ "sources": [
+  {
+   "title": "Design and Validation of Computer Protocols, Chapter 1: Introduction (Gerard J. Holzmann, 1991)",
+   "publisher": "Prentice Hall; copy hosted by Chennai Mathematical Institute",
+   "url": "https://www.cmi.ac.in/~madhavan/courses/verification-2011/holzmann-book-1991/ch1.pdf"
+  },
+  {
+   "title": "Optical telegraph",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Optical_telegraph"
+  },
+  {
+   "title": "Chappe telegraph",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Chappe_telegraph"
+  },
+  {
+   "title": "Napoleonic Telecommunications: The Chappe Semaphore Telegraph",
+   "publisher": "Shannon Selin, historical essays",
+   "url": "https://shannonselin.com/?p=8519"
+  },
+  {
+   "title": "Voltaic pile",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Voltaic_pile"
+  },
+  {
+   "title": "Hans Christian Ørsted",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hans_Christian_%C3%98rsted"
+  },
+  {
+   "title": "Electromagnet",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Electromagnet"
+  },
+  {
+   "title": "Joseph Henry: selected papers and biography",
+   "publisher": "American Institute of Physics, Center for History of Physics",
+   "url": "https://history.aip.org/exhibits/gap/Henry/Henry.html"
+  },
+  {
+   "title": "Joseph Henry",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Joseph_Henry"
+  },
+  {
+   "title": "Experimental Researches in Electricity, Volume 1 (Michael Faraday, first series read 1831)",
+   "publisher": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/cache/epub/14986/pg14986-images.html"
+  },
+  {
+   "title": "Electrical telegraph",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Electrical_telegraph"
+  },
+  {
+   "title": "Michael Faraday's ring-coil apparatus",
+   "publisher": "Royal Institution",
+   "url": "https://www.rigb.org/explore-science/explore/collection/michael-faradays-ring-coil-apparatus"
+  }
+ ]
+}
