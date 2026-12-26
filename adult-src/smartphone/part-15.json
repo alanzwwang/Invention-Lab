@@ -1,112 +1,312 @@
 {
-"n": 15,
-"title": "Measuring Motion, Position and Identity: Inertial Sensors, Satellite Navigation and Biometric Decisions",
-"when": "1960s – today",
-"abstract": "A smartphone contains several measuring instruments whose individual performance is modest and whose combined performance is remarkable. This chapter asks how far each can be trusted, and why. It first derives the displacements that a micromachined accelerometer and gyroscope must detect, which are smaller than an atom, and shows how small errors in them grow into large errors of position. It then treats satellite navigation as a problem of time measurement, with four unknowns, an error budget and a relativistic clock correction whose practical role is often misdescribed. A section on institutions follows the merging of rival American military projects into one system and its opening to civilian users. Biometric recognition is analysed as a statistical decision with two kinds of error. The final sections consider what sensors disclose without permission, the use of phones as a seismic network, and disagreements about credit for the Global Positioning System.",
-"sections": [
-{"heading": "Instruments that measure atomic distances", "blocks": [
-"The motion sensors in a phone are micro-electromechanical systems, or MEMS: mechanical structures with features of about 1 to 100 micrometres, made by the deposition and etching techniques of the semiconductor industry [6]. An early example was a transistor with a vibrating metal gate, made in 1965 for Harvey Nathanson, and the abbreviation MEMS entered use through a research proposal of 1986 [6]. The methods matured in two forms. Bulk micromachining cuts into the thickness of a silicon wafer. Surface micromachining, developed in the late 1980s, builds thin layers and dissolves the material beneath them to release a movable part. Deep reactive ion etching, which alternates cutting and wall-protecting steps, can produce trenches some fifty times deeper than they are wide [6].",
-"The first large market was the car. Accelerometers that trigger airbags needed to be cheap, small and dependable, and firms such as Analog Devices industrialised surface micromachining to supply them [6]. The phone inherited a mature component. As with the lithium-ion cell and the CMOS image sensor, a technology paid for by one industry was available at falling cost to another.",
-"In a typical accelerometer a small mass is suspended on silicon beams. When the chip accelerates, the mass lags and the gap between interleaved fingers, some fixed and some moving, changes. The electronics measure the resulting change in capacitance. The size of the movement follows from the stiffness of the suspension.",
-{"eq": "x = m × a / k = a / ω₀²", "where": "x is the displacement in metres, m the mass, k the stiffness of the suspension, a the acceleration in metres per second squared, and ω₀ the resonant frequency in radians per second"},
-"For an illustrative resonance at 5 kilohertz, the full acceleration of gravity moves the mass by 9.9 nanometres. A change of one thousandth of that acceleration, which corresponds to tilting a level phone by about 0.06 degrees, moves it by 0.01 nanometres, a tenth of the diameter of a hydrogen atom. The sensor can detect this because it averages over an area containing very many atoms and measures repeatedly. The equation also states the design compromise: a softer suspension gives a larger signal but a lower resonance, a slower response and greater vulnerability to shock.",
-"An accelerometer at rest on a table does not read zero. It reads one unit of gravity upwards, the force per unit mass with which the table supports it. In free fall it reads zero. The instrument therefore measures the sum of motion and support against gravity and cannot separate them unaided. This ambiguity is useful for finding which way is down, and it is the origin of the difficulties described in the next section."
-]},
-{"heading": "Rotation, drift and the failure of dead reckoning", "blocks": [
-"A MEMS gyroscope contains no spinning wheel. A mass is kept vibrating, and when the chip turns, the Coriolis effect produces a small sideways acceleration equal to twice the product of the rotation rate and the velocity of the mass [7]. The sideways vibration is sensed by capacitance, as in the accelerometer.",
-{"eq": "a_c = 2 × Ω × v", "where": "a_c is the Coriolis acceleration in metres per second squared, Ω the rotation rate in radians per second, v the velocity of the vibrating mass in metres per second"},
-"Assume a drive frequency of 20 kilohertz and an amplitude of 5 micrometres, values of a reasonable order. The peak velocity is 0.63 metres per second. For a rotation of one degree per second the Coriolis acceleration is 0.022 metres per second squared, about two thousandths of gravity. If the stiffness in the sensing direction were similar to that in the drive direction, the movement would be little more than a millionth of a micrometre. Designers therefore tune the two vibrations close together, so that resonance amplifies the response. The resulting instrument is sensitive but not stable, since temperature and mechanical stress shift the balance, and a slowly changing false rotation, called bias drift, remains.",
-"Consumer electronics absorbed these devices before phones made them universal. Motion controllers for games, announced in 2008, used multi-axis gyroscopes from InvenSense, and camera stabilisation was another early application [7]. The same component now serves to steady images, to turn the view in games and augmented reality, and to supply short-term orientation for navigation.",
-"It might be supposed that a phone with accelerometers and gyroscopes could track its position without any outside signal. The arithmetic shows otherwise. Position is obtained from acceleration by adding up twice over time, and a constant error in acceleration grows with the square of the time.",
-{"eq": "Δx = ½ × b × t²", "where": "Δx is the position error in metres, b a constant acceleration error in metres per second squared, t the time in seconds"},
-"An error of one thousandth of gravity gives 18 metres after one minute and nearly 1.8 kilometres after ten. An error of orientation is worse. If the phone misjudges the vertical by 0.1 degrees, part of gravity is mistaken for horizontal acceleration, and the error after one minute is about 31 metres. Phones therefore do not navigate in this way. When walking is detected they count steps, multiply by an estimated length and use the heading from the gyroscope and compass. The error then grows with distance and not with the square of time, because each step supplies a fresh reference.",
-"The general practice of combining instruments is called sensor fusion. A gyroscope is accurate over seconds and drifts over minutes. An accelerometer gives a noisy but unbiased vertical over longer periods. A magnetometer supplies heading but is disturbed by steel and loudspeaker magnets. A barometer detects changes of height, since pressure near sea level falls by about one hectopascal for each 8.3 metres, but also responds to weather. Filters weight each source according to its expected error at each time scale. The strengths are complementary, and the quality of a phone's position or orientation is a property of the combination."
-]},
-{"heading": "Satellite navigation as a measurement of time", "blocks": [
-"The Global Positioning System rests on at least 24 satellites at a height of about 20,200 kilometres, in six orbital planes inclined at 55 degrees to the equator, each completing an orbit in about 11 hours and 58 minutes [2]. Each carries atomic clocks and transmits its position and the time. A signal travelling at the speed of light takes about 0.07 seconds to arrive from overhead. A receiver that knew the time exactly could convert each delay into a distance and find its position from three satellites.",
-"A phone does not know the time exactly. An error of one microsecond in its clock corresponds to 300 metres. The solution is to treat the error of the receiver's clock as a fourth unknown and to measure a fourth satellite. The measured quantities are called pseudoranges, because each contains the true distance plus the same clock error [1].",
-{"eq": "ρᵢ = √((x − xᵢ)² + (y − yᵢ)² + (z − zᵢ)²) + c × b", "where": "ρᵢ is the pseudorange to satellite i, (x, y, z) the unknown position of the receiver, (xᵢ, yᵢ, zᵢ) the position of the satellite, c the speed of light, b the unknown clock error of the receiver"},
-"With more than four satellites the equations are solved by least squares, and the solution gives time as well as position [1]. The phone thus obtains from the sky a clock far better than its own. A receiver built for the purpose can hold an oscillator within about 100 nanoseconds of international time [2], and this service, less visible than the map, is used to synchronise other networks.",
-"Three civilian signals are of particular interest. The original one is carried on L1 at 1575.42 MHz, a second civil signal is carried on L2 at 1227.60 MHz, and a newer signal designed for safety of life uses L5 at 1176.45 MHz [1]. The older code advances at 1.023 million steps a second, so one step corresponds to 293 metres of travel, and the receiver has to interpolate to a small fraction of a step. The code on L5 is ten times faster, with a step of 29 metres. A shorter step makes it easier to separate the direct signal from one reflected off a building, the main source of error in cities.",
-"Two frequencies also permit a correction for the ionosphere, the electrically charged upper atmosphere. The delay it causes is inversely proportional to the square of the frequency, so that the delay on L5 is 1.79 times that on L1. For a moderately dense ionosphere the two delays might be 4.9 and 8.7 metres. The difference between the two measurements reveals the total, which can then be removed. The combination has a cost: it multiplies random measurement noise by about 2.6. Correction of a systematic error is purchased with an increase in random error, a trade that recurs throughout the design of instruments."
-]},
-{"heading": "The error budget", "blocks": [
-"Errors in satellite navigation have several independent sources, and the discipline of listing them separately is one of the contributions of the engineering profession to practical reasoning. The table gives conventional values for a receiver using the original civilian code on one frequency.",
-{"table": {"caption": "Conventional error budget for a single-frequency civilian receiver, in metres of range error [3]", "head": ["Source", "Range error (m)", "Square of error (m²)"], "rows": [["Ionosphere", "5", "25.0"], ["Measurement of signal arrival", "3", "9.0"], ["Satellite position (ephemeris)", "2.5", "6.3"], ["Satellite clock", "2", "4.0"], ["Multipath reflection", "1", "1.0"], ["Lower atmosphere (troposphere)", "0.5", "0.3"], ["Combined (root of the sum of squares)", "6.7", "45.5"]]}},
-"Independent errors combine as the square root of the sum of their squares. The effect is that the largest term dominates. The ionosphere contributes more than half of the total in squared terms, while removing the troposphere altogether would improve the result by less than 1 per cent. An engineer reading the table knows immediately where to spend money, and the second civilian frequency is the answer that was adopted.",
-"The range error must then be converted into an error of position, which depends on geometry. If the visible satellites are spread across the sky the spheres intersect at wide angles and the solution is firm. If they lie close together, small errors of range move the intersection a long way. The multiplying factor is called dilution of precision [1, 3]. With a factor of 2, the budget above implies an error of about 13 metres, which agrees with the typical value of about 15 metres given for unaided civilian receivers, although performance under a clear sky is nearer 5 metres [3].",
-"The table does not describe a street between tall buildings, where the error from reflection may be tens of metres and the visible satellites are confined to a strip of sky. Here the phone gains most from other satellite systems, which increase the number of satellites overhead, and from databases of Wi-Fi access points. Consumer devices assisted in this way are described as accurate to about 4.9 metres or better [1]. The figure should be read with its conditions. An accuracy statement without a probability and a description of the surroundings is incomplete.",
-"One term was once deliberately added. Until May 2000 the United States degraded the civilian signal under a policy called Selective Availability, with typical errors of about 50 metres horizontally and 100 metres vertically [3]. The degradation exceeded all the natural terms together, and it was also of limited use, since a receiver at a known location could measure the false error and broadcast a correction [3]. The end of the policy is a rare example of an improvement by roughly a factor of ten obtained by an administrative order."
-]},
-{"heading": "Relativity: a necessary correction, often misdescribed", "blocks": [
-"Two relativistic effects alter the rate of a satellite clock as judged from the ground. Its speed of 3,874 metres per second makes it run slow by about 7.2 microseconds a day. Its height in the Earth's gravitational field makes it run fast by about 45.8 microseconds a day. The net gain is about 38.6 microseconds a day [3]. The clocks are compensated in advance by setting their reference frequency to 10.22999999543 MHz in place of 10.23 MHz [1, 3].",
-"The prediction was tested before the operational system existed. The physicist Neil Ashby records that a caesium clock carried by the experimental satellite NTS-2 in 1977 was first allowed to run without correction. It gained 442.5 parts in 10¹² relative to clocks on the ground, against a prediction of 446.5 parts, an agreement within about 1 per cent [4]. In daily terms the two figures are 38.2 and 38.6 microseconds.",
-"It is often stated that without the correction positions would be wrong by some 11 kilometres after one day. The figure comes from multiplying 38.6 microseconds by the speed of light, which gives 11.6 kilometres, and as an error of range it is correct. But the error would be nearly the same for every satellite, and an error common to all pseudoranges is exactly what the fourth unknown absorbs. The receiver would report a wrong time and a nearly correct position. A remaining error arises because the satellite would be assumed to be where it is at a slightly different moment, but in 38.6 microseconds a satellite moves only about 15 centimetres.",
-"The conclusion is not that relativity can be ignored. Time is one of the products of the system, and a time error growing by 38.6 microseconds a day would make it useless for that purpose. Uncorrected drift would also complicate the comparison of satellites with ground clocks from which orbits and clock corrections are computed. Smaller effects differ between satellites and are therefore not absorbed. For an orbit with an eccentricity of 0.01, the clock rate varies round the orbit and the accumulated effect reaches about 23 nanoseconds, or 7 metres [4]. The rotation of the Earth matters as well: clocks compared by signals sent once round the equator would disagree by 207.4 nanoseconds, equivalent to 62 metres [4]. These corrections are applied routinely.",
-"The example shows how a true statement can acquire a doubtful consequence through repetition. The effect is real, its size is as stated and it has been measured. The popular description of what would happen to a map omits the structure of the calculation."
-]},
-{"heading": "A military system becomes a public utility", "blocks": [
-"Navigation by satellite began with the observation of William Guier and George Weiffenbach at the Applied Physics Laboratory that the Doppler shift of Sputnik's signal in 1957 revealed its orbit. The inverse problem, finding a receiver from a known orbit, led to the Navy's Transit system, first tested in 1960, which gave a position about once an hour [1]. That was adequate for ships and useless for aircraft.",
-"By the early 1970s several American projects offered improvements. The Navy's Timation satellites, first launched in 1967, showed that accurate clocks could be operated in space. The Air Force had studied a system known as 621B since 1963. In September 1973 about a dozen officers met at the Pentagon over the Labor Day weekend and agreed on a combined design, later named Navstar [1]. The programme led by Bradford Parkinson took signal structure mainly from the Air Force work and clocks in medium-height orbits from the Navy's. The first prototype was launched in 1978, initial operation was declared in December 1993 and full operation in April 1995 [1].",
-"The cost through 1994, excluding user equipment, was about 5 billion dollars, and operation cost about 1.84 billion dollars in 2023 [1]. No charge is made to users, and because receivers only listen, none could easily be made. In economic terms the signal is a public good: use by one receiver leaves nothing less for another. The value to phone makers, map publishers and transport firms is supported by a defence appropriation.",
-"Civilian access was a sequence of decisions. After Korean Air Lines Flight 007 strayed into Soviet airspace in 1983 and was shot down with the loss of 269 lives, President Reagan directed that the system be available for civilian use once complete [1]. President Clinton ended deliberate degradation in 2000. Dependence on one country's military system nevertheless troubled others, and Russia, the European Union and China built or completed systems of their own. Modern phones use several at once. The result of political mistrust has been a more robust service for everyone, although all of these signals are extremely weak at the ground and can be blocked or imitated."
-]},
-{"heading": "Biometrics as a statistical decision", "blocks": [
-"A fingerprint or face reader does not establish identity. It compares a new measurement with a stored template, computes a score of similarity and accepts the user if the score exceeds a threshold. Two errors are possible. A false match admits the wrong person, and a false rejection excludes the right one. Lowering the threshold reduces the second and increases the first. No setting eliminates both, and a claim about one is meaningless without the other.",
-"Apple introduced Touch ID in September 2013 with a capacitive sensor of 500 pixels per inch, following its purchase of the sensor company AuthenTec for 356 million dollars in 2012 [10]. Face ID followed on the iPhone X in 2017. It projects over 30,000 infrared dots, photographs the distorted pattern and derives a model of the face in three dimensions [9]. The company gives the probability of a false match with a random person as 1 in 50,000 for the first and 1 in 1,000,000 for the second, and warns that the second does not hold for twins, siblings or young children [9].",
-"These figures suit the task for which they were designed. Face ID requires the passcode after five failed attempts [9], so the chance that a random stranger succeeds is about five in a million. The same accuracy would be quite inadequate for searching a population. If one face were compared with a database of a million others at that rate, the probability of at least one false match would be about 63 per cent.",
-{"eq": "P = 1 − (1 − p)ⁿ", "where": "P is the probability of at least one false match, p the false-match probability of one comparison, n the number of comparisons; for p = 10⁻⁶ and n = 10⁶, P ≈ 0.63"},
-"The distinction between verification, a comparison with one enrolled person, and identification, a search among many, is the most important in the subject. Public argument often confuses them. Unlocking one's own phone and scanning a crowd use related techniques with entirely different error rates and social meaning.",
-"Random strangers are in any case not the principal threat. Within weeks of the introduction of Touch ID, members of the Chaos Computer Club in Germany showed that it could be deceived by a copy made from a photographed fingerprint, though others found the method laborious [10]. In November 2017 the Vietnamese firm Bkav said that it had defeated Face ID with a mask costing about 150 dollars, which required a detailed scan of the owner's face [9]. The published match probabilities say nothing about such deliberate attacks.",
-"The architecture limits the damage from a compromise. Templates are processed and stored in a separate secure part of the chip, are not included in backups and do not leave the device, and a passcode is still required after a restart [11]. The biometric is thus a convenience placed in front of a secret, not a replacement for it. This is prudent, because a passcode can be changed and a finger cannot. American courts have also distinguished the two, generally treating a passcode as testimony and a fingerprint as physical evidence [9]."
-]},
-{"heading": "What the sensors disclose", "blocks": [
-"Sensors chosen for one purpose reveal other things. In 2014 Yan Michalevsky, Dan Boneh and Gabi Nakibly showed that phone gyroscopes respond to sound. The signals contained only frequencies below 200 hertz, but signal processing and machine learning could extract some information about the speaker and the words. At that time neither major operating system required permission for access to the gyroscope, so an application denied the microphone retained a crude substitute [8]. The demonstration was limited, and its importance lay in the principle. A permission system based on the names of components, such as microphone or camera, fails when a component can stand in for another.",
-"The same group found that small calibration errors of accelerometers differ enough between devices to act as a fingerprint of the hardware, in an experiment covering more than 10,000 devices [8]. Imperfections of manufacture, which the first section treated as a nuisance, thus become identifying marks. Reducing the precision or the rate of the data supplied to ordinary applications is an effective remedy at little cost to most uses.",
-"The aggregate can also serve the public. Google's earthquake system uses the accelerometers of stationary Android phones, which report sudden shaking and an approximate location to a server. The server accepts an earthquake only when many reports fit a common source. A study of the years 2021 to 2024 reported an average of 312 detected earthquakes a month, of magnitudes from 1.9 to 7.8, with phones in 98 countries. Among more than 1.5 million survey responses, 85 per cent of recipients of an alert reported having felt shaking, and 36 per cent said that the alert came before it [12].",
-"These results deserve the same scrutiny as any other measurement. Phones are less sensitive than seismometers and compensate by number. The survey was voluntary, and 23 per cent received the alert after the shaking [12], an unavoidable limitation near the source, where strong waves arrive before any warning can be computed and sent. The study was carried out by those who built the system. For countries without a seismic warning network, however, the relevant comparison is with no warning at all."
-]},
-{"heading": "Evidence and debate", "blocks": [
-"Credit for satellite navigation is contested along institutional lines. Parkinson and Ivan Getting of the Aerospace Corporation shared the Draper Prize in 2003, a choice reflecting the Air Force programme. Roger Easton of the Naval Research Laboratory received the National Medal of Technology in 2006, reflecting the Navy's work on clocks and orbits [1]. Each honour is defensible. The operational system combined elements of both, and its creation was as much an administrative achievement as a technical one, since rival services had to accept a single design.",
-"The place of Gladys West illustrates a different problem. West worked as a mathematician at the naval establishment in Dahlgren from 1956 to 1998, managed the processing of radar measurements from the Seasat satellite, and from the mid-1970s programmed detailed models of the shape of the Earth. A technical report of 1986 dealt with processing data from Geosat to improve the accuracy of the geoid, the reference surface of mean sea level [5]. Her contribution was almost unknown to the public until 2018. She received the Prince Philip Medal of the Royal Academy of Engineering in 2021, and died in January 2026 [5].",
-"Popular accounts have since moved from neglect to overstatement, sometimes naming West as an inventor of the system. The careful formulation is that satellite navigation requires an accurate model of the Earth and its gravity field, and that West was one of the people who built such models. A commander at Dahlgren described the contribution as one to \"the accuracy of GPS and the measurement of satellite data\" [5]. How much of the operational model depended on particular reports is a matter for archival study. To insist on this distinction does not diminish the work, and it places West among the large number of specialists whose cumulative effort made the system accurate.",
-"A final debate is about reliance. A phone presents position as a point on a map, orientation as an arrow and identity as an unlocked screen. Behind each is an estimate with an error distribution. Interfaces that display uncertainty, such as the circle drawn round a position, are more honest but are easily ignored. Engineers disagree about how much uncertainty users can usefully be shown. The question becomes serious when the estimate has consequences, as in the dispatch of an ambulance or the evidence in a trial. The methods of this chapter do not settle it, but they indicate what should be asked of any such reading: under what conditions, with what probability, and compared with which alternative."
-]}
-],
-"terms": [
-{"term": "MEMS", "def": "Micro-electromechanical systems: devices with moving mechanical parts of micrometre scale made by semiconductor manufacturing methods."},
-{"term": "Coriolis acceleration", "def": "The sideways acceleration experienced by a moving mass in a rotating frame, equal to twice the product of rotation rate and perpendicular velocity."},
-{"term": "Bias drift", "def": "A slow change in the false reading that a sensor gives when the measured quantity is zero."},
-{"term": "Pseudorange", "def": "The apparent distance to a satellite, consisting of the true distance plus the effect of the receiver's clock error."},
-{"term": "Dilution of precision", "def": "A factor determined by satellite geometry that converts error in range into error in position."},
-{"term": "Multipath", "def": "Error caused by reception of a signal that has been reflected and has therefore travelled further than the direct path."},
-{"term": "Selective Availability", "def": "The deliberate degradation of the civilian GPS signal by the United States, ended in May 2000."},
-{"term": "False-match rate", "def": "The probability that a biometric comparison accepts a sample from the wrong person."},
-{"term": "Geoid", "def": "The surface of equal gravity potential that corresponds to mean sea level, extended beneath the continents."}
-],
-"check": [
-{"q": "Why can a phone not track its position for long from accelerometers alone?", "a": "A constant error in acceleration produces a position error that grows with the square of time", "wrong": ["Accelerometers work only when the phone is stationary", "Accelerometers need a signal from four satellites", "The mass inside the sensor stops moving after one minute"], "why": "An error of only one thousandth of gravity leads to about 18 metres after one minute and about 1.8 kilometres after ten."},
-{"q": "What would be the main effect on a receiver if the net relativistic clock rate were uncorrected but equal for all satellites?", "a": "Most of the error would appear in the computed time, since it is common to all the pseudoranges", "wrong": ["The satellites would leave their orbits", "The receiver would need only three satellites", "The signals would no longer reach the ground"], "why": "The solution includes an unknown common clock error, which absorbs any error shared by all satellites."},
-{"q": "In the conventional error budget, why would removing the troposphere's contribution hardly help?", "a": "Errors combine by squares, so the total is dominated by larger terms such as the ionosphere", "wrong": ["The troposphere affects only military receivers", "The troposphere has no effect on radio signals", "The troposphere is the largest term but cannot be measured"], "why": "Half a metre squared adds 0.25 to a sum of about 45.5, so the root changes by less than 1 per cent."},
-{"q": "Why is a false-match rate of 1 in 1,000,000 good for unlocking a phone but poor for searching a million faces?", "a": "The search makes a million comparisons, so at least one false match is likely", "wrong": ["Databases store only fingerprints", "The rate improves when more people are searched", "Searching requires the subject's passcode"], "why": "With a million independent comparisons at that rate, the probability of at least one false match is about 63 per cent."}
-],
-"discussion": [
-"Should operating systems ask permission for every sensor, or would so many requests make users less careful?",
-"Who should pay for satellite navigation when most of its economic value is civilian and much of it is realised outside the country that funds it?",
-"How should an interface show that a displayed position is an estimate, and when might showing the uncertainty do harm?"
-],
-"sources": [
-{"title": "Global Positioning System", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Global_Positioning_System"},
-{"title": "Time and Frequency from A to Z: G", "publisher": "National Institute of Standards and Technology", "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/time-frequency-z/time-and-frequency-z-g"},
-{"title": "Error analysis for the Global Positioning System", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Error_analysis_for_the_Global_Positioning_System"},
-{"title": "Relativity in the Global Positioning System (Ashby)", "publisher": "Living Reviews in Relativity, 2003, via PubMed Central", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5253894/"},
-{"title": "Gladys West", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Gladys_West"},
-{"title": "MEMS", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/MEMS"},
-{"title": "Vibrating structure gyroscope", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Vibrating_structure_gyroscope"},
-{"title": "Gyrophone and sensor fingerprinting", "publisher": "Stanford University Security Research", "url": "https://crypto.stanford.edu/gyrophone"},
-{"title": "Face ID", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Face_ID"},
-{"title": "Touch ID", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Touch_ID"},
-{"title": "Biometric security (Apple Platform Security)", "publisher": "Apple", "url": "https://support.apple.com/guide/security/biometric-security-sec067eb0c9e/web"},
-{"title": "Android phone network makes an effective early warning system for earthquakes", "publisher": "Physics World, 2025", "url": "https://physicsworld.com/android-phone-network-makes-an-effective-early-warning-system-for-earthquakes/"}
-]
+ "n": 15,
+ "title": "Measuring Motion, Position and Identity: Inertial Sensors, Satellite Navigation and Biometric Decisions",
+ "when": "1960s – today",
+ "abstract": "A smartphone contains several measuring instruments whose individual performance is modest and whose combined performance is remarkable. This chapter asks how far each can be trusted, and why. It first derives the displacements that a micromachined accelerometer and gyroscope must detect, which are smaller than an atom, and shows how small errors in them grow into large errors of position. It then treats satellite navigation as a problem of time measurement, with four unknowns, an error budget and a relativistic clock correction whose practical role is often misdescribed. A section on institutions follows the merging of rival American military projects into one system and its opening to civilian users. Biometric recognition is analysed as a statistical decision with two kinds of error. The final sections consider what sensors disclose without permission, the use of phones as a seismic network, and disagreements about credit for the Global Positioning System.",
+ "sections": [
+  {
+   "heading": "Instruments that measure atomic distances",
+   "blocks": [
+    "The motion sensors in a phone are micro-electromechanical systems, or MEMS: mechanical structures with features of about 1 to 100 micrometres, made by the deposition and etching techniques of the semiconductor industry [6]. An early example was a transistor with a vibrating metal gate, made in 1965 for Harvey Nathanson, and the abbreviation MEMS entered use through a research proposal of 1986 [6]. The methods matured in two forms. Bulk micromachining cuts into the thickness of a silicon wafer. Surface micromachining, developed in the late 1980s, builds thin layers and dissolves the material beneath them to release a movable part. Deep reactive ion etching, which alternates cutting and wall-protecting steps, can produce trenches some fifty times deeper than they are wide [6].",
+    "The first large market was the car. Accelerometers that trigger airbags needed to be cheap, small and dependable, and firms such as Analog Devices industrialised surface micromachining to supply them [6]. The phone inherited a mature component. As with the lithium-ion cell and the CMOS image sensor, a technology paid for by one industry was available at falling cost to another.",
+    "In a typical accelerometer a small mass is suspended on silicon beams. When the chip accelerates, the mass lags and the gap between interleaved fingers, some fixed and some moving, changes. The electronics measure the resulting change in capacitance. The size of the movement follows from the stiffness of the suspension.",
+    {
+     "eq": "x = m × a / k = a / ω₀²",
+     "where": "x is the displacement in metres, m the mass, k the stiffness of the suspension, a the acceleration in metres per second squared, and ω₀ the resonant frequency in radians per second"
+    },
+    "For an illustrative resonance at 5 kilohertz, the full acceleration of gravity moves the mass by 9.9 nanometres. A change of one thousandth of that acceleration, which corresponds to tilting a level phone by about 0.06 degrees, moves it by 0.01 nanometres, a tenth of the diameter of a hydrogen atom. The sensor can detect this because it averages over an area containing very many atoms and measures repeatedly. The equation also states the design compromise: a softer suspension gives a larger signal but a lower resonance, a slower response and greater vulnerability to shock.",
+    "An accelerometer at rest on a table does not read zero. It reads one unit of gravity upwards, the force per unit mass with which the table supports it. In free fall it reads zero. The instrument therefore measures the sum of motion and support against gravity and cannot separate them unaided. This ambiguity is useful for finding which way is down, and it is the origin of the difficulties described in the next section."
+   ]
+  },
+  {
+   "heading": "Rotation, drift and the failure of dead reckoning",
+   "blocks": [
+    "A MEMS gyroscope contains no spinning wheel. A mass is kept vibrating, and when the chip turns, the Coriolis effect produces a small sideways acceleration equal to twice the product of the rotation rate and the velocity of the mass [7]. The sideways vibration is sensed by capacitance, as in the accelerometer.",
+    {
+     "eq": "a_c = 2 × Ω × v",
+     "where": "a_c is the Coriolis acceleration in metres per second squared, Ω the rotation rate in radians per second, v the velocity of the vibrating mass in metres per second"
+    },
+    "Assume a drive frequency of 20 kilohertz and an amplitude of 5 micrometres, values of a reasonable order. The peak velocity is 0.63 metres per second. For a rotation of one degree per second the Coriolis acceleration is 0.022 metres per second squared, about two thousandths of gravity. If the stiffness in the sensing direction were similar to that in the drive direction, the movement would be little more than a millionth of a micrometre. Designers therefore tune the two vibrations close together, so that resonance amplifies the response. The resulting instrument is sensitive but not stable, since temperature and mechanical stress shift the balance, and a slowly changing false rotation, called bias drift, remains.",
+    "Consumer electronics absorbed these devices before phones made them universal. Motion controllers for games, announced in 2008, used multi-axis gyroscopes from InvenSense, and camera stabilisation was another early application [7]. The same component now serves to steady images, to turn the view in games and augmented reality, and to supply short-term orientation for navigation.",
+    "It might be supposed that a phone with accelerometers and gyroscopes could track its position without any outside signal. The arithmetic shows otherwise. Position is obtained from acceleration by adding up twice over time, and a constant error in acceleration grows with the square of the time.",
+    {
+     "eq": "Δx = ½ × b × t²",
+     "where": "Δx is the position error in metres, b a constant acceleration error in metres per second squared, t the time in seconds"
+    },
+    "An error of one thousandth of gravity gives 18 metres after one minute and nearly 1.8 kilometres after ten. An error of orientation is worse. If the phone misjudges the vertical by 0.1 degrees, part of gravity is mistaken for horizontal acceleration, and the error after one minute is about 31 metres. Phones therefore do not navigate in this way. When walking is detected they count steps, multiply by an estimated length and use the heading from the gyroscope and compass. The error then grows with distance and not with the square of time, because each step supplies a fresh reference.",
+    "The general practice of combining instruments is called sensor fusion. A gyroscope is accurate over seconds and drifts over minutes. An accelerometer gives a noisy but unbiased vertical over longer periods. A magnetometer supplies heading but is disturbed by steel and loudspeaker magnets. A barometer detects changes of height, since pressure near sea level falls by about one hectopascal for each 8.3 metres, but also responds to weather. Filters weight each source according to its expected error at each time scale. The strengths are complementary, and the quality of a phone's position or orientation is a property of the combination."
+   ]
+  },
+  {
+   "heading": "Satellite navigation as a measurement of time",
+   "blocks": [
+    "The Global Positioning System rests on at least 24 satellites at a height of about 20,200 kilometres, in six orbital planes inclined at 55 degrees to the equator, each completing an orbit in about 11 hours and 58 minutes [2]. Each carries atomic clocks and transmits its position and the time. A signal travelling at the speed of light takes about 0.07 seconds to arrive from overhead. A receiver that knew the time exactly could convert each delay into a distance and find its position from three satellites.",
+    "A phone does not know the time exactly. An error of one microsecond in its clock corresponds to 300 metres. The solution is to treat the error of the receiver's clock as a fourth unknown and to measure a fourth satellite. The measured quantities are called pseudoranges, because each contains the true distance plus the same clock error [1].",
+    {
+     "eq": "ρᵢ = √((x − xᵢ)² + (y − yᵢ)² + (z − zᵢ)²) + c × b",
+     "where": "ρᵢ is the pseudorange to satellite i, (x, y, z) the unknown position of the receiver, (xᵢ, yᵢ, zᵢ) the position of the satellite, c the speed of light, b the unknown clock error of the receiver"
+    },
+    "With more than four satellites the equations are solved by least squares, and the solution gives time as well as position [1]. The phone thus obtains from the sky a clock far better than its own. A receiver built for the purpose can hold an oscillator within about 100 nanoseconds of international time [2], and this service, less visible than the map, is used to synchronise other networks.",
+    "Three civilian signals are of particular interest. The original one is carried on L1 at 1575.42 MHz, a second civil signal is carried on L2 at 1227.60 MHz, and a newer signal designed for safety of life uses L5 at 1176.45 MHz [1]. The older code advances at 1.023 million steps a second, so one step corresponds to 293 metres of travel, and the receiver has to interpolate to a small fraction of a step. The code on L5 is ten times faster, with a step of 29 metres. A shorter step makes it easier to separate the direct signal from one reflected off a building, the main source of error in cities.",
+    "Two frequencies also permit a correction for the ionosphere, the electrically charged upper atmosphere. The delay it causes is inversely proportional to the square of the frequency, so that the delay on L5 is 1.79 times that on L1. For a moderately dense ionosphere the two delays might be 4.9 and 8.7 metres. The difference between the two measurements reveals the total, which can then be removed. The combination has a cost: it multiplies random measurement noise by about 2.6. Correction of a systematic error is purchased with an increase in random error, a trade that recurs throughout the design of instruments."
+   ]
+  },
+  {
+   "heading": "The error budget",
+   "blocks": [
+    "Errors in satellite navigation have several independent sources, and the discipline of listing them separately is one of the contributions of the engineering profession to practical reasoning. The table gives conventional values for a receiver using the original civilian code on one frequency.",
+    {
+     "table": {
+      "caption": "Conventional error budget for a single-frequency civilian receiver, in metres of range error [3]",
+      "head": [
+       "Source",
+       "Range error (m)",
+       "Square of error (m²)"
+      ],
+      "rows": [
+       [
+        "Ionosphere",
+        "5",
+        "25.0"
+       ],
+       [
+        "Measurement of signal arrival",
+        "3",
+        "9.0"
+       ],
+       [
+        "Satellite position (ephemeris)",
+        "2.5",
+        "6.3"
+       ],
+       [
+        "Satellite clock",
+        "2",
+        "4.0"
+       ],
+       [
+        "Multipath reflection",
+        "1",
+        "1.0"
+       ],
+       [
+        "Lower atmosphere (troposphere)",
+        "0.5",
+        "0.3"
+       ],
+       [
+        "Combined (root of the sum of squares)",
+        "6.7",
+        "45.5"
+       ]
+      ]
+     }
+    },
+    "Independent errors combine as the square root of the sum of their squares. The effect is that the largest term dominates. The ionosphere contributes more than half of the total in squared terms, while removing the troposphere altogether would improve the result by less than 1 per cent. An engineer reading the table knows immediately where to spend money, and the second civilian frequency is the answer that was adopted.",
+    "The range error must then be converted into an error of position, which depends on geometry. If the visible satellites are spread across the sky the spheres intersect at wide angles and the solution is firm. If they lie close together, small errors of range move the intersection a long way. The multiplying factor is called dilution of precision [1, 3]. With a factor of 2, the budget above implies an error of about 13 metres, which agrees with the typical value of about 15 metres given for unaided civilian receivers, although performance under a clear sky is nearer 5 metres [3].",
+    "The table does not describe a street between tall buildings, where the error from reflection may be tens of metres and the visible satellites are confined to a strip of sky. Here the phone gains most from other satellite systems, which increase the number of satellites overhead, and from databases of Wi-Fi access points. Consumer devices assisted in this way are described as accurate to about 4.9 metres or better [1]. The figure should be read with its conditions. An accuracy statement without a probability and a description of the surroundings is incomplete.",
+    "One term was once deliberately added. Until May 2000 the United States degraded the civilian signal under a policy called Selective Availability, with typical errors of about 50 metres horizontally and 100 metres vertically [3]. The degradation exceeded all the natural terms together, and it was also of limited use, since a receiver at a known location could measure the false error and broadcast a correction [3]. The end of the policy is a rare example of an improvement by roughly a factor of ten obtained by an administrative order.",
+    "The difference had commercial meaning. An error of 50 metres or more cannot tell a driver which of two parallel streets the car is in, whereas an error of 5 to 10 metres usually can. Turn-by-turn guidance on an inexpensive receiver became dependable only after the change, and location services on the phone assume it."
+   ]
+  },
+  {
+   "heading": "Relativity: a necessary correction, often misdescribed",
+   "blocks": [
+    "Two relativistic effects alter the rate of a satellite clock as judged from the ground. Its speed of 3,874 metres per second makes it run slow by about 7.2 microseconds a day. Its height in the Earth's gravitational field makes it run fast by about 45.8 microseconds a day. The net gain is about 38.6 microseconds a day [3]. The clocks are compensated in advance by setting their reference frequency to 10.22999999543 MHz in place of 10.23 MHz [1, 3].",
+    "The prediction was tested before the operational system existed. The physicist Neil Ashby records that a caesium clock carried by the experimental satellite NTS-2 in 1977 was first allowed to run without correction. It gained 442.5 parts in 10¹² relative to clocks on the ground, against a prediction of 446.5 parts, an agreement within about 1 per cent [4]. In daily terms the two figures are 38.2 and 38.6 microseconds.",
+    "It is often stated that without the correction positions would be wrong by some 11 kilometres after one day. The figure comes from multiplying 38.6 microseconds by the speed of light, which gives 11.6 kilometres, and as an error of range it is correct. But the error would be nearly the same for every satellite, and an error common to all pseudoranges is exactly what the fourth unknown absorbs. The receiver would report a wrong time and a nearly correct position. A remaining error arises because the satellite would be assumed to be where it is at a slightly different moment, but in 38.6 microseconds a satellite moves only about 15 centimetres.",
+    "The conclusion is not that relativity can be ignored. Time is one of the products of the system, and a time error growing by 38.6 microseconds a day would make it useless for that purpose. Uncorrected drift would also complicate the comparison of satellites with ground clocks from which orbits and clock corrections are computed. Smaller effects differ between satellites and are therefore not absorbed. For an orbit with an eccentricity of 0.01, the clock rate varies round the orbit and the accumulated effect reaches about 23 nanoseconds, or 7 metres [4]. The rotation of the Earth matters as well: clocks compared by signals sent once round the equator would disagree by 207.4 nanoseconds, equivalent to 62 metres [4]. These corrections are applied routinely.",
+    "The example shows how a true statement can acquire a doubtful consequence through repetition. The effect is real, its size is as stated and it has been measured. The popular description of what would happen to a map omits the structure of the calculation."
+   ]
+  },
+  {
+   "heading": "A military system becomes a public utility",
+   "blocks": [
+    "Navigation by satellite began with the observation of William Guier and George Weiffenbach at the Applied Physics Laboratory that the Doppler shift of Sputnik's signal in 1957 revealed its orbit. The inverse problem, finding a receiver from a known orbit, led to the Navy's Transit system, first tested in 1960, which gave a position about once an hour [1]. That was adequate for ships and useless for aircraft.",
+    "By the early 1970s several American projects offered improvements. The Navy's Timation satellites, first launched in 1967, showed that accurate clocks could be operated in space. The Air Force had studied a system known as 621B since 1963. In September 1973 about a dozen officers met at the Pentagon over the Labor Day weekend and agreed on a combined design, later named Navstar [1]. The programme led by Bradford Parkinson took signal structure mainly from the Air Force work and clocks in medium-height orbits from the Navy's. The first prototype was launched in 1978, initial operation was declared in December 1993 and full operation in April 1995 [1].",
+    "The cost through 1994, excluding user equipment, was about 5 billion dollars, and operation cost about 1.84 billion dollars in 2023 [1]. No charge is made to users, and because receivers only listen, none could easily be made. In economic terms the signal is a public good: use by one receiver leaves nothing less for another. The value to phone makers, map publishers and transport firms is supported by a defence appropriation.",
+    "Civilian access was a sequence of decisions. After Korean Air Lines Flight 007 strayed into Soviet airspace in 1983 and was shot down with the loss of 269 lives, President Reagan directed that the system be available for civilian use once complete [1]. President Clinton ended deliberate degradation in 2000. Dependence on one country's military system nevertheless troubled others, and Russia, the European Union and China built or completed systems of their own. Modern phones use several at once. The result of political mistrust has been a more robust service for everyone, although all of these signals are extremely weak at the ground and can be blocked or imitated."
+   ]
+  },
+  {
+   "heading": "Biometrics as a statistical decision",
+   "blocks": [
+    "A fingerprint or face reader does not establish identity. It compares a new measurement with a stored template, computes a score of similarity and accepts the user if the score exceeds a threshold. Two errors are possible. A false match admits the wrong person, and a false rejection excludes the right one. Lowering the threshold reduces the second and increases the first. No setting eliminates both, and a claim about one is meaningless without the other.",
+    "Apple introduced Touch ID in September 2013 with a capacitive sensor of 500 pixels per inch, following its purchase of the sensor company AuthenTec for 356 million dollars in 2012 [10]. Face ID followed on the iPhone X in 2017. It projects over 30,000 infrared dots, photographs the distorted pattern and derives a model of the face in three dimensions [9]. The company gives the probability of a false match with a random person as 1 in 50,000 for the first and 1 in 1,000,000 for the second, and warns that the second does not hold for twins, siblings or young children [9].",
+    "These figures suit the task for which they were designed. Face ID requires the passcode after five failed attempts [9], so the chance that a random stranger succeeds is about five in a million. The same accuracy would be quite inadequate for searching a population. If one face were compared with a database of a million others at that rate, the probability of at least one false match would be about 63 per cent.",
+    {
+     "eq": "P = 1 − (1 − p)ⁿ",
+     "where": "P is the probability of at least one false match, p the false-match probability of one comparison, n the number of comparisons; for p = 10⁻⁶ and n = 10⁶, P ≈ 0.63"
+    },
+    "The distinction between verification, a comparison with one enrolled person, and identification, a search among many, is the most important in the subject. Public argument often confuses them. Unlocking one's own phone and scanning a crowd use related techniques with entirely different error rates and social meaning.",
+    "Random strangers are in any case not the principal threat. Within weeks of the introduction of Touch ID, members of the Chaos Computer Club in Germany showed that it could be deceived by a copy made from a photographed fingerprint, though others found the method laborious [10]. In November 2017 the Vietnamese firm Bkav said that it had defeated Face ID with a mask costing about 150 dollars, which required a detailed scan of the owner's face [9]. The published match probabilities say nothing about such deliberate attacks.",
+    "The architecture limits the damage from a compromise. Templates are processed and stored in a separate secure part of the chip, are not included in backups and do not leave the device, and a passcode is still required after a restart [11]. The biometric is thus a convenience placed in front of a secret, not a replacement for it. This is prudent, because a passcode can be changed and a finger cannot. American courts have also distinguished the two, generally treating a passcode as testimony and a fingerprint as physical evidence [9]."
+   ]
+  },
+  {
+   "heading": "What the sensors disclose",
+   "blocks": [
+    "Sensors chosen for one purpose reveal other things. In 2014 Yan Michalevsky, Dan Boneh and Gabi Nakibly showed that phone gyroscopes respond to sound. The signals contained only frequencies below 200 hertz, but signal processing and machine learning could extract some information about the speaker and the words. At that time neither major operating system required permission for access to the gyroscope, so an application denied the microphone retained a crude substitute [8]. The demonstration was limited, and its importance lay in the principle. A permission system based on the names of components, such as microphone or camera, fails when a component can stand in for another.",
+    "The same group found that small calibration errors of accelerometers differ enough between devices to act as a fingerprint of the hardware, in an experiment covering more than 10,000 devices [8]. Imperfections of manufacture, which the first section treated as a nuisance, thus become identifying marks. Reducing the precision or the rate of the data supplied to ordinary applications is an effective remedy at little cost to most uses.",
+    "The aggregate can also serve the public. Google's earthquake system uses the accelerometers of stationary Android phones, which report sudden shaking and an approximate location to a server. The server accepts an earthquake only when many reports fit a common source. A study of the years 2021 to 2024 reported an average of 312 detected earthquakes a month, of magnitudes from 1.9 to 7.8, with phones in 98 countries. Among more than 1.5 million survey responses, 85 per cent of recipients of an alert reported having felt shaking, and 36 per cent said that the alert came before it [12].",
+    "These results deserve the same scrutiny as any other measurement. Phones are less sensitive than seismometers and compensate by number. The survey was voluntary, and 23 per cent received the alert after the shaking [12], an unavoidable limitation near the source, where strong waves arrive before any warning can be computed and sent. The study was carried out by those who built the system. For countries without a seismic warning network, however, the relevant comparison is with no warning at all."
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "Credit for satellite navigation is contested along institutional lines. Parkinson and Ivan Getting of the Aerospace Corporation shared the Draper Prize in 2003, a choice reflecting the Air Force programme. Roger Easton of the Naval Research Laboratory received the National Medal of Technology in 2006, reflecting the Navy's work on clocks and orbits [1]. Each honour is defensible. The operational system combined elements of both, and its creation was as much an administrative achievement as a technical one, since rival services had to accept a single design.",
+    "The place of Gladys West illustrates a different problem. West worked as a mathematician at the naval establishment in Dahlgren from 1956 to 1998, managed the processing of radar measurements from the Seasat satellite, and from the mid-1970s programmed detailed models of the shape of the Earth. A technical report of 1986 dealt with processing data from Geosat to improve the accuracy of the geoid, the reference surface of mean sea level [5]. Her contribution was almost unknown to the public until 2018. She received the Prince Philip Medal of the Royal Academy of Engineering in 2021, and died in January 2026 [5].",
+    "Popular accounts have since moved from neglect to overstatement, sometimes naming West as an inventor of the system. The careful formulation is that satellite navigation requires an accurate model of the Earth and its gravity field, and that West was one of the people who built such models. A commander at Dahlgren described the contribution as one to \"the accuracy of GPS and the measurement of satellite data\" [5]. How much of the operational model depended on particular reports is a matter for archival study. To insist on this distinction does not diminish the work, and it places West among the large number of specialists whose cumulative effort made the system accurate.",
+    "A final debate is about reliance. A phone presents position as a point on a map, orientation as an arrow and identity as an unlocked screen. Behind each is an estimate with an error distribution. Interfaces that display uncertainty, such as the circle drawn round a position, are more honest but are easily ignored. Engineers disagree about how much uncertainty users can usefully be shown. The question becomes serious when the estimate has consequences, as in the dispatch of an ambulance or the evidence in a trial. The methods of this chapter do not settle it, but they indicate what should be asked of any such reading: under what conditions, with what probability, and compared with which alternative."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "MEMS",
+   "def": "Micro-electromechanical systems: devices with moving mechanical parts of micrometre scale made by semiconductor manufacturing methods."
+  },
+  {
+   "term": "Coriolis acceleration",
+   "def": "The sideways acceleration experienced by a moving mass in a rotating frame, equal to twice the product of rotation rate and perpendicular velocity."
+  },
+  {
+   "term": "Bias drift",
+   "def": "A slow change in the false reading that a sensor gives when the measured quantity is zero."
+  },
+  {
+   "term": "Pseudorange",
+   "def": "The apparent distance to a satellite, consisting of the true distance plus the effect of the receiver's clock error."
+  },
+  {
+   "term": "Dilution of precision",
+   "def": "A factor determined by satellite geometry that converts error in range into error in position."
+  },
+  {
+   "term": "Multipath",
+   "def": "Error caused by reception of a signal that has been reflected and has therefore travelled further than the direct path."
+  },
+  {
+   "term": "Selective Availability",
+   "def": "The deliberate degradation of the civilian GPS signal by the United States, ended in May 2000."
+  },
+  {
+   "term": "False-match rate",
+   "def": "The probability that a biometric comparison accepts a sample from the wrong person."
+  },
+  {
+   "term": "Geoid",
+   "def": "The surface of equal gravity potential that corresponds to mean sea level, extended beneath the continents."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why can a phone not track its position for long from accelerometers alone?",
+   "a": "A constant error in acceleration produces a position error that grows with the square of time",
+   "wrong": [
+    "Accelerometers work only when the phone is stationary",
+    "Accelerometers need a signal from four satellites",
+    "The mass inside the sensor stops moving after one minute"
+   ],
+   "why": "An error of only one thousandth of gravity leads to about 18 metres after one minute and about 1.8 kilometres after ten."
+  },
+  {
+   "q": "What would be the main effect on a receiver if the net relativistic clock rate were uncorrected but equal for all satellites?",
+   "a": "Most of the error would appear in the computed time, since it is common to all the pseudoranges",
+   "wrong": [
+    "The satellites would leave their orbits",
+    "The receiver would need only three satellites",
+    "The signals would no longer reach the ground"
+   ],
+   "why": "The solution includes an unknown common clock error, which absorbs any error shared by all satellites."
+  },
+  {
+   "q": "In the conventional error budget, why would removing the troposphere's contribution hardly help?",
+   "a": "Errors combine by squares, so the total is dominated by larger terms such as the ionosphere",
+   "wrong": [
+    "The troposphere affects only military receivers",
+    "The troposphere has no effect on radio signals",
+    "The troposphere is the largest term but cannot be measured"
+   ],
+   "why": "Half a metre squared adds 0.25 to a sum of about 45.5, so the root changes by less than 1 per cent."
+  },
+  {
+   "q": "Why is a false-match rate of 1 in 1,000,000 good for unlocking a phone but poor for searching a million faces?",
+   "a": "The search makes a million comparisons, so at least one false match is likely",
+   "wrong": [
+    "Databases store only fingerprints",
+    "The rate improves when more people are searched",
+    "Searching requires the subject's passcode"
+   ],
+   "why": "With a million independent comparisons at that rate, the probability of at least one false match is about 63 per cent."
+  }
+ ],
+ "discussion": [
+  "Should operating systems ask permission for every sensor, or would so many requests make users less careful?",
+  "Who should pay for satellite navigation when most of its economic value is civilian and much of it is realised outside the country that funds it?",
+  "How should an interface show that a displayed position is an estimate, and when might showing the uncertainty do harm?"
+ ],
+ "sources": [
+  {
+   "title": "Global Positioning System",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Global_Positioning_System"
+  },
+  {
+   "title": "Time and Frequency from A to Z: G",
+   "publisher": "National Institute of Standards and Technology",
+   "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/time-frequency-z/time-and-frequency-z-g"
+  },
+  {
+   "title": "Error analysis for the Global Positioning System",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Error_analysis_for_the_Global_Positioning_System"
+  },
+  {
+   "title": "Relativity in the Global Positioning System (Ashby)",
+   "publisher": "Living Reviews in Relativity, 2003, via PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5253894/"
+  },
+  {
+   "title": "Gladys West",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gladys_West"
+  },
+  {
+   "title": "MEMS",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/MEMS"
+  },
+  {
+   "title": "Vibrating structure gyroscope",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vibrating_structure_gyroscope"
+  },
+  {
+   "title": "Gyrophone and sensor fingerprinting",
+   "publisher": "Stanford University Security Research",
+   "url": "https://crypto.stanford.edu/gyrophone"
+  },
+  {
+   "title": "Face ID",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Face_ID"
+  },
+  {
+   "title": "Touch ID",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Touch_ID"
+  },
+  {
+   "title": "Biometric security (Apple Platform Security)",
+   "publisher": "Apple",
+   "url": "https://support.apple.com/guide/security/biometric-security-sec067eb0c9e/web"
+  },
+  {
+   "title": "Android phone network makes an effective early warning system for earthquakes",
+   "publisher": "Physics World, 2025",
+   "url": "https://physicsworld.com/android-phone-network-makes-an-effective-early-warning-system-for-earthquakes/"
+  }
+ ]
 }

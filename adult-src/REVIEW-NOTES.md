@@ -140,6 +140,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - internet 09: "about 6,000" worm infections is stated as fact; the 1989 GAO report found no official count, and a Harvard researcher estimated 1,000-3,000.
 - internet 09: AOL's Usenet access: Wikipedia pages conflict (September 1993 or March 1994).
 - internet 12: Archie's 1990 date is the public release; Wikipedia also gives 1986.
+- smartphone 15: says GPS positions would drift 10-11 km a day without the relativity correction; that is really a range/clock error shared by all satellites, which the receiver's clock term mostly absorbs (the writer's reasoning, no source states it). The outline's keyFacts repeat the claim.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -395,3 +396,6 @@ Reported by the writers. Nothing here has been confirmed yet.
 - internet 09: source 5 (ee.lbl.gov, Jacobson paper) timed out on the last link check; it passed earlier. Recheck before release.
 - internet 10: 1990 budget currency (assumed Swiss francs).
 - internet 12: Google appeals status is as of early 2026. (Brin and Page's storage table was compared with the paper and matches.)
+- smartphone 14: photon counts and other worked figures are the writer's calculations from assumed values stated in the text.
+- smartphone 15: MEMS displacements are illustrative; "Labor Day 1973, about a dozen officers" comes from Wikipedia only; the GPS relativity explanation is the writer's reasoning, so check it.
+- smartphone 16: only 3 of 8 sources are non-Wikipedia; the M-Pesa studies (Suri and Jack; Bateman) are cited through Wikipedia; recheck the 2026 status of Epic v. Apple.

@@ -1,0 +1,274 @@
+{
+ "n": 16,
+ "title": "The Application Store as an Institution: Platform Economics, Private Regulation and Mobile Money",
+ "when": "2007 – today",
+ "abstract": "In 2008 the phone acquired a market for software run by the firms that made its operating system. This chapter asks what kind of institution that market is. It treats the application store as a two-sided platform, in which users and developers attract one another, and as a private regulator, which decides what may be sold and on what terms. The analysis covers the economics of entry, the commission and its reform, security review and its known failures, and the litigation between Epic Games and Apple, where a rule against telling customers about other prices proved more vulnerable in law than the commission itself. Kenya's M-Pesa supplies a contrast: a service of comparable social importance that needed neither a smartphone nor a store, and whose measured effect on poverty is disputed. The chapter concludes that the central questions, about market definition, fair fees and the price of security, are not settled by the evidence available.",
+ "sections": [
+  {
+   "heading": "A market with an owner",
+   "blocks": [
+    "Apple opened its App Store on 10 July 2008 with about 500 applications, of which 125 were free. There were 10 million downloads in the first weekend, 100 million by September and a billion by 24 April 2009 [1]. Google announced Android Market in August 2008 and opened it to users on 22 October. Payment for applications was added in February 2009, and the store was renamed Google Play in March 2012, when it was merged with shops for music, films and books [5].",
+    "The timing of the opening was tied to the sale of hardware. Apple announced the store on the day before the iPhone 3G went on sale, describing more than 500 native applications, over 125 of them free, with purchases charged to the account that customers already used for music [8]. Two assets were thus in place before the first application was sold: a stock of customers whose payment details were on file, and a new device to which the store gave a reason for purchase. Neither was available to an independent software shop.",
+    "Software for mobile devices had been sold before, through network operators, by independent websites and by transfer from a computer. What changed was the combination of functions in one place. The store held the catalogue, took payment, delivered the file, installed it, supplied updates and removed it if necessary. For the developer it replaced negotiation with many operators by one contract and one technical standard. For the user it reduced a procedure of some difficulty to a single action.",
+    "The combination also created a new position of power. A shopping street has many landlords, and a shopkeeper refused by one can approach another. On the iPhone, for most of its history, there was one landlord, who had also built the city, wrote its by-laws and kept some of the shops. On Android a user could install software from elsewhere by changing a setting, although the store supplied with the phone retained a strong advantage.",
+    "Three descriptions of this arrangement compete. In the first it is a shop, free to choose its stock and its margin. In the second it is a piece of infrastructure, whose owner should serve all on fair terms. In the third it is part of a product, the phone, whose controlled environment is one of the features that the buyer has chosen. Each description contains some truth, and much of the legal argument reviewed below consists of selecting one and excluding the others."
+   ]
+  },
+  {
+   "heading": "Two sides and one intermediary",
+   "blocks": [
+    "Economists classify the store as a two-sided market: an intermediary connects two groups, each of which benefits from the presence of the other. The theory was developed by Jean-Charles Rochet and Jean Tirole and, separately, by Geoffrey Parker and Marshall Van Alstyne [7]. Payment cards, which connect shoppers and merchants, are the standard example. In such a market the level of the total charge matters, but so does its division. A platform often serves one group free or at a loss, because its presence is what the other group pays for [7].",
+    "The influence of each group on the other is called a cross-side network effect. More users make it worthwhile to write applications, and more applications make the phone more useful. The process reinforces itself and favours a small number of large platforms. Two features moderate it. Developers can publish on several platforms, a practice known as multihoming, although each version adds cost. Users seldom carry two phones, and where it is costly to belong to several platforms, markets tend to be more concentrated [7]. The result is an asymmetry. A platform can be the only route to its own users even if it has a strong rival in the market for phones.",
+    "A simple model of entry shows how the commission acts on the developer's side. Suppose that an application costs a fixed sum to create and earns a certain revenue per download before commission.",
+    {
+     "eq": "N_min = F / ((1 − τ) × r)",
+     "where": "N_min is the number of downloads needed to recover the cost, F the fixed cost of development, τ the commission rate, r the average revenue per download before commission"
+    },
+    "With an assumed cost of 50,000 dollars and revenue of 0.70 dollars per download, a commission of 30 per cent requires about 102,000 downloads to break even, and one of 15 per cent about 84,000. The lower rate reduces the threshold by about 18 per cent. Projects just below the old threshold become worthwhile. Those far below it do not, and those far above it were profitable in either case. The commission therefore has its greatest effect on marginal entrants, and the size of that effect depends on how many projects lie near the margin, which is not directly observable.",
+    "The model also shows why the harm from a high commission is hard to demonstrate. Applications that were never written leave no trace. Conversely, a platform can point to very large numbers of applications as proof that entry is easy, although the number of entrants says little about their income or about the ideas that were abandoned."
+   ]
+  },
+  {
+   "heading": "Growth, abundance and the problem of attention",
+   "blocks": [
+    {
+     "table": {
+      "caption": "Reported number of applications available in the two main stores [1, 5]",
+      "head": [
+       "Date",
+       "Apple App Store",
+       "Google Play (Android Market until 2012)"
+      ],
+      "rows": [
+       [
+        "July to September 2008",
+        "500, rising to 3,000",
+        "not yet open"
+       ],
+       [
+        "March 2009",
+        "not given",
+        "2,300"
+       ],
+       [
+        "October 2010",
+        "not given",
+        "100,000"
+       ],
+       [
+        "October 2011",
+        "not given",
+        "500,000"
+       ],
+       [
+        "July 2013",
+        "not given",
+        "1 million"
+       ],
+       [
+        "2017",
+        "2.2 million (January)",
+        "over 3.5 million (December)"
+       ],
+       [
+        "2024",
+        "1.96 million",
+        "about 1.7 million after removals"
+       ]
+      ]
+     }
+    },
+    "Between March 2009 and October 2010 the Android catalogue grew from 2,300 to 100,000 entries. That is a factor of 43 in 19 months, equivalent to doubling every three and a half months. Such a rate cannot last, and neither store's total has grown steadily since 2017. Apple's count fell for the first time in that year, as old applications were removed, and Google began a large removal in 2024 [1, 5]. Published figures for Google Play after the removal do not agree with one another, partly because the number changes quickly and is estimated by outside observers.",
+    "Abundance changes the nature of scarcity. A person who gave five seconds to each of 1.96 million applications would need about 113 days without sleep to see them all. What is scarce is a place in the search results or on the front page, and the owner of the store controls both. Apple began to sell advertisements in its search results in the United States in 2016 and extended the practice to other countries in 2017 [1]. From that time a developer might pay for visibility as well as paying a share of revenue. The two charges are formally separate and economically related.",
+    "The number of applications is therefore a poor measure of variety or value. It counts abandoned programs, near copies and customised versions of the same template. Downloads are little better, since a program may be installed and never opened. The measures that would matter most, such as the distribution of income among developers and the share of time spent in the leading applications, are known best to the platforms, which publish what they choose. Independent researchers can sample the catalogue but not the accounts."
+   ]
+  },
+  {
+   "heading": "The commission and its reform",
+   "blocks": [
+    "The original division of revenue gave 70 per cent to the developer and 30 per cent to Apple. From 2016 the share taken from a subscription fell to 15 per cent after its first year. In December 2020 Apple introduced a rate of 15 per cent for developers earning less than one million dollars a year through the store. Membership of the developer programme costs 99 dollars a year [1]. Google's charges have followed a similar path, with a reduction to 15 per cent for long-running subscriptions from January 2018 [5].",
+    "For a small seller the fixed fee and the percentage act differently. An application sold at 0.99 dollars returned 0.69 dollars to its developer at the original rate, so the first 143 sales in a year paid only for membership. The fixed fee discourages trivial or malicious submissions but is negligible for a business. The percentage is unimportant to a hobbyist and is the largest single cost for some successful firms.",
+    "The amounts paid out are large. Apple stated that developers had received over 70 billion dollars by June 2017 and over 320 billion by 2023 [1]. Such statements need careful reading. A payment to developers is the part remaining after commission. The wider figures sometimes quoted for sales through the store's ecosystem, including 1.3 trillion dollars for 2024 [1], count goods and services on which no commission is charged, for example purchases made in a retailer's application. They measure the activity that passes through phones and not the income of software authors.",
+    "What does the commission pay for? The platforms list hosting, payment, review, development tools and access to customers. The first two have market prices far below 30 per cent. The remainder is a payment for the platform itself, which was expensive to create and which developers use. No accounting rule states how that contribution should be divided, because the value is produced jointly: the phone is worth less without applications and the applications are worth nothing without the phone. Nor does the uniformity of the 30 per cent rate prove either fairness or collusion. It may have been a convenient convention that no firm had a reason to disturb.",
+    "The timing of the reductions is nevertheless suggestive. The special rate for small developers was announced a few months after litigation began in August 2020 [1, 2]. It applied to many developers but, because revenue is concentrated in a few large sellers, to a much smaller part of the total income. A reform of this design removes the most sympathetic complainants at modest cost. This is an inference from the structure of the change and not a statement of documented motive."
+   ]
+  },
+  {
+   "heading": "Review as private regulation",
+   "blocks": [
+    "Submission to a store is followed by examination against published rules covering safety, content, payment and design. The function resembles licensing by a public authority, but there is no legislature, and appeal lies in the first instance to the same body. The arrangement has practical merits. Decisions are quick by the standards of public administration, the rules can change within weeks, and one refusal protects all users at once.",
+    "Its failures are also well documented. In March 2011 a group of 58 malicious applications known as DroidDream was found in Android Market, affecting about 260,000 devices. Google introduced an automatic scanner called Bouncer in February 2012, and within months researchers showed that a test program could evade it and remain in the store for more than two weeks. Later cases included a family discovered in 2021 that had reached more than 10 million devices [5]. In 2017 Google reported the removal of over 700,000 applications for breach of its rules, 70 per cent more than in the previous year [5].",
+    "These numbers permit two readings. A large number of removals may show vigilance or a flood of abuse that had passed the first examination. Neither can be calculated from the removals alone, since the relevant ratio is of harmful programs that reached users to all installations. The same difficulty was met with battery recalls in Chapter 13: a count of failures means little without a denominator.",
+    "Technical design carries at least as much of the burden as review. Each application runs in a restricted area of its own, called a sandbox, and must ask before using the camera, the microphone or the user's position. The operating system enforces these limits whether the program came from a store or not. This matters for the policy argument. If most protection comes from the operating system, opening the phone to other stores costs less security than the platforms suggest. If most comes from review and from the ability to withdraw a program everywhere, the cost is greater. The balance differs by type of threat. A sandbox can stop a program from reading another's files, but it cannot stop a fraudulent program from persuading its user to hand over money.",
+    "Privacy offers a test of the claim that stricter control gives a better result. Konrad Kollnig and colleagues examined about 24,000 applications for the two systems, dating from 2020. They found tracking by third parties and sharing of unique identifiers to be common in both, including in applications intended for children. Applications for children on Apple's system contained less advertising-related tracking but more often sought access to location. The authors concluded that neither platform was clearly better than the other for privacy [6]. The data precede later changes to Apple's rules, so the result describes a moment and not a permanent condition."
+   ]
+  },
+  {
+   "heading": "Epic Games against Apple and Google",
+   "blocks": [
+    "On 13 August 2020 Epic Games altered its game Fortnite so that players could buy its currency directly at a discount of 20 per cent, avoiding the stores' payment systems. Apple and Google removed the game within hours, and Epic sued both on the same day [2]. The breach of contract was deliberate and was intended to produce a case.",
+    "The arithmetic explains why direct payment was attractive to both parties to the sale. On a purchase of 10 dollars through the store at 30 per cent, the developer received 7.00 dollars. At a direct price of 8 dollars, and assuming a card-processing charge of 2.9 per cent plus 30 cents, the developer received about 7.47 dollars. Buyer and seller both gained, and the platform lost 3 dollars. A platform can prevent this only by forbidding the alternative or by ensuring that customers do not hear of it.",
+    "The case against Apple was tried without a jury in May 2021 before Judge Yvonne Gonzalez Rogers. Much depended on the definition of the market. Apple argued for all video games, a market in which its share was modest. Epic argued for the distribution of applications on Apple's own devices, in which Apple's share was complete by definition. The judge rejected both and chose digital mobile gaming transactions, in which Apple had over 55 per cent. On that basis she found substantial market power and very high profit margins, but not an unlawful monopoly [2].",
+    "Apple prevailed on nine of the ten counts, and Epic was ordered to pay about 3.6 million dollars for the commission it had withheld. On the tenth count, under Californian law on unfair competition, the judge ruled against provisions that prevented developers from informing customers of other ways to pay. The Ninth Circuit largely affirmed the decision in April 2023, and the Supreme Court declined to hear either side in January 2024 [2].",
+    "The sequel showed how much depends on the detail of a remedy. Apple allowed external links but charged 27 per cent on purchases made within seven days of following one, and showed users a warning [2]. Under the same assumed card charge, a developer selling at 10 dollars through a link would keep 6.71 dollars, less than the 7.00 dollars obtained inside the store.",
+    {
+     "eq": "K = P × (1 − τ − c) − f",
+     "where": "K is the sum kept by the developer, P the price, τ the platform's commission, c the card-processing percentage, f the fixed processing charge; for P = 10, τ = 0.27, c = 0.029 and f = 0.30, K = 6.71"
+    },
+    "Permission had been granted in a form that no rational seller would use. In April 2025 the judge found that Apple had wilfully failed to comply, barred it from collecting fees on such purchases and referred the matter to federal prosecutors. Fortnite returned to the American store on 20 May 2025. In May 2026 the Supreme Court refused to suspend the proceedings on what share Apple might properly charge, but agreed to hear the question of contempt [2]. The final position was therefore unresolved when this chapter was written."
+   ]
+  },
+  {
+   "heading": "Rules made in advance: the European approach",
+   "blocks": [
+    "Competition law in its traditional form acts after the event. A complaint is made, a market is defined, conduct is examined and a remedy is ordered, by which time the industry may have changed. The Fortnite dispute was in its sixth year in 2026. The European Union's Digital Markets Act of 2022 takes a different route. It imposes specific duties on very large platforms without requiring proof of harm in each instance. In January 2024 Apple announced that it would permit other application stores and other browser engines in the Union [1].",
+    "On 23 April 2025 the European Commission found that Apple had breached its obligation to allow developers to steer customers to other offers and imposed a fine of 500 million euros. On the same day it fined Meta 200 million euros under a different provision [4]. The decision against Apple and the American finding of contempt fell within the same month and concerned the same type of conduct, although they rested on different laws.",
+    "The convergence is notable. Neither system began by fixing a price. Both concentrated on information, that is, on the right of a seller to tell a customer that the product is available elsewhere for less. The preference has a practical reason. A court or regulator that sets a commission must decide what a platform is worth, and has to revise the answer as conditions change. A rule permitting communication leaves the price to be found by competition. Its weakness is that the platform still controls the screen on which the communication takes place, as the American episode demonstrated.",
+    "Rules made in advance have their own costs. They must be general enough to cover several firms and specific enough to be enforced. They may discourage useful integration, or fix in law the structure of an industry at one date. Whether they lead to lower prices for users is an empirical question on which the evidence is still thin, because the alternative stores are recent and small. A reasonable evaluation would compare prices, the entry of new developers and the incidence of fraud before and after the change, in Europe and elsewhere."
+   ]
+  },
+  {
+   "heading": "M-Pesa: a platform without a smartphone",
+   "blocks": [
+    "The most studied mobile service in development economics owes nothing to application stores. M-Pesa was tested in Kenya from October 2005 by Safaricom and Vodafone with support from a fund of the British Department for International Development, and was launched commercially in March 2007. A customer hands cash to an agent, usually a small shop, and receives a balance recorded against a telephone number. The balance is sent to another person by a menu or text message protected by a secret number, and that person can withdraw cash from another agent [3]. By 2012 about 17 million accounts had been registered in Kenya [3].",
+    "The critical asset was the network of agents. Software to transfer a balance is simple, but the exchange of cash for electronic value has to take place near the customer, and existing sellers of prepaid airtime were already there. The system is a two-sided market of a second kind, since customers want many agents and agents want many customers. It also required the agents to hold sufficient cash and balance, a problem of logistics more than of computing. The service did poorly where such conditions were missing: operations in India and Albania were closed, and in South Africa the number of subscribers remained far below projections [3].",
+    "The technical modesty of the service was an advantage. A text menu worked on the cheapest telephone, needed no data connection and could be used by people who had never owned a computer. An application store would have excluded most of the intended customers in 2007. The comparison is a caution against treating the smartphone as the necessary starting point of mobile services. In Kenya the institution came first, and more elaborate products, including savings, loans and payments to merchants, were added to it later [3].",
+    "Fees show the limits of inclusion. In tariffs quoted for Kenya, withdrawing 300 shillings cost 29, or nearly 10 per cent, while withdrawing 70,000 shillings cost at most 330, or about 0.5 per cent [3]. A charge with a large fixed element bears most heavily on small transactions, which are those of the poor. In 2013 the Gates Foundation observed that a transfer of 1.50 dollars cost 0.30 dollars in Kenya, where one firm dominated, and about a tenth of that in Tanzania, where several competed [3]. The debate about fees and market power is thus not confined to rich countries or to smartphones.",
+    "The question of whether M-Pesa reduced poverty is a model of a scholarly dispute. In 2016 Tavneet Suri and William Jack reported in the journal Science that access to the service had raised consumption per person, and estimated that it had lifted about 194,000 households, or 2 per cent of Kenyan households, out of poverty, with effects associated with women moving into small businesses [3]. The difficulty of any such study is to say what would have happened otherwise. Agents were not distributed at random, and places that obtained them early may have differed in ways that also affected income.",
+    "In 2019 Milford Bateman, Maren Duvendack and Nicholas Loubere criticised the work for flaws of method and for omissions, including the failure of businesses and the loss of local spending power through fees [3]. The two sides ask partly different questions. One estimates the average effect of access on households, and the other considers effects on the local economy as a whole. That the service is useful to its customers is shown by its use. That it reduces poverty on a large scale is a stronger claim, and rests on assumptions about which informed specialists disagree."
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "Four disagreements run through this chapter. The first is about market definition, and it determines nearly everything else in competition law. If the relevant market is the sale of phones, buyers can choose between systems and discipline each. If it is the sale of software to people who already own a phone, there is no such discipline until the phone is replaced. Economists differ over how far buyers consider the price of applications when they choose a phone. If they do so seldom, competition for the phone does not control prices in the store.",
+    "The second concerns the source of success. Platforms argue that control created the trust on which the market was built, and developers that their products made the phones worth buying. The history offers support for both but no experiment that would separate them. Android, with looser control, grew to a catalogue at least as large as Apple's and also suffered prominent cases of malicious software [5]. The comparison is imperfect, because the two differed in price, geography and number of manufacturers as well as in the strictness of their rules.",
+    "The third is about evidence itself. Figures for downloads, payments and removals come largely from the platforms. Litigation has been one of the few processes able to compel disclosure. A policy that relies on independent evaluation therefore needs a right of access to data as well as economists to study it.",
+    "The fourth is whether the store is a permanent form. It arose from a particular situation in 2008, when phones were weak, connections slow and users unaccustomed to installing software. Web applications, which run in a browser without a store, were available from the beginning and have improved, but they remain dependent on the browser that the platform permits. Whether distribution moves away from the store will depend less on technology than on who controls the defaults, the payment system and the warnings that a user sees. These are institutional matters, and they were decided differently in Europe, in the United States and in Kenya."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Two-sided market",
+   "def": "A market in which an intermediary serves two distinct groups, each of which benefits from the participation of the other."
+  },
+  {
+   "term": "Cross-side network effect",
+   "def": "The change in value to members of one group when the number of members of the other group changes."
+  },
+  {
+   "term": "Multihoming",
+   "def": "Participation by the same user or supplier in several competing platforms."
+  },
+  {
+   "term": "Commission",
+   "def": "The percentage of a sale retained by the platform before payment to the developer."
+  },
+  {
+   "term": "Anti-steering rule",
+   "def": "A contractual term that prevents a seller from telling customers about cheaper or alternative ways to buy."
+  },
+  {
+   "term": "Sandbox",
+   "def": "A restricted environment in which the operating system confines a program and controls its access to data and hardware."
+  },
+  {
+   "term": "Market definition",
+   "def": "The determination in competition law of which products and sellers are close enough substitutes to be considered together."
+  },
+  {
+   "term": "Mobile money",
+   "def": "Electronic value recorded against a telephone number and exchangeable for cash through agents."
+  }
+ ],
+ "check": [
+  {
+   "q": "Which part of Apple's conduct was found unlawful in the 2021 judgment in Epic Games v. Apple?",
+   "a": "Provisions that stopped developers from informing customers of other ways to pay",
+   "wrong": [
+    "The existence of any commission",
+    "The sale of games by Apple's competitors",
+    "The use of a single design for the iPhone"
+   ],
+   "why": "Apple prevailed on nine of ten counts, but the anti-steering provisions were found to breach Californian law on unfair competition."
+  },
+  {
+   "q": "Why did a 27 per cent charge on external links leave developers little reason to use them?",
+   "a": "Card-processing costs added to the charge made the total higher than the 30 per cent taken in the store",
+   "wrong": [
+    "Customers were legally forbidden to follow the links",
+    "The charge applied only to free applications",
+    "The links worked only in Europe"
+   ],
+   "why": "In the worked example the developer kept 6.71 dollars of 10 through a link, against 7.00 dollars inside the store."
+  },
+  {
+   "q": "What was the critical asset in the operation of M-Pesa?",
+   "a": "A dense network of agents who exchanged cash for electronic value",
+   "wrong": [
+    "A store with many applications",
+    "Phones with touchscreens",
+    "A chain of bank branches owned by the state"
+   ],
+   "why": "Transferring a balance is technically simple, while exchanging cash near the customer requires local agents with enough cash and balance."
+  },
+  {
+   "q": "What did the 2021 comparison of about 24,000 applications conclude about privacy?",
+   "a": "Neither of the two platforms was clearly better than the other",
+   "wrong": [
+    "Tracking occurred only on Android",
+    "Applications for children contained no tracking",
+    "Review had removed all sharing of identifiers"
+   ],
+   "why": "Tracking and the sharing of identifiers were common on both systems, including in applications for children."
+  }
+ ],
+ "discussion": [
+  "How could a regulator determine a fair commission when the value of phones and applications is produced jointly?",
+  "If opening phones to other stores increased both competition and fraud, how should the two effects be weighed?",
+  "What evidence would persuade a sceptic that a mobile money service had reduced poverty and had not simply arrived in places that were already improving?"
+ ],
+ "sources": [
+  {
+   "title": "App Store (Apple)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/App_Store_(Apple)"
+  },
+  {
+   "title": "Epic Games v. Apple",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Epic_Games_v._Apple"
+  },
+  {
+   "title": "M-Pesa",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/M-Pesa"
+  },
+  {
+   "title": "Commission finds Apple and Meta in breach of the Digital Markets Act",
+   "publisher": "European Commission, 2025",
+   "url": "https://digital-markets-act.ec.europa.eu/commission-finds-apple-and-meta-breach-digital-markets-act-2025-04-23_en"
+  },
+  {
+   "title": "Google Play",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Google_Play"
+  },
+  {
+   "title": "Are iPhones Really Better for Privacy? Comparative Study of iOS and Android Apps (Kollnig and others)",
+   "publisher": "arXiv; Proceedings on Privacy Enhancing Technologies, 2022",
+   "url": "https://arxiv.org/abs/2109.13722"
+  },
+  {
+   "title": "Two-sided market",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Two-sided_market"
+  },
+  {
+   "title": "iPhone 3G on Sale Tomorrow",
+   "publisher": "Apple Newsroom, 10 July 2008",
+   "url": "https://www.apple.com/newsroom/2008/07/10iPhone-3G-on-Sale-Tomorrow/"
+  }
+ ]
+}
