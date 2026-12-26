@@ -1,0 +1,339 @@
+{
+  "n": 16,
+  "title": "Electricity in Use: Traction, Factory Drive, Household Labour and Medicine, 1879-1965",
+  "when": "1879 – 1960s",
+  "abstract": "Electricity had little value until it was joined to other equipment and to new habits of work. This chapter examines how that happened in transport, buildings, factories, homes and hospitals between the 1880s and the 1960s. It argues that the technical advantage of electric power lay chiefly in its divisibility: energy could be sent along a wire to many small motors and controlled separately at each one. Simple calculations for a tramcar, a counterweighted lift and a belt-driven workshop show what this meant. The larger economic effects were slow to appear. American factories gained most in the 1920s, four decades after the first central stations, because buildings and working methods had to be redesigned. The effect on housework is still disputed. Appliances clearly reduced physical effort, but studies based on time diaries reach different conclusions about hours, partly because they define housework and select households in different ways. The chapter treats those disagreements as a lesson in the measurement of technical change.",
+  "sections": [
+    {
+      "heading": "From supply to use",
+      "blocks": [
+        "Histories of electricity often stop at the meter. An economist would say that electrical energy is an intermediate good: nobody wants kilowatt-hours for their own sake, and their value depends on lamps, motors and other devices that belong to somebody else. The spread of supply and the spread of use were therefore separate processes, and the second was often the slower. In 1899, two decades after the first practical carbon-filament lamps, electric light had reached only about 3 per cent of homes in the United States and 8 per cent of urban ones. Electric motors represented less than 5 per cent of the capacity of mechanical drive in manufacturing [4].",
+        "Paul David, an economic historian, called the dynamo a general purpose engine, meaning a component that can be built into many different systems instead of performing one task [4]. Technologies of this kind share two features. They are improved over a long period as each application makes new demands on them, and they yield their full benefit only when the surrounding equipment, skills and organisation have been changed to suit them. This explains why their effects tend to be large, delayed and hard to measure.",
+        "Three properties distinguished electric power from steam at the point of use. It could be divided, since a motor of a fraction of a horsepower could be reasonably efficient while a tiny steam engine was not. It could be controlled, because a switch or resistance acted immediately and at a distance. It was also clean where it was used, although not where it was generated. Different applications depended on different members of this group, as the following cases show."
+      ]
+    },
+    {
+      "heading": "The electric tramway as a system",
+      "blocks": [
+        "Electric railways had been demonstrated for several years before Frank Sprague's installation at Richmond, Virginia, began regular service with ten cars on 2 February 1888. By June the system had 40 cars on about 12 miles of track, with steep gradients and sharp curves [1]. Sprague's achievement was not the idea of electric traction but the proof that a complete city network could work every day. Boston's council inspected the line in September 1888 and approved a similar one [1].",
+        "Each car had two motors of 7.5 horsepower, or 5.6 kW, and took current at 450 V from an overhead wire [1]. Whether this was adequate can be tested. The mechanical power needed to climb a slope at steady speed is approximately as follows.",
+        {
+          "eq": "P = m g (s + c) v",
+          "where": "m is the mass in kg, g is 9.81 m/s², s the gradient as a fraction, c the coefficient of rolling resistance and v the speed in m/s"
+        },
+        "The larger cars weighed about 3,100 kg, seated 40 people and normally ran at about 12 km/h, or 3.4 m/s [1]. Suppose that 40 passengers have an average mass of 70 kg, that the gradient is 5 per cent and that c is 0.01; these three figures are assumptions. The total mass is 5,900 kg and the power is 5,900 × 9.81 × 0.06 × 3.36, or about 11.7 kW. The two motors were rated at 11.2 kW together. With the 100 passengers that a large car might carry, the same slope would need about 20 kW. Motors on hilly routes were therefore overloaded for short periods, and their ability to survive the resulting heat was as important as their nominal rating.",
+        "At an assumed efficiency of 80 per cent, 11.7 kW at the wheels requires 14.6 kW from the wire, or about 32 A at 450 V. Twenty cars climbing at once would draw some 650 A. The figure explains why tramways needed heavy feeders and substantial generating stations. It also explains why supply companies welcomed them: the cars ran during the day, when lamps were off.",
+        "Adoption was extraordinarily fast. By 1895 almost 900 electric street railways, with nearly 11,000 miles of track, had been built in the United States [1]. The replacement of animal power removed stables, feed and the limits of a horse's working day. It also changed the shape of cities, since a faster journey at a low fare let workers live further from the centre. David observed that faster trips, shorter waiting times and access to healthier suburbs were real improvements in welfare, but were largely missed by conventional statistics of output [4]."
+      ]
+    },
+    {
+      "heading": "Depth and height: tube railways and lifts",
+      "blocks": [
+        "Electric traction also made possible a kind of railway that steam could not work. London's first underground lines lay just below the surface and could be ventilated. The City and South London Railway was planned in the 1880s as a pair of iron-lined tunnels, little more than ten feet in diameter, passing under the Thames. It was designed for haulage by cable. Extensions made that system less practical, the cable contractor became bankrupt in 1888 and the directors turned to electric locomotives, which were still experimental [2].",
+        "The line opened to the public on 18 December 1890, with six stations on 3.2 miles of route. Its locomotives collected current at 500 V from a third rail, and it carried 5.1 million passengers in 1891 [2]. The generating plant at Stockwell was too small to light the stations as well as drive the trains, so they were at first lit by gas [2]. This detail is a useful correction to any picture of a sudden electrical age. New and old systems coexisted, sometimes on the same platform.",
+        "Vertical transport presents a similar story of improvement in place of invention. Lifts driven by steam and water pressure were already in use when Werner von Siemens built an electric one in Germany in 1880. Sprague later added floor control, automatic operation, control of acceleration and further safety devices, and his machines ran faster and carried heavier loads than their hydraulic or steam rivals. He had installed 584 before he sold the business to the Otis company in 1895 [3].",
+        "In a traction lift the ropes pass over a grooved wheel and the weight of the car is balanced by a counterweight [3]. The motor need lift only the difference.",
+        {
+          "eq": "P = (m_car + m_load - m_cw) g v",
+          "where": "P is the ideal lifting power in watts, the three masses are those of the car, its load and the counterweight in kg, and v is the speed in m/s"
+        },
+        "Take a car of 1,000 kg with a maximum load of 800 kg, moving at 2 m/s, and a counterweight of 1,400 kg, equal to the car and half the load. These are illustrative values. Without the counterweight a full car needs 1,800 × 9.81 × 2, or 35.3 kW, before losses. With it the figure is 400 × 9.81 × 2, or 7.8 kW, less than a quarter as much. An empty car travelling down needs the same 7.8 kW because the counterweight must then be raised. The motor is modest in size, but it must start, stop and reverse many times an hour, and this favoured the electric machine. Steel frames, safety gear, telephones and fire regulations also shaped the tall building, so the lift should be regarded as a necessary condition and not as the sole cause."
+      ]
+    },
+    {
+      "heading": "From shafts to wires",
+      "blocks": [
+        "In a nineteenth-century factory one water wheel or steam engine turned a long overhead shaft, from which belts carried motion to the machines. Power transmission was therefore mechanical and continuous. The shaft turned whether one machine was working or all of them, and its friction was nearly independent of the useful load. The efficiency of the arrangement can be written simply.",
+        {
+          "eq": "η = Pu / (Pu + Pf)",
+          "where": "η is the efficiency of transmission, Pu the useful power delivered to the machines and Pf the nearly constant power lost in shafts and belts"
+        },
+        "Assume that a workshop needs 70 kW at full activity and that its shafting absorbs 30 kW. The efficiency is 70 per cent. When only a quarter of the machines are in use, the useful power falls to 17.5 kW, the loss stays at 30 kW and the efficiency drops to about 37 per cent. If each machine has its own motor with an efficiency of 80 per cent, the input at quarter activity is about 22 kW instead of 47.5 kW. The numbers are illustrative, and real motors also lose efficiency at light load, but the principle is general: electrical distribution turned a fixed loss into one that varied largely with use.",
+        "Factories did not move directly to this arrangement. Until about 1920 the usual form was group drive, in which a motor turned a shortened section of shafting that served several machines [4]. An existing mill could adopt it by adding motors to the equipment already in place. The owner saved some energy and gained better control of speed, while the building, belts and layout stayed as they were. Unit drive, with a motor for each machine, promised far more but demanded a different factory.",
+        "The savings in fuel were only the beginning. Once heavy overhead shafting had gone, roofs and walls could be lighter. Buildings could spread over a single storey, because there was no longer a reason to stack machines close to an engine. Machinery could be arranged in the order of the work, moved when the product changed and stopped in one department without stopping the others. Overhead space was freed for skylights and for the movement of materials. David also notes that removing the belts reduced dust, grease and a serious risk of injury [4]. Electricity acted here less as a cheaper fuel than as permission to redesign production."
+      ]
+    },
+    {
+      "heading": "Why the productivity gains came late",
+      "blocks": [
+        "If unit drive was so advantageous, why did its benefits take so long to appear? In the United States about half of the mechanical drive in factories had been electrified by the early 1920s, some four decades after the first central station began work, and only then did electrification have a marked effect on the growth of manufacturing productivity [4]. David identified several causes.",
+        "The first was the durability of existing plant. A factory built around a steam engine might be inferior to a new electric one and still be worth running, because its cost had already been met. Rational owners compared the total cost of the new works with only the running cost of the old. Industries that were growing quickly, such as tobacco, fabricated metals, transport equipment and electrical machinery itself, adopted the new designs first, because they were putting up new buildings in any case [4]. The second cause was price. Electrification gained momentum after 1914 to 1917, when regulated rates for power fell substantially in relation to other prices [4].",
+        "The third was knowledge. Architects and engineers had to learn how to design for wires instead of shafts, in many separate trades and places, and firms could not keep the benefits of that learning to themselves [4]. The fourth was measurement. Group drive added new capital to old, so that capital per unit of output rose for a time. Improvements in quality, safety, lighting and convenience were recorded poorly or not at all.",
+        "The statistical effect was eventually large. The growth rate of total factor productivity, which is output growth not explained by additional labour and capital, was about 5 percentage points higher in American manufacturing in 1919 to 1929 than in the preceding decade. In a comparison between industries, David found that the growth of electric motor capacity could account for approximately half of this acceleration [4]. The word \"account\" needs care. Industries that installed many motors may also have had better managers or faster growth in demand, and an association across industries cannot fully separate these influences. David himself attributed other gains of the period to continuous processing and shift work, to which electrical instruments and heating contributed indirectly [4]."
+      ]
+    },
+    {
+      "heading": "The diffusion of household equipment",
+      "blocks": [
+        "Domestic electrification can be followed through surveys, but the figures need criticism before use. The table gives estimates for the United States assembled by Our World in Data from several earlier studies.",
+        {
+          "table": {
+            "caption": "Estimated share of United States households with selected equipment, per cent [8]",
+            "head": [
+              "Equipment",
+              "1930",
+              "1940",
+              "1950",
+              "1960"
+            ],
+            "rows": [
+              [
+                "Electric power",
+                "68",
+                "78",
+                "94",
+                "99"
+              ],
+              [
+                "Radio",
+                "45",
+                "81",
+                "92",
+                "95"
+              ],
+              [
+                "Household refrigerator",
+                "10 (1931)",
+                "44",
+                "80",
+                "98"
+              ],
+              [
+                "Vacuum cleaner",
+                "44.5",
+                "49",
+                "56.5",
+                "74"
+              ],
+              [
+                "Washing machine",
+                "10",
+                "24",
+                "18",
+                "41"
+              ]
+            ]
+          }
+        },
+        "Several warnings follow. The same data set contains a second refrigerator series that gives 63 per cent for 1940, not 44, probably because the original studies used different definitions or bases [8]. For radio in 1930 it gives 45 per cent, while the census of that year counted 12,048,762 households, or 40.3 per cent [10]. The apparent fall in washing machines during the 1940s [8] is more likely to reflect wartime shortages and changes of definition than families abandoning laundry equipment. The broad order of adoption is reliable; small differences between single years are not.",
+        "The pattern is informative even so. Radio rose from about 10 per cent of households in 1925 to 80 per cent in 1939 [8], and so continued to spread through the Depression, while refrigerators and washing machines moved more slowly. Cheap devices that offered entertainment or relieved an unpleasant task spread faster than costly ones. Electric irons are the clearest domestic case. By 1933 they were in about 96 per cent of the homes counted in the same data [8], and a survey of 100 Ford employees in 1929 found electric irons in 98 of their homes and washing machines in 49 [5].",
+        "Television repeated the process at greater speed. The census recorded about five million households with a set in 1950. In 1960 more than 46 million of the nation's 53 million occupied housing units had at least one, or about 87 per cent, and the share was 93 per cent in 1965 [10]. The early distribution was uneven. In 1950 nearly 4.4 million of the households with sets were urban, and only 154,000 farms had one [10]. The difference reflected the location of transmitters and the incomes of buyers as well as access to electricity. The same census found that 40.4 million households had a radio, 35.9 million a kitchen sink and 33.7 million mechanical refrigeration [10], so that a set for receiving broadcasts was more common than a fitted sink. By then the electrical network was already in place, along with an industry used to selling household equipment. An early appliance had to help to justify the wiring of a house. A later one merely needed a socket."
+      ]
+    },
+    {
+      "heading": "Refrigerators and washing machines as designs",
+      "blocks": [
+        "The household refrigerator shows how a laboratory principle becomes a domestic product. Machines for cooling by the compression and evaporation of a fluid had served breweries and ice works for decades before domestic models appeared. A home machine had to be small, automatic, quiet and safe, and it had to run without an attendant. A model of 1922 used a wooden cold box and a water-cooled compressor and cost $714, when a Ford Model T cost about $476 [9]. General Electric's \"Monitor-Top\" of 1927 had an all-steel cabinet with the machinery on top, was priced at $525 and was produced in more than a million units [9].",
+        "The thermodynamics were favourable. A refrigerator moves heat instead of creating cold, so the heat removed can exceed the electrical energy supplied. For an interior at 5 °C, or 278 K, and a condenser at 35 °C, or 308 K, the ideal ratio of heat removed to work supplied is 278 / (308 - 278), or about 9.3. Early machines were far from this limit. If heat leaks into the cabinet at an average of 60 W and the actual ratio is 2, both of which are assumed values, the average electrical demand is 30 W, or about 263 kWh in a year. That was a modest quantity for the household but a welcome one for the supplier. Lamps were used for a few evening hours, whereas a refrigerator called for power at intervals throughout the day and night, and most strongly in summer, when lighting demand was lowest.",
+        "Safety was a real constraint. Early domestic machines used sulphur dioxide, which is corrosive, or methyl formate, which is toxic and highly flammable, and leaks were dangerous in a kitchen [9]. The synthetic refrigerant Freon-12 was neither poisonous in ordinary use nor flammable, and it helped the market to expand in the 1930s. Decades later it was found to damage the ozone layer, and its use in new equipment was banned in the 1990s [9]. A solution to one hazard at the scale of the kitchen had created another at the scale of the atmosphere, where no single user could notice it.",
+        "The washing machine illustrates a different limit. Models of the 1920s turned the clothes by motor but did not go through their stages automatically or spin the load dry. The user had to start and stop the machine, add soap, attach drain pipes and feed wet cloth through a wringer. Ruth Schwartz Cowan concluded that such machines reduced drudgery without drastically reducing time [5]. It is therefore misleading to treat \"owning a washing machine\" as one condition across the whole period. A wringer model of 1925 and an automatic machine of 1960 saved different amounts and kinds of labour, although a survey may count them in the same column.",
+        "Appliances also depended on systems beyond the electrical supply. Laundry required piped and heated water, and refrigeration was most useful where shops sold perishable food in larger quantities. Cowan drew attention to manufacturers, magazines and advertisers, who encouraged women to compare their homes with new standards of cleanliness and child care [5]. Load-hungry supply companies and appliance makers thus had a common interest: the first sold energy, the second sold equipment, and both benefited when housework was redefined as something that needed machines."
+      ]
+    },
+    {
+      "heading": "Electrical instruments in medicine",
+      "blocks": [
+        "X-rays were a product of electrical research before they became a medical tool. Late in 1895 Wilhelm Röntgen was studying discharge tubes when he found radiation that passed through opaque material and affected a fluorescent screen and photographic plates. An image of his wife's hand dates from 22 December. By 11 January 1896 John Hall-Edwards in Birmingham had used the rays in a clinical case, locating a needle in an associate's hand [11]. Few discoveries have passed into practice so quickly. The reason was that hospitals and laboratories could already obtain vacuum tubes, high-voltage coils and photographic plates.",
+        "The physics links the image to the supply voltage. An electron accelerated through a voltage V carries energy eV, and it cannot give a photon more than this amount. The shortest wavelength produced is therefore fixed.",
+        {
+          "eq": "λ_min = h c / (e V) ≈ 1240 / V nm",
+          "where": "h is Planck's constant, c the speed of light, e the electron charge and V the tube voltage in volts"
+        },
+        "At 50,000 V the limit is about 0.025 nm. Higher voltage gives more penetrating rays; bone shows clearly because calcium absorbs them more strongly than soft tissue does. Only about 1 per cent of the electrical energy becomes X-rays and the remainder becomes heat [11]. A tube working at 50,000 V and 10 mA receives 500 W, of which about 5 W emerges as X-rays and 495 W must be removed from the target. Early gas-filled tubes were also unstable. William Coolidge's hot-cathode tube of 1913 allowed steady operation, and by about 1920 tubes of this type had replaced the older ones [11].",
+        "Harm was reported almost at once. Accounts of burns and hair loss appeared in 1896, yet many physicians denied that the rays were responsible. Clarence Dally, an assistant to Edison who had tested tubes on his own hands, died in 1904, and Hall-Edwards lost his left arm in 1908 [11]. The delay in accepting the evidence arose partly because injury followed exposure after an interval and because the rays could not be felt.",
+        "Willem Einthoven's work on the heart presents the opposite engineering problem, the detection of very small currents instead of the production of very high voltages. Augustus Waller had already recorded the heart's electrical variations from the surface of the body with a capillary electrometer, but the instrument distorted the curve, and correcting it by calculation took much time. In Einthoven's string galvanometer a very thin conducting thread hung in a strong magnetic field and moved sideways in proportion to the current. He explained in his Nobel lecture that general interest in the electrocardiogram developed only after the instrument could record the true shape quickly and easily [12]. He emphasised another advantage: the records were in absolute units, so that a curve made in one hospital could be compared directly with a curve made in any other [12]. Standardisation mattered in medicine as it did in power supply."
+      ]
+    },
+    {
+      "heading": "Evidence and debate: did appliances save time?",
+      "blocks": [
+        "It seems obvious that machines reduced housework. In an influential article of 1976 Cowan questioned the assumption. She reported a study of 1928 in Oregon in which farm wives spent 61 hours a week on housework and town wives, who were more likely to have modern services, 63.4 hours. Work by JoAnn Vanek suggested that housewives without paid employment had spent about the same time between the 1920s and 1970 [5]. Cowan argued that time saved on one task was absorbed by new tasks and higher standards. She also stressed a change in who did the work. The number of people in household service in the United States fell from 1,851,000 in 1910 to 1,411,000 in 1920, while the number of households rose from 20.3 to 24.4 million [5]. That is a change from about 11 households for each servant to about 17. The middle-class wife with a machine was often replacing a paid worker and not merely lightening her own labour.",
+        "Valerie Ramey later built new estimates from thousands of diaries. She found that housewives' time in home production fell by only about six hours a week between 1900 and 1965, a change that could be explained by the number and age of children and by education. Electricity, running water and washing machines probably increased household output and reduced drudgery, but had little effect on time before 1965 [6]. Among all women aged 18 to 64, including those in paid work, time fell by 18 hours a week between 1900 and 2005, while men's rose by 13 [6].",
+        "Jonathan Gershuny and Teresa Harms reached a different conclusion from original diaries kept by rural American women in the 1920s, which they compared with later surveys. Their results, shown below, indicate a large fall in cooking, cleaning, laundry and sewing, partly balanced by more child care and shopping [7].",
+        {
+          "table": {
+            "caption": "Average time spent by rural American women, minutes per day [7]",
+            "head": [
+              "Activity",
+              "1920s",
+              "1975"
+            ],
+            "rows": [
+              [
+                "Cooking, clearing and general cleaning",
+                "271",
+                "168"
+              ],
+              [
+                "Laundry",
+                "48",
+                "25"
+              ],
+              [
+                "Sewing and mending",
+                "51",
+                "15"
+              ],
+              [
+                "Care of children and adults",
+                "35",
+                "59"
+              ],
+              [
+                "Shopping and related travel",
+                "23",
+                "78"
+              ]
+            ]
+          }
+        },
+        "The first three rows fall from 370 to 208 minutes a day, a reduction of 44 per cent. The last two rise from 58 to 137. Together the five fall from 428 to 345 minutes, or by about 19 per cent. Much of the dispute is therefore a matter of definition. If \"housework\" means the tasks that appliances perform, it declined greatly. If it means all unpaid work for the household, the decline is much smaller. The authors attribute most of the change to altered behaviour within similar households, reflecting in part labour-saving technology, and not to smaller families or women's paid employment [7].",
+        "The samples also differ. Farm women of the 1920s had an unusually heavy burden, and their experience cannot represent city households with servants. Diaries record main activities better than simultaneous ones, such as watching a child while washing. Gershuny and Harms acknowledged that they had no direct measure of the equipment owned by their 1920s diarists [7], so the role of technology is inferred from timing and circumstance. None of the studies shows that a family received no benefit. Cleaner clothes, safer food and less lifting have value even if the working day is no shorter.",
+        "The factory and the home thus raise the same question in different forms. In both, electric equipment was first inserted into an old arrangement, and its larger effects depended on changes in buildings, skills and expectations. In the factory these gains were eventually visible as output for each worker. In the home they appeared as comfort, health and higher standards, which national accounts do not record, and they were distributed according to who was expected to do the work. The history of electrical use is consequently a history of organisation as well as of machines."
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "General purpose technology",
+      "def": "A technology that can be incorporated in many different systems and is improved through its use in them; David's term is general purpose engine."
+    },
+    {
+      "term": "Line shaft",
+      "def": "A long rotating shaft that distributes mechanical power from a central engine to many machines through belts and pulleys."
+    },
+    {
+      "term": "Group drive",
+      "def": "An arrangement in which one electric motor turns a section of shafting that serves several machines."
+    },
+    {
+      "term": "Unit drive",
+      "def": "An arrangement in which each machine has its own electric motor."
+    },
+    {
+      "term": "Total factor productivity",
+      "def": "The part of output that is not explained by the measured quantities of labour, capital and other inputs."
+    },
+    {
+      "term": "Traction",
+      "def": "The use of motive power to haul vehicles, or, in a lift, the drive obtained from friction between the ropes and a grooved wheel."
+    },
+    {
+      "term": "Time diary",
+      "def": "A record in which a person lists activities and their duration through the day, used to measure paid and unpaid work."
+    },
+    {
+      "term": "String galvanometer",
+      "def": "An instrument that measures a small current by the sideways movement of a thin conducting thread in a magnetic field."
+    }
+  ],
+  "check": [
+    {
+      "q": "In the workshop example, why does belt transmission become so inefficient at low activity?",
+      "a": "The friction of the shafting stays nearly constant while the useful load falls",
+      "wrong": [
+        "The steam engine produces a lower voltage",
+        "Each belt absorbs more power when its machine is stopped",
+        "The machines need more power when fewer of them are working"
+      ],
+      "why": "With 30 kW lost at all times, the efficiency falls from 70 per cent at full activity to about 37 per cent at one quarter."
+    },
+    {
+      "q": "What did David identify as a main reason for the delay in productivity gains from factory electrification?",
+      "a": "Serviceable factories designed for shafts and steam were not yet worth replacing",
+      "wrong": [
+        "Electric motors were not available until the 1920s",
+        "Central stations refused to supply factories by day",
+        "Unit drive used more floors and heavier buildings"
+      ],
+      "why": "The largest gains needed new buildings and layouts, which became widespread in the investment boom of the 1920s."
+    },
+    {
+      "q": "What sets the shortest wavelength that an X-ray tube can produce?",
+      "a": "The voltage applied to the tube",
+      "wrong": [
+        "The size of the photographic plate",
+        "The current through the cathode heater",
+        "The distance between tube and patient"
+      ],
+      "why": "A photon cannot carry more energy than the electron that produced it, and that energy is the electron charge multiplied by the voltage."
+    },
+    {
+      "q": "What largely explains the disagreement over whether housework time declined?",
+      "a": "Different definitions of housework and different samples of households",
+      "wrong": [
+        "A lack of any written evidence before 1965",
+        "Proof that no household used electric appliances before 1960",
+        "Agreement that child care and shopping should always be excluded"
+      ],
+      "why": "Cooking, cleaning and laundry fell sharply in one study, while broader measures that include care and shopping changed much less."
+    }
+  ],
+  "discussion": [
+    "Which matters more in explaining the effect of a new power source: its technical efficiency or the reorganisation that it permits?",
+    "How should economists value a machine that makes work less exhausting but does not reduce the hours spent on it?",
+    "The early hazards of X-rays and refrigerants were recognised at very different speeds. What makes the harm of a new technology easy or difficult to detect?"
+  ],
+  "sources": [
+    {
+      "title": "Richmond Union Passenger Railway",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Richmond_Union_Passenger_Railway"
+    },
+    {
+      "title": "City and South London Railway",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/City_and_South_London_Railway"
+    },
+    {
+      "title": "Elevator",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Elevator"
+    },
+    {
+      "title": "The Dynamo and the Computer: An Historical Perspective on the Modern Productivity Paradox (P. A. David, 1990)",
+      "publisher": "American Economic Review, copy at gwern.net",
+      "url": "https://gwern.net/doc/economics/automation/1990-david.pdf"
+    },
+    {
+      "title": "The \"Industrial Revolution\" in the Home: Household Technology and Social Change in the 20th Century (R. S. Cowan, 1976)",
+      "publisher": "Technology and Culture, copy at University of Pennsylvania",
+      "url": "https://hss.sas.upenn.edu/sites/default/files/Industrial%20Revolution%20in%20the%20Home.pdf"
+    },
+    {
+      "title": "Hours Spent in Homemaking Have Changed Little This Century (summary of work by V. A. Ramey)",
+      "publisher": "National Bureau of Economic Research, The Digest",
+      "url": "https://www.nber.org/digest/oct08/hours-spent-homemaking-have-changed-little-century"
+    },
+    {
+      "title": "Housework Now Takes Much Less Time: 85 Years of US Rural Women's Time Use (J. Gershuny and T. A. Harms, 2016)",
+      "publisher": "Social Forces, copy at UCL Discovery",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10072385/1/Harms_sow073.pdf"
+    },
+    {
+      "title": "Technology adoption by households in the United States (data)",
+      "publisher": "Our World in Data",
+      "url": "https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states"
+    },
+    {
+      "title": "Refrigerator",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Refrigerator"
+    },
+    {
+      "title": "Philo Farnsworth and the Invention of Television",
+      "publisher": "United States Census Bureau",
+      "url": "https://census.gov/about/history/stories/monthly/2023/september-2023.html"
+    },
+    {
+      "title": "X-ray",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/X-ray"
+    },
+    {
+      "title": "The String Galvanometer and the Measurement of the Action Currents of the Heart (Nobel lecture, W. Einthoven, 1925)",
+      "publisher": "Nobel Foundation",
+      "url": "https://www.nobelprize.org/uploads/2018/06/einthoven-lecture.pdf"
+    }
+  ]
+}

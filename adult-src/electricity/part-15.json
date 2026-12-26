@@ -1,0 +1,334 @@
+{
+  "n": 15,
+  "title": "Interconnection: Turbines, Load Diversity and the Making of Regional and National Grids, 1889-1965",
+  "when": "1889 – 1960s",
+  "abstract": "Between the 1890s and the 1960s electricity supply changed from a collection of local works into synchronised networks covering whole countries. This chapter asks why interconnection was worth its cost, and why it needed new institutions as well as new machines. It begins with the failure and the lasting ideas of Ferranti's Deptford station, then considers the steam turbine, which rewarded large units. The central argument is statistical: customers do not all demand power together and machines do not all fail together, so a combined system needs less plant than its separate parts. A calculation shows the size of the saving. The chapter then examines the discipline of common frequency, the British grid of 1926 to 1938, the economics of rural lines in the United States, Soviet planning and the divided frequency of Japan. The final section compares explanations based on efficiency with those based on national security, and reviews recent econometric estimates of what electrification and public power achieved.",
+  "sections": [
+    {
+      "heading": "Deptford and the problem of being early",
+      "blocks": [
+        "The London Electric Supply Corporation, formed in 1887, proposed to light a large part of the capital from a single works beside the Thames. Its engineer, Sebastian Ziani de Ferranti, chose a three-acre site at Deptford, where coal could be landed and water was plentiful, and planned to send single-phase alternating current into the centre at 10,000 V. Construction began in 1888, supply started in 1889 and the station was fully in use in 1891 [1]. Most of its contemporaries occupied cellars and yards close to their customers. Deptford separated the place of generation from the place of use and relied on voltage to join them.",
+        "The scheme combined several untested steps. Machinery was brought from the company's earlier works at the Grosvenor Gallery, and the generators at first produced 2,500 V, which transformers raised to 10,000 V. Two larger alternators driven by engines of 1,500 horsepower followed. Beyond these, Ferranti ordered engines of 10,000 horsepower, far larger than any in electrical service, and they were never commissioned [1]. The mains were his own design. About a tenth of the pressure was lost along them, so the station was planned to send out about 11,000 V in order to deliver 10,000 V. One account treats this allowance as the origin of the British habit of using multiples of eleven for distribution voltages [1], although such stories of origin are hard to prove.",
+        "Interruptions followed, customers left, and Ferranti was dismissed in 1891 [1]. It is tempting to describe him as a man ahead of his time, but the phrase conceals the engineering lesson. A single station with a single route concentrates risk. When a basement plant failed, one district went dark; when Deptford or its receiving substation failed, the whole undertaking did. The savings of central generation can be collected safely only if there is a second source or a second path. Ferranti built the trunk of a modern system without the network that makes such a trunk dependable.",
+        "Twenty years later the principle was widely accepted. The Encyclopaedia Britannica of 1911 described bulk supply stations in the British coalfields producing polyphase current at 5,000 to 10,000 V, with some transmission at 20,000 or 40,000 V, and still named Deptford as an example of generation at 10,000 V [3]. It also reported the opinion of the Institution of Electrical Engineers that Britain lagged behind other countries in applying electricity, and blamed legislation that had tied supply to small local areas [3]. The obstacle was no longer chiefly technical."
+      ]
+    },
+    {
+      "heading": "The turbine and the reward for size",
+      "blocks": [
+        "Large central stations also needed a better prime mover than the reciprocating engine. Charles Parsons attacked the problem in 1884. Steam expanding through a single nozzle reaches a very high velocity, and a wheel that is to extract its energy efficiently must move at a comparable speed, which overstressed the materials available. Parsons explained in a lecture of 1911 that he had therefore divided the fall in pressure into many small steps, using a large number of turbines in series so that the steam never moved very fast [2]. Each step could then be treated almost as if the fluid were water, for which efficient turbines already existed.",
+        "The reasoning can be put in one relation. If a given drop in energy per kilogram is divided equally among n stages, the velocity generated in each stage falls with the square root of n.",
+        {
+          "eq": "v = √(2 Δh / n)",
+          "where": "v is the ideal steam velocity leaving one stage in m/s, Δh the total usable drop in enthalpy in J/kg and n the number of equal stages"
+        },
+        "Suppose, for illustration, that 800 kJ is available from each kilogram of steam. A single expansion would give an ideal velocity of √(2 × 800,000), or about 1,265 m/s. Divided among 50 stages, the velocity in each is √(2 × 800,000 / 50), or about 179 m/s. The figures are idealised, but they show why compounding turned an impractical machine into a practical one. Even so the first model, of only 10 horsepower, ran at 18,000 revolutions per minute [2], because small machines must turn quickly to reach useful blade speeds.",
+        "Larger machines suited the principle better. Leakage past the tips of the blades and friction at the walls take a smaller share of the flow as dimensions grow. Parsons gave efficiencies of about 60 per cent for the short blades of the first rows and 75 to 85 per cent for the longer ones that followed, with about 75 per cent of the available energy reaching the shaft overall [2]. By 1911 he put the total capacity of land turbines of his type at about six million horsepower, more than the available power of Niagara [2]. In 27 years the machine had passed from a workshop experiment to the normal choice for large stations.",
+        "The commercial effect was to change the economics of location. If one large set produced a unit of electricity with less fuel and less labour than ten small ones, it paid to gather demand from a wide area, provided that the wires cost less than the saving. Britannica reported works costs of 0.375 pence per kilowatt-hour from large turbine stations supplying a wide area, while local stations charged average prices of 3 to 4 pence [3]. A works cost and a selling price are different things, since the second includes capital, distribution and profit. The gap nevertheless helps to explain why engineers wanted to connect towns that politics kept apart."
+      ]
+    },
+    {
+      "heading": "Load, diversity and shared reserve",
+      "blocks": [
+        "Electricity must be produced at almost exactly the moment it is used, and an alternating-current network stores very little. Capital is therefore sized by the highest demand, while revenue depends on total consumption. The ratio between average and maximum demand is the load factor.",
+        {
+          "eq": "LF = E / (Pmax × T)",
+          "where": "E is the energy supplied in kWh during a period of T hours and Pmax the highest demand in kW during that period"
+        },
+        "A station that served only lamps had a load factor of 10 to 12 per cent, and the average for all British stations in 1907 was 14.5 per cent [3]. At that level each kilowatt of maximum demand yielded 0.145 × 8,760, or about 1,270 kWh in a year. If the fixed cost of plant were the same, raising the load factor to 45 per cent would spread it over about 3,940 kWh and cut the fixed charge on each unit by roughly two thirds. This is why supply companies sought tramways, factories and later cookers. The new loads were valuable less for their size than for their timing.",
+        "A second saving arises because peaks do not coincide. Britannica described one large station whose customers' separate maximum demands added up to 36,000 kW but whose own maximum was only 15,000 kW [3]. The ratio, 2.4, is a diversity factor. The unnamed station avoided 21,000 kW of plant merely by serving different kinds of customer from the same busbars. Connecting towns with different industries extends the same effect.",
+        "A third saving concerns breakdowns, and it can be calculated. Suppose that ten isolated towns each need four generating sets at the peak and own a fifth as a spare, and that each set is out of service, independently of the others, for 5 per cent of the time. A town is short of plant whenever two or more of its five sets are unavailable. The binomial distribution gives this probability as 1 - 0.95⁵ - 5 × 0.05 × 0.95⁴, which is about 0.023. The ten towns own 50 sets, ten of them spare.",
+        "Now connect the towns without any limit on transfer between them. The combined system needs 40 sets at the peak. With 45 sets installed, the probability that fewer than 40 are available is about 0.024, almost the same risk as before with half the spare plant. If all 50 are kept, the probability of a shortage falls to well below one in ten thousand. The example is simplified, since real failures are not always independent and lines have limits, but it captures the essential bargain of a grid: it can be cheaper at the same reliability, more reliable at the same cost, or a mixture of both.",
+        {
+          "table": {
+            "caption": "Calculated effect of pooling: ten towns, four sets needed in each, every set unavailable for 5 per cent of the time",
+            "head": [
+              "Arrangement",
+              "Sets installed",
+              "Spare sets",
+              "Probability of shortage at the peak"
+            ],
+            "rows": [
+              [
+                "Ten separate towns",
+                "50",
+                "10",
+                "2.3% in each town"
+              ],
+              [
+                "Pooled, five spares",
+                "45",
+                "5",
+                "2.4% for the whole system"
+              ],
+              [
+                "Pooled, six spares",
+                "46",
+                "6",
+                "0.75%"
+              ],
+              [
+                "Pooled, seven spares",
+                "47",
+                "7",
+                "0.21%"
+              ]
+            ]
+          }
+        },
+        "British experience was consistent with the theory. Before the grid, spare plant amounted to about 80 per cent. By 1938 the figure had fallen to 15 per cent, and the cost of generation had fallen by 24 per cent [4]. For a peak of 1,000 MW these reserves correspond to 1,800 MW and 1,150 MW of installed plant, a reduction of 36 per cent. Not all of the fall in cost can be credited to interconnection, because turbines and boilers were improving at the same time."
+      ]
+    },
+    {
+      "heading": "One frequency, one machine",
+      "blocks": [
+        "Alternators can operate in parallel only at the same frequency [11]. Once joined, they are held in step by electrical forces: a machine that begins to run ahead delivers more power and is slowed, and one that falls behind delivers less and is helped forward. A synchronised region therefore behaves in some respects like one very large rotating machine, and its frequency is common to every town.",
+        "Frequency also reports the balance of power. When demand exceeds the mechanical input of the turbines, the difference is taken from the kinetic energy of the rotating masses, which slow down. The initial rate follows from the conservation of energy.",
+        {
+          "eq": "df/dt ≈ -(ΔP / S) × f₀ / (2H)",
+          "where": "ΔP is the sudden shortage of power, S the rating of the connected machines, f₀ the normal frequency and H the stored kinetic energy divided by the rating, in seconds"
+        },
+        "Take a system with H equal to 4 seconds that loses 5 per cent of its generation at 50 Hz. The frequency begins to fall at 0.05 × 50 / 8, or about 0.31 Hz in each second. Governors on the remaining turbines must open their steam valves within a few seconds. A single isolated station that loses one of two sets faces a shortage ten times as large in proportion and has little time to respond. The rate of change is measured in modern control rooms, and it has become more important where inverters replace heavy synchronous machines [11].",
+        "These facts impose organisation. Someone must decide which stations run, how much reserve they hold and who responds when frequency falls. Neighbouring utilities that had agreed to join their wires also had to agree on operating rules, charges and responsibility for failure. The same connections that share reserves can spread a disturbance. Interconnection was therefore a form of government as well as a form of engineering, and the countries that adopted it answered the question of who should govern in different ways."
+      ]
+    },
+    {
+      "heading": "The British grid, 1926-1938",
+      "blocks": [
+        "Britain faced this question with an unusually fragmented industry. In 1923 there were 109 undertakings that supplied only alternating current, 176 that supplied both kinds and 207 that supplied only direct current [4]. Thus about 42 per cent of the 492 offered no alternating supply at all. The frequencies of those that did were equally varied. The largest group used 50 Hz, but sixteen other values were recorded, as the table shows. The entries add up to more than the number of undertakings because some supplied more than one frequency.",
+        {
+          "table": {
+            "caption": "Frequencies supplied by British undertakings in 1923 [4]",
+            "head": [
+              "Frequency (Hz)",
+              "Number of undertakings"
+            ],
+            "rows": [
+              [
+                "25",
+                "27"
+              ],
+              [
+                "33⅓",
+                "1"
+              ],
+              [
+                "40",
+                "19"
+              ],
+              [
+                "50",
+                "223"
+              ],
+              [
+                "60",
+                "7"
+              ],
+              [
+                "67.5 to 77 (four values)",
+                "4"
+              ],
+              [
+                "80 to 87.5 (five values)",
+                "9"
+              ],
+              [
+                "90 and 93",
+                "2"
+              ],
+              [
+                "100",
+                "13"
+              ]
+            ]
+          }
+        },
+        "A committee chaired by Lord Weir worked from January to May 1925, and its proposals led to the Electricity (Supply) Act, which received the royal assent on 15 December 1926 [4]. The compromise was ingenious. The Act did not nationalise the power stations or the local distributors. It created a public corporation, the Central Electricity Board, with a chairman and seven members, to build and operate a high-voltage network. The board chose the most efficient stations, bought their output and resold it to the undertakings [4]. The state thus took over the middle of the industry and left both ends in their existing hands, municipal or private.",
+        "The network was designed for 132 kV at 50 Hz, with about 6,400 km of line joining 122 selected stations. The first tower was erected near Edinburgh on 14 July 1928 and the work was finished in September 1933 [5]. It was operated at first as a group of regional grids, linked only for emergencies. On the night of 29 October 1937 engineers joined all the regions without permission, and the experiment succeeded. By 1938 the grid was operating as a national system [5]. The episode shows that connection on paper, connection in steel and synchronous operation were three separate achievements.",
+        "The number of consumers rose from about 750,000 in 1920 to nine million in 1938 [5]. A wholesale network does not itself wire houses, so this growth also reflects falling prices, new housing and the sales efforts of local undertakings. The board standardised the frequency at 50 Hz, which required machines and appliances in the areas that used other values to be altered or replaced. Standardisation offered future savings to everyone at a present cost to a minority, and that is a good reason for assigning it to a national body.",
+        "After nationalisation under the Act of 1947 the British Electricity Authority decided in 1949 to add lines at 275 kV. The designers had assumed a national demand of 30,000 MW in 1970, but growth soon overtook the forecast. A study in 1960 considered 400 kV and 500 kV, and chose the lower voltage because most of the 275 kV lines could be converted to it and because it could enter service in 1965, three years earlier [5]. The purpose had changed too. The first grid shared reserves between regions that could largely feed themselves, whereas the new one carried bulk power from stations near the coalfields to distant cities, with a transfer of about 6,000 MW from the Midlands to the counties around London expected by 1970 [5]."
+      ]
+    },
+    {
+      "heading": "The arithmetic of a rural mile",
+      "blocks": [
+        "In towns the network came to the customer because customers stood close together. In the countryside the same length of wire served very few. The General Electric Digest stated in April 1925 that a mile of distribution line could serve \"50 to 200 customers in a city; in the country the average is three customers to a mile\" [7]. By 1930 about 85 per cent of American homes in towns and rural non-farm places were wired, but fewer than 10 per cent of farms were [7].",
+        "The effect of density on cost is easily shown. Early rural lines cost up to about $16,000 per mile in the prices of 1990 [7]. Suppose that interest, depreciation and maintenance together amount to 8 per cent of that sum each year, which is an assumption made here for illustration. The annual charge is $1,280 per mile. Shared among 100 urban customers it is $12.80 each; shared among three farms it is $427 each, before any electricity has been generated. If the line can be built for $7,200, the figure later achieved under the federal programme [7], and the annual rate is 5 per cent because loans are cheap, the charge falls to $360 per mile or $120 for each of the three farms. Lower construction cost and cheaper capital together remove more than 70 per cent of the burden, without any change in density.",
+        "Private companies had tested the market and disliked the result. Twelve lines built in 1923 under the supervision of the National Electric Light Association served 359 families and lost $8,000 on an investment of $94,000 [7], a shortfall of about 8.5 per cent. The experiment at Red Wing in Minnesota, which ran from late 1923 to early 1928, was more encouraging. Six miles of line served eleven farms, which were lent equipment by manufacturers. Average use among eight farms that were studied rose from 120 kWh a month in 1924 to 307 kWh in 1927 [7].",
+        "The Red Wing tariff shows how use changes the calculation. Farms paid $6.90 a month, then 5 cents for each of the first 30 kWh and 3 cents for each one after that [7]. A farm using 35 kWh paid $8.55, or about 24 cents per kWh. One using 307 kWh paid $16.71, or about 5.4 cents per kWh. The fixed charge pays for the line and the variable charge for the energy, so a customer with many appliances obtains cheap power while one with a few lamps does not. Rural supply could cover its costs, but only if families could afford the equipment as well as the connection. The meters contained a further surprise: use was concentrated in the home and not in farm machinery, which made demand steadier through the seasons than critics had expected [7]."
+      ]
+    },
+    {
+      "heading": "Public power in the United States",
+      "blocks": [
+        "Federal policy acted on both cost and capital. The Tennessee Valley Authority, created in 1933, combined navigation, flood control, electricity generation, fertiliser manufacture and regional planning in one agency [12]. Work on its first hydroelectric scheme, the Norris Dam, began on 1 October of that year. The Supreme Court upheld the authority's constitutionality in 1936 in Ashwander v. Tennessee Valley Authority, and wartime demand, especially from aluminium production, accelerated its building programme [12]. By 1952 its electricity reached 175 counties in seven states [7].",
+        "The Rural Electrification Administration, established in 1935, worked by a different method. It made loans at low interest for rural lines and for wiring farms, and cooperatives were its principal borrowers [7, 8]. Over the following 25 years it financed more than 1.4 million miles of distribution line and served more than 4.8 million rural customers [7]. The share of farms with electricity was below 13 per cent in 1935 and reached 95 per cent in 1955 [7]. The programme was therefore a means of organising credit and engineering for customers whom the established companies had regarded as unprofitable, and not simply a gift of equipment.",
+        "Economists have since tried to separate the effect of these loans from other changes in the 1930s. Carl Kitchens and Price Fishback compared changes within counties over time. They found that the number of electrified farm homes doubled within five years, that crop output and productivity rose and that the loans helped to prevent falls in land values, while effects outside farming were much smaller. Although the subsidy looked large when the loans were granted, nearly all were repaid and the final cost to taxpayers was low [8].",
+        "The benefits also had victims. Reservoirs in the Tennessee Valley required the removal of more than 125,000 residents, or roughly 15,000 families, and flooded cemeteries, small towns and Native American archaeological sites [12]. Assessments that count only kilowatt-hours or national income leave this out. A complete account must ask who gained, who paid and who was consulted, as well as whether the total was positive."
+      ]
+    },
+    {
+      "heading": "Electrification as a plan, and frequency as an inheritance",
+      "blocks": [
+        "In Soviet Russia the network was conceived as the framework of an entire economy. A state commission known as GOELRO was formed in February 1920 under Gleb Krzhizhanovsky, with about 200 specialists, and its plan was approved in December. It divided the territory into eight regions and proposed 30 regional stations, ten of them hydroelectric. National output was to rise from the 1.9 billion kWh of 1913 to 8.8 billion kWh [10], a factor of about 4.6. Lenin's formula was \"Communism is Soviet power plus the electrification of the whole country\" [10].",
+        "The aggregate target was reached in 1931, and output in 1932 was given as 13.5 billion kWh, yet only three of the ten hydroelectric stations had been completed by 1930 [10]. The contrast is instructive. A total can be met by a different set of projects from those planned, so it does not prove that the plan was carried out as written. H. G. Wells, who met Lenin in 1920, regarded the scheme as a utopia, although he admitted that in conversation he had been almost persuaded [10]. His scepticism about output was mistaken. A judgement on the wider promise of social transformation needs other evidence.",
+        "Japan shows how a network can be shaped by purchases made before anyone intended to build one. Generators bought from the German firm AEG in 1895 gave Tokyo 50 Hz, and machines bought from General Electric in 1896 gave Osaka 60 Hz [11]. Each region then acquired motors, clocks, meters and more generators to match. The boundary survives, and power crosses it through stations that convert alternating current to direct current and back again [11].",
+        "The British and Japanese cases are often used as examples of path dependence, in which early and minor choices become costly to reverse. The comparison also shows that the cost is not fixed. Britain unified its frequencies when national consumption was still small and a single authority existed to carry out the change. Brazil adopted 60 Hz by law in 1964 and completed its conversion in 1978, while Mexico united its system at 60 Hz in the 1970s [11]. History made such changes expensive, but the decision whether to pay remained a political one."
+      ]
+    },
+    {
+      "heading": "Evidence and debate: why were grids built, and what did they do?",
+      "blocks": [
+        "For Britain the established interpretation, associated with Leslie Hannah and Thomas Hughes, presents the grid mainly as a delayed response to economic inefficiency. Too many small stations served too many small areas, and institutions eventually caught up with technology. In a doctoral thesis of 2019 based on government records, P. M. Coleman argued that this misses a central motive. In his account security of supply, meaning protection against air attack, strikes, sabotage and accident, influenced policy from the First World War onwards [6].",
+        "The documents quoted by Coleman do complicate the older story. In July 1925 a Cabinet committee decided that Weir's report \"should not at present be published\", warned that power formed only a small part of manufacturing costs and suggested that the defence aspects should be examined separately [6]. If the savings to industry were expected to be modest, some other consideration may have made the scheme attractive. The two explanations are not exclusive, however. Reserve capacity has the same physical form whether the cause of a failure is a cracked blade or a bomb, and ministers could support one network for different reasons.",
+        "War tested the claim. Bombs hit Fulham power station on 9 September 1940 and put 190,000 kW out of service, but its substation and connections survived, and supply from the grid was resumed within a few hours [6]. Power also came from South Wales to replace losses in London [5]. By 1945 the network was largely intact, whereas the generating plant was worn out and close to collapse [6]. Interconnection could move a surplus to a shortage. It could not create capacity that had not been built or maintained.",
+        "A second debate concerns the value of rural supply. Joshua Lewis and Edson Severnini used the timing of new power stations between 1930 and 1960 to estimate the effect of access. They found that electricity raised the value of an individual farm by roughly $50,000 in 1990 prices and that families would have given up about 32 per cent of annual income for an electrified home. On those figures lines were justified even at very low densities [7]. They also found that nearby urban business declined relatively as demand for rural land and housing rose [7]. Such estimates depend on models of land prices and wages, and on the assumption that the sites of new stations were chosen without regard to local farm prospects, so they should be read as orders of magnitude.",
+        "Patrick Kline and Enrico Moretti examined the Tennessee Valley Authority over a longer period by comparing its region with similar authorities that were proposed but never approved. Gains in agricultural employment disappeared after the subsidies ended, whereas gains in manufacturing employment continued to grow. In the national accounts, however, the benefits of industrial clustering in the valley were offset by losses elsewhere. The clear net gain came from the direct effect of public investment on manufacturing productivity, which exceeded the cost of the programme [9]. A policy can thus transform a region, benefit the nation by a different and smaller route, and still leave some of its own residents worse off.",
+        "Several conclusions are secure. Pooling reduces the plant needed for a given reliability, and synchronous operation requires common standards and central control. Neither fact dictates a form of ownership. Britain combined a public network with mixed generation, the United States used private firms, federal agencies and cooperatives, and the Soviet Union used the state plan. The physics of alternating current made cooperation valuable, but it left the terms of that cooperation to politics."
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "Load factor",
+      "def": "The energy supplied in a period divided by the energy that would have been supplied if the maximum demand had continued throughout it."
+    },
+    {
+      "term": "Diversity factor",
+      "def": "The sum of the separate maximum demands of a group of customers divided by the maximum demand of the group as a whole."
+    },
+    {
+      "term": "Reserve capacity",
+      "def": "Generating plant beyond that needed for the expected peak, held to cover breakdowns, maintenance and errors of forecast."
+    },
+    {
+      "term": "Synchronous grid",
+      "def": "A network whose alternators are electrically locked together at a common frequency."
+    },
+    {
+      "term": "Inertia constant",
+      "def": "The kinetic energy stored in a rotating machine at normal speed divided by its power rating, expressed in seconds."
+    },
+    {
+      "term": "Compound turbine",
+      "def": "A turbine in which the fall in steam pressure is divided among many successive stages to limit the velocity of the steam and the blades."
+    },
+    {
+      "term": "Undertaking",
+      "def": "The term used in British legislation for a company or local authority authorised to supply electricity in a defined area."
+    },
+    {
+      "term": "Path dependence",
+      "def": "A process in which early choices constrain later ones because equipment and institutions have been adapted to them."
+    }
+  ],
+  "check": [
+    {
+      "q": "Why did Parsons divide the expansion of the steam among many stages?",
+      "a": "To keep the steam velocity, and so the required blade speed, within practical limits",
+      "wrong": [
+        "To allow the turbine to work without a boiler",
+        "To make the turbine produce direct current",
+        "To increase the velocity of the steam at every stage"
+      ],
+      "why": "The ideal velocity in each stage falls with the square root of the number of equal stages."
+    },
+    {
+      "q": "In the worked example, what does connecting the ten towns achieve?",
+      "a": "About the same risk of shortage with half as many spare sets",
+      "wrong": [
+        "A complete end to the risk of shortage",
+        "A lower total demand for energy over the year",
+        "A lower failure rate for each generating set"
+      ],
+      "why": "Independent failures rarely coincide, so five shared spares protect the pool about as well as ten separate spares protect the towns."
+    },
+    {
+      "q": "What did the Central Electricity Board do under the Act of 1926?",
+      "a": "It built the high-voltage network, bought power from selected stations and resold it",
+      "wrong": [
+        "It took ownership of every power station and local distributor",
+        "It licensed private firms to build competing national networks",
+        "It supplied only the armed forces and the railways"
+      ],
+      "why": "Generation and local distribution remained with existing owners until nationalisation after the Act of 1947."
+    },
+    {
+      "q": "What did Kline and Moretti conclude about the Tennessee Valley Authority?",
+      "a": "Local clustering gains were offset elsewhere, but direct investment raised national manufacturing productivity",
+      "wrong": [
+        "Agricultural gains were permanent and manufacturing gains vanished",
+        "The programme had no measurable effect in its own region",
+        "All of the national benefit came from clustering of industry"
+      ],
+      "why": "They separated the direct effect of infrastructure from the indirect effect of agglomeration and found a net national gain only in the first."
+    }
+  ],
+  "discussion": [
+    "Was Deptford a failure of engineering, of finance or of timing, and what evidence would help to distinguish between these explanations?",
+    "If a rural line cannot cover its costs from tariffs but raises the value of the farms it reaches, who should pay for it?",
+    "Interconnection shares reserves but can also spread failures. How should a society decide how large a synchronous system ought to become?"
+  ],
+  "sources": [
+    {
+      "title": "Deptford Power Station",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Deptford_Power_Station"
+    },
+    {
+      "title": "The Steam Turbine: The Rede Lecture, 1911 (Charles A. Parsons)",
+      "publisher": "Cambridge University Press; digitised text, Internet Archive",
+      "url": "https://archive.org/stream/steamturbinerede00parsrich/steamturbinerede00parsrich_djvu.txt"
+    },
+    {
+      "title": "Electricity Supply, Encyclopaedia Britannica, 11th edition (1911)",
+      "publisher": "Wikisource",
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Electricity_Supply"
+    },
+    {
+      "title": "Electricity (Supply) Act 1926",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Electricity_(Supply)_Act_1926"
+    },
+    {
+      "title": "National Grid (Great Britain)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/National_Grid_(Great_Britain)"
+    },
+    {
+      "title": "Security of Supply (P. M. Coleman, PhD thesis, 2019)",
+      "publisher": "University of Leeds, White Rose eTheses",
+      "url": "https://etheses.whiterose.ac.uk/id/eprint/26191/1/PM%20Coleman%20-%20Security%20of%20Supply%20-%20PhD%20Thesis%202019.pdf"
+    },
+    {
+      "title": "The Value of Rural Electricity: Evidence from the Rollout of the U.S. Power Grid (J. Lewis and E. Severnini, 2016)",
+      "publisher": "National Bureau of Economic Research conference paper",
+      "url": "https://conference.nber.org/conf_papers/f88908/f88908.pdf"
+    },
+    {
+      "title": "Flip the Switch: The Impact of the Rural Electrification Administration 1935-1940 (C. Kitchens and P. Fishback), abstract",
+      "publisher": "Journal of Economic History, via RePEc",
+      "url": "https://ideas.repec.org/a/cup/jechis/v75y2015i04p1161-1195_00.html"
+    },
+    {
+      "title": "Local Economic Development, Agglomeration Economies, and the Big Push: 100 Years of Evidence from the Tennessee Valley Authority (P. Kline and E. Moretti), abstract",
+      "publisher": "Quarterly Journal of Economics, via RePEc",
+      "url": "https://ideas.repec.org/a/oup/qjecon/v129y2014i1p275-331.html"
+    },
+    {
+      "title": "GOELRO",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/GOELRO"
+    },
+    {
+      "title": "Utility frequency",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Utility_frequency"
+    },
+    {
+      "title": "Tennessee Valley Authority",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tennessee_Valley_Authority"
+    }
+  ]
+}

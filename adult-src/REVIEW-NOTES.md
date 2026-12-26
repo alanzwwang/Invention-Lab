@@ -56,6 +56,8 @@ Reported by the writers. Nothing here has been confirmed yet.
 - telephone 10: Western Union's 20% was of instrument royalties, not all "telephone rental income"; the 1888 dissenters gave no view beyond Drawbaugh.
 - telephone 11: Kingsbury (1915) says New Haven's first board had no cords and lasted about two months; dates Lexington's common battery to December 1893, not 1894; describes Friedrichsberg (1877) as a telephone link, with Berlin's exchange opening in 1881.
 - telephone 12: Bell's first dial service was Norfolk, Virginia, November 1919; Omaha (1921) was the first full panel office.
+- electricity 13: repeats the literal "several times more efficient" transformer claim.
+- electricity 14: Buffalo power: Adams (1927) gives 15 November 1896, for street railways, not city lighting on the 16th; Neidhofer credits Oerlikon with 50 Hz before AEG.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -159,3 +161,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - telephone 10: Garland's share, the Wilber details and the wording of the 1901 Berliner ruling rest on Wikipedia.
 - telephone 11: Erlang's career dates have no citation; three operators per section is an assumption.
 - telephone 12: 0.7 s dialling pause is an assumption; Strowger's sale prices rest on Wikipedia.
+- electricity 13: Turin line length; economic examples use labelled assumptions.
+- electricity 14: Lauffen voltage (sources conflict, reconciled by the writer's calculation: recompute); shock thresholds rest on Wikipedia; David and Bunn read as abstract only.
+- electricity 15: "multiples of eleven" origin given as one account; Kitchens-Fishback and Kline-Moretti read as abstracts only; Hoover Dam left out.
+- electricity 16: household-equipment series conflict (discussed in the text); radio stations, cinema and city lighting barely covered.

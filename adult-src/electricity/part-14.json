@@ -1,0 +1,314 @@
+{
+  "n": 14,
+  "title": "The Battle of the Systems: Motors, Safety, Finance and Standards, 1884-1896",
+  "when": "1884 – 1896",
+  "abstract": "The dispute between direct and alternating current is usually told as a duel between Thomas Edison and George Westinghouse or Nikola Tesla. This chapter treats it as a contest between incomplete technical systems, conducted through patents, newspapers, regulators and capital markets. It explains the rotating magnetic field, reviews the competing claims to the induction motor and tests the safety arguments against modern data on electric shock. Edison was right that alternating current is more dangerous than direct current at equal voltage, but his remedy confused the voltage of the street main with that of the household. A calculation for the Lauffen to Frankfurt line of 1891 shows how sensitive long transmission was to voltage and helps to reconcile inconsistent published figures. The Niagara scheme illustrates how frequencies were settled by compromise. The conflict ended through the withdrawal of Edison, a merger, shared patents and, above all, the rotary converter, which allowed the two systems to be joined instead of forcing one to destroy the other.",
+  "sections": [
+    {
+      "heading": "Two incomplete systems",
+      "blocks": [
+        "At the beginning of 1888 neither form of current could do everything that customers wanted. Direct current at 110 V supplied lamps and motors, could charge batteries and was sold as a complete, tested system. It could not be distributed economically beyond about a mile. Alternating current could reach much further because transformers changed its voltage cheaply, but it had no satisfactory motor and, until Oliver Shallenberger developed one for Westinghouse in April 1888, no practical meter [1]. A lighting company in a scattered town had good reason to prefer the second system. A company in a dense business district, where lifts and workshops wanted power by day, had good reason to prefer the first.",
+        "Direct current had further advantages that are easily forgotten. Several dynamos could be connected in parallel without difficulty, so that a station could run one small machine in the hours of light demand and add others in the evening. Storage batteries could be connected across the mains to carry the load at night, to assist at the peak and to maintain the supply during a failure [1]. Alternators had to be brought to the same speed and phase before they were joined, and there was no equivalent of the battery. In an industry in which plant stood idle for most of the day, these were matters of cost and not only of convenience.",
+        "Commercial figures show rapid but not yet decisive change. At the end of 1887 Westinghouse had 68 central stations supplying alternating current and the Edison companies had 121 supplying direct current. A third firm, Thomson-Houston, had built 22 stations and had a strong position in arc lighting [1]. The contest therefore had at least three sides, and Thomson-Houston, which appears least often in popular accounts, was to provide the management of the company that emerged from it.",
+        "Opinion within the Edison organisation was divided. The engineer Frank Sprague recommended the adoption of alternating current in a confidential report of 1886, the company held an option on the Budapest transformer patents, and its salesmen complained that they were losing contracts in smaller towns [1]. Edison acknowledged the purchase in 1889. His company had acquired \"the patents for a complete alternating system\", he wrote, and his protest could be found in its minute-book [2]. The refusal to sell alternating plant was thus a decision by a founder against some of his own staff, and not the unanimous judgement of an industry.",
+        "His objections were partly technical. He pointed to losses, to the untested character of the apparatus and to the large generating units that would be needed before savings appeared [1]. In 1886 these were defensible. Alternators could not yet be run easily in parallel, engines were unsuited to them and transformers wasted energy at light load. The error lay in treating the defects of a new system as permanent while regarding the limits of the old one as acceptable."
+      ]
+    },
+    {
+      "heading": "The rotating field",
+      "blocks": [
+        "A direct-current motor needs a commutator because the current in each rotor coil must be reversed as it passes the poles. The brushes spark and wear, and early machines of this kind performed badly on alternating current. The alternative was to dispense with the electrical connection to the rotor altogether. This becomes possible if the magnetic field itself can be made to turn.",
+        "Suppose that two identical coils are set at right angles and supplied with equal alternating currents a quarter of a cycle apart. The first produces a field along one axis proportional to the cosine of the phase, and the second a field along the other axis proportional to the sine. Their resultant is constant in magnitude and rotates at a uniform rate.",
+        {
+          "eq": "√( (B cos ωt)² + (B sin ωt)² ) = B",
+          "where": "B is the peak field of each coil, ω = 2πf the angular frequency and t the time; the direction of the resultant is at angle ωt"
+        },
+        "A conductor placed in the rotating field is swept by it as if a magnet were being turned around it. Currents are induced in it, and by Lenz's law they produce a force that tends to reduce the relative motion, so the rotor is dragged after the field. It can never quite catch it, because at equal speeds nothing would be induced and there would be no torque. The fractional difference is called the slip.",
+        {
+          "eq": "n_s = 120 f / p,  s = (n_s − n) / n_s",
+          "where": "n_s is the speed of the field in revolutions per minute, f the frequency in Hz, p the number of poles, n the speed of the rotor and s the slip"
+        },
+        "The first relation caused much of the trouble that followed. On the 133⅓ cycle circuits then in use, a four-pole field turns at 4,000 revolutions per minute, far too fast for ordinary machinery. At 60 cycles it turns at 1,800, and at 25 cycles at 750. The motor also required two or three currents displaced in phase, whereas every commercial plant in 1888 supplied only one. It was not a component that could be added to the existing alternating system. It demanded new generators, new mains and a new frequency.",
+        "Tesla's motor patent, filed on 12 October 1887 and granted on 1 May 1888, claimed the arrangement as a whole: a motor with independent circuits connected to a generator with corresponding circuits, so that turning the generator caused \"a progressive shifting of the poles of the motor\" [4]. The invention was a system of transmission. When he described it to the American Institute of Electrical Engineers that month, William Anthony reported tests on two small machines that gave efficiencies of about 50 and a little over 60 per cent. By 1889 machines of up to 10 horsepower tested in Pittsburgh were said to reach nearly 90 per cent [3]."
+      ]
+    },
+    {
+      "heading": "Priority, patents and a stalled product",
+      "blocks": [
+        "Galileo Ferraris, working in Turin, had reached the same principle independently. In a preliminary experiment of 1885 he placed two fixed coils at right angles, supplied them with currents a quarter-cycle apart and observed that a copper cylinder between them turned. He gave the formal demonstration to the Royal Academy of Sciences in Turin in 1888 [5]. His paper is dated 11 March, some two months before Tesla's lecture but five months after Tesla's application. He did not seek a patent. Mikhail Dolivo-Dobrovolsky, working for AEG in Berlin, developed three-phase motors with a short-circuited cage rotor between about 1889 and 1891 [1].",
+        "The histories are easily reconciled if different kinds of priority are distinguished. Ferraris was first to publish an analysis of a two-phase motor. Tesla was first to file for a patent and the first whose design was taken up by a large manufacturer. Dolivo-Dobrovolsky produced the form most like the motor now in general use. Neither man invented alternating current, which had been generated since the 1830s.",
+        "In July 1888 Westinghouse licensed Tesla's patents for 60,000 dollars in cash and stock and a royalty of 2.50 dollars for each horsepower sold. He also took an option on Ferraris's design [1, 11]. The purchase secured a legal position more than a product. Westinghouse engineers worked on the motor in 1889 and 1890, and then put it aside. Benjamin Lamme, who took part, explained that the reason was largely the absence of any general supply system suited to it [6]. The financial crisis of 1890 reinforced the decision. New lenders demanded economies, and in 1891 Tesla agreed to give up the royalty, against which the company had been paying a guaranteed 15,000 dollars a year. In 1897 the patents were bought outright for 216,000 dollars [11].",
+        "Lamme described the strategy adopted in 1893 with unusual frankness. The company decided that the way to sell induction motors was \"to create a demand\" by filling the country with polyphase generating plant, sold at first for ordinary lighting. Customers would then possess the circuits that motors needed [6]. This is a clear early statement of a difficulty that economists now call the problem of complementary goods: nobody wants the motor without the supply, and nobody pays for the supply without the motor."
+      ]
+    },
+    {
+      "heading": "Edison's case on safety",
+      "blocks": [
+        "On 11 October 1889 John Feeks, a lineman of the Western Union telegraph company, was killed above a crowded street in Manhattan when a wire that should have carried only telegraph current proved to be in contact with a high-voltage lighting circuit [1]. In the following month Edison published an article on the dangers of electric lighting in the North American Review. It is his fullest public statement and deserves to be read directly, because later summaries often turn it into a caricature.",
+        "He divided supply currents into four classes. Continuous current at less than 200 V was, he said, harmless. Continuous and semi-continuous currents at 2,000 V were dangerous, and alternating current at 1,000 to 3,000 V meant \"instantaneous death\". He maintained that burying the wires would increase the danger, because insulation would decay and high voltage would find its way into telephone wires and low-voltage mains. His remedy was not simply to abolish the rival system. He asked for legal limits on electrical pressure, enforced by inspectors, on the model of steam boilers. He also stated his own preference: \"My personal desire would be to prohibit entirely the use of alternating currents\" [2].",
+        "The economic argument was explicit too. High voltage was \"employed solely to reduce investment in copper wire and real estate\". He calculated that replacing one 2,000 V circuit of forty arc lamps by four 500 V circuits of ten lamps would need two and a half times as much copper, which was \"simply\" a question of investment [2]. In effect he proposed that the public should pay more for electricity in return for a lower risk. That is a legitimate form of argument, and the question of how much more was not one that he answered.",
+        "Modern data support part of his physiology. An alternating current at mains frequency causes muscles to contract repeatedly, and about 10 mA through the arm can prevent a person from releasing a conductor. A current through the chest lasting more than a second may cause ventricular fibrillation, an uncoordinated and usually fatal quivering of the heart, at about 30 mA of alternating current, whereas the corresponding figure for direct current is commonly given as 300 to 500 mA [10]. The frequencies used for power are, unfortunately, close to those to which nerve and muscle are most sensitive.",
+        "The numbers also show the limits of his position. The resistance of the body between dry hands is about 1,900 ohms for the median adult at 100 V, and falls to roughly 1,050 ohms at 1,000 V [10]. A contact at 100 V would therefore pass about 53 mA. This is above the fibrillation threshold for alternating current and below that quoted for direct current, although with wet skin the margin is smaller. At 1,000 V the current is about 950 mA, which is dangerous in either form. Low-voltage direct current was indeed safer than low-voltage alternating current, but it was not harmless. High voltage was hazardous in any form, as Edison acknowledged when he classed the 2,000 V continuous circuits used for arc lamps as dangerous to life [2].",
+        "Westinghouse's reply was that his transformers reduced the voltage before it entered a building, in some cases below that of Edison's own mains, and that street cars and gas killed far more people than electricity [1]. This answered the household risk and not the risk to linemen. What eventually reduced the latter was the combination of measures that Edison had partly advocated and partly dismissed: inspection, earthing, better insulation and the underground cable. New York ordered the wires to be cut down, and its streets were partly dark for the rest of the winter because the conduits were not ready [1]."
+      ]
+    },
+    {
+      "heading": "Harold Brown and the uses of the electric chair",
+      "blocks": [
+        "The most notorious episode of the dispute was a campaign to associate the rival system with death. In June 1888 Harold P. Brown, an electrical engineer without known ties to Edison, called in the New York press for alternating current to be limited to 300 V. Such a limit would have destroyed its economic advantage. Edison's laboratory lent him space, equipment and an assistant. At Columbia College in July he killed a dog with 330 V of alternating current after subjecting it to direct current of up to 1,000 V, and he repeated the demonstration on other animals in the following months [1].",
+        "As evidence the trials were weak. In the first of them the same animal had already been weakened by repeated shocks, and Brown did not measure the current that passed through the body, which is the relevant quantity. Critics said so at the time [1]. The conclusion that alternating current was more dangerous at equal voltage happened to be broadly correct, but it was not established by a sound method.",
+        "New York had meanwhile adopted electrocution as its method of capital punishment. Brown became the state's supplier of equipment and arranged, with help from the Edison and Thomson-Houston companies, to obtain Westinghouse alternators against the maker's wishes. Letters stolen from his office and printed by the New York Sun in August 1889 showed that he had received 5,000 dollars from the Edison company for the purpose and had been coached by Edison and his assistant before giving testimony [1]. William Kemmler's appeal against the sentence was conducted by an expensive lawyer whose fees were evidently paid by Westinghouse. It failed, and the first execution, on 6 August 1890, was badly mismanaged [1].",
+        "How far Edison directed the affair remains uncertain. The surviving records point to Francis Hastings, treasurer of the Edison lighting company, as the person who recruited Brown and maintained contact with him [1]. Edison provided facilities, wrote letters of recommendation and had suggested Westinghouse machines for executions as early as December 1887 [1]. He cannot be regarded as an innocent bystander, but the documents do not show that he planned the campaign. Its practical effect was slight. Legislation to limit voltages came close to adoption in Ohio and Virginia but failed [1], and orders for alternating plant continued to grow."
+      ]
+    },
+    {
+      "heading": "Lauffen to Frankfurt: a test at full scale",
+      "blocks": [
+        "The city of Frankfurt had debated its own power station since 1886 and could not decide between direct current, single-phase alternating current and the new three-phase system. An international exhibition in 1891 was made the occasion for a trial [8]. Oskar von Miller organised it. Water power at Lauffen on the Neckar drove an alternator built by the Oerlikon company, with 32 poles, turning at 150 revolutions per minute and producing 40 cycles per second. Oil-insulated transformers raised its 55 V output for a journey of about 175 km on three copper wires 4 mm in diameter [8].",
+        "Three phases were chosen because they give rotating fields without waste of conductor. If three equal currents are spaced a third of a cycle apart, their sum is always zero, so no return wire is needed. For the same power, loss and voltage between wires, three wires carry the load with 75 per cent of the copper that a two-wire single-phase line requires. The power delivered is also constant from moment to moment, not pulsating.",
+        "Published accounts disagree about the voltage. Some give 8,000 V, others 15,000 V, with later tests at up to 25,000 V [8]. A calculation helps to choose between them. A copper wire 4 mm in diameter and 175 km long has a resistance of about 240 ohms, and three of them weigh 59 tonnes, in agreement with the 60 tonnes reported. The fraction lost in a three-phase line at unity power factor is P R / V², where V is the voltage between wires and R the resistance of one wire.",
+        {
+          "table": {
+            "caption": "Resistive loss in the Lauffen line when 150 kW is sent, for four possible values of the voltage between wires; author's calculation from the dimensions in [8]",
+            "head": [
+              "Voltage between wires (V)",
+              "Current per wire (A)",
+              "Loss (kW)",
+              "Loss (% of power sent)"
+            ],
+            "rows": [
+              [
+                "8,000",
+                "10.8",
+                "84",
+                "56"
+              ],
+              [
+                "13,900",
+                "6.3",
+                "28",
+                "19"
+              ],
+              [
+                "15,000",
+                "5.8",
+                "24",
+                "16"
+              ],
+              [
+                "25,000",
+                "3.5",
+                "8.6",
+                "5.7"
+              ]
+            ]
+          }
+        },
+        "If 8,000 V had been the voltage between the wires, more than half of the power would have disappeared in the line, which is inconsistent with the overall efficiency of about 75 per cent that was reported [8]. If it was the voltage from each wire to the neutral point, the voltage between wires was 8,000 × √3, or about 13,900 V, and the loss is about 19 per cent. That leaves a plausible allowance for the generator and transformers, particularly at reduced load. The two figures probably describe the same line in different ways. The author has not seen the original test report, so this should be treated as an inference.",
+        "The demonstration had institutional consequences. Lauffen went on to supply the town of Heilbronn [8]. Its designers did not regard 40 cycles as final. The Oerlikon works used the same type of generator at a higher speed for its own plant at Hochfelden in 1892, which raised the frequency from 40 to 50 cycles and the voltage in proportion [9]. The European standard thus owes something to the convenience of reusing an existing machine. It was not simply deduced from a study of lamp flicker."
+      ]
+    },
+    {
+      "heading": "Chicago, Niagara and the choice of frequency",
+      "blocks": [
+        "Westinghouse underbid General Electric for the lighting of the World's Columbian Exposition at Chicago in 1893 and made little or no profit from it [1]. The technical interest of the plant lay in its generators. They were the largest in the United States and each consisted of two single-phase machines side by side, displaced by half a pole pitch, so that together they supplied two-phase current at 60 cycles [6]. Lamps and motors could be fed from the same source, and rotary converters could provide direct current as well.",
+        "The Niagara project was larger and its promoters more cautious. An international commission of 1890, chaired by William Thomson, later Lord Kelvin, invited plans and offered prizes. Westinghouse declined to compete. He was reported as saying that the promoters wanted \"$100,000 worth of information by offering prizes, the largest of which is $3000\" [7]. Kelvin moved a resolution that would have excluded every system except direct current from further consideration. It was successfully opposed by the American engineer Coleman Sellers, who argued that too little was known about alternating current to justify closing the question [7]. By 1893 the company had settled on polyphase alternating current [6, 7].",
+        "The frequency was settled in a way that shows how standards are made. The turbine designers had already fixed the speed at 250 revolutions per minute, so that only a few frequencies were available, one for each even number of poles.",
+        {
+          "table": {
+            "caption": "Frequencies considered for the Niagara generators at a fixed speed of 250 revolutions per minute, after Lamme [6]",
+            "head": [
+              "Poles",
+              "Frequency (cycles per second)",
+              "Supported by",
+              "Main argument"
+            ],
+            "rows": [
+              [
+                "8",
+                "16⅔",
+                "George Forbes, for the power company",
+                "Suited motors with commutators"
+              ],
+              [
+                "16",
+                "33⅓",
+                "Westinghouse engineers",
+                "Little flicker in lamps; more choice of motor speeds"
+              ],
+              [
+                "12",
+                "25",
+                "Compromise",
+                "Acceptable for motors and well suited to rotary converters"
+              ]
+            ]
+          }
+        },
+        "Nobody's calculation had identified 25 cycles as the optimum. It was adopted as a compromise between two parties, and its suitability for converters was fully appreciated only while the generators were being built [6]. Because the plant was so prominent, 25 cycles then became an American standard for power transmission, and it survived in some places through the twentieth century [9]. Sixty cycles, chosen by Westinghouse in about 1890 as a compromise between transformers and slow engine-driven generators, eventually displaced it once converters and motors for the higher frequency had been improved [6].",
+        "The station began operation in 1895 with generators of 5,000 horsepower. Power was delivered in Buffalo from 15 November 1896, or on the following day in some accounts. The initial supply was about 1,000 horsepower, and its use was to run the street railways [7]. Trams used direct current. The celebrated victory of alternating current therefore began, at the receiving end, by being converted into the current that it was supposed to have defeated. The company's own history records that the output of its plants was eventually divided about equally between electrochemical industries near the falls and general supply [7]. Works that needed large amounts of power day and night moved to the source, which reduced the need for long-distance transmission."
+      ]
+    },
+    {
+      "heading": "How the conflict ended",
+      "blocks": [
+        "The commercial conflict was concluded by finance. Edison had lost control of his companies in the consolidation of 1889 that formed Edison General Electric, and in 1890 he told its president, Henry Villard, that he wished to leave the lighting business. By October of that year his former machine works was developing alternating equipment [1]. The manufacturers were burdened by about sixty patent suits and by competition that drove contracts below cost. On 15 April 1892 Edison General Electric was combined with Thomson-Houston to form General Electric. The managers of Thomson-Houston took charge, and Edison learned of the arrangement only the day before it was announced [1].",
+        "The new company controlled about three-quarters of the American electrical business and sold both kinds of equipment. In 1896 it and Westinghouse agreed to share patents, an arrangement that lasted for eleven years [1]. This reduced waste in the courts. It also meant that a competitive industry with some fifteen firms had become a duopoly whose members could not be sued by each other and were difficult for newcomers to challenge. The gain in technical coherence had a price in competition.",
+        "The technical conflict was concluded more slowly by the rotary converter, a machine with a commutator at one end and slip rings at the other, through which alternating and direct current could be exchanged. An Edison company in a large city could replace several small coal-fired stations by one large alternating-current station and feed its existing direct-current network through converters in substations. Lamme records that such companies were almost solidly in favour of 25 cycles for that reason [6]. Their mains, meters and customers' motors kept their value. Resistance to alternating current declined when adopting it no longer required an operator to write off its property.",
+        "Direct current consequently persisted for a very long time. In January 1998 Consolidated Edison still had about 4,600 direct-current customers in New York, many of them using old lift motors, and it ended the service only on 14 November 2007 [1]. By then high-voltage direct current had returned in a new form for long lines and submarine cables, with electronic converters performing the function that no static device could perform in 1888."
+      ]
+    },
+    {
+      "heading": "Evidence and debate",
+      "blocks": [
+        "Historians disagree about why alternating current prevailed. Thomas Hughes interpreted the breakthroughs of 1887 and 1888 as the logical outcome of earlier development. Engineers had identified the points at which their systems were held back, first the cost of copper and then the lack of a motor, and concentrated their efforts there. The economists Paul David and Julie Ann Bunn accept the sequence but question its inevitability. They argue that the two systems had reached a temporary equilibrium by 1885-86, each dominant in its own market, and that a new class of \"gateway\" technology, above all the rotary converter, transformed the situation [12]. In this view a comparatively minor device had a large influence on which network others would join.",
+        "The interpretations direct attention to different evidence. Hughes's approach is supported by the independent work of Ferraris, Tesla and others on the same problem within a few years, which suggests that the motor was, so to speak, being demanded. David and Bunn's approach is supported by the commercial record: the motor existed in 1888 but had little sale until circuits and converters were available some five years later.",
+        "There is also a question of vocabulary. \"War of the currents\" encourages the belief that there was a decisive battle, a heroic inventor and a defeated opponent. The Electrical Journal did write of a \"battle of the currents\" in July 1888 [1], so the metaphor is not a modern invention, but at the time it referred to hearings before a New York board. Hagiography of Tesla has created a further distortion. He made a fundamental contribution, yet the working motors and the Niagara generators were the product of teams under Lamme and others, and the American system of transformers was in service before he joined Westinghouse.",
+        "The available sources impose limits. Much of the evidence about Brown comes from stolen letters published by a hostile newspaper, although their authenticity was not seriously denied. Reports of early efficiency tests seldom state how losses were measured. Tesla's best-known stories, including the claim that Edison's company promised him 50,000 dollars and then called it a joke, rest on his own recollection many years later. A cautious account can do without them. The outcome is adequately explained by copper, motors, converters and capital."
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "Rotating magnetic field",
+      "def": "A field of constant strength whose direction turns steadily, produced by coils at different angles carrying alternating currents of different phase."
+    },
+    {
+      "term": "Induction motor",
+      "def": "An alternating-current motor in which currents are induced in the rotor by a rotating field, without any electrical connection to the supply."
+    },
+    {
+      "term": "Slip",
+      "def": "The difference between the speed of the rotating field and that of the rotor, expressed as a fraction of the former."
+    },
+    {
+      "term": "Polyphase system",
+      "def": "A supply using two or more alternating currents of the same frequency separated by fixed fractions of a cycle."
+    },
+    {
+      "term": "Rotary converter",
+      "def": "A machine with slip rings and a commutator on one rotor, used to exchange alternating and direct current."
+    },
+    {
+      "term": "Gateway technology",
+      "def": "A device that allows otherwise incompatible technical systems to be connected and used together."
+    },
+    {
+      "term": "Ventricular fibrillation",
+      "def": "Uncoordinated contraction of the heart's main chambers, which stops effective pumping and may be triggered by electric shock."
+    },
+    {
+      "term": "Three-phase current",
+      "def": "A polyphase supply with three currents a third of a cycle apart, whose sum is zero when the loads are balanced."
+    }
+  ],
+  "check": [
+    {
+      "q": "Why could Tesla's induction motor not simply be connected to the American alternating-current plants of 1888?",
+      "a": "Those plants supplied single-phase current at too high a frequency",
+      "wrong": [
+        "Their voltage could not be changed",
+        "They supplied only direct current",
+        "Their mains were too short"
+      ],
+      "why": "The motor needed two or more currents of different phase, and at 133 cycles a four-pole field would turn at 4,000 revolutions per minute."
+    },
+    {
+      "q": "What does the resistance of the Lauffen line suggest about the published figure of 8,000 V?",
+      "a": "It was probably the voltage from each wire to neutral, not between wires",
+      "wrong": [
+        "It must have been a direct-current voltage",
+        "It proves that the line lost no power",
+        "It was the voltage used inside the exhibition"
+      ],
+      "why": "At 8,000 V between wires more than half the power would have been lost, which contradicts the reported overall efficiency of about 75 per cent."
+    },
+    {
+      "q": "How was the frequency of 25 cycles chosen for Niagara?",
+      "a": "As a compromise between two proposals, given a turbine speed that was already fixed",
+      "wrong": [
+        "By international treaty",
+        "Because it eliminated all lamp flicker",
+        "Because Edison's patents required it"
+      ],
+      "why": "At 250 revolutions per minute, 8 poles gave 16⅔ cycles and 16 poles gave 33⅓; the 12-pole machine lay between them."
+    },
+    {
+      "q": "What was the economic importance of the rotary converter?",
+      "a": "It let existing direct-current networks be supplied from alternating-current stations",
+      "wrong": [
+        "It made transformers unnecessary",
+        "It allowed lamps to work without wires",
+        "It reduced the resistance of copper"
+      ],
+      "why": "Companies could adopt large alternating stations without discarding their direct-current mains and their customers' motors."
+    }
+  ],
+  "discussion": [
+    "Edison argued that society should accept a higher price for electricity in return for lower voltage and lower risk. What information would a regulator in 1889 have needed to judge that proposal?",
+    "Was the 1896 patent-sharing agreement between General Electric and Westinghouse beneficial to the public? Consider technical progress, prices and the entry of new firms.",
+    "If the rotary converter had not been available in the 1890s, would direct-current networks have disappeared sooner, survived longer, or divided the market permanently?"
+  ],
+  "sources": [
+    {
+      "title": "War of the currents",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/War_of_the_currents"
+    },
+    {
+      "title": "The Dangers of Electric Lighting (Thomas A. Edison, 1889)",
+      "publisher": "North American Review, copy at InspectAPedia",
+      "url": "https://inspectapedia.com/electric/Dangers_of_Electric_Lighting_Edison_1889.pdf"
+    },
+    {
+      "title": "The Inventions, Researches and Writings of Nikola Tesla (T. C. Martin, 1894)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/39272/39272-h/39272-h.htm"
+    },
+    {
+      "title": "US Patent 381,968: Electro-Magnetic Motor (N. Tesla, 1888)",
+      "publisher": "Google Patents",
+      "url": "https://patents.google.com/patent/US381968A/en"
+    },
+    {
+      "title": "Galileo Ferraris: A Life Dedicated to the Electrical Sciences (M. Mitolo and M. Tartaglia, 2016)",
+      "publisher": "Politecnico di Torino repository (IEEE Industry Applications Magazine)",
+      "url": "https://iris.polito.it/retrieve/handle/11583/2666864/145323/Ferraris-inviato-18-6-16-PD-24-11-16.pdf"
+    },
+    {
+      "title": "The Technical Story of the Frequencies (B. G. Lamme, 1918)",
+      "publisher": "American Institute of Electrical Engineers, Zenodo",
+      "url": "https://zenodo.org/record/1554754"
+    },
+    {
+      "title": "Niagara Power: History of the Niagara Falls Power Company (E. D. Adams, 1927)",
+      "publisher": "Internet Archive",
+      "url": "https://archive.org/stream/niagarapowerhist00adam/niagarapowerhist00adam_djvu.txt"
+    },
+    {
+      "title": "International Electrotechnical Exhibition",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/International_Electrotechnical_Exhibition"
+    },
+    {
+      "title": "50-Hz Frequency: How the Standard Emerged from a European Jumble (G. Neidhöfer, 2011)",
+      "publisher": "IEEE Power and Energy Magazine, copy at University of Patras",
+      "url": "https://eclass.upatras.gr/modules/document/file.php/EE802/%CE%95%CE%BD%CE%B4%CE%B9%CE%B1%CF%86%CE%AD%CF%81%CE%BF%CE%BD%CF%84%CE%B1%20%CE%AC%CF%81%CE%B8%CF%81%CE%B1/50Hz_Frequency_History.pdf"
+    },
+    {
+      "title": "Electrical injury",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Electrical_injury"
+    },
+    {
+      "title": "Nikola Tesla",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nikola_Tesla"
+    },
+    {
+      "title": "L'économie des passerelles technologiques et l'évolution des réseaux, 2ème partie (P. A. David and J. A. Bunn, 1991)",
+      "publisher": "Flux, on Persée",
+      "url": "https://www.persee.fr/doc/flux_1154-2721_1991_num_7_6_1161"
+    }
+  ]
+}

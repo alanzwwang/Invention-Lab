@@ -1,0 +1,357 @@
+{
+  "n": 13,
+  "title": "Alternating Current and the Transformer: Copper, Cores and Constant Potential, 1881-1886",
+  "when": "Science + 1881 – 1886",
+  "abstract": "Electric supply in the early 1880s was confined to small districts because the copper needed to deliver a given power rises with the square of distance and falls with the square of voltage. The transformer removed the constraint by separating the voltage of transmission from the voltage of use, but only after engineers had learned how to make it and, above all, how to connect it. This chapter sets out the economics of conductors, the design equations of the transformer and the measured behaviour of Lucien Gaulard and John Dixon Gibbs's series system. It then follows the shift to closed cores and parallel connection by Zipernowsky, Déri and Bláthy in Budapest and by William Stanley in Massachusetts. Test figures published in the 1880s show that the open-core apparatus was reasonably efficient at a favourable load and failed chiefly as a system of regulation. They also show that a widely repeated claim about the superiority of the Budapest design cannot be taken literally. Priority depends on which element is regarded as the invention.",
+  "sections": [
+    {
+      "heading": "The copper problem",
+      "blocks": [
+        "A conductor of resistance R carrying a current I dissipates I²R as heat. The power it delivers is the product of voltage and current, so a given power can be sent as a large current at low voltage or a small current at high voltage. Raising the voltage tenfold reduces the current tenfold and the loss in the same wire a hundredfold [7]. The rule is often stated in this form, but designers in the 1880s faced it the other way round. They could not accept more than a modest loss, partly because of the cost of coal and partly because the voltage at the lamps would sag. The question was how much copper had to be bought to keep the loss within the limit.",
+        "For a pair of wires the answer follows from two relations. The resistance of the loop is proportional to its length and inversely proportional to its cross-section, and the mass of metal is proportional to both. Eliminating the cross-section gives the mass of copper needed to transmit a power P over a distance L with a fraction f of the power lost.",
+        {
+          "eq": "m = 4 ρ d L² P / (f V²)",
+          "where": "m is the mass of copper in kg, ρ the resistivity (about 1.72 × 10⁻⁸ Ω m), d the density (about 8,960 kg/m³), L the one-way distance in m, P the power in W, f the fraction lost and V the voltage between the wires"
+        },
+        "The expression contains two squares. If the distance is doubled, each wire must be twice as long and also twice as thick, so the copper is multiplied by four. If the voltage is doubled, the copper is divided by four. The table applies the formula to a load of 100 kW, equivalent to perhaps 1,500 early carbon lamps, at a distance of one mile.",
+        {
+          "table": {
+            "caption": "Copper required to send 100 kW over 1,609 m with a 10 per cent loss; author's calculation for a two-wire circuit, using the principle described in [7]",
+            "head": [
+              "Voltage (V)",
+              "Current (A)",
+              "Section of each wire (mm²)",
+              "Diameter (mm)",
+              "Copper (kg)"
+            ],
+            "rows": [
+              [
+                "110",
+                "909",
+                "4,574",
+                "76",
+                "131,900"
+              ],
+              [
+                "220",
+                "455",
+                "1,144",
+                "38",
+                "33,000"
+              ],
+              [
+                "500",
+                "200",
+                "221",
+                "16.8",
+                "6,380"
+              ],
+              [
+                "1,000",
+                "100",
+                "55",
+                "8.4",
+                "1,600"
+              ],
+              [
+                "2,000",
+                "50",
+                "13.8",
+                "4.2",
+                "399"
+              ]
+            ]
+          }
+        },
+        "At 110 V each conductor would be a bar 76 mm in diameter. William Stanley later recalled a common saying that lighting Fifth Avenue in New York between Fourteenth and Fifty-Ninth Streets would need conductors \"as large as a man's leg\" [3]. The calculation suggests that this was scarcely an exaggeration. At 2,000 V the same duty can be performed by a wire about 4 mm thick, and the copper falls by a factor of 330. Beyond a few thousand volts, for a load of this size, the wire would be chosen for its mechanical strength and not for its resistance.",
+        "Low-voltage direct current was therefore not a mistake. It suited the only large market of the time, which was incandescent lighting in dense districts, where lamps of about 100 V were available and the average distance from the station was short. Its customers had to be within about a mile of the plant [12]. The three-wire circuit, in which two 110 V circuits share a common return, raised the working voltage to 220 V and saved much of the copper. It moved the boundary without abolishing it. To go further, engineers needed to change the voltage between the main and the lamp, cheaply and without supervision. A motor coupled to a dynamo could do this with direct current [3], but it was a rotating machine that required attendance, one for every small district."
+      ]
+    },
+    {
+      "heading": "The economic conductor",
+      "blocks": [
+        "The fraction lost need not be fixed arbitrarily. William Thomson, later Lord Kelvin, observed that a thicker conductor costs more in interest and less in wasted energy, and that the total is least when the annual cost of the energy wasted equals the annual charge on the capital invested in the conductor [7]. The result is known as Kelvin's law. In modern terms it defines an economic current density.",
+        {
+          "eq": "J = √( k p d / (ρ h c) )",
+          "where": "J is the most economical current density in A/m², k the annual charge on capital as a fraction, p the price of the conductor per kg, d its density, ρ its resistivity, h the equivalent hours per year of full-load loss and c the cost of energy per watt-hour"
+        },
+        "An illustration shows what the law implies. Suppose that copper costs 40 cents per kilogram, capital is charged at 10 per cent, energy costs 4 cents per kilowatt-hour to generate, and losses are equivalent to 1,500 hours a year at full load. These are round assumptions and not historical data. The capital term is 358 dollars per cubic metre per year, and the loss term is 1.03 × 10⁻⁹ in the corresponding units, so the economic density is about 590,000 A/m², or 0.59 A for each square millimetre.",
+        "Neither the voltage nor the distance appears in this result. The best density is the same for a street main and for a line across a province. The voltage lost per metre, which is the product of resistivity and current density, is then also fixed. Here it is about 0.010 V per metre of wire, or 33 V for a circuit one mile long, out and back. That is 30 per cent of a 110 V supply, which would be intolerable, and 1.6 per cent of a 2,000 V supply, which is negligible. At the economic density the practicable distance is simply proportional to the voltage. A low-voltage system could be extended only by departing from the most economical design and burying uneconomic quantities of copper.",
+        "The rule is an approximation. It assumes that conductor cost is proportional to section, whereas insulation, trenches, poles and labour are not. High interest rates and expensive metal favour thinner wire, and cheap money favours thicker [7]. Insulation cost rises with voltage, so there is also an economic voltage for a given line. Even today the principle is visible in practice. A 100-mile line carrying 1,000 MW loses about 4.2 per cent at 345 kV and between 0.5 and 1.1 per cent at 765 kV, depending on the conductors [7]."
+      ]
+    },
+    {
+      "heading": "Alternating current and the transformer equation",
+      "blocks": [
+        "A coil rotating in a magnetic field, or a magnet rotating past a coil, produces a voltage that reverses each time a pole passes. Dynamos for direct current used a commutator, a rotating switch, to correct the reversals. An alternator omits it. Its frequency depends only on geometry and speed: the number of poles multiplied by the revolutions per minute, divided by 120. Early lighting machines commonly had eight poles and ran at 2,000 revolutions per minute, which gives 133⅓ cycles per second [6]. Contemporaries preferred to count reversals, and the frequency of Stanley's plant was described as 16,000 alternations per minute, which is the same figure [11].",
+        "A transformer consists of two windings linked by a common magnetic flux. If an alternating voltage is applied to one of them, the flux must vary at just the rate that induces an equal and opposite voltage, apart from a small drop in the resistance of the wire. The same flux passes through every turn of both windings, so the voltage per turn is the same in each, and the ratio of the voltages is the ratio of the turns. With negligible loss, the currents are in the inverse ratio [2].",
+        {
+          "eq": "E = 4.44 f N A B",
+          "where": "E is the root-mean-square voltage of a winding, f the frequency in Hz, N the number of turns, A the cross-section of the core in m² and B the peak flux density in tesla"
+        },
+        "The equation governs design. Consider one of the first units shipped by the Ganz works in Budapest in September 1884, which was rated at 1,400 W, 40 Hz and 120 to 72 V [2]. Its dimensions are not given in the source used here, so suppose a core of 50 cm² worked at 0.8 T. Each turn then yields 4.44 × 40 × 0.005 × 0.8 = 0.71 V, and the windings need about 169 and 101 turns. At 133 Hz the same core would need only 51 turns, or the same number of turns could surround a core of less than a third of the area. For a given power the size of a transformer is roughly inversely proportional to the frequency [6]. This is one reason that early lighting systems, which contained many small transformers, used frequencies well above those adopted later.",
+        "The same equation explains why direct current cannot be transformed. At zero frequency a steady flux induces nothing, and the only limit on the primary current is the resistance of the winding, which is made as small as possible. A transformer connected to a direct-current main is close to a short circuit.",
+        "It also explains the property that proved commercially decisive. If the primary voltage is held constant, the peak flux is constant whatever the load. When lamps are switched on, the secondary current opposes the flux, the induced counter-voltage in the primary falls very slightly, and enough additional primary current flows to restore the balance. The device regulates itself, without moving parts, provided that it is connected directly across a constant voltage. Stanley described the insight in 1912 by analogy with a shunt motor, which draws more current as its counter-voltage falls, and he said that he saw the analogy \"faintly at first, but soon with strong and clear conviction\" [3]."
+      ]
+    },
+    {
+      "heading": "Why the magnetic circuit had to be closed",
+      "blocks": [
+        "The primary must carry a magnetising current even when the transformer supplies no load. Its size depends on the path of the flux. The ampere-turns required are the flux density multiplied by the length of the path and divided by its permeability. Iron is of the order of a thousand times more permeable than air, so a millimetre of air requires about as much magnetising force as a metre of iron.",
+        {
+          "eq": "N I = B l_iron / (μ₀ μ_r) + B l_air / μ₀",
+          "where": "N I is the magnetising force in ampere-turns, l_iron and l_air the lengths of the path in iron and air in m, μ₀ = 4π × 10⁻⁷ H/m and μ_r the relative permeability of the iron"
+        },
+        "Take the hypothetical core again, with a path of 0.6 m in iron of relative permeability 1,000, worked at 0.8 T. A closed core needs 382 ampere-turns at the peak. With 169 turns the magnetising current is 1.6 A in root-mean-square terms, or 14 per cent of the rated current of 11.6 A. Now interrupt the iron by the equivalent of 10 mm of air. The requirement rises to 6,750 ampere-turns, and the magnetising current to about 28 A, more than twice the full-load current. This current lags the voltage by nearly a quarter of a cycle and conveys little net power, but it heats the primary winding, the main and the alternator. A designer with an open core must therefore accept a low flux density, many more turns and the resistance that goes with them.",
+        "Closing the core creates another difficulty. Iron is itself a conductor, and an alternating flux induces circulating currents in it, which the nineteenth century called Foucault currents and which are now known as eddy currents. A solid ring would act as a short-circuited secondary winding. Zipernowsky, Déri and Bláthy stated this plainly in their patent. They warned that a massive ring would consume most of the energy supplied and destroy the apparatus by heating. Their core was \"made up of small sections insulated from one another parallel to the lines of force\", so that the flux could circulate \"without generating free magnetic poles\" [4]. Halving the thickness of the sheets reduces the eddy-current loss to about a quarter, and the loss increases with the square of the frequency [2]. By 1911 good practice limited sheets to 0.014 inch, or 0.36 mm [5].",
+        "A second core loss, hysteresis, is the energy needed to reverse the magnetisation of the iron in each cycle. It varies approximately as the 1.6 power of the peak flux density [2, 5]. Since the flux is constant at constant voltage, both losses continue day and night. The Encyclopaedia Britannica of 1911 estimated a normal core loss of 300 W for a 30 kW transformer, which amounts to 2,628 kWh in a year, and warned that inferior iron could age in service so that the loss rose by 50 to 300 per cent within a few months [5].",
+        "The consequence for lighting companies was serious. Suppose that such a transformer has a copper loss of 300 W at full load as well, and that its lamps burn for the equivalent of four hours a day. At full load the efficiency is 30 / 30.6, or 98 per cent. Over the day it delivers 120 kWh and loses 7.2 kWh in the iron and 1.2 kWh in the copper, so the efficiency is 93.5 per cent. With a poor core that has aged to three times the original loss it falls to 84 per cent. Test certificates that quoted only the full-load figure concealed the cost, and engineers came to regard efficiency at one-tenth of full load as the better criterion [5]."
+      ]
+    },
+    {
+      "heading": "Gaulard and Gibbs: a system of constant current",
+      "blocks": [
+        "Induction coils had been known since the 1830s, and several inventors before 1881 proposed to use them to supply lamps from an alternating main. Pavel Yablochkov patented such an arrangement in Germany, and others obtained patents in Britain and the United States in 1878 [1]. Gaulard, a French engineer, and Gibbs, his English partner and backer, were the first to operate one on a considerable scale. Their company supplied Notting Hill Gate, Edgware Road and Aldgate stations on the Metropolitan Railway in London in 1883 from a Siemens alternator at Edgware Road [9]. Friedrich Uppenborn, head of the electrotechnical testing station in Munich, recorded the particulars: 1,500 V, 11.3 A and a main 22.9 km long with a resistance of 30 ohms [1].",
+        "These figures allow a check. The section of the main, seven wires of 1.5 mm, gives a calculated resistance of about 32 ohms, in reasonable agreement with the figure reported. The loss in the main was 11.3² × 30 = 3,830 W. The alternator's output was at most 1,500 × 11.3 = 16,950 W, so more than a fifth of it was dissipated between the stations. This was poor by later standards, but no 110 V system could have attempted the distance.",
+        "Their \"secondary generators\" had equal numbers of primary and secondary turns. The primaries were connected in series, one after another, and the alternator was regulated to keep the current constant. High voltage at the station was thus divided among many devices, each of which took a small share. In effect the string of transformers, and not the ratio of the turns, performed the reduction [1]. The coils surrounded a straight bundle of insulated iron bars that could be raised or lowered to adjust the output. For the Turin exhibition of 1884 the windings were built from stamped copper discs separated by paper, a construction that dissipated heat well but was prone to insulation faults because the metal was bare [1].",
+        "At Turin the stations of Turin, Venaria and Lanzo were lit for five consecutive hours over a circuit that Uppenborn gives as about 80 km [1]. Another account gives the line as about 34 km, operated at 2,000 V and about 130 Hz [7]. The two can be largely reconciled if the longer figure counts the outward and return wires, although a discrepancy of several kilometres remains. A committee chaired by Galileo Ferraris, professor of physics in Turin, awarded the inventors a prize [10]. Whatever the exact length, it was a public demonstration that lamps could be supplied from a distance far beyond the range of low-voltage direct current.",
+        "The weakness appeared when the load changed. If the current is held constant, a transformer whose lamps are turned off cannot reduce its input in the normal way. The table gives part of a series of measurements made at Turin by Pietro Uzel and printed by Uppenborn.",
+        {
+          "table": {
+            "caption": "Tests on a Gaulard and Gibbs transformer at Turin, primary current constant at 12.13 A; selected rows from Uzel's measurements as printed by Uppenborn [1]",
+            "head": [
+              "External resistance (Ω)",
+              "Primary (V)",
+              "Secondary (V)",
+              "Secondary (A)",
+              "Output / input (volt-amperes, %)"
+            ],
+            "rows": [
+              [
+                "1.24",
+                "23.4",
+                "15.0",
+                "12.02",
+                "63.5"
+              ],
+              [
+                "2.00",
+                "31.4",
+                "24.0",
+                "12.00",
+                "75.6"
+              ],
+              [
+                "5.50",
+                "70.0",
+                "65.0",
+                "11.75",
+                "89.8"
+              ],
+              [
+                "9.00",
+                "107.0",
+                "102.0",
+                "11.31",
+                "88.9"
+              ],
+              [
+                "14.15",
+                "159.0",
+                "156.0",
+                "10.76",
+                "87.0"
+              ]
+            ]
+          }
+        },
+        "Two conclusions can be drawn. First, the apparatus was not inherently wasteful. At a suitable load it returned almost 90 per cent of the volt-amperes supplied, and because the primary current lagged somewhat behind the voltage, the true efficiency in watts was probably a little higher. Secondly, it did not supply a constant voltage. As the external resistance rose from 1.24 to 14.15 ohms, equivalent to turning off most of the lamps in a group, the voltage across those that remained rose from 15 to 156 V. Incandescent lamps would have been destroyed. Gaulard replied that the cores could be shifted by hand or automatically. Uppenborn considered this expensive and unreliable [1]."
+      ]
+    },
+    {
+      "heading": "Budapest: constant potential",
+      "blocks": [
+        "The remedy was to reverse the arrangement. If transformers are connected in parallel across mains held at a constant voltage, each acts independently. This requires a high ratio of turns, since every primary receives the full voltage of the main, and a closed core, so that the voltage ratio hardly changes with load. Neither feature is sufficient without the other. Uppenborn's central argument was that parallel working had been mentioned before but could not be made to work with the open-core, one-to-one apparatus that people had in mind [1].",
+        "The work was done at the Ganz engineering company by Károly Zipernowsky, who headed its electrical department, Miksa Déri and Ottó Bláthy. Accounts commonly assign to Bláthy the closed core, to Zipernowsky the shunt connection and to Déri the experiments, though the division is neater than collaborative work usually is. The firm had installed more than fifty lighting systems in Austria-Hungary by 1883, so the group knew what a commercial system had to do. It concluded in 1884 that open-core devices could not regulate voltage reliably [2].",
+        "Three German patents followed. Two of 18 February 1885 covered the regulation and distribution of alternating currents, and one of 6 March 1885 covered the transformer [1]. The American patent describes iron cores formed as rings or hoops of insulated wire or sheet, with the windings distributed around them, and a converse form in which the iron is wound around the copper [4]. The two are the ancestors of the core and shell types still in use [2]. The patents also covered the use of high ratios, with mains of 1,400 to 2,000 V and lamps at about 100 V [2].",
+        "At the Budapest exhibition of May 1885 a central station supplied exhibits within a radius of 1,300 m. According to Uppenborn, lamps could be lit or extinguished in any of the circuits without a perceptible change elsewhere [1]. This, more than the efficiency of the transformer, was the achievement. A central station could now offer strangers a standard product, a constant voltage, without knowing or controlling what they did with it.",
+        "Expert opinion did not follow at once. In his Cantor Lectures of February 1886 George Forbes, a professor who would later advise on the Niagara power scheme, still maintained that parallel connection was impracticable, and proposed a series system with an automatic regulator on every transformer [1]. His objection was that the voltage falls with distance along a parallel main. That is true, but at 2,000 V and with well-proportioned conductors the fall is small, as the calculation of economic density shows. Gaulard and Gibbs themselves defended series working until, in Uppenborn's words, \"unpleasant experiences\" at the Grosvenor Gallery station in London obliged them to change [1]."
+      ]
+    },
+    {
+      "heading": "Great Barrington and the American system",
+      "blocks": [
+        "George Westinghouse, whose fortune came from railway air brakes, obtained examples of the Gaulard and Gibbs apparatus in 1885 and engaged Stanley, who had already been working for him on lamps. Stanley's health failed in Pittsburgh, and he moved to Great Barrington, Massachusetts, where he set up a laboratory in a disused rubber factory [3]. His patent application of October 1885 describes a core forming an approximately closed magnetic circuit, with means of varying its magnetic resistance. The adjustable gap shows that the ideas of the series period had not entirely been abandoned [2].",
+        "The plant that he operated in March 1886 used a 25 horsepower steam engine and a Siemens alternator giving 500 V. A circuit of 4,000 feet, carried on the elms of Main Street, fed half a dozen transformers in the basements of shops, each of which reduced the pressure to 100 V [3, 11]. The voltage was also raised to 3,000 V and lowered again to test the transformers [11]. The local history states that Stanley energised the system on or about 6 March and tested it publicly on 20 March, which explains why both dates appear in the literature [3].",
+        "The scale should be kept in view. The loss of voltage over the 4,000 feet was reported as 2 per cent, or 10 V [11]. Number 6 wire, which the local history specifies, has a resistance of about 0.4 ohm per thousand feet, so a circuit with 4,000 feet of wire each way would have a resistance of 3.2 ohms and could have carried only about 3 A, or 1.6 kW. If the 4,000 feet was the total length of wire, the figures double. In either case the load was a small fraction of the engine's 18.6 kW. The plant showed that the arrangement worked, not that it paid.",
+        "Several features mattered commercially nonetheless. The customers were ordinary shops, the transformers were unattended, and the lamps in one building did not affect those in another. Stanley said that the plant had \"thoroughly satisfied\" him that he had a system capable of extending indefinitely the distance over which electricity could be supplied [3]. It was a short-lived installation; the alternator was wrecked in the summer of 1886 when a screwdriver was dropped into it [11]. By the end of 1887, however, Westinghouse had 68 alternating-current stations, against 121 direct-current stations of the Edison companies [12].",
+        "Making the transformer cheap was a separate step. Rings had to be wound laboriously by hand, passing the wire through the core at every turn. Westinghouse, Stanley and their associates developed cores of stacked E-shaped plates into which coils wound beforehand on a lathe could be slid, after which straight plates closed the magnetic circuit. The design was patented in 1887 [2]. It is hard to find a discovery in it, but it turned the transformer from an instrument into a manufactured article. Two gaps remained: a meter for alternating current, which Oliver Shallenberger supplied in 1888 [12], and a practical motor, which is the subject of the following chapter."
+      ]
+    },
+    {
+      "heading": "Evidence and debate: who invented the transformer?",
+      "blocks": [
+        "The question has no single answer because the word covers several inventions. Michael Faraday wound two coils on an iron ring in 1831, and in form this was a closed-core transformer, but he did not establish the relation between turns and voltage [2]. Gaulard and Gibbs built a complete system and operated it in public. The Budapest group combined the closed laminated core, the high ratio and the parallel connection. Stanley arrived at a similar combination, partly independently, and began its commercial development in the United States. The Scottish engineer Rankine Kennedy had written in June 1883 that in parallel \"the secondary generator is a beautiful self-governing system of distribution\", yet he rejected the idea because he believed that the conductors would be prodigious [1].",
+        "The courts did not settle the matter. Gaulard and Gibbs sued Sebastian de Ferranti and the Grosvenor Gallery company for infringement in London, and their 1882 patent was revoked in 1888 [9]. In the United States, Westinghouse had bought the American rights to the same patent. An American court found that it covered only the series system, although Westinghouse was by then using parallel connection. The company accordingly needed Stanley's evidence of his own work in 1885, and Stanley assigned his claim to it [3]. Patent law asked who had first described a particular arrangement. It was not designed to determine who had made a technology work.",
+        "The sources have interests of their own. Uppenborn wrote to correct what he saw as distorted histories, and he was a firm advocate of the Budapest inventors. He dismissed the Americans as having \"quietly waited\" for a European success and then imported it [1]. Stanley's recollections were made between 1902 and 1915, after he had quarrelled with Westinghouse, and his biographers note that some of his charges have never been corroborated. Yet he was more generous to Gaulard than Uppenborn was. He held that the system \"contemplated an automatic regulation feature which then was and now is little understood\" [3]. In theory, a transformer with very close coupling and a freely varying flux can be used in a constant-current circuit. The measurements at Turin suggest that the apparatus was far from meeting the conditions.",
+        "Quantitative claims also need scrutiny. It is often repeated that the Budapest transformers were 3.4 times more efficient than those of Gaulard and Gibbs [2]. Taken literally this is impossible. If the older apparatus returned between 63 and 90 per cent of its input, an efficiency 3.4 times greater would exceed 100 per cent. The figure may refer to losses, to magnetising current or to output for a given weight of material, but the secondary accounts do not say. The Britannica article reports, moreover, that tests on James Swinburne's \"Hedgehog\" transformer, a later open-core design, found no advantage in efficiency for either type, and that the open type was inferior mainly in its power factor [5]. The case for the closed core rests on magnetising current and regulation, not on a dramatic saving of energy.",
+        "Whether the change was inevitable is a different question. The physics made high-voltage transmission attractive to anyone who drew up a table of copper costs. It did not dictate alternating current as such: direct current at high voltage was transmitted experimentally in the same decade, and it has since returned for long lines. The transformer won in the 1880s because it was the only voltage converter that was static, cheap and capable of being left in a cellar."
+      ]
+    },
+    {
+      "heading": "What was settled and what was not",
+      "blocks": [
+        "By the end of 1886 the outline of modern distribution existed: generation at a convenient voltage, transmission at a high one, transformers connected in parallel, and a constant low voltage for the consumer. The transformer has since been improved more than it has been altered. American regulations require a 25 kVA liquid-filled distribution transformer made since 2016 to be at least 98.95 per cent efficient at half load, and a 2,500 kVA three-phase unit to reach 99.53 per cent [8]. The smaller unit may thus lose no more than about 130 W while delivering 12.5 kW. That the standard is set at half load, and not at full load, reflects the lesson about iron losses learned a century earlier.",
+        "Frequency was not settled. The 133 cycles of the early lighting plants suited small transformers and steady lamps, but they were too high for most motors and for long lines, in which inductance and capacitance have a greater effect as the frequency rises. Lower frequencies made lamps flicker. Westinghouse moved towards 60 cycles about 1890, and the German firm AEG towards 50 in 1891. London still had ten frequencies in use in 1918 [6]. A transformer designed for one frequency overheats at a much lower one, because its flux density must rise, so each choice was difficult to reverse once consumers had bought equipment.",
+        "Nor was safety settled. The principle that made the system economical placed mains at 1,000 or 2,000 V in streets where low-voltage wires had caused little injury, and it relied on a few layers of shellacked paper to keep that voltage out of shops. Stanley remarked in 1911 that, looking back, he trembled for the safety of the people of Great Barrington during his experiments [3]. The objection raised by the advocates of direct current was therefore not foolish. It concerned a real hazard that better insulation, earthing and inspection would reduce, but that the enthusiasts of 1886 had not yet addressed."
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "Transformer",
+      "def": "A static device in which two or more windings linked by a common alternating magnetic flux transfer power between circuits at different voltages."
+    },
+    {
+      "term": "Kelvin's law",
+      "def": "The rule that the most economical conductor is the one for which the annual cost of energy lost equals the annual capital charge on the conductor."
+    },
+    {
+      "term": "Magnetising current",
+      "def": "The current a transformer draws to establish the flux in its core, present even when no load is connected."
+    },
+    {
+      "term": "Eddy currents",
+      "def": "Currents induced within a conducting core by a changing flux, which waste energy as heat and are reduced by dividing the core into insulated sheets or wires."
+    },
+    {
+      "term": "Hysteresis loss",
+      "def": "Energy dissipated in magnetic material each time its magnetisation is reversed."
+    },
+    {
+      "term": "Lamination",
+      "def": "The construction of a magnetic core from thin sheets insulated from one another and lying parallel to the flux."
+    },
+    {
+      "term": "Constant-potential distribution",
+      "def": "A system in which loads are connected in parallel across mains held at a fixed voltage, so that each can be switched independently."
+    },
+    {
+      "term": "Power factor",
+      "def": "The ratio of the true power in an alternating-current circuit to the product of its root-mean-square voltage and current."
+    },
+    {
+      "term": "Secondary generator",
+      "def": "The name used by Gaulard and Gibbs for their open-core transformer, operated with its primaries in series."
+    }
+  ],
+  "check": [
+    {
+      "q": "For a fixed power and a fixed percentage loss, how does the mass of copper in a two-wire line change if both the distance and the voltage are doubled?",
+      "a": "It stays the same",
+      "wrong": [
+        "It doubles",
+        "It becomes four times as large",
+        "It falls to a quarter"
+      ],
+      "why": "The mass is proportional to the square of the distance divided by the square of the voltage, so the two effects cancel."
+    },
+    {
+      "q": "What do Uzel's measurements at Turin show about the Gaulard and Gibbs transformer?",
+      "a": "Its efficiency was good at suitable loads, but its output voltage varied greatly with load",
+      "wrong": [
+        "It wasted most of the power supplied at every load",
+        "It held its voltage constant but overheated",
+        "It worked only on direct current"
+      ],
+      "why": "The ratio of output to input volt-amperes reached almost 90 per cent, while the secondary voltage ranged from 15 to 156 V."
+    },
+    {
+      "q": "Why did a high-voltage parallel system need a closed iron core?",
+      "a": "To keep the magnetising current small and the voltage ratio nearly constant with load",
+      "wrong": [
+        "To prevent the core from rotating",
+        "To convert alternating to direct current",
+        "To raise the frequency of the supply"
+      ],
+      "why": "Air in the magnetic path requires far more magnetising force than iron, and flux that leaks from the core fails to link both windings equally."
+    },
+    {
+      "q": "Why is a transformer's efficiency over a whole day usually lower than its efficiency at full load?",
+      "a": "Core losses continue at all hours, even when few lamps are lit",
+      "wrong": [
+        "Copper resistance rises at night",
+        "The turns ratio changes with the time of day",
+        "Hysteresis occurs only at light load"
+      ],
+      "why": "At constant voltage the flux, and so the iron loss, is constant, while useful output is limited to the hours of demand."
+    }
+  ],
+  "discussion": [
+    "If a technology requires several elements to be useful, should credit go to the person who first conceives each element, or to those who first combine them in a working system?",
+    "George Forbes and other competent engineers thought parallel connection impracticable as late as 1886. What does this suggest about the value of expert opinion on new systems, and how could the issue have been tested sooner?",
+    "Kelvin's law treats energy loss as a purely private cost. How would the economic size of a conductor change if the environmental costs of generation were included?"
+  ],
+  "sources": [
+    {
+      "title": "History of the Transformer (F. Uppenborn, 1889)",
+      "publisher": "Project Gutenberg (E. & F. N. Spon, London)",
+      "url": "https://gutenberg.org/cache/epub/56365/pg56365-images.html"
+    },
+    {
+      "title": "Transformer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Transformer"
+    },
+    {
+      "title": "William Stanley Lighted a Town and Powered an Industry (B. A. Drew and G. Chapman, 1985)",
+      "publisher": "Berkshire County Historical Society",
+      "url": "https://berkshirehistory.org/wp-content/uploads/2018/11/Berkshire-History-Vol-VI-No-1-William-Stanley-Lighted-a-Town.pdf"
+    },
+    {
+      "title": "US Patent 352,105: Induction-Coil (Zipernowsky, Déri and Bláthy, 1886)",
+      "publisher": "Google Patents",
+      "url": "https://patents.google.com/patent/US352105A/en"
+    },
+    {
+      "title": "Transformers (Encyclopaedia Britannica, 11th edition, 1911)",
+      "publisher": "Wikisource",
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Transformers"
+    },
+    {
+      "title": "Utility frequency",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Utility_frequency"
+    },
+    {
+      "title": "Electric power transmission",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Electric_power_transmission"
+    },
+    {
+      "title": "10 CFR 431.196: Energy conservation standards for distribution transformers",
+      "publisher": "Legal Information Institute, Cornell Law School",
+      "url": "https://www.law.cornell.edu/cfr/text/10/431.196"
+    },
+    {
+      "title": "National Company for the Distribution of Electricity by Secondary Generators",
+      "publisher": "Grace's Guide to British Industrial History",
+      "url": "https://www.gracesguide.co.uk/National_Company_for_the_Distribution_of_Electricity_by_Secondary_Generators"
+    },
+    {
+      "title": "Galileo Ferraris: A Life Dedicated to the Electrical Sciences (M. Mitolo and M. Tartaglia, 2016)",
+      "publisher": "Politecnico di Torino repository (IEEE Industry Applications Magazine)",
+      "url": "https://iris.polito.it/retrieve/handle/11583/2666864/145323/Ferraris-inviato-18-6-16-PD-24-11-16.pdf"
+    },
+    {
+      "title": "Great Barrington 1886",
+      "publisher": "Edison Tech Center",
+      "url": "https://edisontechcenter.org/GreatBarrington.html"
+    },
+    {
+      "title": "War of the currents",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/War_of_the_currents"
+    }
+  ]
+}
