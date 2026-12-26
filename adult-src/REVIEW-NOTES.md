@@ -394,4 +394,4 @@ Reported by the writers. Nothing here has been confirmed yet.
 - internet 16: Guess et al. read as an abstract; Australian figures are from Wikipedia and may change; moderation rates are illustrative.
 - internet 09: source 5 (ee.lbl.gov, Jacobson paper) timed out on the last link check; it passed earlier. Recheck before release.
 - internet 10: 1990 budget currency (assumed Swiss francs).
-- internet 12: Brin and Page's storage table: 147.8 GB and 53.5 GB were supplied from memory because the scan is poor; check both. Google appeals status is as of early 2026.
+- internet 12: Google appeals status is as of early 2026. (Brin and Page's storage table was compared with the paper and matches.)
