@@ -62,6 +62,8 @@ Reported by the writers. Nothing here has been confirmed yet.
 - electricity 07: Siemens's 17 January 1867 paper was read in Berlin; Schroeder dates the Royal Society meeting 14 February.
 - telephone 13: implies loading coils stayed essential to the transcontinental line (removed by 1920); first coast-to-coast speech was July 1914; no source found for the $20.70 price.
 - telephone 14: TAT-1 had 35 telephone circuits plus one shared circuit, not 36; Telstar passes lasted about 10-40 minutes, not just 18-20.
+- photography 11: 27 m of film called "roughly" a tennis court, which is 23.8 m.
+- photography 12: Melies's Lumiere demonstration dated 27 December 1895; Who's Who of Victorian Cinema says 28 December.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -177,3 +179,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - telephone 14: cable fault rates and TAT-8 compression ratio partly inferred; TAT-1 cost differs by source.
 - telephone 15: Lauer and America Calling read only as abstract/publisher page.
 - telephone 16: Greenwald and Van Cleve read as abstract only; robocall totals are estimates; the 1968 wiretap law is uncited.
+- photography 09-12: court opinions and most pages read as summaries, so check quotations; 09 and 12 list 13 sources (12 wanted).
+- photography 09: the 1912 "171 per cent" profit is read as mark-up on cost; 1914 prices come from a Canadian catalogue; the $5 million Goodwin settlement was not in the 1914 New York Times report.
+- photography 10: Le Prince's frame rates and the origin of 35 mm are disputed.
+- photography 11: shutter and Geneva figures are the writer's calculations: recompute.

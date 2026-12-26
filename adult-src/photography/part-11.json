@@ -1,0 +1,309 @@
+{
+  "n": 11,
+  "title": "Apparent Motion, Flicker and the Mechanics of Film Projection",
+  "when": "The science (explained with 1890s–1920s examples)",
+  "abstract": "A film projector presents a series of stationary pictures separated by darkness, yet viewers report continuous light and continuous movement. This chapter separates those two effects, which the old phrase \"persistence of vision\" combined. Steady light depends on flicker fusion, a limit of temporal resolution that varies with brightness, position on the retina and the pattern being viewed. Movement depends on motion detection by the visual system, which responds to small, closely timed displacements much as it does to real motion. The chapter then follows the engineering consequences. It derives the timing and peak film speed of a four-slot Geneva movement, compares shutter arrangements by flash rate and light loss, and calculates the effect of running films at the wrong speed. It also examines why no true standard existed in the silent period, why recorded sound required one, and how the flammability of nitrate film affected machines, buildings and law. The final section reviews what remains disputed.",
+  "sections": [
+    {
+      "heading": "Two phenomena, one misleading phrase",
+      "blocks": [
+        "A motion picture poses two perceptual problems, and it is important not to treat them as one. The first is continuity of light: why does a beam that is interrupted dozens of times a second look steady? The second is continuity of movement: why does a series of still pictures, each slightly different from the last, look like an object in motion? For much of the twentieth century film histories answered both by saying that an image persists on the retina until the next arrives. Joseph and Barbara Anderson, in a pair of articles of 1978 and 1993, called this explanation inaccurate and inadequate, and traced how it had been handed from one textbook to another [1].",
+        "The difficulty with the older account is logical before it is physiological. If images lingered and blended, the viewer would see several of them superimposed. The Andersons describe the result as \"a piling up of images\" [1]. A walking figure would become a row of overlapping figures. Persistence can help to bridge a gap in the light, but it contains no principle that would turn a difference of position into a sensation of movement.",
+        "The historical attribution is equally weak. Peter Mark Roget's paper of 1824, regularly cited as the origin, concerned a wheel seen through the gaps of a fence, whose spokes appear curved. He explained the curves by the duration of impressions on the retina. His subject was an illusion of shape, in which the spokes look stationary, and not an illusion of motion [1, 2]. The connection with cinema was made much later, notably in Terry Ramsaye's popular history of 1926 [1].",
+        "Measurement of persistence is older still. In 1768 Patrick d'Arcy whirled a glowing coal and found that it appeared as an unbroken ring when a turn took about 0.13 seconds. He suspected that the value would vary with the observer, the brightness, the colour and the distance [2]. He was right, and that variability is the first clue that no single constant of the eye governs the cinema."
+      ]
+    },
+    {
+      "heading": "Steady light: flicker fusion as a variable threshold",
+      "blocks": [
+        "The critical flicker frequency is the rate at which a regularly interrupted light just appears steady. For moving images in ordinary conditions a value of about 48 to 60 flashes a second is often quoted [4]. It is not a fixed property of the eye. It rises with brightness according to a relation established in the nineteenth century and known as the Ferry-Porter law.",
+        {
+          "eq": "F = a · log₁₀(L) + b",
+          "where": "F is the critical flicker frequency in hertz, L the luminance or retinal illuminance, and a and b constants that depend on the size, position and colour of the stimulus"
+        },
+        "The slope a gives an idea of the practical consequence. A recent study of the peripheral retina, 35 degrees from the line of sight, measured a slope of about 21 Hz for each tenfold increase in retinal illuminance, with fusion levelling off near 90 to 100 Hz at very high light levels [3]. At that slope, doubling the light raises the threshold by 21 × 0.301, or about 6 Hz. Foveal data from the 1930s level off lower, at roughly 50 to 60 Hz [3]. The figures cannot be transferred directly to a cinema, but the direction of the effect is clear: a brighter screen makes flicker easier to see.",
+        "This has an unwelcome implication for exhibitors. Any improvement in lamp, lens or screen that makes a picture brighter also pushes it towards visible flicker, particularly for viewers near the front, whose peripheral vision is filled by the image. A projection rate that was satisfactory with a weak light might be unsatisfactory after the equipment had been improved. Engineering for steady light therefore meant leaving a margin above the threshold and not merely reaching it.",
+        "Below the threshold the eye sees fluctuation. Above it, according to the Talbot-Plateau law, an interrupted light has the same apparent brightness as a steady light with the same average.",
+        {
+          "eq": "L_eff = L · D",
+          "where": "L_eff is the apparent luminance above fusion, L the luminance while the shutter is open, and D the fraction of the time it is open"
+        },
+        "The two relations together set out the bargain that every projector designer had to make. The shutter must close to hide the moving film, and it may close additional times to raise the flash rate, but each closure reduces D and dims the picture. Compensating with a stronger lamp raises both the heat at the film and, through the Ferry-Porter relation, the rate needed for fusion."
+      ]
+    },
+    {
+      "heading": "Movement: from the phi phenomenon to motion detectors",
+      "blocks": [
+        "Max Wertheimer's experiments, published in 1912, gave the study of apparent motion its modern form. He showed two shapes in succession at different places and varied the interval. At long intervals observers saw two separate events. At a suitable interval they saw a single thing move from one place to the other. At still shorter intervals some reported movement without any definite object, which he named phi. No intermediate image was seen, so an explanation from lingering traces could not be correct [1, 2].",
+        "Film is not quite the same situation. In Wertheimer's displays the two positions were far apart compared with those of successive film frames. Later research distinguished long-range apparent motion, of the kind he studied, from short-range apparent motion, in which the displacement is small. Oliver Braddick's work with random dot patterns found that motion was perceived when the dots moved by up to about a quarter of a degree of visual angle. Beyond that distance the impression broke down [1].",
+        "The Andersons applied this to the cinema. They calculated for a film at 24 frames a second an interval of 6.95 milliseconds between flashes, and took displacements between frames to be generally less than 15 minutes of arc, which is a quarter of a degree. Both values fall within the short-range conditions. Their conclusion was that the visual system does not distinguish the small steps of film from continuous movement: at the level of the detectors, movement in film is real movement [1]. The short-range system also shows after-effects like those of real motion, whereas they found no evidence that the long-range kind does [1].",
+        "Neurology provides supporting evidence. Damage to one area of the visual cortex, known as V5, can leave a person able to see stationary objects but unable to see them move. Other injuries leave movement perceptible while form is impaired [1]. If motion were deduced from a stack of stored images, such separation would be hard to explain. It is easier to understand if the brain has specialised processes that respond directly to change of position over time.",
+        "The camera contributes to the effect as well. A frame is not an instant but a short exposure, and moving objects are blurred along their path. With a camera shutter open for half of each cycle at 24 frames a second, the exposure is 1/48 of a second, and a person walking at 1.5 metres a second moves about 31 mm while the shutter is open. The blur bridges part of the distance to the next position and makes the step less abrupt. Very short exposures give individually sharper pictures and a harsher, more broken movement when they are projected. The sharpness of a single frame and the smoothness of a sequence are, within limits, opposed requirements.",
+        "The quarter-degree figure can be used to estimate where film begins to look discontinuous. At 24 frames a second, 0.25° a frame corresponds to 6° a second. For a viewer seated at a distance equal to the width of the screen, the screen fills 2 · arctan(0.5), or about 53°. An object that takes less than about 9 seconds to cross it therefore moves by more than a quarter of a degree in each frame. Many objects in ordinary films move faster than that and still look acceptable, because blur, tracking by the eyes and the size of the object all influence the result. The estimate is a rough indication of why fast sideways movement and quick pans tend to stutter, and not a sharp boundary."
+      ]
+    },
+    {
+      "heading": "The Geneva movement as a kinematic problem",
+      "blocks": [
+        "To show each picture without smearing, a projector must hold the film still while light passes and move it only in darkness. Most theatre projectors for 35 mm film came to use the Geneva mechanism, or Maltese cross. A pin on a steadily rotating wheel enters a slot in a second wheel, turns it by one step and leaves. A curved surface on the driver then locks the second wheel until the pin returns [6]. With four slots, one turn of the driver gives a quarter turn of the driven wheel. A sprocket attached to it advances the film by four perforations, one frame.",
+        "The proportions follow from geometry. If the pin is to enter and leave each slot without impact, it must move along the direction of the slot at those moments. For a wheel with n slots this makes the motion last for the following fraction of a cycle.",
+        {
+          "eq": "fraction moving = (180° − 360°/n) / 360°  =  1/4 for n = 4",
+          "where": "n is the number of slots of an external Geneva wheel; the rest of the cycle is dwell"
+        },
+        "At 24 frames a second one cycle lasts 41.7 milliseconds. The film moves for a quarter of this, 10.4 milliseconds, and rests for 31.3. During the movement its speed is far from uniform. For the four-slot wheel, the same geometry shows that the driven wheel turns fastest at mid-stroke, when its angular speed is 1 / (√2 − 1), or about 2.41 times that of the driver.",
+        "That ratio can be converted into the speed of the film. The driver turns at 24 revolutions a second, or 150.8 radians a second, so the sprocket reaches about 364 radians a second. A frame pitch of 19.05 mm for a quarter turn implies an effective sprocket radius of 19.05 / 1.571, or 12.1 mm. The film therefore peaks at about 4.4 metres a second. Its average speed through the machine, 24 frames of 19.05 mm in each second, is only 0.457 metres a second. For a brief part of every cycle it travels nearly ten times faster than the reels supply it.",
+        "Other solutions were available. Edison's peephole machine avoided the problem by moving the film continuously and showing each frame through a brief opening, which wasted light. The beater, devised by Georges Demenÿ in 1893 and used in Armat's projector, struck the film down by one frame with a rotating arm. Claws suited cameras and small machines because they were light and needed no heavy sprocket [6, 7]. Oskar Messter in Germany and Robert Paul in Britain were building projectors with Geneva movements in 1896 [6]. An advantage of the arrangement for theatre use is that the teeth of a drum share the force among several perforations, which reduces the strain on any one of them.",
+        "The difference has to be stored somewhere. Slack loops above and below the gate allow the film to be snatched forward without pulling directly on heavy reels. The mechanism has a second weakness, which the formula does not show. The acceleration of the driven wheel changes abruptly when the pin enters and when it leaves, and these jolts cause vibration and wear [6]. Accurate machining and lubrication controlled the problem but did not remove it. The great merit of the device was that the locked position repeated precisely, so that successive frames appeared in the same place."
+      ]
+    },
+    {
+      "heading": "The shutter and the economics of light",
+      "blocks": [
+        "Early machines with one interruption for each frame produced heavy flicker at the speeds in use. Increasing the frame rate would have cured it at the cost of more film, more wear and shorter reels. The better solution was to interrupt the light again while the frame was at rest. The film then supplied the images needed for movement, and the shutter supplied the additional flashes needed for steadiness. The two perceptual requirements were met by separate parts of the machine, at different rates.",
+        {
+          "table": {
+            "caption": "Flash rate and light transmission for simple shutters, calculated for blades of 90°, the minimum that fully hides a four-slot Geneva movement",
+            "head": [
+              "Frames per second",
+              "Interruptions per frame",
+              "Flashes per second",
+              "Open fraction D",
+              "Relation to 48-60 Hz"
+            ],
+            "rows": [
+              [
+                "16",
+                "1",
+                "16",
+                "0.75",
+                "far below"
+              ],
+              [
+                "16",
+                "2",
+                "32",
+                "0.50",
+                "below"
+              ],
+              [
+                "16",
+                "3",
+                "48",
+                "0.25",
+                "at the lower limit"
+              ],
+              [
+                "24",
+                "2",
+                "48",
+                "0.50",
+                "at the lower limit"
+              ],
+              [
+                "24",
+                "3",
+                "72",
+                "0.25",
+                "above"
+              ]
+            ]
+          }
+        },
+        "The table uses equal blades of the full 90° for simplicity. Practical designs tried to do better, by using narrower blades for the extra interruptions, by speeding the pull-down or by accepting a trace of visible movement. The Andersons' figure of 6.95 milliseconds, for example, corresponds to one sixth of a frame at 24 frames a second, or blades of 60° [1]. Two such interruptions would leave the shutter open for two thirds of the time in place of one half, a gain of a third in brightness.",
+        "The arithmetic shows why three-blade shutters were associated with slow projection. At 16 frames a second three flashes were needed to reach 48. Once speeds rose, two blades gave the same rate and passed more light. It also explains why the change in frame rate at the coming of sound was convenient for exhibition as well as for recording. Later projectors have generally used two flashes for each frame, or sometimes three [7].",
+        "Light was expensive. Carbon arcs, in which current passes between two rods that burn away, were the usual source from the early 1900s until the late 1960s. They had to be adjusted and their rods replaced, and they produced enough heat to burn a film that stood still for more than a fraction of a second [7]. The position of the shutter therefore mattered too. Placed between the lamp and the gate, it kept half of the heat away from the film; placed in front of the lens, it dimmed the picture equally but gave the film no protection."
+      ]
+    },
+    {
+      "heading": "Running speed in the silent period",
+      "blocks": [
+        "It is often stated that silent films were made and shown at 16 frames a second. The figure derives from Lumière practice and was never a general standard. Surviving evidence points to a range of about 12 to 40, with considerable variation between companies, countries and years [8]. Cameras were cranked by hand, and operators could alter the rate deliberately, slowing it to accelerate the action on the screen or to gain exposure in poor light.",
+        "Projection varied independently. Distributors sometimes supplied cue sheets with recommended speeds, but a manager might run a programme quickly at a busy hour in order to fit in another house, or alter the speed to fill a time slot [8]. The consequences for running time were substantial.",
+        {
+          "eq": "t = N · L / f",
+          "where": "t is running time in seconds, N the number of frames per foot (16 for 35 mm film), L the length in feet and f the projection rate in frames per second"
+        },
+        "For a 1,000-foot reel, N · L is 16,000 frames. At 16 frames a second it lasts 1,000 seconds, or 16 minutes 40 seconds. At 24 it lasts 667 seconds, about 11 minutes 7 seconds [8]. An exhibitor who raised the speed by half could offer three programmes in the time of two. The same relation makes it difficult to state the original length of a silent film in minutes, and archives accordingly record length in feet or metres.",
+        "How much of this did audiences notice? A modern experiment gives a useful, if indirect, answer. When people were asked to adjust video clips to the speed that looked natural, they set most of them too fast, by amounts that ranged from a few per cent for some human actions to about a fifth for waves. Differences of around 10 to 20 per cent were likely to go undetected [9]. The participants were watching modern digital video, not films of the 1910s, but the result makes it plausible that moderate overspeed was tolerated and even preferred. A film taken at 16 and shown at 24 is another matter: it runs 50 per cent fast.",
+        "This is the main source of the hurried, jerky movement that later generations associated with old films. Sound-speed projectors and television transfers imposed 24 or 25 frames a second on material photographed more slowly. The effect belongs to the later presentation and should not be read back into the original experience, although some comedies were certainly meant to run faster than life. Restoration has to decide case by case, using cue sheets, musical scores, the natural rhythm of walking and the internal evidence of the action."
+      ]
+    },
+    {
+      "heading": "Why sound required a constant rate",
+      "blocks": [
+        "Recorded sound ended this freedom. If a picture runs 3 per cent fast the change is probably invisible. If a recording runs 3 per cent fast its pitch rises by about half a semitone, and if the speed fluctuates the pitch wavers audibly. Showing a film at 24 that had been recorded at 16 would raise every voice by about seven semitones, more than half an octave. Hearing thus imposed a precision that sight had not.",
+        "Between 1926 and 1930 the industry converged on 24 frames a second [8]. The number should not be regarded as a discovery about the eye. It had to be constant, fast enough to move sufficient film past a sound reproducer, near to the speeds many theatres already used, and no faster than necessary because film was a direct cost. At 24 frames a second 35 mm film runs at 90 feet a minute, so a 90-minute feature needs 8,100 feet and contains 129,600 frames. At 30 frames a second it would have needed 10,125 feet in every print.",
+        "The machinery had to change with the number. A hand on a crank could not hold a rate steadily enough for speech, and the intermittent movement, which suits the picture, is the worst possible one for a sound record that must pass its reader evenly. Sound equipment therefore combined two opposed kinds of motion in one machine: a jerked film at the gate and a smoothly driven film at the point where the sound was reproduced, with a loop between them. Electric motors of controlled speed replaced manual or loosely governed drives. In this respect the standard of 24 was not only a figure printed on a label. It was a requirement on motors, gears and maintenance in every theatre that wished to show the new films.",
+        "The choice was therefore a compromise among acoustics, perception, economics and installed equipment. It has survived for nearly a century for reasons that are partly cultural. Spectators have learned to associate its characteristic motion with cinema, and films shown at 48 or 60 frames a second, although closer to natural vision by most technical measures, have been received by some viewers as less cinematic. A standard adopted for practical reasons became an aesthetic expectation."
+      ]
+    },
+    {
+      "heading": "Nitrate film: a material that shaped buildings and law",
+      "blocks": [
+        "Until about 1950 the usual base for professional 35 mm film was cellulose nitrate. It was clear, strong and flexible, and it was also a serious hazard. A paper presented to the Society of Motion Picture Engineers in 1936 by A. H. Nuckolls and A. F. Matson summarised the dangers: an unusually low ignition temperature, very rapid burning, and the ability to decompose with little air into gases that were poisonous and could explode [10]. Since the oxygen needed for combustion is contained in the molecule, a burning reel can continue under water [12]. Smothering, the normal way of dealing with a small fire, does not work reliably.",
+        "The projector brought this material close to an intense source of heat. A moving film received only a brief exposure at each point, but a break or a jam left one frame in the beam. Designers responded with enclosed magazines for the reels, narrow channels where the film entered and left, and a shutter that fell across the light when the film stopped. Slow running increased the exposure of each frame, which is one reason why 16 frames a second was avoided in projection [7, 8].",
+        "The law treated the projection room as an industrial hazard placed inside a public building. The fire at the Bazar de la Charité in Paris on 4 May 1897, which began with the ether lamp of a cinematograph installation and killed 126 people, led the London County Council to issue regulations in 1898 [11]. The Cinematograph Act of 1909, in force in the United Kingdom from January 1910, required the projector to stand in a fire-resisting enclosure and gave local authorities the duty of licensing premises [11]. Permanent cinemas with separate booths were encouraged at the expense of fairground tents and converted shops.",
+        "There was a consequence that Parliament had not planned. Courts accepted in 1911 that licence conditions need not be confined to fire safety, and councils began to use their powers to control what was shown. Partly to escape a patchwork of local decisions, the trade established the British Board of Film Censors in 1912 [11]. British film censorship thus grew out of a statute about a flammable plastic, a clear example of a technical property affecting institutions far from the laboratory.",
+        "Storage created a slower danger. Nitrate gives off nitric acid as it ages, and the acid speeds further breakdown until the film may become sticky and finally a flammable powder. Low temperature slows the process considerably [12]. Because the reaction feeds itself, a sealed can in a warm vault is a poor place for a print. The chemistry has an awkward consequence for archives: the material that carries the best surviving image is also the one most likely to destroy itself and its neighbours. Copying on to a stable base saves the pictures, but at some loss of information, so original reels are normally kept cold for as long as they last.",
+        "Later accidents showed that booths did not solve every problem. At the Glen Cinema in Paisley in 1929, 69 children died [12]. The Cleveland Clinic disaster of the same year involved nitrate X-ray film in store and killed 123 people. Slow-burning acetate film had been available for decades, and the 1936 paper classed its fire hazard as somewhat below that of newsprint [10], but it did not at first match nitrate for professional use. Kodak introduced a tougher triacetate base in 1948 and stopped making nitrate motion picture film in 1951 [12]."
+      ]
+    },
+    {
+      "heading": "Evidence and debate",
+      "blocks": [
+        "Three issues remain open to different degrees. The first is terminology. Many careful writers now attribute film motion to the phi phenomenon or to beta movement, in place of persistence of vision. This is an improvement, but strictly these names belong to displays with larger separations than those of film, and the Andersons' distinction between short and long range suggests that neither is quite right. Whether the two ranges reflect two separate mechanisms or the ends of one continuous process has itself been debated by vision scientists, and the simple statement that \"the brain fills in the gaps\" conceals the question [1, 2].",
+        "The second is the status of the flicker threshold. A value of 50 to 90 Hz describes a uniform field well. James Davis and colleagues reproduced the classical limit of about 65 Hz for such a field, but when the flashing image contained a sharp edge the median observer still detected artefacts at 500 Hz. They proposed that small rapid eye movements spread the edge across the retina [5]. The finding does not mean that audiences saw film projectors flicker at 72 flashes a second in the ordinary sense. It does show that a threshold measured with one kind of stimulus cannot simply be assumed for all others.",
+        "The third concerns what early audiences experienced. Contemporary reports describe flicker, but they are unsystematic, and the conditions differed greatly from hall to hall. Surviving projectors can be examined, but their shutters were often exchanged. Prints have shrunk, and modern screenings use different lamps. Reconstruction therefore depends on inference from machines, documents and laboratory data. The general mechanism is well understood, while the exact appearance of a given show in 1905 is not recoverable with certainty.",
+        "The case has a wider lesson about explanation. Persistence of vision lasted in textbooks because it was simple, had a respectable name attached to it, and accounted for something real, the invisibility of the dark intervals. It failed because it was extended to a different phenomenon that it could not explain. Engineers were not misled in practice. By separating the flash rate from the frame rate, they had built the distinction into the shutter long before film theory accepted it in words."
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "Critical flicker frequency",
+      "def": "The lowest rate of interruption at which a light appears steady to a given observer under stated conditions."
+    },
+    {
+      "term": "Ferry-Porter law",
+      "def": "The observation that critical flicker frequency increases approximately in proportion to the logarithm of luminance over a wide range."
+    },
+    {
+      "term": "Talbot-Plateau law",
+      "def": "The rule that a light interrupted faster than fusion looks as bright as a steady light with the same time-averaged intensity."
+    },
+    {
+      "term": "Short-range apparent motion",
+      "def": "Perceived movement produced by small, closely timed displacements, which appears to engage the same early mechanisms as real motion."
+    },
+    {
+      "term": "Phi phenomenon",
+      "def": "Wertheimer's name for an impression of movement without a definite moving object, produced by rapidly alternating stimuli."
+    },
+    {
+      "term": "Geneva mechanism",
+      "def": "A drive in which a pin on a rotating wheel turns a slotted wheel by one step in each revolution and then locks it at rest."
+    },
+    {
+      "term": "Dwell",
+      "def": "The part of a mechanical cycle during which the driven part, here the film, remains stationary."
+    },
+    {
+      "term": "Pull-down",
+      "def": "The advance of the film by one frame in a camera, printer or projector."
+    },
+    {
+      "term": "Undercranking",
+      "def": "Filming at a lower rate than the intended projection rate so that action appears faster on the screen."
+    }
+  ],
+  "check": [
+    {
+      "q": "Why is persistence of vision an inadequate explanation of movement in film?",
+      "a": "Lingering images would be superimposed on one another, which would not produce an impression of movement",
+      "wrong": [
+        "The retina does not retain any effect of light after it stops",
+        "Film frames are never separated by darkness",
+        "Roget proved that the wheel was really moving"
+      ],
+      "why": "Persistence helps to hide the dark intervals but offers no way of turning successive positions into motion."
+    },
+    {
+      "q": "A projector runs at 18 frames per second with a three-blade shutter. How many flashes per second reach the screen?",
+      "a": "54",
+      "wrong": [
+        "18",
+        "36",
+        "72"
+      ],
+      "why": "Each frame is shown three times, and 18 × 3 = 54, which lies within the commonly quoted range for fusion."
+    },
+    {
+      "q": "For how long does a four-slot Geneva movement hold the film still in each cycle at 24 frames per second?",
+      "a": "About 31 milliseconds",
+      "wrong": [
+        "About 10 milliseconds",
+        "About 21 milliseconds",
+        "About 42 milliseconds"
+      ],
+      "why": "The cycle lasts 41.7 milliseconds and the film moves for one quarter of it, leaving three quarters for dwell."
+    },
+    {
+      "q": "Why did the arrival of recorded sound require a constant film speed?",
+      "a": "Variation in speed changes the pitch of recorded sound, which listeners notice more readily than small changes in the pace of movement",
+      "wrong": [
+        "Sound waves are visible only at 24 frames per second",
+        "Microphones could not work near hand-cranked cameras",
+        "Silent films had always used exactly 24 frames per second"
+      ],
+      "why": "A change of a few per cent is hard to see but shifts musical pitch perceptibly."
+    }
+  ],
+  "discussion": [
+    "If the visual system treats the small steps of film as real motion, in what sense, if any, is cinema an illusion?",
+    "Twenty-four frames per second was a practical compromise of the late 1920s. What arguments would justify keeping or replacing it now?",
+    "The 1909 Act was written for fire safety and became a basis for censorship. What other technical regulations have acquired purposes beyond their original aim?"
+  ],
+  "sources": [
+    {
+      "title": "The Myth of Persistence of Vision Revisited (J. Anderson and B. Anderson, 1993)",
+      "publisher": "Journal of Film and Video 45, text hosted by the University of Central Arkansas",
+      "url": "https://faculty.uca.edu/wsmeador/ccsmi/ccsmi/classicwork/Myth%20Revisited.htm"
+    },
+    {
+      "title": "Persistence of vision",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Persistence_of_vision"
+    },
+    {
+      "title": "Peripheral Flicker Fusion at High Luminance: Beyond the Ferry-Porter Law (2023)",
+      "publisher": "Vision, via PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10057432/"
+    },
+    {
+      "title": "Flicker fusion threshold",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Flicker_fusion_threshold"
+    },
+    {
+      "title": "Humans perceive flicker artifacts at 500 Hz (J. Davis, Y.-H. Hsieh and H.-C. Lee, 2015)",
+      "publisher": "Scientific Reports, via PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4314649/"
+    },
+    {
+      "title": "Geneva drive",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Geneva_drive"
+    },
+    {
+      "title": "Movie projector",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Movie_projector"
+    },
+    {
+      "title": "Silent film",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Silent_film"
+    },
+    {
+      "title": "Speed Biases With Real-Life Video Clips",
+      "publisher": "Research article, via PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5864902/"
+    },
+    {
+      "title": "Some Hazardous Properties of Motion Picture Film (A. H. Nuckolls and A. F. Matson, 1936), abstract",
+      "publisher": "Journal of the Society of Motion Picture Engineers 27",
+      "url": "https://journal.smpte.org/periodicals/Journal%20of%20the%20Society%20of%20Motion%20Picture%20Engineers/27/6/8/"
+    },
+    {
+      "title": "Cinematograph Act 1909",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cinematograph_Act_1909"
+    },
+    {
+      "title": "Nitrocellulose",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nitrocellulose"
+    }
+  ]
+}
