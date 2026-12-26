@@ -58,6 +58,8 @@ Reported by the writers. Nothing here has been confirmed yet.
 - telephone 12: Bell's first dial service was Norfolk, Virginia, November 1919; Omaha (1921) was the first full panel office.
 - electricity 13: repeats the literal "several times more efficient" transformer claim.
 - electricity 14: Buffalo power: Adams (1927) gives 15 November 1896, for street railways, not city lighting on the 16th; Neidhofer credits Oerlikon with 50 Hz before AEG.
+- electricity 06: Faraday's published candle lectures were Christmas 1860-61, not 1848; Hertz's waves were about 9.6 m, not "a few metres"; Henry "possibly before Faraday" is unsupported by his 1832 paper.
+- electricity 07: Siemens's 17 January 1867 paper was read in Berlin; Schroeder dates the Royal Society meeting 14 February.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -165,3 +167,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - electricity 14: Lauffen voltage (sources conflict, reconciled by the writer's calculation: recompute); shock thresholds rest on Wikipedia; David and Bunn read as abstract only.
 - electricity 15: "multiples of eleven" origin given as one account; Kitchens-Fishback and Kline-Moretti read as abstracts only; Hoover Dam left out.
 - electricity 16: household-equipment series conflict (discussed in the text); radio stations, cinema and city lighting barely covered.
+- electricity 05: exact dates of Davy's arc; battery internal resistances are assumed; 28 words over target.
+- electricity 06: ring turns, flux and resistance are the writer's estimates.
+- electricity 07: 1858 cable voltage (2,000 to 15,000 V); Fontaine's costs come from a poor scan.
+- electricity 08: Sprengel pump limit; Fontaine's lamp totals (poor scan); globe volume and carbon resistivity assumed; Lodygin's prize date (1872 or 1874).

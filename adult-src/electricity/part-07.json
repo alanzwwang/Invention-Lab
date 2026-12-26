@@ -1,0 +1,358 @@
+{
+ "n": 7,
+ "title": "The First Electrical Industries, 1837 – 1879: Telegraphs, Cables, Dynamos and Arc Light",
+ "when": "1837 – 1879",
+ "abstract": "Before any central power station existed, electricity had already supported large businesses. This chapter examines three of them: signalling by land and sea, the deposition of metals, and lighting by the electric arc. It argues that each of them forced a particular piece of theory or engineering into existence. Long submarine cables made the product of resistance and capacitance a commercial quantity, and the failure of the Atlantic cable of 1858 showed the cost of ignoring it. Plating and lighting needed heavy currents that batteries could supply only at great expense, and so created the market for the self-exciting dynamo and the ring armature. The chapter uses Hippolyte Fontaine's cost tables of 1878 to show when arc light was cheaper than gas and when it was not, and finds that the answer depended on the number of hours of use and on the size of the room. That second condition defined the problem left for the next generation, which was how to divide the light into small units.",
+ "sections": [
+  {
+   "heading": "The telegraph as the first large customer",
+   "blocks": [
+    "The electric telegraph was the first technology to turn the voltaic battery into a routine commercial instrument. It suited the battery well. Its currents were small, its work was intermittent, and the information it carried was worth far more than the zinc it consumed. In Britain the pioneers were William Fothergill Cooke, an entrepreneur who saw the use for such a device, and Charles Wheatstone, a professor who supplied much of the scientific knowledge. They patented a system of deflecting needles in May 1837. A trial between Euston and Camden Town followed, on a railway then under construction, but the company chose a pneumatic signal with whistles instead [1].",
+    "Their first commercial line opened in 1838 on the Great Western Railway between Paddington and West Drayton, a distance of 13 miles. It used five needles and six wires. An operator read a letter directly from the dial, at the point where two deflected needles converged, so that no code had to be learned. The advantage was paid for in copper and insulation. The wires were laid underground, the insulation deteriorated, and the instrument was reduced to two needles as conductors failed. When the line was extended to Slough in 1843 a single needle and two wires were used, with bare wires hung from ceramic insulators on poles, a cheaper and more easily maintained arrangement which Cooke had patented [1].",
+    "This sequence illustrates a trade that recurs throughout communications engineering. A system with many parallel wires needs unskilled operators and expensive lines. A system with few wires needs a code, trained operators and time. Over a few rooms the first is better; over many miles the cost of the line dominates everything else, and the second must win. The one-needle instrument was slower than its predecessors, but it required only a third of the original number of conductors [1].",
+    "Growth came through railways, which owned continuous strips of land and needed rapid messages for their own traffic. The Electric Telegraph Company was founded in 1846 by Cooke and John Lewis Ricardo. By 1848 it had about 1,800 miles of line, along half of the railways then open in Britain. By 1855 it operated more than 5,200 miles and sent nearly 750,000 messages a year. Its maximum charge for an inland message over more than 100 miles fell from 10 shillings in 1851 to 4 shillings in 1855 [2]. Those figures amount to roughly 140 messages a year for each mile of line, or fewer than one every two days, which explains why early tariffs were high and why the traffic was mostly commercial and official.",
+    "The partnership itself did not last peacefully. Cooke and Wheatstone disagreed over who deserved credit for the invention, and the matter went to arbitration, with the engineer Marc Isambard Brunel acting for one side and the chemist John Frederic Daniell for the other. Cooke later bought out Wheatstone's interest in return for royalties [1]. The dispute was an early instance of a question that recurs in this chapter: whether an invention belongs to the person who understands the principle, to the person who makes it work, or to the person who builds the business."
+   ]
+  },
+  {
+   "heading": "Morse, the relay and the limits of a patent",
+   "blocks": [
+    "Samuel Morse's American system used one circuit, an electromagnet and a code of long and short signals that could be marked on paper. Its technical difficulty was distance. The current in a line fed by a given battery falls as the resistance of the line increases, and leakage at the supports removes more of it, so that at some length the magnet at the far end no longer moves. Morse's remedy was to combine circuits. A weak incoming current needed only enough strength to close a contact, and that contact connected a fresh battery to the next section of line. The legal report describes such repeaters placed at intervals of about 15 to 20 miles [3].",
+    "The importance of the relay lies in what it restores. An amplifier in the ordinary sense enlarges whatever it receives, including the disturbance. A relay makes a decision, on or off, and sends out a new signal of full strength. Provided each section is short enough for the decision to be correct, errors do not accumulate with distance [3]. The same reasoning underlies digital transmission today. It has a requirement, however, which would prove decisive at sea: there must be somewhere to put the relay and its battery.",
+    "Morse's patent produced a leading decision of the United States Supreme Court. In O'Reilly v. Morse, decided on 30 January 1854, the Court considered his eighth claim, in which he declined to limit himself to the machinery he had described. He claimed instead the use of the motive power of the electric current, however developed, for printing intelligible characters at any distance. Chief Justice Roger Taney's opinion rejected that claim, because it would have given Morse control over improvements that he had not invented and had not told the public how to make [3].",
+    "Morse did not lose the case as a whole. The claims tied to his actual apparatus were treated differently from the abstract one, and it is the distinction between them that has kept the decision in use. Justice Robert Grier dissented. He argued that a claim is too broad only when it takes in something already known, not when it takes in a great deal that is new [3]. The disagreement has never been wholly settled. The case is still cited in arguments over whether software and other abstract methods can be patented, because it asks how much of a natural principle an inventor can own [3]."
+   ]
+  },
+  {
+   "heading": "Signalling through a submarine cable",
+   "blocks": [
+    "A wire hung in air behaves, at telegraph speeds, mainly as a resistance. A wire insulated with gutta-percha and laid in the sea behaves in addition as a long capacitor, with the copper conductor as one plate, the sea as the other and the insulation between them. Every signal has to charge this capacitor through the resistance of the conductor. In 1854 William Thomson, later Lord Kelvin, introduced capacitance and resistance per unit length into an equation for the voltage at any time and any point along the cable. Its solution showed that a sharp pulse applied at one end arrives at the other as a slow swell [4].",
+    {
+     "eq": "τ ∝ K R = (k L) × (r L) = k r L²",
+     "where": "τ is the time scale of the received signal, K and R are the total capacitance and resistance of the cable, k and r are the same quantities per unit length, and L is the length"
+    },
+    "Because total capacitance and total resistance both increase in proportion to length, their product increases as the square of the length. This is Thomson's law of squares. It is easily misread as a statement about the speed of electricity. It is a statement about how far a signal is spread out in time, and therefore about how long an operator must wait before sending the next one. If a circuit is divided at its midpoint by a repeater, each half has a quarter of the original product, so the line can be worked four times as fast [7]. In the middle of the Atlantic no such station was possible.",
+    "Later practice turned the law into a rule of design. The Encyclopaedia Britannica of 1911 gave the approximate speed of a long cable as follows [7].",
+    {
+     "eq": "S = 120 / (K R)",
+     "where": "S is the speed in words per minute at five letters to the word, K the total capacitance in farads and R the total conductor resistance in ohms"
+    },
+    "A worked example shows the magnitudes. Suppose a cable is 1,850 nautical miles long, with a resistance of 4 ohms and a capacitance of 0.35 microfarad per nautical mile. These are round values chosen for illustration. Then R is 7,400 ohms and K is about 648 microfarads, or 0.000648 farad. The product KR is about 4.8 seconds, and the rule gives about 25 words a minute. A cable of half the length and the same construction would carry about 100. The rule assumes the sensitive receivers and mechanical transmitters of the later nineteenth century, and early operators did not reach such speeds [7].",
+    "The designer therefore had two remedies for a long cable, and both used more material. A heavier conductor lowers r. Thicker insulation lowers k, but only slowly, because the capacitance of a cylindrical cable varies inversely with the logarithm of the ratio between the outer and inner diameters. The cores actually laid are compared below.",
+    {
+     "table": {
+      "caption": "Cores of the first two generations of Atlantic cable, in pounds per nautical mile, and their recorded performance [4, 6, 7]",
+      "head": [
+       "Quantity",
+       "Cable of 1858",
+       "Cables of 1865 and 1866"
+      ],
+      "rows": [
+       [
+        "Copper conductor",
+        "107 lb",
+        "300 lb"
+       ],
+       [
+        "Gutta-percha insulation",
+        "261 lb",
+        "400 lb"
+       ],
+       [
+        "Total weight in air",
+        "20 cwt",
+        "35¾ cwt"
+       ],
+       [
+        "Working speed",
+        "about 0.1 word per minute for the royal message",
+        "8 words per minute"
+       ],
+       [
+        "Life",
+        "a few weeks",
+        "until 1877 and 1872 respectively"
+       ]
+      ]
+     }
+    },
+    "The effect of the change can be estimated. Copper is about 9.2 times as dense as gutta-percha. If each conductor is treated as a solid round wire, the ratio of outer to inner diameter follows from the two weights: about 4.8 for the cable of 1858 and about 3.6 for the later pair. The logarithms are about 1.58 and 1.29, so the newer core had about 1.2 times the capacitance per mile. Its resistance per mile, for copper of equal purity, was 107/300, or about 0.36 times as great. The product KR was therefore about 0.44 of the old value, which corresponds to a little more than twice the speed. The observed improvement was far larger than this. Most of it must have come from sound insulation, better copper and better receiving instruments, and not from the weight of the core alone. This calculation is an estimate by the present author from the published weights [6]."
+   ]
+  },
+  {
+   "heading": "The failure of 1858 as evidence and as argument",
+   "blocks": [
+    "The Atlantic Telegraph Company was formed in October 1856. Its promoter was the American businessman Cyrus Field, its engineer was Charles Tilston Bright, and its chief electrician was Wildman Whitehouse, a medical man who had taught himself electricity by experiment. Thomson sat on the board without pay [4]. Whitehouse had disputed Thomson's law at the British Association in 1855. He later tested several underground lines joined together to about the length of the Atlantic route, and he announced that there would be no difficulty [4].",
+    "An attempt in 1857 ended when the cable broke. In the summer of 1858 the ends were landed on 5 August in Ireland and Newfoundland, and communication was established on 16 August [4, 7]. Public celebration was intense, but the instrument behind it was barely working. The message of 98 words from Queen Victoria to President James Buchanan needed 16 hours, which is about one word every ten minutes [4]. The line never opened for general public use. In all, 732 messages passed before it failed [4].",
+    "Even so, one exchange showed what the service might be worth. The British government used the cable to cancel an order that would have brought two regiments from Canada to England, and saved about £50,000 [4]. The sum may be compared with the original capital of the company, £350,000 [7]. A single message had returned about a seventh of the cost of the enterprise, although to the customer and not to the shareholders. The episode helps to explain why investors and governments returned to the project after a public humiliation.",
+    "The traditional account of the failure is simple. Whitehouse believed that a long cable should be driven with high-voltage pulses from large induction coils. Thomson believed that it should be worked with small voltages and a very delicate detector, and for that purpose he devised the mirror galvanometer, in which a tiny magnet carrying a mirror threw a spot of light on a scale. After Whitehouse's receivers failed, his staff had to use Thomson's instrument, and the insulation was meanwhile broken down by the high voltage. The Britannica of 1911 stated flatly that Whitehouse's treatment had ruined the insulation [7]. An inquiry whose findings appeared in 1861 also placed most of the responsibility on him [5].",
+    "There are two reasons for caution. The first is that the voltage is not securely known. Modern summaries give figures from about 2,000 volts to between 10,000 and 15,000 volts [4, 5]. No instrument recorded it, and the numbers are later estimates from the size of the coils. The second is that the cable was already poor. It has been argued that faults in its manufacture, storage and handling would have caused an early failure in any case [4, 5]. High voltage may have finished a cable that was dying, and Whitehouse, who had been dismissed and who defended himself noisily in public, was a convenient person to blame.",
+    "The institutional result is clearer than the technical one. The loss undermined the confidence of investors and delayed a new attempt for years [4], and when the project returned it did so with stricter specifications. The tender of 1863 stated a required working speed of eight words a minute [6]. That is a remarkable clause. It converted Thomson's mathematics into a term of contract, and it meant that a manufacturer had to know the KR of a cable before making it.",
+    "The next attempt used one very large ship, the Great Eastern, which could carry the whole length. In 1865 the cable parted on 2 August after about 1,200 miles had been laid. In 1866 a reorganised company with a capital of £600,000 tried again. The new cable was landed in Newfoundland on 27 July, and the lost cable was then grappled from the ocean floor, spliced and completed on 8 September [6, 7]. The industry expanded quickly. About 107,000 miles of submarine cable had been laid by 1887. A decade later 162,000 nautical miles were in existence, representing £40 million of capital, of which three quarters had been provided by the United Kingdom [7]."
+   ]
+  },
+  {
+   "heading": "Heavy currents: plating and the self-exciting dynamo",
+   "blocks": [
+    "Telegraphy needed intelligence in its circuits but very little power. The deposition of metals was the opposite case. In electroplating the article is made the cathode of a cell and metal is carried to it from solution, in an amount proportional to the charge that passes. Only a volt or so is required, but the current has to be large and continuous. The trade was therefore an early buyer of generators. The first plating machine built by Zénobe Gramme, in 1872, went to the Paris silversmiths Christofle, who soon bought six more. Each weighed 750 kg and deposited 600 g of silver an hour for about one horsepower [9].",
+    "Those numbers can be checked. One gram-equivalent of silver, 107.9 g, requires about 96,500 coulombs. A deposit of 600 g is 5.56 equivalents and therefore about 537,000 coulombs, which over an hour is a current of about 149 amperes if it passes through a single bath. A French horsepower is 736 watts. If the whole of it had reached the bath, the voltage would have been about 4.9 volts. The figures are plausible for a machine with substantial internal losses, possibly feeding several baths, and they show how unlike telegraph work this was. In a model of 1873 the weight fell to about 177 kg and the power by about a third, with the same output [9].",
+    "Such economy depended on a change in the way the magnetic field was produced. The early generators described in the preceding chapter used permanent magnets, which were heavy, costly and weak. An electromagnet gives a much stronger field, but it needs a current. Several people saw that the generator itself could supply it. Søren Hjorth of Copenhagen patented a machine in 1855 in which permanent magnets started the process and electromagnets took it over [10]. The final step was to see that no permanent magnets were required, because iron that has once been magnetised keeps a trace of magnetism.",
+    {
+     "eq": "E(I) = c · n · Φ(I),   build-up while E(I) > I · R",
+     "where": "E is the generated voltage, c a constant of the winding, n the speed of rotation, Φ(I) the magnetic flux produced by the field current I together with the residual flux, and R the total resistance of the circuit"
+    },
+    "The condition explains several properties of the machine. The small residual flux generates a small voltage, which drives a small current through the field coils. If the coils are connected in the right sense the flux rises, and with it the voltage. The process continues until the iron approaches saturation, when additional current adds little flux and the generated voltage no longer exceeds the voltage needed to drive the current. If the speed is too low or the resistance too great, the condition is not met and the machine does not start. Self-excitation is therefore an instability that is limited by the saturation of iron. No energy is created; the driving engine feels a greater resistance as the current grows [8].",
+    "Priority is divided. Samuel Alfred Varley filed a provisional British specification on 24 December 1866, but it was not published until July 1867. A paper by Werner Siemens was read to the Academy of Sciences in Berlin on 17 January 1867. In London a paper by Wheatstone and the communication from Siemens were presented at the same meeting of the Royal Society, dated 14 February 1867 in Henry Schroeder's history of 1923 [10]. Schroeder thought that Wheatstone had probably built his machine before Siemens, and he also reported a clause in a patent of 1858 that anticipated the idea. The two published designs were different. Siemens put the field coils in series with the load, whereas Wheatstone fed them by a shunt that took only part of the current [8].",
+    "The coincidence is less surprising than it appears. By 1866 strong electromagnets, improved armatures and separately excited machines were all known, and an obvious expense, the permanent magnets, remained to be removed. When the components of a solution are common property and the remaining defect is conspicuous, several competent people are likely to remove it at about the same time. It follows that the phrase \"the inventor of the dynamo\" has no single correct referent, and the reader should ask in each case whether the speaker means the principle, the publication, the patent or the first machine sold."
+   ]
+  },
+  {
+   "heading": "The ring armature and steady current",
+   "blocks": [
+    "A coil that turns between two poles gives a voltage that rises, falls and reverses twice in each revolution. A simple commutator prevents the reversal but leaves the pulsation, and each interruption of a large current causes a spark at the brushes. The cure is to use many coils at different angles, so that their separate pulsations overlap. Antonio Pacinotti did this in 1860 with a winding on an iron ring. Gramme introduced the same construction independently in 1870 [8], and his machine was presented to the French Academy of Sciences in the following year [10].",
+    "In the ring winding all the coils are joined into one closed loop, and the junction between each pair is connected to a segment of the commutator. As the ring turns, each coil moves from the group on one side of the brushes to the group on the other, but the number of coils in each group remains nearly constant. The voltage at the brushes is the sum over a group and hardly varies. When a coil passes a brush it is close to the position in which its own voltage is zero, so it can be transferred with little sparking [8].",
+    "Fontaine, who was Gramme's business associate and not a neutral witness, was careful to acknowledge the predecessor. He wrote that Pacinotti's machine was identical in principle and that Pacinotti had pointed out in 1864 that it could be driven in reverse as a generator. He added that its construction had been too defective to give good results [9]. This is a claim that a commercial partner would naturally make, but the business record supports the narrower point. Machines of Gramme's pattern were made, sold and kept in service in considerable numbers, and Pacinotti's were not.",
+    "The ring had a weakness that was visible to later designers. The part of each turn that lies inside the ring cuts almost no magnetic flux. It adds resistance and weight but hardly any voltage. Schroeder put the efficiency of the early self-excited Gramme machines at no more than 50 per cent, because of the resistance of the armature [10]. In 1871 or 1872 Friedrich von Hefner-Alteneck, working for Siemens, placed the whole winding on the outside of a drum, so that both long sides of every coil were useful. This drum winding became the ancestor of the general modern form [8, 10]."
+   ]
+  },
+  {
+   "heading": "What arc light cost in 1878",
+   "blocks": [
+    "Arc lamps had been practicable since the 1850s, when regulators that kept the gap between the carbons constant became available [10]. They remained rare because a battery was the only convenient source. Fontaine's treatise, published in English in 1878, quotes experiments with batteries and gives about 3 francs an hour as the least practical cost of a light equal to 50 Carcel burners. The Carcel was a standard French oil lamp used as a unit of light. He then assembled comparable figures for other sources, of which a selection is given here [9].",
+    {
+     "table": {
+      "caption": "Fontaine's cost of one Carcel-burner of light for one hour, in francs, including interest on equipment for gas and machines [9]",
+      "head": [
+       "Source of light",
+       "Conditions",
+       "Francs per burner-hour"
+      ],
+      "rows": [
+       [
+        "Stearine candles",
+        "none stated",
+        "0.246"
+       ],
+       [
+        "Colza oil lamp",
+        "purified oil",
+        "0.07"
+       ],
+       [
+        "Voltaic battery and arc",
+        "minimum in practice",
+        "0.06"
+       ],
+       [
+        "Coal gas",
+        "0.30 franc per cubic metre, 500 hours a year",
+        "0.050"
+       ],
+       [
+        "Coal gas",
+        "0.15 franc per cubic metre, 500 hours a year",
+        "0.029"
+       ],
+       [
+        "Gramme machine and arc",
+        "older type, steam, 500 hours a year",
+        "0.0070"
+       ],
+       [
+        "Gramme machine and arc",
+        "older type, steam, 4,000 hours a year",
+        "0.0023"
+       ],
+       [
+        "Gramme machine and arc",
+        "1877 type, steam, 500 hours a year",
+        "0.0042"
+       ],
+       [
+        "Gramme machine and arc",
+        "1877 type, water power, 4,000 hours a year",
+        "0.0011"
+       ]
+      ]
+     }
+    },
+    "The structure behind these figures is more instructive than the figures themselves. Electric light had a high first cost and a low running cost, so its price depended on how many hours a year it was used.",
+    {
+     "eq": "c = (a + F / h) / B",
+     "where": "c is the cost of one burner-hour, a the running cost per hour, F the fixed annual charge, h the hours of use per year and B the light of the lamp in Carcel burners"
+    },
+    "Fontaine's data allow the first Gramme entry to be reconstructed. A complete set, with machine, regulator, cable and erection, cost at most 2,500 francs, on which interest at 10 per cent is 250 francs a year. For 500 hours the lamp used 1,000 kg of coal at 35 francs a tonne, or 35 francs, and 40 metres of carbon at 2 francs, or 80 francs. Maintenance at 0.30 franc an hour came to 150 francs. The total is 515 francs. Divided by 500 hours and 150 burners, this gives 0.0069 franc, in agreement with his rounded 0.0070. For 4,000 hours his total was 1,370 francs, and the same division gives 0.0023 [9]. In the first case almost half of the cost was interest, and in the second less than a fifth.",
+    "Two conditions were hidden in this result. The calculation assumed that the factory already had an engine with power to spare. When a separate engine had to be bought, as in figures from the Ducommun works at Mulhouse, the cost rose to 6.64 francs an hour for four lamps, and 5.10 francs of that was interest and depreciation at 15 per cent on 17,000 francs. Even so, Fontaine calculated that an equal quantity of gas light would have cost 15.03 francs [9].",
+    "The words \"equal quantity\" contain the second condition. No foundry would have bought the light of more than 400 gas burners. The honest comparison is between the lighting that a customer would really install in each case. Fontaine gave one such estimate, for a spinning mill with 800 looms. Gas for 500 hours a year came to 6,950 francs and electricity to 4,600 francs, a saving of about one third, with about six times as much light. The electrical plant, however, cost 21,000 francs, as against 12,000 for gas [9]. The advantage was real, but the owner had to have capital and a large open room. Fontaine himself recommended the system for spacious halls with a powerful engine, and discouraged small workshops that needed only about twenty gas burners [9]."
+   ]
+  },
+  {
+   "heading": "Candles, series circuits and the problem of division",
+   "blocks": [
+    "The regulator was a delicate mechanism, and in its simple forms only one could be worked on each machine. If two were placed in the same circuit, the movement of one disturbed the current through the other. In 1876 Pavel Yablochkov, a Russian engineer working in Paris, removed the mechanism altogether. His \"candle\" consisted of two parallel carbon rods separated by a strip of insulating mineral that wasted away with them, so that the gap stayed constant. With direct current one rod burned about twice as fast as the other, and the practical remedy was to use alternating current [11]. A lighting device thus created an important early demand for alternating-current generators, several years before the transformer gave that form of current its main advantage.",
+    "Yablochkov candles were used in the Louvre department store in 1877, along the Avenue de l'Opéra during the exhibition of 1878, and on the Victoria Embankment in London in December of that year [11]. Contemporary opinion was divided. Fontaine, whose firm sold the competing equipment, inspected an early stage of the Louvre installation, in which six candles were alight. He was told that each gave 40 burners. He reported that a pocket photometer indicated 20 to 25, and that the light flickered perceptibly. A candle cost at least half a franc and burned for half an hour. To obtain 500 burners would therefore cost 12.5 francs an hour in candles, against a quarter of a franc for the carbons of a regulator [9]. He was right about the price at that moment. By 1881 it had been reduced from 66 centimes to 10, and output had reached about 8,000 candles a day [11].",
+    "In the United States Charles Brush of Cleveland kept the regulator and changed the circuit. His lamps were connected in series and his dynamo was designed to hold the current constant, raising its voltage as lamps were added. An automatic device in each lamp allowed the current to pass if the arc failed, so that one fault did not darken the line. Comparative tests by the Franklin Institute in Philadelphia in the late 1870s favoured his machine, and his lights were shown in the Public Square of Cleveland on 29 April 1879. A survey printed in 1881 counted more than 6,000 Brush lamps sold, of which 1,500 were in lighting stations for cities [12].",
+    {
+     "eq": "V = N · v + I · r",
+     "where": "V is the voltage of the dynamo, N the number of lamps in series, v the voltage of one lamp, I the constant current and r the resistance of the line"
+    },
+    "The merit of the series circuit is that the current does not increase with the number of lamps. An open arc of the period took about 10 amperes at about 45 volts. Sixteen such lamps need 720 volts, but still only 10 amperes, so that a line of 3 ohms loses 300 watts, while the lamps receive 7,200 watts. The penalty is that every lamp is part of a single high-voltage loop. All of them must be of the same type, and they are normally lit and extinguished together. This was acceptable for a street. It was not acceptable for a house [10].",
+    "The remaining problem was therefore clear by 1878, and it was known as the subdivision of the electric light. An arc cannot be made small and pleasant merely by reducing its current, because it depends on carbon hot enough to maintain a conducting vapour. The smallest useful arc was still far too bright for a room, consumed its electrodes and gave off fumes. Domestic customers wanted a source with the strength of a gas flame, independent of its neighbours, silent and enclosed. Schroeder observed that those who solved the problem did not do so with smaller arc lamps but turned to incandescence [10]. That work had by then a history of more than seventy years."
+   ]
+  },
+  {
+   "heading": "Reading the record",
+   "blocks": [
+    "The sources for this period are rich and rarely impartial. Fontaine's cost tables are the most detailed used here, and they were compiled by a person with a financial interest in Gramme's machines. Two features make them usable. He printed his assumptions, so that the totals can be recalculated, and in at least one place he advised a class of customers not to buy. On the other hand, his treatment of the candle shows how a fair calculation from present prices can lead to a poor prediction. The price of a new article made in small numbers says little about its price five years later [9, 11].",
+    "Historians also weigh the relation between science and practice differently in these episodes. The Atlantic cable is often presented as the victory of theory over the self-taught practical man. The dynamo supports a different reading. Gramme was a craftsman, his machine was in wide use before a satisfactory quantitative theory of the magnetic circuit existed, and the designs were improved by trial and by commercial competition. Neither example should be made into a general law. Theory was indispensable where a mistake could be discovered only after £350,000 had been spent and the evidence lay on the ocean floor [7]. It mattered less where a new armature could be wound and tested in a week. The difference in the cost of an experiment may explain more than the difference in the education of the inventors."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Relay",
+   "def": "A device in which a weak current closes a contact that controls a separate and stronger circuit, so that a signal is regenerated at full strength."
+  },
+  {
+   "term": "Capacitance",
+   "def": "The charge stored on a conductor per volt of potential difference from its surroundings, measured in farads."
+  },
+  {
+   "term": "Law of squares",
+   "def": "Thomson's result that the spreading of a signal in a cable dominated by resistance and capacitance grows as the square of the length."
+  },
+  {
+   "term": "KR product",
+   "def": "The total capacitance of a cable multiplied by its total resistance, a time in seconds that sets the practical signalling speed."
+  },
+  {
+   "term": "Self-excitation",
+   "def": "The process by which a generator builds up its own magnetic field from the residual magnetism of its iron."
+  },
+  {
+   "term": "Ring armature",
+   "def": "A rotating iron ring wound with many coils joined in a closed loop and tapped to a commutator, giving a nearly steady direct voltage."
+  },
+  {
+   "term": "Series circuit",
+   "def": "A single loop in which the same current passes through every lamp and the voltages of the lamps add."
+  },
+  {
+   "term": "Carcel burner",
+   "def": "A French photometric unit of the nineteenth century, defined by the light of a standard oil lamp."
+  },
+  {
+   "term": "Subdivision of the light",
+   "def": "The nineteenth-century name for the problem of dividing electric light into small, independent units suitable for rooms."
+  }
+ ],
+ "check": [
+  {
+   "q": "Two submarine cables have the same construction, but one is three times as long as the other. By the law of squares, how do their signalling speeds compare?",
+   "a": "The longer cable is about nine times slower",
+   "wrong": [
+    "The longer cable is about three times slower",
+    "Both have the same speed because the materials are the same",
+    "The longer cable is about six times slower"
+   ],
+   "why": "Total resistance and total capacitance each increase threefold, so their product increases ninefold, and speed varies inversely with that product."
+  },
+  {
+   "q": "Why did the Supreme Court reject the eighth claim of Morse's patent?",
+   "a": "It claimed the use of electromagnetism for printing at a distance by any means, including means he had not described",
+   "wrong": [
+    "Morse had copied his code from an earlier British patent",
+    "The relay had been proved not to work beyond 20 miles",
+    "Telegraphs were held to be a public service that could not be patented"
+   ],
+   "why": "Taney held that the claim would reach improvements that Morse had neither invented nor explained, although the claims to his actual apparatus stood on a different footing."
+  },
+  {
+   "q": "In Fontaine's figures, why was arc light three times cheaper per burner-hour at 4,000 hours a year than at 500?",
+   "a": "The fixed annual interest was spread over many more hours",
+   "wrong": [
+    "Coal was sold at a lower price to night workshops",
+    "The arc became brighter as the machine warmed",
+    "Gas became dearer when it was used for longer"
+   ],
+   "why": "Interest was 250 francs a year in both cases, which was nearly half of the cost at 500 hours but under a fifth at 4,000 hours."
+  },
+  {
+   "q": "What limits the growth of voltage in a self-exciting dynamo?",
+   "a": "Magnetic saturation of the iron, so that extra field current adds little flux",
+   "wrong": [
+    "Exhaustion of the residual magnetism after the first few turns",
+    "The law of squares applied to the armature winding",
+    "The loss of the permanent magnets that maintain the field"
+   ],
+   "why": "Voltage grows while the generated voltage exceeds the product of current and resistance, and the bending of the magnetisation curve eventually makes the two equal."
+  }
+ ],
+ "discussion": [
+  "Whitehouse was blamed for the failure of a cable that may have been defective before he touched it. What evidence would be needed to divide responsibility fairly between manufacture, handling and operation?",
+  "The Supreme Court allowed Morse his apparatus but not the principle. Would a broader patent have encouraged or delayed the development of electrical communication?",
+  "Fontaine's calculation was correct for 1877 and misleading for 1881. How should an engineer or investor allow for falling prices when judging a new technology?"
+ ],
+ "sources": [
+  {
+   "title": "Cooke and Wheatstone telegraph",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cooke_and_Wheatstone_telegraph"
+  },
+  {
+   "title": "Electric Telegraph Company",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Electric_Telegraph_Company"
+  },
+  {
+   "title": "O'Reilly v. Morse",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/O%27Reilly_v._Morse"
+  },
+  {
+   "title": "Transatlantic telegraph cable",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Transatlantic_telegraph_cable"
+  },
+  {
+   "title": "Wildman Whitehouse",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wildman_Whitehouse"
+  },
+  {
+   "title": "Henry M. Field, The Story of the Atlantic Telegraph",
+   "publisher": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/cache/epub/34765/pg34765.txt"
+  },
+  {
+   "title": "Telegraph, Encyclopaedia Britannica, 11th edition (1911)",
+   "publisher": "Wikisource",
+   "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Telegraph"
+  },
+  {
+   "title": "Dynamo, Encyclopaedia Britannica, 11th edition (1911)",
+   "publisher": "Wikisource",
+   "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Dynamo"
+  },
+  {
+   "title": "Hippolyte Fontaine, Electric Lighting: A Practical Treatise (1878)",
+   "publisher": "Internet Archive",
+   "url": "https://archive.org/stream/electriclightin01fontgoog/electriclightin01fontgoog_djvu.txt"
+  },
+  {
+   "title": "Henry Schroeder, History of Electric Light (1923)",
+   "publisher": "Smithsonian Institution, via Project Gutenberg",
+   "url": "https://www.gutenberg.org/cache/epub/68326/pg68326.txt"
+  },
+  {
+   "title": "Yablochkov candle",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Yablochkov_candle"
+  },
+  {
+   "title": "Arc lamp",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Arc_lamp"
+  }
+ ]
+}

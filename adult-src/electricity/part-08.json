@@ -1,0 +1,356 @@
+{
+ "n": 8,
+ "title": "Incandescent Lighting before 1879: Radiation, Materials, Vacuum and Resistance",
+ "when": "1802 – 1879",
+ "abstract": "Electrically heated conductors were giving light in lecture rooms more than seventy years before the incandescent lamp became a commercial article. This chapter asks why the interval was so long. It rejects the explanation that earlier inventors lacked the idea, because the essential elements (a refractory conductor, a glass vessel, and the exclusion of oxygen) were all patented by 1845. It argues that three physical constraints had to be satisfied together. The radiator had to run above the temperature that platinum can bear, the residual gas had to be reduced far below what ordinary air pumps could achieve, and the resistance of the lamp had to be raised so that many lamps could share one supply economically. The chapter examines the platinum lamps of the 1840s, the carbon lamps of Starr, Lodygin and Konn, and the laboratory trials published by Hippolyte Fontaine in the 1870s, which measured the difficulty of dividing the light. It ends with the disputed question of who should be counted among the inventors.",
+ "sections": [
+  {
+   "heading": "Seventy years between demonstration and product",
+   "blocks": [
+    "It was known from the beginning of the nineteenth century that a current could make a thin conductor glow. Humphry Davy, at the Royal Institution in London, is usually credited with the demonstration in 1802, using strips of platinum [1]. By the end of 1879 both Joseph Swan in England and Thomas Edison in the United States had shown lamps with carbon conductors in a high vacuum, which are the subject of the next two chapters. Between the two dates lies a long series of patents, demonstrations and short-lived companies. The historians Robert Friedel and Paul Israel have compiled a list of the inventors who built incandescent lamps before Swan and Edison [1], and it contains about twenty names.",
+    "A list of that length invites one of two unsatisfactory conclusions. The first is that the lamp was really invented early and that the later claimants merely took the credit. The second is that the early workers were amateurs who failed because they were not persistent. Neither explains why capable people in several countries, some of them well financed, stopped at about the same point. It is more useful to ask what a commercial lamp had to do and which of its requirements were out of reach at each date.",
+    "The Encyclopaedia Britannica of 1911, summarising the position after the event, gave four conditions of success. The conductor had to be carbon in the form of a thin thread. The enclosure had to be made entirely of glass. It had to be exhausted as perfectly as possible. The current had to enter by platinum wires sealed through the glass [12]. Friedel and Israel's analysis overlaps with this and adds two matters that concern the system and not the bulb: high electrical resistance, and the development of all the associated components [1]. The following sections take these conditions in turn and ask when each became attainable."
+   ]
+  },
+  {
+   "heading": "Why temperature governs everything",
+   "blocks": [
+    "An incandescent lamp is a source of heat that emits a little light. Its behaviour can be approximated by that of a black body, an ideal radiator whose emission depends only on temperature. Two laws are sufficient for the present purpose [11].",
+    {
+     "eq": "P = ε σ A T⁴,   λₘₐₓ · T ≈ 2,898 μm·K",
+     "where": "P is the radiated power, ε the emissivity (1 for a black body), σ = 5.67 × 10⁻⁸ W/(m²·K⁴), A the radiating area, T the absolute temperature, and λₘₐₓ the wavelength at which emission is strongest"
+    },
+    "The first law was proposed by Josef Stefan in 1879, at the very end of the period, and later derived by Ludwig Boltzmann [11]. The early inventors therefore had no quantitative theory of what they were attempting. They did know by experience that the light increased very much faster than the heating, and that the most brilliant results came immediately before the destruction of the conductor. The table shows why.",
+    {
+     "table": {
+      "caption": "Black-body radiation at temperatures relevant to early lamps, calculated for this chapter from Planck's law [11]",
+      "head": [
+       "Temperature (K)",
+       "Peak wavelength (μm)",
+       "Share of power between 0.4 and 0.7 μm (%)",
+       "Luminous efficacy (lumens per watt)"
+      ],
+      "rows": [
+       [
+        "1,500",
+        "1.93",
+        "0.06",
+        "0.08"
+       ],
+       [
+        "1,800",
+        "1.61",
+        "0.33",
+        "0.6"
+       ],
+       [
+        "2,000",
+        "1.45",
+        "0.8",
+        "1.6"
+       ],
+       [
+        "2,200",
+        "1.32",
+        "1.5",
+        "3.4"
+       ],
+       [
+        "2,400",
+        "1.21",
+        "2.6",
+        "6.1"
+       ],
+       [
+        "2,700",
+        "1.07",
+        "5.0",
+        "12"
+       ]
+      ]
+     }
+    },
+    "At 1,800 K about one part in three hundred of the radiated energy is visible. At 2,400 K the share is eight times greater. Because the total emission has also increased by the fourth power of the temperature ratio, the light from each square centimetre rises by a factor of about thirty. A gain of a third in absolute temperature thus converts a dull glow into a useful lamp. The conclusion is that the material must be judged by the temperature at which it can work for a long time, and that every other property is secondary.",
+    "Platinum melts at about 2,041 K. A wire is never perfectly uniform, and any thin or poorly cooled place runs hotter than the rest, so an operating temperature must be chosen well below the melting point. At 1,800 K the efficacy of an ideal radiator is about 0.6 lumen per watt. The table predicts that a platinum lamp would be either feeble or on the verge of failure. Reports of the period say exactly that. Heinrich Wild of St Petersburg wrote in 1874 that platinum light had never found practical use, because it was too feeble for its cost and because the wire fused when more light was demanded [4].",
+    "Carbon offers a much higher limit. It does not melt under ordinary conditions but passes directly into vapour at temperatures far above the melting point of platinum. It is also a poor enough conductor to be heated easily. Against this, it burns. The history of the lamp before 1879 is largely the history of attempts to obtain the thermal advantage of carbon without paying the chemical price."
+   ]
+  },
+  {
+   "heading": "Platinum lamps and the first patents",
+   "blocks": [
+    "Davy's own part is less precisely documented than general histories suggest. A common account says that in 1802 he made platinum glow with a battery of 2,000 cells [1]. The date and the battery do not agree. In his Elements of Chemical Philosophy of 1812 Davy described the great battery of 2,000 double plates as the result of a subscription raised a few years earlier, and he recorded there the lengths of platinum wire that batteries of various sizes could ignite [5]. The heating of platinum was evidently a routine laboratory measure of the power of a battery. There is no indication that he regarded it as the beginning of a lighting system.",
+    "The first devices that deserve to be called lamps date from about 1840. Warren De la Rue, an English chemist and later an astronomer, is said to have enclosed a coil of platinum in an evacuated tube in that year. The purpose of the vacuum was to leave fewer molecules to react with the metal [1]. William Robert Grove used a different arrangement, also in 1840, with a platinum coil under a glass tumbler standing in water. According to Henry Schroeder's history, he lit the auditorium of the Royal Institution with such lamps during a lecture. The light was weak, since the wire could not safely be run near its melting point, and the cost of the current from his batteries was estimated at several hundred dollars for each kilowatt-hour [2].",
+    "The first patent was granted in Britain in 1841 to Frederick De Moleyns. His lamp combined both materials. Powdered charcoal trickled from a tube in the upper part of an exhausted globe and bridged the gap between two platinum coils, so that the current heated the powder [2]. Two defects appeared together. The hand pumps then available left a large amount of air, and the hot charcoal coated the inside of the globe with a dark deposit [2]. Blackening would remain the principal complaint against carbon lamps for the next forty years.",
+    "Platinum continued to attract inventors because it did not need a vacuum. W. E. Staite made a lamp with an alloy of platinum and iridium in 1848. In July 1859 Moses Farmer lit a parlour in Salem, Massachusetts, with platinum strips which he had made narrower at the ends than in the middle [2]. The shape was an intelligent response to a real problem. The clamps conduct heat away, so that the ends of a uniform strip are cooler and give little light. By increasing the resistance at the ends, Farmer generated more heat exactly where more was lost, and so obtained a more even temperature. The improvement was real, but the current came from some three dozen large battery jars in the cellar [3], and the melting point of the metal was unchanged."
+   ]
+  },
+  {
+   "heading": "Carbon in an imperfect vacuum",
+   "blocks": [
+    "Carbon was tried repeatedly. Marcellin Jobard in Belgium is reported to have proposed a carbon conductor in a vacuum in 1838 [1]. The most complete early design was that of John Wellington Starr of Cincinnati. He travelled to England with his associate Edward Augustin King, in whose name British patent 10,919 was granted on 4 November 1845 [6]. The specification covered both metallic conductors, with platinum preferred, and continuous carbon, for which hard carbon from gas retorts was recommended [4].",
+    "Starr's solution to the problem of vacuum was elegant. He did not try to pump the air out. The carbon was mounted in the empty space above a column of mercury, as in a barometer, and the mercury itself served as one of the electrical connections [4, 6]. A barometric vacuum can be much better than that of a piston pump, and it needs no valves. It also requires a tube about 80 centimetres high and a bath of liquid metal, which hardly suited a domestic fitting. Starr died of tuberculosis in November 1846, and his associates did not continue the work [6].",
+    "Why his lamp did not last was debated by later experimenters. William Edward Sawyer, an American inventor of carbon lamps, wrote in 1881 that mercury vapour had entered into chemical combination with the carbon [3]. That explanation is not convincing, because mercury does not form such a compound under these conditions. Gas released from the unheated carbon and from the glass, together with evaporation from local hot spots, is a more probable cause. Sawyer's comment is nevertheless valuable. It shows that even experienced workers around 1880 could observe that a carbon was disappearing without knowing where it went.",
+    "Others followed with variations. E. C. Shepard in 1850 heated the contact between two pieces of charcoal in a globe that could be exhausted. M. J. Roberts in 1852 patented a graphite rod in a globe cemented to a metal cap, so that the burner could be renewed [2]. Staite had already patented, in 1846, the use of a rarefied inactive gas such as hydrogen or nitrogen around the carbon [3]. By about 1852, therefore, the patent literature contained platinum and carbon, high vacuum and inert gas, a sealed globe and a replaceable burner. Fontaine, reviewing these documents in the 1870s, saw little in the later ones that was more complete or practicable than the patent of 1845 [4].",
+    {
+     "table": {
+      "caption": "Selected incandescent lamps before 1879 and the reason each was not adopted [1, 2, 3, 4, 8]",
+      "head": [
+       "Inventor and date",
+       "Conductor",
+       "Surroundings",
+       "Principal limitation"
+      ],
+      "rows": [
+       [
+        "De la Rue, about 1840",
+        "Platinum coil",
+        "Evacuated tube",
+        "Cost of metal"
+       ],
+       [
+        "De Moleyns, 1841",
+        "Charcoal powder on platinum",
+        "Partial vacuum",
+        "Globe blackened"
+       ],
+       [
+        "Starr and King, 1845",
+        "Retort carbon rod or platinum",
+        "Space above mercury (for carbon)",
+        "Short life; death of the inventor"
+       ],
+       [
+        "Farmer, 1859",
+        "Shaped platinum strip",
+        "No vacuum reported",
+        "Low temperature; battery current"
+       ],
+       [
+        "Lodygin, 1872 – 1874",
+        "Carbon rod, thinned at the centre",
+        "Sealed vessel, nitrogen",
+        "Life about 12 hours; running cost"
+       ],
+       [
+        "Woodward and Evans, 1874",
+        "Carbon rod",
+        "Glass tube with nitrogen",
+        "No capital for development"
+       ],
+       [
+        "Konn, 1875",
+        "Several carbon rods used in turn",
+        "Partial vacuum",
+        "About two hours for each rod"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "heading": "The Russian lamps and the St Petersburg report",
+   "blocks": [
+    "After 1852 the subject became quiet for almost twenty years. It revived when the generator promised cheaper current. Alexander Lodygin, a former officer in St Petersburg, applied for a Russian patent in 1872 and received it in 1874 [1]. He used two carbon rods in a sealed receiver. The section of each was reduced at the point that was to give light, so that the thick ends remained cool and made good contact, and when the first rod had burned out the current was switched to the second [3, 4]. Schroeder states that about 200 of his lamps lit the Admiralty dockyard, that a company with a capital of 200,000 roubles was formed, and that it failed because the lamps were expensive to run and lasted only about twelve hours [2].",
+    "The Academy of Sciences in St Petersburg gave Lodygin its Lomonosov prize in 1874. The report by Wild, director of the Imperial observatory, is one of the first official assessments of an electric lamp, and it is a mixture of good physics and error [4]. He credited Lodygin with being the first to replace platinum by carbon, which was wrong by about thirty years. He also attached importance to the smaller heat capacity of carbon, which affects how quickly a rod warms but not the steady temperature that it reaches. That temperature is fixed by the balance between electrical power and radiation. Fontaine reprinted the report with the remark that it contained several serious errors [4].",
+    "One of Wild's arguments was sound, and it can be checked. He stated that the resistivity of the carbon was about 250 times that of platinum, and concluded that a carbon rod could be about fifteen times as thick as a platinum wire of the same length and still develop the same heat with the same current. Resistance is proportional to resistivity and inversely proportional to the square of the diameter. For equal resistance the diameter ratio must be √250, or 15.8, in agreement with his figure. A thick rod is easier to make than a wire of hair-like fineness. Wild presented this as a simple advantage. It pointed, however, in the wrong direction. Lamp makers used the high resistivity of carbon to make robust rods of low resistance, whereas the later solution was to use it to make thin threads of high resistance.",
+    "Two other Russians modified the design. S. W. Konn's lamp of 1875 held five carbons in one exhausted globe. A small hinged hammer rested on the first, and when that rod broke the hammer fell upon the next. After the last had gone it rested on a copper rod, so that other lamps in the same series circuit stayed alight [3, 4]. Bouliguine's lamp fed a single long rod upwards as it was consumed. Fontaine tried it several times and found that its many moving parts seldom worked properly [4]. Both lamps accepted the destruction of the carbon as inevitable and automated its replacement. This was a reasonable attitude in people accustomed to arc lamps, where the consumption of the electrodes was normal.",
+    "Konn's lamp had one satisfied customer. Three were installed in the shop of a St Petersburg merchant, Florent, who dealt in linen. Each gave light judged equal to about 20 Carcel burners. The cost was considerably greater than that of gas, but gas fumes discoloured his white goods, and the saving in bleaching compensated for the difference [4]. The case is commercially instructive. A new technology that is inferior on average can be superior for a buyer whose particular costs are unusual, and it is among such buyers that early markets are found."
+   ]
+  },
+  {
+   "heading": "Fontaine's experiments and the arithmetic of failure",
+   "blocks": [
+    "Fontaine, whose business was in arc lighting, tested Konn's lamps with a battery of 48 large Bunsen cells and published the results with their defects. The rods were 1.6 millimetres in diameter, with 18 millimetres of their length incandescent. The globe was exhausted to about 0.70 metre of mercury [4]. Since the normal atmosphere supports 0.76 metre, about 0.06 metre remained, which is some 8 per cent of an atmosphere.",
+    "The effect of this residue can be estimated. Suppose that the globe held half a litre; the volume is an assumption. At room temperature and 8 per cent of atmospheric pressure it would contain about 1.6 millimoles of air, including about 0.34 millimole of oxygen. If all of this formed carbon monoxide it would consume 0.69 millimole of carbon, or about 8 milligrams. The glowing part of the rod had a volume of 36 cubic millimetres and, at a density of 1.8 grams per cubic centimetre, a mass of about 65 milligrams. The enclosed air could therefore remove about an eighth of the rod. Since the attack was concentrated at cracks and hot places, that was sufficient to break it.",
+    "The observations fit this estimate. The first rod in a newly closed lamp lasted 21 minutes on average. The following ones, burning in a vessel whose oxygen had already been used, lasted about two hours at moderate brightness. When a rod was driven to about 40 burners or more, the life fell to about half an hour [4]. Fontaine concluded that a second process was at work after the oxygen had gone. He described it as a kind of evaporation, proved by the fine powder of carbon found on the glass and on the metal parts [4]. His distinction between combustion and evaporation was correct, and it identified the two separate enemies that a better lamp would have to defeat.",
+    "His most important result concerned division. With the 48 cells arranged as four parallel groups of twelve, one lamp gave about 65 burners. Two lamps connected in parallel gave about 15 in total, and three gave about 4 [4]. The same battery feeding one arc gave 105. Dividing the current among a few lamps did not divide the light; it almost abolished it.",
+    "The explanation follows from the radiation laws. When the number of lamps was doubled, the light of each fell from 65 to about 7.5 burners, a factor of nearly nine. If each lamp received about half the former power, the light must have varied as roughly the third power of the electrical input. The figures in the table above imply an exponent between about 2.7 and 3.3 for this range of temperature, so the agreement is good, although the division of power in his circuit was not measured. The lesson drawn at the time was pessimistic. Fontaine thought it extremely improbable that electric light would ever take the place of gas entirely [4]. The physically correct lesson was narrower. A given conductor must always be run at its proper temperature, so a small light requires a conductor with a small surface and not a large conductor supplied with less power."
+   ]
+  },
+  {
+   "heading": "The improvement of the vacuum",
+   "blocks": [
+    "The mechanical air pump had changed little since the early eighteenth century, when Francis Hauksbee's two-cylinder pattern could reach about one inch of mercury [7], or some 3 per cent of an atmosphere. Its limits were built in. Air remained in the clearance under the piston, and the valves and packing leaked. A different principle was introduced in Bonn in 1855, when Heinrich Geissler used a moving column of mercury as a piston that fitted perfectly and had no clearance. He reached about 10 pascals, or one ten-thousandth of an atmosphere [7].",
+    "Hermann Sprengel, a chemist from Hanover working in London, described a simpler device in 1865. Mercury fell in separate drops down a narrow tube. The drops trapped small quantities of gas between them and carried it down to the atmosphere at the bottom, while the vessel was connected to a side branch at the top [10]. The process worked continuously and without valves. Its ultimate pressure is reported very differently. One modern account gives less than one millipascal, or about 10⁻⁸ atmosphere [10], while Sawyer, writing about Edison's lamps in 1881, spoke of one millionth of an atmosphere [3]. The first is the capability of the pump under favourable conditions and the second a practical figure for a finished lamp. The latter is used below.",
+    "Applied to the example of Fontaine's globe, a pressure of one millionth of an atmosphere reduces the available oxygen by a factor of about 80,000. It could remove about 0.1 microgram of carbon in place of 8 milligrams. Combustion by the original air is no longer of any importance. The remaining danger is gas that is not in the space at all when the pump is applied, but is held in the pores of the carbon and on the surface of the glass, and is released when the lamp is lit.",
+    "The answer was to pass a current through the carbon while the pump was still working. The Britannica of 1911 described this as an established stage of manufacture, required to drive out the gases held in the carbon [12]. The step also changed the design of the vessel. A globe closed by rubber washers, as in the lamps of Konn and Bouliguine, could not hold such a vacuum, and Sawyer condemned nearly all the older lamps as inadequately sealed [3]. An envelope entirely of glass could hold it, on condition that the metal wires passing through it did not crack the seal. Platinum was suitable because its thermal expansion matched that of the glass employed [12]. The metal that had failed as a source of light thus became indispensable as a connection.",
+    "Sealing the glass had an economic implication. A burner in a permanently closed globe cannot be renewed, so the whole lamp must be thrown away when it fails. Starr, Roberts, Lodygin and Konn had all provided for replacement. The modern bulb depended on the opposite decision: to make the enclosure so good that the conductor lasted, and so cheap that it could be discarded."
+   ]
+  },
+  {
+   "heading": "Resistance, current and copper",
+   "blocks": [
+    "A lamp with a perfect vacuum and a thick rod would still have been a poor commercial article. The reason lies in the relation between the shape of the conductor and the current it needs. Consider a cylindrical conductor of length L and diameter d that must dissipate a power q from each unit of its surface in order to stay at the working temperature. Equating electrical input with radiation gives two simple results.",
+    {
+     "eq": "I = (π/2) · d^(3/2) · √(q/ρ),   V = 2L · √(qρ/d)",
+     "where": "I is the current, V the voltage, d the diameter, L the length, ρ the electrical resistivity in Ω·m, and q the radiated power per unit area in W/m²"
+    },
+    "The current depends only on the diameter and not on the length. The voltage increases in proportion to the length. To obtain a small current at a convenient voltage, the conductor must be thin and long. Take a working temperature of 2,200 K with emissivity 0.8, so that q is about 1.06 × 10⁶ watts per square metre, and an assumed resistivity of 1.0 × 10⁻⁵ ohm-metre. A rod of Konn's size, 1.6 mm thick and 18 mm long, then needs about 33 amperes at 2.9 volts, which is 96 watts. A thread 0.2 mm thick and 100 mm long needs about 1.45 amperes at 46 volts, or 67 watts.",
+    "Now connect each to a generator by copper wire of 4 square millimetres section, 20 metres out and 20 metres back. The resistance of this line is about 0.17 ohm. The thick rod would lose about 183 watts in the wire, nearly twice the power used in the lamp. The thin thread would lose about 0.36 watt, or half of one per cent. No improvement of the generator can compensate for the first result. The only alternative is to increase the copper by a factor of hundreds, at a cost that would exceed that of every other part of the installation.",
+    {
+     "eq": "Pₗₒₛₛ / Pₗₐₘₚ = r / R",
+     "where": "r is the resistance of the supply line and R the resistance of the lamp when hot, for a single lamp fed by its own line"
+    },
+    "The early inventors were not ignorant of the choice between series and parallel connection. Sawyer noted a British patent of 1857 for a method of dividing the current, and claims to the same method were renewed in 1877 and 1878 [3]. What was missing was the recognition that the resistance of the lamp and the cost of the distribution system had to be decided together. In the laboratory, with a battery on the same bench, a low-resistance rod had every advantage: it was strong, easy to clamp and simple to make. Its disadvantage appeared only when lamps had to be used far from the source and independently of one another. An experimenter who aimed at a lamp would not meet this difficulty, but one who aimed at a system could not avoid it."
+   ]
+  },
+  {
+   "heading": "Evidence, credit and national claims",
+   "blocks": [
+    "The surviving evidence is uneven. Patents are dated and precise, but they prove only that something was described. Newspaper accounts prove that something was shown, but seldom report the vacuum, the current or the number of hours. Many summaries are derived from one another. Even basic dates conflict: Schroeder places Lodygin's prize in 1872 and describes it as 50,000 roubles [2], while the report printed by Fontaine belongs to 1874 [4]. The later date is preferable, since Fontaine was a contemporary and quoted the document, and no weight is placed here on the amount.",
+    "The case of Henry Woodward and Mathew Evans of Toronto shows how later importance can alter an early record. They applied for a Canadian patent on 24 July 1874 for a carbon rod in a glass tube filled with nitrogen. Unable to raise capital, they sold rights to Edison, and national tradition in Canada has treated them as the inventors of the bulb [1, 8]. An article in Electrical World and Engineer in 1900 described their lamp as crude and observed that older lamps had been better [8]. Edison's purchase does not show that he learned how to make a lamp from them. A company expecting litigation buys earlier patents to remove a legal danger, whatever their technical content.",
+    "The claim made for Heinrich Göbel is of another kind. In 1893, during lawsuits over Edison's patent, lawyers for competing manufacturers asserted that this New York mechanic had made high-vacuum lamps with carbonised bamboo in the 1850s. Judges in several courts doubted the evidence, although one denied Edison's company a preliminary injunction because he thought a full hearing necessary. Research published in 2007 concluded that the story was a fabrication for the defence [9]. No document before the 1880s connects Göbel with electric lamps [9]. The present analysis supplies an independent reason for caution. A lamp of that description in the 1850s would have required a vacuum difficult to reconcile with the pumps then in general use.",
+    "Farmer's lighting of his parlour in 1859 is better supported, but its details also come from his own recollection in a letter of 1878, when priority had become valuable. Sawyer, a rival, accepted that lamps had been lit. He questioned whether two lamps could have been controlled separately from one battery in the way that Farmer described [3]. Rivals are not impartial, but their questions are often the right ones.",
+    "Modern historians generally treat the lamp as a cumulative invention, while differing about emphasis. An account centred on the bulb gives more credit to Starr, Lodygin and Swan. An account centred on the system gives more to Edison and his laboratory, because only there were lamp, generator, wiring and business designed as a whole [1]. The disagreement concerns what the word \"lamp\" is meant to include as much as it concerns facts. On the narrower question of why success came at the end of the 1870s, the evidence is more definite. The dynamo reduced the price of current, the mercury pump reduced the pressure in the globe, and the demand revealed by arc lighting made the effort worthwhile. None of these conditions was met in 1845, when the idea was already complete."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Incandescence",
+   "def": "The emission of light by a body because of its high temperature."
+  },
+  {
+   "term": "Black body",
+   "def": "An ideal surface that absorbs all radiation falling on it and whose own emission depends only on its temperature."
+  },
+  {
+   "term": "Luminous efficacy",
+   "def": "The quantity of visible light produced for each watt of power, measured in lumens per watt."
+  },
+  {
+   "term": "Emissivity",
+   "def": "The ratio of the radiation from a real surface to that from a black body at the same temperature."
+  },
+  {
+   "term": "Barometric vacuum",
+   "def": "The nearly empty space left above a mercury column in a closed tube, also called a Torricellian vacuum."
+  },
+  {
+   "term": "Sprengel pump",
+   "def": "A pump in which falling drops of mercury trap gas from a vessel and carry it out through a narrow tube."
+  },
+  {
+   "term": "Occluded gas",
+   "def": "Gas held in the pores or on the surface of a solid and released when it is heated."
+  },
+  {
+   "term": "Resistivity",
+   "def": "The property of a material that determines the resistance of a conductor of given length and cross-section, measured in ohm-metres."
+  },
+  {
+   "term": "Lead-in wire",
+   "def": "A wire that carries current through the glass wall of a lamp while maintaining a gas-tight seal."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why was platinum unsuitable for an efficient lamp even in a perfect vacuum?",
+   "a": "Its melting point limits it to temperatures at which very little of the radiation is visible",
+   "wrong": [
+    "It combines with the last traces of nitrogen in the globe",
+    "Its thermal expansion differs too much from that of glass",
+    "Its resistance disappears when it becomes white-hot"
+   ],
+   "why": "Platinum melts at about 2,041 K, and at a safe 1,800 K even an ideal radiator gives only about 0.6 lumen per watt."
+  },
+  {
+   "q": "In Fontaine's tests the first carbon lasted about 21 minutes and later ones about two hours. What is the most likely reason?",
+   "a": "The first carbon used up most of the oxygen left in the globe",
+   "wrong": [
+    "The battery recovered its strength after the first carbon failed",
+    "The later carbons were made of platinum alloy",
+    "The vacuum pump was restarted after each failure"
+   ],
+   "why": "About 8 per cent of an atmosphere remained in the globe; after its oxygen had reacted, the slower process of evaporation limited the life."
+  },
+  {
+   "q": "A cylindrical radiator is made longer without changing its diameter, temperature or material. What happens to its current and voltage?",
+   "a": "The current is unchanged and the voltage rises in proportion to the length",
+   "wrong": [
+    "The voltage is unchanged and the current rises in proportion to the length",
+    "Both rise as the square root of the length",
+    "The current falls and the voltage is unchanged"
+   ],
+   "why": "The heat that each unit of length must dissipate fixes the current through a given diameter, while the voltage is the sum along the length."
+  },
+  {
+   "q": "What is the strongest reason for rejecting the claim that Heinrich Göbel made modern lamps in the 1850s?",
+   "a": "No document before the 1880s supports it, and it first gained importance as a legal defence in 1893",
+   "wrong": [
+    "He is known to have lived only in Germany during the 1850s",
+    "Carbonised bamboo cannot conduct electricity",
+    "He publicly withdrew the claim in 1893"
+   ],
+   "why": "Courts doubted the testimony, and research published in 2007 concluded that the story was created for the patent litigation."
+  }
+ ],
+ "discussion": [
+  "If the complete idea of the carbon lamp was patented in 1845, in what sense was the lamp invented in 1879? Which definition of invention does your answer assume?",
+  "Konn and Bouliguine automated the replacement of a short-lived part, while later makers tried to prevent its failure. In what circumstances is the first strategy the better one?",
+  "National traditions in Russia, Canada, Britain and the United States honour different inventors of the lamp. How should a museum present these claims without treating them all as equally supported?"
+ ],
+ "sources": [
+  {
+   "title": "Incandescent light bulb",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Incandescent_light_bulb"
+  },
+  {
+   "title": "Henry Schroeder, History of Electric Light (1923)",
+   "publisher": "Smithsonian Institution, via Project Gutenberg",
+   "url": "https://www.gutenberg.org/cache/epub/68326/pg68326.txt"
+  },
+  {
+   "title": "William Edward Sawyer, Electric Lighting by Incandescence (1881)",
+   "publisher": "Internet Archive",
+   "url": "https://archive.org/stream/electriclightin01sawygoog/electriclightin01sawygoog_djvu.txt"
+  },
+  {
+   "title": "Hippolyte Fontaine, Electric Lighting: A Practical Treatise (1878)",
+   "publisher": "Internet Archive",
+   "url": "https://archive.org/stream/electriclightin01fontgoog/electriclightin01fontgoog_djvu.txt"
+  },
+  {
+   "title": "Humphry Davy, Elements of Chemical Philosophy (1812)",
+   "publisher": "Internet Archive",
+   "url": "https://archive.org/stream/ElementschemicaVol1Davy/ElementschemicaVol1Davy_djvu.txt"
+  },
+  {
+   "title": "John Wellington Starr",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/John_Wellington_Starr"
+  },
+  {
+   "title": "Vacuum pump",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vacuum_pump"
+  },
+  {
+   "title": "Henry Woodward (inventor)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Henry_Woodward_(inventor)"
+  },
+  {
+   "title": "Heinrich Göbel",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Heinrich_G%C3%B6bel"
+  },
+  {
+   "title": "Sprengel pump",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sprengel_pump"
+  },
+  {
+   "title": "Black-body radiation",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Black-body_radiation"
+  },
+  {
+   "title": "Lighting, Encyclopaedia Britannica, 11th edition (1911)",
+   "publisher": "Wikisource",
+   "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Lighting"
+  }
+ ]
+}
