@@ -1,0 +1,337 @@
+{
+ "n": 13,
+ "title": "Attenuation, Amplification and Monopoly: Long-Distance Telephony from Loading Coils to Transatlantic Radio",
+ "when": "1885 – 1940s",
+ "abstract": "How did a service confined to a few hundred miles in the 1880s come to span a continent by 1915 and an ocean by 1927? This chapter treats distance as a problem of power, bandwidth and echo, and follows the three technologies that attacked it: inductive loading, the vacuum-tube repeater and single-sideband long-wave radio. Using the published line constants and the Bell System's own engineering histories, it reconstructs the loss budget of the first New York to San Francisco circuit and shows that loading, celebrated as the enabling invention, was stripped from that line within about five years because it slowed the signal and narrowed the band. An internal memorandum of 1909 shows that the research was also a competitive strategy, planned around the remaining life of a patent. The chapter then examines the regulatory bargain of 1913, the economics of a radio link that carried one conversation at a time, and disputes over credit, savings and the meaning of universal service.",
+ "sections": [
+  {
+   "heading": "The electrical problem of distance",
+   "blocks": [
+    "The company that became the centre of the Bell System was chartered in 1885 for a purpose that its engineers could not yet fulfil. The charter spoke of joining every city, town and place in New York State with those in the rest of the United States, Canada and Mexico, and then with the rest of the known world. An engineer looking back in 1937 observed that thirty years passed before speech could be carried between the Atlantic and Pacific coasts and about forty before there was a service to Europe [8]. The delay was not caused by a shortage of poles or capital alone. A telephone line is an electrical object with its own laws, and in the 1880s those laws were only beginning to be understood.",
+    "A pair of wires has four properties that are spread along its whole length: series resistance R, series inductance L, shunt capacitance C between the conductors, and shunt leakage G through the insulation. Resistance dissipates power as heat. Capacitance has to be charged and discharged on each cycle of the voice current, which draws current through the resistance and so causes further loss. In a cable, where thin wires lie close together in paper insulation, capacitance is large and inductance is negligible, and the loss rises with frequency. High tones are weakened more than low ones and also travel at a different speed. The listener hears speech that is both faint and dull [1, 9].",
+    "Oliver Heaviside's analysis, published in 1887, showed that the difficulty was one of proportion and not simply of resistance. If the ratio of resistance to inductance equals the ratio of leakage to capacitance, every frequency is attenuated equally and travels at the same speed, so that the wave keeps its shape. Practical lines were very far from this balance. Raising the leakage would achieve it at the price of a weaker signal, so the useful course was to raise the inductance [9]. For a line in which the inductance is already substantial and leakage is small, the theory reduces to three compact expressions, which Bell engineers printed at the head of their own review of the subject [1].",
+    {
+     "eq": "α ≈ (R / 2) · √(C / L);   v ≈ 1 / √(L · C);   Z₀ ≈ √(L / C)",
+     "where": "α is attenuation in nepers per mile (multiply by 8.686 for decibels), v the velocity of propagation in miles per second, Z₀ the characteristic impedance in ohms, and R, L and C the resistance, inductance and capacitance per mile of circuit"
+    },
+    "The expressions explain why adding a coil, which seems to be an obstacle, can help. A higher inductance raises the impedance of the line, so that a given amount of power travels at higher voltage and lower current. Since the loss in the copper varies with the square of the current, it falls sharply. Thomas Shaw and William Fondiller compared the effect to the use of high voltage in power transmission, with the difference that a long telephone line cannot be matched by transformers at its ends and has to have its impedance raised along the whole route [1]. The same expressions also contain the penalty. Greater inductance lowers the velocity, and that cost, almost invisible on a circuit without amplifiers, would later prove decisive."
+   ]
+  },
+  {
+   "heading": "Loading: theory, hardware and a patent race",
+   "blocks": [
+    "Heaviside suggested both distributed inductance and coils placed at intervals, but he supplied neither a rule for the spacing nor a workable coil. By the 1890s he and the French engineer Aimé Vaschy had made the principle known among specialists, while the practical question of how many coils were needed, and how far apart, remained open [2, 9]. The question is not trivial. A line with lumps of inductance behaves like a smooth line only when several coils fall within each wavelength. As the frequency rises and the wavelength shrinks, the approximation fails, and at two coils per wavelength the line ceases to transmit. The frequency at which this happens depends on the size and spacing of the coils [1].",
+    {
+     "eq": "f = 1 / (π · √(Lc · s · C))",
+     "where": "f is the cut-off frequency in hertz, Lc the inductance of one coil in henries, s the spacing in miles and C the capacitance of the line in farads per mile"
+    },
+    "The first Bell standard for overhead lines, set about 1904, used coils of 0.265 henry roughly 8 miles apart. With a capacitance of 0.0094 microfarad per mile, the product under the root is about 2.0 × 10⁻⁸ and the cut-off comes out near 2,250 hertz, in agreement with the figure of about 2,300 that the engineers had chosen as adequate for intelligible speech. Cables, with several times the capacitance, needed much closer spacing: 1.25 miles for the heaviest standard, 2.5 miles for the lightest [1]. Loading therefore turned every long line into a low-pass filter, a fact that George Campbell of American Bell went on to exploit in his theory of the electric wave filter [9].",
+    "Campbell and Michael Pupin of Columbia University reached the solution at nearly the same time in 1899. Campbell demonstrated a loaded 46-mile test cable in Boston on 6 September 1899, and public service over loaded lines began between Jamaica Plain and West Newton on 18 May 1900. Pupin filed his patent application on 14 December 1899 and received the patent in June 1900. Campbell's own filing had been slowed by the company's internal procedures [9]. The resulting interference proceeding ended in April 1904 with an award of priority to Pupin, based, according to a later Bell account, on a disclosure only a few days earlier than Campbell's [2].",
+    "The company had not waited for the verdict. It bought rights from Pupin while the outcome was uncertain, paying $200,000 by January 1901 and a total of $455,000 by 1917 [9]. Shaw, who had worked on loading for decades, explained the purchase as a means of securing complete freedom to develop the new art [2]. It was also insurance. Whichever man was declared the first inventor, the Bell System would control the patent. Heaviside, who had never patented the principle, received nothing and declined a token payment [9].",
+    {
+     "table": {
+      "caption": "Effect of the first standard loading on two gauges of open copper wire, about 1904, dry-weather values per mile of circuit [1]",
+      "head": [
+       "Wire diameter (inches)",
+       "Condition",
+       "Resistance (ohms)",
+       "Inductance (henries)",
+       "Capacitance (microfarads)",
+       "Impedance (ohms)",
+       "Loss (dB per mile)"
+      ],
+      "rows": [
+       [
+        "0.104",
+        "Not loaded",
+        "10.4",
+        "0.0037",
+        "0.0084",
+        "660",
+        "0.075"
+       ],
+       [
+        "0.104",
+        "Loaded",
+        "11.1",
+        "0.037",
+        "0.0086",
+        "2,100",
+        "0.031"
+       ],
+       [
+        "0.165",
+        "Not loaded",
+        "4.14",
+        "0.0034",
+        "0.0091",
+        "610",
+        "0.033"
+       ],
+       [
+        "0.165",
+        "Loaded",
+        "4.8",
+        "0.037",
+        "0.0094",
+        "2,000",
+        "0.014"
+       ]
+      ]
+     }
+    },
+    "The table allows the simplified theory to be tested. For the heavier wire without coils, the impedance is √(0.0034 / 0.0091 × 10⁻⁶), or 611 ohms, and the predicted loss is 4.14 / (2 × 611) = 0.00339 neper, or 0.029 decibel per mile. With coils the impedance rises to 1,984 ohms, and the loss falls to 4.8 / (2 × 1,984) = 0.00121 neper, or 0.011 decibel. The measured values, 0.033 and 0.014, are somewhat higher, since the simple formula leaves out leakage and other losses. The direction and size of the improvement are nevertheless right: inductance rose elevenfold, and loss fell by more than half [1]."
+   ]
+  },
+  {
+   "heading": "What loading was worth",
+   "blocks": [
+    "Loading was adopted as a way of saving copper as much as a way of gaining distance. Shaw and Fondiller calculated that a loaded cable of thin 19-gauge wire could be used over about four times the distance permissible without coils, and that reaching the same distance without loading would have required wires about eight times as heavy [1]. On overhead lines the coils made the lighter 0.104-inch wire roughly equal to the unloaded 0.165-inch wire. When the heavier wire was itself loaded, the New York to Denver line of 1911 performed about as well as the unloaded New York to Chicago line of 1892 had done, over a much greater distance [2].",
+    "Growth was correspondingly rapid. In 1911 about 125,000 coils served some 85,000 miles of open-wire circuit and 170,000 miles of cable circuit. By the middle of the 1920s conservative estimates put the number of coils at 1,250,000, serving 1,600,000 miles of cable circuit and 250,000 miles of open wire [1]. The change in proportion matters. Loading is often remembered as the technology of the long overhead line, but its lasting home was the city trunk cable and the toll cable, where wires were thin, capacitance was high and the coils could be placed in manholes or on poles.",
+    "Estimates of the money saved have to be handled with care. In 1909 the chief engineer of AT&T, John J. Carty, told a vice-president that loading had reduced construction costs for the New York and the New York and New Jersey companies by more than $7,000,000 [3]. A modern summary gives $700,000 for the same two states, one tenth as much [9]. The figure most often quoted, $100 million over the first quarter of the century, comes from the conclusion of the 1926 review. What the authors actually estimated was the additional investment in heavier wire, stronger pole lines and extra underground duct that would have been needed to give the same quality of transmission had loading not existed. They excluded long toll cables, because the contributions of coils and repeaters could not be separated there [1]. It is an avoided cost measured against a hypothetical network, produced by engineers who had spent their careers on the subject, and not an entry in the accounts."
+   ]
+  },
+  {
+   "heading": "The repeater problem and the high-vacuum tube",
+   "blocks": [
+    "Passive improvement has a limit. Carty expected loaded heavy wire to give useful speech over about 2,000 miles, which would reach Denver and no further. Beyond that point the line needed an amplifier, or repeater, able to draw on a local source of power [3]. The Bell System already had one. The Shreeve repeater, in use from 1904, mechanically coupled a telephone receiver to a carbon transmitter, so that the vibrating diaphragm of the first modulated a battery current in the second. Carty reported that one of these at the midpoint of the New York to Chicago line made it talk as though it were 300 miles shorter. It could not, however, be used on loaded lines, nor more than one to a circuit [3].",
+    "The defects were inherent in a device with moving parts. The diaphragm had a natural resonance in the middle of the speech range, where amplification was much greater than elsewhere. Weak signals were amplified less than strong ones, and gain wandered from one instant to the next. In 1911 the engineers divided the repeater problem into parts and pursued several solutions at once: improving the mechanical type, finding an amplifier without inertia, designing better circuits for two-way working, and making the line itself more uniform. Frank Jewett had argued that the second task needed physicists trained in the new electron theory. On Robert Millikan's recommendation he hired Harold Arnold, who began with a tube in which a stream of mercury vapour was deflected by the voice current [3].",
+    "On 30 and 31 October 1912 Lee de Forest demonstrated his Audion to the company's engineers. The device, used until then chiefly as a detector of wireless signals, had a heated filament, a plate, and between them a grid that controlled the current. With very faint speech it amplified well. At the levels met in telephone practice it distorted, filled with a blue haze and finally stopped working. Arnold saw it on 1 November. According to the company's history he at once attributed the haze to ionised residual gas and prescribed a much higher vacuum, together with a more copious and durable filament. He also found that a capacitor in de Forest's grid circuit was trapping electrons and blocking the tube [3].",
+    "The company bought rights from de Forest, and later from other inventors at home and abroad. A repeater with a high-vacuum tube went into commercial service at Philadelphia on 18 October 1913. The mercury device never did [3]. The episode does not fit either of the usual stories about invention. The grid was de Forest's contribution, and Shaw records considerable chagrin within the company that its promise had not been recognised sooner. Yet the Audion of 1912 was not a telephone amplifier. Making it one required physical theory, a new manufacturing process and circuits that did not yet exist, and few individuals working alone could have supplied all three.",
+    "The circuit was as difficult as the tube. A telephone line carries speech in both directions, but a tube amplifies in only one. The so-called 22-type repeater used two amplifiers, and separated the directions by balancing each line section against an artificial network that imitated its impedance. Any mismatch allowed amplified speech to leak from one amplifier into the other, which set up echo and, at high gain, a sustained howl known as singing. The gain available was therefore set by the regularity of the line and not by the power of the tube. Loading coils were found to be a hidden source of irregularity: lightning surges permanently magnetised their iron cores and altered their inductance. New coils with air gaps in their cores had to be designed before the transcontinental line could work [1, 3]."
+   ]
+  },
+  {
+   "heading": "New York to San Francisco: an engineering audit",
+   "blocks": [
+    "The ceremony of 25 January 1915, when Alexander Graham Bell in New York spoke to Thomas Watson in San Francisco, was the public opening of a line that had already been tested. Theodore Vail, the president of AT&T, had spoken over the whole distance on 29 July 1914 [3]. The timing was determined by the Panama-Pacific Exposition. Vail had promised its organisers in 1909, after consulting Carty and before any suitable repeater existed, that the company would attempt the connection [3].",
+    "The physical plant was immense. A company publication of 1915 described 130,000 poles across thirteen states and four hard-drawn copper wires, each 0.165 inch in diameter and weighing 435 pounds per mile [4]. The total is easily checked: 4 × 3,400 × 435 = 5,916,000 pounds, against the published 5,920,000, or 2,960 short tons. The four wires made two ordinary circuits and a third, the phantom, obtained by using each pair as one side of a further circuit [4]. Nearly three thousand tons of copper thus yielded three simultaneous conversations, although the same wires also carried telegraph signals.",
+    {
+     "table": {
+      "caption": "Performance of the New York to San Francisco circuit before and after the loading coils were removed [2, 3]",
+      "head": [
+       "Quantity",
+       "Loaded line, 1915, six repeaters",
+       "Unloaded line, 1920, twelve repeaters"
+      ],
+      "rows": [
+       [
+        "Length (miles)",
+        "3,359",
+        "about the same"
+       ],
+       [
+        "Loss of line and apparatus (dB)",
+        "60",
+        "not stated"
+       ],
+       [
+        "Total repeater gain (dB)",
+        "40",
+        "not stated"
+       ],
+       [
+        "Net loss, end to end (dB)",
+        "20",
+        "about 11"
+       ],
+       [
+        "Effective band (hertz)",
+        "about 350 to 1,250",
+        "about twice as wide"
+       ],
+       [
+        "One-way transmission time (seconds)",
+        "0.067",
+        "about 0.02, from the stated 3.5 to 1 increase in velocity"
+       ]
+      ]
+     }
+    },
+    "The first column repays study. The wire alone lost 53 decibels and the terminal and repeater apparatus another 7, a total of 60, which means that without amplification one millionth of the power would have arrived. The repeaters restored 40 decibels, a factor of ten thousand. A net loss of 20 remained, so that the listener received one hundredth of the power sent, and in bad weather the loss of the line approximately doubled, requiring manual adjustment of the repeaters. For the opening weeks there were three repeaters, at Pittsburgh, Omaha and Salt Lake City. Three more were added for flexibility, but the total gain could not be raised, because interaction between the stations had set the limit [3].",
+    "The transmitted band was about 900 hertz wide, roughly a third of what engineers of the 1940s regarded as normal [3]. Speech could be understood, but much of its natural quality was missing. The delay can be predicted from the line constants. With 0.037 henry and 0.0094 microfarad per mile, the velocity is 1 / √(0.037 × 0.0094 × 10⁻⁶), or about 53,600 miles per second, less than a third of the speed of light. The journey of 3,359 miles then takes 0.063 second, close to the reported 0.067. An echo from the far end returned after about an eighth of a second, long enough to be heard as a separate and disturbing sound.",
+    "This was the cost of loading. Comparative tests between New York and Denver in September 1915, only eight months after the opening, showed that a line without coils but with six repeaters in place of three had a slightly lower net loss and noticeably better quality. The transcontinental circuits were unloaded in sections by the spring of 1920. The number of repeaters doubled, the net loss fell to about 11 decibels, the usable band doubled, and the velocity rose about three and a half times [3]. In theory it should have risen from 53,600 to 1 / √(0.0034 × 0.0091 × 10⁻⁶), or about 180,000 miles per second, a ratio of 3.4. Amplification had become so cheap and reliable that it was better to lose power and replace it than to conserve power at the expense of speed. In thin-wire cables the balance fell the other way, and coils and repeaters continued to work together [1]."
+   ]
+  },
+  {
+   "heading": "Universal service and the politics of interconnection",
+   "blocks": [
+    "The engineering programme had a commercial setting that public celebrations left out. When the basic Bell patents expired in 1893 and 1894, independent companies multiplied. By 1902 there were more than 4,000 of them, and by 1907 they operated about 51 per cent of American telephones [11]. The statistics used by Bell engineers agree: at the end of 1907 there were 3,035,000 Bell stations and 3,106,000 belonging to independents, of which only 826,000 could be connected with Bell lines [3]. In 1904 some 60 per cent of cities with populations above 5,000 had two exchanges that were usually unable to call one another [11].",
+    "Long distance was the one service that the independents could not readily match, and Carty's memorandum of April 1909 is explicit about its strategic use. The Pupin patent, he noted, had nine years left to run. The sooner loading was perfected for the heaviest wire, the longer the company would have what he called a monopoly of such circuits, and it could use that influence and prestige to \"make successful headway against competing companies and entrench ourselves\" before the patent expired. He added that whoever controlled a good repeater would have a dominating influence over wireless telephony as well [3]. The document does not show that the research was insincere. It shows that technical progress and market defence were, for its sponsors, the same project.",
+    "Vail expressed the goal in the slogan \"One Policy, One System, Universal Service\", which he used from 1907. Its original meaning is disputed. Many later writers read it as a promise of a telephone for every household. The historian Milton Mueller argues that Vail meant something narrower, namely a single interconnected system in place of dual service, and that the social meaning was read back into the phrase much later [12]. On this interpretation, competition had already done a good deal to spread the telephone. Average Bell rental rates in contested markets fell sharply after 1893, and the spread of telephones accelerated while the two systems were rivals [11].",
+    "Antitrust pressure produced a settlement. In a letter of 19 December 1913 Nathan Kingsbury, a vice-president of AT&T, undertook that the company would dispose of its controlling interest in Western Union, would give independent exchanges long-distance connection on certain conditions, and would not buy competitors if the Interstate Commerce Commission objected. The commitment did not require local interconnection between rival exchanges in the same town, nor connection with independent long-distance carriers [10]. It therefore left the most valuable part of the network under Bell control.",
+    "Its later history was less restrictive than its text. After the Willis Graham Act of 1921 gave the Commission power to approve mergers, the regulator allowed 271 of the 274 purchases that AT&T proposed up to 1934 [10]. The independents' share fell to 21 per cent, almost all of them connected to Bell long lines [11]. The outcome was a regulated private monopoly in which profits from an integrated system paid for unusually ambitious research, and in which customers had few alternatives. Whether the first fact justified the second would be argued until the system was broken up."
+   ]
+  },
+  {
+   "heading": "Across the Atlantic by long-wave radio",
+   "blocks": [
+    "In 1915, soon after the transcontinental opening, Bell engineers used large banks of tubes at the Navy station at Arlington, Virginia, to send speech to Paris and Honolulu [7]. The demonstration went one way only, and a commercial link required much more: enough power to exceed atmospheric noise, a narrow band, and a means of joining a radio path to two national wire networks. A further twelve years were needed.",
+    "Commercial service between London and New York opened in January 1927 [6]. Speech left America from Rocky Point on Long Island and England from the Post Office station at Rugby. The American receiver was at Houlton in Maine and the British receiver was moved to Cupar in Scotland, since a northerly site reduced static. The frequency was about 60,000 hertz, equivalent to a wavelength of 5,000 metres. At such wavelengths the usable spectrum is extremely narrow, so the engineers borrowed a method from wire carrier systems. In ordinary amplitude modulation more than two thirds of the power is in a carrier wave that conveys no information, and the message is duplicated in two sidebands. By suppressing the carrier and one sideband they made every radiated watt useful. The final stage at Rocky Point, with up to 35 large tubes in parallel, delivered over 200 kilowatts, which O. B. Blackwell reckoned was worth something over six times that amount in ordinary transmission [5].",
+    {
+     "eq": "P(DSB) / P(SSB) = (Pc + 2 · Ps) / Ps = (4 + 1 + 1) / 1 = 6",
+     "where": "at full modulation by a single tone the carrier power Pc is four times the power Ps of each sideband, so a conventional double-sideband transmitter must radiate six times the power for the same useful sideband"
+    },
+    "Geography did as much as electronics. The directional receiving antenna, made of pole lines about three miles long, was estimated to be worth a hundredfold increase in transmitter power, and the choice of Houlton instead of a site near New York another fiftyfold: together 5,000 times. Because the two directions shared one frequency and were joined to two-wire telephone lines at each end, the loop could have oscillated across the whole ocean. Voice-operated relays prevented this by enabling only one direction at a time, with an artificial delay of two hundredths of a second to give the relays time to act before the first syllable arrived [5].",
+    "The commercial record is sobering. The charge was $75 for three minutes and $25 for each further minute, and at first the channel was open for only four and a half hours a day. In the first year something over 2,300 connections were made. Traffic declined after an initial period of curiosity and recovered in the autumn. Nearly half of the calls appeared to be social; among business users, banks and brokers were the most frequent. Two operators in each city could handle the calls, but the six radio stations and control points needed 35 to 40 people [6]. If each connection had produced only the minimum charge, receipts would have been about 2,300 × 75, or $172,500, before the cost of building and running two high-power stations. In March 1928 the New York to London rate was cut to $45 [6].",
+    "Two weaknesses remained. The first was privacy. Ordinary broadcast sets could not receive the signals, but a purpose-built receiver could easily pick up one side of a call. K. W. Waterson of AT&T thought that this had deterred some business, and a privacy system was being prepared [5, 6]. The second was reliability. Short-wave circuits, opened from 1928, cost about half as much as long-wave ones for comparable quality, and by the beginning of 1939 there were about 170 important long-distance short-wave circuits in the world, five of them between the United States and Europe. They depended, however, on reflection from the ionosphere, and failed during magnetic disturbances, particularly near the maximum of the eleven-year sunspot cycle [7]."
+   ]
+  },
+  {
+   "heading": "Evidence, credit and the cable that was not laid",
+   "blocks": [
+    "Much of what is known about this period comes from the Bell System itself. The best technical account, Shaw's long article of 1944, was written by a participant to mark the retirement of Jewett, and it quotes internal documents that outsiders could not see [3]. Its measurements are specific and consistent with the independent calculations above. Its judgements on people need more caution. It presents the vacuum-tube repeater as the product of organised teamwork led by the company, a view that suited an institution whose public case for monopoly rested on the fruits of its laboratories.",
+    "Credit for loading is the clearest dispute. Heaviside supplied the principle, Campbell the first demonstrated loaded cable and the fuller design theory, and Pupin the earlier claim accepted by the patent examiners. The company's own historians called the invention independent and simultaneous [2]. Later scholarship has tended to raise Campbell's standing, noting that AT&T removed tables and graphs of coil values from his application and that the formula in Pupin's patent was the less accurate of the two [9]. Since AT&T owned Campbell's work and had bought Pupin's, it had little reason to press the point in public. A patent decision settles ownership; it does not settle historical importance.",
+    "The word \"first\" also needs qualification. The call of January 1915 was the first public one across the continent, but not the first. Nor was the line a permanently connected circuit waiting for customers: it was assembled by switching at two or three intermediate points when required [3]. Similarly, the service of 1927 was preceded by the experiments of 1915. These distinctions do not diminish the achievement. They separate laboratory possibility, public demonstration and routine service, which in telephony were often years apart.",
+    "A project that failed gives a final perspective. By 1928 AT&T was planning a telephone cable from Newfoundland to Ireland without submerged amplifiers. It was to be loaded along its whole length with a magnetic alloy and operated with a loss of 165 decibels. A 20-mile sample was made in Germany in 1930, laid in 2,500 fathoms in the Bay of Biscay, recovered and tested successfully. The system would have cost about $15,000,000 and carried one conversation. The depression postponed it, and improvements in radio made it uneconomic [7]. In 1942 Oliver Buckley of Bell Laboratories described its proposed successor: two cables, one for each direction, with vacuum-tube repeaters built into them every 42 miles and designed to lie undisturbed on the seabed for twenty years [7]. The logic was that of 1920 applied to the ocean floor. Instead of making the line lose less, engineers would amplify more often. The remaining question was whether a tube could be trusted where nobody could replace it."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Attenuation",
+   "def": "The progressive loss of signal power along a line or radio path, normally expressed in decibels."
+  },
+  {
+   "term": "Characteristic impedance",
+   "def": "The ratio of voltage to current in a wave travelling along a uniform line, equal to about the square root of L/C when losses are small."
+  },
+  {
+   "term": "Inductive loading",
+   "def": "The deliberate addition of inductance to a line, by coils at intervals or by continuous magnetic wrapping, to reduce and equalise attenuation."
+  },
+  {
+   "term": "Cut-off frequency",
+   "def": "The frequency above which a coil-loaded line effectively stops transmitting, set by the size and spacing of the coils and the capacitance of the line."
+  },
+  {
+   "term": "Repeater",
+   "def": "An amplifier inserted in a telephone circuit to restore power lost in the preceding section."
+  },
+  {
+   "term": "Singing",
+   "def": "Sustained oscillation in a two-way amplified circuit when leakage between the two directions is great enough to feed the amplifiers with their own output."
+  },
+  {
+   "term": "Phantom circuit",
+   "def": "A third telephone circuit obtained from two pairs of wires by using each pair as one conductor of the additional circuit."
+  },
+  {
+   "term": "Single-sideband transmission",
+   "def": "A form of amplitude modulation in which the carrier and one of the two duplicate sidebands are suppressed to save power and spectrum."
+  },
+  {
+   "term": "Dual service",
+   "def": "The situation in American towns about 1900 in which two competing, unconnected telephone exchanges served the same area."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why were the loading coils removed from the New York to San Francisco line by 1920?",
+   "a": "More vacuum-tube repeaters on an unloaded line gave higher velocity, a wider band and less disturbing echo",
+   "wrong": [
+    "The Pupin patent had expired and the coils had to be returned",
+    "The coils had been destroyed by salt deposits near Great Salt Lake",
+    "Unloaded copper wire has a lower attenuation per mile than loaded wire"
+   ],
+   "why": "Loading reduced attenuation but slowed the signal and cut off high frequencies. Once amplification was cheap and dependable, the extra loss of an unloaded line could simply be made good."
+  },
+  {
+   "q": "What did Harold Arnold identify as the cause of the blue haze in de Forest's Audion?",
+   "a": "Ionisation of residual gas in the tube",
+   "wrong": [
+    "Overheating of the glass envelope",
+    "Impurities in the copper grid",
+    "Stray current from the loading coils"
+   ],
+   "why": "The medium vacuum left enough gas to ionise at telephone signal levels. Arnold's remedy was a much higher vacuum."
+  },
+  {
+   "q": "At full modulation by a single tone, why is a single-sideband signal worth about six times its power in conventional transmission?",
+   "a": "The carrier takes two thirds of the power and the remaining third is divided between two duplicate sidebands",
+   "wrong": [
+    "Long waves lose only one sixth as much power as short waves",
+    "The receiving antenna was six times as long as the transmitter's wavelength",
+    "Six stations shared the transmission between them"
+   ],
+   "why": "With the carrier at four units and each sideband at one, only one of six units is needed to convey the message."
+  },
+  {
+   "q": "Which obligation was not part of the Kingsbury Commitment of 1913?",
+   "a": "Connecting competing local exchanges in the same town with each other",
+   "wrong": [
+    "Disposing of the controlling interest in Western Union",
+    "Offering long-distance connection to independent exchanges on certain conditions",
+    "Refraining from acquisitions to which the Interstate Commerce Commission objected"
+   ],
+   "why": "The commitment concerned access to Bell long-distance lines. It left rival local systems unconnected and did not cover independent long-distance carriers."
+  }
+ ],
+ "discussion": [
+  "Carty presented the repeater programme both as a route to universal telephony and as a way to entrench the company against competitors. Does the second motive change how the achievement should be judged?",
+  "Loading was indispensable in 1911 and removed from the most famous line by 1920. What does this suggest about calling any single invention the key to long-distance telephony?",
+  "Would a competitive industry of about 1907, with roughly equal Bell and independent shares, have been likely to build a transcontinental line by 1915? What evidence would help to answer the question?"
+ ],
+ "sources": [
+  {
+   "title": "Development and Application of Loading for Telephone Circuits (T. Shaw and W. Fondiller, April 1926)",
+   "publisher": "Bell System Technical Journal, via Internet Archive",
+   "url": "https://archive.org/details/bstj5-2-221"
+  },
+  {
+   "title": "The Evolution of Inductive Loading for Bell System Telephone Facilities (T. Shaw, January 1951)",
+   "publisher": "Bell System Technical Journal, via Internet Archive",
+   "url": "https://archive.org/details/bstj30-1-149"
+  },
+  {
+   "title": "The Conquest of Distance by Wire Telephony (T. Shaw, October 1944), with the text of J. J. Carty's 1909 memorandum",
+   "publisher": "Bell System Technical Journal, via Internet Archive",
+   "url": "https://archive.org/details/bstj23-4-337"
+  },
+  {
+   "title": "The Story of a Great Achievement: Telephone Communication from Coast to Coast (1915)",
+   "publisher": "American Telephone and Telegraph Company, via Internet Archive",
+   "url": "https://archive.org/details/storyofgreatachi00amerrich"
+  },
+  {
+   "title": "Transatlantic Telephony: The Technical Problem (O. B. Blackwell, April 1928)",
+   "publisher": "Bell System Technical Journal, via Internet Archive",
+   "url": "https://archive.org/details/bstj7-2-168"
+  },
+  {
+   "title": "Transatlantic Telephony: Service and Operating Features (K. W. Waterson, April 1928)",
+   "publisher": "Bell System Technical Journal, via Internet Archive",
+   "url": "https://archive.org/details/bstj7-2-187"
+  },
+  {
+   "title": "The Future of Transoceanic Telephony (O. E. Buckley, June 1942)",
+   "publisher": "Bell System Technical Journal, via Internet Archive",
+   "url": "https://archive.org/details/bstj21-1-1"
+  },
+  {
+   "title": "Recent Trends in Toll Transmission in the United States (E. H. Colpitts, April 1937)",
+   "publisher": "Bell System Technical Journal, via Internet Archive",
+   "url": "https://archive.org/details/bstj16-2-119"
+  },
+  {
+   "title": "Loading coil",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Loading_coil"
+  },
+  {
+   "title": "Kingsbury Commitment",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kingsbury_Commitment"
+  },
+  {
+   "title": "Local Telephone Service: A Complex Dance of Technology, Regulation and Competition (I. Vogelsang and G. Woroch)",
+   "publisher": "University of California, Berkeley",
+   "url": "https://eml.berkeley.edu/~woroch/dance.pdf"
+  },
+  {
+   "title": "Universal service",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Universal_service"
+  }
+ ]
+}

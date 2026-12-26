@@ -1,0 +1,340 @@
+{
+ "n": 14,
+ "title": "Repeaters, Orbits and Glass: The Engineering of Intercontinental Telephony since 1947",
+ "when": "1947 – today",
+ "abstract": "Three technologies have carried most telephone calls between continents since the middle of the twentieth century: coaxial cables with submerged amplifiers, communications satellites and optical fibres. This chapter compares them as solutions to one problem, that of supplying gain, bandwidth and reliability in places where equipment cannot be repaired. It uses the published engineering papers on TAT-1 and Telstar to reconstruct a reliability target and a radio link budget, and explains why the designers of 1956 rejected the transistor in favour of a vacuum tube conceived in the 1930s. It then follows the argument of Kao and Hockham that the opacity of glass was a matter of chemistry and not of physics, and shows how low-loss fibre, optical amplification and wavelength multiplexing reversed the brief cost advantage of the satellite. The closing sections examine delay, faults and disputes over credit, including the conventional opposition between private and public enterprise. The conclusion is that reliability, more often than novelty, decided which system was built.",
+ "sections": [
+  {
+   "heading": "Gain where nobody can go",
+   "blocks": [
+    "By the end of the 1940s telephone engineers had mastered distance on land. Amplifiers in buildings every few tens of miles restored whatever a line had lost, and a failed part could be changed by a technician within hours. The ocean removed that convenience. Radio had joined North America and Europe since 1927, and improvements in short-wave working had helped to postpone an earlier plan for a cable that would have carried one conversation without amplifiers [1]. But radio circuits varied with the state of the upper atmosphere, and the frequencies suited to long distances were few. A cable would escape both limits if it could carry its own amplifiers across the seabed.",
+    "The requirement can be stated numerically. The main section of the first transatlantic telephone cable, between Oban in Scotland and Clarenville in Newfoundland, was roughly 1,950 nautical miles long. At its highest working frequency, 164 kilohertz, its total loss was about 3,200 decibels [1]. A loss of this size has no everyday equivalent. It means that the power would fall by a factor of ten 320 times in succession, so that without amplification literally nothing of the signal would emerge. No increase of transmitter power could help. The only solution was to place gain along the route and to recover the signal before it sank into the thermal noise of the cable.",
+    "Bell Laboratories had meanwhile produced a new kind of amplifier. On 16 December 1947 John Bardeen and Walter Brattain made a slab of germanium with two closely spaced gold contacts amplify a signal, in a group organised by William Shockley to find replacements for the vacuum tubes and electromechanical switches of the telephone system. The device was demonstrated within the company on 23 December and announced publicly on 30 June 1948 [7]. It was small, used little power and needed no heated filament. These were precisely the qualities wanted at the bottom of the sea. Yet the cable opened in 1956 contained no transistors, and the reasons are among the most instructive in the history of engineering judgement."
+   ]
+  },
+  {
+   "heading": "TAT-1: conservatism as a design method",
+   "blocks": [
+    "The system was a joint undertaking of the American Telephone and Telegraph Company, the British Post Office and the Canadian Overseas Telecommunication Corporation. A contract was signed on 27 November 1953 and service began on 25 September 1956, nearly ten weeks ahead of the target. It provided 29 telephone circuits between London and New York, six between London and Montreal, and one shared circuit divided into telegraph and other narrow channels [1].",
+    "Two national design traditions had to be reconciled. British experience came from shallow seas crossed by fishing fleets, where a single cable carrying both directions in separate frequency bands limited the exposure to damage. The repeaters could be rigid and fairly large. American engineers had aimed at the deep Atlantic from the start. A repeater that stopped the ship while it was handled overboard might cause a cable under tension to twist and kink, so they developed a flexible housing, only slightly thicker than the cable itself, that could pass through the ordinary laying gear. Its narrow interior excluded the filters needed for two-way working and any duplicate components. The consequence was a pair of cables, one for each direction, each with 51 repeaters [1].",
+    "The partners compared the designs in 1952 and divided the work according to evidence. The Bell design was assigned to the ocean crossing, since a similar system between Key West and Havana had run without repeater failure since 1950. The more modern British design was used between Newfoundland and Nova Scotia, where the water was shallow enough for its performance to be observed at lower risk. The authors admitted that the ocean repeater was \"far from modern\" and that its tubes had characteristics typical of the late 1930s, when they had been designed. Its merit, in a phrase used at the time, was \"proven integrity\" [1].",
+    {
+     "table": {
+      "caption": "Two design philosophies within one system: the submarine sections of TAT-1 [1, 2]",
+      "head": [
+       "Feature",
+       "Scotland to Newfoundland",
+       "Newfoundland to Nova Scotia"
+      ],
+      "rows": [
+       [
+        "Designer",
+        "Bell Telephone Laboratories",
+        "British Post Office"
+       ],
+       [
+        "Sea length",
+        "about 1,950 nautical miles",
+        "about 270 nautical miles"
+       ],
+       [
+        "Greatest depth",
+        "about 2,300 fathoms",
+        "about 250 fathoms"
+       ],
+       [
+        "Cables",
+        "two, one for each direction",
+        "one, with a frequency band for each direction"
+       ],
+       [
+        "Repeater housing",
+        "flexible",
+        "rigid"
+       ],
+       [
+        "Top frequency",
+        "164 kHz",
+        "552 kHz"
+       ],
+       [
+        "Tubes under water",
+        "306 in 102 repeaters",
+        "84 in 14 repeaters"
+       ],
+       [
+        "Effect of a single tube failure",
+        "certain failure of the system",
+        "little loss of performance"
+       ]
+      ]
+     }
+    },
+    "The numbers behind the repeater spacing are simple. Fifty-one amplifiers sharing a loss of 3,200 decibels had each to supply about 63 decibels, a power gain of two million, and they lay some 37 nautical miles apart. A wider band would have required closer spacing, since the loss of a coaxial cable rises with frequency, and every additional repeater would have added another set of components that could fail. Bandwidth, spacing and reliability were therefore a single decision. The authors stressed how final it was: for more than two thousand miles the system could not be altered in the slightest once it lay on the ocean floor, so that corrections were possible only at the shore stations [1].",
+    "The delay over the whole circuit was 35 milliseconds each way, short enough for natural conversation provided that echo suppressors were fitted [1]. The operating agreement contained a clause of wider interest. The engineers resolved to settle each technical question on its merits and to put aside considerations of national pride. That the principle had to be written down suggests that it was not taken for granted, but the published division of labour shows that it was largely observed."
+   ]
+  },
+  {
+   "heading": "The arithmetic of trust: 306 tubes for twenty years",
+   "blocks": [
+    "J. O. McNally and his colleagues set out the reliability problem with unusual candour. In domestic radio a life of a few thousand hours was acceptable for a tube, and in telephone buildings a few years. Lifting an ocean cable to replace one repeater might cost several hundred thousand dollars and interrupt service for a long period. The goal was therefore a system in which tubes would cause no failure for perhaps twenty years, although the failure of any one of the 306 would silence it [2].",
+    "The severity of this demand appears when it is converted to a rate. Suppose that failures occur at random and that the designers will accept an even chance of one tube failure in twenty years. This is an illustrative criterion and not one that they published.",
+    {
+     "eq": "P = e^(-N · λ · t);   λ = ln 2 / (306 × 20) ≈ 1.13 × 10⁻⁴ per year",
+     "where": "P is the probability that no tube fails, N the number of tubes in series, t the service time in years and λ the failure rate of one tube; P is set at 0.5"
+    },
+    "Each tube would need an average rate of about one failure in 8,800 years, or roughly 13 failures in a thousand million hours. No test of practicable length could demonstrate such a figure directly. What the laboratories could do was to find each mechanism of deterioration and remove it. Development had begun in 1933. The engineers chose a low cathode temperature, low voltages and small currents, together with generous spacing between electrodes to prevent short circuits, and accepted poor amplification in exchange. Experimental tubes left running through the war provided data that no later programme could have bought: after 17 years the average transconductance of one group was still 80 per cent of its initial value [2].",
+    "Production was organised around suspicion. Operators wore nylon smocks and special gloves to keep lint and perspiration out of the assemblies. Fewer than a quarter of the glass bulbs purchased for the cable passed inspection. Every tube was run for 5,000 hours and measured six times, and if one member of a batch of 28 looked doubtful the whole batch was excluded. Although about 98 per cent would have met ordinary commercial limits, only one tube in seven was approved for the sea. About half a million items of test data were recorded on punched cards [2].",
+    "The transistor of the early 1950s could offer nothing comparable. It was not shown to be bad. It was simply unproven, and there was no way to compress twenty years of experience into three. The British solution to the same problem was different and equally rational. With two strings of tubes in parallel, almost any single failure did little harm, and five random failures would give only slightly more than an even chance of losing the system [2]. One tradition bought reliability through the perfection of parts and the other through redundancy. The distinction has remained fundamental in the design of spacecraft, aircraft and data networks."
+   ]
+  },
+  {
+   "heading": "More conversations from the same copper",
+   "blocks": [
+    "With the investment fixed on the seabed, extra capacity had to come from the terminals. The first step was to narrow each channel from 4 to 3 kilohertz, which raised the total from 36 to 48. The second exploited the structure of conversation. Measurements on working circuits found that a talker activated a channel for only about 40 per cent of the time, because people listen, pause and hesitate, while separate channels were provided for the two directions. Time assignment speech interpolation, or TASI, introduced on TAT-1 in June 1960, gave a channel to a talker only while there was speech to send [3].",
+    "The gain depends on statistics. Two talkers sharing one channel would collide constantly. When 72 share 36 channels, the mean number speaking at once is 72 × 0.4, or 28.8, and the standard deviation, on the assumption of independence, is √(72 × 0.4 × 0.6), or 4.2. The capacity of 36 therefore lies about 1.7 standard deviations above the mean, and demand exceeds it only occasionally and briefly. Tests indicated that losing 0.5 per cent of speech was hardly noticeable. The equipment needed 17 milliseconds to connect a talker to a channel, which clipped the beginning of some utterances, and kept one additional channel for control messages [3].",
+    "TASI is important beyond its own field. It replaced a circuit reserved for the duration of a call by a shared resource assigned on demand, using signalling, statistical estimation and a tolerable probability of loss. Packet networks would later apply a similar principle to data. In 1960 its justification was purely economic: expensive electronics on land were still cheaper than another cable. The authors observed that it suited undersea routes far better than the domestic network, with its many branches and alternative paths [3]."
+   ]
+  },
+  {
+   "heading": "Telstar: a microwave relay in orbit",
+   "blocks": [
+    "A satellite offered another way of placing an amplifier between continents. Arthur C. Clarke had proposed relay stations in 24-hour orbits in Wireless World in 1945, although a NASA history judges that the article had little lasting effect. John Pierce of Bell Laboratories was among the first to compare the technical and financial possibilities, in 1954 and 1955 [6]. Microwaves, already used on land in chains of towers, travel in straight lines and pass through the ionosphere. They need only a relay high enough to be seen from both shores.",
+    "Telstar was an AT&T satellite launched by NASA, which was reimbursed for its costs. It was a sphere 34 inches in diameter, weighing about 170 pounds. The available Delta rocket could not place that mass in a high circular orbit, so it was given an elliptical one between about 514 and 3,051 nautical miles, with a period of 158 minutes. Soon after the launch of July 1962 there were three or four usable passes across the Atlantic a day, each lasting 10 to 20 minutes, and at the most favourable season four or five of 20 to 40 minutes [4]. A commercial service using such orbits would have required a fleet of satellites and tracking antennas at every station.",
+    "The radio link was the central difficulty, because Telstar transmitted only 2 watts and spread them almost equally in all directions. The loss between two points in free space follows from the spreading of the wave.",
+    {
+     "eq": "L = 32.4 + 20 · log₁₀(d) + 20 · log₁₀(f)",
+     "where": "L is the free-space path loss in decibels between isotropic antennas, d the distance in kilometres and f the frequency in megahertz"
+    },
+    "At the design range of 5,000 nautical miles, or 9,260 kilometres, and a downward frequency of 4,170 megahertz, the loss is 32.4 + 79.3 + 72.4, or 184 decibels, in agreement with the published budget. A transmitted power of 33 decibels above a milliwatt, minus 184, plus 58 for the gain of the ground antenna, leaves -93, or half a millionth of a millionth of a watt. The noise of the receiving system in a band of 25 megahertz was -108, so the signal exceeded it by only 15 decibels [4]. This margin explains the scale of the station at Andover in Maine: a horn antenna with an opening of 3,600 square feet, and a maser amplifier cooled by liquid helium to keep the noise temperature near 32 kelvin.",
+    "Telstar also carried instruments to measure radiation, and became an example of what they recorded. On 9 July 1962, the day before the launch, the United States had exploded a nuclear weapon at high altitude. The engineers attributed a large part of the energetic electrons in the inner Van Allen belt to this test. Transistors in the command decoders received roughly a hundred times the expected dose rate. Commands failed on 23 and 24 November 1962. By analysing the damaged circuit in the laboratory and devising distorted command pulses to bypass the weakest stages, the team restored control in December and normal operation by 3 January 1963. The system failed again in February [5]."
+   ]
+  },
+  {
+   "heading": "The geostationary interval and the price of delay",
+   "blocks": [
+    "The operational answer was a much higher orbit. At an altitude of 35,786 kilometres above the equator a satellite keeps pace with the turning Earth and appears fixed, so that ordinary directional antennas and continuous service become possible. NASA contracted with Hughes Aircraft for Syncom in 1961, and the resulting satellites were operating by 1964. Early Bird, launched for the Communications Satellite Corporation on 6 April 1965, was the first commercial communications satellite. NASA's historian estimates that it offered about ten times the capacity of a submarine telephone cable at roughly one tenth of the price [6].",
+    "The penalty was time. The path up and down is at least 2 × 35,786, or 71,572 kilometres, which light covers in 0.24 second. A remark and its reply therefore need at least 0.48 second in transit, before any delay in the ground network. TAT-1, by comparison, added 0.07 second for the double journey. Delay of the satellite kind disturbs the subtle timing by which speakers take turns, and it makes the reflection of a voice from the distant end clearly audible. Better echo control could remove the second problem but not the first, which is set by geometry and the speed of light.",
+    "Politics shaped the industry as strongly as orbital mechanics. The Communications Satellite Act of 1962 created a new corporation with $200 million of capital and did not leave the field to AT&T, which had paid for Telstar. An international organisation, later known as Intelsat, was established by agreements signed on 20 August 1964. Over the following decades the cost of a satellite circuit fell from almost $100,000 to a few thousand dollars, and hundreds of thousands of circuits were in use [6]. For many countries without access to a cable, the satellite was the first reliable telephone link with the rest of the world."
+   ]
+  },
+  {
+   "heading": "Glass: from an impurity problem to a transmission medium",
+   "blocks": [
+    "Light had obvious attractions as a carrier, because its frequency is so high that even a small fractional bandwidth is enormous. An optical fibre guides it by total internal reflection. The core has a slightly higher refractive index than the surrounding cladding, and rays that strike the boundary at a shallow angle are returned. The difference may be very small. In a typical telecommunications fibre the indices are about 1.4475 and 1.444, which gives a numerical aperture of √(1.4475² - 1.444²), or 0.10, and a maximum acceptance angle of about 6 degrees. A core of 8 to 10 micrometres then supports a single mode of propagation, so that pulses are not spread by paths of different length [9].",
+    "The obstacle was loss. In the early 1960s good glass attenuated light by 1,000 decibels per kilometre or more. Charles Kao, working at Standard Telecommunication Laboratories in England, collected samples from manufacturers and separated the possible causes. With George Hockham he argued in a paper of July 1966 that the loss was due mainly to impurities and not to scattering inherent in the material, and that a figure below 20 decibels per kilometre was attainable [8]. The threshold was chosen for a practical reason. At 20 decibels per kilometre one per cent of the light survives after a kilometre, which could make a system with repeaters at that kind of spacing competitive with copper.",
+    "The proposal was a prediction about materials that did not yet exist, and it met with doubt. Kao found more interest in Japan than at Bell Laboratories in 1966. In 1969 he and M. W. Jones measured an intrinsic loss of 4 decibels per kilometre in bulk fused silica, which strengthened the case considerably [8]. In 1970 a group at Corning made a titanium-doped silica fibre with a loss of 17 decibels per kilometre, and within a few years a germanium-doped one with 4 [9].",
+    {
+     "table": {
+      "caption": "Falling attenuation and the distance after which one per cent of the light remains (a loss of 20 dB); distances calculated from the stated losses [8, 9]",
+      "head": [
+       "Material or fibre",
+       "Loss (dB per km)",
+       "Distance for 20 dB"
+      ],
+      "rows": [
+       [
+        "Good glass, early 1960s",
+        "about 1,000",
+        "20 metres"
+       ],
+       [
+        "Kao and Hockham's target, 1966",
+        "20",
+        "1 km"
+       ],
+       [
+        "Corning fibre, 1970",
+        "17",
+        "1.2 km"
+       ],
+       [
+        "Corning germanium-doped fibre, early 1970s",
+        "4",
+        "5 km"
+       ],
+       [
+        "Silica near 1,550 nm, typical low value",
+        "0.2",
+        "100 km"
+       ],
+       [
+        "Research record cited in 2017",
+        "0.1419",
+        "141 km"
+       ]
+      ]
+     }
+    },
+    "The remaining loss is close to a physical floor. In a very good modern fibre, Rayleigh scattering from microscopic density variations frozen into the glass accounts for about 0.12 decibel per kilometre, infrared absorption for 0.015 and residual impurities for less than 0.005 [9]. Scattering falls steeply as wavelength increases, while infrared absorption rises, and their crossing determines why long systems operate near 1,550 nanometres. Kao's diagnosis was therefore confirmed in the strongest sense: once the chemistry had been solved, only the physics was left."
+   ]
+  },
+  {
+   "heading": "TAT-8 and the reversal of satellite economics",
+   "blocks": [
+    "TAT-8, built by AT&T, British Telecom and France Télécom and opened in 1988, was the first transatlantic optical cable. It had two working pairs of fibres, each carrying 280 megabits per second, and equipment housings about 40 kilometres apart in which the light was converted to electricity, regenerated and sent on. The initial cost was $335 million, and the quoted capacity was about 40,000 telephone circuits [10]. A simple check shows how that number arose. At the standard rate of 64 kilobits per second for each voice channel, 560 megabits would carry only 8,750 calls. The larger figure implies compression and speech interpolation of between four and five to one, the digital descendants of TASI.",
+    "Cost per circuit tells the story of the period. TAT-1 is variously estimated at $30 million to $50 million for 36 circuits, or around a million dollars each [6]. TAT-8 cost about $8,400 for each quoted circuit, without any correction for three decades of inflation, which would widen the difference further. NASA's own account states that the first optical cable ended the price advantage of satellites [6]. It also had about one eighth of their delay: light travels at some 200,000 kilometres per second in glass, so that a route of 6,000 kilometres takes 0.06 second for the double journey [9]. Forecasts that the capacity would last a decade or more proved wrong, since TAT-8 was full within about 18 months [10].",
+    "Two later inventions removed the electronic bottleneck in the repeater. The erbium-doped fibre amplifier was demonstrated in 1986 and 1987 by groups at the University of Southampton and Bell Laboratories, and entered submarine service in 1995 [9, 12]. A short length of glass containing erbium ions is pumped by a laser and amplifies light near 1,550 nanometres directly by stimulated emission. Because it does not decode the signal, it is indifferent to data rate and can amplify many wavelengths at once. A cable equipped in this way can be upgraded by replacing the terminals on land. TAT-8, whose submerged regenerators were tied to one bit rate, could not be improved to the same extent and was retired in 2002 [10].",
+    "The optical amplifier did not abolish the older constraints. It still has to be powered from the land, by a direct current sent along a conductor in the cable. The current is held constant while the voltage at the shore stations is commonly between 3,000 and 15,000 volts [12]. The available power is shared among all the amplifiers, which limits how many pairs of fibres can be served. Each amplifier also adds noise of its own through spontaneous emission, and the noise accumulates from one end to the other. A modern designer balances span length, optical power, noise and electrical supply in much the same way as the designers of TAT-1 balanced loss, tube life and cable voltage. Minimum design life has moved only from 20 years to 25 [1, 11].",
+    "The result is a change of scale. The Marea cable between Virginia and Spain is credited with a potential 224 terabits per second [11], about 400,000 times the working rate of TAT-8. Telephone traffic is now a negligible fraction of the total, and the investors have changed accordingly. Consortia of national telephone administrations have given way in large part to private operators, and above all to content companies such as Google, Meta, Microsoft and Amazon [11]."
+   ]
+  },
+  {
+   "heading": "Faults, vulnerability and contested credit",
+   "blocks": [
+    "More than 1.5 million kilometres of submarine cable were believed to be in service in early 2026. On average about 200 faults occur each year, and some two thirds result from fishing and dragged anchors [11]. The danger is thus concentrated in shallow water. Systematic burial from about 1980 reduced it substantially: one study puts the rate at 3.7 faults per 1,000 kilometres per year between 1959 and 1979 and 0.44 after 1985 [12]. Sharks receive far more attention than they deserve. An experimental cable laid off the Canary Islands in 1985 was attacked, and shielding was subsequently developed [10], but the industry recorded no faults caused by fish between 2007 and 2014 [11].",
+    "A repair is still recognisably a Victorian operation. Electrical or optical reflections measured from the shore locate the break. A ship drags a grapnel to cut and raise the cable, a new length is spliced in, and the surplus is laid in a loop on the seabed [12]. Traffic usually continues by other routes. Exposure is therefore a matter of topology: a region served by many cables may not notice a break, while an island with one can be isolated for as long as the ship takes to arrive.",
+    "The statement that cables carry about 99 per cent of intercontinental data [12] deserves a caution. It is widely repeated, the underlying measurements are seldom described, and capacity is easily confused with traffic. The more precise claim that satellites provided about 0.37 per cent of United States international capacity rests on filings with the Federal Communications Commission [11]. The two are compatible, but they do not measure the same thing.",
+    "Credit is disputed throughout this history. Kao's share of the Nobel Prize in Physics in 2009 recognised the argument and the campaign that made low-loss fibre a goal, but it did not honour the Corning group that first reached it. The paper of 1966 had two authors, and earlier work on optical waveguides at the same laboratory had been led by Antoni Karbowiak [8]. On satellites, one interpretation holds that private enterprise had shown the way with Telstar and that government diverted the benefits to a new monopoly. Another emphasises that the launchers, the geostationary programme and much of the risk were public. The evidence supports elements of both, since Telstar itself was a private satellite that could not have flown without a public rocket [6].",
+    "The history also cautions against treating the newest technology as the natural successor of the one before. In 1956 the correct choice was an obsolescent tube with a long record. In 1965 the satellite seemed likely to make ocean cables a minor auxiliary, and by 1990 the relation had been reversed. In each case the decision depended on a combination of capacity, delay, cost and confidence, and confidence was usually the most expensive to acquire."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Submerged repeater",
+   "def": "An amplifier built into a submarine cable and supplied with power from the shore through the cable's own conductor."
+  },
+  {
+   "term": "Redundancy",
+   "def": "The provision of duplicate elements so that the failure of one does not cause the failure of the system."
+  },
+  {
+   "term": "Time assignment speech interpolation (TASI)",
+   "def": "A method of sharing channels among a larger number of calls by assigning a channel to a talker only while speech is present."
+  },
+  {
+   "term": "Free-space path loss",
+   "def": "The reduction in received radio power caused by the spreading of a wave with distance, expressed in decibels between ideal isotropic antennas."
+  },
+  {
+   "term": "Geostationary orbit",
+   "def": "A circular orbit 35,786 kilometres above the equator in which a satellite appears stationary from the ground."
+  },
+  {
+   "term": "Total internal reflection",
+   "def": "The complete reflection of light at the boundary with a medium of lower refractive index when it strikes at a sufficiently shallow angle."
+  },
+  {
+   "term": "Rayleigh scattering",
+   "def": "Scattering of light by density variations much smaller than its wavelength, the principal loss in high-quality silica fibre at telecommunications wavelengths."
+  },
+  {
+   "term": "Erbium-doped fibre amplifier",
+   "def": "A length of optical fibre containing erbium ions that, when pumped by a laser, amplifies signals near 1,550 nanometres without converting them to electricity."
+  },
+  {
+   "term": "Wavelength-division multiplexing",
+   "def": "The transmission of several independent signals through one fibre by giving each a different wavelength of light."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why did the designers of the deep-water section of TAT-1 use vacuum tubes and not transistors?",
+   "a": "Tubes had a long record of life tests, while the endurance of transistors was not yet established",
+   "wrong": [
+    "Transistors could not amplify speech frequencies",
+    "Transistors needed more electrical power than the cable could supply",
+    "The British Post Office owned the patents on the transistor"
+   ],
+   "why": "Any one of 306 tubes could disable the system, and raising a repeater was extremely costly. Evidence of long life mattered more than modern performance."
+  },
+  {
+   "q": "What limited the talking time available on each pass of Telstar?",
+   "a": "Its elliptical orbit kept it visible from both sides of the Atlantic for only minutes at a time",
+   "wrong": [
+    "Its solar cells could not work over the ocean",
+    "The ground stations were licensed for only 20 minutes a day",
+    "Its maser amplifier ran out of liquid helium"
+   ],
+   "why": "The Delta rocket could not lift the satellite to a high circular orbit. Usable passes lasted from about 10 to 40 minutes, depending on the season."
+  },
+  {
+   "q": "What was the central claim of Kao and Hockham in 1966?",
+   "a": "The high loss of glass came mainly from removable impurities, so that less than 20 dB per km was attainable",
+   "wrong": [
+    "Light could be amplified inside a fibre by adding erbium",
+    "Glass fibre with a loss of 0.2 dB per km had already been produced",
+    "Hollow metal tubes would always transmit light better than glass"
+   ],
+   "why": "They separated impurity absorption from intrinsic scattering and set a target that Corning reached in 1970."
+  },
+  {
+   "q": "Why could cables with erbium-doped amplifiers be upgraded more easily than TAT-8?",
+   "a": "Optical amplifiers do not depend on the data rate, so new terminal equipment on land can raise the capacity",
+   "wrong": [
+    "Their repeaters can be raised and exchanged each summer",
+    "Erbium lowers the refractive index of the whole cable",
+    "They use satellites to carry any excess traffic"
+   ],
+   "why": "The regenerators of TAT-8 decoded and rebuilt pulses at a fixed rate. An optical amplifier strengthens any signals within its band."
+  }
+ ],
+ "discussion": [
+  "The Bell and Post Office engineers reached reliability by opposite routes, perfect components and redundancy. In which present-day systems would each approach be the better choice, and why?",
+  "Would international telephony have developed differently if AT&T had been allowed to own and operate a commercial satellite system after Telstar?",
+  "Most intercontinental communication depends on cables that are increasingly owned by a few content companies. Should such cables be regulated in the way that telephone networks once were?"
+ ],
+ "sources": [
+  {
+   "title": "Transatlantic Telephone Cable System: Planning and Over-All Performance (E. T. Mottram, R. J. Halsey, J. W. Emling and R. G. Griffith, January 1957)",
+   "publisher": "Bell System Technical Journal, via Internet Archive",
+   "url": "https://archive.org/details/bstj36-1-7"
+  },
+  {
+   "title": "Electron Tubes for the Transatlantic Cable System (J. O. McNally, G. H. Metson, E. A. Veazie and M. F. Holmes, January 1957)",
+   "publisher": "Bell System Technical Journal, via Internet Archive",
+   "url": "https://archive.org/details/bstj36-1-163"
+  },
+  {
+   "title": "Over-All Characteristics of a TASI System (J. M. Fraser, D. B. Bullock and N. G. Long, July 1962)",
+   "publisher": "Bell System Technical Journal, via Internet Archive",
+   "url": "https://archive.org/details/bstj41-4-1439"
+  },
+  {
+   "title": "The Telstar Satellite System (D. F. Hoth, E. F. O'Neill and I. Welber, July 1963)",
+   "publisher": "Bell System Technical Journal, via Internet Archive",
+   "url": "https://archive.org/details/bstj42-4-765"
+  },
+  {
+   "title": "The Command System Malfunction of the Telstar Satellite (J. S. Mayo and others, July 1963)",
+   "publisher": "Bell System Technical Journal, via Internet Archive",
+   "url": "https://archive.org/details/bstj42-4-1631"
+  },
+  {
+   "title": "Communications Satellites: a short history",
+   "publisher": "NASA",
+   "url": "https://www.nasa.gov/history/communications-satellites"
+  },
+  {
+   "title": "1947: Invention of the Point-Contact Transistor",
+   "publisher": "Computer History Museum",
+   "url": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"
+  },
+  {
+   "title": "Charles K. Kao",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Charles_K._Kao"
+  },
+  {
+   "title": "Optical fiber",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Optical_fiber"
+  },
+  {
+   "title": "TAT-8",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/TAT-8"
+  },
+  {
+   "title": "Submarine Cable Frequently Asked Questions",
+   "publisher": "TeleGeography",
+   "url": "https://www2.telegeography.com/submarine-cable-faqs-frequently-asked-questions"
+  },
+  {
+   "title": "Submarine communications cable",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Submarine_communications_cable"
+  }
+ ]
+}

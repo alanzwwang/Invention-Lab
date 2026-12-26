@@ -60,6 +60,8 @@ Reported by the writers. Nothing here has been confirmed yet.
 - electricity 14: Buffalo power: Adams (1927) gives 15 November 1896, for street railways, not city lighting on the 16th; Neidhofer credits Oerlikon with 50 Hz before AEG.
 - electricity 06: Faraday's published candle lectures were Christmas 1860-61, not 1848; Hertz's waves were about 9.6 m, not "a few metres"; Henry "possibly before Faraday" is unsupported by his 1832 paper.
 - electricity 07: Siemens's 17 January 1867 paper was read in Berlin; Schroeder dates the Royal Society meeting 14 February.
+- telephone 13: implies loading coils stayed essential to the transcontinental line (removed by 1920); first coast-to-coast speech was July 1914; no source found for the $20.70 price.
+- telephone 14: TAT-1 had 35 telephone circuits plus one shared circuit, not 36; Telstar passes lasted about 10-40 minutes, not just 18-20.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -171,3 +173,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - electricity 06: ring turns, flux and resistance are the writer's estimates.
 - electricity 07: 1858 cable voltage (2,000 to 15,000 V); Fontaine's costs come from a poor scan.
 - electricity 08: Sprengel pump limit; Fontaine's lamp totals (poor scan); globe volume and carbon resistivity assumed; Lodygin's prize date (1872 or 1874).
+- telephone 13: savings from loading coils ($700,000 or $7M); Pupin payments rest on Wikipedia.
+- telephone 14: cable fault rates and TAT-8 compression ratio partly inferred; TAT-1 cost differs by source.
+- telephone 15: Lauer and America Calling read only as abstract/publisher page.
+- telephone 16: Greenwald and Van Cleve read as abstract only; robocall totals are estimates; the 1968 wiretap law is uncited.

@@ -1,0 +1,367 @@
+{
+ "n": 16,
+ "title": "Power on the Line: Monopoly, Privacy, Fraud and the Contested Legacy of Alexander Graham Bell",
+ "when": "1880s – today",
+ "abstract": "A telephone network concentrates several kinds of power. Its owner can decide who may connect, what equipment may be used and what the service will cost. Anyone with access to the line can listen to private speech. Anyone who can place calls cheaply can reach millions of strangers. This chapter studies how American institutions responded to each of these powers. It explains the economic argument for a single network and measures the position of the Bell System with census data. It then follows the disputes over attached equipment, the consent decree of 1956 and the division of the company in 1984. Later sections examine wiretapping and the Constitution, fraud made possible by the design of signalling, automated calls, driving while telephoning, and electronic waste. The final sections return to Alexander Graham Bell, whose work on deafness and heredity did serious harm in the judgement of many deaf people, and ask what careful use of his own writings can establish.",
+ "sections": [
+  {
+   "heading": "The economic case for one network",
+   "blocks": [
+    "Most markets are expected to serve customers better when several firms compete. Telephone service seemed for a long time to be an exception, for two separate reasons. The first concerns cost. Poles, ducts, cables and exchanges must be provided before the first call is made, and their cost depends only weakly on the number of customers. When fixed costs dominate, a single supplier can serve a town at a lower average cost than two suppliers who build along the same streets. Economists call this condition natural monopoly.",
+    {
+     "eq": "A = F / q + c",
+     "where": "A is the average cost per subscriber in a year, F is the fixed cost of the network in a year, q is the number of subscribers and c is the additional cost of serving one more."
+    },
+    "An invented town shows the size of the effect. Let the fixed cost be 600,000 dollars a year, the additional cost 10 dollars, and the number of subscribers 20,000. One company has an average cost of 600,000 / 20,000 + 10 = 40 dollars. If two companies build complete networks and each wins half the customers, the average cost of each is 600,000 / 10,000 + 10 = 70 dollars. Competition would have to produce large savings elsewhere to compensate for the duplication.",
+    "The second reason concerns value. A subscriber wants to reach people, and a network with more members reaches more of them. If two networks are not joined, a business must rent two telephones or lose the customers on one. This second argument is often confused with the first, but it has a different remedy. A legal duty to connect rival networks gives every subscriber access to all the others without requiring common ownership. Whether a society chooses monopoly or compulsory interconnection is a political decision, not a consequence of physics.",
+    "Even where the cost argument is sound, it applies only to certain parts of the system. Local lines are expensive to duplicate. The telephone set on a desk is an ordinary manufactured object that many firms can make. Long-distance transmission became progressively cheaper as cables and radio systems carried more channels. The history of regulation in the twentieth century can be read as a gradual discovery that the boundary of the natural monopoly was much narrower than the boundary of the Bell System.",
+    "A monopolist also has a reason to set prices above cost, since its customers have nowhere else to go. The usual response in the United States was regulation. Public commissions controlled rates and conditions while private investors kept ownership. Such control is difficult, because the regulator depends on the company for most of its information about costs. The arrangement can nevertheless extend service to places that a competitive firm would ignore, by allowing the profits of one group of customers to support the charges of another. In the Bell System, revenue from long-distance calls helped to hold down the local charges of households [4]."
+   ]
+  },
+  {
+   "heading": "Measuring the Bell System",
+   "blocks": [
+    "National statistics allow the position of the company to be described without rhetoric. The census series divides telephones into three classes: those of the Bell companies, those of independent companies connected with Bell, and those of independent companies with no connection to it [1].",
+    {
+     "table": {
+      "caption": "Shares of United States telephones by type of company. Percentages are calculated from the census series and may not total 100 because of rounding [1].",
+      "head": [
+       "Year",
+       "Total (millions)",
+       "Bell companies (%)",
+       "Connected independents (%)",
+       "Unconnected independents (%)"
+      ],
+      "rows": [
+       [
+        "1900",
+        "1.4",
+        "61.7",
+        "1.5",
+        "36.9"
+       ],
+       [
+        "1907",
+        "6.1",
+        "49.2",
+        "13.5",
+        "37.3"
+       ],
+       [
+        "1910",
+        "7.6",
+        "51.5",
+        "25.5",
+        "23.0"
+       ],
+       [
+        "1920",
+        "13.3",
+        "65.8",
+        "28.7",
+        "5.5"
+       ],
+       [
+        "1930",
+        "20.1",
+        "79.5",
+        "20.0",
+        "0.5"
+       ],
+       [
+        "1940",
+        "21.9",
+        "83.5",
+        "16.2",
+        "0.3"
+       ],
+       [
+        "1950",
+        "43.0",
+        "85.6",
+        "14.4",
+        "Under 0.1"
+       ],
+       [
+        "1970",
+        "120.2",
+        "83.1",
+        "16.9",
+        "0"
+       ]
+      ]
+     }
+    },
+    "Two processes appear in these figures. Bell first lost its dominance and then recovered it. Around 1907 its companies had slightly less than half of all telephones, although their own numbers rose every year, because independent companies had grown even more quickly. By 1930 the Bell share had returned to four fifths. The other process was the disappearance of isolation. More than a third of telephones in 1907 belonged to systems that could not exchange calls with Bell. By 1930 the proportion was one in two hundred [1].",
+    "The second change was a benefit to users whatever is thought of the first. It also shows why share alone is an incomplete measure of power. An independent company with a connection to Bell could offer its customers the whole country, but it depended on Bell for the long lines that made this possible. In 1956 the American Telephone and Telegraph Company and its associates owned or controlled 98 per cent of long-distance facilities and 85 per cent of local facilities. They employed 598,000 people, and their operating revenue of 2.9 billion dollars was equal to about 1 per cent of national product [2].",
+    "Control extended to manufacture. The operating companies bought their equipment from Western Electric, a subsidiary of the same parent, which had more than 90 per cent of the market in telecommunications equipment [2]. An outside manufacturer with a better telephone therefore had almost no one to sell it to. Defenders of the arrangement said that common ownership secured reliability and compatible standards. Critics said that prices paid between parts of the same company could be set at will and then included in the costs on which regulated rates were based. Both arguments identified something real."
+   ]
+  },
+  {
+   "heading": "The right to attach something to a telephone",
+   "blocks": [
+    "Customers did not own the telephones in their homes. They rented a service, of which the instrument was a part, and the company's published conditions prohibited attachments that it had not supplied. The rule was justified by safety. A faulty device could, in principle, send dangerous voltages into the line or disturb other calls. It also protected a market. The legal history of the rule turns on the attempt to separate these two purposes.",
+    "An early test concerned a cup of simple design that fitted over the mouthpiece and made conversation harder to overhear. The Federal Communications Commission supported the prohibition, but in 1956 a federal appeals court allowed the attachment without the company's permission [3]. The device had no electrical connection at all. A theory of harm to the network that included such an object could have included almost anything.",
+    "The more important case concerned the Carterfone, an instrument made by Thomas Carter in Texas. It allowed a person using a two-way radio to speak with a person on the telephone network. The operator at the radio base placed an ordinary handset in a cradle, where sound passed between the handset and the device. A switch controlled by the caller's voice started the radio transmitter when speech arrived and stopped it when the speech ended [3]. The device was wired to the radio, not to the telephone line.",
+    "In 1968 the Commission ruled that such equipment could be connected, provided that it did not harm the system. At first the telephone company could still require a protective unit, rented from itself, between the line and the customer's device. Even with this limitation, the ruling opened the market in terminal equipment, and answering machines, facsimile machines and modems became ordinary consumer goods [3].",
+    "The principle has importance beyond the individual case. The burden of argument moved. Previously, a customer had to obtain approval before attaching an object. Afterwards, the owner of the network had to show that an object was harmful. Engineers call the point where responsibility changes from one party to another an interface. When an interface is defined by a public technical standard, firms on either side can improve their products without negotiating with each other. The rapid spread of computers able to communicate over ordinary lines depended on this legal change as well as on electronics.",
+    "Whether the older rule had been wholly unreasonable remains open to argument. A national network with a single maintenance organisation was in fact highly reliable, and early protective requirements had some technical basis. The outcome after 1968 nevertheless provides evidence. Large numbers of devices from many makers were attached, and the damage that had been predicted did not make telephone service unworkable. A rule based on demonstrated harm proved sufficient."
+   ]
+  },
+  {
+   "heading": "Two remedies: the decree of 1956 and the division of 1984",
+   "blocks": [
+    "On 14 January 1949 the United States government began a suit intended to separate AT&T from Western Electric. The complaint alleged that Bell had closed the market for telephone equipment by exclusive contracts and by refusing to license patents. The Department of Defense opposed separation, on the ground that the company was vital to national security. The case ended in a consent decree in 1956. Bell remained intact, but had to license its existing patents without royalty and to stay out of any business other than telecommunications [2].",
+    "A committee of the House of Representatives judged this settlement severely in 1959. Economists have since found a more complicated result. Martin Watzinger and his colleagues examined 7,820 patents that became free to use, 1.3 per cent of all American patents then in force. Later inventions that cited these patents increased by 17 per cent over the first five years, compared with a control group of similar patents. Young and small companies accounted for most of the increase. No such effect was found in telecommunications equipment itself, where Bell's operating companies still bought from their own manufacturer [2].",
+    "The study distinguishes two obstacles to competition. A patent prevents others from using an idea. Vertical integration prevents them from selling the result. The decree removed the first obstacle and left the second in place. The authors concluded that licensing without a structural remedy did not open the market from which rivals had been excluded [2]. Citations are an imperfect measure of innovation, since they record links between patents and not the economic worth of products, but the contrast between industries is informative.",
+    "A new suit was filed in 1974. It ended in a settlement announced on 8 January 1982 and carried out on 1 January 1984. AT&T gave up its 22 local operating companies, which were grouped into seven regional firms: Ameritech, Bell Atlantic, BellSouth, NYNEX, Pacific Telesis, Southwestern Bell and US West. The parent kept long-distance service, Western Electric and part of its research organisation. Its book value fell by about 70 per cent [4]. The line of division followed the economic reasoning given earlier. Local networks were treated as monopolies to be regulated, while long distance and equipment were treated as markets.",
+    "Prices then moved in opposite directions. Long-distance charges fell with competition. Local charges for households rose faster than inflation, because they had previously been held down by revenue from long-distance calls [4]. A person who often telephoned distant relatives or offices gained. A person who made only local calls could lose. A statement that the division raised or lowered the price of telephone service is therefore incomplete until it specifies the service and the customer.",
+    "The structure did not last. The Telecommunications Act of 1996 relaxed the boundaries, and mergers followed quickly. Southwestern Bell, renamed SBC, acquired several of the other regional companies, bought AT&T itself in 2005 and took its name. Another group became Verizon [4]. Some observers regard this as a failure of the remedy. Others reply that the companies recombined in a changed market, with mobile and cable networks as competitors. Both views require a judgement about what would have happened without the division, which no set of price statistics can supply directly."
+   ]
+  },
+  {
+   "heading": "Listening to other people's conversations",
+   "blocks": [
+    "The telephone made it possible to overhear a private conversation without entering a room. Courts had to decide whether this was a search. In Olmstead v. United States, decided in 1928, federal officers had tapped telephones used by a large group that sold liquor illegally. The enterprise employed at least fifty people and had annual sales above two million dollars. The taps were made on wires outside the defendants' property. The Supreme Court held that there had been no search or seizure within the meaning of the Fourth Amendment, since the officers had entered no house and taken no object [5].",
+    "Justice Louis Brandeis dissented. He observed that a tap differs from the opening of a letter in its breadth: \"Whenever a telephone line is tapped, the privacy of the persons at both ends of the line is invaded\" [5]. People who are not suspected of anything are recorded because they happen to speak to someone who is. He argued that constitutional protection should follow the interest being protected and not the physical means by which it was invaded. The majority relied on property. The dissent relied on the function of private communication in a free society.",
+    "Nearly forty years later the Court changed its position. Charles Katz had been convicted with the help of recordings made by a device attached to the outside of a public telephone booth. The government's argument that nothing had penetrated the booth was rejected in 1967. The opinion stated that \"the Fourth Amendment protects people, not places\" [6]. Since the officers had acted without prior approval by a judge, the evidence should not have been admitted. A concurring opinion by Justice John Marshall Harlan proposed two questions that later courts adopted: whether the person actually expected privacy, and whether society is prepared to regard that expectation as reasonable [6].",
+    "The decision did not prohibit interception. It required judicial control over it, and Congress established detailed procedures for court orders in legislation of 1968. The difficulty then moved to the meaning of a reasonable expectation. The test refers to social attitudes, and these are affected by technology and by the practice of governments and companies. If people become accustomed to being recorded, a purely descriptive reading of the test would reduce their protection. For this reason, many writers treat it as a question about what people are entitled to expect, not only about what they predict.",
+    "The older arrangement of shared lines adds a historical qualification. For much of the twentieth century, many subscribers knew that neighbours could lift a receiver and listen. Telephone privacy was not an original property of the technology that was later lost. It was produced over time by private lines, automatic exchanges, professional rules and law. It can be weakened by changes in any of these."
+   ]
+  },
+  {
+   "heading": "Signals, fraud and the problem of trust",
+   "blocks": [
+    "A network must carry two kinds of information: the conversation, and the instructions that set it up and end it. In the middle of the century American long-distance equipment sent both along the same path. Tones within the range of the human voice told distant switches that a line was free or that a call should be directed to a certain place. The arrangement, called in-band signalling, saved a great deal of equipment. Its weakness was that the system could not tell whether a tone came from another exchange or from a customer.",
+    "A small community discovered this during the late 1950s and the 1960s. Joe Engressia, a blind child of seven, found in about 1957 that whistling at a certain pitch interrupted a recorded message. The pitch was close to 2,600 hertz, the tone that indicated an idle line. The engineers' own journal had published technical details of the signalling system in 1954. An article in Esquire magazine in October 1971 made the subject widely known, and its readers included Steve Wozniak and Steve Jobs, later the founders of Apple [7].",
+    "The motives of these people, who became known as phreaks, varied. Some wished to explore a system that fascinated them. Some wanted free calls, and organised fraud was a real cost to the companies. The romantic picture of harmless curiosity and the company's picture of simple theft are both partial. For the history of engineering, the more important point is that a design had assumed that everyone with access to the channel was trustworthy. The assumption was reasonable when only operators and exchanges could generate the tones, and it became unreasonable when electronic parts were cheap.",
+    "The lasting remedy was a change in structure. Digital networks moved the instructions to a separate channel that customers could not reach. By the 1980s most of the public network in the United States and Western Europe had adopted a common system of this type, known as Signalling System No. 7, and the old methods of deception stopped working. The last American exchange of the vulnerable kind in the 48 adjoining states was replaced on 15 June 2006 [7].",
+    "The same mistake appeared again in another form. The separate signalling channel was designed for a small number of large companies that trusted each other. When the number of providers multiplied and calls could enter from the Internet, the calling number displayed to the recipient could be falsified. Estimates put automated calls in the United States at about 5.7 billion in the single month of October 2019, about 184 million a day, and at 46 billion in 2020 [8]. Such calls include lawful reminders as well as fraud, and the totals are estimates, not complete counts.",
+    "The economics are clear from a simple condition. A fraudulent campaign is profitable when the expected gain from one call is greater than its cost.",
+    {
+     "eq": "p × v > c",
+     "where": "p is the probability that a call succeeds, v is the average amount obtained from a successful call and c is the cost of placing one call."
+    },
+    "Suppose, as an invented example, that a call costs half a cent and that a successful deception yields 500 dollars. The campaign covers its cost if p is greater than 0.005 / 500 = 0.00001, or one call in 100,000. A public that is 99.99 per cent careful is still a profitable target. Education alone cannot be sufficient under these conditions. Measures that raise the cost of each call, or make its origin traceable, act on the condition directly.",
+    "A technical standard with this aim was made compulsory for large American carriers by 30 June 2021, under a law of December 2019. The originating company attaches a digital signature to the call, stating with one of three levels of confidence whether the customer is entitled to use the number. The receiving company checks the signature. The method works on Internet-based networks and not on older ones, and it certifies the statement of the first carrier, not the honesty of the caller. The British regulator consulted on a similar scheme and decided in February 2024 not to proceed at that time [8]."
+   ]
+  },
+  {
+   "heading": "Costs outside the call: attention and materials",
+   "blocks": [
+    "When telephones became mobile, conversation could take place during activities that also needed attention. Driving is the most studied case. In a study of long-distance lorries by the Virginia Tech Transportation Institute, reported in 2009, drivers who were writing text messages looked away from the road for about 4 of every 6 seconds. Their estimated risk of a safety-critical event was 23 times that of normal driving [9]. At 55 miles an hour, or about 24.6 metres a second, a vehicle travels 98 metres in 4 seconds.",
+    "Conversation is a more difficult subject. The apparent answer changes with the method, as the results of a large study of 36,078 drivers in Quebec demonstrate.",
+    {
+     "table": {
+      "caption": "Estimates of the relative risk of a crash for telephone users, from analyses of the Quebec data [9]. A value of 1 means no difference.",
+      "head": [
+       "Method or group",
+       "Relative risk"
+      ],
+      "rows": [
+       [
+        "All telephone users compared with non-users, before adjustment",
+        "1.38"
+       ],
+       [
+        "Men, adjusted for distance driven and other exposure",
+        "1.11"
+       ],
+       [
+        "Women, adjusted for distance driven and other exposure",
+        "1.21"
+       ],
+       [
+        "Fewer than one call a day (later analysis)",
+        "0.78"
+       ],
+       [
+        "More than seven calls a day (later analysis)",
+        "2.27"
+       ],
+       [
+        "Case-crossover method applied to the same drivers",
+        "5.13"
+       ]
+      ]
+     }
+    },
+    "The range from 1.11 to 5.13 does not mean that the subject is a matter of opinion. The methods answer different questions. A comparison of users with non-users asks whether people who own and use telephones crash more often over a long time. Users may drive more, and may differ in age or habits, so adjustment is needed. A case-crossover study asks whether a driver was more likely to be using a telephone just before a crash than at another time. It removes differences between persons, but it depends heavily on knowing the exact minute of the crash, and the authors identified errors in recorded times as an important source of bias [9].",
+    "Several reviews agree on one practical result. Hands-free conversation is not clearly safer than holding the telephone, since both slow the driver's responses. The burden appears to come mainly from divided attention and not from the use of a hand [9]. Laws that prohibit only hand-held telephones may therefore reduce a visible behaviour more than they reduce risk. Studies of such laws have found declines in use without a corresponding decline in insurance claims, although changes in enforcement and reporting complicate the interpretation [9].",
+    "The other external cost lies in materials. The rented telephone of the monopoly period was built for long service, and belonged to a company that could repair and reissue it. Private ownership and rapid technical change encouraged replacement. The World Health Organization reports that about 62 million tonnes of electronic waste of all kinds were produced in the world in 2022, and that 22.3 per cent was documented as properly collected and recycled [10]. The documented quantity was therefore about 13.8 million tonnes. Telephones are only one part of the total, which includes computers and household appliances.",
+    "Informal recycling can release lead and other toxic substances. Children and pregnant women are especially vulnerable, and children are among those who perform the work [10]. The price of a device normally includes none of this harm. It is an external cost in the economic sense, and it is commonly borne by people far from the purchaser. The rental system had few virtues for consumer choice, but it did place responsibility for old equipment on the firm that had designed it. Modern proposals that producers should take back their products attempt to restore that incentive without restoring the monopoly."
+   ]
+  },
+  {
+   "heading": "Bell, deafness and heredity",
+   "blocks": [
+    "Alexander Graham Bell regarded himself as a teacher of the deaf as much as an inventor. His mother had lost her hearing gradually, and his wife had been deaf since childhood. He supported oralism, the policy of teaching deaf children to speak and to read lips in place of using sign language. To many hearing reformers this appeared generous, since it promised entry into ordinary society. To many deaf people it was an attack on their language, their schools and their marriages. The most important evidence is a long paper that Bell presented to the National Academy of Sciences in 1883.",
+    "The paper, entitled Memoir upon the Formation of a Deaf Variety of the Human Race, assembled school and census records to show that deaf people frequently married each other and that deafness was often present in several members of a family. Bell expected that continued marriages of this kind would produce what he called \"a defective race of human beings\", an outcome he described as \"a great calamity to the world\" [11]. The premise was itself a judgement of value. It treated a community with its own language as a defect to be prevented.",
+    "His proposals need to be reported exactly, because later accounts have often simplified them. Under the heading of repressive measures he discussed laws against certain marriages. He wrote that a law forbidding marriage between people born deaf \"would go a long way towards checking the evil\", and he considered a wider prohibition to be more practicable. He then listed difficulties, and concluded that they made it \"doubtful whether legislative interference with the marriage of the deaf would be advisable\" [11]. He raised the possibility seriously and did not recommend it.",
+    "What he did recommend was prevention by education. He identified separate residential schools, the use of sign language and the employment of deaf teachers as causes that brought deaf people together, and advised that these be avoided. He noted that 154 of 481 teachers in American schools for the deaf, 32 per cent, were themselves deaf, and called this an element favourable to the formation of a deaf race [11]. The effect of such a programme would be to remove deaf adults from the profession in which they had most influence, and to separate deaf children from people who shared their language.",
+    "His data had serious weaknesses. The records came largely from particular institutions, were often incomplete, and depended on families' statements about relatives and causes of deafness. Bell himself complained that the information was meagre [11]. He wrote before the general recognition of Mendel's laws of inheritance, and had no means of separating the many different causes of deafness. A tendency found in the families recorded by a few schools could not establish that a new human variety was forming."
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "Historians disagree about the place of Bell in the eugenics movement. Brian Greenwald and John Vickrey Van Cleve, both of Gallaudet University, argued in 2015 that two of his beliefs have been wrongly merged. One was that visible difference produces social inequality, which led him to oppose sign language and separate schools. The other was that informed decisions about reproduction could improve society. In their account, Bell later worked to prevent other eugenicists from restricting the reproductive rights of deaf people, and his reputation has been distorted both by his own overconfidence and by careless reading [12].",
+    "This interpretation corrects the statement that Bell campaigned for a legal ban on deaf marriages. It does not remove the reasons for criticism. A person may refuse compulsion and still give scientific authority to the idea that a group of people ought not to exist in the next generation. The educational programme, moreover, did not need a law on marriage to have effects, because it concerned the language in which children were taught. It is possible to reject an exaggerated charge and to regard the documented position as harmful.",
+    "The other subjects of the chapter present similar problems of inference. The study of the 1956 decree has a control group, and so can support a causal claim about patents, but not about telephone prices or the quality of service. The division of 1984 happened once, to one national system, at the same time as great changes in electronics. Its separate effect cannot be measured with the same confidence. Crash studies show how one body of data can give different answers to different questions. Figures for automated calls and electronic waste depend on estimates whose uncertainty is rarely printed beside them.",
+    "A common pattern can still be identified. Each problem arose where an arrangement that was tolerable among a few trusted parties was extended to many. Company control of attachments, tones on an open channel, unverified calling numbers and unregulated interception all relied on trust in a limited group. In each case, the remedy that lasted was a rule about interfaces and responsibility: who must prove harm, who must approve a tap, who must sign a call. Legal and technical design were parts of the same work.",
+    "Finally, the history of Bell himself warns against treating invention as a certificate of wisdom. His skill with sound and his long association with deaf people gave his opinions on heredity a public authority that his evidence did not justify. Deaf people had their own spokesmen, schools and publications, and could have been consulted as experts on their own lives. The question of who is heard, which is central to the technology of the telephone, applies equally to the way in which its history is written."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Natural monopoly",
+   "def": "A market in which one firm can supply the whole demand at lower cost than two or more firms, usually because fixed costs are high."
+  },
+  {
+   "term": "Interconnection",
+   "def": "The joining of separately owned networks so that the customers of one can communicate with the customers of another."
+  },
+  {
+   "term": "Vertical integration",
+   "def": "Ownership by one firm of successive stages of production, such as research, manufacture and service."
+  },
+  {
+   "term": "Consent decree",
+   "def": "A settlement of a lawsuit, approved by a court, that binds the parties to stated conditions without a full trial decision."
+  },
+  {
+   "term": "Divestiture",
+   "def": "The separation or sale of part of a company, sometimes ordered to restore competition."
+  },
+  {
+   "term": "In-band signalling",
+   "def": "The sending of control signals for a call over the same channel that carries the conversation."
+  },
+  {
+   "term": "External cost",
+   "def": "A harm caused by production or use that is borne by others and is not included in the price."
+  },
+  {
+   "term": "Case-crossover study",
+   "def": "A study that compares a person's exposure just before an event with the same person's exposure at another time."
+  },
+  {
+   "term": "Oralism",
+   "def": "An approach to deaf education that emphasises speech and lip-reading and restricts or excludes sign language."
+  },
+  {
+   "term": "Eugenics",
+   "def": "A movement that aimed to change human populations by influencing or controlling who has children; it is now widely condemned."
+  }
+ ],
+ "check": [
+  {
+   "q": "What did the study of the 1956 consent decree find about innovation?",
+   "a": "Work building on Bell patents increased, but not in telecommunications equipment",
+   "wrong": [
+    "Innovation fell in every industry because patents lost their value",
+    "The increase was greatest in telecommunications equipment",
+    "The largest established firms accounted for nearly all of the increase"
+   ],
+   "why": "Free licences removed one barrier, but Bell's operating companies still bought from Western Electric, so rivals had no access to that market."
+  },
+  {
+   "q": "How did the reasoning in Katz differ from that in Olmstead?",
+   "a": "It protected people's privacy and did not require a physical intrusion on property",
+   "wrong": [
+    "It held that telephone conversations could never be intercepted",
+    "It protected only conversations held inside a private house",
+    "It decided that taps were lawful if they were made outside a building"
+   ],
+   "why": "Olmstead depended on the absence of physical entry. Katz held that the Fourth Amendment protects people, not places, and required prior judicial approval."
+  },
+  {
+   "q": "Which change ended the usefulness of imitating signalling tones?",
+   "a": "Moving control signals to a separate channel that customers could not reach",
+   "wrong": [
+    "Raising the price of long-distance calls",
+    "Replacing copper lines in homes with party lines",
+    "Requiring every caller to state a name to an operator"
+   ],
+   "why": "In-band systems could not distinguish an exchange from a customer. Common-channel signalling removed the instructions from the speech path."
+  },
+  {
+   "q": "What did Bell conclude in 1883 about laws against marriages between deaf people?",
+   "a": "He considered them, but found it doubtful that they would be advisable",
+   "wrong": [
+    "He never mentioned the possibility of such laws",
+    "He drafted a law and asked Congress to pass it at once",
+    "He argued that marriages between deaf people should be encouraged"
+   ],
+   "why": "The Memoir discusses such laws and their difficulties, then recommends preventive changes in education, which were themselves harmful to deaf communities."
+  }
+ ],
+ "discussion": [
+  "When is it better to require rival networks to interconnect, and when is it better to accept one regulated network? Does your answer apply to modern messaging services?",
+  "If the legal test of privacy depends on what society regards as reasonable, how should courts respond when surveillance becomes common?",
+  "How should museums and schools present an inventor whose technical work was valuable and whose views on a group of people were harmful?"
+ ],
+ "sources": [
+  {
+   "title": "Historical Statistics of the United States, Colonial Times to 1970, Chapter R: Communications (Series R 1-12)",
+   "publisher": "U.S. Bureau of the Census",
+   "url": "https://www2.census.gov/library/publications/1975/compendia/hist_stats_colonial-1970/hist_stats_colonial-1970p2-chR.pdf"
+  },
+  {
+   "title": "How Antitrust Enforcement Can Spur Innovation: Bell Labs and the 1956 Consent Decree (Watzinger, Fackler, Nagler and Schnitzer, 2017 working paper)",
+   "publisher": "Yale University, Department of Economics",
+   "url": "https://economics.yale.edu/sites/default/files/how_antitrust_enforcement.pdf"
+  },
+  {
+   "title": "Carterfone",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Carterfone"
+  },
+  {
+   "title": "Breakup of the Bell System",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Breakup_of_the_Bell_System"
+  },
+  {
+   "title": "Olmstead v. United States, 277 U.S. 438 (1928)",
+   "publisher": "Legal Information Institute, Cornell Law School",
+   "url": "https://www.law.cornell.edu/supremecourt/text/277/438"
+  },
+  {
+   "title": "Katz v. United States, 389 U.S. 347 (1967)",
+   "publisher": "Legal Information Institute, Cornell Law School",
+   "url": "https://www.law.cornell.edu/supremecourt/text/389/347"
+  },
+  {
+   "title": "Phreaking",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Phreaking"
+  },
+  {
+   "title": "STIR/SHAKEN",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/STIR/SHAKEN"
+  },
+  {
+   "title": "Mobile phones and driving safety",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mobile_phones_and_driving_safety"
+  },
+  {
+   "title": "Electronic waste (e-waste)",
+   "publisher": "World Health Organization",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/electronic-waste-(e-waste)"
+  },
+  {
+   "title": "Memoir upon the Formation of a Deaf Variety of the Human Race (Alexander Graham Bell, 1883)",
+   "publisher": "National Academy of Sciences, via Internet Archive",
+   "url": "https://archive.org/details/gu_memoirformati00bell"
+  },
+  {
+   "title": "\"A Deaf Variety of the Human Race\": Historical Memory, Alexander Graham Bell, and Eugenics (Brian H. Greenwald and John Vickrey Van Cleve, 2015, abstract)",
+   "publisher": "Journal of the Gilded Age and Progressive Era",
+   "url": "https://www.cambridge.org/core/journals/journal-of-the-gilded-age-and-progressive-era/article/deaf-variety-of-the-human-race-historical-memory-alexander-graham-bell-and-eugenics/8F7B5F2EBB7B4CF199686B7B8C9B5C5B"
+  }
+ ]
+}
