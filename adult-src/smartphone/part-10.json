@@ -1,0 +1,309 @@
+{
+  "n": 10,
+  "title": "Touch Sensing, Emissive Displays and Strengthened Glass: The Engineering of the Phone Screen",
+  "when": "1965 – today",
+  "abstract": "The front of a smartphone combines three technologies that developed separately: a sensor that measures small changes in capacitance, a display that forms images from millions of controlled light sources or light valves, and a sheet of glass whose surface has been placed under permanent compression. This chapter explains the physics of each and asks how they came to be joined. It begins with the first capacitive and resistive touch devices of the 1960s and 1970s, then examines how a modern controller recovers a weak signal from electrical noise. Liquid crystal and organic light-emitting displays are compared by efficiency, contrast in daylight and service life, with worked estimates of visual resolution, ambient contrast and glass strength. The final section considers the dispute over who invented multi-touch and why simple claims of priority are unsatisfactory. The main finding is that almost every advantage of the modern screen was obtained by accepting another cost elsewhere in the stack.",
+  "sections": [
+    {
+      "heading": "Early touch devices and the problem of controls",
+      "blocks": [
+        "The first descriptions of a finger-operated capacitive screen were published by E. A. Johnson of the Royal Radar Establishment in Britain, in a short letter in 1965 and a fuller article in 1967. The intended users were air traffic controllers, and touch displays for that work were described again in 1968 [1]. Equipment of the type remained in use in British air traffic control into the late 1990s [3]. The attraction was not novelty. A controller had to select among a small number of options quickly and without looking away from the display, and a screen whose labels could change did the work of many separate buttons.",
+        "The same reasoning appeared at CERN, the European particle physics laboratory. In February 1971 its member states approved the Super Proton Synchrotron, an accelerator nearly 7 kilometres in circumference and about ten times the size of its predecessor. A control room built on the old principle, with a knob or switch for each function, would have been unmanageable. The plan called instead for three desks, each with a minicomputer. Bent Stumpe proposed a capacitive touch screen in a handwritten note dated 11 March 1972 [2].",
+        "The published details of the CERN screen show how directly the present technology descends from it. Each button was a capacitor formed from fine lines of copper 80 micrometres wide and 80 micrometres apart, narrow enough to be practically invisible. It had a capacitance of about 200 picofarads, and an approaching finger raised this by about 10 per cent. Each button formed part of an oscillator, and the change in capacitance altered the phase of its signal, which was converted into a voltage. The first prototype had nine buttons and the production version sixteen. The accelerator started up in 1976 with a control room equipped with these screens, and some of them ran for about thirty years [2].",
+        "The other early line used resistance. Two transparent conducting layers are separated by a small gap, and pressure brings them together at one point. The controller applies a voltage gradient across one layer and reads the voltage at the contact with the other. Because the voltage falls evenly along the layer, the reading is proportional to position [4]. The company Elographics, which developed this approach, began work with Siemens in 1977 on a transparent version and showed it in 1982 [1].",
+        {
+          "eq": "x = W × V(contact) / V(applied)",
+          "where": "x is the distance of the contact from the grounded edge, W the width of the layer, V(contact) the voltage sensed by the other layer, and V(applied) the voltage across the width"
+        },
+        "Resistive screens respond to anything that presses on them, including a gloved finger or a plastic pen, and they need little computation. They also require deliberate force, wear at the flexible layer, and transmit only about 75 to 85 per cent of the light beneath them, against about 85 to 90 per cent for capacitive screens [4]. For handheld computers operated with a stylus this was acceptable. For a device operated by light strokes of the finger it was not."
+      ]
+    },
+    {
+      "heading": "Mutual capacitance: measuring what a finger removes",
+      "blocks": [
+        "A capacitor stores charge between two conductors separated by an insulator. The capacitive screens now used in phones consist of two sets of transparent electrodes, one running across the panel and one down it. There are two ways of using them. In self-capacitance sensing, the controller measures the capacitance between each electrode and its surroundings, which increases when a finger is near. In mutual capacitance sensing, it measures the coupling between a driven electrode and a receiving electrode at every place where the two sets cross. A finger diverts part of the electric field to itself, so the coupling falls [4].",
+        "The difference matters as soon as there are two fingers. Suppose the touches are at (x₁, y₁) and (x₂, y₂). A self-capacitance panel with simple rows and columns reports that columns x₁ and x₂ and rows y₁ and y₂ are active. Four crossings are consistent with that report: the two real ones and two false ones at (x₁, y₂) and (x₂, y₁), called ghost points. Mutual sensing removes the ambiguity because it examines each crossing individually [4]. The price is a much larger number of measurements. A panel with m rows and n columns needs m + n readings in the first method and m × n in the second. For a grid of 80 by 45 electrodes, a size reported in the research literature, that is 125 against 3,600.",
+        "In its simplest form, the measuring circuit applies a voltage pulse to a drive electrode and passes the charge received at the sensing electrode to an amplifier with a feedback capacitor. The output is proportional to the coupling.",
+        {
+          "eq": "V(out) = V(ref) - (Cm / Cf) × V(drive)",
+          "where": "Cm is the mutual capacitance at the crossing, Cf the amplifier's feedback capacitor, V(drive) the drive pulse and V(ref) a fixed reference voltage [4]"
+        },
+        "The controller compares the result with a stored value for the untouched panel, and looks for differences. A touch appears not as one point but as a small hill in the map of differences, covering several crossings. The position is usually taken as the weighted centre of that hill, which is how a grid with a spacing of a few millimetres can report positions much more finely than its own pitch. The measured quantity is contact area, not force. Bill Buxton, who worked on such devices from the early 1980s, prefers the phrase 'degree of contact' to pressure for this reason [3].",
+        "Several familiar limitations follow directly from the principle. Ordinary gloves keep the finger too far from the electrodes. Water is itself conductive enough to disturb the field, and poor resistance to contaminants is a recognised weakness of the method [4]. Some devices provide a more sensitive mode for gloves, at the cost of a greater risk of false touches [1]. A stylus must either conduct, so that it imitates a finger, or contain its own electronics.",
+        "The electrodes must conduct and yet be transparent, two properties that rarely occur together. The usual material is indium tin oxide, in its common form about 74 per cent indium, 18 per cent oxygen and 8 per cent tin by weight. Thin films pass more than 80 per cent of visible light and have a resistivity of around 10⁻⁴ ohm-centimetres. A thicker film conducts better but transmits less. The material is brittle, and indium is limited in supply, which has encouraged a long search for alternatives [5]. Large panels often use a fine mesh of metal instead, since long electrodes of indium tin oxide have too much resistance to be driven quickly [4]."
+      ]
+    },
+    {
+      "heading": "Finding a weak signal in electrical noise",
+      "blocks": [
+        "The touch sensor works in unfavourable conditions. It lies a fraction of a millimetre above a display whose electrodes are switching continuously, in a case that contains radio transmitters, and it may be connected to a cheap mains charger. All of these couple unwanted signals into the sensing lines. The history of touch controllers since about 2010 is largely a history of methods for separating signal from noise [4].",
+        "Engineers express the quality of a measurement as a signal-to-noise ratio in decibels.",
+        {
+          "eq": "SNR = 20 × log₁₀(S / N)",
+          "where": "S is the change in output caused by a touch and N the size of the random variation, both expressed as voltages"
+        },
+        "On this scale 20 decibels means a signal ten times the noise, 40 decibels a hundred times, and 60 decibels a thousand times. The simplest improvement is to repeat the measurement and add the results. If the noise is random, the signal grows in proportion to the number of repetitions, n, and the noise only as √n, so the ratio improves by √n. Sixteen repetitions improve it by a factor of four, or 12 decibels, but take sixteen times as long. Time is precisely what is short, because a screen that reports late feels disconnected from the finger.",
+        {
+          "table": {
+            "caption": "Reported performance of selected experimental touch controllers [4]",
+            "head": [
+              "Method",
+              "Year",
+              "Signal-to-noise ratio (dB)",
+              "Scans per second",
+              "Grid"
+            ],
+            "rows": [
+              [
+                "Accumulation of repeated pulses",
+                "2010",
+                "24",
+                "65",
+                "20 × 16"
+              ],
+              [
+                "High dynamic range",
+                "2011",
+                "12.6",
+                "140",
+                "53 × 29"
+              ],
+              [
+                "Charge interpolation against charger noise",
+                "2013",
+                "39",
+                "27",
+                "43 × 24"
+              ],
+              [
+                "Sensing spread through the display frame",
+                "2015",
+                "52",
+                "120",
+                "80 × 45"
+              ],
+              [
+                "Several drive frequencies at once",
+                "2017",
+                "61",
+                "3,900",
+                "64 × 104"
+              ]
+            ]
+          }
+        },
+        "The decisive step was to stop driving the lines one at a time. If several drive lines carry different codes, or different frequencies, at the same moment, the receiving circuit can separate their contributions afterwards by calculation. Every line is then observed for the whole of the available period and not for a small fraction of it. The same idea is used to share radio channels among telephones. Other methods confine sensing to the brief intervals when the display is not being updated, or subtract the signals of neighbouring lines, which pick up almost identical interference [4]. The figures in the table should not be read as a simple ranking, since the experiments used panels of different sizes and loads.",
+        "A worked estimate shows what the scan rate means in use. At 120 scans per second there are 8.3 milliseconds between reports. A finger moving at 100 millimetres per second travels 0.83 millimetres in that time, which is hardly visible. At 27 scans per second, the interval is 37 milliseconds and the distance 3.7 millimetres, and a dragged object would trail visibly behind the finger. To this must be added the time taken by the software to respond and by the display to draw. The sensation of directness depends on the sum of these delays and not on any one of them.",
+        "Integration has gone further in recent years. In so-called in-cell designs, display and touch functions share electrodes inside the panel and a single driver circuit [4]. This removes a layer, which saves thickness and light, but it requires the touch controller to work with a source of noise in the most intimate contact possible."
+      ]
+    },
+    {
+      "heading": "How the image is formed: valves and lamps",
+      "blocks": [
+        "A phone display is an array of picture elements, or pixels, each divided into parts that produce red, green and blue. The eye blends them. The two main technologies differ in where the light comes from. A liquid crystal display uses a lamp and controls how much of its light passes. An organic light-emitting diode display, usually abbreviated OLED, has no lamp, and each part of each pixel generates its own light.",
+        "The first working liquid crystal display was made by George Heilmeier at RCA in 1964. The twisted nematic type, which needed much less voltage and power, was the subject of two nearly simultaneous patent applications: one in Switzerland in December 1970 naming Wolfgang Helfrich and Martin Schadt, and one in the United States in April 1971 by James Fergason. In 1973 T. Peter Brody and colleagues at Westinghouse demonstrated a display with a thin-film transistor at each picture element, the arrangement that Brody named the active matrix [7]. Without it, each element is driven only while its row is addressed. With it, each holds its state while the others are written, and large, sharp images become possible.",
+        "A liquid crystal is a fluid whose elongated molecules tend to align with one another. A thin layer is placed between two polarising filters, which pass light vibrating in one direction only. The alignment of the molecules rotates or alters the polarisation of the light, and a voltage changes the alignment, so each element acts as an electrically controlled valve. Almost all liquid crystal phones use the in-plane switching family, devised around 1990, in which the molecules turn parallel to the glass and the picture remains accurate when viewed from the side [7].",
+        "The method is wasteful by nature. An ideal polariser passes half of unpolarised light, and an ideal colour filter passes about a third of white light. Even with perfect components, therefore, only about 1/2 × 1/3 = 1/6, or 17 per cent, could reach the viewer. Real panels lose more, at the electrodes and transistors. Reflective polarising films recover part of the loss by returning light of the wrong polarisation to the backlight for another attempt, and can raise overall efficiency by about 60 per cent [6].",
+        "OLEDs rest on electroluminescence in carbon compounds. Martin Pope's group at New York University observed the effect in crystals of anthracene in 1963, but needed 400 volts. In 1987 Ching Wan Tang and Steven Van Slyke at Eastman Kodak made the first practical device. It used separate layers to transport positive and negative charges, which met and released their energy near the boundary, at much lower voltage and with better efficiency. A group at Cambridge reported a device made from a light-emitting polymer in 1990 [8].",
+        "Quantum mechanics limits the result. When charges meet at random in an organic molecule, they form excited states of two kinds, singlets and triplets, in a ratio of one to three. In simple fluorescent materials only singlets give useful light, so no more than 25 per cent of the charges can contribute. Compounds containing heavy atoms such as iridium allow the triplets to emit too, and bring the internal limit to 100 per cent [6, 8]. Much of the light is then trapped inside the flat layers by internal reflection. Without special structures, only about 20 per cent escapes [6]."
+      ]
+    },
+    {
+      "heading": "Comparing the two technologies fairly",
+      "blocks": [
+        "Popular comparisons usually state that OLED screens have infinite contrast. In a dark room this is nearly correct, since an element that is switched off emits nothing. Out of doors the statement is misleading, because the screen also reflects its surroundings. The useful quantity is the ambient contrast ratio.",
+        {
+          "eq": "ACR = (L(on) + R × E / π) / (L(off) + R × E / π)",
+          "where": "L(on) and L(off) are the luminances of white and black in candelas per square metre (nits), R the reflectance of the screen and E the illumination in lux; the formula assumes that reflection is diffuse"
+        },
+        "Take a screen with a peak of 500 nits and a reflectance of 4.4 per cent, a value used for smartphones in a 2018 review [6]. In an office lit at 500 lux, the reflected light is 0.044 × 500 / π = 7.0 nits. For an OLED with perfect black, the ratio is 507 / 7.0, or about 72. For a liquid crystal screen with a contrast of 2,000 to 1, black is 0.25 nits, and the ratio is 507 / 7.25, or about 70. The large nominal difference has almost disappeared. In shaded daylight at 10,000 lux the reflected light is 140 nits, and both fall to between 4 and 5. Beyond quite modest illumination, legibility is determined by brightness and reflection. The review found that a sufficiently bright liquid crystal phone display could match an OLED at about 107 lux with a native contrast of 2,000 to 1 [6].",
+        "Energy use depends on what is displayed. The lamp of a liquid crystal screen consumes nearly the same power for a white page as for a black one, unless it can be dimmed in zones. An OLED consumes power in proportion to the light it makes. The same review placed the point of equality at an average picture level of about 65 per cent for displays with separate red, green and blue emitters: below that the OLED is more efficient, above it the liquid crystal [6]. A photograph or a dark menu falls on one side of the line, and a white web page on the other.",
+        "The most serious weakness of OLEDs is ageing. Emitting layers degrade in proportion to use, and blue degrades fastest. The review gives a half-life, the time to reach half the initial brightness, of about 3,700 hours for a phosphorescent blue material at 1,000 nits, against more than 80,000 hours for red and green materials of the same class [6]. The most efficient emitters are thus the least durable in exactly the colour where durability matters most. Uneven ageing has two effects. The white balance drifts, and an image that is shown constantly, such as a row of icons, may remain as a permanent shadow. An older test on a television panel illustrates the first effect: after 1,000 hours, blue had lost 12 per cent of its luminance, red 7 per cent and green 8 per cent [8]. The ratio of blue to red had thus fallen to 0.88 / 0.93, or about 95 per cent of its original value, enough to need electronic correction.",
+        "Production differs as well. The coloured materials for small OLED panels are evaporated at around 300 °C in a high vacuum through thin metal masks with microscopic openings, which must be aligned before each use. Moisture and oxygen destroy the materials, so the finished device must be sealed by alternating thin layers or by glass [8]. These steps are costly, but the absence of a lamp permits a thinner module, and with a plastic base the panel can bend."
+      ]
+    },
+    {
+      "heading": "How many pixels can be seen",
+      "blocks": [
+        "In 2010 Apple introduced a phone with 326 pixels per inch, and Steve Jobs claimed that about 300 per inch was the limit of what the eye could distinguish at a distance of 10 to 12 inches. The claim can be tested with simple geometry. A person with ordinary good vision can resolve details separated by about one arcminute, a sixtieth of a degree, or 0.000291 radians [9].",
+        {
+          "eq": "p = d × θ",
+          "where": "p is the smallest separation that can be resolved, d the viewing distance and θ the angular resolution in radians"
+        },
+        "At 12 inches, or 305 millimetres, p = 305 × 0.000291 = 0.0887 millimetres. Dividing 25.4 millimetres by this gives 286 pixels per inch. At 10 inches the answer is about 344. The phone's pixels, spaced at 77.9 micrometres, were thus just below the threshold at the longer distance and just above it at the shorter. The display specialist Raymond Soneira objected that the eye's real limit is nearer 0.6 arcminutes, which would require about 477 pixels per inch at 12 inches. The astronomer Phil Plait replied that Soneira's figure described perfect vision, while Jobs's corresponded to normal vision [9]. Both calculations were right, and the disagreement was about which eye to use.",
+        "Beyond the threshold, additional pixels bring steadily less benefit and definite costs. Each needs its own transistors, which occupy area that could emit or transmit light, and each must be supplied with data. A screen of 1,080 by 2,400 pixels, with 24 bits per pixel, refreshed 120 times a second, requires 1,080 × 2,400 × 24 × 120, or about 7.5 gigabits per second before compression. This is why phone displays have generally settled at densities of about 400 to 500 per inch, while headsets, in which lenses magnify the panel, continue to need far more.",
+        "The finger is a much coarser instrument than the eye. Measurements of tapping show that a target must have a radius of about 7 millimetres at the centre of a screen, and about 12 millimetres in the lower corners, to be hit 95 per cent of the time [1]. A circle of 7 millimetres radius on a screen of 400 pixels per inch covers a width of about 220 pixels. The mismatch explains much of interface design: generous spacing, enlarged letters above the keys, and software that guesses the intended target. Research at the University of Maryland in 1988 showed that precision improves if selection takes place when the finger is lifted and not when it lands, because the user can correct the position first [1]. Most phone interfaces still follow that rule."
+      ]
+    },
+    {
+      "heading": "Glass under compression",
+      "blocks": [
+        "The outermost layer has to be hard, clear and thin, and to survive impacts. Glass is strong in principle and weak in practice. The stress needed to separate its atoms is about 10,000 megapascals, but ordinary glass breaks at about 100. In the 1920s A. A. Griffith explained the difference by flaws. A crack concentrates stress at its tip, and it grows once the elastic energy released by its growth exceeds the energy needed to create new surface [12].",
+        {
+          "eq": "σ = √(2 × E × γ / (π × a))",
+          "where": "σ is the stress at which a crack of length a grows, E the stiffness (Young's modulus) of the glass and γ its surface energy per unit area [12]"
+        },
+        "With the values that matched Griffith's results, E = 62 gigapascals and γ = 1 joule per square metre, the term 2Eγ/π equals 3.95 × 10¹⁰ in SI units. For a fracture stress of 100 megapascals, the corresponding flaw is 3.95 × 10¹⁰ / (10⁸)², or about 4 micrometres, far too small to see. If handling produces a scratch ten times deeper, the strength falls by √10, to about 32 megapascals. A grain of sand in a pocket can therefore matter more than the thickness of the glass.",
+        "Since flaws cannot be avoided, the remedy is to hold them shut. The glass, which contains sodium, is placed in molten potassium salt, typically potassium nitrate, at about 400 °C. Sodium ions leave the surface and larger potassium ions take their places. The glass is too cool to flow and relieve the crowding, so the surface remains in compression, by as much as 690 megapascals, balanced by a smaller tension in the interior. An applied bending force must first cancel this compression before any surface crack is pulled open at all. The process typically makes glass six to eight times as strong as ordinary float glass [10, 11].",
+        "The chemistry was studied at Corning in the early 1960s under the name Project Muscle, and Steven Kistler described the exchange of potassium for sodium in 1962. The commercial product, Chemcor, found only limited uses, among them the windows of about 100 racing cars in 1968. The company had already revived the research for consumer electronics around 2005, and the first iPhone used the glass in 2007, before the name Gorilla Glass was announced in 2008 [11]. It is a clear example of a technology that waited forty years for a suitable application.",
+        "The protection has limits. A scratch deeper than the compressed layer reaches material that is under tension, and the glass loses its added strength there; the same happens within about 20 millimetres of a cut made after treatment [10]. Improving one property may also harm another. A composition that resists cracking when dropped may scratch more easily, and successive generations of cover glass have alternated in emphasis between the two. Manufacturers' statements about multiples of improvement refer to their own laboratory tests, and should be read with that in mind [11]."
+      ]
+    },
+    {
+      "heading": "Debate: priority, and what the iPhone changed",
+      "blocks": [
+        "Popular accounts often credit multi-touch to Apple. The documentary record does not support that. Nimish Mehta described a camera-based device at the University of Toronto in 1982 that detected several fingers through frosted glass. Bob Boie at Bell Laboratories made a transparent capacitive array over a cathode-ray tube in about 1984. The Toronto group reported a capacitive tablet in 1985 that gave the position and degree of touch of each finger. The company FingerWorks, founded by John Elias and Wayne Westerman, sold multi-touch keyboards before Apple acquired it in 2005, and Jeff Han demonstrated an optical method in the same year [3]. Nor was the iPhone the first telephone with a touchscreen, which was the IBM Simon of 1993, or the first with a capacitive one, which is usually said to be the LG Prada of 2007 [1].",
+        "Buxton, a participant and also the main chronicler of the subject, is equally firm in the other direction. Asked whether his group or Bell Laboratories invented the iPhone's screen, he answers 'Of course not', and he describes a process in which ideas typically take 20 to 30 years to mature. He calls this the long nose of innovation, and he criticises what he terms the 'cult of the hero' [3]. His evidence is strong, although his position as an early researcher gives him an interest in a long view of the origins.",
+        "A different question is why the combination succeeded when it did. One answer stresses components: transparent electrodes, low-power processors able to analyse thousands of measurements in a few milliseconds, and tough thin glass became available together in the mid-2000s. Another stresses design, in particular the decision to abandon the stylus and rebuild the software around the finger. The two are difficult to separate, because the design would have failed without the components, and the components had already been available to other firms. Law adds a further distortion. Patents reward specific claims with dates and names, so court records tend to present as an event what engineers experienced as a gradual accumulation.",
+        "There are open engineering disagreements too. Specialists differ on whether liquid crystal panels with many independently dimmed lamps can match OLEDs at lower cost and longer life, or whether arrays of microscopic inorganic diodes will replace both. The review cited above declined to name a winner: it found the two comparable in several respects, stronger in others, and likely to 'coexist for a long time' [6]. The history of the phone screen gives little encouragement to confident prediction, since its key elements spent decades as solutions without a large problem to solve."
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "Mutual capacitance",
+      "def": "The ability of two nearby electrodes to exchange charge through the electric field between them, which decreases when a finger diverts part of that field."
+    },
+    {
+      "term": "Ghost point",
+      "def": "A false touch position reported when a sensor measures rows and columns separately and cannot tell which pairs belong together."
+    },
+    {
+      "term": "Signal-to-noise ratio",
+      "def": "The size of a wanted signal relative to random variation, usually expressed in decibels."
+    },
+    {
+      "term": "Active matrix",
+      "def": "A display arrangement in which every picture element has its own transistor circuit, so that it holds its state while others are being updated."
+    },
+    {
+      "term": "Triplet state",
+      "def": "An excited state of a molecule that forms three times as often as the singlet state when charges combine at random and that emits light only in special materials."
+    },
+    {
+      "term": "Ambient contrast ratio",
+      "def": "The ratio of the brightest to the darkest luminance of a screen when reflected light from the surroundings is included."
+    },
+    {
+      "term": "Average picture level",
+      "def": "The mean brightness of a displayed image as a percentage of a completely white screen."
+    },
+    {
+      "term": "Ion exchange",
+      "def": "A treatment in which larger ions from a molten salt replace smaller ones in the surface of glass and leave that surface in compression."
+    },
+    {
+      "term": "Arcminute",
+      "def": "One sixtieth of a degree, roughly the finest detail resolved by an eye with normal vision."
+    }
+  ],
+  "check": [
+    {
+      "q": "Why does mutual-capacitance sensing avoid ghost points?",
+      "a": "It measures each crossing of drive and sense electrodes separately",
+      "wrong": [
+        "It uses thicker electrodes than other methods",
+        "It requires the user to press harder",
+        "It scans the panel only once per second"
+      ],
+      "why": "Row-and-column readings alone cannot show which row belongs to which column, whereas individual crossings can."
+    },
+    {
+      "q": "In a brightly lit office, why do an OLED and a good liquid crystal screen of equal brightness have similar contrast?",
+      "a": "Reflected light dominates the black level of both",
+      "wrong": [
+        "The OLED switches on a backlight in bright rooms",
+        "Liquid crystals become perfectly opaque in strong light",
+        "The eye cannot see contrast above 10 to 1"
+      ],
+      "why": "In the worked example the reflected 7 nits is far larger than the 0.25 nits leaking through the liquid crystal panel."
+    },
+    {
+      "q": "According to Griffith's relation, what happens to strength if a surface flaw becomes four times as long?",
+      "a": "It is halved",
+      "wrong": [
+        "It falls to a quarter",
+        "It falls to a sixteenth",
+        "It does not change"
+      ],
+      "why": "Fracture stress varies as the inverse square root of flaw length, and the square root of four is two."
+    },
+    {
+      "q": "What does the evidence suggest about the invention of multi-touch?",
+      "a": "Several groups developed it over more than two decades before the iPhone",
+      "wrong": [
+        "Apple created it without earlier work",
+        "It was first described in Johnson's 1965 letter",
+        "It was invented at CERN for the control of an accelerator"
+      ],
+      "why": "Work at Toronto, Bell Laboratories, FingerWorks and elsewhere preceded the iPhone, and participants deny that there was a single inventor."
+    }
+  ],
+  "discussion": [
+    "Buxton argues that important ideas take decades to mature. Can you identify a component of today's phones that is at the beginning of such a process?",
+    "If additional pixels bring little visible benefit, why might manufacturers continue to increase their number?",
+    "Should cover glass be designed to resist scratches or to survive drops, if it cannot do both equally well, and who ought to decide?"
+  ],
+  "sources": [
+    {
+      "title": "Touchscreen",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Touchscreen"
+    },
+    {
+      "title": "The first capacitative touch screens at CERN",
+      "publisher": "CERN Courier",
+      "url": "https://cerncourier.com/a/the-first-capacitative-touch-screens-at-cern/"
+    },
+    {
+      "title": "Multi-Touch Systems that I Have Known and Loved",
+      "publisher": "Bill Buxton (personal research site)",
+      "url": "https://www.billbuxton.com/multitouchOverview.html"
+    },
+    {
+      "title": "Nam et al., Review of Capacitive Touchscreen Technologies (2021)",
+      "publisher": "Sensors, via PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8309784/"
+    },
+    {
+      "title": "Indium tin oxide",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Indium_tin_oxide"
+    },
+    {
+      "title": "Chen et al., Liquid crystal display and organic light-emitting diode display: present status and future perspectives (2018)",
+      "publisher": "Light: Science & Applications, via PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6060049/"
+    },
+    {
+      "title": "Liquid-crystal display",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Liquid-crystal_display"
+    },
+    {
+      "title": "OLED",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/OLED"
+    },
+    {
+      "title": "Retina display",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Retina_display"
+    },
+    {
+      "title": "Chemically strengthened glass",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chemically_strengthened_glass"
+    },
+    {
+      "title": "Gorilla Glass",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gorilla_Glass"
+    },
+    {
+      "title": "Fracture mechanics",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fracture_mechanics"
+    }
+  ]
+}

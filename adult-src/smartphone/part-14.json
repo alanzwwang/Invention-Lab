@@ -1,0 +1,293 @@
+{
+ "n": 14,
+ "title": "Imaging under Constraint: Photon Statistics, CMOS Sensors and the Rise of Burst Photography",
+ "when": "1969 – today",
+ "abstract": "A phone camera must form an image with a lens a few millimetres across and a sensor a small fraction of the size used in professional cameras. This chapter asks how such an instrument came to displace the compact camera. It begins with the physics of light collection, showing that aperture area and photon statistics set limits which no pixel count can evade, and that diffraction bounds useful resolution. It then follows the image sensor from the charge-coupled device of 1969 to the CMOS active-pixel sensor and explains why low read noise, more than any other property, prepared the way for software. The central section analyses burst photography as an exchange of space for time, with worked estimates of signal and noise. Later sections treat synthetic blur, multiple lenses and white balance, and then examine two controversies: who deserves credit for the solid-state camera, and when an enhanced photograph ceases to be a record of the scene.",
+ "sections": [
+  {
+   "heading": "The size of the hole",
+   "blocks": [
+    "The amount of light a camera collects from a scene depends on three things: the area of the opening through which light enters, the angle of view, and the time for which the sensor is exposed. Lens quality and sensor design determine how well the light is used, but not how much arrives. A phone is less than a centimetre thick, and its camera must fit within that depth or protrude a little beyond it. Thickness limits focal length; focal length, for a given angle of view, fixes the size of the sensor; and the lens opening scales with both.",
+    "Published sensor dimensions make the comparison concrete. A full-frame sensor, the common professional format, measures 36 by 24 mm and has an area of about 864 square millimetres. A sensor described as 1/3-inch, used in phones of the early 2010s such as the iPhone 5S, has an area of about 17 square millimetres. A large modern phone sensor of the 1/1.28-inch type measures about 10.1 by 7.6 mm, or 76 square millimetres [3]. The first is one fiftieth of full frame and the second about one eleventh. The names in inches descend from the outer diameters of old video tubes and do not state the diagonal of the sensor [3].",
+    {
+     "eq": "N_eq = N × C",
+     "where": "N is the lens f-number (focal length divided by aperture diameter), C the crop factor (diagonal of full frame divided by diagonal of the sensor), and N_eq the f-number that would collect the same total light and give the same depth of field on full frame"
+    },
+    "The crop factor of the larger phone sensor is 3.44 [3]. To cover the same view as a 24 mm wide-angle lens on full frame, its lens needs a focal length of 7.0 mm. At f/1.8 the opening is 3.9 mm across. The equivalent full-frame aperture is f/6.2, and the light collected in a given time is about one twelfth of what a full-frame camera would gather at f/1.8. Advertising that quotes f/1.8 without the sensor size is accurate about brightness per unit of sensor area and silent about the total.",
+    "A review of the field by Mauricio Delbracio and colleagues puts the general disadvantage at roughly two orders of magnitude in light collected relative to a typical single-lens reflex camera, partly offset by an advantage of similar size in computing power [9]. The rest of this chapter is in effect an examination of that exchange: which optical deficits can be repaid by computation, and which cannot."
+   ]
+  },
+  {
+   "heading": "Photon noise and the diffraction limit",
+   "blocks": [
+    "Light is detected in discrete events. If a pixel detects on average S photons during an exposure, repeated exposures of the same unchanging scene give counts that scatter around S with a standard deviation of √S. This shot noise is a property of light and not a fault of the detector. The ratio of signal to noise is therefore at best √S, and doubling the cleanliness of an image requires four times the light. Real detectors add read noise, a small random error introduced each time a pixel is measured, and dark current, electrons released by heat.",
+    {
+     "eq": "SNR = S / √(S + D + r²)",
+     "where": "S is the number of photoelectrons detected in a pixel, D the number of electrons from dark current, r the read noise in electrons (root mean square)"
+    },
+    "The formula follows the standard treatment [3]. An estimate of S for everyday conditions shows why light, and not sharpness, was the central problem of phone photography. The table assumes a surface that reflects 18 per cent of the light falling on it, a lens at f/1.8 transmitting 90 per cent, and about 4,090 photons per square micrometre for each lux-second of green light. Losses in colour filters and in the silicon are ignored, so the true figures are lower.",
+    {
+     "table": {
+      "caption": "Estimated photons reaching one square micrometre of a phone sensor; author's calculation from the shot-noise relation [3]",
+      "head": [
+       "Scene",
+       "Illuminance (lux)",
+       "Exposure",
+       "Photons per µm²",
+       "Best possible SNR"
+      ],
+      "rows": [
+       [
+        "Daylight, light cloud",
+        "10,000",
+        "1/1000 s",
+        "511",
+        "23"
+       ],
+       [
+        "Lit room",
+        "200",
+        "1/30 s",
+        "341",
+        "18"
+       ],
+       [
+        "Near darkness",
+        "0.3",
+        "1/3 s",
+        "5",
+        "2"
+       ],
+       [
+        "Near darkness, 13 frames merged",
+        "0.3",
+        "13 × 1/3 s",
+        "66",
+        "8"
+       ]
+      ]
+     }
+    },
+    "In daylight or a well-lit room a pixel of one square micrometre receives several hundred photons, enough for an acceptable picture. In near darkness it receives about five. At that level the random variation is almost half the signal, and no arrangement of a single short exposure can produce a clean image. The last row anticipates the solution that became standard, which was to gather light over many frames.",
+    "Diffraction sets a second limit. Light passing through a circular opening spreads, so that a point is imaged as a small disc. At f/1.8 and a wavelength of 0.55 micrometres, the radius of that disc to its first dark ring is 1.22 × 0.55 × 1.8, or 1.2 micrometres. If 200 million pixels are placed on a sensor of 76 square millimetres, each is about 0.62 micrometres wide, half the radius of the disc. The finest detail an ideal lens can transmit would still be slightly finer than such pixels can record, so the pixels are not absurd in principle. Practical lenses are not ideal, however, and in most light each pixel receives too few photons to be used alone. This is why neighbouring pixels are commonly combined into groups, and why pixel count by itself is a poor guide to quality."
+   ]
+  },
+  {
+   "heading": "From charge transfer to the active pixel",
+   "blocks": [
+    "Silicon releases electrons when it absorbs visible light, so an array of silicon elements can record an image if the charge in each can be measured. Willard Boyle and George E. Smith of Bell Laboratories devised one means of doing so in 1969 while seeking a semiconductor counterpart to magnetic bubble memory. In their charge-coupled device, or CCD, packets of charge are held under electrodes and passed from one to the next by changing voltages. Their paper of April 1970 listed memory, delay lines and imaging as possible uses [2]. Michael Tompsett and colleagues at the same laboratory soon produced working devices and images, and by 1974 Fairchild offered an area sensor of 100 by 100 elements [2].",
+    "The strength of the CCD is that every packet is measured by the same amplifier, which gives uniform results and low noise. Its efficiency was remarkable by the standards of film: scientific devices can detect up to about 90 per cent of incident photons, compared with around 2 per cent for astronomical photographic plates [2]. The weakness is that charge must survive many hundreds of transfers without loss. Losing even one part in ten thousand per step matters over a thousand steps, since about 10 per cent of the packet is then left behind. High transfer efficiency requires specialised manufacture and substantial drive voltages, and other circuits cannot easily be placed on the same chip.",
+    "The alternative was to put an amplifier inside each pixel. Peter Noble described such an active pixel in the late 1960s, and in 1985 Tsutomu Nakamura's group at Olympus made a working active-pixel device in metal-oxide-semiconductor technology [1]. Early versions suffered from noise, because thousands of separate amplifiers differ slightly from one another. Memory of these failures shaped expectations. When Eric Fossum, hired by NASA's Jet Propulsion Laboratory in 1990 as a specialist in CCDs, proposed a sensor made by the ordinary CMOS process used for logic chips, he met resistance from the imaging industry and some of his own colleagues [4].",
+    "The decisive steps were to transfer charge within the pixel and to measure each pixel twice, before and after the signal charge arrived, and subtract. The technique, correlated double sampling, cancels both the fixed offset of the amplifier and much of its random reset noise [1, 4]. Spacecraft provided the initial motive, since they needed cameras that were small and used little power. Fossum, Sabrina Kemeny and two colleagues founded Photobit in 1995 with an exclusive licence from the California Institute of Technology. Its sensors appeared in web cameras and in a swallowable medical camera before the company was sold to Micron in 2001 [4].",
+    "The CMOS sensor did not win at first by giving better pictures. It won by being cheap to make in existing factories, by using less power and by allowing control and conversion circuits to share the chip. Image quality followed as investment grew. An important borrowing was the pinned photodiode, a buried structure invented at NEC around 1980 for use in CCDs, which reduces dark current and allows complete transfer of charge. Researchers including Michael Guidash, Kazuya Yonemoto and Hirofumi Sumi adapted it to CMOS between 1997 and 2003, and sales of CMOS sensors passed those of CCDs in 2007 [1].",
+    "Two later changes suited the small pixels of phones. Back illumination, introduced commercially by Sony in 2009, turns the silicon over so that light reaches the photodiode without passing through the wiring. Stacking, introduced in 2012, bonds the pixel layer to a separate chip of logic, so that each can be made by the process best suited to it [1]. The volumes were very large. More than a billion CMOS image sensors a year were being made by 2013, and the market was worth nearly 10 billion dollars by 2015, with phones as the principal use [4].",
+    "One compromise of the CMOS design is still visible in pictures. Most such sensors do not capture the whole image at one instant but read it row by row, over an interval of roughly one sixtieth or one fiftieth of a second [1]. A vehicle crossing the scene at 15 metres per second moves about 25 centimetres in a sixtieth of a second, so its lower part is recorded in a different position from its upper part and vertical edges appear slanted. Faster readout, which stacked logic makes possible, reduces this distortion. It also shortens the gap between successive frames, an advantage that matters greatly once pictures are assembled from bursts."
+   ]
+  },
+  {
+   "heading": "Exchanging area for time",
+   "blocks": [
+    "If the aperture cannot be made larger, more light can be collected only by exposing for longer. A single long exposure held in the hand is blurred, and it also saturates in the bright parts of the scene. Burst photography divides the exposure into many short frames, aligns them by computation and adds them. Each frame is short enough to be sharp, while the sum has the photon count of the long exposure. For frames that are otherwise identical, noise relative to signal falls as the square root of their number [9].",
+    "The division has a price, because read noise is incurred once for every frame. For a total signal S divided among n frames, the signal-to-noise ratio is as follows.",
+    {
+     "eq": "SNR_burst = S / √(S + n × r²)",
+     "where": "S is the total number of photoelectrons over the burst, n the number of frames, r the read noise per frame in electrons; dark current is neglected"
+    },
+    "Take a total of 100 photoelectrons. With a read noise of 5 electrons, a single exposure gives a ratio of 8.9 and ten frames give only 5.3. With a read noise of 1.5 electrons, the values are 9.9 and 9.0. In the first case splitting the exposure wastes nearly half the quality; in the second it costs less than a tenth. The success of burst methods in the 2010s therefore depended on the earlier decline of read noise in CMOS sensors. Software received most of the public credit for an improvement that the pixel had made possible.",
+    "Google's HDR+ was an early large-scale use of the method. In October 2014 Marc Levoy described how the camera of the Nexus 5 and Nexus 6 captured a burst lasting between a third of a second and one second, aligned the frames to a sharp one, and averaged them [7]. Its treatment of contrast departed from custom. Photographers normally combine frames of different exposure, which are hard to align because bright areas and noise differ between them. HDR+ gave every frame the same short exposure, chosen so that highlights would not saturate, and recovered shadows by averaging [7]. The published range is from 2 to 8 frames [9].",
+    "Alignment is the difficult part. The hand moves the whole image, and objects within the scene move independently. The method divides each frame into small tiles, finds the displacement of each tile relative to a reference frame, and reduces the contribution of tiles that do not match. If the matching test is too permissive, moving objects leave ghosts. If it is too strict, moving regions receive the benefit of only one frame and stay noisy. The result is an image whose noise varies from place to place, a characteristic that has no counterpart in film.",
+    "Night modes extended the principle. The system published by Orly Liba and colleagues in 2019 aimed at scenes as dark as 0.3 lux, near the point where human vision loses colour. It measures movement of the camera and subject before capture and selects exposure times accordingly, up to 333 milliseconds per frame when the phone is held and 1 second when it is supported, with 6 to 13 frames and at most about 6 seconds of capture [8]. The authors were candid about the hardware limits. At 0.4 lux the autofocus failed about half the time, in which case the lens was set to a fixed distance chosen to keep most of the scene acceptably sharp [8]."
+   ]
+  },
+  {
+   "heading": "Colour, resolution and the use of a trembling hand",
+   "blocks": [
+    "A silicon pixel does not distinguish colours. Most sensors carry a mosaic of filters in the pattern proposed by Bryce Bayer of Kodak in the 1970s, in which half the pixels receive green light, a quarter red and a quarter blue. About two thirds of the colour values in a finished image are therefore not measured but estimated from neighbouring pixels, a process called demosaicing [9, 10]. The estimate fails on fine repeating patterns, where it produces false colour. Interpretation was present in digital photography long before any use of machine learning.",
+    "Burst capture offered a way to replace some of the estimates with measurements. Bartlomiej Wronski and colleagues at Google observed that natural tremor of the hand, at frequencies of about 8 to 12 hertz, shifts successive frames by small and effectively random fractions of a pixel. A point that fell on a green filter in one frame may fall on a red one in the next. Merging the raw frames directly on a finer grid yields a full-colour image without demosaicing and with somewhat higher resolution. The published method combined 15 frames and took about 100 milliseconds for each 12-megapixel frame on a phone of the time [10].",
+    "The gain is real but bounded. The technique recovers detail that the lens transmitted and the pixel grid undersampled, and it cannot recover detail that the lens never delivered. The review by Delbracio and colleagues reports clear improvement at 1.5 times magnification and smaller gains approaching 2 times. Beyond about that point the required alignment becomes very demanding, particularly in dim light [9]. Higher digital zoom relies on filters learned from examples, which supply plausible detail instead of measured detail.",
+    "Colour balance raises a subtler question. The eye adapts to the colour of illumination, so that paper looks white by daylight and by candlelight, and a camera must imitate that adaptation. In very dim or strongly tinted light the calculation has no unique answer. The night photography system was trained on about 5,000 images whose colour had been adjusted by photographers according to preference, not to a physical standard of neutrality [8]. Its tone rendering borrowed from painters, who suggest darkness by raising contrast and deepening shadows, so that a brightened night scene should still look like night [8]. These are aesthetic decisions, made once by engineers and applied to very large numbers of pictures."
+   ]
+  },
+  {
+   "heading": "Depth, blur and several cameras",
+   "blocks": [
+    "A small aperture keeps nearly everything in focus. This is useful for snapshots and unwelcome in portraits, where photographers use a blurred background to isolate the subject. The size of the effect can be calculated. For a subject at distance s, a point far behind it is spread into a disc on the sensor.",
+    {
+     "eq": "b = (f / N) × f / (s − f)",
+     "where": "b is the diameter of the blur disc for a very distant point, f the focal length, N the f-number, s the distance to the subject, all lengths in the same units"
+    },
+    "For the 7 mm lens at f/1.8 and a subject at 2 metres, b is 0.014 mm, about 0.14 per cent of the width of the image. For a 50 mm lens at f/1.8 on full frame it is 0.71 mm, or 2.0 per cent of the width. The two lenses differ in angle of view, but the contrast of roughly fifteen to one shows why the optical effect is weak in a phone. It has to be simulated.",
+    "The system behind the portrait mode of Google's Pixel 2, published in 2018, did this with one camera. A neural network separated people from the background, and depth was estimated from the sensor's dual pixels, in which each pixel is divided so that its halves see through opposite sides of the lens. The two views differ very slightly according to distance, although the separation of the viewpoints is only a millimetre or two. The software combined the two sources and rendered a blur, processing a 5.4-megapixel image in about 4 seconds [6]. Errors occur typically at hair, spectacles and gaps between limbs, where the boundary is ambiguous.",
+    "Zoom was addressed by multiplication. A lens long enough for distant subjects does not fit in a thin body, so manufacturers installed several cameras of fixed focal length and used software to pass between them. Periscope designs turn the light path through a right angle with a prism so that a longer lens can lie along the body, and give optical magnifications of roughly 5 to 10 times [9]. The arrangement has costs. Each additional camera must share a limited volume and budget, so the secondary cameras generally have smaller sensors and perform worse in low light. Colour and geometry must also be calibrated between modules so that switching is not conspicuous.",
+    "Stabilisation is a mechanical complement to the burst. A gyroscope measures rotation, and an actuator moves the lens or the sensor to compensate. The Nokia Lumia 920 of 2012 is the earliest known smartphone with this feature on its main camera [12]. Stabilisation allows each frame to be longer, which reduces the number of frames required and hence the total read noise. It does nothing about movement of the subject. Computation and mechanics are thus not rivals, since each relaxes a limit that the other cannot."
+   ]
+  },
+  {
+   "heading": "How the phone displaced the compact camera",
+   "blocks": [
+    "The first commercial camera phones preceded these methods by more than a decade and were poor cameras. The Kyocera VP-210, sold in Japan from May 1999, had a sensor of 110,000 pixels facing the user and stored up to 20 images. The Sharp J-SH04, released by J-Phone in 2000, sent pictures over the mobile network [12]. Philippe Kahn's demonstration of June 1997, in which he connected a digital camera, a laptop and a mobile phone to send photographs of his newborn daughter to more than 2,000 people, had already shown what was valuable: transmission, not quality [12].",
+    "Sales moved well ahead of quality. More camera phones than standalone digital cameras were sold worldwide in 2003, and sales of compact cameras peaked around 2010 [12]. HDR+ appeared in 2014 and handheld night modes later still. The sequence matters for explanation. Computational photography did not cause the collapse of the compact camera, which was well advanced before burst merging was common. The phone won first on availability and connection, and improved its pictures afterwards, partly with the revenue from success.",
+    "Economists of innovation would recognise the pattern of a product that is worse by the established measure and better by a new one. But the usual version of that story has the newcomer eventually surpassing the incumbent by the old measure as well. Here the evidence is mixed. With good light and static scenes, differences are hard to see at the size of a phone screen. With fast action, distant subjects or large prints, area still prevails, because a moving subject cannot be captured repeatedly and because optical resolution depends on aperture. Larger cameras survived in those uses.",
+    "The burst itself could be applied to a large camera, and the review cited above notes that phones carry roughly a hundred times the computing power of a typical reflex camera [9]. That large cameras made limited use of it for years was a matter of industrial organisation. Phone makers could spread the cost of custom processors and software teams over tens or hundreds of millions of units, and could update the software after sale. Camera makers, with far smaller and falling volumes, could not."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: credit and authenticity",
+   "blocks": [
+    "The Nobel Prize in Physics for 2009 was awarded in part to Boyle and Smith for the CCD, described in the citation as an imaging semiconductor circuit. Tompsett objected that they had devised a memory and that the imaging work was his: \"All the imaging and reduction to practice was me\" [5]. He is the sole inventor on United States Patent 4,085,456, which covers charge-transfer imaging devices [5]. Against this stands the paper of April 1970, in which Boyle and Smith named imaging as one possible application [2]. The disagreement is less about facts than about whether an invention consists of the concept, the recognition of its use or the first working embodiment.",
+    "The same question arises for the CMOS sensor. Fossum is widely credited with it, and the technical record supports a strong claim for the low-noise version with charge transfer inside the pixel. Yet active pixels had been proposed in the 1960s, built at Olympus in the 1980s and pursued at Toshiba, Canon and Mitsubishi before or alongside the work in California [1]. Fossum's distinctive contribution can be described as a combination: a particular pixel, a noise-cancelling readout, manufacture in a standard process, and persistence in bringing the result to market against established opinion.",
+    "The second debate concerns truth. In March 2023 a user of the Reddit website photographed a deliberately blurred image of the Moon on a screen with a Samsung phone and obtained a picture with detail absent from the source. Samsung repeated an explanation first published in Korea in 2022: the camera combined multiple-frame processing with a trained model that improves the Moon when it recognises it. The company undertook to reduce confusion between photographing the Moon and photographing a picture of it. The journalist who reported the statement judged the process aggressive but the results \"not completely fake\" [11].",
+    "The case is instructive because the Moon is a special subject. It keeps nearly the same face towards the Earth, so a model that has learned its appearance can supply correct detail that the lens did not record. The output may be accurate as a picture of the Moon while being false as a record of what that camera observed on that occasion. For a holiday photograph the distinction hardly matters. For evidence of a new event, such as damage to a building, a model that supplies the expected appearance would be harmful precisely because it is convincing.",
+    "A workable boundary can be drawn from the methods described earlier. Averaging frames, correcting offsets and super-resolution from sub-pixel shifts all increase the information taken from the scene. Learned enlargement and recognition of subjects add information taken from other scenes. White balance and tone rendering lie between, since they interpret measurements without inventing structure. The categories are clear in principle but are not visible in the finished file. One technical proposal is to preserve the raw frames or to attach a signed history of processing, though neither helps a viewer who sees only a copy.",
+    "Assessment of quality has its own difficulty. Much of the best technical literature on phone photography was written by engineers at one company about its own products, including most of the papers used here, and three of the four authors of the main review worked there [9]. The papers are detailed and have been peer reviewed, but comparisons with competing systems chosen by the authors are not independent tests. Preference studies measure what viewers like, which may be saturation and contrast and not fidelity. Neither megapixels nor popularity answers the question of whether a picture is right."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Shot noise",
+   "def": "Random variation in the number of photons detected, with a standard deviation equal to the square root of the average number."
+  },
+  {
+   "term": "Read noise",
+   "def": "Random error added each time the charge in a pixel is measured, expressed in electrons."
+  },
+  {
+   "term": "Crop factor",
+   "def": "The diagonal of a full-frame sensor divided by the diagonal of the sensor in question."
+  },
+  {
+   "term": "Charge-coupled device (CCD)",
+   "def": "An image sensor that moves packets of charge across the chip to a common output amplifier."
+  },
+  {
+   "term": "Active-pixel sensor",
+   "def": "An image sensor in which each pixel contains at least one amplifying transistor."
+  },
+  {
+   "term": "Correlated double sampling",
+   "def": "Measurement of a pixel before and after its signal charge arrives, so that the difference removes offset and reset noise."
+  },
+  {
+   "term": "Burst photography",
+   "def": "Capture of several short exposures that are aligned and merged into one image with less noise."
+  },
+  {
+   "term": "Demosaicing",
+   "def": "Estimation of the missing colour values at each pixel of a sensor covered by a mosaic of colour filters."
+  },
+  {
+   "term": "Dual pixel",
+   "def": "A pixel divided into two halves that receive light through opposite sides of the lens, used for focusing and depth estimation."
+  }
+ ],
+ "check": [
+  {
+   "q": "By how much must the detected light increase to double the signal-to-noise ratio when shot noise dominates?",
+   "a": "Four times",
+   "wrong": [
+    "Two times",
+    "The square root of two times",
+    "Sixteen times"
+   ],
+   "why": "The ratio grows as the square root of the number of photons, so doubling it requires four times as many."
+  },
+  {
+   "q": "Why did low read noise make burst photography practical?",
+   "a": "Read noise is added once per frame, so dividing an exposure into many frames is costly unless it is small",
+   "wrong": [
+    "Low read noise makes the lens aperture larger",
+    "Read noise prevents the hand from shaking",
+    "Low read noise removes the need to align the frames"
+   ],
+   "why": "In the worked example, ten frames lose nearly half the quality at 5 electrons of read noise but less than a tenth at 1.5 electrons."
+  },
+  {
+   "q": "How did HDR+ differ from the usual way of combining frames for scenes of high contrast?",
+   "a": "It gave all frames the same short exposure and recovered the shadows by averaging",
+   "wrong": [
+    "It used one very long exposure",
+    "It used a separate lens for each brightness level",
+    "It fired the flash during half of the frames"
+   ],
+   "why": "Equal exposures are easier to align, and a short exposure prevents the highlights from saturating."
+  },
+  {
+   "q": "What does the order of events suggest about the decline of the compact camera?",
+   "a": "It began before burst merging was common, so availability and connection explain it better than computational photography",
+   "wrong": [
+    "It was caused by night modes introduced in the 1990s",
+    "It began only after phones had full-frame sensors",
+    "It followed the end of CCD research in 1970"
+   ],
+   "why": "Compact camera sales peaked around 2010, while HDR+ was described in 2014 and handheld night modes came later."
+  }
+ ],
+ "discussion": [
+  "Should a camera application be required to state when it has added detail learned from other images, and how could such a notice survive copying?",
+  "Is it reasonable to award credit for the solid-state camera to the inventors of a memory device?",
+  "If phone cameras impose the aesthetic preferences of a few engineering teams, does this differ from the influence once held by the manufacturers of film?"
+ ],
+ "sources": [
+  {
+   "title": "Active-pixel sensor",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Active-pixel_sensor"
+  },
+  {
+   "title": "Charge-coupled device",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Charge-coupled_device"
+  },
+  {
+   "title": "Image sensor format",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Image_sensor_format"
+  },
+  {
+   "title": "CMOS image sensors (NASA Spinoff 2017)",
+   "publisher": "NASA",
+   "url": "https://spinoff.nasa.gov/Spinoff2017/cg_1.html"
+  },
+  {
+   "title": "Nobel Controversy: Former Bell Labs Employee Says He Invented the CCD Imager",
+   "publisher": "IEEE Spectrum, 2009",
+   "url": "https://spectrum.ieee.org/nobel-controversy-former-bell-labs-employee-says-he-invented-the-ccd-imager"
+  },
+  {
+   "title": "Synthetic Depth-of-Field with a Single-Camera Mobile Phone (Wadhwa and others)",
+   "publisher": "arXiv; SIGGRAPH 2018",
+   "url": "https://arxiv.org/abs/1806.04171"
+  },
+  {
+   "title": "HDR+: Low Light and High Dynamic Range photography in the Google Camera App (Levoy)",
+   "publisher": "Google Research, 2014",
+   "url": "https://research.google/blog/hdr-low-light-and-high-dynamic-range-photography-in-the-google-camera-app/"
+  },
+  {
+   "title": "Handheld Mobile Photography in Very Low Light (Liba and others)",
+   "publisher": "arXiv; ACM Transactions on Graphics, 2019",
+   "url": "https://ar5iv.labs.arxiv.org/html/1910.11336"
+  },
+  {
+   "title": "Mobile Computational Photography: A Tour (Delbracio and others)",
+   "publisher": "arXiv, 2021",
+   "url": "https://ar5iv.labs.arxiv.org/html/2102.09000"
+  },
+  {
+   "title": "Handheld Multi-Frame Super-Resolution (Wronski and others)",
+   "publisher": "arXiv; ACM Transactions on Graphics, 2019",
+   "url": "https://ar5iv.labs.arxiv.org/html/1905.03277"
+  },
+  {
+   "title": "Samsung moon photos explanation",
+   "publisher": "9to5Google, 2023",
+   "url": "https://9to5google.com/2023/03/15/samsung-moon-photos-explanation/"
+  },
+  {
+   "title": "Camera phone",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Camera_phone"
+  }
+ ]
+}

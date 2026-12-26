@@ -1,0 +1,355 @@
+{
+ "n": 5,
+ "title": "The Personal Communicator: IBM Simon, the Nokia 9000 and the Problem of Premature Integration",
+ "when": "1992 – 2000",
+ "abstract": "The IBM Simon, sold by BellSouth from August 1994 to February 1995, combined a cellular telephone, a touch screen and a set of office programs in one handheld unit. It is now routinely called the first smartphone, a label its makers never used. This chapter asks what Simon actually was, how it was built, and why a product that won industry awards left the market within about six months. It draws on surviving internal status notes, the launch press release, contemporary newspaper reports, IBM's patent and a paper by the project's human factors engineer. These show a capable and carefully tested design limited by the channel it had to use, by its price relative to what consumers said they would pay, and by a corporate arrangement that gave it one distributor and no protected second generation. The chapter then follows two alternative routes to the same goal, Nokia's Communicator and the Symbian consortium, and closes with the dispute over the word first.",
+ "sections": [
+  {
+   "heading": "The question: what kind of failure was Simon?",
+   "blocks": [
+    "On 16 August 1994 BellSouth Cellular began selling a telephone that had no telephone keypad. In place of buttons it had a tall liquid crystal display covered by a touch-sensitive layer, and behind the display sat a small computer that could keep a diary, store addresses, send a fax and exchange electronic mail [8]. The device was called Simon. It was withdrawn in February 1995, after about 50,000 had been sold [8]. For more than a decade it was a footnote. After the iPhone appeared in 2007 it acquired a new reputation as the ancestor of the smartphone, and most writing about it since then has been retrospective in the strict sense: it reads the device backwards from what came later.",
+    "That habit produces two opposite errors. One treats Simon as a prophecy ignored by a dull market. The other treats it as a clumsy curiosity that deserved its fate. Both skip the more useful question, which is what sort of failure this was. A product can fail because it does not work, because it works but costs too much, because the network it depends on cannot support it, or because the organisation that made it has no reason to make the next one. These causes have different implications. A device killed by its own defects teaches little about its category; a device killed by missing infrastructure may be followed by success once the infrastructure arrives.",
+    "The evidence for Simon is unusually good for a short-lived consumer product. Members of the original team have placed internal memoranda, the draft specification, service manuals, press material and newspaper clippings in a public archive [1]. The engineer responsible for usability published a paper describing the methods used [6]. The central patent is available in full [7]. Taken together these sources allow the project to be reconstructed from documents written at the time rather than from later interviews, and they correct several details that have been repeated in secondary accounts.",
+    "The argument here is that Simon was a competent integration of mature components, not a leap in any one of them. Its weakness was that integration itself brought few benefits in 1994 beyond carrying one object instead of several, while it brought every cost: weight, power, price, testing and dependence on a voice network. The later history of the Nokia 9000 and of Symbian shows other firms attacking those same costs from different directions."
+   ]
+  },
+  {
+   "heading": "Fourteen weeks in Boca Raton",
+   "blocks": [
+    "Simon came out of the Advanced Technology department at IBM's site in Boca Raton, Florida, the laboratory that had produced the IBM PC a decade earlier. In July 1992 an engineer there, Frank Canova, showed managers a mock-up of a combined telephone and application device. It was a touch screen on a cathode ray tube, wired beneath the table to a personal computer running Visual Basic [1]. The managers asked for a working handheld version in time for the Comdex trade show in Las Vegas that November. The archive kept by the team gives the time available as 15 weeks; an IBM executive told USA Today at the show that the unit had been developed in 14 [1, 3].",
+    "The internal status notes for the period from 18 September to 6 November 1992 describe what that meant in practice [2]. The team did not design a radio. It took Motorola MicroTAC cellular phones, of which six were in hand by early November, and joined them to a custom circuit board built around a highly integrated processor chip from a small company called Vadem. The board was first powered on 16 October. The disk operating system started on the final prototype on 26 October, and a complete unit was assembled and working on 2 November. The modem, which had to pass data over a cellular voice channel, was brought up first at 1,200 bits per second and then at 2,400 in both directions [2].",
+    "The notes are equally clear about what did not work. Receiver sensitivity fell after about two hours of running, which the engineers traced to grounding, the tightness of the chassis and the stability of the platform. This is a classic difficulty of putting a digital computer and a sensitive radio receiver in one small enclosure: the computer's clock and its harmonics are noise sources a few centimetres from the antenna. Messages on the three-wire link between the computer and the telephone were being corrupted, so that the phone sometimes lost its connection or switched itself off [2]. None of these faults was unusual for a prototype, but they show where the real engineering problem lay. Each half was well understood. The interface between them was not.",
+    "Published accounts disagree about the date of the first public showing. The team's own history gives 23 November 1992 [1], while the usual secondary date is 16 November [8]. A dated newspaper page settles the point in favour of the earlier one. USA Today for Tuesday 17 November 1992 already describes the prototype from the show floor, reporting a 16-ounce device with an on-screen keypad that ran MS-DOS and could receive computer files, let the user mark them up, and send them on by cellular radio [3]. The same article records something retrospective histories leave out. AT&T was exhibiting its own personal communicator at a price of $3,000, and the reporter wrote of dozens of other companies showing machines that combined computing and communication [3]. IBM's prototype was a notably small member of a crowded class.",
+    "The demonstration included screens of weather, share prices, maps and sports results. These were static images; no commercial service existed to supply the data, and they were left out of the product [1]. They are sometimes cited as evidence that Simon anticipated the modern application store. They are better understood as evidence that its designers knew what such a device ought to do and also knew that nothing outside the device could yet support it."
+   ]
+  },
+  {
+   "heading": "From demonstration to product",
+   "blocks": [
+    "The show attracted executives from BellSouth, one of the regional telephone companies created by the break-up of the Bell System, whose cellular subsidiary served more than 1.7 million customers in 15 states [5]. The commercial version, code-named Angler, was designed by IBM and sold under BellSouth's name. IBM granted BellSouth Cellular exclusive distribution rights in the United States [5]. Motorola, whose telephones had been used in the prototype, declined to manufacture the product, reportedly because it feared IBM would become a competitor in handsets, and IBM turned to Mitsubishi [8]. The Wall Street Journal reported in October 1993 that units would be built at a Mitsubishi consumer electronics plant in Braselton, Georgia [4].",
+    "The financial terms are of some interest. According to the same report, IBM would receive a small share of the monthly income BellSouth earned from customers using Simon on its cellular and paging networks, which would also give IBM a detailed view of what people did with the device [4]. The arrangement recognised early that the value of a connected handheld lies partly in service revenue, not only in the sale of hardware. It also tied the product's reach to a single carrier's shops, coverage and enthusiasm.",
+    "BellSouth announced Simon in Orlando on 2 November 1993. Its press release promised first deliveries that December in four Florida markets, other BellSouth areas by March 1994 and national distribution by April [5]. None of those dates was met. Testing exposed software faults, a revised date of May 1994 also passed, and sales began in mid-August [8]. The delay of about eight months matters because the product's hardware had been chosen in 1992 and 1993. Every month of testing was a month in which ordinary telephones became smaller.",
+    {
+     "table": {
+      "caption": "Announced and actual milestones for Simon [1, 3, 5, 8]",
+      "head": [
+       "Milestone",
+       "Announced or planned",
+       "Actual"
+      ],
+      "rows": [
+       [
+        "Working prototype at Comdex",
+        "November 1992, set in summer 1992",
+        "Shown by 16-17 November 1992"
+       ],
+       [
+        "First sales in Florida",
+        "December 1993",
+        "Not met"
+       ],
+       [
+        "Other BellSouth markets",
+        "By March 1994",
+        "Not met"
+       ],
+       [
+        "General availability",
+        "April 1994, later May 1994",
+        "16 August 1994"
+       ],
+       [
+        "Withdrawal",
+        "Not announced",
+        "February 1995"
+       ]
+      ]
+     }
+    },
+    "IBM did begin a successor. The project, called Neon, was intended to be much smaller, with a 320 by 480 pixel display, a digital radio and text that turned between portrait and landscape when the user tilted the device. It did not survive a reorganisation. IBM reduced its Boca Raton site and moved the work to Raleigh, North Carolina, under a new name, Bobcat, without the original team, and the effort was abandoned [1]. A European version discussed with Alcatel also came to nothing [1]."
+   ]
+  },
+  {
+   "heading": "Inside the device: a personal computer with a radio",
+   "blocks": [
+    "The patent that covers Simon's design describes its processor as embodying the architecture of the IBM PC/XT on a single chip [7]. That sentence explains most of the engineering. The Vadem part placed a processor compatible with Intel's 8086, running at 16 MHz in the product, on the same silicon as the memory controller, display controller and other support circuits that filled a desktop computer's main board in 1983 [7, 8]. The operating system was a version of DOS supplied for use in read-only memory [8]. Choosing a PC-compatible design meant that programs could be written and tested with ordinary tools, which is one reason a prototype could be running within weeks of the first board arriving.",
+    "The price of that choice was an operating system designed to run one program at a time. The patent is mostly concerned with working around this limit. It describes a program called the Navigator, which stays in memory alongside whichever application is running. Only three things are resident at once: the operating system, the Navigator and one application. Every screen carries four fixed controls, for help, the telephone, the tools and going back. When the user moves from one task to another, the Navigator records the sequence of calls on a stack, so that pressing the back control removes the latest entry and restarts the previous program [7]. The user perceives several cooperating applications. The machine is in fact stopping and restarting single programs in an order it remembers.",
+    "This is a real contribution to the design of small devices and it is easily overlooked because it now seems obvious. A desktop computer of the period displayed overlapping windows and expected its owner to manage them. On a display 36 millimetres wide that model is useless. Full-screen applications, a permanent route to the telephone and a history of where one has been are answers to a problem of screen area, and they were reached here by engineers who had started from DOS.",
+    "Memory was tight. Simon had about 1 megabyte of working memory and 1 megabyte of flash storage, which compression software stretched to about 2 megabytes [8]. A slot for PCMCIA cards, the credit-card-sized modules developed for laptops, allowed more storage or a pager to be added [5, 8]. Because the contents of working memory vanish without power, the patent provides a small backup battery and a circuit that watches the main supply. If the voltage falls, the circuit forces an interrupt that cannot be ignored, giving the processor time to store its state before it stops [7]. Losing a customer's address book was plainly regarded as a worse failure than dropping a call.",
+    "The display is a case where documents disagree with common references. Encyclopedic accounts give a resolution of 160 by 293 pixels [8]. The team's archive says 640 by 200, the standard of IBM's Color Graphics Adapter, and the human factors paper also specifies that resolution for a screen measuring 36 by 115 millimetres [1, 6]. A simple calculation helps to judge between them. Dividing each dimension by its number of pixels gives the pixel pitch.",
+    {
+     "eq": "p = L / N; 115 mm / 640 = 0.180 mm; 36 mm / 200 = 0.180 mm",
+     "where": "p is the pixel pitch, L the length of the active display in one direction and N the number of pixels in that direction"
+    },
+    "With 640 by 200 the pixels are square, about 0.18 millimetres on a side, or roughly 141 to the inch. With 160 by 293 on the same glass they would be 0.23 by 0.39 millimetres, an odd and undesirable shape for text and drawing. The participants' figure is therefore the more plausible one, although this is an inference from geometry and not a measurement of a surviving unit."
+   ]
+  },
+  {
+   "heading": "The voice channel as a data link",
+   "blocks": [
+    "Simon used the Advanced Mobile Phone System, the analogue American cellular network, which carried speech by frequency modulation. The network had no idea that it was carrying data. To send electronic mail the device placed an ordinary telephone call to an office computer running Lotus cc:Mail with a remote dial-in connection, and a modem turned bits into tones that the voice channel could carry [5]. Nothing could arrive unless the user, or the device on the user's instruction, first made a call. There was no notion of being continuously connected, and the customer paid for the time the channel was open and not for the quantity of information moved.",
+    "The rate was 2,400 bits per second for data and up to 9,600 for fax [8]. The time to move a file is found by dividing its size by the rate, ignoring call set-up, error correction and repeated blocks, all of which make matters worse in practice.",
+    {
+     "eq": "t = n · b / R",
+     "where": "t is the transfer time in seconds, n the number of characters or pixels, b the bits needed for each, and R the line rate in bits per second"
+    },
+    "Take a message of 2,000 characters, about a page of typing. With the start and stop bits normally added in modem communication each character needs 10 bits, so the message is 20,000 bits and takes 20,000 / 2,400, or 8.3 seconds. That is perfectly acceptable. Take next one uncompressed image filling Simon's own screen, 640 by 200 pixels at one bit each. It contains 128,000 bits and needs about 53 seconds. Filling the 1 megabyte of flash storage, 8,388,608 bits, would take 3,495 seconds, or 58 minutes. The table sets these results beside the 9,600 bit rate that became standard for data on early digital networks such as the one used by Nokia's Communicator.",
+    {
+     "table": {
+      "caption": "Calculated minimum transfer times at two line rates, using the data rates and memory size reported for Simon [8]",
+      "head": [
+       "Content",
+       "Size in bits",
+       "At 2,400 bit/s",
+       "At 9,600 bit/s"
+      ],
+      "rows": [
+       [
+        "2,000-character message",
+        "20,000",
+        "8.3 s",
+        "2.1 s"
+       ],
+       [
+        "One full Simon screen, uncompressed",
+        "128,000",
+        "53 s",
+        "13 s"
+       ],
+       [
+        "1 megabyte of flash memory",
+        "8,388,608",
+        "58 min",
+        "15 min"
+       ]
+      ]
+     }
+    },
+    "The numbers show that text was feasible and almost everything else was not. They also explain a decision that can look eccentric today, the emphasis on fax. A fax machine needed no account, no compatible software and no knowledge on the part of the recipient. Simon could receive a fax, let the user write on it with a stylus and return it [5]. In 1993 that connected its owner to nearly every office in the country, whereas its electronic mail connected only to firms running a suitable cc:Mail post office.",
+    "Power was the other consequence of using a voice network. The launch material gives the telephone's output as 0.6 watts [5]. An analogue phone transmits throughout a call, and in this device the same battery also fed a computer, a modem and a backlight. The pack was of the nickel-cadmium type, and talk time is generally given as about one hour [8]. The status notes and the patent both show careful attention to saving power in the computer section, with backlight time-outs and a suspend mode under development [2, 7]. Such measures lengthen the life of an idle organiser. They do little during a call, when the transmitter dominates. A user who relied on the diary all day therefore risked exhausting the telephone, and a user who talked at length risked losing the diary. Two separate devices with two batteries did not have this problem."
+   ]
+  },
+  {
+   "heading": "Usability as an engineering discipline",
+   "blocks": [
+    "The least known part of the project is perhaps the most professional. James R. Lewis of IBM's Human Factors Group joined after being asked how small a touch-screen button could be while remaining usable, and stayed for two years [6]. His account lists focus groups, daily design meetings held before significant code was written, expert reviews of competing products, and three rounds of testing with users. The team began with 38 test scenarios and finished with 54, some of them crossing from one application to another. Three products considered the likeliest competitors were measured with the same scenarios, so that Simon's targets were set by what rivals achieved [6].",
+    "Some of the findings were small and quantitative. Because the screen was narrow, the designers needed to know how much space a name required. Analysis of American names gave an average length of about 14 characters, and a button able to show 20 would display the complete name 99.2 per cent of the time. For calendar entries written by users, the 95th percentile was 253 characters [6]. Decisions about truncation and scrolling could then be based on distributions instead of guesses.",
+    "Text entry received the closest study. Simon offered three methods: a miniature standard keyboard drawn on the screen, handwriting stored as an image, and a predictive keyboard that displayed only a few letters at a time, chosen by the statistics of three-letter sequences in English. The predictive design was ingenious and allowed larger targets. In controlled comparison, however, the most effective and most preferred method was tapping on the small standard keyboard [6]. Familiarity was worth more than target size. The lesson has a direct descendant, since later touch-screen telephones kept the standard layout and used prediction to correct errors after the fact.",
+    "In the last test before release Simon's average ratings on a standard satisfaction questionnaire were significantly better than the competitive benchmarks on every scale. The product won the Best of Show award at Comdex in 1993, an Award of Distinction from Byte and a Grand Award from Popular Science [6]. This evidence comes from a member of the project and should be read with that in mind; satisfaction in a laboratory is not the same as willingness to pay. A more detached reviewer, Harry McCracken, who tested the device for InfoWorld in October 1994, later recalled that it could take 10 seconds to respond and that using the full keyboard meant turning the unit sideways [9]. Both descriptions can be true. The interface was well organised, and the processor beneath it was slow."
+   ]
+  },
+  {
+   "heading": "Price, demand and the missing complements",
+   "blocks": [
+    "Simon was sold at $899 with a two-year contract and $1,099 without; the contract price was later cut to $599 [8]. Whether this was high depends on the comparison. Against AT&T's EO communicator, which cost up to $3,000 and weighed 2.3 pounds, it was cheap [4]. Against what people said they would spend, it was not. A consultancy that ran focus groups with 200 consumers in 20 cities in 1993 found strong interest in exactly the functions Simon offered, combined with resistance to paying for them [4].",
+    {
+     "table": {
+      "caption": "Focus groups on personal digital assistants, 200 consumers in 20 US cities, 1993, as printed in the Wall Street Journal [4]",
+      "head": [
+       "Measure",
+       "Result"
+      ],
+      "rows": [
+       [
+        "Rated telephone or pager among most useful features",
+        "86%"
+       ],
+       [
+        "Rated calendar among most useful",
+        "83%"
+       ],
+       [
+        "Rated electronic mail among most useful",
+        "82%"
+       ],
+       [
+        "Rated calculator or address file among most useful",
+        "82%"
+       ],
+       [
+        "Highest acceptable price named",
+        "$1,000"
+       ],
+       [
+        "Median acceptable price",
+        "$452"
+       ],
+       [
+        "Average acceptable price",
+        "$350"
+       ],
+       [
+        "Actual price of most products",
+        "$700 to $1,000"
+       ]
+      ]
+     }
+    },
+    "The product's price was about twice the median that people had named. The gap mattered because the alternative was not going without. A customer could own an ordinary cellular telephone, a paper diary and an office fax machine, and the value of Simon was only the convenience of combining them. Economists would say that the device had close substitutes for each of its functions, and that its premium had to be justified entirely by integration.",
+    "Its complements, the goods and services that raise the value of a product when used with it, were almost absent. There was no consumer electronic mail of any size, no mobile web, and no packet service that kept a handset connected. Third-party software hardly existed: one after-market program is recorded, a dispatching system for field workers costing $2,999 for the office computer and $299 for each Simon [8]. The Journal's reporter identified the problem before launch, writing that the cellular networks beginning to carry data could be unreliable, especially if the sender was moving, and that monthly fees could run high [4].",
+    "Measured against its circumstances, 50,000 units in about six months is less feeble than it sounds. It equals 50,000 / 1,700,000, or 2.9 per cent, of the customer base BellSouth had claimed in late 1993, from a device sold by a single carrier. At the contract price it represents at most about $45 million in retail sales. That was a respectable niche for a specialist manufacturer. For IBM, reorganising its personal computer business and closing down activity in Boca Raton, it was not a reason to continue."
+   ]
+  },
+  {
+   "heading": "Other routes: Nokia's Communicator and the Symbian consortium",
+   "blocks": [
+    "Nokia approached the same combination from the telephone side. The 9000 Communicator, shown at the CeBIT fair in 1996 and sold from the middle of August, was a mobile phone attached to a folding organiser with a full keyboard [10, 12]. The organiser half used an Intel 386-class processor at 24 MHz and the GEOS operating system; of its 8 megabytes of memory, 6 were taken up by the system and built-in programs. It weighed 397 grams and cost 2,700 marks in Germany [10]. Nokia did not try to make one surface serve for both dialling and typing. It gave each task its own controls and accepted the bulk.",
+    "The commercial result was better but still modest. About 361,000 of the 9000 were sold. In the same year Nokia's basic 1610 telephone sold 5.6 million [10]. The ratio, about one to 15.5, indicates how small the market for handheld offices remained even when a leading manufacturer with a digital network behind it made the attempt. What Nokia had, and IBM lacked, was a reason to persist. The Communicator strengthened the position of a company whose core business was telephones, and the line was carried on through several generations.",
+    "The third approach concerned software. In June 1998 the British firm Psion turned its operating system group into a joint company, Symbian, with Nokia and Ericsson; Motorola joined in October [11]. Psion's EPOC system had been designed for battery-powered handhelds, and the handset makers wanted a common platform that none of them would control and that would keep the software layer out of the hands of the personal computer industry. The shareholdings show how carefully the balance was struck. Motorola's stake of 23.1 per cent matched those of Nokia and Ericsson, with Psion holding 31.1 [11]. Matsushita paid 22 million pounds for 8.8 per cent in May 1999 [11], a price that implies a value for the whole company of 22 / 0.088, or 250 million pounds, less than a year after its foundation.",
+    "Ericsson's R380, which reached customers in late 2000, was the first telephone to use this software. It was marketed as a smartphone, but its owner could not install programs. The Nokia 9210, released in June 2001, was the first Symbian telephone open to additional applications [12]. The consortium solved one of Simon's problems, the cost of writing a complete system for a single product. It introduced another, since partners who competed in handsets had differing interests in the user interface and in one another's success. Motorola sold its stake in 2003, and by 2008 Nokia owned nearly half and bought the remainder for 264 million euros [11]. A platform created so that no manufacturer should own it had become the property of one."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: was it the first smartphone?",
+   "blocks": [
+    "Three different claims are commonly run together. The first is about words. Nobody sold Simon as a smartphone. IBM and BellSouth called it a personal communicator, and the team's own history explains that the other term was not then in use for such a thing [1]. The two-word phrase smart phone can be found in the press from 1980, the joined form appeared in several capitalisations during the 1980s, and Ericsson used the modern spelling in 1997 for a concept device, the GS88 [12]. The label is therefore a later classification, which does not make it wrong but does make it a judgement.",
+    "The second claim is about priority among products. BellSouth's own release called Simon the first fully integrated handheld device of its kind [5]. The careful wording reflects the competition. AT&T's EO offered cellular calling and computing earlier, but it was the size of a clipboard [4]. If handheld means usable at the ear in one hand, Simon has a strong case. If the category requires only a portable computer with cellular telephony, it does not. A stricter definition that demands a wide choice of installable software would exclude Simon in practice and Ericsson's R380 by design, and would move the starting point to 2001 or later. The history of smartphones used as a reference here illustrates the difficulty by calling Simon both one of the first commercial smartphones and an important forerunner of them [12]. Priority depends on the definition, and the definitions were written after the event.",
+    "The third claim is about cause: that Simon failed because it was ahead of its time. McCracken's version is the most persuasive. He argues that several generations would have been needed to reach a successful product and that IBM was unlikely to pay for them [9]. The surviving documents support this, but they also suggest that the phrase hides distinct factors. Battery and weight were limits of technology that time would relieve for anyone. The shortage of electronic mail users and packet networks was a limit of infrastructure. Exclusive distribution through one carrier, the eight-month slip and the dispersal of the team were decisions. Only the first two are properly called timing.",
+    "There is also a gap in the evidence. The sales figure of 50,000 is repeated everywhere, including by the team [1], yet no published accounts from IBM or BellSouth have been found in preparing this chapter to show how many units were manufactured, returned, given to employees or discounted, or what the project cost. Until such records appear, statements that Simon lost money, though likely, remain unproven. What can be said is narrower and more interesting. By 1994 the handheld telephone-computer was technically possible, was well tested, and was understood by its designers in terms close to those of today. The parts that were missing lay mostly outside the case."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Personal communicator",
+   "def": "The industry's name in the early 1990s for a portable device combining cellular or wireless messaging with organiser functions."
+  },
+  {
+   "term": "AMPS",
+   "def": "Advanced Mobile Phone System, the analogue first-generation cellular standard used in the United States, on which Simon operated."
+  },
+  {
+   "term": "PCMCIA card",
+   "def": "A credit-card-sized plug-in module, standardised for portable computers, that could hold memory, a modem or a pager."
+  },
+  {
+   "term": "System on a chip",
+   "def": "An integrated circuit that places a processor and most of the supporting circuits of a computer on one piece of silicon."
+  },
+  {
+   "term": "Pixel pitch",
+   "def": "The distance between the centres of neighbouring picture elements on a display."
+  },
+  {
+   "term": "Circuit-switched data",
+   "def": "Data sent over a connection that is reserved, and normally charged for, during the whole call whether or not information is flowing."
+  },
+  {
+   "term": "Complementary good",
+   "def": "A product or service that makes another more valuable when the two are used together, such as a mail service for a messaging device."
+  },
+  {
+   "term": "Call stack navigation",
+   "def": "A method in which the order of opened programs is recorded so that a back command can return the user to each earlier one in turn."
+  }
+ ],
+ "check": [
+  {
+   "q": "What did the Navigator described in IBM's patent do?",
+   "a": "It recorded the order in which applications were called so that a DOS machine running one program at a time could behave like a set of linked tools",
+   "wrong": [
+    "It located the user by measuring signals from nearby cell sites",
+    "It allowed many programs to run at the same time in overlapping windows",
+    "It converted handwriting into printed text"
+   ],
+   "why": "Only the operating system, the Navigator and one application were resident at a time; a stack of calling sequences made the back control possible."
+  },
+  {
+   "q": "Which text entry method did users perform best with and prefer in IBM's tests?",
+   "a": "Tapping on a small standard on-screen keyboard",
+   "wrong": [
+    "Tapping on the predictive keyboard with large keys",
+    "Handwriting on the sketch pad",
+    "Speaking to a voice recogniser"
+   ],
+   "why": "Lewis reported that the familiar layout beat the predictive keyboard in both effectiveness and preference, despite its smaller targets."
+  },
+  {
+   "q": "About how long would 128,000 bits, one uncompressed Simon screen, take at 2,400 bits per second?",
+   "a": "53 seconds",
+   "wrong": [
+    "5 seconds",
+    "13 seconds",
+    "58 minutes"
+   ],
+   "why": "Dividing 128,000 by 2,400 gives 53.3 seconds, before allowing for call set-up and errors."
+  },
+  {
+   "q": "What does the 1993 consumer survey printed by the Wall Street Journal suggest about demand?",
+   "a": "People valued the functions highly but named typical acceptable prices far below what the products cost",
+   "wrong": [
+    "People had no interest in portable electronic mail",
+    "People were willing to pay more than $1,000 for a combined device",
+    "People wanted computing power but not telephone functions"
+   ],
+   "why": "Over 80 per cent rated phone, calendar and mail as most useful, but the median acceptable price was $452 against actual prices of $700 to $1,000."
+  }
+ ],
+ "discussion": [
+  "If IBM had kept the Boca Raton team together and released Neon, which of Simon's problems would a second generation have solved, and which would have remained?",
+  "Should a historical category such as smartphone be defined by what a device could do, by how it was sold, or by how people used it? What changes in the history under each definition?",
+  "Was exclusive distribution through BellSouth a mistake, or a reasonable way of obtaining network expertise and customers for an untested product?"
+ ],
+ "sources": [
+  {
+   "title": "Simon History: the historic record",
+   "publisher": "Simoneers project archive (GitHub), kept by members of the original IBM team",
+   "url": "https://simoneer.github.io/history/"
+  },
+  {
+   "title": "Pre-Comdex status summary, 18 September to 6 November 1992",
+   "publisher": "IBM internal memo, Simoneers project archive",
+   "url": "https://raw.githubusercontent.com/simoneer/history/master/Internal%20Memos/PreComdexStatusSummary.txt"
+  },
+  {
+   "title": "IBM's new PC vision: Personal communications (USA Today, 17 November 1992)",
+   "publisher": "USA Today, scan in the Simoneers project archive",
+   "url": "https://raw.githubusercontent.com/simoneer/history/master/News_clippings/IBM's%20new%20PC%20vision%20Personal%20Communications%20(USA%20Today).pdf"
+  },
+  {
+   "title": "IBM, BellSouth Team Up to Sell 'Simon' (Dennis Kneale, 29 October 1993)",
+   "publisher": "Wall Street Journal, scan in the Simoneers project archive",
+   "url": "https://raw.githubusercontent.com/simoneer/history/master/News_clippings/IBM%2C%20BellSouth%20Team%20Up%20to%20Sell%20Simon%20(Wall%20Street%20Journal).pdf"
+  },
+  {
+   "title": "Simon: Mobile Communications Made Simple, news release and features fact sheet, 2 November 1993",
+   "publisher": "BellSouth Cellular Corp., scan in the Simoneers project archive",
+   "url": "https://raw.githubusercontent.com/simoneer/history/master/Promotional_materials/Simon%20Press%20Release.pdf"
+  },
+  {
+   "title": "Reaping the Benefits of Modern Usability Evaluation: The Simon Story (James R. Lewis)",
+   "publisher": "IBM Human Factors Group, scan in the Simoneers project archive",
+   "url": "https://raw.githubusercontent.com/simoneer/history/master/Technical_documents/Reaping%20the%20Benefits%20of%20Modern%20Usability%20Evaluation%20The%20Simon%20Story.pdf"
+  },
+  {
+   "title": "US Patent 5,537,608: Personal communicator apparatus",
+   "publisher": "US Patent and Trademark Office, via Google Patents",
+   "url": "https://patents.google.com/patent/US5537608A/en"
+  },
+  {
+   "title": "IBM Simon",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/IBM_Simon"
+  },
+  {
+   "title": "How IBM invented the smartphone, then abandoned it (Harry McCracken)",
+   "publisher": "Fast Company Middle East",
+   "url": "https://fastcompanyme.com/?p=29990"
+  },
+  {
+   "title": "Vor 20 Jahren: Die Smartphone-Ära beginnt mit großem Communicator",
+   "publisher": "heise online (in German)",
+   "url": "https://www.heise.de/newsticker/meldung/Vor-20-Jahren-Die-Smartphone-Aera-beginnt-mit-grossem-Communicator-3294399.html"
+  },
+  {
+   "title": "Symbian Ltd.",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Symbian_Ltd."
+  },
+  {
+   "title": "History of smartphones",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_smartphones"
+  }
+ ]
+}

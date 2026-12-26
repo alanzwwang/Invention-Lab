@@ -1,0 +1,339 @@
+{
+  "n": 9,
+  "title": "Android: Platform Economics, Contractual Control and Litigation, 2003-2015",
+  "when": "2003 – 2015",
+  "abstract": "Android is usually described as the open alternative to the iPhone. This chapter asks what the openness consisted of, who paid for it, and why it succeeded where other shared platforms failed. It argues that Android was a layered bargain. The source code was given away, while the application store, the trademark and the main Google services were licensed under contracts that kept manufacturers close to one common version. The chapter follows the change of direction in 2007, the technical design that allowed one body of software to run on thousands of device models, and the economics of a two-sided market. It then examines the costs: slow security updates, a decade of patent and copyright litigation, and a European competition case that ended only in July 2026. A final part weighs rival explanations for the collapse of Nokia and BlackBerry. The evidence suggests that Android's rise owed as much to timing, organisation and contract design as to any single technical advantage.",
+  "sections": [
+    {
+      "heading": "From camera software to a defensive acquisition",
+      "blocks": [
+        "Android Inc. was founded in Palo Alto, California, in October 2003 by Andy Rubin and Chris White, with Rich Miner and Nick Sears joining afterwards. Its first plan was an operating system for digital cameras, under the working name FotoFrame. In April 2004 the company turned to mobile telephones instead [1]. An operating system is the layer of software that manages a device's hardware and offers common services to the programs that run on it. In 2004 there was no neutral supplier of such a system for phones that manufacturers could adopt without either paying a licence fee or depending on a rival.",
+        "The firm was short of money, and the way it survived is a reminder of how contingent the story was. The entrepreneur Steve Perlman gave Rubin 10,000 US dollars in cash and later wired further seed money, declining a stake in the company. In 2005 Rubin tried to reach agreements with Samsung and with HTC, and Samsung turned him down. Google bought the company in July 2005 for a sum reported as at least 50 million dollars [1]. The price was never officially itemised, so the figure should be read as an informed minimum and not as an accounting entry.",
+        "Google's motive is documented unusually well, because it was later examined in court. The Court of Justice of the European Union summarised it plainly: in 2005, foreseeing the mobile internet and the change it would bring to the way people searched, Google acquired the firm that had originally developed Android [2]. Google earned its income from advertising beside search results. If access to the internet moved to telephones, and telephones were controlled by operators or by a competitor with its own search service, that income would be exposed. Android was therefore not primarily a product to be sold. It was an investment in keeping a route to users open, and most of the later controversies follow from that purpose.",
+        "Two consequences are worth stating early. First, the return on Android could not be read from the price of Android, which was zero. It appeared elsewhere in the accounts, as search and store revenue. Secondly, Google had reason to want as many phones as possible, from as many makers as possible, at the lowest feasible price. Apple's incentive was the opposite, since it earned its return on each device. The two systems competed for the same customers with different definitions of success [2, 3]."
+      ]
+    },
+    {
+      "heading": "The redesign of 2007 and the first commercial device",
+      "blocks": [
+        "The early Android team, working inside Google, built a prototype known as Sooner. It was a messaging phone in the style of a BlackBerry, with a small screen that did not respond to touch, navigation keys and a physical keyboard. Apple's presentation of the iPhone in January 2007 led the team to set Sooner aside and concentrate on a touchscreen design called Dream, which kept a sliding keyboard because the developers believed that users would reject typing on glass alone [12].",
+        "The episode bears on a common simplification, that Android was a copy of the iPhone. The project existed for more than three years before the iPhone was shown, and its basic architecture was not derived from Apple's. The form of the finished product, however, did change in response to Apple. Both statements are true, and the later litigation was largely an argument over which of them mattered in law [6, 12].",
+        "Google announced the project on 5 November 2007 through the Open Handset Alliance, a consortium of manufacturers, network operators, chip makers and software firms [1, 12]. The choice of a consortium was practical. Operators controlled retail distribution and network approval in most countries, chip makers controlled the driver software without which a phone will not start, and manufacturers controlled production. A new system needed all three groups at once.",
+        "The first commercial device, sold as the HTC Dream and in several countries as the T-Mobile G1, went on sale in the United States on 20 October 2008 at 179 dollars with a two-year contract. It had a 528 MHz Qualcomm processor, 192 MB of working memory, a 3.2-inch capacitive screen of 320 by 480 pixels and an 1,150 mAh battery. Reviewers thought it solidly made, but judged the software immature and the choice of applications limited. T-Mobile reported in April 2009 that it had sold more than a million in the United States, about two-thirds of the devices then using its third-generation network [12]. That was a respectable beginning and nothing more. Analysts put Android at 2.8 per cent of world smartphone shipments in the second quarter of 2009 [1]."
+      ]
+    },
+    {
+      "heading": "One code base, thousands of devices",
+      "blocks": [
+        "The technical problem was to let one body of software, and one set of applications, run on hardware that Google neither designed nor controlled. Android's answer was a stack of layers. At the bottom is a modified Linux kernel, the program that schedules work, allocates memory and controls hardware. Above it sit a compact C library called Bionic, system services, a managed runtime for applications, and a framework of programming interfaces [1].",
+        "Linux supplied a mature kernel without a licence fee, but it had been developed mainly for machines that are awake when they are in use. A phone must be asleep almost all the time and yet respond at once to a call. Google added a mechanism called wakelocks, by which a program can tell the kernel that the device must not yet be suspended. The main Linux developers at first rejected the code, partly because they doubted that Google would maintain it. After a period of separation, comparable functions were added to the standard kernel in version 3.5 [1]. The dispute shows a recurrent cost of building on shared software: a private modification must be carried forward indefinitely unless the wider community accepts it.",
+        "Applications were written mainly in the Java language and compiled to an intermediate form that did not depend on a particular processor. A runtime on the phone then executed it. The first runtime, Dalvik, translated frequently used stretches of code into machine instructions while the program was running. Its successor, ART, was offered as an experiment in Android 4.4 and became the only runtime in Android 5.0. It compiled applications in advance, when they were installed [1]. The trade was a familiar one in engineering: compiling early costs installation time and storage, and repays the cost with less processor work, and therefore less energy, each time the program is used.",
+        "This indirection made a varied market possible, but it did not make it tidy. In July 2013 the firm OpenSignal counted 11,868 distinct Android device models among the users of its application, with eight versions of the operating system in use together [1]. Developers called the result fragmentation. An application might meet different screen shapes, processor speeds, camera behaviour and system versions, and testing on all of them was impossible. Critics argued that this pushed programmers towards the lowest common denominator; the same report observed that the variety was also the reason for Android's reach [1]."
+      ]
+    },
+    {
+      "heading": "Giving software away: the economics of a two-sided market",
+      "blocks": [
+        "Economists describe a platform of this kind as a two-sided market: an intermediary whose value to one group of users depends on the number in another group. Jean-Charles Rochet and Jean Tirole, and separately Geoffrey Parker and Marshall Van Alstyne, developed the theory in the early 2000s. A central result is that it can be rational to charge one side less than cost, even nothing, if its presence makes the other side willing to pay. The practical rule is to subsidise the more price-sensitive group [3].",
+        "In Android's case, manufacturers and buyers were subsidised, and advertisers paid. There was a further cross-group effect between buyers and application developers: more phones made it worthwhile to write more software, and more software made the phones more attractive. Such feedback tends to produce a small number of large platforms. A late entrant must win users without applications and developers without users, which is the difficulty that defeated Windows Phone and BlackBerry 10 [3, 9].",
+        "The effect can be seen in a standard measure of concentration, the Herfindahl-Hirschman index, which adds the squares of the percentage shares of all suppliers. It approaches zero in a market of many small firms and reaches 10,000 under monopoly.",
+        {
+          "eq": "H = s₁² + s₂² + s₃² + ...",
+          "where": "H is the concentration index and s₁, s₂, s₃ are market shares in per cent"
+        },
+        "In 2010 the four leading systems held 37.6 per cent (Symbian), 22.7 per cent (Android), 16 per cent (BlackBerry) and 15.7 per cent (Apple) of the smart devices sold [11]. Their squares are 1,414, 515, 256 and 246, which sum to about 2,430. The remaining 8 per cent of the market could add 64 points at most. In the third quarter of 2016 Android was estimated at 87.5 per cent and Apple's iOS at 12.1 per cent [1]. The squares are 7,656 and 146, a total of about 7,800. The two figures come from different analysts and different periods, so the comparison is approximate, but the direction is beyond doubt. Within six years a market with four substantial systems had become one with two.",
+        {
+          "table": {
+            "caption": "Estimated Android share of world smartphone shipments or sales, by analyst and quarter [1]",
+            "head": [
+              "Period",
+              "Analyst named in the source",
+              "Android share (%)"
+            ],
+            "rows": [
+              [
+                "Q2 2009",
+                "Canalys",
+                "2.8"
+              ],
+              [
+                "Q4 2010",
+                "Canalys",
+                "33"
+              ],
+              [
+                "Q3 2011",
+                "Gartner",
+                "52.5"
+              ],
+              [
+                "Q3 2012",
+                "IDC",
+                "75"
+              ],
+              [
+                "Q2 2014",
+                "Later industry estimate",
+                "84.7"
+              ],
+              [
+                "Q3 2016",
+                "Later industry estimate",
+                "87.5"
+              ]
+            ]
+          }
+        },
+        "The index measures concentration among operating systems, not among firms that make phones. Competition between manufacturers of Android devices remained intense, and that is part of the design. A free common system lowers the cost of entering the market, so many firms enter, products become similar, and prices fall towards cost. The buyer gains, and so does the owner of the complementary service, in this case search. The manufacturer often does not. Lower prices also widened access to the internet in countries where a personal computer had never been affordable, an effect discussed in a later chapter. Share of units, moreover, says nothing about share of profit, because the average Android phone sold for far less than the average iPhone."
+      ]
+    },
+    {
+      "heading": "What was open, and what was not",
+      "blocks": [
+        "Android's licensing had three tiers. Most of the system was published under the Apache License 2.0, which permits copying, modification and commercial use, including in products whose own source is kept secret. The kernel was covered by version 2 of the GNU General Public License, which requires modifications to be released on the same terms. The Google applications, including the store, search, maps and mail, were proprietary and were supplied only by agreement [1].",
+        "Anyone could therefore take the published code and build a separate version, known as a fork. Amazon did so for its tablets. A firm that wanted the Google store, however, had to sign contracts. The Court of Justice describes the two principal kinds. Mobile Application Distribution Agreements required a manufacturer to pre-install Google Search and the Chrome browser in order to obtain the Play Store. Anti-Fragmentation Agreements required it not to sell any device running a version of Android that Google had not approved [2]. The second condition reached beyond the phones that carried Google's applications to everything else the manufacturer made.",
+        "The rule had practical force. In 2012 Acer was about to launch a phone running Aliyun, a system developed by the Chinese company Alibaba. Google regarded Aliyun as an incompatible derivative of Android, Alibaba called it a separate platform, and Acer withdrew the device after Google warned that it could lose its place in the Alliance [1].",
+        "There were two reasonable ways to see these agreements. Google's case was that compatibility is a public good. Each manufacturer gains by changing the system in its own favour, but if all do so, applications stop working across devices and the platform fails for everyone, as earlier shared systems had done. The opposing case was that the same clause prevented the appearance of any rival built on Google's code, and so turned a technical safeguard into a commercial barrier [2]. The openness was real at the level of the source code and restricted at the level of the market.",
+        "A third kind of contract shared advertising income with manufacturers and network operators. Between 2011 and 2016 more than half of the Google Android devices sold in the European Economic Area were covered by such agreements in one form or another [2]. Money thus flowed from the search business back to the firms that put the phones in customers' hands. This helps to explain why manufacturers tolerated terms that limited their freedom: they were paid, directly or through a share of revenue, to accept them."
+      ]
+    },
+    {
+      "heading": "Updates and the market for insecure phones",
+      "blocks": [
+        "The division of labour that made Android cheap also made it hard to maintain. A correction written by Google had to be adapted by the chip maker, then by the manufacturer, and often approved by the network operator before it reached a phone. None of these later parties earned anything from the work, since the phone had already been sold.",
+        "Researchers at the University of Cambridge measured the consequence in 2015, using data contributed by 20,400 devices. On average 87.7 per cent of devices were exposed to at least one of eleven known critical vulnerabilities, and a device received only 1.26 updates a year [7]. The authors proposed a score, called FUM after its three parts, to compare manufacturers.",
+        {
+          "eq": "FUM = 4 × f + 3 × u + 3 × 2 / (1 + e^m)",
+          "where": "f is the proportion of devices free of known critical vulnerabilities, u the proportion running the maker's latest version, and m the mean number of critical vulnerabilities left unpatched on any device from that maker"
+        },
+        "The last term deserves a comment. When m is zero, e^m is 1 and the term gives its full 3 points; as m grows, it falls towards nothing. For m = 1, for example, it gives 6 / (1 + 2.718), or about 1.6 points. The maximum score is 10. The Android system as a whole scored 2.87, Google's own Nexus devices 5.17, and the best of the other manufacturers, LG, 3.97 [7]. The authors found that their sample contained too many recent versions of the system, so the real position was probably somewhat worse.",
+        "Their explanation was economic. They compared Android security with the market for used cars analysed in the well-known theory of 'lemons', in which sellers know the quality of the goods and buyers do not. A customer in a shop could compare cameras and screens but could not observe whether a phone would be patched, so no manufacturer was rewarded for patching it [7]. The remedies that followed changed the structure as well as the incentives. In 2015 Google began monthly security releases for its own devices. In 2017 Project Treble separated the hardware makers' code from the rest of the system by a defined interface, so that one could be renewed without the other. In 2018 manufacturers with Google's applications were required to provide at least two years of security updates [1]. Longer promises, of up to six years from Samsung by 2024, came only in the 2020s."
+      ]
+    },
+    {
+      "heading": "Patents, copyright and the price of an interface",
+      "blocks": [
+        "Apple sued Samsung in the Northern District of California in 2011, relying on both utility patents, which protect the way something works, and design patents, which protect ornamental appearance. By late that year the two companies were fighting about twenty cases in ten countries, although Samsung remained one of Apple's suppliers [6]. In August 2012 a jury found wilful infringement and awarded about 1.049 billion dollars. Part of the damages was then retried because the judge found that the jury had miscalculated [6].",
+        "The most lasting legal question was how to value a design. The three design patents at issue covered a black rectangular front face with rounded corners, a similar face with a raised rim, and a grid of sixteen coloured icons. United States law made an infringer liable 'to the extent of his total profit' on the 'article of manufacture' to which the design had been applied, a rule that Congress introduced in 1887 after the Supreme Court had allowed only small awards in cases about carpets. For a carpet, design and article are nearly the same thing. For a telephone they are not. The lower courts nevertheless awarded 399 million dollars, Samsung's entire profit on the infringing phones [5].",
+        "In December 2016 the Supreme Court reversed unanimously. It held that the relevant article may be a component and need not be the complete product sold to the customer, but it declined to provide a test for deciding which component was meant [5]. A new jury in May 2018 set damages at 539 million dollars, and the parties settled the next month on undisclosed terms [6]. The central question therefore still lacks a definite answer from the highest court.",
+        "Results elsewhere diverged. A South Korean court found in 2012 that each side had infringed patents of the other. A Tokyo court ruled for Samsung in the same month. An English court held that Samsung's tablets did not copy the iPad and ordered Apple to publish a notice to that effect [6]. Different legal tests explain part of the variation, and it is a caution against reading any one verdict as a historical finding about who invented what. Defensive purchases rose in parallel. Google agreed in August 2011 to pay 12.5 billion dollars for Motorola Mobility, which held over 17,000 patents, and Microsoft said in January 2012 that eleven Android manufacturers had taken licences from it [1]. Android was free of charge to copy, but it was not free of cost to sell.",
+        "Oracle's action against Google raised a different issue. Oracle had acquired Sun Microsystems, the creator of Java, in 2010. Google had written its own versions of the Java library functions but had kept the names and organisation of 37 packages, so that programmers could use what they already knew. This meant copying roughly 11,500 lines of so-called declaring code, about 0.4 per cent of the 2.86 million lines in the whole interface [4]. In April 2021 the Supreme Court decided by six votes to two that the copying was fair use. It assumed for the sake of argument that such code could be protected by copyright, and did not decide the point. Justice Thomas, dissenting with Justice Alito, objected that the majority had avoided the first question, and that Apple and Microsoft had shown that a system could be built without copying [4]."
+      ]
+    },
+    {
+      "heading": "Competition law: the European Android case",
+      "blocks": [
+        "The contracts described above became the subject of the largest European competition fine of the period. FairSearch, an association of firms in the industry, complained in March 2013. The European Commission opened proceedings in April 2015, and on 18 July 2018 it found that Google had abused its dominant position. The decision identified the tying of the search application and the Chrome browser to the Play Store, the anti-fragmentation conditions, and payments made on condition that no competing search service was installed across an agreed range of devices [2].",
+        "The argument turned on defaults. Google observed that a user could download another search application in seconds, free of charge. The Commission replied that few did so. The courts accepted that pre-installation creates a 'status quo bias', and that a theoretical freedom to choose had little practical effect when the revenue-sharing agreements closed the remaining openings [2]. This was as much a finding about behaviour as about technology.",
+        "The fine itself can be examined, because the judgment sets out its construction. The Commission took Google's relevant sales in Europe in 2017, applied a 'gravity' coefficient of 11 per cent, multiplied by the duration of about 7.52 years, and added a further 11 per cent of one year's sales as a deterrent [2].",
+        {
+          "eq": "F = 0.11 × S × (7.52 + 1)",
+          "where": "F is the fine and S the relevant sales in 2017, both in euros; the added 1 represents the deterrent element"
+        },
+        "With F equal to 4,342,865,000 euros, S = 4,342,865,000 / (0.11 × 8.52) = 4,342,865,000 / 0.9372, or about 4.63 billion euros. That is an inference from the published formula, and is approximate because the duration is rounded, but it conveys the scale of the European search revenue that the Commission connected with the conduct.",
+        "Google challenged the decision. In September 2022 the General Court upheld most of it but annulled the part on revenue sharing across a range of devices, and set the fine at 4,125,000,000 euros. On 2 July 2026 the Court of Justice dismissed the final appeal [2]. It held that the authorities do not have to prove in every case that a practice could exclude a competitor as efficient as the dominant firm. Google had meanwhile changed its European terms, charging manufacturers for its applications and permitting them to sell devices running forks [1]. By then the structure of the market had been settled for a decade, which raises the question whether competition remedies can act quickly enough in markets with strong feedback."
+      ]
+    },
+    {
+      "heading": "Debate: why the incumbents fell",
+      "blocks": [
+        "In the fourth quarter of 2007 the established suppliers looked secure, and their figures improved for some time afterwards. BlackBerry's accounts show how misleading growth can be.",
+        {
+          "table": {
+            "caption": "BlackBerry (Research In Motion): sales, operating income and active subscribers by reported year [9]",
+            "head": [
+              "Year",
+              "Sales (US$ million)",
+              "Operating income (US$ million)",
+              "Subscribers (million)"
+            ],
+            "rows": [
+              [
+                "2007",
+                "3,037",
+                "807",
+                "8"
+              ],
+              [
+                "2009",
+                "11,065",
+                "2,722",
+                "25"
+              ],
+              [
+                "2011",
+                "19,907",
+                "4,739",
+                "70"
+              ],
+              [
+                "2013",
+                "11,073",
+                "-1,235",
+                "79"
+              ],
+              [
+                "2015",
+                "3,335",
+                "-423",
+                "46"
+              ]
+            ]
+          }
+        },
+        "Sales multiplied more than sixfold between the 2007 and 2011 figures, the very years in which the iPhone and Android were established, and then fell by 83 per cent in four years. Subscribers were still rising in 2013 although sales had already collapsed. Symbian, the system used by Nokia, shows the same pattern. Its shipments rose from 74.9 million in 2008 to 78.5 million in 2009, while its share fell from 52.4 to 47.2 per cent [11]. Dividing shipments by share gives a total market of about 143 million units in the first year and 166 million in the second. The market was growing by about 16 per cent and Symbian by less than 5. A management that watched its own volumes saw success; one that watched the denominator saw danger.",
+        "Explanations differ, partly because the evidence differs. One school stresses technology. Symbian descended from software for the pocket computers of the 1990s, demanded specialised programming methods, and existed in several incompatible editions, all of which discouraged developers [11]. A second stresses strategy, and in particular the decision of Nokia's chief executive Stephen Elop in February 2011 to replace Symbian with Microsoft's Windows Phone. The announcement told customers and programmers that the existing phones had no future, before any replacement was ready, and Symbian's share fell quickly afterwards [11].",
+        "A third explanation concerns organisation. Timo Vuori and Quy Huy interviewed 76 managers, engineers and outside experts and concluded that fear was the decisive factor. Senior managers feared investors and knew that Symbian needed to be replaced but would not say so publicly. Middle managers feared their superiors and withheld bad news. One of them recalled that 'Top management was directly lied to' [8]. On this account Nokia did not lack engineers or foresight, but the ability to tell itself the truth. The method has limits. Interviews given after a failure are shaped by hindsight and by the wish to assign blame, and a comparable climate of pressure exists in firms that succeed.",
+        "The timing of decline offers a partial test. Symbian had been losing share for at least two years when the Microsoft agreement was announced, so that decision cannot have started the process, although it may well have accelerated it [11]. The sequel does not suggest that the alternative was sound. Microsoft bought Nokia's phone business in April 2014, shipped a little over 36 million Lumia phones in its 2015 financial year, and in that same year recorded 7.5 billion dollars of goodwill and asset impairment charges for phone hardware, equivalent to about 208 dollars for each Lumia shipped [10].",
+        "Whether Nokia should have adopted Android is still argued over. It might have kept its scale, or it might have become one low-margin manufacturer among many, as several strong Asian firms did. No evidence can settle a counterfactual of this kind. What the record does support is a more limited conclusion. The basis of competition moved from the device to the system of software and services around it, and firms organised to produce excellent devices were poorly placed to notice, and slower still to respond [8, 9, 11]."
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "Fork",
+      "def": "A separate operating system or program created by copying and independently modifying the published source code of an existing one."
+    },
+    {
+      "term": "Two-sided market",
+      "def": "A market in which an intermediary serves two distinct groups of users, each of which benefits from the presence of the other."
+    },
+    {
+      "term": "Kernel",
+      "def": "The central part of an operating system, which schedules programs, allocates memory and controls the hardware."
+    },
+    {
+      "term": "Runtime",
+      "def": "Software on a device that executes applications supplied in an intermediate form not tied to one processor type."
+    },
+    {
+      "term": "Fragmentation",
+      "def": "The coexistence of many device types and system versions, which prevents an application from behaving identically everywhere."
+    },
+    {
+      "term": "Design patent",
+      "def": "A right in United States law that protects the ornamental appearance of a manufactured article and not its function."
+    },
+    {
+      "term": "Declaring code",
+      "def": "The part of a programming interface that names and organises functions, as distinct from the code that carries them out."
+    },
+    {
+      "term": "Status quo bias",
+      "def": "The tendency of people to keep an existing or default arrangement even when alternatives are easily available."
+    },
+    {
+      "term": "Herfindahl-Hirschman index",
+      "def": "The sum of the squared percentage market shares of all suppliers, used as a measure of concentration."
+    }
+  ],
+  "check": [
+    {
+      "q": "Which statement best describes the licensing of Android?",
+      "a": "Most code was published under open licences, but the Google store and applications required separate contracts",
+      "wrong": [
+        "All of the software, including the store, was in the public domain",
+        "Manufacturers paid Google a fixed fee for the source code",
+        "Only members of the Open Handset Alliance could read the source code"
+      ],
+      "why": "The code could be copied and forked, but the Play Store and the Google applications were available only under agreements that carried conditions."
+    },
+    {
+      "q": "What did the United States Supreme Court decide in Samsung v. Apple in 2016?",
+      "a": "That the article used to calculate design-patent profits may be a component and not the whole phone",
+      "wrong": [
+        "That Apple's design patents were invalid",
+        "That Samsung had not infringed any patent",
+        "That damages must always equal the total profit on the complete product"
+      ],
+      "why": "The Court reversed the 399 million dollar award on this ground but declined to provide a test for identifying the relevant article."
+    },
+    {
+      "q": "Symbian's shipments rose in 2009 while its market share fell. What does this imply?",
+      "a": "The whole market grew faster than Symbian did",
+      "wrong": [
+        "Symbian's prices had increased",
+        "The number of smartphones sold worldwide fell",
+        "Android already outsold Symbian"
+      ],
+      "why": "Shipments rose by nearly 5 per cent, but the total market implied by the figures grew by about 16 per cent."
+    },
+    {
+      "q": "Why, according to the Cambridge study, did manufacturers have little incentive to patch phones?",
+      "a": "Buyers could not observe which phones would receive updates",
+      "wrong": [
+        "Patches were prohibited by the open-source licence",
+        "Vulnerabilities affected only old computers",
+        "Google charged for each security correction"
+      ],
+      "why": "The authors compared the situation with a market for lemons, in which sellers know the quality of the product and buyers do not."
+    }
+  ],
+  "discussion": [
+    "Would Android have become a stable platform without anti-fragmentation agreements, or was some central control unavoidable?",
+    "Should competition authorities intervene early in markets with strong network effects, accepting a higher risk of error, or wait for clear evidence of harm?",
+    "How much weight should historians give to interviews with former employees when explaining the failure of a company?"
+  ],
+  "sources": [
+    {
+      "title": "Android (operating system)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Android_(operating_system)"
+    },
+    {
+      "title": "Judgment of the Court of Justice, 2 July 2026, Case C-738/22 P, Google and Alphabet v Commission",
+      "publisher": "Court of Justice of the European Union (copy hosted by Courthouse News)",
+      "url": "https://courthousenews.com/wp-content/uploads/2026/07/google-llc-alphabet-inc-v-european-commission-cjeu-judgment.pdf"
+    },
+    {
+      "title": "Two-sided market",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Two-sided_market"
+    },
+    {
+      "title": "Google LLC v. Oracle America, Inc., No. 18-956 (2021)",
+      "publisher": "Supreme Court of the United States, via Cornell Legal Information Institute",
+      "url": "https://www.law.cornell.edu/supremecourt/text/18-956"
+    },
+    {
+      "title": "Samsung Electronics Co. v. Apple Inc., No. 15-777 (2016)",
+      "publisher": "Supreme Court of the United States, via Cornell Legal Information Institute",
+      "url": "https://www.law.cornell.edu/supremecourt/text/15-777"
+    },
+    {
+      "title": "Apple Inc. v. Samsung Electronics Co.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Apple_Inc._v._Samsung_Electronics_Co."
+    },
+    {
+      "title": "Thomas, Beresford and Rice, Security Metrics for the Android Ecosystem (SPSM 2015)",
+      "publisher": "University of Cambridge Computer Laboratory",
+      "url": "https://www.cl.cam.ac.uk/~drt24/papers/spsm-scoring.pdf"
+    },
+    {
+      "title": "Who Killed Nokia? Nokia Did",
+      "publisher": "INSEAD Knowledge",
+      "url": "https://knowledge.insead.edu/strategy/who-killed-nokia-nokia-did"
+    },
+    {
+      "title": "BlackBerry Limited",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/BlackBerry_Limited"
+    },
+    {
+      "title": "Annual Report 2015",
+      "publisher": "Microsoft Corporation",
+      "url": "https://www.microsoft.com/investor/reports/ar15/index.html"
+    },
+    {
+      "title": "Symbian",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Symbian"
+    },
+    {
+      "title": "HTC Dream",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HTC_Dream"
+    }
+  ]
+}

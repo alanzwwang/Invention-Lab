@@ -1,0 +1,322 @@
+{
+  "n": 11,
+  "title": "The Mobile System-on-Chip: Scaling, Energy Limits and the Economics of Processor Design",
+  "when": "1947 – today",
+  "abstract": "A phone processor contains billions of transistors, yet its performance is limited less by their number than by the energy they may use. This chapter explains that constraint and follows its consequences. It sets out the relation between voltage, frequency and power, describes the scaling rules that allowed circuits to improve almost automatically for three decades, and shows why that arrangement ended in the mid-2000s. It then examines how extreme ultraviolet lithography continues to reduce dimensions, what the label '3 nanometre' does and does not mean, and why memory has almost ceased to shrink. The second half considers architecture and business: the origin of the ARM processor, its licensing system, the division of a chip into large, small and specialised units, and the rising cost of design. A comparison with the Apollo Guidance Computer is worked out with specific figures. The final section assesses the disagreement over whether Moore's law has ended and what evidence bears on it.",
+  "sections": [
+    {
+      "heading": "The constraint: energy per operation",
+      "blocks": [
+        "The transistor was invented in 1947 and the integrated circuit followed at the end of the 1950s. The kind of circuit used in every phone today came slightly later. In 1963 C. T. Sah and Frank Wanlass of Fairchild showed that logic built from complementary pairs of transistors, one type conducting when the other is switched off, drew almost no power while it stood idle. Wanlass's patent was granted in 1967. The arrangement, now called CMOS, was at first too slow for most computers, and it found its early markets in battery-powered goods such as digital watches [1]. The technology of the smartphone was thus shaped by the needs of portable devices from the beginning, long before there was anything resembling a portable computer.",
+        "A CMOS circuit uses energy mainly when it changes state. Each change charges or discharges the small capacitance of a wire and of the transistors connected to it. The average power is given by a simple expression.",
+        {
+          "eq": "P = α × C × V² × f",
+          "where": "P is the switching power, α the fraction of the circuit that changes state in each cycle, C its total capacitance, V the supply voltage and f the clock frequency [2]"
+        },
+        "Voltage appears squared, and that single fact governs much of chip design. Suppose that a processor core runs at 3.0 gigahertz with a supply of 0.9 volts, and that the same core can run at 2.0 gigahertz with 0.7 volts. These are illustrative values, though of realistic size. The power falls to (0.7 / 0.9)² × (2.0 / 3.0) = 0.605 × 0.667 = 0.40 of its earlier level. The task takes 1.5 times as long, so the energy for the complete task falls to 0.40 × 1.5, or about 0.60. Slower work costs 40 per cent less energy. The highest speeds are the most wasteful, which is why a phone reaches them only in short bursts.",
+        "There is a second component. A transistor that is nominally off still passes a small current. This leakage flows whether or not useful work is done, and it grows rapidly when the control voltage of the transistor is reduced [2]. A designer therefore cannot save energy without limit by lowering the voltage. Below a certain point the circuit becomes so slow that leakage, accumulating over the longer running time, cancels the gain.",
+        "Heat imposes a separate limit. A phone has no fan and must lose heat through its surfaces. A rough estimate shows the scale. Taking both faces together as 0.021 square metres, a combined coefficient for convection and radiation of about 10 watts per square metre per degree, and a surface 15 degrees warmer than the room, the heat lost is 10 × 0.021 × 15, or about 3 watts. The coefficient is a textbook approximation and the case is never uniformly warm, but no refinement changes the conclusion: a phone can sustain a few watts, whereas a desktop processor may use about a hundred [2]. For periods of seconds it can exceed the limit, because its materials take time to warm up. After that it must slow down."
+      ]
+    },
+    {
+      "heading": "Three decades of proportional scaling",
+      "blocks": [
+        "In 1974 Robert Dennard and colleagues at IBM described what would happen if every dimension of a transistor and its operating voltage were reduced in the same proportion. The results were remarkably favourable. If lengths and voltages are multiplied by 0.7, the area of each transistor is halved, its capacitance falls by 30 per cent, and it switches faster, allowing a frequency about 1.4 times higher. The power of each transistor falls by about half [2].",
+        {
+          "eq": "P(new) / P(old) = 0.7 × 0.7² × (1 / 0.7) = 0.7² = 0.49",
+          "where": "The factors are, in order, the change in capacitance, the change in the square of the voltage and the change in frequency"
+        },
+        "Since twice as many transistors now fit in the same area, and each uses half the power, the power of the whole chip remains constant. A manufacturer who could make things smaller obtained, at one stroke, more circuits, higher speed and no additional heat. For about thirty years this supplied much of the improvement in computers, and programmers could rely on existing software becoming faster without effort on their part.",
+        "This rule is distinct from Moore's law, with which it is often confused. Gordon Moore's article of 1965 concerned economics. He noted that the number of components for which the cost per component was lowest had been increasing 'at a rate of roughly a factor of two per year', and he suggested that it might reach 65,000 by 1975 [3]. Ten doublings multiply by 1,024, so the forecast implies a starting value of about 64. In 1975 he revised the expected interval to about two years [3]. Moore said how many transistors there would be. Dennard explained why they could all be used at once.",
+        "Proportional scaling failed between about 2005 and 2007. The voltage could not continue to fall, because the threshold at which a transistor turns on could not be lowered further without an exponential increase in leakage. If dimensions shrink while the voltage stays fixed, the power per unit area rises. Intel cancelled two processor designs in 2004 for this reason, and clock speeds, which had multiplied for decades, have since remained at around 4 to 6 gigahertz [2].",
+        "The number of transistors nevertheless kept growing, and the result was a new problem. A chip could contain more transistors than its power budget allowed to operate together. The portion that must be kept inactive is called dark silicon [2]. Desktop designers met this difficulty as an unwelcome change. For phone designers, who had worked with a severe power limit from the start, it was closer to a normal condition, and several solutions later used in larger computers were first widely applied in phones."
+      ]
+    },
+    {
+      "heading": "Printing with extreme ultraviolet light",
+      "blocks": [
+        "Circuits are made by photolithography. A pattern is projected on a wafer of silicon coated with a light-sensitive material, the exposed or unexposed parts are removed, and the pattern is transferred to the layer beneath by etching or deposition. The sequence is repeated many times. The smallest detail that can be printed depends on the wavelength of the light and on the optical system.",
+        {
+          "eq": "CD = k₁ × λ / NA",
+          "where": "CD is the smallest printable half-pitch, λ the wavelength, NA the numerical aperture of the optics, and k₁ a factor that depends on the process and cannot be less than 0.25 for a single exposure"
+        },
+        "For many years the industry used light of 193 nanometres. With water between lens and wafer, and k₁ = 0.27, the limit was about 38 nanometres [5]. Finer details could be made only by dividing one pattern among several successive exposures, which multiplied costs and errors. Extreme ultraviolet light, with a wavelength of about 13.5 nanometres, offered an escape. With a numerical aperture of 0.33 and k₁ = 0.32, the formula gives 0.32 × 13.5 / 0.33 = 13.1 nanometres, in agreement with the published value of 13. A later type with an aperture of 0.55 reaches about 8 [5].",
+        "The idea was old. Hiroo Kinoshita of NTT in Japan presented the first images in 1986. American national laboratories carried out much of the basic research during the 1990s in a consortium with industry, and the Dutch company ASML built a prototype in 2006 that needed 23 hours to expose one wafer. Production in volume began only in 2019 [5]. An interval of more than thirty years separated demonstration from use.",
+        "The reasons for the delay were physical. All materials absorb light of this wavelength, including air and glass, so the machine works in a vacuum and uses mirrors in place of lenses. Each mirror consists of about fifty pairs of extremely thin layers, and even so reflects at most about 70 per cent. After nine reflections, 0.7⁹, or 4 per cent, of the light remains, which agrees with a reported loss of about 96 per cent. The light itself is produced by striking droplets of molten tin, 25 micrometres across, with a powerful laser about 50,000 times a second. The whole process is very inefficient. One comparison gives an electricity use of 9.64 kilowatt-hours for each pass of a wafer, against 0.45 for an older machine, a factor of about 21. A typical machine costs around 180 million US dollars and weighs nearly 200 tons [5].",
+        "Such figures have altered the structure of the industry. Only a few companies can afford to equip a factory at the leading edge, and they depend on a single supplier for the essential tool. The energy efficiency of the finished phone chip has been purchased, in part, with a large expenditure of energy and capital at the point of manufacture."
+      ]
+    },
+    {
+      "heading": "What '3 nanometres' means",
+      "blocks": [
+        "Generations of manufacturing technology are named by a length that once corresponded to a real dimension, usually the length of the transistor's gate. That connection has been lost. The term '3 nanometre' has no direct relation to any physical feature, and there is no agreement across the industry about what qualifies for it. The published dimensions of TSMC's first process of this name include a distance of 45 nanometres between neighbouring gates, and the related N3E version has a spacing of 23 nanometres between the finest metal lines [6].",
+        {
+          "table": {
+            "caption": "Published characteristics of processes sold as '3 nanometre' class [6]",
+            "head": [
+              "Process",
+              "Transistor type",
+              "Approximate density (million transistors per mm²)",
+              "Memory cell area (µm²)"
+            ],
+            "rows": [
+              [
+                "TSMC N3",
+                "FinFET",
+                "197",
+                "0.0199"
+              ],
+              [
+                "TSMC N3E",
+                "FinFET",
+                "216",
+                "0.021"
+              ],
+              [
+                "Samsung 3GAE",
+                "Gate-all-around",
+                "150",
+                "Not listed here"
+              ],
+              [
+                "Intel 3",
+                "FinFET",
+                "143",
+                "0.024"
+              ]
+            ]
+          }
+        },
+        "The table shows that products with the same label may differ in density by almost half. It also shows an important imbalance. TSMC claimed that its first 3-nanometre process increased the density of logic circuits by about 70 per cent over the preceding 5-nanometre one. The standard memory cell, however, hardly changed: that of N3E is the same size as before, 0.021 square micrometres, and that of N3 is only about 5 per cent smaller [6].",
+        "This matters because modern chips devote a large area to memory. The A17 Pro, introduced by Apple in September 2023 and made with the N3 process, includes a shared cache of 24 megabytes [10]. That is 24 × 1,048,576 × 8, or about 201 million bits. At 0.0199 square micrometres for each cell, the bare storage alone occupies about 4 square millimetres, before the circuits that address and read it are added. A cell usually needs six transistors, so this cache accounts for about 1.2 billion of the chip's 19 billion. If such memory no longer becomes smaller or cheaper with each generation, designers must either economise on it or place it on a separate, less advanced piece of silicon.",
+        "The transistor itself has changed shape to restrain leakage. In a FinFET the silicon channel stands up as a thin fin, and the gate touches it on three sides. In a gate-all-around device the gate encloses it completely. Samsung adopted the second form in its first 3-nanometre process, which entered production in June 2022, while TSMC retained the fin [6]. The purpose in both cases is electrical control and not simply small size: a gate that surrounds more of the channel can turn it off more completely, which permits a lower voltage."
+      ]
+    },
+    {
+      "heading": "ARM: an architecture sold as a licence",
+      "blocks": [
+        "Most phone processors obey a set of instructions that originated at Acorn Computers in Cambridge, England. Acorn had succeeded with the BBC Micro of 1981 and wanted a successor with ten times its performance at a similar price. The available commercial processors were expensive, needed many supporting chips, and did not use the memory efficiently. Two experiences encouraged the company to design its own: published work from the University of California at Berkeley, which showed that a simple processor could perform very well, and a visit to the Western Design Center in the United States, a small organisation that was producing processors with modest means [7].",
+        "Sophie Wilson designed the instruction set and tested it by simulation on a BBC Micro. The project began officially in October 1983, with Steve Furber leading the design of the hardware, and the first chips, made by VLSI Technology, worked on 26 April 1985. The second version contained about 30,000 transistors, compared with about 68,000 in Motorola's widely used 68000 [7]. The small size was a result of limited resources and a deliberate preference for simplicity. Its lasting value was that a processor with few transistors is cheap, uses little energy, and leaves room on a chip for other things.",
+        "The last point became decisive. In November 1990 the design group became a separate company, with Acorn, Apple and VLSI Technology involved, and it chose not to sell chips [7, 8]. It sold permission to use its designs. There are two principal forms. A customer may license a finished processor core and place it beside its own circuits, or it may take an architectural licence, which allows it to design an original core that obeys the same instructions [7]. Apple's processors are of the second type. In both cases the software is compatible, so a large body of programs, compilers and trained engineers serves the whole industry.",
+        "The company's prospectus of 2023 allows the economics to be examined. It reported that its technology was present in more than 99 per cent of the world's smartphones and that over 250 billion chips had been shipped in total. For the year to March 2023 revenue was 2,679 million dollars, 63 per cent of which came from royalties, on more than 30 billion chips [8].",
+        {
+          "eq": "r = 0.63 × 2,679,000,000 / 30,000,000,000 = 0.056",
+          "where": "r is the average royalty in US dollars for each chip, a slight overestimate because the number of chips is a minimum"
+        },
+        "The average royalty was therefore below 6 cents. The mean conceals wide variation, since most of the chips are simple controllers, and the royalty is generally a percentage of the chip's selling price or a fixed fee that rises with the amount of technology included [8]. Even so, the contrast is striking. The designer of the instructions that run nearly every phone in the world collected only a few cents for most of the chips that used them. The low price is also a protection. A competing open standard, RISC-V, can be used without such payments, and the prospectus named it as a risk, noting that many of its own customers supported it [8]. The high cost of moving an entire body of software, set against a few cents per chip, is the strongest reason for them to stay."
+      ]
+    },
+    {
+      "heading": "One chip, many processors",
+      "blocks": [
+        "Everything described so far leads to the same design: a single piece of silicon with many different units, of which only some are active at any moment. This is the system-on-chip. It combines general processors, a graphics processor, an image processor, circuits for video, security and communication, and increasingly a unit for machine learning. Combining them saves space. It also saves energy, because sending a signal between separate chips requires far more charge than sending it across one.",
+        "General processors are themselves divided. In October 2011 ARM announced an arrangement called big.LITTLE, in which large, fast cores are paired with small, economical ones that execute the same instructions. A small core has less cache and simpler logic, so fewer transistors leak, and it can do undemanding work at much lower cost [9]. Early versions switched the whole load from one group to the other. Later ones allowed all cores to be active, with the operating system placing each task where it was best suited. This proved harder than designing the hardware. The Linux scheduler, which had been written on the assumption that all processors are equal, received a general method that takes energy into account only in version 5.0 in 2019 [9]. ARM claimed savings of up to 75 per cent for some activities, a manufacturer's figure for favourable cases.",
+        "The A17 Pro follows this pattern, with two performance cores running at up to 3.78 gigahertz and four efficiency cores at up to 2.11 gigahertz [10]. Its large caches address another problem. A signal in one of the fast cores has 1 / 3.78, or 0.26, nanoseconds for each cycle. If an item of data must be fetched from the main memory outside the chip, which typically takes on the order of 100 nanoseconds, the core loses several hundred cycles, and the transfer costs much more energy than the calculation that required it. Much of a modern processor consists of devices for avoiding that journey.",
+        "Specialised units bring the largest gains. A general processor spends most of its energy deciding what to do: fetching instructions, decoding them, predicting their outcome and moving values between stores. If a task consists of the same operation repeated a great many times, this overhead can be removed. Neural networks are the clearest example, since they rely mainly on multiplication and addition of numbers that need little precision. Google measured the effect in its data centres with a processor designed for the purpose, containing 65,536 small multipliers. It was on average about 15 to 30 times faster than contemporary general or graphics processors, and achieved 30 to 80 times as many operations for each watt [12]. The neural units in phones apply the same principle on a smaller scale. That of the A17 Pro is rated at 35 trillion operations per second [10], but such ratings are peak values for low-precision arithmetic, and real programs seldom reach them.",
+        "Specialisation has a price. The unit is useless for other tasks, its circuits occupy area while idle, and it must be programmed through special software. It is worth including only if the task is common and stable. This is why video decoding, governed by standards that last for many years, was moved to dedicated hardware early, whereas machine learning, whose methods change every year or two, continues to present designers with a difficult wager."
+      ]
+    },
+    {
+      "heading": "A measured comparison: the Apollo Guidance Computer",
+      "blocks": [
+        "Statements that a phone is millions of times more powerful than the computers of the Apollo programme are common and usually vague. The figures permit something better. The Apollo Guidance Computer in its flight version weighed 32 kilograms and used 55 watts. It had 2,048 words of erasable memory and 36,864 words of permanent memory, each word consisting of 16 bits including one for error detection. It was built from about 2,800 integrated circuits, most of which held two logic gates [11].",
+        {
+          "table": {
+            "caption": "The Apollo Guidance Computer (Block II) and a 2023 phone processor [10, 11]",
+            "head": [
+              "Quantity",
+              "Apollo Guidance Computer",
+              "A17 Pro and its phone memory",
+              "Approximate ratio"
+            ],
+            "rows": [
+              [
+                "Working memory",
+                "4,096 bytes",
+                "8 gigabytes",
+                "2,000,000"
+              ],
+              [
+                "Basic cycle",
+                "11.72 microseconds (memory cycle)",
+                "0.26 nanoseconds (clock period)",
+                "44,000"
+              ],
+              [
+                "Logic",
+                "About 5,600 gates",
+                "19 billion transistors",
+                "Not directly comparable"
+              ],
+              [
+                "Independent general processors",
+                "1",
+                "6",
+                "6"
+              ]
+            ]
+          }
+        },
+        "The ratios differ by orders of magnitude depending on the quantity selected, so no single number expresses the progress. Memory has grown about two million times. The basic cycle is about 44,000 times shorter, though a modern core also completes several instructions in each cycle, and there are six of them. Gates and transistors cannot be compared directly, since a gate contains several transistors.",
+        "The comparison also has a qualitative side. During the descent of Apollo 11, a wrongly synchronised radar interface consumed about 13 per cent of the computer's time, and an additional display request then overloaded it. The software was organised by priority. It restarted, discarded the less important tasks, and continued to steer the spacecraft [11]. A phone allocates its resources in a similar way, but it is not designed to guarantee that a particular calculation is finished by a particular moment. For the control of a vehicle, that guarantee matters more than speed. Raw capacity and fitness for a purpose are different properties, and the older machine should be judged by the second."
+      ]
+    },
+    {
+      "heading": "Debate: has Moore's law ended?",
+      "blocks": [
+        "Leading figures in the industry have given contradictory answers. In 2022 Jensen Huang of Nvidia declared the law dead, while Pat Gelsinger of Intel denied it; a year later Gelsinger conceded that 'we're no longer in the golden era of Moore's Law' [3]. Each spoke for a company with something to sell. Nvidia's argument that progress must now come from specialised architecture favours its own products, and Intel's favoured investment in its factories.",
+        "Part of the disagreement is about definitions. If the law concerns the number of transistors on a leading chip, the historical record holds up well. From the ARM2 of 1986, with about 30,000 transistors, to the A17 Pro of 2023, with 19 billion, the number grew by a factor of about 633,000, or 19.3 doublings in 37 years: one every 1.9 years [7, 10]. This compares unlike products, and it conceals recent slowing. The step from the A16 to the A17 Pro was from 16 to 19 billion, an increase of 19 per cent in one year [10], whereas doubling every two years requires 41 per cent. If the law concerns the cost of each transistor, as Moore's original statement did, the case for continued progress is weaker, since the expense of new processes has risen sharply.",
+        "Economists have contributed a further perspective. Nicholas Bloom and colleagues treated the steady growth in density, equivalent to about 35 per cent a year, as an output, and measured the research effort needed to sustain it. They found that the effective number of researchers had increased by a factor of 18 between 1971 and 2014, so that the productivity of research had fallen by an average of 6.8 per cent a year [4]. The regularity of the curve is thus misleading. It was maintained not by a law of nature but by a continual increase in effort. The authors tested other definitions of research spending and obtained factors from 8 upward, so the direction of the result is robust although its size depends on what is counted [4].",
+        "Costs of design tell the same story from the side of the firm. Arm's prospectus cites an estimate that developing a chip for a 7-nanometre process cost about 249 million dollars, and for a 2-nanometre process about 725 million [8]. Spread over 100 million phones, the higher figure is 7.25 dollars for each. Spread over 5 million, it is 145 dollars. Only firms with very large sales can recover such an outlay, and this, more than any physical barrier, explains why so few companies now design processors for the most advanced processes.",
+        "It has also been suggested that the law was a self-fulfilling prophecy: suppliers, chip makers and customers planned on the assumption that the others would keep to the timetable, and the shared expectation coordinated their investment [3]. On this view the end will not be a single event. Improvement will continue, less regularly and at a higher price, and will come more from architecture, packaging and software than from dimensions alone. The phone chip, in which energy was always the scarce resource, is a preview of that situation and not an exception to it."
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "CMOS",
+      "def": "A type of circuit that pairs two complementary kinds of transistor so that almost no current flows except when the circuit changes state."
+    },
+    {
+      "term": "Dennard scaling",
+      "def": "The principle that reducing a transistor's dimensions and voltage in the same proportion keeps the power per unit of chip area constant."
+    },
+    {
+      "term": "Leakage",
+      "def": "The current that passes through a transistor when it is nominally switched off."
+    },
+    {
+      "term": "Dark silicon",
+      "def": "The part of a chip that must remain inactive at a given time because the power budget does not allow everything to operate together."
+    },
+    {
+      "term": "Numerical aperture",
+      "def": "A measure of the range of angles over which an optical system gathers or focuses light, which helps to determine the finest detail it can print."
+    },
+    {
+      "term": "System-on-chip",
+      "def": "A single integrated circuit that contains most of the functions of a computer, including general and specialised processors."
+    },
+    {
+      "term": "Instruction set architecture",
+      "def": "The set of commands and rules that a processor obeys, which determines what software it can run."
+    },
+    {
+      "term": "Cache",
+      "def": "A small, fast memory close to a processor core that holds recently used data to avoid slower and more costly access to main memory."
+    },
+    {
+      "term": "Royalty",
+      "def": "A payment made to the owner of a design for each unit that uses it."
+    }
+  ],
+  "check": [
+    {
+      "q": "A core's supply voltage is reduced from 1.0 to 0.8 volts at the same frequency. What happens to its switching power?",
+      "a": "It falls to 64 per cent",
+      "wrong": [
+        "It falls to 80 per cent",
+        "It falls to 51 per cent",
+        "It does not change"
+      ],
+      "why": "Switching power depends on the square of the voltage, and 0.8² = 0.64."
+    },
+    {
+      "q": "What brought proportional (Dennard) scaling to an end?",
+      "a": "The supply voltage could no longer be lowered without excessive leakage",
+      "wrong": [
+        "Transistors could no longer be made smaller",
+        "Silicon became too expensive",
+        "Programmers could not use faster processors"
+      ],
+      "why": "Dimensions continued to shrink after 2005-2007, but with the voltage nearly fixed the power per unit area began to rise."
+    },
+    {
+      "q": "What does the label '3 nanometre' describe in current chip manufacturing?",
+      "a": "A generation of processes, with no direct link to a physical dimension",
+      "wrong": [
+        "The length of the transistor's gate",
+        "The spacing between metal wires",
+        "The wavelength of the light used for printing"
+      ],
+      "why": "Published gate and metal spacings for such processes are about 45 and 23 nanometres."
+    },
+    {
+      "q": "What did Bloom and colleagues conclude about Moore's law?",
+      "a": "The steady growth in density required far more research effort over time",
+      "wrong": [
+        "Density stopped growing in 1971",
+        "Research productivity rose eighteenfold",
+        "The number of researchers had no influence on the result"
+      ],
+      "why": "They estimated that the effective number of researchers rose by a factor of 18 between 1971 and 2014 while the growth rate stayed about constant."
+    }
+  ],
+  "discussion": [
+    "If most future gains come from specialised circuits, what kinds of software will benefit least, and does that matter?",
+    "Is it a strength or a danger that one supplier provides the essential machines for the most advanced chips?",
+    "Which single measure, if any, would give the fairest picture of progress in computing since 1969?"
+  ],
+  "sources": [
+    {
+      "title": "1963: Complementary MOS Circuit Configuration is Invented",
+      "publisher": "Computer History Museum",
+      "url": "https://www.computerhistory.org/siliconengine/complementary-mos-circuit-configuration-is-invented/"
+    },
+    {
+      "title": "Dennard scaling",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dennard_scaling"
+    },
+    {
+      "title": "Moore's law",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Moore%27s_law"
+    },
+    {
+      "title": "Bloom, Jones, Van Reenen and Webb, Are Ideas Getting Harder to Find? (American Economic Review, 2020)",
+      "publisher": "American Economic Association, author copy at Stanford University",
+      "url": "https://web.stanford.edu/~chadj/IdeaPF.pdf"
+    },
+    {
+      "title": "Extreme ultraviolet lithography",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Extreme_ultraviolet_lithography"
+    },
+    {
+      "title": "3 nm process",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/3_nm_process"
+    },
+    {
+      "title": "ARM architecture family",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/ARM_architecture_family"
+    },
+    {
+      "title": "Arm Holdings plc, Prospectus (Form 424B4), September 2023",
+      "publisher": "United States Securities and Exchange Commission",
+      "url": "https://www.sec.gov/Archives/edgar/data/1973239/000119312523235320/d550931d424b4.htm"
+    },
+    {
+      "title": "ARM big.LITTLE",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/ARM_big.LITTLE"
+    },
+    {
+      "title": "Apple A17",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Apple_A17"
+    },
+    {
+      "title": "Apollo Guidance Computer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Apollo_Guidance_Computer"
+    },
+    {
+      "title": "Jouppi et al., In-Datacenter Performance Analysis of a Tensor Processing Unit (2017)",
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/abs/1704.04760"
+    }
+  ]
+}
