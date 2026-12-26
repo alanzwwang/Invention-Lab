@@ -1,0 +1,385 @@
+{
+  "n": 11,
+  "title": "The Physics and Economics of the Incandescent Filament",
+  "when": "Science + 1897 – 1925",
+  "abstract": "An incandescent lamp is an electrical resistor operated close to the temperature at which it destroys itself. This chapter explains why, and asks how much of the lamp's later history follows from that fact. It begins with the electron, identified in 1897, and with the slow drift of charge that constitutes a current in a metal. It then follows the energy from the supply to the filament and out as radiation, and shows why only a small part of it is useful light. The middle sections treat failure by evaporation, the replacement of carbon by tungsten, and Irving Langmuir's gas-filled lamp of 1913, in which a theoretical account of heat loss led to a coiled filament. The last sections derive the lamp life that minimises a user's total cost and apply the result to the Phoebus cartel, which made 1,000 hours a standard in 1925. The calculation shows that near the optimum the user's cost hardly changes with life, while lamp sales change greatly. Engineering reasons and commercial motives therefore cannot be separated by physics alone.",
+  "sections": [
+    {
+      "heading": "Lamps before electrons",
+      "blocks": [
+        "The incandescent lamp was a commercial product for more than fifteen years before anyone could say what moved through it. Its designers did not need to know. Voltage, current, resistance and heat were all measurable, and the relations between them had been established by experiment earlier in the century. The question of what carried the current belonged to a different line of research, concerned with electrical discharges in gases at low pressure.",
+        "In that work a high voltage applied across an evacuated tube produced rays that travelled from the negative electrode, or cathode. J. J. Thomson, at Cambridge, measured how far the rays were deflected by electric and magnetic fields, and from the two effects obtained the ratio of the mass of the carriers to their charge. His paper of 1897 reports averages of 0.40 × 10⁻⁷ for a first tube filled with air and 0.42 × 10⁻⁷ for hydrogen, with 0.52, 0.50 and 0.54 × 10⁻⁷ for air, hydrogen and carbonic acid gas in a second [2]. The units are those of the electromagnetic system then in use, in grams per unit of charge. The spread between tubes was considerable, but there was no trend with the gas.",
+        "The comparison that mattered was with electrolysis. The smallest value previously known for the same ratio was that of the hydrogen ion, about 10⁻⁴, roughly a thousand times larger [2]. Either the carriers were very light, or their charge was very large, or both. Thomson was careful to state these alternatives, and at first thought that both contributed [2]. He supported the claim of small size with evidence about how far the rays could penetrate matter, and proposed that the carriers were constituents of all atoms. He called them corpuscles.",
+        "The discovery is conventionally assigned to Thomson, with some justification and some simplification. George Johnstone Stoney had proposed the word electron for the unit of charge in 1891, before the particle was known. Emil Wiechert and Walter Kaufmann obtained similar ratios at about the same time. Thomson's distinctive step was to argue that the particle was a universal component of matter, and to follow it with measurements of the charge itself. He received the Nobel Prize in Physics in 1906 [3]. The lamp industry was not a beneficiary in any immediate sense, but the connection ran the other way: the study of blackened lamp bulbs was one of the routes that led to the emission of electrons from hot bodies, and so to the vacuum tube [5]."
+      ]
+    },
+    {
+      "heading": "The movement of charge in a metal",
+      "blocks": [
+        "A metal contains a population of electrons that are not bound to particular atoms. They move at random at very high speeds, but in the absence of an applied field the motions cancel. A voltage across the conductor superimposes a small average velocity, called the drift velocity, in the direction opposite to the field, because the electron's charge is negative [4]. Electrical engineers continue to draw current from positive to negative, a convention much older than the electron. The convention causes no error in circuit calculations, since negative charge moving one way is equivalent to positive charge moving the other.",
+        {
+          "eq": "v = I / (n A e)",
+          "where": "v is the drift velocity in metres per second, I the current in amperes, n the number of free electrons per cubic metre, A the cross-section in square metres and e the electronic charge, 1.602 × 10⁻¹⁹ coulomb"
+        },
+        "Copper has about 8.5 × 10²⁸ free electrons per cubic metre [4]. Consider a 60 watt lamp on a 120 volt supply, taking 0.5 ampere through copper wire of 1.5 square millimetres. The drift velocity is 0.5 / (8.5 × 10²⁸ × 1.5 × 10⁻⁶ × 1.602 × 10⁻¹⁹), or about 2.4 × 10⁻⁵ metre per second. An electron would need more than eleven hours to advance one metre. On an alternating supply it does not advance at all: at 50 cycles per second the same current corresponds to an oscillation of only about a ten-thousandth of a millimetre on either side of a mean position. The random speeds are of a quite different order, about 1,570 kilometres per second in copper [4].",
+        "The lamp nevertheless responds at once, because energy is not carried from the station by individual electrons. Closing a switch changes the electromagnetic field around the whole conductor, and that change travels at a speed comparable with that of light. Charge already present in the filament begins to drift almost immediately. The same number of electrons leaves the lamp as enters it. What the lamp takes from the circuit is energy, equal to the charge passed multiplied by the voltage across the terminals.",
+        "The equation also shows what is distinctive about the filament. The current is the same in the filament as in the supply wire, but the cross-section is about nine hundred times smaller in the 60 watt lamp described below. If the density of carriers were similar, the drift velocity would rise to around two centimetres per second. More significantly, the current density rises to about 300 amperes per square millimetre, against one third of an ampere in the wire. Electrons accelerated by the field lose their added energy in collisions with the vibrating lattice, and in the filament the rate of transfer per unit volume is enormous. It is by this concentration, and not by any difference in the current, that the designer makes one part of a circuit white hot and leaves the rest cool."
+      ]
+    },
+    {
+      "heading": "A filament as a resistor and radiator",
+      "blocks": [
+        "The dimensions of a modern lamp make the point concrete. In a 60 watt, 120 volt lamp the tungsten wire, before coiling, is typically 580 millimetres long and 0.046 millimetre in diameter [5]. Its cross-section is therefore 1.66 × 10⁻⁹ square metre. Tungsten at 20 degrees Celsius has a resistivity of 52.8 nanohm-metres [6], so the cold resistance should be 52.8 × 10⁻⁹ × 0.58 / 1.66 × 10⁻⁹, or about 18 ohms. In operation the lamp must have a resistance of 120² / 60 = 240 ohms. The ratio, about 13, agrees reasonably with the usual statement that the cold resistance of a tungsten lamp is near one fifteenth of the hot value [5].",
+        "Two consequences follow. The first is a brief surge at switching on, when the cold filament admits many times its normal current. It is short because there is so little metal to heat. The filament just described has a volume of just under one cubic millimetre and a mass of about 19 milligrams, and raising it to working temperature requires, by a rough estimate, seven joules or so. That is the lamp's normal consumption for about a tenth of a second. The second consequence is stability. As the temperature rises the resistance rises, so an increase in voltage produces a less than proportional increase in current. Ordinary carbon filaments behaved in the opposite way, their resistance falling as they became hotter, which made them sensitive to disturbances in the supply [5].",
+        "The temperature at which the filament settles is determined by a balance between electrical input and heat loss. In a vacuum lamp nearly all of the loss is by radiation, which the Stefan-Boltzmann law describes.",
+        {
+          "eq": "P = ε σ S T⁴",
+          "where": "P is the power radiated in watts, ε the effective emissivity of the filament (1 for a perfect black surface), σ = 5.67 × 10⁻⁸ W m⁻² K⁻⁴, S the surface area in square metres and T the absolute temperature in kelvin"
+        },
+        "The surface of the wire above is π × 0.046 × 10⁻³ × 0.58, or 8.4 × 10⁻⁵ square metre. A black surface of that area at 2,800 kelvin would radiate about 290 watts. The lamp consumes 60. The effective emissivity is therefore about 0.2, partly because hot tungsten is a poorer radiator than an ideal black surface, and partly because in a coiled filament much of the wire faces other parts of the wire. The calculation is approximate, and ignores heat carried off by gas, but it shows why the filament must be so small. To make 60 watts sustain such a temperature, the radiating surface has to be less than a square centimetre.",
+        "It also shows why the two dimensions of the wire are not free. The electrical requirement fixes the ratio of length to cross-section, and the thermal requirement fixes the product of length and diameter. For a given material, voltage, power and temperature there is then only one solution. A higher supply voltage demands a longer and thinner wire. This is the source of a persistent difference between American and European practice: a 100 watt, 1,000 hour lamp gives about 17.1 lumens per watt when made for 120 volts and only 12.8 when made for 230, because the thicker filament of the low-voltage lamp can be run hotter for the same life [5]."
+      ]
+    },
+    {
+      "heading": "Why most of the energy is not light",
+      "blocks": [
+        "Light output is measured in lumens, a unit that weights radiation according to the sensitivity of the human eye. The ratio of lumens produced to watts consumed is the luminous efficacy. Its theoretical ceiling is 683 lumens per watt, for monochromatic green light at the wavelength to which the eye responds best [5, 7]. Two different percentages are quoted for incandescent lamps and are often confused. Less than 5 percent of the energy leaves a typical lamp as visible radiation of any colour [5]. When that radiation is also weighted by the eye's response, the figure is near 2 percent: a lamp with a filament at 2,800 kelvin gives about 15 lumens per watt, and 15 divided by 683 is 0.022 [7].",
+        "The remainder is not lost through poor workmanship. A hot solid emits a continuous spectrum whose shape is set mainly by temperature, and at any temperature a solid filament can survive, most of that spectrum lies in the infrared. Raising the temperature shifts the balance towards the visible. Sunlight, from a surface at about 5,800 kelvin, corresponds to about 93 lumens per watt, or 13.6 percent. Even there the improvement is nearly exhausted: an ideal radiator at 7,000 kelvin reaches only about 14 percent [7]. No thermal source of this kind can approach the ceiling, however hot it becomes.",
+        "Tungsten melts at 3,422 degrees Celsius, or 3,695 kelvin [6]. In 1927 John Howell and Henry Schroeder of the General Electric lamp works put the theoretical efficacy of a tungsten filament at its melting point at about 25 lumens per watt [1]. This is a hard limit on the simple lamp. A projection lamp built to last only fifty hours, and run some fifty degrees below the melting point, attains about 22 lumens per watt; a general service lamp rated at 750 hours attains about 17.5 [5]. The whole subsequent history of the plain filament lamp was therefore a contest for the space between about 8 and 20 lumens per watt. White light-emitting diodes, which do not depend on heating a solid, give around 100 [5].",
+        "A lamp that wasted nearly all of its energy was, by its own physics, not capable of much better. When inventors before 1925 spoke of efficiency they usually meant improvement on the previous lamp, and by that standard the gains were large."
+      ]
+    },
+    {
+      "heading": "How a filament fails",
+      "blocks": [
+        "The function of the bulb is first of all to exclude oxygen, which attacks hot carbon and hot tungsten alike. With oxygen gone, a slower process remains. Atoms leave the hot surface, cross the bulb and condense on the glass as a dark film. The lamp then loses light in two ways, since the filament grows thinner and cooler while the glass grows less transparent.",
+        "Loss of material would matter less if it were uniform. A point on the wire that is slightly thinner has a higher resistance per unit length. Because the same current passes through every point, more heat is released there, so that point runs hotter, evaporates faster and becomes thinner still. The process accelerates until the wire parts. The sensitivity is striking: a variation of only 1 percent in diameter is reported to reduce service life by 25 percent [5]. The uniformity of the wire was therefore a principal determinant of lamp life.",
+        "Blackening was at first attributed to residual gas, and the natural remedy seemed to be a better vacuum. Langmuir, who joined the General Electric research laboratory at Schenectady in 1909, approached the question in reverse. Finding that the vacuum technique used in lamp factories was well ahead of that in university laboratories, he resolved to admit very small quantities of various gases to a highly evacuated bulb and see what each of them did [8]. Most did not blacken the bulb. Water vapour was the serious offender [1]. At the filament it is broken into hydrogen and oxygen; the oxygen combines with tungsten, and the oxide travels to the glass; there the hydrogen removes the oxygen again, leaving metal behind and re-forming water. A trace of moisture thus acts repeatedly without being consumed. By one estimate a single drop shared among half a million lamps is enough to have a noticeable effect [5].",
+        "When moisture was eliminated, a slower blackening remained. Langmuir measured the loss of weight of filaments at various temperatures, found agreement with theory, and concluded that in a well-made lamp the cause was simple evaporation of the metal [1]. Further improvement of the vacuum would therefore achieve nothing. If the cause was evaporation, the industry had been maintaining the condition that most favoured it."
+      ]
+    },
+    {
+      "heading": "From carbon to drawn tungsten",
+      "blocks": [
+        "The best filament material is not simply the one with the highest melting point. Carbon withstands higher temperatures than any metal, but it evaporates readily well below that point and has to be run comparatively cool [5]. What matters is the vapour pressure at the working temperature, and tungsten has the lowest of any metal at high temperatures as well as the highest melting point [6]. Table 1 shows the sequence of commercial materials as recorded by Howell and Schroeder.",
+        {
+          "table": {
+            "caption": "Table 1. Luminous efficacy of commercial filaments in lumens per watt, and energy needed for a given quantity of light relative to the carbon lamp of 1906. Efficacies from [1], except the last row from [5]; relative energy calculated from them.",
+            "head": [
+              "Filament",
+              "Date of figure",
+              "Efficacy (lm/W)",
+              "Relative energy"
+            ],
+            "rows": [
+              [
+                "Carbon, bamboo",
+                "1881",
+                "1.68",
+                "2.02"
+              ],
+              [
+                "Carbon, treated cellulose",
+                "1906",
+                "3.40",
+                "1.00"
+              ],
+              [
+                "Metallized carbon (Gem)",
+                "1905",
+                "4.25",
+                "0.80"
+              ],
+              [
+                "Tantalum",
+                "1906",
+                "4.8",
+                "0.71"
+              ],
+              [
+                "Osmium",
+                "about 1900 to 1906",
+                "5.9",
+                "0.58"
+              ],
+              [
+                "Pressed tungsten, 100 W",
+                "1907",
+                "7.85",
+                "0.43"
+              ],
+              [
+                "Coiled tungsten in gas, 100 W, 120 V, 1,000 h",
+                "later standard type",
+                "17.1",
+                "0.20"
+              ]
+            ]
+          }
+        },
+        "The first two rows repay attention. The carbon lamp doubled in efficacy while its basic form remained the same, through better vacuum, a more uniform cellulose thread and the deposition of a graphite skin. Howell and Schroeder calculated that the lamp of 1906, if run at the efficacy of 1881, would have lasted 139 times as long [1]. The pair of figures can be used to extract a law. The efficacy ratio is 3.40 / 1.68 = 2.02, and 2.02 raised to the power 7 is about 139. Life therefore varied inversely as about the seventh power of efficacy. A small gain in quality could be taken either as a large increase in life or as a modest increase in light, and manufacturers generally chose the second.",
+        "The metal lamps came from Europe. Carl Auer von Welsbach's osmium lamp was the first on the market, although only in small numbers. Werner von Bolton's tantalum lamp for Siemens was more robust, and showed how awkward a good conductor could be: a 44 watt lamp needed about 20 inches of wire less than two thousandths of an inch thick. It also failed early on alternating current, which by then supplied most American customers [1]. Alexander Just and Franjo Hanaman, working in Vienna, prepared nearly pure tungsten filaments and obtained a Hungarian patent on 13 December 1904 [5]. Their method pressed a tungsten powder into threads and sintered it. The product was excellent as a radiator and poor as an object, being so brittle that transport was a commercial problem. Nearly half a million tungsten lamps were nevertheless sold in the United States in the first year, 1907 [1].",
+        "William Coolidge's contribution at Schenectady was metallurgical. Tungsten had been regarded as a non-ductile metal. Coolidge found that if a sintered bar was hammered and then drawn at successively lower temperatures, always below the point at which its crystals re-formed, the grains were elongated into fibres and the metal became tough even when cold. The process was announced in 1910 and lamps with drawn wire followed early in 1911. Howell and Schroeder valued the pressed-filament machinery and stock made obsolete by the change at around one million dollars in total, which General Electric wrote off [1].",
+        "Ductility did not finish the work. Pure drawn tungsten recrystallised in use, and neighbouring grains slipped sideways across one another until the wire broke, a fault known as offsetting. Small additions controlled the growth of the crystals [1]. Later practice settled on traces of potassium, silicon and aluminium compounds, amounting to a few hundred parts per million, to prevent sagging [5]. The filament thus became an engineered material whose grain structure was specified as carefully as its diameter."
+      ]
+    },
+    {
+      "heading": "Langmuir's lamp: letting the gas back in",
+      "blocks": [
+        "An inert gas at atmospheric pressure should hinder evaporation, because atoms leaving the metal collide with gas molecules and many return. It should also cool the filament, which has then to be supplied with more power for the same light. Which effect would prevail could not be decided by general reasoning. Earlier experimenters, Edison among them, had tried nitrogen with carbon filaments and had obtained worse lamps [1].",
+        "Langmuir's first trial used hydrogen. A lamp filled with it burned for more than 360 hours with no sign of blackening, but consumed about 17 watts for each candle-power, against one watt per candle for a vacuum lamp at the same filament temperature [1]. The experiment was a commercial failure and a scientific success: it demonstrated that gas suppressed evaporation, and the unexpectedly large heat loss led to the discovery that a hot filament splits hydrogen molecules into atoms [1, 8]. Nitrogen was much more promising, since it conducted far less heat.",
+        "The decisive step was a study of heat loss from wires of different diameters. One would expect a thin wire to lose less heat than a thick one roughly in proportion to its surface. Langmuir found that for very fine wires the loss hardly depended on diameter. He explained this by supposing that the wire is surrounded by a stationary film of hot gas about one sixth of an inch thick, and that the outer surface of the film, not of the wire, governs the cooling [1]. A filament a few hundredths of a millimetre across is lost inside such a film. The gas therefore imposes nearly the same penalty on a small filament as on a much larger one, although the larger has far more power to spare. Table 2 gives his estimates.",
+        {
+          "table": {
+            "caption": "Table 2. Estimated filament temperatures (degrees Celsius) needed for equal efficacy in vacuum and in nitrogen, with the life a vacuum lamp would have at each temperature, as reported in [1]",
+            "head": [
+              "Lamp (110 V)",
+              "Wire diameter (inch)",
+              "In vacuum",
+              "In nitrogen",
+              "Vacuum life at the lower temperature",
+              "Vacuum life at the higher temperature"
+            ],
+            "rows": [
+              [
+                "25 W",
+                "0.0011",
+                "2,050",
+                "2,600",
+                "1,000 h",
+                "about 0.5 h"
+              ],
+              [
+                "1,000 W",
+                "0.013",
+                "2,200",
+                "2,300",
+                "1,000 h",
+                "about 60 h"
+              ]
+            ]
+          }
+        },
+        "In the small lamp the gas would have to extend life about two thousand times merely to break even. In the large one a factor of about seventeen would be enough. The figures did not prove that a gas-filled lamp would succeed, but they indicated where to look. The first set of large nitrogen lamps failed. Langmuir noticed that the deposit was black, where tungsten evaporated into nitrogen normally gave a brown nitride, and inferred that water vapour had entered in spite of his precautions. With drier gas the lamps worked. Their wires, however, were from two to four hundredths of an inch thick and would have required between about 2,000 and 6,000 watts [1].",
+        "The final step was to make a thin wire behave thermally as a thick one. Wound into a close helix, it lies inside a single gas film, and the relevant diameter becomes that of the coil. Sagging limited how wide the coil could be and how closely its turns could be set. A 1,000 watt lamp made in this way was twice as efficient as a vacuum lamp of equal life, and a 750 watt type was on sale before the end of 1913 [1]. Argon, which conducts heat less well than nitrogen, was soon adopted; some nitrogen was retained because an arc could strike through pure argon between the ends of the filament. Smaller sizes followed as the technique improved. The scheme was later extended by coiling the coil, for which Burnie Lee Benbow received a patent in 1917 [5].",
+        "The episode is often cited as an early success of industrial research, and the description is fair if its nature is understood. The laboratory did not simply apply known science to a product. The laws of heat loss from fine wires were not known and had to be found. Nor was the investigation undirected, since it was carried out on lamp filaments with factory equipment. Langmuir's account in his Nobel lecture of 1932 presents the surface chemistry for which he was honoured as growing out of the same experiments [8]."
+      ]
+    },
+    {
+      "heading": "Lamp life as an economic quantity",
+      "blocks": [
+        "Since any filament can be run hotter for more light and a shorter life, the question of how long a lamp ought to last has no purely technical answer. It can be posed as a problem of cost. Small changes in applied voltage are described by empirical power laws: light varies as about the 3.4th power of the voltage and electrical power as about the 1.6th [5]. Life varies inversely as a much higher power, for which values between about 12 and 16 are used; 14 is taken here. If v is the ratio of the operating voltage to a reference value, the energy used per unit of light varies as v to the power 1.6 − 3.4 = −1.8. The number of lamps consumed per unit of light varies as v to the power 14 − 3.4 = 10.6.",
+        {
+          "eq": "C = E v⁻¹·⁸ + K v¹⁰·⁶",
+          "where": "C is the total cost of a given quantity of light, E the cost of the electricity and K the cost of the lamps for that quantity of light when v = 1; the raised points in the exponents are decimal points"
+        },
+        "Setting the rate of change of C to zero shows that the cost is least when the outlay on lamps is 1.8 / 10.6, or 17 percent, of the outlay on electricity. This gives a simple test. A 60 watt lamp burning for 1,000 hours consumes 60 kilowatt-hours. A life of 1,000 hours is therefore the economic choice for a user to whom a replacement lamp, with the trouble of fitting it, costs as much as about ten kilowatt-hours of electricity. If the life exponent is taken as 12 or 16 the figure becomes about 13 or about 9. Where lamps are dearer or harder to reach in relation to electricity, the best life is longer. It rises slightly faster than in proportion: a threefold increase in the cost of replacement relative to energy raises it to about 3,500 hours.",
+        "Table 3 assumes a user for whom 1,000 hours is exactly right, and shows what happens if lamps of the same quality are designed for other lives.",
+        {
+          "table": {
+            "caption": "Table 3. Effect of design life on a user for whom 1,000 hours is the optimum. Index numbers, 1,000 hours = 100, for equal quantities of light. Author's calculation from the equation above with a life exponent of 14; voltage exponents from [5].",
+            "head": [
+              "Design life (hours)",
+              "Electricity used",
+              "Lamps bought",
+              "Total cost to user"
+            ],
+            "rows": [
+              [
+                "500",
+                "91",
+                "169",
+                "102.7"
+              ],
+              [
+                "1,000",
+                "100",
+                "100",
+                "100.0"
+              ],
+              [
+                "1,500",
+                "105",
+                "74",
+                "100.7"
+              ],
+              [
+                "2,000",
+                "109",
+                "59",
+                "102.0"
+              ],
+              [
+                "2,500",
+                "113",
+                "50",
+                "103.4"
+              ]
+            ]
+          }
+        },
+        "The right-hand column is almost flat. A user supplied with 2,500 hour lamps would pay about 3 percent more for light than with 1,000 hour lamps, a difference no household could detect. The third column is not flat at all. The manufacturer of the shorter-lived lamp would sell twice as many for the same quantity of light. This asymmetry is the key to the dispute considered next. A standard of 1,000 hours could be defended honestly as close to the optimum, and it could also be chosen because it doubled sales. The two statements are compatible.",
+        "The model leaves out things that matter in practice. It treats every user as buying a fixed quantity of light, whereas a household that replaces one 60 watt lamp by another usually accepts whatever light it gives. It also assumes that the price of a lamp does not depend on its life. On that point there is support from the British inquiry of 1951, which found that production cost would be much the same whatever the life chosen [9]."
+      ]
+    },
+    {
+      "heading": "The Phoebus agreement and its interpreters",
+      "blocks": [
+        "In December 1924 representatives of the principal lamp manufacturers met in Geneva, and the company Phoebus was formed there to administer their agreement. The participants included Osram, Philips, Tungsram, Associated Electrical Industries, the Compagnie des Lampes and Tokyo Electric, with overseas interests of General Electric [10, 11]. Sales quotas were based on each firm's trade in 1924 and penalties applied to excess sales [11]. The arrangement was thus a conventional cartel in its main purpose. Its unusual feature was a rule about the product. Lamps for general service were to have a life of 1,000 hours, samples were tested at a central laboratory in Switzerland, and members whose lamps departed too far from the standard could be fined [10]. From 1929 fines were due above 1,500 hours and, on a lower scale, below 800. The agreement also forbade members to mention long life in advertisements [9].",
+        "The case for deliberate shortening rests largely on company records. Markus Krajewski, a historian who used material in Berlin archives, reports that household lamps before the agreement commonly lasted between 1,500 and 2,500 hours, and that the average measured by the cartel fell from 1,800 hours in 1926 to 1,205 in the business year 1933 to 1934. He quotes a letter in which Anton Philips complained that some members were evading the rule by designing lamps for a voltage above that of the mains, and called this \"a very dangerous practice\" because of its effect on turnover. He concludes that the motive was sales and not the interest of users [10]. In 1949 a federal court in New Jersey, ruling against General Electric in an antitrust case, acknowledged that life and light were bound together but found that profit had been the company's main consideration in fixing lamp life [11].",
+        "The contrary case was set out by the British Monopolies and Restrictive Practices Commission in 1951. It was no friend of the industry: the same report condemned the quota system as contrary to the public interest. On lamp life, however, it stated that 1,000 hours had been the British standard since 1921, before the agreement existed, and that no British manufacturer had been fined for either long or short life. Since every standard had to be a compromise among users with different costs, and since witnesses from the standards institution and the electricity authority supported the figure, the Commission said that it must \"dismiss as misconceived\" the allegation of artificial shortening [9].",
+        "Part of the disagreement concerns fact. The two accounts describe the position before 1925 in ways that cannot both hold everywhere. They may refer to different countries, or to different quantities, since a specified minimum average is not the same as the life lamps actually achieved. The cartel's own measured average of 1,800 hours in 1926 suggests that in some markets real lamps did exceed the new standard by a wide margin. The fines and the falling averages leave little doubt that members were made to bring life down [10].",
+        "The rest concerns inference. The Commission pointed out itself that to prescribe a maximum life without a minimum efficacy had \"potential dangers\", because a member could comply simply by making a worse lamp. Phoebus had no such minimum, although British specifications did. The Commission also found the attitude of the manufacturers \"rather arbitrary\". Asked whether a longer-lived lamp might be offered so that the public could decide, they had answered that the public could not judge the matter [9]. A cartel genuinely concerned to minimise users' costs would have had no obvious reason to forbid the description long life, or to conceal from buyers a choice between life and light. That the standard was defensible does not show that it was adopted for the reasons later given in its defence.",
+        "The lamp usually produced as evidence against the industry does not bear on the point. The carbon lamp made by the Shelby Electric Company in the late 1890s and installed at Livermore, California, in 1901 is still alight, apart from short interruptions that include about a week in 1937, 22 minutes in 1976 and nearly ten hours in 2013. It was rated at about 60 watts and now gives roughly the light of a 4 watt lamp [12]. A filament operated so far below its normal temperature evaporates extremely slowly, and one that is never switched off avoids repeated heating and cooling. The bulb demonstrates the trade-off described in this chapter; it is not an alternative to it.",
+        "The sources themselves need care. Howell and Schroeder, on whom much of the technical narrative here depends, were employees of General Electric writing about its achievements. The figures for efficacy and dimensions can be checked against physics, as has been done above. Their account of motives cannot. The same caution applies to the memoranda quoted against the companies, some of which are known because they were selected as evidence in antitrust proceedings."
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "Drift velocity",
+      "def": "The small average velocity that an electric field superimposes on the rapid random motion of the free charges in a conductor."
+    },
+    {
+      "term": "Conventional current",
+      "def": "The direction in which positive charge would move in a circuit, from positive to negative terminal, which is opposite to the drift of electrons in a metal."
+    },
+    {
+      "term": "Luminous efficacy",
+      "def": "The light output of a source in lumens divided by the power it consumes in watts."
+    },
+    {
+      "term": "Emissivity",
+      "def": "The ratio of the radiation emitted by a surface to that emitted by an ideal black surface at the same temperature."
+    },
+    {
+      "term": "Vapour pressure",
+      "def": "The pressure of vapour in equilibrium with a solid or liquid at a given temperature, which indicates how readily the substance evaporates."
+    },
+    {
+      "term": "Ductile",
+      "def": "Able to be drawn into wire without breaking, a property tungsten acquires only after suitable working at high temperature."
+    },
+    {
+      "term": "Water cycle",
+      "def": "In a lamp, the repeated splitting and re-forming of water vapour that carries tungsten from the filament to the glass."
+    },
+    {
+      "term": "Gas film",
+      "def": "The nearly stationary layer of hot gas around a filament, through which heat passes by conduction and whose size largely determines the heat loss."
+    },
+    {
+      "term": "Cartel",
+      "def": "An agreement among nominally competing firms to limit competition, for example by fixing prices, dividing markets or setting sales quotas."
+    }
+  ],
+  "check": [
+    {
+      "q": "Why does coiling the filament raise the efficacy of a gas-filled lamp?",
+      "a": "The gas cools the coil much as if it were one thick wire, so the heat loss per unit of light is smaller",
+      "wrong": [
+        "Coiling lowers the resistance of the tungsten and so reduces the voltage required",
+        "The coil acts as a magnet that keeps electrons inside the wire",
+        "Coiling raises the melting point of the metal by compressing its crystals"
+      ],
+      "why": "Langmuir found that a hot gas film of nearly constant thickness controls the loss, so a fine straight wire is penalised far more heavily than a coil of larger overall diameter."
+    },
+    {
+      "q": "What did Thomson find when he changed the gas in his cathode-ray tubes?",
+      "a": "The ratio of mass to charge of the carriers showed no dependence on the gas",
+      "wrong": [
+        "The carriers became heavier in proportion to the atomic weight of the gas",
+        "The rays disappeared unless hydrogen was present",
+        "The sign of the charge reversed in carbonic acid gas"
+      ],
+      "why": "The constancy of the ratio supported his argument that the same particle is a constituent of all matter."
+    },
+    {
+      "q": "In the cost model, a user for whom 1,000 hours is optimal is given lamps designed for 2,000 hours. What follows?",
+      "a": "Total cost rises by about 2 percent while the number of lamps bought falls by about 40 percent",
+      "wrong": [
+        "Total cost is halved because half as many lamps are needed",
+        "Total cost doubles because the lamps are much dimmer",
+        "Neither the cost nor the number of lamps changes"
+      ],
+      "why": "The cost curve is nearly flat around its minimum, but the number of lamps used per unit of light depends strongly on design life."
+    },
+    {
+      "q": "What did the British Monopolies Commission conclude in 1951 about the 1,000 hour life?",
+      "a": "It was a reasonable compromise already in British use before the Phoebus agreement, although the manufacturers' attitude was arbitrary",
+      "wrong": [
+        "It had been invented by the cartel in 1925 and should be prohibited",
+        "It was too long, and a standard of 500 hours should replace it",
+        "It had no connection with luminous efficacy"
+      ],
+      "why": "The Commission dated the British standard to 1921 and rejected the charge of artificial shortening, while criticising the refusal to let the public choose."
+    }
+  ],
+  "discussion": [
+    "Could a regulator distinguish between a product life chosen for efficiency and one chosen to increase sales, when both lead to the same specification? What evidence would be needed?",
+    "Langmuir's work began as basic inquiry on an industrial product. Would a laboratory instructed only to improve the vacuum have found the gas-filled lamp?",
+    "Lamp users could have been offered several design lives at different prices for light. Why might standards bodies, electricity suppliers and manufacturers all have preferred a single figure?"
+  ],
+  "sources": [
+    {
+      "title": "John W. Howell and Henry Schroeder, History of the Incandescent Lamp (1927)",
+      "publisher": "Maqua Company, via Internet Archive",
+      "url": "https://archive.org/stream/historyofincande00howe/historyofincande00howe_djvu.txt"
+    },
+    {
+      "title": "J. J. Thomson, Cathode Rays (Philosophical Magazine, 1897)",
+      "publisher": "Classic Chemistry, Le Moyne College",
+      "url": "https://web.lemoyne.edu/~giunta/thomson1897.html"
+    },
+    {
+      "title": "J. J. Thomson",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/J._J._Thomson"
+    },
+    {
+      "title": "Drift velocity",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Drift_velocity"
+    },
+    {
+      "title": "Incandescent light bulb",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Incandescent_light_bulb"
+    },
+    {
+      "title": "Tungsten",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tungsten"
+    },
+    {
+      "title": "Luminous efficacy",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Luminous_efficacy"
+    },
+    {
+      "title": "Irving Langmuir, Surface Chemistry (Nobel Lecture, 14 December 1932)",
+      "publisher": "Nobel Foundation",
+      "url": "https://www.nobelprize.org/uploads/2018/06/langmuir-lecture.pdf"
+    },
+    {
+      "title": "Report on the Supply of Electric Lamps (1951)",
+      "publisher": "Monopolies and Restrictive Practices Commission, UK Government",
+      "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/235313/0287.pdf"
+    },
+    {
+      "title": "Markus Krajewski, The Great Lightbulb Conspiracy (2014)",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/the-great-lightbulb-conspiracy"
+    },
+    {
+      "title": "Phoebus cartel",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Phoebus_cartel"
+    },
+    {
+      "title": "Centennial Light",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Centennial_Light"
+    }
+  ]
+}

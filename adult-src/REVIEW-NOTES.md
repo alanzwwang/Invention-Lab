@@ -48,6 +48,10 @@ Reported by the writers. Nothing here has been confirmed yet.
 - electricity 03: Richmann killed by ball lightning; the 1755 account describes a discharge from his roof rod.
 - telephone 05: Peter's own statement has "Kupfer" misheard as "Zucker" and the horse sentence only half received: compare with the chapter.
 - telephone 07: says Bell and Gray built on Meucci; the writer found no support.
+- electricity 09: 1,200 lamps; an 1886 handbook says 1,158.
+- electricity 10: the 1883 Patent Office ruling was a separate interference, not patent 223,898.
+- electricity 11: household electron drift is about 0.02-0.5 mm/s, not 1 mm/s; "up to 2,500 hours" before Phoebus is disputed.
+- electricity 12: Pearl Street's district was about one-sixth of a square mile (Howell and Schroeder), not one; Edison's biographers date Appleton 15 August, not 30 September.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -139,3 +143,6 @@ Reported by the writers. Nothing here has been confirmed yet.
 - telephone 06: Boston University post 1872 or 1873; first membrane test early June or 1 July 1875.
 - telephone 07: arrival order; Bell reached Washington 24 or 26 February; Evenson, Shulman and Baker known only through Wikipedia.
 - telephone 08: date of the $100,000 offer; 1878 capital ($150,000 or $450,000); "early 1879" taken as February.
+- electricity 09: Swan's 1878 conductor (rod or thread); the 1889 appeal reversal is known only from search summaries: open a source or remove it.
+- electricity 11: UK lamp life before 1925 (the 1951 Commission contradicts Krajewski); lamp-life cost table is the writer's model.
+- electricity 12: Holborn closure (1884 or 1886); Pearl Street opening customers (59, 82 or 85); copper table is the writer's calculation: recompute.
