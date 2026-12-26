@@ -94,6 +94,8 @@ Reported by the writers. Nothing here has been confirmed yet.
 - airplane 06: the wing-warping box was a small paper tube box in Wilbur's testimony (no inner tube or customer); Chanute's letter named San Diego, Florida, South Carolina and Georgia, not Kitty Hawk.
 - airplane 07: "Smeaton 0.0033" is oversimplified; Wilbur used 0.004 for true wind speeds.
 - airplane 08: propellers with three spruce layers (the Smithsonian record says two pieces); engine request 180 lb, Orville wrote 200; "spring steel" shafts, Orville wrote tool steel.
+- rockets 05: says Nell flew by "pumping" its liquids; Goddard's report says pumps were removed (tank pressure).
+- rockets 08: dog flight, "summer 1951"; sources give 22 July or 15 August (both are summer, probably fine).
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -260,3 +262,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - airplane 05: 175 words over target; Lilienthal's claimed 9 degree glide, and the glider type in his fatal crash.
 - airplane 06-07: 1900/1901 wing areas; number of tunnel models; 1902 glide total (700 to over 1,000); who devised the rudder linkage.
 - airplane 08: first engine test 12 or 22 February 1903; wind on 17 December 20.5 or 24-27 mph (discussed).
+- rockets 05: Goddard's 1919 figures come from OCR text; the 4,600 ft/s exhaust speed is the writer's estimate.
+- rockets 06: Kummersdorf demonstration (22 June or August 1932); Sander's 1929 flights (called unverified).
+- rockets 07: V-2 totals and accuracy vary by source.
+- rockets 08: uncited general knowledge: softened Paperclip dossiers, R-7 ground-ignition and four-chamber reasons, Jupiter-C height: cite or soften.

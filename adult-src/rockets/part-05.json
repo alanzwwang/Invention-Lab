@@ -1,0 +1,333 @@
+{
+ "n": 5,
+ "title": "Robert Goddard and the Liquid-Propellant Rocket: Measurement, Invention and Isolation, 1899 – 1945",
+ "when": "1899 – 1945",
+ "abstract": "Robert Goddard was the first person to fly a liquid-propellant rocket, but the flight of 1926 was one episode in a research programme that lasted three decades. This chapter follows that programme through its own numbers. It shows how his measurements of 1915 and 1916 raised the efficiency of a rocket chamber from about 2 percent to more than 64 percent, how he converted those results into starting masses for flights to extreme altitude, and why the theory led him from powder to liquids. The Auburn flight is analysed as an engineering test using his report to the Smithsonian. The Roswell years are treated as a series of attacks on control, cooling and propellant supply. The final section examines the disputed questions of priority, secrecy and influence on German work. It argues that Goddard's published measurements mattered more to his contemporaries than his later hardware, which was more advanced but largely hidden, and that resemblance between designs is poor evidence of copying.",
+ "sections": [
+  {
+   "heading": "A physicist asks a quantitative question",
+   "blocks": [
+    "Robert Hutchings Goddard was trained as a physicist, and his contribution begins with the way he framed a problem. He took a degree at Worcester Polytechnic Institute in 1908, a master's degree at Clark University in 1910 and a doctorate there in 1911, and went to Princeton on a research fellowship in 1912 [1]. Rockets at that time were a trade, not a science. Signal rockets, line-throwing rockets and fireworks were made by inherited recipes, and nobody had measured carefully how much of the energy in the powder was converted into useful motion. Goddard's question was how large a rocket would have to be to raise a given mass to a given height. That question can be answered on paper only if two quantities are known: the speed at which gas leaves the rocket, and the share of the rocket that consists of propellant.",
+    "At Princeton he worked out a theory that included both gravity and air resistance. Its central result, as he explained it to the Smithsonian Institution in 1916, was that the starting mass needed to carry one pound to a great height is comparatively small if the gas is expelled fast and most of the rocket is propellant, and hopelessly large otherwise. The exhaust speed enters the expression as an exponent. By his account, raising that speed fivefold reduces the required starting mass to the fifth root of its former value [3].",
+    {
+     "eq": "M₀ / M = e^(Δv / c)",
+     "where": "M₀ is the starting mass, M the mass left when the propellant has gone, Δv the change in speed in the absence of gravity and drag, c the effective exhaust speed, and e about 2.718"
+    },
+    "This is the ideal form of the rocket equation, which Konstantin Tsiolkovsky had already published in Russia, although Goddard reached his own version independently and in the more awkward form demanded by a real ascent through an atmosphere. The equation set his research programme. There were only two ways forward. The first was to raise c, which meant better chambers, nozzles and propellants. The second was to raise the ratio M₀/M, which meant making the inert parts light, or discarding them on the way up. Nearly everything Goddard did in the next three decades belongs under one of those headings, and the remainder belongs under a third that the equation does not mention, which is keeping the vehicle pointed in the right direction.",
+    "Serious tuberculosis forced him to leave Princeton in 1913 [1]. The patents that followed show how far the scheme had developed. The first, filed on 1 October 1913 and granted on 7 July 1914, claimed a combustion chamber feeding a long tapered tube, at least three times as long as its greatest diameter, in which the gas could expand before leaving; it also claimed a secondary rocket carried in a firing tube at the head of the primary and launched when the main charge was largely spent [8]. The second, filed in May 1914 and granted on 14 July, described a small chamber inside a light casing, supplied with one cartridge after another by a mechanism like that of a repeating gun. One version replaced the cartridges with tanks of gasoline and liquid nitrous oxide and pumps to feed them [9]. In modern language the two documents cover the expansion nozzle, staging, and the separation of the combustion chamber from the propellant store.",
+    "The last of these is the least obvious and perhaps the most important. In a powder rocket the whole casing is the combustion chamber, so all of it has to withstand the full pressure of the burning gas. If propellant is stored elsewhere and fed to a small strong chamber, only that chamber needs to be heavy. Goddard stated the purpose plainly: to carry more propellant without increasing the weight of the chamber [9]."
+   ]
+  },
+  {
+   "heading": "Measuring the exhaust",
+   "blocks": [
+    "Goddard's experiments of 1915 and 1916 supplied the missing numbers. He fired charges in a chamber mounted as a ballistic pendulum, a suspended mass whose swing reveals the momentum it has received. From the swing and the mass of gas expelled he calculated the average exhaust speed. A bomb calorimeter gave the heat released by each gram of powder, so that he could express the result as an efficiency, the kinetic energy of the gas divided by the heat energy of the powder [2].",
+    {
+     "eq": "v = √(2 η Q)",
+     "where": "v is the average exhaust speed, η the efficiency defined above and Q the heat released per unit mass of propellant"
+    },
+    "The ordinary rocket proved to be a very poor engine. A common commercial rocket averaged 1.86 percent, and a ship's signalling rocket 2.21 percent, with gas leaving at about 1,000 feet per second [2]. Goddard then made small chambers of steel with a smoothly tapered nozzle, an arrangement whose action he compared with the nozzle of a De Laval steam turbine, and fired them electrically with dense smokeless powder [3]. The best efficiency was 64.53 percent, and the highest speed measured in air was 7,987 feet per second, or about 2,430 metres per second [2]. For comparison he quoted 21 percent for the best reciprocating steam engine and about 40 percent for a Diesel engine [3].",
+    {
+     "table": {
+      "caption": "Goddard's measured powders and exhaust speeds; the last column is calculated here from his heat values as the speed that complete conversion of heat to motion would give [2]",
+      "head": [
+       "Propellant and device",
+       "Heat released (cal/g)",
+       "Measured result",
+       "Speed at 100% conversion"
+      ],
+      "rows": [
+       [
+        "Common rocket powder, commercial rocket",
+        "545.0",
+        "1.86% mean; 957.6 ft/s",
+        "about 7,000 ft/s"
+       ],
+       [
+        "Ship rocket powder, commercial rocket",
+        "528.3",
+        "2.21% mean; 1,029 ft/s",
+        "about 6,900 ft/s"
+       ],
+       [
+        "Du Pont pistol powder, large steel chamber",
+        "972.5",
+        "64.53% (highest efficiency)",
+        "about 9,360 ft/s"
+       ],
+       [
+        "Infallible smokeless powder, large steel chamber",
+        "1,238.5",
+        "7,987 ft/s (highest speed in air)",
+        "about 10,560 ft/s"
+       ]
+      ]
+     }
+    },
+    "The table can be used to check him. Taking 4.184 joules to the calorie, the Du Pont powder released 4.07 million joules per kilogram. If all of it became motion the speed would be √(2 × 4.07 × 10⁶), about 2,850 metres per second. At an efficiency of 0.6453 the speed is 2,850 × √0.6453, or about 2,290 metres per second, which is roughly 7,520 feet per second and falls in the range he reported. The same calculation for the faster Infallible powder gives an efficiency of about 57 percent. The most energetic propellant and the most efficient firing were therefore not the same, a distinction that is lost when the two records are quoted together.",
+    "Two features of the comparison deserve emphasis. The first is the gain in speed, about seven or eight times, against a gain in efficiency of about thirty times, because energy depends on the square of speed. The second is that the improvement came mainly from the nozzle and the pressure at which the powder burned, and only partly from the choice of powder. A plain rocket releases hot gas that is still capable of doing work, and that work is wasted as the gas spreads out behind it. A tapered nozzle makes the gas expand against the walls, so that the remaining pressure pushes the vehicle forward."
+   ]
+  },
+  {
+   "heading": "Thrust in a vacuum and the 1920 editorial",
+   "blocks": [
+    "The mechanical principle of the rocket had been clear since Newton, but the belief that it pushes against the air was common, and Goddard treated it as a matter for experiment. He hung his chamber on springs and fired it first in air and then into a system of welded pipe from which the air had been pumped. The recoil was practically unchanged down to a pressure of 0.5 millimetres of mercury, less than one part in a thousand of an atmosphere [3]. The main difficulty was that gas might bounce from the end of the vessel and strike the chamber, giving a false push. He countered it by making the gas run round a circular tank, or by letting it hit a coil of wire fencing, and found the two arrangements consistent [4].",
+    "The speeds measured in a vacuum were in general higher than those in air. With one powder and a nozzle of medium length the gain was about 22 percent [2]. The direction of the effect is what theory requires. Atmospheric pressure acts on the mouth of the nozzle against the escaping gas, and removing it increases the net force. A rocket does not merely work without air; the same engine works better.",
+    "The report was published by the Smithsonian as A Method of Reaching Extreme Altitudes. It bears the date 1919 and reached the public in January 1920, which is why both years are found in the literature [1, 10]. Newspapers ignored the tables and reported the suggestion that a rocket might carry flash powder to the Moon. On 13 January 1920 The New York Times printed a comment headed \"A Severe Strain on Credulity\". It is usually summarised as a claim that rockets cannot work in space, and this is what its second half amounts to, but the text is more mixed than the summary. It accepted that the multiple-charge rocket was \"a practicable, and therefore promising device\" for exploring the atmosphere. Its objection was that explosions beyond the atmosphere could not maintain the flight, and that \"to claim that it would be is to deny a fundamental law of dynamics\" [7].",
+    "The error was elementary, and the experimental answer was already in print in the pamphlet under discussion. Goddard replied through a scientific journal. An article in Nature on 26 August 1920 described the vacuum tests, compared the recoil with the kick of a shotgun, and argued that it was better to solve a problem completely and then announce the results than to invite \"a flood of useless argument\" [4]. The Times printed a correction on 17 July 1969, the day after the launch of Apollo 11 [1]. The anecdote has flattered later readers more than it has informed them. Its lasting importance lies in what it did to Goddard's habits of publication, considered below."
+   ]
+  },
+  {
+   "heading": "The arithmetic of extreme altitude",
+   "blocks": [
+    "The theoretical half of the 1919 report turned exhaust speeds into starting masses. Goddard assumed that gas could be expelled at 7,500 feet per second, and that one-fifteenth of the mass thrown away would be casing, which contributes no useful thrust. The effective speed was therefore 7,500 × 14/15, or 7,000 feet per second. On that basis 12.33 pounds at sea level would deliver one pound to a height of 437 miles, and 602 pounds would deliver one pound to what he called an infinite altitude, meaning that it would never return [2].",
+    "The larger figure can be tested against the ideal equation. The natural logarithm of 602 is 6.40, and 6.40 × 7,000 gives a velocity change of 44,800 feet per second. The speed needed to escape from the surface of the Earth is about 36,700 feet per second. The difference, some 8,000 feet per second, is the allowance for the time spent climbing against gravity and pushing through the air. It is of a sensible size, for losses of the same order are a normal part of any launch to orbit. The calculation was sound. Its weak point was the structure: the final pound had to include whatever remained of the chamber, casing and mechanism, and nobody had built a rocket nearly so light. Goddard told the readers of Nature that the assumed lightness had not been reached and that no effort had yet been made to approach it [4].",
+    "The report also showed how severe the penalty was for poor exhaust. Starting from a height of 15,000 feet, the infinite case needed 438 pounds at an effective speed of 7,000 feet per second, but 351,000 pounds at half that speed [2]. The ideal equation explains the pattern, since halving c squares the mass ratio, and 438 squared is already about 192,000. For bundles of ordinary ship rockets, reaching even 232 miles required a starting mass larger than that of the Earth [2]. The purpose of this absurd result was to demonstrate that the powder rocket of commerce could not be scaled up to reach space, whatever its size.",
+    "The lunar proposal was treated in the same way. Laboratory trials with minute quantities of flash powder, observed at a distance of over two miles, were extrapolated to the distance of the Moon. Goddard concluded that 2.67 pounds would be just visible in a telescope of one-foot aperture. He allowed four times that mass for the final vehicle, about 10.7 pounds, and multiplied by 602 to obtain a starting mass of 6,436 pounds, a little over three short tons [2]. He made no claim that such a rocket could soon be built. In Nature he added that the scheme depended on solving the problems of aiming and of correcting the flight, and he ranked it after weather observation, the study of the aurora and the measurement of solar radiation [4]."
+   ]
+  },
+  {
+   "heading": "From cartridges to liquids",
+   "blocks": [
+    "The funds for this work were small. The Smithsonian agreed in January 1917 to provide $5,000 [1], and its total support had reached $10,000 by 1927 [10]. During the First World War the experiments were diverted to tube-launched rockets for the Army, demonstrated at Aberdeen Proving Ground in Maryland a few days before the Armistice and then set aside. After the war Goddard tried for some years to build the repeating rocket he had patented. A model that fired several charges in succession did work [4], but a mechanism that must extract, load, lock and fire many cartridges in a few seconds is heavy and delicate, and it offered no route to the mass ratios his theory required.",
+    "In September 1921 he turned to liquid propellants, and in November 1923 he ran a liquid-fuelled engine on a test stand [1]. Liquid oxygen and gasoline offered three advantages over powder. They release more energy per unit mass. They can be stored in thin tanks and delivered continuously. Their flow can in principle be adjusted or stopped. Each advantage brought a difficulty. Liquid oxygen boils at about minus 183 degrees Celsius and could not then be bought like gasoline. The liquids have to enter the chamber against the pressure of the burning gas, in a steady proportion. Combustion is hotter and lasts far longer than the brief firing of a powder charge, so that the chamber wall must survive for many seconds.",
+    "There are two ways of forcing a liquid into a chamber under pressure. A pump can raise the pressure just before the chamber, which allows the tanks to be thin but adds machinery. Or gas pressure can be applied to the tanks themselves, which removes the machinery but makes the tanks thicker, since they must now contain more than the pressure of the chamber. Goddard understood the choice exactly, and his private report to Charles Greeley Abbot of the Smithsonian, written on 5 May 1926, shows him moving from one side of it to the other [5].",
+    "The model tested on 6 December 1925 had pumps driven by a small double-acting engine. It ran for 27 seconds in a frame, until its propellant was gone, and the chamber suffered no damage. Its lift, however, just balanced its own weight of about 12 pounds. The test persuaded him that pumping and control of heating were solved in principle, and that a machine so small could not carry the equipment. For the next model he took out the pumps, engine and most of the moving parts and used back pressure in the supply tanks. In January 1926 this lighter design pulled more than 9 pounds [5]. He regarded it as a retreat, chosen to obtain a flight."
+   ]
+  },
+  {
+   "heading": "The flight of 16 March 1926 as an engineering test",
+   "blocks": [
+    "The report to Abbot is the best evidence for what happened at Auburn, Massachusetts, because it is a technical account written within two months by the man responsible. The rocket weighed 5¾ pounds empty and 10¼ pounds with its liquids. It was lit and stayed in its frame for about 20 seconds. Then it rose, without a jar and without visible smoke, accelerated quickly, turned through a curve and struck the ground 184 feet away. The lower part of the nozzle had burned through unevenly, leaving one side longer than the other, and he blamed the curved path on this. Stopwatch timing gave an average speed of 60 miles per hour [5]. The diary figures usually quoted are a height of 41 feet and a duration of 2.5 seconds [1]. A NASA page gives 4.2 seconds instead [10].",
+    "The numbers can be tested for consistency. At 60 miles per hour, or 88 feet per second, a flight of 2.5 seconds covers a path of 220 feet. A smooth arch 184 feet wide and 41 feet high, treated as half an ellipse, has a length of about 217 feet. The agreement is better than such rough measurements deserve, but it favours the shorter duration: 4.2 seconds at the same speed would mean a path of 370 feet, which the recorded height and distance do not allow.",
+    "The delay of 20 seconds is also informative. A rocket cannot leave the ground until its thrust exceeds its weight, and this one began heavier than its engine could lift. If the thrust was close to the 9 pounds measured in January, about 1¼ pounds of liquid had to be consumed first, at a rate of about 0.06 pounds per second. The relation between thrust, flow and exhaust speed then allows an estimate of the performance of the engine.",
+    {
+     "eq": "F = ṁ c",
+     "where": "F is the thrust, ṁ the mass of propellant expelled per second and c the effective exhaust speed; in pound units the force must be multiplied by 32.2 ft/s² to keep the units consistent"
+    },
+    "With F equal to 9 pounds and ṁ to 1.25/20, or 0.0625 pounds per second, c is 9 × 32.2/0.0625, about 4,600 feet per second. This is an estimate made here from reported weights, not a measurement, and it depends on an uncertain thrust. It is nevertheless close to Goddard's own later statement that his exhaust speeds before the winter of 1929 to 1930 were about 4,000 feet per second [6]. The first liquid-propellant engine to fly was thus inferior in exhaust speed to his own steel powder chambers of a decade earlier. What it demonstrated was a different kind of machine, in which the store of propellant was separate from the chamber and combustion was continuous.",
+    "The layout was unusual. The engine stood at the top of a tubular frame and the tanks hung below. It is commonly explained by the idea that a rocket pulled from above will hang straight, like a pendulum. The idea is mistaken. The thrust is fixed to the body and tilts with it, and gravity acts on every part alike, so neither supplies a turning effect that would restore the vertical. A rocket with its engine at the top is no more stable for that reason than one with its engine at the bottom [11]. Stability must come from fins in moving air or from active control.",
+    "Goddard asked that no public statement be made until he could give details. He explained to Abbot that rocket work had become almost a national issue in Germany and that requests for information arrived from there nearly every day. He also judged that further flights of the same model would waste time and money, since its pressurised tanks could never be light enough for great heights [5]. The world therefore did not learn in 1926 that a liquid-propellant rocket had flown, and the groups that formed in Europe over the next few years worked largely without knowing it."
+   ]
+  },
+  {
+   "heading": "Roswell: control, cooling and pumps",
+   "blocks": [
+    "Charles Lindbergh telephoned Goddard in November 1929, and in the spring of 1930 the financier Daniel Guggenheim agreed to provide $100,000 over four years [1]. That was ten times the Smithsonian's support to 1927, and it paid for a move to open country near Roswell, New Mexico, with a small team of technicians. Funding stopped in 1932 during the Depression and resumed in 1934. Launch lists show 35 flights or attempted flights between 1926 and 1941, of which 31 took place at Roswell [1]. The programme can be read as a sequence of attacks on four separate problems.",
+    {
+     "table": {
+      "caption": "Selected Goddard flights and tests; heights are as reported and several are approximate [1, 5]",
+      "head": [
+       "Date",
+       "Vehicle or test",
+       "Result",
+       "Significance"
+      ],
+      "rows": [
+       [
+        "16 March 1926",
+        "Pressure-fed model, Auburn",
+        "41 ft high, 184 ft distant",
+        "First flight of a liquid-propellant rocket"
+       ],
+       [
+        "April 1932",
+        "Gyroscope and exhaust vanes",
+        "Short flight, crashed",
+        "Automatic steering acted as intended"
+       ],
+       [
+        "28 March 1935",
+        "A-5",
+        "About 4,800 ft",
+        "Gyroscopic guidance in a longer flight"
+       ],
+       [
+        "31 May 1935",
+        "A series",
+        "About 7,500 ft",
+        "Best height of the A series"
+       ],
+       [
+        "February 1936",
+        "K series, static",
+        "624 lb thrust",
+        "Larger engine; chamber burn-through"
+       ],
+       [
+        "26 March 1937",
+        "L series",
+        "About 8,000 to 9,000 ft",
+        "Greatest height of any Goddard rocket"
+       ],
+       [
+        "1940 to 1941",
+        "P series, two launches",
+        "A few hundred feet",
+        "Turbopumps worked; flights failed"
+       ]
+      ]
+     }
+    },
+    "The first problem was direction. In 1932 Goddard used a gyroscope, which holds its orientation while the vehicle turns about it, to detect tilt and to move vanes set in the exhaust. In 1937 he mounted the tail section so that the engine itself could swivel. In one test in August of that year the path was corrected seven times [1]. Both methods had long futures, vanes in the large missiles of the 1940s and swivelling engines in most later launch vehicles.",
+    "The second problem was heat. Goddard considered passing propellant round the chamber wall before it was burned, now called regenerative cooling, but judged it too complicated. He preferred curtain cooling, in which surplus gasoline was sprayed along the inside of the wall. This sufficed for small engines, but it became unreliable as they grew, and burned-through chambers remained a common cause of failure [1]. The difficulty has a geometrical side, for the pattern of flow that protects a small wall does not automatically cover a large one.",
+    "The third was feed. Having avoided pumps in 1926, he returned to them because light tanks were indispensable. Between September 1938 and June 1940 his team developed small, fast turbine-driven pumps after commercial manufacturers had declined the work, and Esther Goddard recalled the period as \"the most trying and disheartening phase of the research\" [1]. The pumps performed well in the P series. The rockets that carried them rose only a few hundred feet before crashing, because the vehicle was now so complex that some other component was likely to fail.",
+    "The fourth problem was organisational, and it was not solved. Each flight tested many new elements at once, in a vehicle built by hand by a handful of people. Between flights came weeks of repair and redesign. When the war ended the programme had produced nearly every component of a large rocket and no large rocket. In the war itself Goddard worked for the Navy at Annapolis on engines to assist the take-off of heavy seaplanes. His throttleable engine, demonstrated in November 1942 with thrusts of 600 to 1,000 pounds and able to stop and restart, led to the Curtiss-Wright engine of the Bell X-2 research aircraft [1]. He died on 10 August 1945."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: priority, secrecy and influence",
+   "blocks": [
+    "Goddard's reputation has moved through several phases, and the disagreements are about different questions that are easily confused. The question of priority is the simplest. No earlier flight of a liquid-propellant rocket has been documented, and the 1914 patents are dated public documents. Some other firsts are weaker. Lists published by NASA credit him with the first liquid-propellant rocket to exceed the speed of sound, at 700 miles per hour in 1935 [10]. The speed of sound is about 761 miles per hour at 15 degrees Celsius and falls to 700 only at about minus 29 degrees. The same page elsewhere gives his top speed as 741 miles per hour, which is the speed of sound at the freezing point. On the published figures the flight was near the speed of sound, and the claim that it was faster should be treated as unproved.",
+    "The question of influence is harder. One tradition, encouraged by American accounts after 1945, held that the German V-2 was derived from his work. The resemblances are real: turbopumps, gyroscopes acting on exhaust vanes, and cooling of the chamber by fuel. Goddard himself inspected captured parts in 1945 and believed that his designs had been stolen. German intelligence had collected some information about him before the war, Hermann Oberth had received the 1919 report in 1922, and Wernher von Braun later praised him generously [1]. Against this stand the facts that a report from 1919 contains no liquid-propellant engineering, that a member of von Braun's team said the group had not known of Goddard's work, and that his important patents on control and pumps appeared too late to matter [1]. A NASA account now calls the similarities mostly coincidence [10]. Frank Winter, of the National Air and Space Museum, has described the belief in German debt to Goddard as widespread and persistent and possibly a misconception, and has examined it through German documents and interviews with members of the V-2 team [12].",
+    "Similarity is weak evidence of copying in this case because the physics leaves so little room. Any engineer who wants a large liquid-propellant rocket must keep the tanks light, and will arrive at pumps; must steer below the speed at which fins are useful, and will arrive at deflected exhaust; must keep the wall from melting, and has a liquid at hand. Three or four groups that accept the same equation can be expected to reach the same list.",
+    "The third question concerns secrecy. After 1920 Goddard avoided the press. He published principles and withheld details until he should have proved them at great height, and that day did not come. When Frank Malina of the California Institute of Technology visited Roswell in 1936 he was shown only published material. Theodore von Karman later wrote that secrecy carries the danger of going in the wrong direction without knowing it [1]. The 1936 Smithsonian report, Liquid-Propellant Rocket Development, was Goddard's first full public acknowledgement of a flight made ten years earlier. Critics conclude that he isolated himself from the engineers who could have helped him. Defenders reply that he was ill, had been ridiculed, was seeking patents, and met little official interest in large rockets before 1941 [1].",
+    "Patents complicate the matter further, since they are a form of publication. He was credited with 214, of which 131 were granted after his death through the work of Esther Goddard. In 1960 the armed forces and NASA paid $1 million to settle a claim for infringement, more than all the money he had received for research in his life [1]. The settlement shows that American rockets used arrangements covered by his claims. It does not show that their designers had learned those arrangements from him, because infringement does not require copying.",
+    "A balanced judgement separates the two halves of the career. The work of 1912 to 1919 was open, numerical and widely read, and it helped to make the high-altitude rocket a respectable subject. The work of 1921 to 1941 was technically richer and historically less effective, because few people knew of it. Goddard established that the liquid-propellant rocket could fly. That it could be developed into a reliable large machine was established by others, with budgets and staffs of a different order."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Effective exhaust speed",
+   "def": "The thrust of a rocket divided by the mass it expels each second, which combines the speed of the gas with the effect of pressure at the nozzle and any inert mass discarded."
+  },
+  {
+   "term": "De Laval nozzle",
+   "def": "A nozzle that narrows to a throat and then widens, so that hot gas expands to supersonic speed and its pressure is converted into directed motion."
+  },
+  {
+   "term": "Ballistic pendulum",
+   "def": "A suspended mass whose swing after an impulse is used to calculate the momentum it received."
+  },
+  {
+   "term": "Mass ratio",
+   "def": "The mass of a rocket at the start of firing divided by its mass when the propellant has been used."
+  },
+  {
+   "term": "Pressure-fed engine",
+   "def": "A liquid-propellant engine supplied by gas pressure applied to the propellant tanks, without pumps."
+  },
+  {
+   "term": "Turbopump",
+   "def": "A pump driven by a small turbine that delivers propellant to the combustion chamber at high pressure while the tanks remain at low pressure."
+  },
+  {
+   "term": "Curtain cooling",
+   "def": "Protection of a chamber wall by a layer of surplus fuel sprayed along its inner surface, also called film cooling."
+  },
+  {
+   "term": "Thrust vectoring",
+   "def": "Steering a rocket by changing the direction of its exhaust, with vanes or by swivelling the engine."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why did Goddard's best steel chambers have about thirty times the efficiency of a common rocket but only about eight times the exhaust speed?",
+   "a": "Kinetic energy varies with the square of speed, and the powders also differed in heat content",
+   "wrong": [
+    "The pendulum could not measure high speeds",
+    "Most of the energy was used in overcoming air resistance",
+    "The steel chamber absorbed the additional momentum"
+   ],
+   "why": "Efficiency was defined as kinetic energy divided by heat energy. Energy varies as speed squared, so the ratio of speeds is much smaller than the ratio of efficiencies."
+  },
+  {
+   "q": "What does the 20-second delay before the rocket rose on 16 March 1926 indicate?",
+   "a": "Its weight at first exceeded its thrust, and propellant had to burn away",
+   "wrong": [
+    "The oxygen pump took time to reach full speed",
+    "The release mechanism of the launching frame had jammed",
+    "The gyroscope had to reach its working speed"
+   ],
+   "why": "It weighed 10¼ pounds loaded, while the design had pulled a little over 9 pounds in January. That model had neither pumps nor a gyroscope."
+  },
+  {
+   "q": "Why is an engine mounted above the tanks no guarantee of stable flight?",
+   "a": "The thrust is fixed to the body and tilts with it, so there is no restoring effect",
+   "wrong": [
+    "The tanks swing freely and shake the frame",
+    "Exhaust striking the tanks always cancels the thrust",
+    "Gravity is weaker at the top of the rocket"
+   ],
+   "why": "A pendulum has a fixed point of support. A rocket does not, and gravity acting on all parts alike produces no turning effect about the centre of mass."
+  },
+  {
+   "q": "What does the $1 million settlement of 1960 establish about Goddard's influence?",
+   "a": "That American rockets used arrangements covered by his patents, but not that designers learned them from him",
+   "wrong": [
+    "That the V-2 was built from his drawings",
+    "That his 1919 report had been classified as secret",
+    "That the Navy had never employed him"
+   ],
+   "why": "A patent can be infringed by someone who invented the same thing independently, so infringement does not demonstrate copying."
+  }
+ ],
+ "discussion": [
+  "Goddard published principles and withheld details. Which present-day research fields face the same choice, and what would persuade a researcher in his position to act differently?",
+  "If the Smithsonian had announced the 1926 flight at once, would the development of rocketry in Europe or America have changed, and what evidence could support an answer?",
+  "How should credit be divided between the person who first demonstrates a principle and the organisation that first makes it reliable?"
+ ],
+ "sources": [
+  {
+   "title": "Robert H. Goddard",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Robert_H._Goddard"
+  },
+  {
+   "title": "A Method of Reaching Extreme Altitudes (manuscript, about 1919, full text)",
+   "publisher": "Smithsonian Libraries, Internet Archive",
+   "url": "https://archive.org/stream/methodreachinge00Godd/methodreachinge00Godd_djvu.txt"
+  },
+  {
+   "title": "Goddard's Proposal to the Smithsonian, 27 September 1916",
+   "publisher": "Wikisource",
+   "url": "https://en.wikisource.org/wiki/Goddard's_Proposal_to_the_Smithsonian"
+  },
+  {
+   "title": "R. H. Goddard, A Method of Reaching Extreme Altitudes, 26 August 1920",
+   "publisher": "Nature, Internet Archive",
+   "url": "https://archive.org/stream/paper-doi-10_1038_105809a0/paper-doi-10_1038_105809a0_djvu.txt"
+  },
+  {
+   "title": "Report from Goddard to Assistant Secretary Abbot, 5 May 1926",
+   "publisher": "Wikisource",
+   "url": "https://en.wikisource.org/wiki/Report_from_Goddard_to_Assistant_Secretary_Abbot"
+  },
+  {
+   "title": "Goddard to Secretary Abbot, 28 May 1930",
+   "publisher": "Wikisource",
+   "url": "https://en.wikisource.org/wiki/Goddard_to_Secretary_Abbot_Thanking_Smithsonian_for_its_Support"
+  },
+  {
+   "title": "Topics of the Times, 13 January 1920",
+   "publisher": "The New York Times, Wikisource",
+   "url": "https://en.wikisource.org/wiki/The_New_York_Times/Robert_Goddard"
+  },
+  {
+   "title": "US Patent 1,102,653, Rocket Apparatus",
+   "publisher": "Google Patents",
+   "url": "https://patents.google.com/patent/US1102653A/en"
+  },
+  {
+   "title": "US Patent 1,103,503, Rocket Apparatus",
+   "publisher": "Google Patents",
+   "url": "https://patents.google.com/patent/US1103503A/en"
+  },
+  {
+   "title": "Robert H. Goddard (1882-1945)",
+   "publisher": "NASA Earth Observatory",
+   "url": "https://science.nasa.gov/earth/earth-observatory/robert-goddard"
+  },
+  {
+   "title": "Rocket (section on design and the pendulum rocket fallacy)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pendulum_rocket_fallacy"
+  },
+  {
+   "title": "F. H. Winter, Did the Germans Learn from Goddard? (abstract, IAC-14)",
+   "publisher": "International Astronautical Federation",
+   "url": "https://iafastro.directory/iac/archive/browse/IAC-14/E4/2/20931/"
+  }
+ ]
+}
