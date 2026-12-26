@@ -1,0 +1,311 @@
+{
+ "n": 4,
+ "title": "Steam Power and the Limits of the Full-Size Aeroplane",
+ "when": "1842 to 1903",
+ "abstract": "Between the patent of William Henson in 1842 and the end of the nineteenth century, several well-funded inventors tried to turn George Cayley's fixed-wing scheme into a powered machine. This chapter examines their work as a problem in engineering accounting. It compares engine mass, total mass, wing area and power for the main machines, and recalculates what the published figures imply. The results show that the engines improved greatly, that water consumption restricted endurance to a few minutes unless a condenser was carried, and that estimates of drag were repeatedly too low. They also show that the large machines of the 1890s carried about as many pounds per horsepower as the unpiloted model with which Samuel Langley achieved sustained flight in 1896. Power was therefore a necessary condition, but not the only one. The chapter then considers balance and control, and closes with the evidence for the disputed claims made on behalf of Félix du Temple, Alexander Mozhaysky and Clément Ader, which turn on definitions as well as on facts.",
+ "sections": [
+  {
+   "heading": "A specification without a prototype",
+   "blocks": [
+    "British patent No. 9478 of 1842, granted to William Samuel Henson, described a complete transport aeroplane. It had a fixed main wing, a separate tail to direct the machine up or down, a vertical rudder, a wheeled undercarriage and propellers driven by a steam engine [1, 3]. In outline it followed the separation of lift from propulsion that Cayley had set out more than thirty years earlier. The published design gave the main wing 4,500 square feet and the tail another 1,500. The intended span was 150 feet, the weight 3,000 pounds and the speed 50 miles per hour, with ten to twelve passengers and a range of up to 1,000 miles [3].",
+    "The project was also a commercial one. Henson and John Stringfellow, with Frederick Marriott and D. E. Colombine, planned an Aerial Transit Company. A bill to establish it was introduced in the House of Commons in March 1843. A prospectus sought 2,000 pounds in subscriptions of 100 pounds and promised 300 pounds in return for each [1]. Prints showed the machine above distant landscapes, and parts of the press suspected a hoax. The investment was not secured [3]. The episode is an early example of a technology being publicised through images of its finished form before its basic performance had been demonstrated.",
+    "The sources do not agree about the engine. One account gives 50 horsepower [3], while the history by Vivian and Marsh gives 25 to 30 [1]. The difference matters, because it doubles or halves the machine's margin. It is a reminder that published specifications for unbuilt aircraft are statements of intention. They should not be placed beside measured data without a warning.",
+    "Even so, the figures allow a useful test. A wing supports a weight W at a speed that depends on the wing loading, W divided by the area S, and on the lift coefficient, which describes how hard the wing is working. The power needed then depends on weight, speed, the ratio of lift to drag, and the fraction of engine power that the propellers turn into useful thrust [1, 3].",
+    {
+     "eq": "V = √[2W / (ρ S C_L)]     P = W V / (η × L/D)",
+     "where": "V is speed, W is weight in newtons, ρ is air density (1.225 kg/m³ at sea level), S is wing area, C_L is the lift coefficient, P is engine power in watts, η is propeller efficiency and L/D is the ratio of lift to drag"
+    },
+    "For the Henson design, 3,000 pounds is 13,345 newtons and 4,500 square feet is 418 square metres. At a lift coefficient of 0.5 the required speed is only about 10.2 metres per second, or 23 miles per hour. Suppose that the lift-to-drag ratio was 5 and the propeller efficiency 0.6. Both are assumptions, not historical data, and are chosen to be fairly generous for a wire-braced machine of the period. The power is then 13,345 × 10.2 ÷ (0.6 × 5), which is about 45 kilowatts or 61 horsepower. At the advertised 50 miles per hour, with the same ratio, it is about 133 horsepower [3].",
+    "The calculation shows that the design was not absurd in every respect. Its very low wing loading reduced the power needed for slow flight to the same order as the higher of the two quoted engine figures. The advertised performance was another matter. More seriously, the weight of 3,000 pounds had to include a 150-foot wing, engine, boiler, water, fuel and passengers. Nothing yet built suggested that this could be done [1, 3]."
+   ]
+  },
+  {
+   "heading": "What the Chard models established",
+   "blocks": [
+    "After the company failed, Henson and Stringfellow continued with models at Chard in Somerset. The principal model had a span of 20 feet and a wing chord of 3.5 feet, giving 70 square feet of main surface, with about ten more in the tail. It weighed less than 30 pounds. In an engine test of June 1845 it ran for nine minutes, made 2,288 revolutions and used 40 ounces of water [1]. Outdoor trials on Bala Down in 1847 failed. The silk covering became soaked with dew and the frame was too weak. Stringfellow's own judgement was that the fault lay in the adaptation and proportion of the parts, and not in a shortage of power or surface [1]. Henson left for America in 1849.",
+    "Stringfellow built a smaller model in 1848 with a span of 10 feet, about 14 square feet of surface and a total weight of 8 pounds. Its two propellers were 16 inches in diameter. According to an account by his son, F. J. Stringfellow, it was tried in a room about 22 yards long in a disused lace factory. The machine was started along an inclined wire that took up less than half the room. On the first trial the tail was set at too great an angle, and the model rose, slid backward and broke the tail. On the next it left the wire, rose gradually and struck the canvas at the far end. In a later demonstration at Cremorne Gardens in London, it is said to have covered about 40 yards before being stopped by canvas [1].",
+    "These details limit the claims that can be made. The room was shorter than some of the distances later attributed to the flight inside it, and part of its length was occupied by the wire. On the published dimensions, the free path indoors was more than half of 22 yards but certainly less than the whole. The model entered the air with speed gained on a slope, and its flight ended at an obstacle, so its natural endurance was never observed. The account does name several witnesses, but it comes from a member of the family and not from a contemporary scientific report [1, 2]. It is reasonable to accept that a steam-driven model left its wire and rose. It is not reasonable to infer from this that the full design needed only money.",
+    "The two sets of dimensions also show why models misled. If a machine is enlarged with the same shape and materials, its area grows as the square of its length and its weight as the cube.",
+    {
+     "eq": "W ∝ L³,   S ∝ L²,   so W/S ∝ L",
+     "where": "W is weight, S is wing area and L is any representative length, provided that shape and average density are unchanged"
+    },
+    "Multiplying the 10-foot model by 15 gives the 150-foot span of the patent. The weight would be 8 × 15³, or 27,000 pounds, while the area would be 14 × 15², or 3,150 square feet. Henson's estimate was 3,000 pounds for an even larger wing. The full machine would therefore have needed a structure and engine about nine times lighter than simple enlargement implies. Improved design can beat geometric scaling, and later aircraft did so, but the size of the gap indicates how much had still to be invented [1, 3]."
+   ]
+  },
+  {
+   "heading": "Engine mass, boiler mass and water",
+   "blocks": [
+    "The aeronautical exhibition of 1868 at the Crystal Palace offered a prize of 100 pounds for the lightest engine in proportion to its power. Stringfellow won it [1]. The claimed figure was one horsepower for 13 pounds, including the boiler. The Smithsonian Institution acquired the engine in 1889, and Samuel Langley, its Secretary, examined it. He concluded that it had never developed the stated power and never could have, and that the true figure was \"probably not one-tenth so much\" [5]. If so, the real ratio was at least 130 pounds per horsepower. A prize result that had circulated for two decades was thus overstated by about an order of magnitude.",
+    "The correction illustrates a general difficulty. Horsepower could be stated in several ways. Indicated power was derived from steam pressure in the cylinder. Brake power was measured at the shaft, and was lower. Useful power, the thrust multiplied by the forward speed, was lower again. Langley used a Prony brake, which loads the shaft directly, and reported the results as brake horsepower [5]. Figures without a stated method cannot be compared closely.",
+    "Real progress was nevertheless large. Félix du Temple, a French naval officer, developed a boiler in which water circulated rapidly through many small tubes. It was patented in 1876, and Octave Chanute later described it as weighing about 39 to 44 pounds per horsepower [7]. The boiler found a market in torpedo boats, so work begun for flight was repaid at sea. In the 1870s Thomas Moy tested a steam aeroplane tethered to a circular track at the Crystal Palace. Its engine weighed 80 pounds and gave three horsepower, or about 27 pounds per horsepower. It ran at 12 miles per hour, whereas Moy estimated that 35 was needed to rise [1]. If resistance grew with the square of the speed, and power therefore with its cube, the shortfall in power was a factor of about 25.",
+    "By 1897 Clément Ader had reduced the mass still further. A French military committee recorded engines of 42 kilograms, a firebox and boiler of 60 and a condenser of 15 for his third machine. The total of 117 kilograms for about 40 horsepower is just under 3 kilograms, or about 6.5 pounds, per horsepower [1]. This was an outstanding result, and it weakens any simple claim that steam plant could not be made light.",
+    "The mass of water is a separate question. A petrol engine takes most of its working fluid from the atmosphere. A steam engine must carry it, unless exhaust steam is condensed and reused. Langley adopted a standard of 30 pounds of water evaporated per horsepower in each hour as a basis for comparison [5]. Efficient engines could do better, but the figure shows the scale of the problem. At 50 horsepower, the 20 hours needed for Henson's 1,000 miles at 50 miles per hour would consume 30,000 pounds of water, ten times the weight of the complete machine. A condenser was therefore not an accessory. Because it had to expose a large surface to the air, it added both weight and drag [3, 5]."
+   ]
+  },
+  {
+   "heading": "Maxim's test rig and the measurement of lift",
+   "blocks": [
+    "Hiram Maxim, an American engineer working in England, approached the subject through large-scale measurement. After testing surfaces and propellers on a rotating arm and in an air blast, he built a machine of unprecedented size at Baldwyn's Park in Kent [6, 11]. It ran on steel rails of 9-foot gauge. Outside them, about 2 feet higher, stood timber guard rails with a gauge of 30 feet. Extra wheels on outriggers would engage the underside of the timber once the machine had risen a short distance from the steel. The arrangement permitted lift to be observed while preventing free flight [6].",
+    "The complete machine could carry about 6,000 square feet of surface and was then 104 feet wide. The later trials used 4,000 square feet. With 600 pounds of water, naphtha fuel and three people aboard, it weighed a little less than 8,000 pounds. Maxim described three runs. At a steam pressure of 150 pounds per square inch, all the lower wheels stayed on the rails. At 240 pounds, the machine moved between the lower and upper tracks, with almost no weight on the steel. Before the third run a dynamometer test gave a thrust of 2,164 pounds [1, 6].",
+    "On that run all the upper wheels were engaged after about 600 feet. At 900 feet a rear axle tree of 2-inch steel tube bent, releasing the rear of the machine. A front wheel then tore up about 100 feet of the timber track, and Maxim shut off steam. The machine settled into the turf without leaving wheel tracks, which he took as proof that it had been wholly supported by the air [6]. The accident is dated to 1894 [11].",
+    "Maxim calculated a total lift of at least 10,000 pounds, or 2.5 pounds per square foot, at 40 miles per hour [6]. This can be checked. The pressure is about 120 newtons per square metre. The dynamic pressure of air at 17.9 metres per second is 0.5 × 1.225 × 17.9², or about 196. The implied lift coefficient is 120 ÷ 196, which is 0.61. For wings set at an angle of 1 in 8, that is a plausible value. The lift claim is therefore consistent with modern aerodynamics, even though it was inferred from damage and speed and not recorded directly.",
+    "The stated engine power needs more care. The figure of 362 horsepower was obtained by multiplying propeller pitch, rate of rotation and thrust [6]. It represents the power that would be useful if the propeller advanced through the air without slip. The implied advance speed is 362 × 33,000 ÷ 2,164, or 5,520 feet per minute, which is about 63 miles per hour. The machine travelled at 40. Even if the full static thrust had been maintained at that speed, the useful power would have been much lower.",
+    {
+     "eq": "P = T V = 2,164 lb × 58.7 ft/s ÷ 550 ≈ 231 hp",
+     "where": "T is thrust, V is forward speed (40 miles per hour is 58.7 feet per second) and 550 foot-pounds per second equal one horsepower; the result is an upper estimate because thrust normally falls as speed rises"
+    },
+    "The ratio of 10,000 pounds of lift to 2,164 pounds of thrust is about 4.6. This is a rough lower guide to the ratio of lift to drag, since some thrust was used in accelerating the machine and overcoming rolling resistance. The value is modest, and Maxim knew why. He had expected 100 horsepower to be enough and was surprised by the force needed to drive the framework and wires through the air. Stronger parts increased the weight, which led to higher steam pressure and more power [6].",
+    "Endurance was even more limited. His first condenser could return only enough water for 100 horsepower [6]. If water were lost at Langley's standard rate, 362 horsepower would consume about 10,900 pounds an hour. The 600 pounds aboard would last a little over three minutes. Maxim later wrote that the property was sold by its owners and the work was left unfinished. He also doubted that anyone would again choose steam for a flying machine [5, 6]."
+   ]
+  },
+  {
+   "heading": "Comparing the machines",
+   "blocks": [
+    "The table brings together the most useful quantities from the surviving accounts. It should be read with caution. The Henson figures describe a project, and the others vary in the way power was measured. The column for weight per horsepower uses total loaded weight, because an engine does not have to lift only itself. Areas are omitted where the sources consulted do not give one that can be relied upon [1, 3, 5, 6, 9].",
+    {
+     "table": {
+      "caption": "Selected steam aeroplanes, 1842 to 1897. Weight per horsepower and wing loading are calculated from the figures shown.",
+      "head": [
+       "Machine",
+       "Total weight",
+       "Stated power",
+       "Weight per horsepower",
+       "Wing area and loading",
+       "Outcome"
+      ],
+      "rows": [
+       [
+        "Henson design, 1842",
+        "3,000 lb",
+        "50 hp (another source: 25 to 30)",
+        "60 lb (100 to 120)",
+        "4,500 sq ft; 0.67 lb/sq ft",
+        "Not built"
+       ],
+       [
+        "Stringfellow model, 1848",
+        "8 lb",
+        "Not reliably recorded",
+        "Not calculated",
+        "About 14 sq ft; 0.57 lb/sq ft",
+        "Short flights from a wire"
+       ],
+       [
+        "Ader Éole, 1890",
+        "300 kg (660 lb)",
+        "20 hp",
+        "33 lb",
+        "Area not given here",
+        "About 50 m at about 20 cm; uncontrolled"
+       ],
+       [
+        "Maxim machine, 1894",
+        "Just under 8,000 lb",
+        "362 hp (calculated)",
+        "22 lb",
+        "4,000 sq ft; 2.0 lb/sq ft",
+        "Lifted against guard rails"
+       ],
+       [
+        "Langley No. 5, 1896",
+        "26 lb",
+        "About 1 brake hp",
+        "26 lb",
+        "68.8 sq ft; 0.38 lb/sq ft",
+        "Two flights of about 90 seconds"
+       ],
+       [
+        "Ader Avion III, 1897",
+        "Nearly 400 kg (880 lb)",
+        "About 40 hp",
+        "22 lb",
+        "Area not given here",
+        "Trials judged unsuccessful"
+       ]
+      ]
+     }
+    },
+    "Two results stand out. First, total weight per horsepower fell by more than half between Henson's project and the machines of the 1890s, and the later figures refer to hardware that existed. Secondly, Maxim's machine and the Avion III carried slightly less weight for each horsepower than Langley's No. 5, which flew for about a minute and a half on each of two occasions [1, 5, 6]. If weight per horsepower alone decided the matter, all three should have flown.",
+    "The comparison is not a complete one. Langley's model had a much lower wing loading, so it needed less speed, and therefore less power for each pound, than the Maxim machine. Power per unit weight rises with the square root of wing loading when shape and lift coefficient are the same. From 0.38 to 2.0 pounds per square foot, that factor is about 2.3. The favourable scaling of small models thus accounts for part of the difference. Yet Maxim's wings did lift the machine's weight, which shows that the remaining obstacle in his case was not a simple lack of lift [5, 6]."
+   ]
+  },
+  {
+   "heading": "Langley's unpiloted aerodromes",
+   "blocks": [
+    "Langley began his aerodynamic work in 1887, using a large whirling table to measure forces on moving plates. An early result was that one horsepower could sustain 200 pounds at about 40 miles per hour under ideal conditions [5]. This is equivalent to a lift-to-drag ratio of about 21, found from 200 × 58.7 ÷ 550. He recognised that the apparatus held the surface at the best angle and in perfectly level motion, and that a free machine would also have to overcome the resistance of its hull and wires. After making a large allowance for these, he hoped for 30 pounds per horsepower in his first steam design [5].",
+    "The construction programme shows how demanding even a small machine was. Aerodrome No. 0, designed in 1891, was estimated at less than 28 pounds without fuel or water. It came to more than 44 [5]. Successive models failed because boilers gave too little steam, hulls bent and wings twisted under load. Langley adopted a rule that no aerodrome should be launched until, on a test pendulum, its propellers had maintained a lift equal to half its flying weight for two minutes. No. 5 used two pairs of wings in tandem and was launched from a houseboat on the Potomac River.",
+    "On 6 May 1896 it flew twice. The first flight lasted 1 minute 30 seconds and covered approximately 3,300 feet along a curved path, the mean of three independent estimates. The second lasted 1 minute 31 seconds and covered about 2,300 feet. The machine climbed while power was available, reaching a height estimated at 70 to 100 feet on the first flight, and then glided down to the water without serious damage. It was photographed in the air [5]. The corresponding average ground speeds are about 25 and 17 miles per hour. A second model, No. 6, flew about 4,200 feet at about 30 miles per hour on 28 November of the same year [1].",
+    "These results differ in kind from the earlier hops. The flights were long compared with the launch, included sustained climbing, took place over a surface that did not support the machine, and were repeated on the same day. Several observers were present and distances were plotted on a chart. As evidence that a heavy, engine-driven aeroplane could support itself in free air, they were decisive.",
+    "They also reveal the inefficiency of real aircraft. Assume that half of one brake horsepower became useful thrust. At 25 miles per hour, or 36.7 feet per second, the thrust was then 275 ÷ 36.7, or 7.5 pounds. The machine weighed 26 pounds, giving a lift-to-drag ratio of about 3.5, compared with about 21 for the isolated plate. The propeller efficiency is an assumption, and some power went into climbing, so the figure is only indicative. The gap is nevertheless too large to be explained by those uncertainties alone [5]."
+   ]
+  },
+  {
+   "heading": "Balance as an unsolved problem",
+   "blocks": [
+    "No. 5 carried no pilot and could not be commanded once launched. It turned right on its first flight and left on the second, and the memoir connected the change with the adjustment of the wing guy-wires between trials [5]. Its stability was therefore a property of careful construction. A small imbalance produced a curved path, but not a fall. For a demonstration over open water this was sufficient. For a machine carrying a person and expected to land at a chosen place, it was not.",
+    "The underlying mechanics were partly understood. Steady flight requires the resultant air force to pass through the centre of gravity. Langley noted that on an inclined plane the centre of pressure lies ahead of the centre of the figure and moves forward as the angle becomes smaller, and that this movement made the problem of equilibrium difficult [5]. Alphonse Pénaud had shown a workable solution in miniature. In August 1871, before members of the French Society of Aerial Navigation in Paris, his rubber-powered model covered 131 feet in 11 seconds, with a small tail surface providing automatic stability [4]. His full-size design, patented in 1876, was not built [1].",
+    "Large experimenters gave the issue uneven attention. Maxim placed horizontal rudders far apart at the front and rear to prevent rapid pitching, and regarded this as a central feature of his design [6]. The guard rails, however, meant that the arrangement was never tested in free flight. Henson provided for vertical direction and heading, but the published description contains no means of controlling roll [1]. Ader's Éole made its hop without effective control [9].",
+    "Chanute, an American civil engineer who reviewed many of these attempts in a book of 1894, drew the general lesson. Equilibrium, he wrote, was \"the most important and difficult\" of the problems remaining, and almost every failure in practical experiment had resulted from a lack of it [4]. He argued that balance should be learned before a motor was added. His reasoning concerned risk as well as theory, since an error that merely damaged a model might kill an operator.",
+    "Lawrence Hargrave in Australia provided part of the structural answer. His box kite, usually dated to 1893, combined separated surfaces in a rigid and stable cell. On 12 November 1894 a train of four kites raised him 16 feet at Stanwell Park in New South Wales [10]. Hargrave took out no patents and published his results, so the form was available to later builders. Francis Wenham had already argued in 1866 that most of the support of an inclined surface came from a narrow strip near its front edge. This favoured long, narrow wings, which could be stacked to keep the span manageable [2]. Together, these ideas pointed toward a light, braced biplane rather than a larger single wing."
+   ]
+  },
+  {
+   "heading": "Disputed first flights",
+   "blocks": [
+    "Three piloted machines have been advanced as the first to fly under power. The claims cannot be settled by choosing the earliest date, because they refer to different events. A useful approach is to ask separately whether the machine carried a person, whether it left the ground through its own power, whether it sustained itself beyond the effect of launching speed, and whether it was controlled.",
+    "Du Temple's monoplane of 1874 was built at Brest largely of aluminium. It had a span of 13 metres and weighed about 80 kilograms without its pilot. It is reported to have left the ground after running down a sloping ramp, glided for a short time and landed safely [7]. The ramp supplied energy that the engine did not. The event may be called the first powered take-off of a piloted aeroplane only if assistance from gravity is permitted by the definition.",
+    "Mozhaysky's machine, tested in Russia around 1884, was also launched from a ramp. In 1909 a Russian newspaper described its hop as the first powered flight, and the assertion was repeated in many Soviet publications. Between 1971 and 1981 the Central Aerohydrodynamic Institute, the leading Soviet research centre in the field, investigated the design. It concluded that the engine power was too low for sustained flight, although a stronger engine planned shortly before the inventor's death might have been adequate [8]. The case is instructive because a national claim was tested, and rejected, by an institution of the same nation.",
+    "Ader's Éole has the strongest case for a take-off without a slope. On 9 October 1890 it is credited with travelling about 50 metres at a height of about 20 centimetres [9]. At that height, with a span of 14 metres, a wing operates in ground effect. The nearby surface restricts the downward flow and reduces the drag associated with lift. Less power is needed than in free air, so a hop at 20 centimetres does not show that the same machine could have climbed to 20 metres. The flight was also uncontrolled. It is best described as a powered take-off followed by a brief, unsustained hop.",
+    "The trials of the Avion III are better documented. General Mensier's committee reported that on 12 October 1897 the machine completed a circuit of about 1,400 metres at 300 to 400 metres per minute. Part of its weight was carried by the wings, and the boiler was well below its possible pressure. Two days later, in wind, the rear wheel lost continuous contact with the ground. The machine then left the track, tilted and stopped with serious damage [1]. When Mensier was asked whether interrupted wheel marks proved a tendency to rise, he answered that they proved nothing, and that this was exactly what the two tests had failed to demonstrate [1].",
+    "Ader later claimed a flight of about 300 metres on that occasion. The official reports, released in November 1910, described the trials as unsuccessful [1, 9]. The delay in publication allowed the claim to develop without an effective reply. It does not follow that Ader's statement was a deliberate invention. An operator in a noisy, vibrating machine that is partly supported by its wings may honestly misjudge whether it has left the ground. For the historian, the contemporary report by appointed observers must carry more weight than a recollection published after powered flight had become prestigious."
+   ]
+  },
+  {
+   "heading": "What the steam period contributed",
+   "blocks": [
+    "By the end of the century the main components of an aeroplane existed separately. Boilers and engines had been made light enough to raise a large machine from its rails for a moment. Maxim had measured thrust and demonstrated lift greater than total weight. Langley had shown sustained flight without a pilot. Hargrave had shown a stable and stiff lifting structure [5, 6, 10]. No one had combined adequate power, low drag, sufficient strength and deliberate control in one piloted machine.",
+    "It is sometimes said that flight simply waited for the petrol engine. Vivian and Marsh, writing in 1921, suggested that if one had been available to Stringfellow, the Wright brothers' achievement might have come half a century earlier [1]. The evidence reviewed here supports only part of that judgement. An internal combustion engine removed the boiler, the condenser and most of the water, and so transformed endurance. It would not have strengthened the frame that failed on Bala Down, reduced the resistance of Maxim's wires or taught an operator to correct a sudden roll.",
+    "The period also changed standards of evidence. The best work reported weights, areas, pressures, distances and failures in enough detail for later readers to check them, as this chapter has done. The weakest relied on advertised performance or late recollection. After 1896 the most productive question was no longer whether an engine could lift its own weight. It was how a person could learn to balance in the air, and that question was being pursued with gliders while the last large steam machines were still on their tracks [4, 5]."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Wing loading",
+   "def": "The weight of an aircraft divided by its wing area. A higher value requires a higher speed for the same lift coefficient."
+  },
+  {
+   "term": "Brake horsepower",
+   "def": "Engine power measured at the output shaft by applying a known resisting load."
+  },
+  {
+   "term": "Indicated horsepower",
+   "def": "Power calculated from the pressure acting inside an engine's cylinders, before mechanical losses."
+  },
+  {
+   "term": "Specific power",
+   "def": "Power available for each unit of mass. Its inverse, mass per horsepower, was the usual measure in the nineteenth century."
+  },
+  {
+   "term": "Condenser",
+   "def": "A heat exchanger that turns exhaust steam back into water so that it can be used again."
+  },
+  {
+   "term": "Lift-to-drag ratio",
+   "def": "The lift of an aircraft divided by its total resistance. It determines the thrust needed to support a given weight in level flight."
+  },
+  {
+   "term": "Propeller slip",
+   "def": "The difference between the distance a propeller would advance if it moved as a screw through a solid and the distance it actually advances through air."
+  },
+  {
+   "term": "Ground effect",
+   "def": "The reduction in lift-related drag experienced by a wing flying close to a surface."
+  }
+ ],
+ "check": [
+  {
+   "q": "What did Langley conclude after examining Stringfellow's prize-winning engine of 1868?",
+   "a": "It could probably not have produced even one-tenth of the claimed power",
+   "wrong": [
+    "It was more powerful than the prize judges had recorded",
+    "It produced the claimed power, but only without its boiler",
+    "It had been converted from steam to compressed air"
+   ],
+   "why": "Langley examined the engine after the Smithsonian acquired it in 1889 and judged the claim of one horsepower for 13 pounds to be greatly overstated."
+  },
+  {
+   "q": "Why does the figure of 362 horsepower for Maxim's machine overstate its useful propulsive power?",
+   "a": "It was calculated from propeller pitch, rotation and thrust, although the machine moved more slowly than the pitch speed",
+   "wrong": [
+    "It included the muscular effort of the crew of three",
+    "It was measured while the machine was descending a steep ramp",
+    "It was an estimate made before the engines had been constructed"
+   ],
+   "why": "The calculation implies an advance of about 63 miles per hour, while the machine travelled at about 40. Useful power is thrust multiplied by actual forward speed."
+  },
+  {
+   "q": "If an aircraft is enlarged with the same shape and average density, how does its wing loading change?",
+   "a": "It rises in direct proportion to length",
+   "wrong": [
+    "It stays constant, because weight and area grow equally",
+    "It falls in proportion to the square of length",
+    "It rises in proportion to the cube of length"
+   ],
+   "why": "Weight increases as the cube of length and area as the square, so weight divided by area increases as length."
+  },
+  {
+   "q": "What did the official reports released in 1910 say about Ader's 1897 trials?",
+   "a": "They had been unsuccessful",
+   "wrong": [
+    "They had included a controlled flight of 300 metres",
+    "They had been cancelled before the machine moved",
+    "They had proved that steam engines could never lift a person"
+   ],
+   "why": "The machine ran on its track with part of its weight carried by the wings, but the committee did not find that flight had been demonstrated."
+  }
+ ],
+ "discussion": [
+  "Which conditions should a machine satisfy before it is described as having made a powered flight, and how would different answers change the order of precedence among du Temple, Ader and Langley?",
+  "Maxim restrained his machine with guard rails, while Langley launched unpiloted models over water. What could each method reveal, and what did each leave untested?",
+  "How should historians treat performance figures that come only from an inventor, a relative or a company seeking investment?"
+ ],
+ "sources": [
+  {
+   "title": "E. Charles Vivian and W. Lockwood Marsh, A History of Aeronautics (1921)",
+   "publisher": "Project Gutenberg",
+   "url": "https://gutenberg.org/files/58347/58347-h/58347-h.htm"
+  },
+  {
+   "title": "Aeronautical Classics (papers by Cayley, Wenham, Stringfellow and others)",
+   "publisher": "Royal Aeronautical Society, via Internet Archive",
+   "url": "https://archive.org/stream/aeronauticalclas00hubb/aeronauticalclas00hubb_djvu.txt"
+  },
+  {
+   "title": "Aerial steam carriage",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Aerial_steam_carriage"
+  },
+  {
+   "title": "Octave Chanute, Progress in Flying Machines (1894)",
+   "publisher": "Internet Archive",
+   "url": "https://archive.org/stream/progressinflying0000chan/progressinflying0000chan_djvu.txt"
+  },
+  {
+   "title": "Samuel P. Langley and Charles M. Manly, Langley Memoir on Mechanical Flight (1911)",
+   "publisher": "Smithsonian Institution, via Project Gutenberg",
+   "url": "https://www.gutenberg.org/cache/epub/47981/pg47981.txt"
+  },
+  {
+   "title": "Hiram S. Maxim, Artificial and Natural Flight",
+   "publisher": "Internet Archive",
+   "url": "https://archive.org/stream/artificialnatural00maxirich/artificialnatural00maxirich_djvu.txt"
+  },
+  {
+   "title": "Félix du Temple de la Croix",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/F%C3%A9lix_du_Temple_de_la_Croix"
+  },
+  {
+   "title": "Alexander Mozhaysky",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Alexander_Mozhaysky"
+  },
+  {
+   "title": "Clément Ader",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cl%C3%A9ment_Ader"
+  },
+  {
+   "title": "Lawrence Hargrave",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lawrence_Hargrave"
+  },
+  {
+   "title": "Early flying machines",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Early_flying_machines"
+  }
+ ]
+}

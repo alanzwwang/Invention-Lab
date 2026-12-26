@@ -1,0 +1,286 @@
+{
+ "n": 3,
+ "title": "George Cayley and the Formulation of the Fixed-Wing Aircraft",
+ "when": "1799 to 1857",
+ "abstract": "Sir George Cayley is commonly called the founder of aeronautics, but the title is useful only if his contribution is specified. This chapter reads his essays of 1809 and 1810 as technical documents. It examines the separation of support from propulsion on the silver disc of 1799, his resistance experiments with a whirling arm, his calculation for a machine weighing 200 pounds, and his analysis of balance and control. Recalculation shows that his plate measurements were closer to modern values than the figure usually associated with John Smeaton, though still too high, and that his estimate of the force needed for flight omitted a major component of drag. His reports of an unpowered machine of 1809 are internally consistent, but two printed versions give very different gliding angles. The evidence for the gliders of 1849 and 1853 is weaker than their fame suggests. The chapter concludes by considering whether Cayley founded a continuous research tradition or was recognised chiefly in retrospect.",
+ "sections": [
+  {
+   "heading": "What Cayley set out to explain",
+   "blocks": [
+    "George Cayley was born in 1773 and spent most of his life on a family estate at Brompton in Yorkshire. Inherited property gave him time, workshops, employees and open ground. He used them for a wide range of projects, including air engines, artificial limbs, land drainage and a vehicle carried on an endless track, besides serving briefly in Parliament [5]. Aeronautics was therefore one programme among several, conducted without an institution, a salary or regular colleagues. The arrangement gave him freedom to pursue a subject that many people thought ridiculous. It also meant that his work could easily stop when he turned to something else.",
+    "His principal statement appeared in three parts in Nicholson's Journal between November 1809 and March 1810. The immediate cause was a report that Jacob Degen, a watchmaker in Vienna, had raised himself with mechanical wings. Cayley accepted the report as proof that flight by muscular power was possible in some circumstances. He did not know that Degen had been partly supported by a balloon, a fact omitted from the notice that reached England [1]. A misleading newspaper story thus prompted the publication of the most important aeronautical essay of its time. The incident also shows how little reliable information circulated among experimenters.",
+    "In the first part Cayley reduced the subject to one sentence. The problem, he wrote, was \"To make a surface support a given weight by the application of power to the resistance of air\" [1]. Each noun identifies a quantity to be determined: surface, weight, power and resistance. The formulation says nothing about feathers, flapping or resemblance to a bird. It also makes failure measurable. If a machine does not fly, one can ask whether its surface is too small, its resistance too great, its weight excessive or its power insufficient. That conversion of an aspiration into related quantities is the central achievement examined in this chapter."
+   ]
+  },
+  {
+   "heading": "The disc of 1799 and the division of functions",
+   "blocks": [
+    "A small silver disc in the Science Museum in London, about 25 millimetres across and dated 1799, carries an engraved design by Cayley for a heavier-than-air craft [6]. Later descriptions explain that one face shows the machine and the other a diagram of aerodynamic force on an inclined surface [10]. The object is evidence for a design and not for a trial. Its importance lies in the arrangement. A fixed surface provides support, a separate device operated by the occupant provides propulsion, and a tail contributes to balance and direction.",
+    "The separation was not obvious. In a bird the wing supplies both lift and thrust, and the proportion changes along its length and through the cycle of the beat. Cayley understood this from observation. In 1810 he explained that only about the outer third of a flapping wing contributes to propulsion, because only that part moves fast enough, while the inner portion continues to provide support during both the downstroke and the return [2]. A designer who treated the whole wing as an oar would thus misunderstand even the animal being copied.",
+    "His force diagram in the first essay makes the mechanical argument explicit. Air acting on an inclined plane produces a force that he drew perpendicular to the surface. He resolved it into a vertical part, which sustains the weight, and a horizontal part, which retards the motion [1]. In modern notation:",
+    {
+     "eq": "L = N cos α;   D = N sin α;   D / L = tan α",
+     "where": "N is the force perpendicular to a flat surface, α its inclination to the motion, L the supporting component and D the retarding component; friction and other resistances are neglected"
+    },
+    "Two further statements in the essay carry the idea from the wing to the aircraft. It makes no difference, Cayley observed, whether the wind blows against the surface or the surface moves with equal speed against still air. And the pull of a cord that holds a kite in the wind may be replaced by any other propelling force acting in the same direction [1]. The first is a principle of relative motion, on which later wind-tunnel testing depends. The second turns a kite into an aeroplane by substitution. No single component was new, since inclined planes, kites and windmills were all familiar. The novelty was the recognition that they belonged to one problem.",
+    "Modern accounts often credit Cayley with identifying four forces: weight, lift, drag and thrust [5]. The description is fair if it is understood as a summary in later vocabulary. He wrote of support, retarding force and propelling power, and his treatment joined them in an equilibrium. He did not, however, have a complete account of the origins of drag, and this limitation affected his numerical conclusions."
+   ]
+  },
+  {
+   "heading": "Measuring the resistance of air",
+   "blocks": [
+    "To choose the size of a wing Cayley needed to know the force of air on a surface at a given speed. Earlier experiments had been made by Benjamin Robins, John Smeaton and others. Cayley cited a result attributed to Smeaton, that a plate of one square foot moving face-on at 21 feet per second meets a resistance of one pound. He then repeated the measurement. His plate, exactly one foot square, moved at the end of an arm about five feet long, driven by weights over a pulley. Each run covered 600 feet and was timed with a stopwatch [1].",
+    "The published readings were 4 ounces at 11.538 feet per second and 8 ounces at 17.16 feet per second. Assuming that resistance varied as the square of speed, he calculated that one pound would be reached at 23.1 feet per second from the first result and 24.28 from the second, and adopted 23.6 [1]. The procedure is notable for its openness. He gave two readings that did not agree perfectly, stated the rule used to extend them, explained that the instrument might be strained at a higher load, and called his chosen figure an approximation.",
+    {
+     "eq": "F = k V² A;   C_D = F / (½ ρ V² A)",
+     "where": "F is force in pounds, V speed in miles per hour, A area in square feet and k the pressure coefficient; in the second form consistent units are used and ρ is air density"
+    },
+    {
+     "table": {
+      "caption": "Force on a flat plate facing the flow: published readings converted to a pressure coefficient and a modern drag coefficient (air density 0.00238 slug/ft³) [1, 7, 8]",
+      "head": [
+       "Source",
+       "Speed (ft/s)",
+       "Force on 1 ft² (lb)",
+       "k (lb/ft² per mph²)",
+       "C_D"
+      ],
+      "rows": [
+       [
+        "Cayley, first reading",
+        "11.538",
+        "0.25",
+        "0.0040",
+        "1.58"
+       ],
+       [
+        "Cayley, second reading",
+        "17.16",
+        "0.50",
+        "0.0037",
+        "1.43"
+       ],
+       [
+        "Cayley, adopted value",
+        "23.6",
+        "1.00",
+        "0.0039",
+        "1.51"
+       ],
+       [
+        "Smeaton, as quoted by Cayley",
+        "21",
+        "1.00",
+        "0.0049",
+        "1.91"
+       ],
+       [
+        "NASA teaching value",
+        "any low speed",
+        "varies",
+        "0.0033",
+        "1.28"
+       ]
+      ]
+     }
+    },
+    "The comparison is instructive. The conventional coefficient of 0.005, associated with Smeaton and actually derived from observations supplied by a Mr Rouse, remained in use until the Wright brothers concluded that it should be about 0.0033 [7]. Cayley's average was 0.0039, about 18 percent above the lower figure, whereas the traditional value was about 50 percent above it. His readings were not perfect, but later workers would have made a smaller error by using them. Their existence in print did not guarantee their adoption.",
+    "The apparatus had inherent limits. A path of 600 feet at a radius of 5 feet requires about 19 revolutions, so the plate repeatedly crossed air that it had already disturbed. If that air had begun to rotate with the arm, the true relative speed would have been lower than the recorded speed and the measured resistance would have been too small. Cayley's result is in fact high, which means that other errors, perhaps connected with the arm, its friction or the flow outward along the plate, were at least as important. The data he printed do not permit a decision."
+   ]
+  },
+  {
+   "heading": "From a square foot to a flying machine",
+   "blocks": [
+    "A plate facing the wind was only the first step. A wing meets the air at a small angle, and Cayley needed the reduction in force caused by that inclination. A traditional theory held that the force should vary as the square of the sine of the angle. He rejected it for this purpose, because experiments by the French Academy showed that at small angles the force was more nearly proportional to the sine itself. At six degrees the measured force was four tenths of the force on the same plate face-on [1]. The difference is decisive. The sine of six degrees is 0.105 and its square 0.011, so the theory would have required a wing many times larger than the experiment suggested.",
+    "He next compared the calculation with birds. A rook has about one square foot of wing for each pound of weight and, by his observations, skims at about 34.5 feet per second. He took from this a cautious working rule: a curved surface at six degrees would provide one pound of support per square foot at 34 or 35 feet per second [1]. The rule corresponds to a lift coefficient near 0.69 in modern terms, a reasonable value for a cambered wing.",
+    "The design example followed. For a man and machine weighing 200 pounds he proposed a surface of 200 square feet, about 14 feet on each side if it were square. At 35 feet per second and six degrees, a horizontal pull of about 21 pounds would hold it level [1]. The arithmetic is right: 200 multiplied by the tangent of 6 degrees is 21.0. The useful power is 21 × 35, or 735 foot-pounds per second, equal to about 1.3 horsepower. He warned that the resistance of the car and other parts had not been included.",
+    "There was another omission that he could not have calculated. A wing of finite span leaves a downward-moving, circulating flow behind it, and the energy in that flow appears as induced drag. For an ideal wing the coefficient is the square of the lift coefficient divided by π and the aspect ratio.",
+    {
+     "eq": "C_Di = Cl² / (π AR) = 0.69² / (3.14 × 1) ≈ 0.15;   D_i = 200 lb × 0.15 / 0.69 ≈ 44 lb",
+     "where": "C_Di is the induced drag coefficient, Cl the lift coefficient, AR the aspect ratio (1 for a square wing) and D_i the induced drag"
+    },
+    "On this basis a square wing would have required at least 44 pounds of thrust, twice Cayley's estimate, before counting the body and the friction of the surface. The formula is approximate for such a short wing, but the direction of the error is certain. He had the correct relation between speed, area and support, and an optimistic view of its price. He also stated that enlarging the surface could reduce the propelling force almost without limit, except for the resistance of the other parts [1]. The importance of span, as distinct from area, was recognised only later in the century."
+   ]
+  },
+  {
+   "heading": "Balance, control and the form of the tail",
+   "blocks": [
+    "The second essay dealt with steadiness. Cayley began with parachutes, which had been seen to swing dangerously. He argued that the common umbrella form was the worst possible, because when it tilted, the side that should have risen met less resistance and the side that should have fallen met more. If the surface were turned over, with the point of a shallow V downward, the reaction would tend to restore it. He called this form the chief basis of stability and applied it across the width of the wing to prevent rolling [2]. Modern designers call the upward inclination of the wings dihedral.",
+    "Stability along the direction of flight had to come from another source. Experiment had shown him that at small angles the centre of resistance of a sail lay well in front of the middle of its surface, and that it moved back as the angle increased. He reasoned that this displacement would oppose any pitching of the machine [2]. For a flat plate held near its edge to the wind the observation is broadly correct. For the cambered surfaces that he himself recommended, the movement of the centre of pressure can be in the opposite, destabilising direction. The distinction caused difficulty for experimenters many decades afterwards.",
+    "He did not depend on the wing alone. A horizontal rudder, placed like the tail of a bird, was to make the machine perfectly steady and to raise or lower its path. It would be fixed in any chosen position during flight, and moved gradually when the speed decreased for landing. The same assembly was to carry a vertical sail and to turn from side to side for steering [2]. The essentials of a conventional tail are present: a stabilising surface behind the centre of gravity, a means of trimming it, and a separate vertical surface.",
+    "One function is missing. The essay provides no method for the pilot to roll the aircraft deliberately, and it expects the V-shaped wing to keep it upright automatically. A person familiar with ships could easily assume that turning was a matter of steering in a level attitude. In fact an aircraft changes direction efficiently by banking, so that part of its lift points into the turn. Cayley's conception was of an inherently steady vessel guided by rudders. It suited gliding in quiet air. It did not fully anticipate the problem of active control about all three axes.",
+    "The third essay adds structure and resistance to the same system. Cayley described an experimental wing of 54 square feet that weighed 11 pounds. A pair of such wings, worked by a man, raised nine stone, or 126 pounds, during the stroke. He recommended diagonal bracing with thin wires so that slender poles would be loaded along their length, and he enclosed the poles in the cloth to reduce resistance. He also noted that the shape of the rear of a body matters as much as the front, because a deficiency of pressure forms behind a blunt object [3]. Strength, weight and drag were thus treated together, which is the ordinary condition of aircraft design."
+   ]
+  },
+  {
+   "heading": "The gliders of 1804 and 1809",
+   "blocks": [
+    "Cayley's model of 1804 used a kite-shaped wing towards the front of a rod and an adjustable tail with horizontal and vertical surfaces at the rear. A movable weight altered the centre of gravity [5]. The arrangement can be described as the first known model with the general layout of a modern aeroplane. More important for its designer, it allowed one variable to be altered at a time: the setting of the tail, the position of the weight or the load.",
+    "In 1809 he reported a much larger machine with a surface of 300 square feet. It had been broken before its propelling apparatus could be tried, but its balance and steering had been tested in descending flight. When a person ran forward in it against a light wind, it supported him so strongly that he scarcely touched the ground, and it often carried him several yards [2]. An expanded text reprinted by the Aeronautical Society in 1910 adds the weights: 56 pounds for the machine and 84 for the load, 140 pounds in all [4].",
+    "The report can be tested against his own rule. A loading of 140 pounds on 300 square feet is 0.467 pound per square foot. If one pound per square foot needed 35 feet per second, the smaller loading would need 35 × √0.467, or about 24 feet per second. This is 7.3 metres per second. A runner moving at 4 or 5 metres per second into a breeze of 3 metres per second would come close to it. The account therefore agrees with his own figures and with ordinary human performance. That does not prove every detail, but it is a stronger form of support than an impressive description would provide.",
+    "The gliding performance is less certain because the printed sources conflict. The transcription of the article of November 1809 says that the large machine descended from a hill at an angle of about 18 degrees to the horizon [1]. The version reprinted in 1910 says about 8 degrees [4], and a general history of 1921 repeats the smaller number [9]. In steady flight the lift-to-drag ratio is the reciprocal of the tangent of the glide angle. Eighteen degrees gives 3.1 and eight degrees gives 7.1. For a low, broad, cloth-covered surface with exposed structure the first is easier to believe. Whether the second figure is a printer's error, a later revision or a better trial cannot be settled from these two texts. Anyone citing Cayley's glide angle should therefore state which edition has been used."
+   ]
+  },
+  {
+   "heading": "The search for a first mover",
+   "blocks": [
+    "Cayley was confident that the remaining obstacle was mechanical power. The engine must produce more power for its weight than animal muscle. A Boulton and Watt condensing engine was too massive, since it needed cylinders, beams and condensing water. He therefore proposed a high-pressure engine using many narrow tubes in place of a large boiler. Because the wall thickness required to contain a given pressure decreases with diameter, small tubes could be very light [1]. The reasoning anticipates the water-tube boilers used in later flying machines, although he offered it as a design estimate and not as a finished engine.",
+    "His estimate for one horsepower was an engine of 90 to 100 pounds, with 25 pounds of burning fuel in the grate, 6 pounds of coal and 32 pounds of water for an hour. The total is 153 to 163 pounds [1]. He regarded one horsepower as the labour of six men and noted that the machine weighed little more than one. The calculation was hopeful but not absurd. It depended on reducing the weight of machinery without equal reductions in reliability, and it assumed that all the water could be used in the stated hour.",
+    "He also considered internal combustion. An engine using spirit of tar had been demonstrated, and Cayley believed that one horsepower might be obtained from a machine of only 50 pounds. It had been abandoned because its fuel cost about eight times as much as that of an equivalent steam engine. He suggested that a cheaper version might ignite a mixture of common air and inflammable gas beneath a piston [1]. In economic terms he had identified an important difference. A factory buys power by the unit of work, so fuel cost dominates. An aircraft must also carry its engine, and may justify expensive fuel if the machine is light enough.",
+    "His own air engine, begun in 1807, is described by the Institution of Mechanical Engineers as the first of its kind to work successfully. An improved version of 1837 passed the products of combustion directly to the piston [5]. Neither supplied an aircraft. The failure was not simply one of imagination, because the materials, seals, lubrication and heat transfer required for a compact engine formed separate fields of development. Cayley could specify the engine that flight needed. He had no industry capable of producing it.",
+    "Applied to the glider of 1809, the figures show how demanding the specification was. Take the loaded weight of 140 pounds and the calculated speed of 24 feet per second. At an 18-degree glide the resistance is 140 × tan 18°, or 45 pounds, and the power needed to maintain level flight is nearly 2 horsepower. At 8 degrees it is just under 0.9 horsepower. An engine of one horsepower at Cayley's estimated 160 pounds would have more than doubled the weight. With the same wing, the speed required for support increases as the square root of weight and the power as its three-halves power. For 300 pounds in place of 140 the requirement therefore rises by a factor of 3.1, to about 6 horsepower at the steeper glide or 2.7 at the shallower one. Adding the engine creates a need for a larger engine. This circular relation between structure, power and weight, implicit in Cayley's figures, was the real barrier behind his general statement that a suitable first mover was lacking [1, 2, 4]."
+   ]
+  },
+  {
+   "heading": "Passengers, 1849 to 1853",
+   "blocks": [
+    "After decades in which aeronautics occupied less of his attention, Cayley returned to the subject in the 1840s. In 1843 he published a design combining lifting rotors that could become wings with separate propellers for forward motion [10]. The proposal shows continuing interest in vertical ascent and in converting from one mode of flight to another. By 1849 he had also made a machine with superposed wings, in which a boy of about ten was carried for a short distance. The boy's name was not recorded in the sources on which modern summaries rely [5].",
+    "The best-known trial took place at Brompton Dale in 1853. A larger glider is said to have carried an adult across the shallow valley. Some reference works give a distance of 900 feet, or 274 metres, and describe a crash at the end [10]. The witness was usually identified as Cayley's coachman, but other versions specify a footman or butler. The historian Charles Gibbs-Smith suggested John Appleby, an employee, while Richard Dee's biography of 2007 proposed Cayley's grandson George John Cayley. There is no conclusive evidence for any of them [5].",
+    "The coachman's supposed resignation, in which he protests that he was hired to drive and not to fly, belongs to family tradition. It should not be used as contemporary testimony. More weight is due to an entry in the Encyclopaedia Britannica of 1855, which has been described as the most authoritative account written near the event [5]. Even so, the exact airframe, launch method, path and degree of control remain uncertain. It is reasonable to accept that Cayley's late gliders carried people. It is not reasonable to treat the traditional distance as a surveyed result or the occupant as a trained pilot.",
+    "Modern replicas have been flown at the site, including one piloted by Derek Piggott in 1973 and another built for the anniversary in 2003 [5]. They show that an aircraft based on Cayley's drawings can glide when made by experienced constructors and flown by a skilled person. They cannot establish the performance of the original. Differences in fabric, joints, balance, tow, safety modifications and pilot response all affect the result. Reconstruction tests feasibility, and documentary evidence must test the historical claim."
+   ]
+  },
+  {
+   "heading": "Debate: founder, forerunner or rediscovered pioneer?",
+   "blocks": [
+    "The case for calling Cayley a founder is strong. He combined a quantitative statement of the problem, a fixed-wing configuration, experiments, models and publication. Wilbur Wright said in 1909 that Cayley had carried the science of flight to a point it had never reached before and scarcely reached again during the following century [5]. The compliment came from someone who understood the practical difficulties, and it refers properly to science and not to a claim of powered flight.",
+    "The case for caution concerns continuity. A founder in the strict sense establishes a line of work that others knowingly continue. Cayley tried without success to create an aeronautical society during his lifetime. The body formed in 1866 did honour him and later reprinted his essay. Yet its editors, writing in 1910, praised Francis Wenham's influential paper of 1866 by saying that it owed nothing to any predecessor [4]. The assertion may be exaggerated, but it is striking that an institution concerned with Cayley's reputation could describe the next great British theorist as independent of him.",
+    "Reception was mixed for understandable reasons. The essays contained durable principles together with speculative wing mechanisms and an uncritical acceptance of Degen. Much additional material remained in notebooks. Readers who wanted an engine found an estimate, and readers who wanted a flying machine found an account of one that had been broken. E. Charles Vivian's history of 1921 acknowledged both the advance in reasoning and the long interval before powered planes appeared [9]. There is little evidence that a wider audience ignored an immediately usable solution.",
+    "A balanced assessment distinguishes three claims. First, Cayley was the first person known to have expressed the fixed-wing aircraft as a system of support, propulsion, stability and control. The surviving disc, essays and descriptions of models support this. Secondly, he obtained useful experimental data, although his treatment of drag was incomplete. Thirdly, his direct influence was uneven and still open to investigation. None of these claims requires that later designers received the whole aeroplane from him. They had to rediscover, correct and extend parts of the argument, especially the value of long span, the behaviour of cambered surfaces and the need for active control. His success was to state the problem in a form that could be corrected."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Whirling arm",
+   "def": "A rotating test apparatus that carries a plate, wing or model through the air at the end of a horizontal arm."
+  },
+  {
+   "term": "Smeaton coefficient",
+   "def": "The historical constant relating the pressure on a flat plate to the square of its speed, long taken as 0.005 in pounds, square feet and miles per hour."
+  },
+  {
+   "term": "Induced drag",
+   "def": "Drag that accompanies the lift of a finite wing because energy is left in the downward and circulating flow behind it."
+  },
+  {
+   "term": "Dihedral",
+   "def": "The upward inclination of an aircraft's wings from root to tip, which can help it recover from a sideways disturbance."
+  },
+  {
+   "term": "Centre of pressure",
+   "def": "The point at which the resultant aerodynamic force on a surface may be taken to act."
+  },
+  {
+   "term": "Trim",
+   "def": "Adjustment of control surfaces or weight so that an aircraft holds a chosen attitude and speed without continuous correction."
+  },
+  {
+   "term": "Wing loading",
+   "def": "The weight carried by each unit of wing area."
+  },
+  {
+   "term": "First mover",
+   "def": "An early term for the engine or other primary source of mechanical power in a machine."
+  }
+ ],
+ "check": [
+  {
+   "q": "What was conceptually new in Cayley's design of 1799?",
+   "a": "It assigned support to a fixed wing and propulsion to a separate device",
+   "wrong": [
+    "It used hydrogen to cancel the weight of the wing",
+    "It combined lift and thrust in one flapping surface",
+    "It relied on a petrol engine driving a propeller"
+   ],
+   "why": "Separating the functions allowed wing area, resistance and power to be considered individually."
+  },
+  {
+   "q": "How did Cayley's adopted plate coefficient compare with the traditional and later values?",
+   "a": "At about 0.0039 it lay between the traditional 0.005 and the later 0.0033",
+   "wrong": [
+    "It was exactly equal to the Wright brothers' value",
+    "It was larger than the traditional value",
+    "It was about ten times smaller than either value"
+   ],
+   "why": "His adopted speed of 23.6 ft/s for one pound per square foot converts to about 0.0039."
+  },
+  {
+   "q": "Why was Cayley's estimate of 21 pounds of thrust for a 200-pound machine too low?",
+   "a": "It omitted induced drag as well as the resistance of the body and other parts",
+   "wrong": [
+    "He used the wrong tangent for six degrees",
+    "He assumed that the machine had no weight",
+    "He forgot that lift depends on speed"
+   ],
+   "why": "He acknowledged the car's resistance, but the drag caused by producing lift with a finite wing was not yet understood."
+  },
+  {
+   "q": "What is the main uncertainty about the 1853 Brompton Dale flight?",
+   "a": "The pilot, exact machine and distance are not securely documented",
+   "wrong": [
+    "Whether Cayley was alive at the time",
+    "Whether the glider had a steam engine",
+    "Whether Brompton is in Yorkshire"
+   ],
+   "why": "Accounts name different occupants, and important details come from later summaries or family tradition."
+  }
+ ],
+ "discussion": [
+  "Can a person be the founder of a science if later investigators often reached the same conclusions without using that person's work?",
+  "What should an editor do when two early printings give glide angles of 8 and 18 degrees for the same machine?",
+  "Cayley valued automatic stability and gave less attention to deliberate rolling. How might his knowledge of ships have shaped that choice?"
+ ],
+ "sources": [
+  {
+   "title": "George Cayley, On Aerial Navigation, Part 1 (Nicholson's Journal, November 1809)",
+   "publisher": "Mississippi State University, transcription",
+   "url": "https://invention.psychology.msstate.edu/i/Cayley/CayleyP1.html"
+  },
+  {
+   "title": "George Cayley, On Aerial Navigation, Part 2 (Nicholson's Journal, February 1810)",
+   "publisher": "Mississippi State University, transcription",
+   "url": "https://invention.psychology.msstate.edu/i/Cayley/CayleyP2.html"
+  },
+  {
+   "title": "George Cayley, On Aerial Navigation, Part 3 (Nicholson's Journal, March 1810)",
+   "publisher": "Mississippi State University, transcription",
+   "url": "https://invention.psychology.msstate.edu/i/Cayley/CayleyP3.html"
+  },
+  {
+   "title": "The Aeronautical Classics, ed. T. O'B. Hubbard and J. H. Ledeboer (1910-11)",
+   "publisher": "Aeronautical Society of Great Britain, via Internet Archive",
+   "url": "https://archive.org/stream/aeronauticalclas00hubb/aeronauticalclas00hubb_djvu.txt"
+  },
+  {
+   "title": "George Cayley",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/George_Cayley"
+  },
+  {
+   "title": "Small silver disc engraved with an early design of Sir George Cayley",
+   "publisher": "Science Museum Group",
+   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co29509/small-silver-disc-engraved-with-an-early-design-of-sir-george-cayley"
+  },
+  {
+   "title": "John Smeaton",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/John_Smeaton"
+  },
+  {
+   "title": "Shape Effects on Drag",
+   "publisher": "NASA Glenn Research Center",
+   "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/shape-effects-on-drag/"
+  },
+  {
+   "title": "E. Charles Vivian and W. Lockwood Marsh, A History of Aeronautics (1921)",
+   "publisher": "Project Gutenberg",
+   "url": "https://gutenberg.org/files/58347/58347-h/58347-h.htm"
+  },
+  {
+   "title": "Sir George Cayley, in Science and Its Times",
+   "publisher": "Encyclopedia.com",
+   "url": "https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/sir-george-cayley"
+  }
+ ]
+}

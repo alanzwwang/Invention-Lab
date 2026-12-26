@@ -86,6 +86,9 @@ Reported by the writers. Nothing here has been confirmed yet.
 - automobile 15: says every petrol starter finished Paris-Rouen; Wikipedia's results conflict on one retirement's engine type.
 - automobile 19: says ALVINN (1988) learned by watching a human drive; Pomerleau's 1988 paper says it was trained on simulated road images. Leaves out Waymo's November 2026 freeway suspension.
 - rockets 01: says the aeolipile "remained a wonderful demonstration"; its purpose is disputed (Keyser 1990). Torricelli's experiment 1643 or 1644.
+- airplane 01: calls al-Maqqari the main Ibn Firnas source; an earlier al-Muqtabis account exists. A 2.5 km glide from a 33 m tower implies a glide ratio near 76.
+- airplane 02: Channel crossing "about two and a half hours"; Jeffries gives 2 h 47 min.
+- airplane 04: Stringfellow's 30-yard factory flight; his son says the room was about 22 yards long (about 40 yards came later, at Cremorne).
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -241,3 +244,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - automobile 18: break-even, range and hydrogen inputs are labelled assumptions; Holland subsidy figures use the May 2016 PDF, the author's page gives different ones.
 - automobile 19: Waymo's 2026 items will date; false-alarm and Tempe braking examples are the writer's calculations: recompute.
 - automobile 20: world vehicle counts conflict (flagged); parking, fleet-life and hover figures are illustrative; Dargay data come from a 2006 draft.
+- airplane 01: Wang Mang flier's distance.
+- airplane 02: volume of Charles's August balloon; Jeffries's ballast (30 or 80 lb).
+- airplane 03: Cayley's glide angle (18 or 8 degrees, by edition); 1853 glider's 900 ft.
+- airplane 04: Henson's engine (50 or 25-30 hp); box kite date (1893 or 1885); Ariel power and Langley No. 5 lift/drag use stated assumed efficiencies.
