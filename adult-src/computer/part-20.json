@@ -1,0 +1,314 @@
+{
+ "n": 20,
+ "title": "After Easy Scaling: Physical Limits, Quantum Machines and the Governance of Computation",
+ "when": "2000s – 2030s",
+ "abstract": "For half a century, better computers could be expected from smaller transistors. This chapter examines what replaces that expectation. It separates several trends that are often combined under the name of Moore's law and shows that single-processor performance, once doubling in less than two years, came to require about ten. It explains why manufacturers divide large chips into smaller ones, and how far present machines remain from thermodynamic limits. It then considers quantum computing in detail: what a quantum state is, why a speed-up requires interference and not simply many simultaneous trials, how Shor's algorithm works, and what recent experiments on error correction do and do not establish. Claims of quantum supremacy are traced through later classical improvements. Shorter sections assess neuromorphic processors and data storage in DNA, the preparation of new cryptographic standards, and European regulation of artificial intelligence. The conclusion asks what the history of computing can legitimately tell us about its future.",
+ "sections": [
+  {
+   "heading": "Four trends under one name",
+   "blocks": [
+    "Gordon Moore's article of 1965 made an economic observation. For any state of manufacturing there is a number of components per chip at which each component is cheapest. With fewer, the fixed costs of handling and packaging are spread too thinly, and with more, defects spoil too many chips. Moore noted that this optimum had been doubling about every year. In 1975 he revised the expected interval to about two years, which corresponds to growth of roughly 41 percent a year [1]. The statement was never a law of physics. It became a target that allowed equipment makers, chip designers and software firms to coordinate their plans.",
+    "In popular use the expression came to cover at least four different trends: more transistors on a chip, cheaper transistors, faster processors, and less energy for each operation. For several decades they moved together, because smaller transistors improved all four. They have since separated, and the question whether Moore's law has ended has no single answer. The performance of a single processor core shows the clearest break.",
+    {
+     "table": {
+      "caption": "Growth in single-core processor performance as reported in [1], with doubling times and total gains calculated from the annual rates",
+      "head": [
+       "Period",
+       "Growth per year",
+       "Time to double",
+       "Total gain in the period"
+      ],
+      "rows": [
+       [
+        "1986–2003",
+        "52%",
+        "1.7 years",
+        "about 1,200 times"
+       ],
+       [
+        "2003–2011",
+        "23%",
+        "3.3 years",
+        "about 5 times"
+       ],
+       [
+        "2011–2018",
+        "7%",
+        "10 years",
+        "about 1.6 times"
+       ]
+      ]
+     }
+    },
+    "The first change followed the failure of Dennard scaling, the rule under which smaller transistors also used proportionally less power. The second reflects the difficulty of finding more operations in an ordinary program that can be performed at the same time. Transistor counts, however, continued to rise. A graphics processor of 2025 is listed with more than 92 billion [1]. What ended was the period in which an unchanged program ran much faster simply because its owner bought a new machine.",
+    "Industry leaders have disagreed in public about the wider question. In 2015 Intel's chief executive said that the interval between generations had become closer to two and a half years. In 2022 the head of Nvidia declared the law dead and Intel's then chief executive denied it, though he said a year later that the golden era was over [1]. Such statements are not neutral measurements. A company that sells specialised processors benefits from the belief that general improvement has ended, while one that sells advanced manufacturing benefits from the opposite belief."
+   ]
+  },
+  {
+   "heading": "Process names, chiplets and specialised circuits",
+   "blocks": [
+    "Generations of manufacturing were once named after a physical dimension, such as the length of a transistor's gate. The names have continued to shrink, but the connection has been lost. The expression \"3 nanometre\" has no direct relation to any feature of the transistor, and manufacturers do not agree on its meaning. An international industry roadmap associated it with a spacing of about 48 nanometres between adjacent gates and 24 nanometres between the closest metal lines [2]. Gate spacing is therefore some sixteen times larger than the name suggests.",
+    "Improvement did not stop when names ceased to describe size. The shape of the transistor changed. In a flat transistor the gate controls the channel from one side, and when the channel is very short, current can pass even when the switch should be closed. In a fin transistor the channel stands upright and the gate covers three sides. In a gate-all-around transistor it surrounds the channel completely. Samsung began initial production of a design of this last type in June 2022, while TSMC's first 3-nanometre generation, announced for volume production that December, retained fins [2]. Two products with the same label thus differed in basic structure.",
+    "Costs changed too. The tendency for a leading factory to become steadily more expensive is sometimes called Rock's law or Moore's second law [1]. TSMC's plan of 2016 for a new advanced plant envisaged an investment of about 15.7 billion dollars [2]. Such sums can be recovered only by very large sales, so the number of companies able to compete has fallen. The limit approached by the industry may consequently be economic before it is physical: a smaller transistor can be possible to make and still not be worth making for most products.",
+    "One response is to reorganise silicon instead of shrinking it. Every wafer has scattered defects, and a large chip is more likely to contain one. A simple statistical model gives the proportion of good chips.",
+    {
+     "eq": "Y = e^(−D × A)",
+     "where": "Y is the yield (fraction of chips without a fatal defect), D the average number of fatal defects per square centimetre and A the chip area in square centimetres"
+    },
+    "Suppose that there is one fatal defect for every 10 square centimetres, so D is 0.1. A single chip of 8 square centimetres has a yield of e^(−0.8), or about 45 percent. If the design is divided into four pieces of 2 square centimetres that can be tested separately, each has a yield of e^(−0.2), or about 82 percent. The silicon used per good product falls from 8 / 0.45, about 17.8 square centimetres, to 8 / 0.82, about 9.8. The saving is roughly 45 percent. It must be set against the cost of joining the pieces, the energy needed to send signals between them, and the area used by the connections. The model is idealised, but it accounts for the popularity of designs assembled from several smaller chips, called chiplets. Moore himself had named the avoidance of defects as a principal factor in his original argument [1].",
+    "A second response is specialisation. A general-purpose processor spends much of its energy on finding out what to do next: fetching instructions, predicting branches and moving data. A circuit designed for one kind of calculation can omit most of this. Graphics processors, video decoders, encryption units and accelerators for neural networks are examples. The benefit is real but limited in two ways. By Amdahl's law, a unit that speeds up one task leaves the remainder unchanged. And each specialised circuit needs its own design, tools and programmers, so it pays only for tasks that are common and stable. If methods change, the hardware may become useless before its cost has been recovered.",
+    "Specialisation also reverses a historical tendency. The universal machine described by Alan Turing in 1936 owed its importance to the fact that a single device could imitate any other through a change of program. Manufacturers profited from this because one design could be sold for every purpose. A modern phone or data centre is once again a collection of special machines, now coordinated by a general one."
+   ]
+  },
+  {
+   "heading": "How far away is the physical limit?",
+   "blocks": [
+    "There is a lower bound that no change of materials can evade. In 1961 Rolf Landauer argued that erasing one bit of information must release a minimum quantity of heat.",
+    {
+     "eq": "E ≥ k T ln 2",
+     "where": "E is the energy released in erasing one bit, k Boltzmann's constant (1.38 × 10⁻²³ joules per kelvin) and T the absolute temperature in kelvins"
+    },
+    "At 300 kelvins, close to room temperature, the bound is about 2.9 × 10⁻²¹ joules. Experiments since 2012 have measured heat close to this value for single bits, using tiny particles held in controlled traps and small magnetic elements [3]. The result links information, which appears abstract, with thermodynamics. It applies to erasure and not directly to every logical operation. In principle, a calculation that discards nothing could avoid the cost, although whether this would yield real savings remains disputed, and approaching the bound requires that the process be very slow [3].",
+    "In practice the bound is remote. An assessment from 2012 put the energy used by contemporary computers at about a billion times the Landauer minimum for each operation [3]. The gap has narrowed since then but remains very large. Most of it consists of charging and discharging wires, maintaining reliable signals and moving data between memory and processor. The conclusion is twofold. Present difficulties are not caused by a final law of nature, so there is room for improvement. But the improvement will have to come from new devices and different organisation, since the old method of reducing voltage and size together no longer works."
+   ]
+  },
+  {
+   "heading": "What a quantum computer is",
+   "blocks": [
+    "A classical bit has the value 0 or 1. The state of a quantum bit, or qubit, is described by two numbers called amplitudes, one for each possible result. Amplitudes may be positive, negative or complex, and the probability of a result is the square of the magnitude of its amplitude. A register of n qubits is described by one amplitude for each of its 2ⁿ possible readings [4].",
+    "That number grows very fast. If each amplitude occupies 16 bytes, storing the state of 30 qubits needs about 17 gigabytes, which a good laptop can hold. Forty qubits need about 18 terabytes, and fifty need about 18 petabytes. In general a computer that simulates quantum systems directly must store exponentially many values. This was the starting point of the subject. In 1980 Paul Benioff described a computer in quantum terms, and Yuri Manin and Richard Feynman independently suggested that a machine based on quantum phenomena might simulate nature more efficiently than a conventional one [4].",
+    "It does not follow that a quantum computer examines every possibility and reports the best. Measuring the register gives only one reading, at random, with probabilities set by the amplitudes. An equal combination of all answers would therefore yield a random answer. A useful algorithm must arrange its operations so that amplitudes leading to wrong results cancel and those leading to right ones reinforce each other, as waves do. This is interference, and it is possible only for problems whose mathematical structure is known to allow it.",
+    "Searching an unordered list illustrates the usual size of the benefit. Lov Grover's algorithm finds one marked item among N in about 0.79 × √N steps, where a classical search needs on average about N / 2. For a million million items, that is about 785,000 steps instead of 500 thousand million. The reduction is impressive, but it is a square root and not an exponential gain. If each quantum step, including the correction of errors, takes a million times longer than a classical one, much of the advantage is lost. Practical speed-ups of this kind have not been demonstrated [4].",
+    "Entanglement is the other property that distinguishes a quantum register. In an entangled state the results for separate qubits are correlated in a way that cannot be described by giving each qubit a state of its own. This is why the full list of 2ⁿ amplitudes is needed. If the qubits were independent, two numbers for each would be enough, and an ordinary computer could follow the calculation easily. The same dependence makes the machine fragile. Unwanted interaction with the surroundings, called decoherence, entangles the register with an environment that nobody controls, and the pattern of interference is lost. Some types of processor are therefore cooled to about 0.02 kelvins, and every operation must be completed in a time much shorter than that in which decoherence occurs [4]."
+   ]
+  },
+  {
+   "heading": "Factoring and the preparation of new cryptography",
+   "blocks": [
+    "The strongest case for an exceptional gain is the algorithm published by Peter Shor in 1994. Widely used public-key systems depend on the fact that multiplying two large prime numbers is easy while recovering them from the product is not. Shor did not search for the factors. He used a known connection between factoring and repetition. Choose a number a and consider its successive powers, keeping only the remainders after division by N. The remainders eventually repeat, and the length of the cycle, called r, usually reveals the factors [5].",
+    "The case of 15 can be checked by hand. With a = 7 the remainders of 7, 7², 7³ and 7⁴ are 7, 4, 13 and 1, so the cycle has length 4. Take half of it: 7² = 49. The numbers 49 − 1 and 49 + 1 are 48 and 50. The greatest common divisor of 48 and 15 is 3, and that of 50 and 15 is 5. These are the factors. For numbers of hundreds of digits the cycle is far too long to be found by listing powers. A quantum computer can prepare a combination of many powers and use interference to extract the period. The time needed then grows only as a modest power of the number of digits, whereas the best classical method known grows much faster [5].",
+    "Demonstrations have been modest. A seven-qubit system factored 15 in 2001, and 21 was factored in 2012. Several such experiments simplified the circuit by using prior knowledge of the answer, so they test hardware components and not the capacity to factor an unknown number [5]. The appropriate measure of progress is the estimated size of a machine that could attack a real key. In 2019 Craig Gidney and Martin Ekerå estimated that a 2,048-bit number would require 20 million imperfect qubits for about eight hours. In 2025 Gidney reduced the estimate to fewer than a million, working for less than a week [8]. The change came from improved algorithms and error correction, without any alteration in assumed hardware quality. It shows that a security margin can shrink through mathematics alone.",
+    "The policy question therefore concerns time and not only capability. A simple inequality associated with the cryptographer Michele Mosca expresses it.",
+    {
+     "eq": "X + Y > Z",
+     "where": "X is the time for which information must remain secret, Y the time needed to replace existing systems and Z the time until a capable quantum computer exists; if the inequality holds, protection is already too late"
+    },
+    "If records must remain confidential for 20 years and replacement takes 10, the change should have begun when the threat was still 30 years away, since messages can be recorded now and read later. The United States National Institute of Standards and Technology acted on this reasoning before any capable machine existed. After an evaluation that began in 2015 and considered 82 algorithms from 25 countries, it issued three standards in August 2024. They rely on mathematical problems thought to resist both kinds of computer [9]. That belief rests on failure to find an attack and not on proof, so one of the signature standards was deliberately based on a different mathematical approach, as a reserve."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: supremacy, noise and error correction",
+   "blocks": [
+    "In October 2019 Google announced that its 53-qubit Sycamore processor had taken about 200 seconds to perform a task that would occupy a leading supercomputer for about 10,000 years. The task, sampling the output of random circuits, had been chosen because it was hard for classical machines and suited the device. It had no direct practical use. The physicist John Preskill had proposed the term quantum supremacy for such a demonstration, and many researchers now prefer the term quantum advantage [6].",
+    {
+     "table": {
+      "caption": "Successive estimates of the classical effort needed to match Google's 53-qubit experiment of 2019 [6]",
+      "head": [
+       "Date and source",
+       "Classical machine considered",
+       "Estimated time"
+      ],
+      "rows": [
+       [
+        "2019, Google",
+        "A leading supercomputer",
+        "About 10,000 years"
+       ],
+       [
+        "2019, IBM",
+        "Summit",
+        "About 2.5 days"
+       ],
+       [
+        "2024, Google team",
+        "Frontier, with improved algorithms",
+        "About 6 seconds"
+       ]
+      ]
+     }
+    },
+    "From 10,000 years to 6 seconds is a reduction of about 50 thousand million times, and only a small part of it is due to faster hardware. The original announcement was not fraudulent. It compared the experiment with the best method then considered, and a lower bound on what all possible methods can do is extremely hard to prove. But the sequence shows that the claim was about the state of classical algorithms as much as about quantum hardware. Larger experiments have since been performed, and their claims should be read in the same conditional way.",
+    "A more fundamental dispute concerns noise. Qubits lose their state through contact with their surroundings, and operations are imprecise. Sceptics such as Gil Kalai and Mikhail Dyakonov have doubted that errors can ever be controlled on the necessary scale. The opposing view rests on quantum error correction. If errors in individual operations fall below a threshold, often quoted as about one in a thousand, information can be spread over many physical qubits so that the combined logical qubit is more reliable than its parts [4].",
+    "An experiment by Google's group, reported in 2024, gave important evidence. It used a surface code, a grid in which some qubits repeatedly check others. The size of the code is described by its distance. Raising the distance by two reduced the logical error rate by a factor of 2.14. A distance-7 memory using 101 qubits had an error rate of 0.143 percent per cycle and lasted 2.4 times as long as its best single qubit [7]. The significance lies in the direction of change: enlarging the system made it better, as the theory requires.",
+    "The remaining distance can be estimated. Suppose that a long calculation needs an error rate of one in ten thousand million per cycle. From 0.00143, the rate must fall by a factor of about 14 million. Since 2.14 raised to the 22nd power is about 19 million, the distance would have to increase by 44, to 51. A surface code of distance d uses about 2d² physical qubits, so one logical qubit would need about 5,200. The extrapolation assumes that the improvement continues unchanged. The same experiment found rare bursts of correlated errors, about once an hour, that would limit it [7]. Keeping one logical qubit in memory is also much less than computing with thousands. The result supports the principle and does not provide a date.",
+    "Even if the engineering succeeds, the range of uses may be restricted. Simulation of molecules and materials is the most natural application. For optimisation and machine learning many proposed advantages remain unproven, and as of 2023 conventional computers were better at every practical task [4]. Quantum computers are best understood as possible special-purpose instruments attached to ordinary computers, which would still prepare the problem, control the device and interpret the result."
+   ]
+  },
+  {
+   "heading": "Other departures: neurons and molecules",
+   "blocks": [
+    "Neuromorphic engineering, a term associated with Carver Mead's work in the late 1980s, takes the nervous system as a model for circuit organisation. Conventional computers keep memory and processing apart and work to a common clock. Neuromorphic circuits place them close together and are active mainly when signals, or spikes, arrive. IBM's TrueNorth of 2014 contained a million artificial neurons on a chip, and Intel introduced its Loihi research processor in 2017 [10]. For sparse and irregular signals, such as those from certain sensors, the approach can save considerable energy because inactive parts do little work.",
+    "The difficulty has been less in making the chips than in finding a method of programming them that performs as well as standard neural networks on standard hardware. The biological comparison should also be treated with care. An artificial neuron reproduces a few chosen properties of a cell, and a similar count of units does not imply a similar capacity. Imitation of nature may suggest an efficient design, but it is not in itself evidence of performance.",
+    "Storage in DNA has a different balance of merits. Digital data can be translated into sequences of the four chemical bases, synthesised, and later read with the methods of genetics. A demonstration in 2017 reached a density of about 215 petabytes per gram, or 215 million gigabytes. The molecule needs no power to retain information, and the ability to read it is likely to be maintained for medical reasons. But writing 2 megabytes in that work cost about 7,000 dollars, and reading them 2,000 more [11]. At the same rate a gigabyte would cost about 3.5 million dollars to write.",
+    "Speed is a further obstacle. A machine reported in 2021 wrote about one megabit a second [11]. At that rate a terabyte, the capacity of an inexpensive disk, would take about 93 days. DNA is thus a candidate for archives that are written once and seldom read, if the cost of synthesis falls by many orders of magnitude. The example illustrates a general point about reports of new technology. A record in one dimension, here density, says little about the others, and a practical system must be adequate in all of them."
+   ]
+  },
+  {
+   "heading": "Governing computation",
+   "blocks": [
+    "Many of the principal uncertainties about computing are no longer technical. The European Union's Artificial Intelligence Act, which entered into force on 1 August 2024, is an early attempt at comprehensive legislation. It classifies systems by risk. Some uses, such as social scoring, are prohibited. High-risk uses, including certain applications in education, recruitment, health, critical infrastructure and justice, must meet requirements for quality, transparency and human oversight. Others carry only a duty to inform users, and most are unregulated [12].",
+    "One provision links law directly to the measurements discussed in this course. A general-purpose model trained with more than 10²⁵ floating-point operations is presumed to present systemic risk and is subject to further evaluation [12]. A machine sustaining 1.8 × 10¹⁸ operations a second, the speed of a leading supercomputer, would need about 64 days to perform that amount of work. The threshold has the merit of being measurable in advance. Its weakness is that computation is only an indirect sign of capability. Better algorithms can produce the same ability with less, just as they reduced the resources required to factor large numbers.",
+    "The timetable has proved difficult as well. An amendment adopted in July 2026 postponed the main obligations for high-risk systems to December 2027 and, for those built into regulated products, to August 2028 [12]. The episode shows a familiar problem in the control of technology: at an early stage the consequences are hard to foresee, and later, when they are known, change is costly.",
+    "A measurable threshold also encourages adjustment. A developer may stop just below it, divide a project, or begin from an existing model, so a rule based on one quantity needs periodic revision. The makers of benchmarks and the designers of process names have met the same difficulty: once a number has consequences, it becomes a target, and its connection with the property it was meant to represent grows weaker.",
+    "Human oversight deserves particular attention, since it is often offered as a complete answer. A person who must approve hundreds of recommendations a day, without time or information to examine them, provides the appearance of control. Oversight has substance only if the person can understand the basis of a decision, has authority to refuse it, and is not penalised for doing so. These are conditions of organisation and not properties of software. They recall the accident investigations considered in an earlier chapter, in which warnings existed but nobody was clearly responsible for acting on them."
+   ]
+  },
+  {
+   "heading": "What history can and cannot say",
+   "blocks": [
+    "A long history of computing invites two kinds of error. One is to arrange the past as a procession towards the present, so that the abacus, the calculating engine and the relay become imperfect versions of the microprocessor. They were not. Each answered the needs and resources of its own time, and most were satisfactory for their purposes. The other error is to extend a recent trend indefinitely. The regularity of Moore's law encouraged this for fifty years, although Moore himself said in 2005 that it could not continue forever [1].",
+    "Some general patterns can nevertheless be defended. First, the main ideas were assembled from separate traditions. The representation of numbers, control by stored instructions, the algebra of logic, the theory of computability and the physics of semiconductors developed among different people for different reasons. That is why disputes over the first computer cannot be settled: the word joins several properties that were first achieved separately, in different machines and countries.",
+    "Second, reliability has repeatedly been as important as speed. Carry mechanisms, the checking of tables, the replacement of vacuum tubes, error-correcting memory and now quantum error correction are all answers to the same question: how can a dependable result be obtained from components that sometimes fail? The surface code experiment belongs in this sequence as much as in the history of physics.",
+    "Third, demand has shaped what was built. Census offices, armies, insurance companies, weather services, players of games and advertisers each paid for machines suited to their needs, and later users inherited the results. The direction of future computing will likewise depend on who pays, and for what. No physical principle decides whether additional computation is devoted to medicine, entertainment, surveillance or science.",
+    "Finally, better technology has not removed the need to decide what should be calculated. Charles Babbage wished to eliminate errors from tables, and his successors largely accomplished it. The remaining errors lie in the choice of question, the quality of data and the interpretation of results. These are matters of judgement, for which responsibility can be shared with colleagues and institutions but cannot be transferred to a machine. On present evidence, that is the most durable conclusion that the history of computing supports."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Gate-all-around transistor",
+   "def": "A transistor in which the controlling gate completely surrounds the conducting channel, which reduces leakage when it is switched off."
+  },
+  {
+   "term": "Yield",
+   "def": "The fraction of manufactured chips that work, which falls as chip area and defect density increase."
+  },
+  {
+   "term": "Chiplet",
+   "def": "A small chip designed to be combined with others in one package to form a larger system."
+  },
+  {
+   "term": "Landauer's principle",
+   "def": "The statement that erasing one bit of information must release at least k T ln 2 of heat."
+  },
+  {
+   "term": "Qubit",
+   "def": "The basic unit of quantum information, described by two amplitudes that determine the probabilities of reading 0 or 1."
+  },
+  {
+   "term": "Interference",
+   "def": "The reinforcement or cancellation of amplitudes, which quantum algorithms use to make correct results more probable."
+  },
+  {
+   "term": "Logical qubit",
+   "def": "A more reliable unit of quantum information encoded in many imperfect physical qubits."
+  },
+  {
+   "term": "Surface code",
+   "def": "A method of quantum error correction in which a grid of qubits is checked repeatedly through interactions between neighbours."
+  },
+  {
+   "term": "Post-quantum cryptography",
+   "def": "Encryption and signature methods for ordinary computers that are designed to resist attack by quantum computers."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why does dividing a large chip into chiplets often save silicon?",
+   "a": "A defect ruins only a small tested piece instead of the whole large chip",
+   "wrong": [
+    "Smaller chips contain no defects at all",
+    "Connections between chips use no energy",
+    "Chiplets do not need transistors"
+   ],
+   "why": "Yield falls exponentially with area, so small pieces have a much higher proportion of good ones."
+  },
+  {
+   "q": "Why can a quantum computer not simply try all answers and report the best?",
+   "a": "A measurement gives one random reading, so interference must first make right answers likely",
+   "wrong": [
+    "Qubits can hold only a single number",
+    "Quantum computers have no memory",
+    "The laws of physics prohibit the use of more than 100 qubits"
+   ],
+   "why": "Without interference, measuring an equal combination would give a random answer."
+  },
+  {
+   "q": "What was the main significance of the surface code experiment reported in 2024?",
+   "a": "Making the code larger reduced the logical error rate",
+   "wrong": [
+    "It broke a 2,048-bit encryption key",
+    "It proved that classical computers can never match quantum ones",
+    "It removed the need to correct errors"
+   ],
+   "why": "Each increase of two in distance cut the logical error rate by about 2.14, as expected below the threshold."
+  },
+  {
+   "q": "Why did NIST issue new cryptographic standards before a capable quantum computer existed?",
+   "a": "Replacement takes years, and messages recorded now could be read later",
+   "wrong": [
+    "Existing methods had already been broken by quantum computers",
+    "The new methods are proved to be unbreakable",
+    "Conventional computers can no longer run the old methods"
+   ],
+   "why": "Information with a long secrecy requirement is at risk if migration begins only when the threat arrives."
+  }
+ ],
+ "discussion": [
+  "Is a limit on training computation a sensible basis for regulating artificial intelligence, given that algorithms become more efficient?",
+  "How should a scientific claim be reported when it depends on the best known method of a competitor, which may improve?",
+  "If general improvement in processors is slowing, should public funds support specialised hardware, better software or entirely new devices?"
+ ],
+ "sources": [
+  {
+   "title": "Moore's law",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Moore%27s_law"
+  },
+  {
+   "title": "3 nm process",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/3_nm_process"
+  },
+  {
+   "title": "Landauer's principle",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Landauer%27s_principle"
+  },
+  {
+   "title": "Quantum computing",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Quantum_computing"
+  },
+  {
+   "title": "Shor's algorithm",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Shor%27s_algorithm"
+  },
+  {
+   "title": "Quantum supremacy",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Quantum_supremacy"
+  },
+  {
+   "title": "Quantum error correction below the surface code threshold (Google Quantum AI and collaborators, 2024)",
+   "publisher": "arXiv",
+   "url": "https://arxiv.org/abs/2408.13687"
+  },
+  {
+   "title": "How to factor 2048 bit RSA integers with less than a million noisy qubits (Craig Gidney, 2025)",
+   "publisher": "arXiv",
+   "url": "https://arxiv.org/abs/2505.15917"
+  },
+  {
+   "title": "NIST Releases First 3 Finalized Post-Quantum Encryption Standards",
+   "publisher": "National Institute of Standards and Technology",
+   "url": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards"
+  },
+  {
+   "title": "Neuromorphic computing",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Neuromorphic_computing"
+  },
+  {
+   "title": "DNA digital data storage",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/DNA_digital_data_storage"
+  },
+  {
+   "title": "Artificial Intelligence Act",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Artificial_Intelligence_Act"
+  }
+ ]
+}

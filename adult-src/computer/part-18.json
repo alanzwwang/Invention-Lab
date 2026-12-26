@@ -1,0 +1,353 @@
+{
+ "n": 18,
+ "title": "Failure, Risk and Externalities: The Costs of a Computerised Society",
+ "when": "1980s – 2020s",
+ "abstract": "As computers became components of rockets, banks, networks and households, their costs changed in kind. This chapter examines four classes of harm: accidental software failure, deliberate misuse, environmental damage and unequal participation. Official investigations of Ariane 501 and the Mars Climate Orbiter show that the decisive errors lay in assumptions passed between organisations, not in mistyped lines of code, and that conventional redundancy gave no protection against a shared design fault. The year 2000 problem illustrates how hard it is to judge prevention after it has apparently succeeded. Fred Cohen's work on viruses explains why no program can recognise all malicious programs, and the Morris worm shows how weak early statistics on attacks were. The later sections use data on electronic waste, data centre electricity and American computing degrees. Throughout, the chapter asks who bears a cost, who could have prevented it, and how reliable the published numbers are.",
+ "sections": [
+  {
+   "heading": "Why software fails differently",
+   "blocks": [
+    "Engineers have long experience of parts that wear out. A bearing or a valve has a probability of failure that can be estimated from tests, and a designer can reduce the risk by fitting two. Software does not wear out. An identical copy given identical inputs behaves in the same way every time, so a fault in it is a fault of design: it was present from the beginning and waits for the conditions that expose it. The report on the loss of the first Ariane 5 made this distinction explicitly, describing the error as a systematic software design fault and not a random failure of equipment [1].",
+    "The difference undermines the standard protection. Reliability engineers sometimes represent the problem with a simple model in which a fraction of all failures strikes both members of a redundant pair at once.",
+    {
+     "eq": "P ≈ ((1 − β) p)² + β p",
+     "where": "P is the probability that both units fail, p the probability that one unit fails, and β the fraction of failures that have a common cause"
+    },
+    "Take a unit that fails once in 10,000 missions, so p is 0.0001. If the two units fail independently, β is zero and both are lost once in 100 million missions. If only 5 percent of failures are shared, the second term dominates and the result is about 0.000005, or one in 200,000, which is 500 times worse. If both units run the same program and receive the same data, β for software faults is close to one, and the second unit adds almost nothing. This is why the study of software failures is largely a study of assumptions, interfaces and organisations.",
+    "It also explains the limits of testing. A test can show that a fault exists under the conditions tried, but a program that takes two 32-bit numbers as input has 2⁶⁴, or about 1.8 × 10¹⁹, possible pairs. At a billion tests a second, trying them all would take nearly 585 years. Testers must therefore choose, and the choice is made by people who may share the assumptions of the designers."
+   ]
+  },
+  {
+   "heading": "Ariane 501: a correct program in the wrong rocket",
+   "blocks": [
+    "Ariane 5 flew for the first time on 4 June 1996. For about 36 seconds the flight was normal. At 36.7 seconds the computer of the back-up inertial reference system stopped, and about 0.05 seconds later the active one stopped for the same reason. By about 39 seconds the launcher was turning so sharply that aerodynamic loads broke it up, which triggered its self-destruction [1].",
+    "The inquiry board chaired by the mathematician Jacques-Louis Lions reconstructed the causes backwards from the wreckage and telemetry. The nozzles had swung to their limits because the main computer ordered them to. It gave that order because it interpreted diagnostic data from the failed inertial unit as flight data. The unit had failed because a 64-bit floating-point value related to horizontal velocity was converted to a 16-bit signed integer, which can hold nothing larger than 32,767. The value was too large, and the processor raised an error [1].",
+    {
+     "table": {
+      "caption": "The chain of decisions behind the loss of Ariane 501, summarised from the inquiry report [1]",
+      "head": [
+       "Stage",
+       "Decision or condition",
+       "Why it seemed reasonable",
+       "Consequence"
+      ],
+      "rows": [
+       [
+        "Reuse",
+        "Ariane 4 inertial software kept almost unchanged",
+        "It had a good flight record",
+        "Assumptions about trajectory were inherited"
+       ],
+       [
+        "Requirement",
+        "Alignment function continued after lift-off",
+        "Useful on Ariane 4 after a countdown hold",
+        "Code with no purpose in flight was running"
+       ],
+       [
+        "Protection",
+        "Three of seven risky conversions left unprotected",
+        "A processor load target of 80 percent",
+        "An overflow was possible and not handled"
+       ],
+       [
+        "Exception policy",
+        "Any error shut the unit down",
+        "Suited to random hardware faults",
+        "Both units stopped for the same reason"
+       ],
+       [
+        "Testing",
+        "Real units left out of system simulations",
+        "They were considered already qualified",
+        "The fault was not found before flight"
+       ]
+      ]
+     }
+    },
+    "Each row matters because each decision had a defence. Leaving three conversions unprotected was a deliberate choice made after analysis. The analysis was tied to Ariane 4, and the reasoning was not recorded where later engineers would notice it. Ariane 5 built up horizontal velocity about five times faster. The function that failed was not even needed: it aligned the platform before launch and had been allowed to run for about 40 seconds of flight because of an old requirement, retained \"for commonality reasons\" [1].",
+    "The most instructive finding concerns the policy on errors. The specification required the processor to stop if anything unexpected occurred. That is sensible if errors are caused by a damaged unit, because the healthy one takes over. It is dangerous if the error is in the design, since the healthy unit will make the same decision. The board recommended that sensors should not cease to provide their best available data, that the ranges of variables should be verified, and that documents justifying a design should receive the same attention as the code itself [1]. In other words, the missing component was not a better programmer but a record of an assumption, connected to the new vehicle's flight path.",
+    "A narrower repair was available. The conversion could have been guarded so that an excessive value was replaced by the largest permitted one, as was done for four of the seven variables. The board also questioned whether the alignment function should have run after lift-off at all [1]. Either change would probably have saved this flight. Yet a list of local repairs would have missed the general weakness. The Ariane 5 trajectory had not been included among the functional requirements of the inertial unit, so no test was obliged to use it, and the reviews that examined the design did not fully analyse the limits of the alignment software [1]. The organisation had several opportunities to notice the problem, and in each case a reasonable person could believe that somebody else had already considered it."
+   ]
+  },
+  {
+   "heading": "Mars Climate Orbiter: an interface nobody owned",
+   "blocks": [
+    "The Mars Climate Orbiter was launched on 11 December 1998 and lost on 23 September 1999 during its braking manoeuvre at Mars. The mishap board named one root cause. A ground program called SM_FORCES reported the effect of small thruster firings in pound-force seconds, although the written interface specification required newton-seconds. The navigation software therefore underestimated these effects by a factor of 4.45 [2].",
+    {
+     "eq": "1 lbf·s = 4.45 N·s",
+     "where": "lbf·s is the pound-force second and N·s the newton-second, both units of impulse (force multiplied by time)"
+    },
+    "Popular accounts usually stop there. The report does not. It lists eight contributing causes and shows how a detectable fault survived for months. The spacecraft's single solar array made it asymmetrical, so sunlight tended to turn it. Reaction wheels absorbed the turning effect, and thrusters were fired at intervals to slow the wheels again. A plan to rotate the craft daily and cancel the effect had been dropped. As a result the firings took place 10 to 14 times more often than the navigators expected, and nobody had told them of the change [2]. A small error was thus repeated many times.",
+    "For the first four months of flight the data files could not be used at all because of formatting errors, and the navigators worked from e-mails that told them when firings took place. When corrected files became available in April 1999, anomalies were visible within about a week. But the main effect of each firing lay at right angles to the line of sight from Earth, where Doppler tracking could not measure it directly [2]. The available instrument was least sensitive in the direction that mattered most.",
+    "The last days provide the clearest evidence that this was a failure of decision-making as well as of units. The intended closest approach was 226 kilometres. During the final week estimates fell to between 150 and 170 kilometres, and an hour before arrival to 110. The spacecraft was thought able to survive down to 80 kilometres. An emergency manoeuvre to raise the path was discussed but had not been prepared. Reconstruction later gave the true figure as 57 kilometres [2]. Working-level concerns had been noted since the spring, but only informally.",
+    "The two cases are complementary. In Ariane's inertial unit the software did what its specification demanded and the specification was wrong for the vehicle. In the orbiter the specification was right and the software did not follow it, but no test compared the two. Both failures occurred at a boundary between organisations or between projects. Modern practice responds with measures that look bureaucratic, such as interface control documents, traceable requirements, simulation of the complete system and independent review. Their purpose is to make hidden assumptions visible to somebody who has a reason to doubt them."
+   ]
+  },
+  {
+   "heading": "The year 2000 problem and the paradox of prevention",
+   "blocks": [
+    "The year 2000 problem was neither a mistake in the ordinary sense nor a surprise. Storing years as two digits saved space when storage was costly, and it worked as long as programs were retired before the century changed. Many were not. Calculations of age, interest or expiry based on subtraction would give wrong results once 99 was followed by 00.",
+    "There were several repairs. Expansion converted dates to four digits. It was the cleanest solution, but every file, screen and program that exchanged dates had to change together. Windowing kept the two digits and guessed the century from the value: with a pivot of 50, for example, 50 to 99 mean 1950 to 1999 and 00 to 49 mean 2000 to 2049. It was cheaper, and it postponed the difficulty. Some windows chosen in the 1990s expired in 2020, when parking meters in New York City rejected credit cards [3]. A related limit is still ahead. Systems that count seconds from the start of 1970 in a signed 32-bit number can count to 2³¹ − 1, or 2,147,483,647 seconds. That is a little over 68 years, and the count runs out in January 2038.",
+    "Worldwide spending on preparation is usually put at slightly more than 300 billion dollars, with the United States share estimated by the consultancy IDC at about 134 billion [3]. When 1 January 2000 came the faults were mostly minor. They were not all trivial. In Sheffield a date error produced wrong risk assessments for Down syndrome in 154 pregnancies, and a badly made correction interrupted the processing of data from American spy satellites [3].",
+    "Had the money been well spent? The absence of disaster fits two opposite explanations. Defenders say that the repairs worked, that many suppliers had included corrections in ordinary updates, and that the inventories and contingency plans had lasting value. Critics point to places that did comparatively little and also had few problems. In September 1999 only 28 percent of American schools reported that their most important systems were ready, yet schools did not fail in large numbers. IDC itself suggested that the United States might have wasted 40 billion dollars, or about 30 percent of its spending [3].",
+    "The comparison between countries is less decisive than it appears. Countries said to have ignored the problem had in some cases spent substantial sums, and those with less automation had less at risk [3]. Small organisations relied on software already corrected by large ones. A proper test would need two similar groups, one repaired and one not, with failures recorded in the same way. Nobody arranged one. The reasonable conclusion is that a real fault was widely distributed, that repair of critical systems was justified, and that the marginal value of the last part of the expenditure is unknown. The episode is a standard example of the paradox of prevention: success removes the evidence that would justify it."
+   ]
+  },
+  {
+   "heading": "Malicious programs and the limits of detection",
+   "blocks": [
+    "Errors are not directed at anybody. Attacks are, and an intelligent opponent looks for the untested case. The scientific study of viruses dates from the early 1980s. Fred Cohen conceived an experiment on 3 November 1983 and demonstrated it to a security seminar a week later. He defined a virus as a program that can infect others by modifying them to include a possibly evolved copy of itself [4]. In controlled trials on a Unix system, carried out with the administrators' consent, each of five attacks obtained full system rights in less than an hour. The administrators of several other systems withheld permission for similar tests [4].",
+    "Cohen's more lasting contribution was theoretical. He argued that no procedure can decide, for every possible program, whether it is a virus. Suppose that a perfect detector existed. One could then construct a program that consults the detector about itself and does the opposite of what the detector predicts, spreading only if it is declared harmless. Whatever the detector answers is wrong [4]. The argument belongs to the same family as Alan Turing's proof that no general method can decide whether programs halt, discussed in an earlier chapter.",
+    "The result does not make protection useless. It means that every practical detector must make errors of at least one kind, by missing some harmful programs or by condemning some harmless ones. The arithmetic of rare events makes the second kind important. Suppose that 1 file in 100,000 is malicious, and that a scanner detects 99 percent of malicious files while wrongly flagging 0.1 percent of harmless ones. Among one million files there are 10 malicious ones, of which about 9.9 are found, and there are about 1,000 false alarms. Only about 1 percent of the alarms are genuine. The figures are invented for illustration, but the structure is general, and it explains why security depends on limiting privileges, correcting known faults and making recovery possible, and not on recognition alone.",
+    "The Morris worm, released on 2 November 1988, demonstrated how a connected system could fail as a whole. Unlike a virus, a worm is a complete program that copies itself between machines. This one did not destroy files. Its author, Robert Morris, had allowed it to reinfect machines that were already infected, and the accumulated copies slowed them until they were unusable. Regional networks disconnected themselves for several days. Consequences included the first felony conviction under the American Computer Fraud and Abuse Act, and the founding, with defence research funds, of a coordination centre for network emergencies at Carnegie Mellon University [5].",
+    "The worm also exposed the risk of uniformity. Stoll pointed out that if every machine on the network had run Berkeley Unix, the program could have disabled all fifty thousand of them [5]. Biologists use the term monoculture for a field planted with one variety, which a single disease can destroy. Computing has strong economic reasons to create monocultures, since a common system lowers the cost of software, training and support. The same feature that makes a platform valuable to its users therefore makes a fault in it valuable to an attacker. This is common-cause failure again, now at the scale of a whole network and with an adversary who searches for the shared fault deliberately.",
+    "The best-known number connected with it deserves caution. The worm is said to have infected 6,000 machines, or a tenth of the Internet. According to Paul Graham, who described how the figure originated, someone guessed that about 60,000 computers were connected and that the worm might have reached ten percent. The astronomer Clifford Stoll, who was involved in the response, thought the total was only a couple of thousand. His estimate of the damage ran from 100,000 to 10 million dollars, a range of a hundred to one [5]. Statistics on computer crime have improved, but the incentives remain awkward. Victims may conceal losses, and companies that sell protection have reasons to emphasise them."
+   ]
+  },
+  {
+   "heading": "Materials, waste and the end of the product",
+   "blocks": [
+    "Hardware creates costs at both ends of its life. Lithium-ion batteries are now the principal use of cobalt. The Democratic Republic of the Congo has supplied well over half of the world's production in recent years, and estimates for 2024 and 2025 put its share at about three-quarters or more. As of 2016, between 17 and 40 percent of Congolese output was thought to come from artisanal mining, small-scale digging outside industrial operations, in which the use of child labour has been documented [6]. The width of that range is itself significant. Ore from different sources is mixed by traders and refiners, so a manufacturer several stages away may be unable to establish where its material was dug.",
+    "The other end is better measured, though not well. The Global E-waste Monitor estimates that 62 million tonnes of electronic waste were generated in 2022, which was 82 percent more than in 2010. Of this, 22.3 percent was documented as properly collected and recycled [7]. For a world of about 8 billion people, the total is nearly 8 kilograms each. The term covers everything with a plug or battery, including refrigerators and washing machines, so it must not be read as a count of discarded computers.",
+    "The trend is more troubling than the level. The Monitor projects 82 million tonnes by 2030, with the documented recycling rate falling to 20 percent [7]. Undocumented waste would then rise from about 48 to about 66 million tonnes a year, even though the quantity recycled also increased, from about 14 to 16 million tonnes. Undocumented does not mean dumped. Some equipment is stored, some repaired, and some dismantled by informal workers who recover the valuable metals. It means that nobody has verified the outcome.",
+    "Informal recovery is skilled in its own way and provides income, but common methods such as open burning and acid baths release toxic substances. The World Health Organization associates exposure with higher rates of stillbirth and premature birth, effects on children's learning and behaviour, and reduced lung function, and it identifies children and pregnant women as the most vulnerable [8]. The Basel Convention regulates international movements of hazardous waste, and an amendment in force since 2019 bans exports from wealthier to other parties, yet illegal shipments continue [8].",
+    "Economists call such effects externalities: costs that fall on people outside the transaction. The buyer of a phone pays neither for the polluted soil nor for the recycling that would have prevented it. The Monitor estimates that raising collection and recycling to 60 percent by 2030 would bring benefits more than 38 billion dollars greater than the costs [7]. If so, the obstacle is mainly one of distribution, because those who would pay are not those who would gain. Laws that oblige producers to finance collection, and rules that make products repairable, are attempts to bring the cost back into the original decision."
+   ]
+  },
+  {
+   "heading": "The electricity and water of computation",
+   "blocks": [
+    "A data centre converts almost all the electricity it uses into heat, which must be removed. The common measure of its overhead is power usage effectiveness.",
+    {
+     "eq": "PUE = E(total) / E(IT)",
+     "where": "PUE is power usage effectiveness, E(total) the energy delivered to the whole facility and E(IT) the energy delivered to its computing equipment"
+    },
+    "A value of 2.0 means that every kilowatt-hour used for computing is accompanied by another for cooling, power conversion and lighting. Good modern facilities reach about 1.2 [9]. Moving the same work from the first type to the second reduces total consumption by 40 percent. Improvement of this kind cannot continue, however, since the ratio cannot fall below 1. It also says nothing about whether the computing equipment itself is efficient, or whether the computation was worth doing.",
+    "The International Energy Agency put the electricity used by data centres in 2024 at about 415 terawatt-hours, or 1.5 percent of world consumption [9]. Spread evenly over a year this is an average load of about 47 gigawatts. The Agency's central projection for 2030 is about 945 terawatt-hours, just under 3 percent of the total [9]. That implies growth of nearly 15 percent a year. Specialised hardware for artificial intelligence is an important reason.",
+    "Efficiency and total use must also be distinguished. If the energy needed for one calculation falls by half while the number of calculations is multiplied by four, consumption doubles. When demand accelerates, as it has with artificial intelligence, better equipment slows the increase but does not prevent it. Over the previous five years consumption had risen by about 12 percent a year [9].",
+    "How certain are these numbers? Published estimates for a single recent year differ considerably. One figure for 2024 is 620 terawatt-hours, half as much again as the Agency's [9]. Operators do not have to report consumption everywhere, and definitions differ on whether to include cryptocurrency, telephone networks or small server rooms. Projections are weaker still, because they depend on sales of equipment, on improvements in efficiency and on demand for services that hardly exist yet. A modest world share can also conceal a large local effect. Data centres are concentrated near network junctions, so a region may face new power lines and higher demand while the global percentage still looks small.",
+    "Water raises a similar accounting question. A 100-megawatt facility is estimated to account for about 2 million litres a day, but less than 40 percent of that is used on the site. Most of the rest is consumed in generating the electricity [9]. At full load the facility uses 2,400 megawatt-hours a day, so the total is about 0.8 litres per kilowatt-hour. Evaporative cooling saves electricity by using water, while air cooling does the reverse. Which is preferable depends on whether the site is short of water or its electricity supply is carbon-intensive. No single indicator settles the matter."
+   ]
+  },
+  {
+   "heading": "Who studies computing: a debate about evidence",
+   "blocks": [
+    "In its early decades programming employed a substantial proportion of women, by some estimates between 30 and 50 percent of programmers in the late 1960s, although few were promoted and their pay was lower [10]. The later decline in the United States can be followed in the degree statistics of the National Center for Education Statistics.",
+    {
+     "table": {
+      "caption": "Bachelor's degrees in computer and information sciences, United States, selected years [11]",
+      "head": [
+       "Academic year",
+       "Men",
+       "Women",
+       "Women, % of total"
+      ],
+      "rows": [
+       [
+        "1970–71",
+        "2,064",
+        "324",
+        "13.6"
+       ],
+       [
+        "1980–81",
+        "10,202",
+        "4,919",
+        "32.5"
+       ],
+       [
+        "1983–84",
+        "20,416",
+        "12,023",
+        "37.1"
+       ],
+       [
+        "1985–86",
+        "27,208",
+        "15,129",
+        "35.7"
+       ],
+       [
+        "1995–96",
+        "17,757",
+        "6,749",
+        "27.5"
+       ],
+       [
+        "2000–01",
+        "31,923",
+        "12,219",
+        "27.7"
+       ],
+       [
+        "2010–11",
+        "35,477",
+        "7,589",
+        "17.6"
+       ],
+       [
+        "2020–21",
+        "81,921",
+        "22,953",
+        "21.9"
+       ]
+      ]
+     }
+    },
+    "The table corrects some familiar simplifications. The decline did not follow a long period of equality: the proportion of women had almost trebled in the thirteen years before its peak. Nor was it steady. The share stayed near 27 percent through the later 1990s and fell sharply again after 2001. The number of women rose and fell with the field as a whole, but it fell further. Between 1985–86 and 1995–96 men's degrees fell by about 35 percent and women's by about 55 percent. By 2020–21 the number of women graduating was higher than ever before, although their share was still far below the level of 1984 [11].",
+    "Explanations fall into two groups. The first concerns culture. Home computers were marketed largely to boys. A British report of 1984 found that in a typical family 51 percent of sons but only 19 percent of daughters used the home computer. Employers had also relied on aptitude and personality tests that favoured a stereotype of the solitary male programmer [10]. On this account, by the mid-1980s young men arrived at university with experience that teachers mistook for talent.",
+    "The second group concerns institutions. Eric Roberts of Stanford has argued that the fall in degrees after the 1986 peak was caused chiefly by a shortage of teachers. Unable to recruit enough staff, departments from about 1984 limited enrolment and raised the requirements for entry [12]. Roberts's account explains the total and does not itself discuss women. But the two arguments can be combined. If scarce places are given to applicants who already have programming experience, and experience is distributed unequally at home, then a rule that looks neutral will reduce the proportion of women. That is a plausible inference and not a demonstrated cause, since the national table does not record who was refused.",
+    "International comparison argues against any explanation based on fixed preferences. The proportion of women in computing is considerably higher in India than in most Western countries, and in Saudi Arabia women made up 59 percent of computer science students at government universities in 2014 [10]. The meaning of the field, its status and the alternatives open to women differ from place to place. The American pattern is a historical event that needs a historical explanation.",
+    "Similar reasoning applies to other social effects, including claims about screen use among the young. Total time is easy to measure and therefore dominates discussion, but it combines homework, games, conversation and passive viewing, and an association between heavy use and poor well-being does not show which came first. The common theme of this chapter is that technical systems produce numbers more readily than explanations. Overflow, false alarms, waste and unequal participation were all visible to somebody before they were acted upon. Reducing the harm depended less on collecting another figure than on assigning responsibility for the one already available."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Common-cause failure",
+   "def": "The failure of two or more supposedly redundant components because of one shared fault or condition."
+  },
+  {
+   "term": "Integer overflow",
+   "def": "An error that occurs when a calculation or conversion gives a value too large for the number of bits reserved for it."
+  },
+  {
+   "term": "Interface specification",
+   "def": "A document that states the format, units and meaning of the data passed between two systems."
+  },
+  {
+   "term": "Windowing",
+   "def": "A repair for two-digit years in which a program infers the century from the value of the year."
+  },
+  {
+   "term": "Undecidable problem",
+   "def": "A yes-or-no question for which no algorithm can give a correct answer in every case."
+  },
+  {
+   "term": "Worm",
+   "def": "A self-contained malicious program that copies itself from one computer to another without attaching itself to other programs."
+  },
+  {
+   "term": "Externality",
+   "def": "A cost or benefit that falls on people who are not parties to the decision that produced it."
+  },
+  {
+   "term": "Power usage effectiveness (PUE)",
+   "def": "The ratio of all energy delivered to a data centre to the energy delivered to its computing equipment."
+  },
+  {
+   "term": "Artisanal mining",
+   "def": "Small-scale mining by individuals or informal groups using mainly manual methods, outside industrial operations."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why did the back-up inertial unit fail to save Ariane 501?",
+   "a": "It ran the same software on the same data and stopped for the same reason",
+   "wrong": [
+    "It had been switched off to save electrical power",
+    "It was damaged by vibration at lift-off",
+    "It used pounds instead of newtons"
+   ],
+   "why": "A shared design fault defeats redundancy, because both units respond to the same condition in the same way."
+  },
+  {
+   "q": "What made the orbiter's units error harder for navigators to detect?",
+   "a": "The main thrust effect was perpendicular to the line of sight from Earth",
+   "wrong": [
+    "The spacecraft carried no radio transmitter",
+    "The thrusters were never fired during the cruise",
+    "Tracking stations were closed for nine months"
+   ],
+   "why": "Doppler tracking measures motion along the line of sight, so a sideways error was poorly observed."
+  },
+  {
+   "q": "What does Cohen's argument about virus detection establish?",
+   "a": "No single procedure can classify every possible program correctly",
+   "wrong": [
+    "Viruses can never be detected in practice",
+    "Only Unix systems can be infected",
+    "Detection will become perfect once computers are fast enough"
+   ],
+   "why": "The result rules out a perfect general detector, but useful imperfect ones remain possible."
+  },
+  {
+   "q": "What do the degree data show for the decade after 1985–86?",
+   "a": "Degrees fell for both sexes, but proportionally more for women",
+   "wrong": [
+    "Women's degrees rose while men's fell",
+    "Only women's degrees fell",
+    "Total numbers were unchanged and only the share moved"
+   ],
+   "why": "Men's degrees fell by about 35 percent and women's by about 55 percent."
+  }
+ ],
+ "discussion": [
+  "How should a government evaluate a large preventive programme when its success and its lack of necessity would look the same?",
+  "If a function is reused from an older system, who should be responsible for proving that its original assumptions still hold, and how could that duty be enforced?",
+  "Should producers, consumers or governments pay for the environmental costs of electronic equipment, and which choice would most change how products are designed?"
+ ],
+ "sources": [
+  {
+   "title": "Ariane 5 Flight 501 Failure: Report by the Inquiry Board (J. L. Lions, chairman, 1996)",
+   "publisher": "University of Minnesota (reproduction of the ESA/CNES report)",
+   "url": "https://www-users.cse.umn.edu/~arnold/disasters/ariane5rep.html"
+  },
+  {
+   "title": "Mars Climate Orbiter Mishap Investigation Board: Phase I Report (November 1999)",
+   "publisher": "NASA Lessons Learned Information System",
+   "url": "https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf"
+  },
+  {
+   "title": "Year 2000 problem",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Year_2000_problem"
+  },
+  {
+   "title": "Computer Viruses: Theory and Experiments (Fred Cohen, 1984)",
+   "publisher": "University of Michigan (course reproduction)",
+   "url": "https://web.eecs.umich.edu/~aprakash/eecs588/handouts/cohen-viruses.html"
+  },
+  {
+   "title": "Morris worm",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Morris_worm"
+  },
+  {
+   "title": "Cobalt",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cobalt"
+  },
+  {
+   "title": "The Global E-waste Monitor 2024",
+   "publisher": "ITU and UNITAR",
+   "url": "https://ewastemonitor.info/the-global-e-waste-monitor-2024/"
+  },
+  {
+   "title": "Electronic waste (e-waste): fact sheet",
+   "publisher": "World Health Organization",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/electronic-waste-(e-waste)"
+  },
+  {
+   "title": "Data center",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Data_center"
+  },
+  {
+   "title": "Women in computing",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Women_in_computing"
+  },
+  {
+   "title": "Digest of Education Statistics, Table 325.35: Degrees in computer and information sciences",
+   "publisher": "National Center for Education Statistics",
+   "url": "https://nces.ed.gov/programs/digest/d22/tables/dt22_325.35.asp"
+  },
+  {
+   "title": "A History of Capacity Challenges in Computer Science (Eric Roberts)",
+   "publisher": "Stanford University",
+   "url": "https://cs.stanford.edu/people/eroberts/CSCapacity/"
+  }
+ ]
+}

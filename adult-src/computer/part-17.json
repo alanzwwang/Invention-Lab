@@ -1,0 +1,326 @@
+{
+ "n": 17,
+ "title": "Interactivity, Platforms and Power Budgets: How Computing Left the Machine Room",
+ "when": "1962 – 2020s",
+ "abstract": "In 1962 an interactive computer with a display was a laboratory rarity. Sixty years later most processors were hidden inside other products and most adults carried a networked computer. This chapter asks what had to change for that to happen. It argues that falling transistor cost was necessary but not sufficient. Four further conditions mattered: displays fast enough for interaction, consumer products cheap enough to absorb design costs, software platforms that attracted other people's programs, and processors that did useful work within a fixed power budget. Case studies cover Spacewar and its slow diffusion, the Magnavox Odyssey and Pong, Microsoft's position in personal computer operating systems, the design of the first ARM processor, and embedded control. The end of Dennard scaling in the mid-2000s explains why energy efficiency became the common constraint of phones, consoles and servers. The final sections examine the disputed effect of computers on productivity and the weak evidence behind several popular \"firsts\".",
+ "sections": [
+  {
+   "heading": "The scarcity of interaction",
+   "blocks": [
+    "The usual measure of early computers is arithmetic speed, but for the history of games, windows and phones the more important quantity is the rate at which a machine can converse with a person. Interaction needs a display that can be redrawn before the eye notices a gap, an input device that is read continually, and a machine whose owner is willing to let it wait for a human being. In the early 1960s all three were expensive.",
+    "The PDP-1 of Digital Equipment Corporation shows both the opportunity and the limits. It was first produced in 1959, was priced at about 120,000 dollars, and used 18-bit words with 4,096 words of core memory as standard. Its memory cycle took 5.35 microseconds, and most arithmetic instructions needed two cycles, or 10.7 microseconds [2]. Its Type 30 display could place a point at any of 1,024 by 1,024 positions, but at a rate of only 20,000 points a second [2]. There was no separate graphics processor and no stored image. Each point existed because the program had just asked for it, and a slow phosphor preserved it for a moment afterwards.",
+    {
+     "eq": "N = R / f",
+     "where": "N is the largest number of points that can be plotted per picture, R the plotting rate in points per second and f the number of pictures per second"
+    },
+    "These figures define a budget. Suppose a programmer wants 15 complete pictures a second. The display can then plot at most 20,000 / 15, or about 1,330 points per picture. In the same 66.7 milliseconds the processor has time for about 12,500 memory cycles, or roughly 6,200 two-cycle instructions. Everything must fit in that allowance: reading the controls, moving the objects, testing for collisions, computing any forces, and sending the points themselves. The calculation is illustrative, not a record of a particular program, but it explains why real-time software developed habits that batch programmers did not need. Work was approximated, spread over several pictures or precomputed, because a correct answer delivered late was useless.",
+    "Spacewar, written at the Massachusetts Institute of Technology by Steve Russell and colleagues and playable in 1962, was the most admired early solution to this problem. Two players manoeuvred ships around a star that attracted them. It is often treated as the start of a continuous line that leads to the video game industry, with copies said to have spread almost at once to computers everywhere. The detailed study by Devin Monnens and Martin Goldberg reaches a different conclusion [1]. They count only 55 PDP-1s built, of which perhaps 20 had displays (other accounts give 53 machines delivered [2]). Large and enthusiastic groups of players at MIT and Stanford were exceptions. At other sites play was occasional, and access depended on when the machine was idle.",
+    "The study dates the real expansion to the years after 1967, when interactive displays became more common. By 1971 there were about 1,000 interactive graphic displays in the United States [1]. Producing a version for a different machine took hundreds of hours, so each was largely a separate local project. A version for the Stanford PDP-6, dating from 1966, influenced the first coin-operated computer games more directly than the MIT original did [1]. The lesson is general. Free availability of source code did not produce rapid diffusion while the hardware needed to run it was rare. Software spreads at the speed of its platform."
+   ]
+  },
+  {
+   "heading": "Consumer electronics without a computer",
+   "blocks": [
+    "The first commercial home games escaped the cost problem by leaving out the computer. In August 1966 Ralph Baer, an engineer at Sanders Associates, proposed a \"game box\" that would plug into an ordinary television and cost about 25 dollars. Sanders first allowed him 2,000 dollars for labour and 500 for materials. Seven prototypes followed, the last completed in January 1969, and Magnavox signed an agreement in January 1971 [3].",
+    "The resulting Odyssey, sold from 1972 at 99.95 dollars, was built from discrete transistors and diodes. It contained no processor, no stored program and no integrated circuits. It could show three movable squares and a line, without sound or scoring. The plug-in cards supplied with it were not cartridges in the later sense, because they held no software. They were circuit boards that connected parts of the console in different ways [3]. In the terms used elsewhere in this course, the Odyssey was a special-purpose electronic machine that could be rewired, not a computer. It belongs in the history of computing because it created a market which computers later entered.",
+    "Atari's Pong was also hard-wired. Allan Alcorn, a new employee without experience of games, built it from transistor-transistor logic as a training exercise set by Nolan Bushnell. Among his refinements were a paddle divided into eight segments that returned the ball at different angles, and a ball that accelerated during a rally [4]. Bushnell reckoned that a machine took 35 to 40 dollars a day, which at a quarter a game means 140 to 160 plays [4]. More than 8,000 had been sold by the end of 1974 [4].",
+    "The home version shows the economics of integration at their simplest. Alcorn and Harold Lee replaced the wiring with a single custom chip that cost about 50,000 dollars to develop. Some 150,000 consoles were sold through Sears in the 1975 season, and about 50,000 more under Atari's own name [4]. Spread over 200,000 units, the design cost was 25 cents each. The Odyssey offers the contrast. Its cost of manufacture rose from about 37 to 47 dollars while the retail price could not be raised to match, and it was withdrawn in 1975 [3]. A product assembled from separate parts follows the prices of parts and labour. A product concentrated on one chip has a high fixed cost and a low cost per copy, so it rewards large volumes.",
+    {
+     "table": {
+      "caption": "Magnavox Odyssey consoles sold by calendar year, as reported in the sales account summarised in [3]",
+      "head": [
+       "Year",
+       "Units sold",
+       "Share of total"
+      ],
+      "rows": [
+       [
+        "1972",
+        "69,000",
+        "19%"
+       ],
+       [
+        "1973",
+        "89,000",
+        "24%"
+       ],
+       [
+        "1974",
+        "129,000",
+        "35%"
+       ],
+       [
+        "1975",
+        "80,000",
+        "22%"
+       ],
+       [
+        "Total",
+        "367,000",
+        "100%"
+       ]
+      ]
+     }
+    },
+    "Baer himself gave a total nearer 350,000 [3]. By either figure, the Odyssey was neither a failure nor a mass phenomenon. Its more lasting product was legal. Bushnell had seen the machine demonstrated in May 1972, before Pong was made. Magnavox sued Atari and others in 1974, Atari settled in June 1976 for 1.5 million dollars, and in early 1977 Judge John Grady described Baer's patent as \"the pioneering patent of the video game art\" [3]. Over about two decades Sanders and Magnavox won or settled each case and recovered more than 100 million dollars [3]. A console that sold a few hundred thousand units therefore earned much of its return as intellectual property."
+   ]
+  },
+  {
+   "heading": "Graphics as a separate computing problem",
+   "blocks": [
+    "Programmable consoles replaced hard-wired games in the later 1970s, and the display again set the terms. A television picture is drawn line by line on a fixed schedule. A cheap general-purpose processor could not calculate every picture element in time, so designers added circuits for that one task. The Atari 2600 of 1977 used a dedicated television interface chip. Namco's Galaxian arcade hardware of 1979 handled coloured moving objects and tiled backgrounds in circuitry [5]. The division of labour between a flexible central processor and a specialised graphics unit was thus established by the requirements of games and television timing well before three-dimensional graphics became common.",
+    "Three-dimensional drawing enlarged the task. Each object is described by points in space. Every point must be multiplied by a matrix to place it relative to the viewer, and each visible triangle must be filled with shaded and textured picture elements. In 1981 Jim Clark and Marc Hannah at Stanford produced the Geometry Engine, a chip that performed about six million operations a second and was later used in Silicon Graphics workstations [5]. During the 1990s similar functions moved to arcade boards, consoles and then to personal computer cards. Nvidia marketed its GeForce 256 of 1999 as the first graphics processing unit because it combined geometry, lighting and drawing on one chip [5]. The claim depends on the definition. The abbreviation was in use earlier, Sony's use of it for the first PlayStation in 1994 is reported with different expansions, and hardware for geometry had already appeared in arcades and in the Nintendo 64 [5].",
+    "The important property of this work is independence. The colour of one picture element seldom depends on the one beside it, so thousands can be processed at once. A central processor devotes much of its area to finishing a single sequence of instructions quickly. A graphics processor devotes more of it to arithmetic units that execute the same operations on many data items. As the units became programmable in the early 2000s, researchers disguised scientific calculations as pictures in order to use them. Nvidia's CUDA system of 2007 made the disguise unnecessary and was the first widely adopted model for general programming of graphics processors [5]. Game buyers had in effect paid for the development of a parallel computer, a consequence taken up in the chapter on supercomputing and artificial intelligence."
+   ]
+  },
+  {
+   "heading": "Windows and the economics of a platform",
+   "blocks": [
+    "Graphical interfaces became normal through a different mechanism. Microsoft's MS-DOS of 1981 required typed commands. In 1985 the company began to ship Windows, at first a graphical shell running on top of MS-DOS, and in 1995 it introduced Windows 95, which a United States court later said \"enjoyed unprecedented popularity with consumers\" [6]. The ideas of windows, icons and pointing had been developed earlier, by Douglas Engelbart's group and at Xerox PARC, as the previous chapter explains. What requires explanation here is not invention but concentration. Why did one supplier's version become nearly universal?",
+    "The best documented answer is in the findings of fact issued in November 1999 by Judge Thomas Penfield Jackson in the federal antitrust case against Microsoft. The court found that the company's share of operating systems for Intel-compatible personal computers had been above 90 percent in every year of the previous decade and at least 95 percent in the last couple of years. Even if Apple's system were included, the share was well above 80 percent [6].",
+    "The court explained this share by what it called the applications barrier to entry. Users want a system for which many programs exist. Developers face high fixed costs and very low costs per copy, so they write first for the system with the most users. Each decision reinforces the other. Windows supported more than 70,000 applications. IBM spent tens of millions of dollars attracting developers to OS/2 Warp, which at its peak ran about 2,500 applications and had 10 percent of the market, and in 1996 it stopped trying to compete for them. Apple's system had more than 12,000 applications, and the court thought even that number insufficient to offer most users a practical substitute [6].",
+    {
+     "eq": "C(n) = F / n + c",
+     "where": "C is the average cost per copy, F the fixed cost of development, n the number of copies sold and c the small cost of making and supporting one more copy"
+    },
+    "A simple example shows the force of the argument. Suppose that adapting a program to a second operating system costs 1 million dollars. If the potential market is 50 million users and 2 percent buy the program, there are one million sales and the adaptation costs 1 dollar a copy. If the second system has only 2 million users, the same proportion yields 40,000 sales and a cost of 25 dollars a copy. The numbers are invented, but the asymmetry is real, and it does not depend on which operating system is technically better.",
+    "It is important to separate this structural point from the legal one. Network effects are not unlawful, and the case turned on what Microsoft did to protect its position. In the longer run, the barrier was not overcome by a better desktop system. It was bypassed when a new class of device, the phone, was adopted by users who had not already invested in desktop software. The same mechanism then operated in the new market. By the first quarter of 2018 Android accounted for 85.9 percent of smartphones sold and Apple's iOS for 14.1 percent, with other systems negligible [10]."
+   ]
+  },
+  {
+   "heading": "The design of the first ARM processor",
+   "blocks": [
+    "The processor that made most of those phones possible was designed for a desktop computer. Acorn Computers in Cambridge had grown from a few tens of people to about 400 in a couple of years on the sales of the BBC Micro, and in the early 1980s needed a successor. Steve Furber's oral history for the Computer History Museum gives an unusually clear account of the reasoning [7]. The team examined the 16-bit processors on sale, including the Motorola 68000 and the National Semiconductor 32016, and found two faults. They responded to interrupts more slowly than the simple 6502 used in the BBC Micro, and they could not use the full bandwidth of ordinary memory. Since memory was the main cost in a small computer, a processor that left part of its capacity idle wasted the most expensive component.",
+    "Early in 1983 the group read papers on the RISC project at Berkeley and the MIPS project at Stanford. Reduced instruction set computing held that compiled programs mostly used a few simple operations, and that the silicon spent on complicated ones was better used elsewhere. Sophie Wilson began drafting instruction sets, drawing also on experience of writing Acorn's BASIC interpreters. Furber stressed that the academic result mattered as much for its organisation as for its architecture: competitive processors had been produced by \"a class of graduate students for a year\" [7]. In October 1983 the pair visited the group in Phoenix, Arizona, that was designing a successor to the 6502, and found a small team in a suburban bungalow. They returned convinced that Acorn could do the same.",
+    "Furber was responsible for the microarchitecture, a three-stage pipeline in which one instruction is fetched while the previous one is decoded and the one before that is executed. The reference model occupied about 850 lines of BBC BASIC. Three chip designers worked directly on the processor. Finished silicon arrived from VLSI Technology on 26 April 1985, about 18 months after serious work started, and was running BASIC the same afternoon once some faults on the test board had been corrected [7]. The popular statement that the chip worked the first time is accurate for the processor, though not for every part of the apparatus around it.",
+    "The bandwidth argument can be checked with simple numbers. A 32-bit processor moves four bytes per transfer. At the 8 megahertz of the version used in Acorn's Archimedes, one transfer per cycle would amount to 32 megabytes a second, twice the figure for a 16-bit path at the same rate. The designers also exposed a little information about the next address, so that the memory could use a faster mode when addresses followed in sequence. According to Furber this added about 50 percent to the usable bandwidth for perhaps half a dozen logic gates and one pin. He thought it too obvious to patent, and later wondered whether that had been a mistake [7].",
+    "The low power consumption is often described as an accident. Furber's account is more precise: he calls the property to some degree serendipitous, but \"not accidental\" [7]. Cost was the reason. A cheap plastic package could dissipate about one watt, and a hotter chip would have needed an expensive ceramic one. The design tools predicted power poorly, so the team used very conservative margins. The result consumed less than a tenth of a watt [7]. Simplicity contributed too. The ARM2 contained about 30,000 transistors, against about 68,000 in the Motorola 68000 [8]. Nobody was designing for a phone, but a strict cost limit had produced a small, cool processor."
+   ]
+  },
+  {
+   "heading": "Selling designs instead of chips",
+   "blocks": [
+    "Technical merit did not make the processor a standard. Acorn sold mainly to British education, a market whose size was fixed by government spending, and by the late 1980s it was struggling to pay for continued development. In 1990 Apple wished to use the ARM in its Newton handheld but was reluctant to depend on a competitor. The result was a joint venture, Advanced RISC Machines, in operation by the end of that year [7].",
+    "Furber had already drafted business plans for a separate company, and he explains why none worked. The advantage of the ARM was that it occupied a small part of a chip. A royalty on a small part is itself small, so enormous volumes would be needed, and royalties arrive only after a customer's product has been designed, manufactured and sold. Robin Saxby, who was recruited to lead the company, changed the arrangement by charging a substantial licence fee at the start, with royalties to follow [7]. The fee financed the years before royalties became significant.",
+    "The model suited the system on a chip, in which one piece of silicon contains processor cores, graphics, memory controllers and communications circuits. A phone maker or chip company could buy a processor design, combine it with its own circuits and choose its own manufacturer. By 2005 about 98 percent of mobile phones sold contained at least one ARM processor, and in 2010 licensees reported shipping 6.1 billion chips [8]. By 2013 production was about 10 billion a year [8]. Such figures count processor chips, not people or devices, since one phone may contain several.",
+    "It is therefore incomplete to say that ARM succeeded because reduced instruction sets are inherently superior. Other RISC designs of the 1980s and 1990s were fast and well engineered, yet mostly remained in workstations and servers. Intel's more complicated instruction set survived in personal computers, protected by the software barrier described above. ARM entered a market where no such barrier existed, with a design that others could embed, and accumulated its own software base there. The architecture, the licence and the timing are difficult to separate."
+   ]
+  },
+  {
+   "heading": "Dennard scaling and the power wall",
+   "blocks": [
+    "For about three decades the industry enjoyed an unusual bargain. In 1974 Robert Dennard and colleagues at IBM showed that if every dimension of a field-effect transistor is reduced by the same factor, and the voltage is reduced with it, the electric field inside the device stays constant. The transistor becomes faster, and its power falls in proportion to its area [9]. The relation that governs this is the expression for switching power.",
+    {
+     "eq": "P = C × V² × f",
+     "where": "P is the dynamic power of a switching circuit in watts, C the capacitance switched per cycle in farads, V the supply voltage and f the clock frequency in hertz"
+    },
+    "Consider one generation in which lengths shrink to 0.7 of their former value. Capacitance and voltage also fall to 0.7, and the clock can run about 1.43 times faster. Power per transistor becomes 0.7 × 0.49 × 1.43, or about 0.49 of its earlier value. The area is also 0.49 of its earlier value. Power per unit area is unchanged, so a chip of the same size can hold twice as many transistors, run them over 40 percent faster and become no hotter.",
+    "The bargain failed around 2005 to 2007. A transistor needs a certain threshold voltage to turn off properly, and leakage grows steeply as the threshold is lowered. Voltages therefore could not continue to fall in step with dimensions. Repeat the calculation with voltage held constant: power per transistor becomes 0.7 × 1 × 1.43, or about 1.0, while the area still falls to 0.49. Power density doubles in one generation. Clock frequencies stopped rising at their former rate, Intel cancelled two planned processors in 2004, and manufacturers turned to several cores on one chip [9]. Even then, not every part of a chip could always run at full speed, a condition known as dark silicon.",
+    "This change altered the relative position of computer types. Phones had always worked under a strict power limit, because a sealed object held in the hand can shed only a few watts and its battery holds a small fixed store of energy. After 2005 laptops, desktops and data centres faced a comparable limit. The equation also shows the available remedy. If the frequency is halved and the voltage can be lowered by 20 percent, power falls to 0.5 × 0.64, or 0.32 of its earlier value. The task takes twice as long but uses 0.64 of the energy. Several slow cores, or a specialised circuit, can therefore do more work per joule than one fast core. Techniques first forced on portable equipment became general principles of processor design.",
+    "The devices built on this basis spread very fast. IBM's Simon of the early 1990s, usually named as one of the first commercial smartphones, preceded the mass market by more than a decade [10]. After Apple's iPhone, thin devices with large capacitive touchscreens replaced most physical keyboards. Shipments of smartphones rose from 725 million in 2012 to more than 1 billion in 2013, when they became the majority of mobile phones shipped, and then levelled off, with 1.54 billion in 2019 [10]."
+   ]
+  },
+  {
+   "heading": "Embedded control and the invisible majority",
+   "blocks": [
+    "An embedded system is a computer that forms part of a larger machine and performs a fixed function in it. The Autonetics D-17 of 1961, which guided the Minuteman missile, is cited as an early example made in quantity. Its successor for Minuteman II, in 1966, was the first large-volume use of integrated circuits [11]. Military demand therefore helped to pay for the components that later became cheap enough for appliances. By the early 1980s memory and input-output circuits could be placed on the same chip as the processor, creating the microcontroller [11].",
+    "The replacement of springs, cams and relays by such chips was not simply modernisation. It changed where design effort was spent. A single low-cost controller can substitute for many separate parts, and one circuit can serve several products with different programs [11]. The manufacturer exchanges a cost repeated in every unit for a largely fixed cost of software. As in the case of the Pong chip, the exchange pays when volumes are high.",
+    "Embedded software also has a different idea of correctness. A car engine at 6,000 revolutions a minute turns 100 times a second, or through one degree in about 28 microseconds. An ignition command that is right but arrives a millisecond late is wrong by 36 degrees of rotation. Systems of this type have real-time constraints: the time of an answer is part of its specification. They may also have to run for years without attention. Designers avoid moving parts and use devices such as the watchdog timer, a circuit that restarts the system unless the software regularly reports that it is still working [11]. The interactive programmers of 1962 had faced deadlines set by human perception. Embedded programmers face deadlines set by machinery.",
+    "How large is this hidden population? A widely repeated estimate, dating from 2009, is that 98 percent of all microprocessors made go into embedded systems [11]. The direction is certainly right, but the figure is old, its method is seldom described, and it depends on whether a phone or a disk drive counts as one computer or several. It should be quoted as an order of magnitude and not as a measurement."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: did computers raise productivity?",
+   "blocks": [
+    "Computers visibly changed offices, factories, laboratories and banks. Whether they made whole economies more productive has been debated since the 1980s, when heavy investment in computing coincided with slow growth in output per hour. This was called the productivity paradox. Figures from the United States Bureau of Labor Statistics show why neither optimists nor sceptics have won the argument [12].",
+    {
+     "table": {
+      "caption": "Average annual growth of labour productivity, United States private nonfarm business sector, percent [12]",
+      "head": [
+       "Period",
+       "Growth per year",
+       "Computing context"
+      ],
+      "rows": [
+       [
+        "1960–73",
+        "3.0",
+        "Mainframes in large organisations"
+       ],
+       [
+        "1973–81",
+        "1.1",
+        "Minicomputers, first microprocessors"
+       ],
+       [
+        "1981–97",
+        "1.7",
+        "Personal computers spread through offices"
+       ],
+       [
+        "1997–2005",
+        "3.3",
+        "Networks and falling hardware prices"
+       ],
+       [
+        "2005–18",
+        "1.4",
+        "Smartphones and cloud services"
+       ]
+      ]
+     }
+    },
+    "The fastest growth came between 1997 and 2005, long after computers became common, and it was followed by a slowdown during precisely the years in which smartphones spread. Compounded, 3.3 percent for eight years raises output per hour by about 30 percent. At 1.4 percent, thirteen years were needed to gain about 20 percent. One interpretation is delay: a general-purpose technology pays only when firms reorganise around it, so the gains of the late 1990s were the harvest of earlier investment. Another, associated with Robert Gordon and John Fernald, holds that the burst was the exception and that information technology does not match electricity or the internal combustion engine in its effects [12].",
+    "A third possibility is that statistics miss the benefits, since free services and better quality are hard to price. The Bureau's review reports that mismeasurement of information technology is sizeable, but finds no evidence that it became worse after the early 2000s, so it cannot easily explain the slowdown [12]. The review also shows how concentrated the change was. The industry making computers and electronic products accounted by itself for about 31 percent of the slowdown in multifactor productivity, the part of growth not explained by labour or capital [12]. That fits the engineering history given above: the easy gains of transistor scaling ended at about the same time. Correlation of dates is not proof, however, and the slowdown occurred in dozens of countries regardless of how much they used information technology [12].",
+    "Similar caution is needed with the \"firsts\" that organise popular accounts. The first console was not a computer, the first graphics processor depends on a marketing definition, and Simon was given its place in the sequence largely in retrospect. Memories recorded decades later, including Furber's, are valuable on motives but are weaker on dates and proportions. Business records and court findings are more precise, but were produced for a purpose. The firmest conclusion is structural. Computing left the machine room when interaction, volume, software and power consumption each crossed a threshold, and those thresholds were crossed at different times by different groups of people."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Real-time constraint",
+   "def": "A requirement that a computation finish before a stated deadline, so that a late result counts as a failure even if its value is correct."
+  },
+  {
+   "term": "Network effect",
+   "def": "The tendency of a product to become more valuable to each user as the number of users, or of complementary products, increases."
+  },
+  {
+   "term": "Applications barrier to entry",
+   "def": "The disadvantage faced by a new operating system because users want existing programs and developers want existing users."
+  },
+  {
+   "term": "Reduced instruction set computer (RISC)",
+   "def": "A processor design that uses simple, regular instructions suited to pipelining and to the code that compilers actually generate."
+  },
+  {
+   "term": "Memory bandwidth",
+   "def": "The quantity of data that can be moved between processor and memory in a given time, usually stated in bytes per second."
+  },
+  {
+   "term": "System on a chip",
+   "def": "An integrated circuit that combines processor cores with functions such as graphics, memory control and communications."
+  },
+  {
+   "term": "Dennard scaling",
+   "def": "The rule that shrinking a transistor's dimensions and voltage together keeps its power per unit area constant."
+  },
+  {
+   "term": "Embedded system",
+   "def": "A computer built into a larger device in order to perform a particular function within it."
+  },
+  {
+   "term": "Multifactor productivity",
+   "def": "The part of output growth that is not accounted for by increases in labour and capital."
+  }
+ ],
+ "check": [
+  {
+   "q": "According to Monnens and Goldberg, what mainly limited the early spread of Spacewar?",
+   "a": "The small number of computers with suitable interactive displays",
+   "wrong": [
+    "Patent claims made by Digital Equipment Corporation",
+    "A refusal by MIT to share the source code",
+    "The absence of programmers outside MIT"
+   ],
+   "why": "Few PDP-1s had displays, and wider diffusion followed the growth of display terminals after 1967."
+  },
+  {
+   "q": "Why did the first ARM processor use so little power?",
+   "a": "A cost target required a cheap plastic package, and the team used very cautious margins",
+   "wrong": [
+    "It was designed from the start for mobile phones",
+    "It used a new type of transistor invented by Acorn",
+    "Its clock was limited to a few kilohertz"
+   ],
+   "why": "Furber says the package limit was about one watt and that imprecise tools led the team to stay far below it."
+  },
+  {
+   "q": "In one generation with lengths scaled by 0.7, what happens to power density if voltage cannot be reduced and frequency still rises by 1.43?",
+   "a": "It approximately doubles",
+   "wrong": [
+    "It stays constant",
+    "It falls by about half",
+    "It rises about tenfold"
+   ],
+   "why": "Power per transistor stays about the same while its area falls to 0.49, so power per unit area rises by a factor of about 2."
+  },
+  {
+   "q": "What did the court mean by the applications barrier to entry?",
+   "a": "Users prefer systems with many programs, while developers prefer systems with many users",
+   "wrong": [
+    "Microsoft charged developers a fee for every program",
+    "Intel processors could physically run only Windows",
+    "Rival systems were forbidden by copyright law"
+   ],
+   "why": "The findings of fact describe a self-reinforcing cycle that made it too costly for a rival to attract enough software."
+  }
+ ],
+ "discussion": [
+  "Did the ARM architecture succeed chiefly because of its engineering, its licensing model or the absence of an established software base in phones, and what evidence could separate these explanations?",
+  "Is it useful to call a hard-wired game such as Pong part of the history of computing, or does that obscure what a computer is?",
+  "If national statistics do not show a clear productivity gain from smartphones, should we doubt the gain, the statistics or the concept of productivity?"
+ ],
+ "sources": [
+  {
+   "title": "Space Odyssey: The Long Journey of Spacewar! from MIT to Computer Labs Around the World",
+   "publisher": "Devin Monnens and Martin Goldberg, Kinephanos",
+   "url": "https://www.kinephanos.ca/2015/space-odyssey-the-long-journey-of-spacewar-from-mit-to-computer-labs-around-the-world/"
+  },
+  {
+   "title": "PDP-1",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/PDP-1"
+  },
+  {
+   "title": "Magnavox Odyssey",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Magnavox_Odyssey"
+  },
+  {
+   "title": "Pong",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pong"
+  },
+  {
+   "title": "Graphics processing unit",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Graphics_processing_unit"
+  },
+  {
+   "title": "United States v. Microsoft Corporation: Findings of Fact (5 November 1999)",
+   "publisher": "United States Department of Justice",
+   "url": "https://www.justice.gov/atr/cases/f3800/msjudge.pdf"
+  },
+  {
+   "title": "Oral History of Steve Furber (interview by Doug Fairbairn, 2012)",
+   "publisher": "Computer History Museum",
+   "url": "https://archive.computerhistory.org/resources/access/text/2012/05/102746196-05-01-acc.pdf"
+  },
+  {
+   "title": "ARM architecture family",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/ARM_architecture_family"
+  },
+  {
+   "title": "Dennard scaling",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dennard_scaling"
+  },
+  {
+   "title": "Smartphone",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Smartphone"
+  },
+  {
+   "title": "Embedded system",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Embedded_system"
+  },
+  {
+   "title": "The U.S. productivity slowdown: an economy-wide and industry-level analysis",
+   "publisher": "Monthly Labor Review, U.S. Bureau of Labor Statistics",
+   "url": "https://www.bls.gov/opub/mlr/2021/article/the-us-productivity-slowdown-the-economy-wide-and-industry-level-analysis.htm"
+  }
+ ]
+}

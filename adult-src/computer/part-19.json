@@ -1,0 +1,318 @@
+{
+ "n": 19,
+ "title": "Scale as a Method: Supercomputing, Simulation and Machine Learning",
+ "when": "1950 – 2026",
+ "abstract": "Supercomputers and artificial intelligence are usually treated as separate subjects. This chapter considers them together, because both came to depend on performing very large numbers of similar arithmetic operations in parallel. It first follows supercomputer architecture from the CDC 6600 and the Cray-1 to exascale machines, showing why data movement, sequential code and electrical power limit performance more than arithmetic does. Figures from the November 2026 TOP500 list show machines that reach most of their theoretical speed on one benchmark and about one percent of that result on another. It then examines Turing's imitation game, the uneven funding of artificial intelligence, the search-based success of Deep Blue and the learning-based success of AlexNet, AlphaFold and large language models. The final sections consider why such models make confident errors, what is meant by understanding, and whether historians should speak of \"AI winters\" at all.",
+ "sections": [
+  {
+   "heading": "Parallelism before the microchip: the CDC 6600",
+   "blocks": [
+    "A supercomputer is not defined by a fixed speed. The word describes the machines that are, at a given time, among the fastest available for scientific calculation. The CDC 6600, designed by Seymour Cray at Control Data Corporation and released in September 1964, is commonly regarded as the first commercially successful example. It was about three times faster than IBM's 7030 Stretch and remained the fastest computer until 1969. It cost about 2.37 million dollars at launch and more than 100 were sold [1].",
+    "Its clock ran at 10 megahertz. Neither that rate nor its circuits alone explain its lead. The central processor contained ten functional units, including two for floating-point multiplication, one for addition and one for division, which could work on different instructions at the same time. A multiplication took 10 clock cycles and a division 29, so a machine that waited for each result before starting the next would have spent most of its time idle [1]. Input, output and much of the operating system were delegated to ten small peripheral processors. They were in fact ten sets of registers and memories that shared one set of processing hardware in rotation [1].",
+    "This arrangement introduced two ideas that persist. The first is that speed comes from overlap: several operations are in progress at once, provided that none needs the unfinished result of another. The second is the difference between what the hardware can do and what ordinary programs obtain. The 6600 could reach about 3 million floating-point operations a second, but the figure given for typical FORTRAN programs late in its life is nearer 0.5 million [1]. A factor of six between advertised and usual performance is not a sign of dishonesty. It shows how difficult it is to find enough independent work.",
+    "The machine also has a place in business folklore. In August 1963 IBM's chief executive, Thomas Watson Jr., wrote a memorandum asking how a small team had taken the lead from his company, and Cray is reported to have remarked that Watson had answered his own question [1]. The anecdote is often used to prove that small teams are superior. A more cautious reading is that a small group with one demanding type of customer could ignore requirements that IBM could not, such as compatibility across a product range and support for commercial data processing."
+   ]
+  },
+  {
+   "heading": "Vectors, memory and Amdahl's law",
+   "blocks": [
+    "Cray's next celebrated design, the Cray-1 of the mid-1970s, attacked a different source of delay. Scientific programs often apply one operation to long lists of numbers, called vectors. An ordinary processor fetches and decodes a separate instruction for each element. A vector processor issues one instruction for the whole list and passes elements through an arithmetic unit in succession, like items on an assembly line. The Cray-1 had eight vector registers, each holding 64 numbers of 64 bits, and a clock of 80 megahertz. Because an addition and a multiplication could be completed in each cycle, its peak rate was 160 million floating-point operations a second [2].",
+    "The registers were the critical choice. A competing machine, Control Data's STAR-100, took vectors directly from memory and returned the results there. The weakness of that method can be seen with the common operation of multiplying a list by a constant and adding a second list. Each pair of arithmetic operations needs two numbers to be read and one to be written. To sustain 160 million operations a second from memory, the machine would have had to move 240 million words a second. The Cray-1's memory could supply at most 80 million [2]. If every operand came from memory, the speed would have fallen to about 53 million operations a second. Keeping intermediate results in registers, and passing the output of one unit straight to another, a technique that Cray called chaining, reduced this traffic.",
+    "The STAR also performed poorly on calculations that were not vectors. That proved decisive because of a relation associated with Gene Amdahl.",
+    {
+     "eq": "S = 1 / ((1 − p) + p / N)",
+     "where": "S is the overall speed-up, p the fraction of the original running time that can be accelerated, and N the factor by which that fraction is accelerated"
+    },
+    "Suppose that 90 percent of a program can be made ten times faster. The speed-up is 1 / (0.1 + 0.09), or about 5.3, and not 10. If the accelerated part were made infinitely fast, the total could only become 10 times faster, because the remaining tenth is unchanged. Cray therefore insisted on good performance for ordinary single-number instructions as well as for vectors. More than 80 Cray-1 machines were sold, at prices of roughly 5 to 8 million dollars [2].",
+    "Physical form followed from the same concern with delay. The cycle time was 12.5 nanoseconds, during which light itself travels only 3.75 metres and a signal in a cable rather less. The cabinet was curved so that the most time-critical connections lay on the shorter inner side, and cables were cut to exact lengths. The processor consumed about 115 kilowatts, and heat was removed by liquid Freon flowing through pipes in the frame [2]. By the 1970s, therefore, the design of the fastest computers was already a problem in geometry and refrigeration as much as in logic."
+   ]
+  },
+  {
+   "heading": "Measuring the fastest: what a benchmark leaves out",
+   "blocks": [
+    "Comparison requires a common task. Since 1993 the TOP500 list has ranked systems by their speed in solving a dense system of linear equations, using a program known as High-Performance LINPACK. The work is known in advance.",
+    {
+     "eq": "W = (2/3) n³ + 2n²",
+     "where": "W is the number of floating-point operations credited for solving a dense system of n equations in n unknowns"
+    },
+    "A system of ten million equations needs about 6.7 × 10²⁰ operations. At 1.8 × 10¹⁸ operations a second it would take a little over six minutes. The matrix holds 10¹⁴ numbers and at 8 bytes each fills 800 terabytes. The arithmetic grows as the cube of n while the data grow as the square, so on very large problems the processors have plenty to do with each number they receive. This is the reason that machines perform so well on the test. It is also the main objection to it, since many scientific programs do little arithmetic on each number and spend most of their time waiting for data. Critics, including Jack Dongarra, who is closely associated with the benchmark, have noted that it emphasises processor speed and gives too little weight to memory and communication [4].",
+    "A second test, High-Performance Conjugate Gradients or HPCG, was proposed to represent such programs. The difference between the two results is dramatic.",
+    {
+     "table": {
+      "caption": "The five leading systems in the TOP500 list of November 2026; Rmax is measured and Rpeak theoretical speed in petaflops, efficiency and energy ratios calculated from the listed values [3]",
+      "head": [
+       "System",
+       "Country",
+       "Rmax",
+       "Rpeak",
+       "Rmax as % of peak",
+       "Power, MW",
+       "Gigaflops per watt"
+      ],
+      "rows": [
+       [
+        "LineShine",
+        "China",
+        "2,198",
+        "2,736",
+        "80",
+        "42.2",
+        "52"
+       ],
+       [
+        "El Capitan",
+        "United States",
+        "1,809",
+        "2,821",
+        "64",
+        "29.7",
+        "61"
+       ],
+       [
+        "Frontier",
+        "United States",
+        "1,353",
+        "2,056",
+        "66",
+        "24.6",
+        "55"
+       ],
+       [
+        "Aurora",
+        "United States",
+        "1,012",
+        "1,980",
+        "51",
+        "38.7",
+        "26"
+       ],
+       [
+        "JUPITER Booster",
+        "Germany",
+        "1,000",
+        "1,226",
+        "82",
+        "15.8",
+        "63"
+       ]
+      ]
+     }
+    },
+    "On HPCG, LineShine reached 22.0 petaflops and El Capitan 17.4, the two best results [3]. In each case that is about 1 percent of the LINPACK figure. Neither number is the true speed. A dense matrix calculation will run near the first, a program with irregular access to memory may run nearer the second, and most lie between. The statement that a computer performs a quintillion calculations a second is meaningful only when the calculation is specified.",
+    "Exascale, a rate of 10¹⁸ operations a second, was officially passed on this list by Frontier in 2022. The table shows that five systems had reached that level by late 2026, and that power has become a defining constraint. El Capitan's 61 billion operations per joule can be compared with the Cray-1, whose peak of 160 million a second for 115 kilowatts amounts to about 1,400 operations per joule. The improvement is about 40 million-fold. Even so, the largest system in the table draws more than 40 megawatts. Inclusion is also voluntary, since an owner must run the test and submit the result, so the list describes declared computers and not necessarily all that exist.",
+    "Amdahl's law becomes severe at this scale. Suppose that a program is divided among one million processing elements. To obtain even half of the ideal speed, the part that cannot be divided must be no more than about one millionth of the work. Few real problems satisfy that condition if their size is fixed. Large machines are therefore normally used to solve larger problems, not to solve the same problem in less time. A finer grid or a bigger matrix adds divisible work and makes the undivided remainder relatively smaller. This is why the LINPACK rules allow the operator to choose n, and why the published speeds refer to the largest problem that the machine ran [4]."
+   ]
+  },
+  {
+   "heading": "Simulation as a third way of knowing",
+   "blocks": [
+    "What are such machines for? Their characteristic use is numerical simulation, in which equations describing a system are applied repeatedly to a grid of points. Weather prediction is the classic case. In March 1950 five meteorologists, Jule Charney, Ragnar Fjørtoft, John Freeman, George Platzman and Joseph Smagorinsky, began work with ENIAC at Aberdeen, Maryland. The work continued for 33 days and nights [5].",
+    "Their model represented the atmosphere over North America and adjoining regions by a grid of 19 by 16 points, separated by as much as 736 kilometres. A single equation described the movement of rotation in the air at a middle level of the atmosphere. ENIAC could hold only ten numbers in its electronic store, so intermediate results were punched on cards, about 100,000 of them in the month. A forecast for 24 hours took about 24 hours to compute [5]. Charney regarded this as a purely technological problem, and reported that two years later the computer at the Institute for Advanced Study produced the same prediction in five minutes. When Peter Lynch repeated the calculation on a laptop for his study of 2008, the central part took about 0.03 seconds, nearly three million times less [5].",
+    "The success was scientific as well as technical. Of the four forecasts, three were significantly better than the assumption that the weather would remain unchanged, and one was about the same [5]. An earlier attempt by Lewis Fry Richardson had failed because of the mathematics, not only because he calculated by hand. The full equations permit fast gravity waves that ruin a crude calculation. Charney had derived a simplified set in which those waves do not appear, which also allowed longer time steps [5]. A faster computer applied to Richardson's method would have produced wrong results sooner.",
+    "Resolution is expensive. If the spacing between points is halved in both horizontal directions, there are four times as many points, and stability usually requires the time step to be halved too. The work increases eightfold. If vertical layers are also doubled it rises sixteenfold. A thousandfold increase in computing speed therefore permits a grid only about 5.6 to 10 times finer. That is why improvements in forecasting have been steady and not spectacular, and why better observations and better mathematics have mattered as much as speed. A simulation is evidence of a particular kind. It shows what follows from a set of assumptions, and its authority depends on comparison with observation."
+   ]
+  },
+  {
+   "heading": "Turing's substitute for a question",
+   "blocks": [
+    "The second line of development began with a question of definition. In his paper of 1950 Alan Turing proposed to replace the question whether machines can think, which he considered \"too meaningless to deserve discussion\", with a test of behaviour. An interrogator exchanges written messages with a person and a machine and tries to tell them apart [6]. He predicted that in about fifty years computers with a storage capacity of about 10⁹ would play so well that an average interrogator would have no more than a 70 percent chance of making the correct identification after five minutes [6].",
+    "The prediction is more limited than is often supposed. It concerns a short conversation and an average judge, and it does not claim that success would prove consciousness. The end of the paper is equally important. Instead of writing the knowledge of an adult into a program, Turing suggested building a \"child programme\" and educating it. He compared random changes in its structure to mutations, and discussed the use of rewards and punishments, noting that they could be only a part of the process [6]. The two approaches later called symbolic programming and machine learning can both find an ancestor in this text.",
+    "Turing also answered a series of objections. One came from Ada Lovelace's remark that the Analytical Engine could not originate anything and could do only what it was ordered to do. He replied that machines often took him by surprise, since the consequences of instructions are not obvious to the person who gives them, and he connected the deeper form of the objection with learning [6]. The exchange remains relevant. A learned model does only what its arithmetic determines, yet its designers cannot say in advance, or always explain afterwards, how it will respond to a given input.",
+    "Artificial intelligence received its name in connection with a summer workshop at Dartmouth College in 1956, and for three decades the symbolic approach predominated. Its assumption was that intelligent behaviour could be produced by manipulating symbols according to explicit rules. This worked best where the rules were already known and the world was closed, as in algebra, logic and games. It worked much less well for recognising objects or understanding speech, tasks which people perform easily but cannot describe."
+   ]
+  },
+  {
+   "heading": "Were there AI winters?",
+   "blocks": [
+    "The conventional history contains two cold periods. In 1966 a committee on automatic language processing concluded that machine translation was slower, less accurate and more expensive than human work, and American support ended after about 20 million dollars had been spent. In 1973 Sir James Lighthill criticised the field's unfulfilled objectives for the British government, and most British programmes were closed. Defence funding in the United States was reduced in 1973 and 1974 [7]. A recovery followed in the 1980s, when companies bought expert systems, programs that applied hundreds or thousands of rules obtained from specialists. By 1985 corporations were spending more than a billion dollars a year on artificial intelligence. In 1987 the market for specialised LISP computers, worth about half a billion dollars, was destroyed within a year by cheaper general-purpose workstations [7].",
+    "The failures of the expert systems were informative. They could be valuable within narrow limits: Digital Equipment Corporation is reported to have saved about 40 million dollars with one that configured computer orders. But they were costly to maintain, could not learn, and gave absurd answers to cases outside their rules [7]. Adding a rule to repair one error could create another. The difficulty lay less in the speed of the machine than in the impossibility of listing every relevant exception in advance.",
+    "The metaphor of winter has nevertheless been challenged. The historian Thomas Haigh argues that there was no winter in the 1970s. He notes that membership of the main American professional group for the subject grew from 1,241 in 1973 to about 3,500 by the middle of 1978 [7]. On his reading, the loss of a few large contracts has been mistaken for the decline of a field that was spreading to more universities. The disagreement is partly about evidence. Funding by one agency, the number of researchers, company revenues and newspaper attention are different quantities and need not move together. It is also about perspective, since the leaders of well-funded laboratories, who wrote many early accounts, experienced the cuts most sharply.",
+    "The point has practical importance. If the history is a cycle of enthusiasm and collapse, present investment should be expected to collapse as well. If it is a history of uneven but continuous growth, the comparison is weak. Neither version permits a reliable forecast."
+   ]
+  },
+  {
+   "heading": "Search and learning: from Deep Blue to AlexNet",
+   "blocks": [
+    "Two celebrated results show how the balance changed. In May 1997 IBM's Deep Blue defeated the world chess champion, Garry Kasparov, by 3.5 points to 2.5, after losing to him by 4 to 2 in February 1996. The machine combined 30 general-purpose processors with 480 chips designed solely for chess, and examined about 200 million positions a second. Its method of evaluating a position had about 8,000 parts, many written for special situations, with weights adjusted using master games [8]. Deep Blue used some statistical adjustment, but its strength came from search guided by human knowledge. It was dismantled after the match and could do nothing else. Kasparov suspected human intervention in one game, which IBM denied, and the company's refusal of a rematch left the dispute unsettled [8].",
+    "A neural network works differently. It consists of simple units arranged in layers, each of which computes a weighted sum.",
+    {
+     "eq": "y = φ(w₁x₁ + w₂x₂ + ... + wₙxₙ + b)",
+     "where": "y is the output of one unit, x the inputs, w the adjustable weights, b an adjustable constant and φ a simple nonlinear function"
+    },
+    "The knowledge of the network lies in the weights, which are found by training. The network is given an example, its answer is compared with the desired one, and each weight is altered slightly in the direction that reduces the error. The procedure for finding all these directions efficiently, working backwards from the output, is called backpropagation. The limitations of single-layer networks had been analysed in 1969 by Marvin Minsky and Seymour Papert. Networks with several layers were known to escape the criticism, but at that time nobody knew a practical way to train them. Interest revived in the mid-1980s [7].",
+    "Three ingredients were brought together in 2012 by Alex Krizhevsky, Ilya Sutskever and Geoffrey Hinton at the University of Toronto. The first was data, 1.2 million labelled photographs from the ImageNet collection. The second was a network of eight layers with about 60 million weights, later called AlexNet. The third was cheap parallel arithmetic, from two graphics cards of a type sold to game players for about 500 dollars. The network's error rate, counting an answer as correct if the right label was among its first five, was 15.3 percent, more than 10 percentage points better than the runner-up [9].",
+    "The scale of the calculation can be reconstructed. One pass through the network required about 1.43 billion operations, and training used 90 passes through the whole collection [9]. If a training step is assumed to cost three times a simple pass, the total is 3 × 1.43 × 10⁹ × 1.2 × 10⁶ × 90, or about 4.6 × 10¹⁷ operations. The two cards had a combined theoretical speed of about 3.2 × 10¹² a second, so the minimum time would be about 1.7 days. The actual time was five to six days [9], which implies that roughly 30 percent of the theoretical speed was used. The estimate is approximate, but it connects this section with the earlier ones. The matrix multiplications of a neural network, like the LINPACK test, perform a great deal of regular arithmetic on each number moved. Learning succeeded partly because it fitted the hardware that was already cheap."
+   ]
+  },
+  {
+   "heading": "Scaling, proteins and language",
+   "blocks": [
+    "After 2012 it became common to improve results by enlarging the model, the data and the computation together. A study by Jordan Hoffmann and colleagues in 2022 investigated the proper balance by training more than 400 language models. For a given amount of computation, they found, model size and quantity of text should grow in equal proportion. Their 70-billion-weight model, Chinchilla, was trained with the same computation as the earlier Gopher, which had 280 billion weights, but on about four times as much text. It performed better across a wide range of tests [10].",
+    {
+     "eq": "C ≈ k × P × T",
+     "where": "C is the computation used in training, P the number of weights, T the number of text units (tokens) processed and k a constant"
+    },
+    "The relation explains the comparison, because a quarter of the weights and four times the text leave the product unchanged. It also shows the cost of progress. If both quantities must double, computation must quadruple. An empirical rule of this kind is similar in status to Moore's law. It summarises observations within a range and gives no guarantee beyond it.",
+    "Protein structure prediction is a strong scientific success of learning. A protein is a chain of amino acids that folds into a shape on which its function depends, and determining a shape by experiment is laborious. In the blind assessment of 2020, in which predictions were compared with unpublished experimental results, DeepMind's AlphaFold 2 gave the best answer for 88 of 97 targets, with a median score of 92.4 out of 100. It had been trained on more than 170,000 known structures, and by 2022 predictions for about 200 million proteins had been published. Half of the 2024 Nobel Prize in Chemistry was awarded to Demis Hassabis and John Jumper for this work, and half to David Baker for computational protein design [11].",
+    "Its limits are equally instructive. The database gives single chains, while many proteins work in groups. Flexible regions are predicted with low confidence, and a protein that adopts several shapes is represented poorly [11]. The system depends on decades of publicly funded experiments, deposited in a common archive. And to predict a structure is not the same as to explain how a chain finds it. Success was possible because the problem had a clear input, a clear output, abundant verified examples and an independent test. Few problems outside science are so well arranged.",
+    "Large language models apply the same methods to text. Text is divided into tokens, which are words or fragments of words, and a network is trained to predict the next one. Most use an architecture called the transformer, published by Google researchers in 2017. Further training then uses examples of instructions and human judgements of answers to make the model more useful in conversation [12]. ChatGPT, released in late 2022, brought such a system to a wide public. The training objective is simple to state, but predicting the next word of a proof, a program or a legal argument rewards the model for capturing a good deal of the structure behind the words."
+   ]
+  },
+  {
+   "heading": "Confident errors and the meaning of understanding",
+   "blocks": [
+    "A system trained to continue text plausibly will sometimes continue it falsely. Outputs that are fluent but incorrect are commonly called hallucinations [12]. They are not a malfunction in the sense in which an overflow is. The same process generates true and false statements, and nothing in the basic objective separates them. Various remedies are used, including retrieval of documents, checking by other programs and estimates of uncertainty [12]. They reduce the frequency of error. None gives a general guarantee.",
+    "Assessment is difficult for a related reason. Large models are trained on such extensive collections that questions from published tests may be included, so a high mark can reflect memory. Models may also choose correct answers by exploiting superficial patterns in the wording [12]. The problem resembles that of LINPACK: a benchmark which begins as a sample of useful work becomes an object of optimisation. The history of artificial intelligence repeatedly shows a task being treated as the essence of intelligence until a machine performs it, after which the method is examined and judged to be something narrower. Chess is the clearest example.",
+    "Do such systems understand language? A survey of researchers in the field in 2022 found them almost evenly divided on whether models trained only on text could understand it in some nontrivial sense. Sceptics describe the models as recombining existing writing. Others argue that solving unfamiliar mathematical problems implies more than repetition [12]. Part of the disagreement is empirical and can be tested, by varying problems in ways that defeat memory. Part is conceptual. If understanding means the ability to use information appropriately in new situations, it is a matter of degree and can be measured. If it means conscious experience, no output on a screen will decide the matter, as Turing recognised when he replaced the question.",
+    "The two histories in this chapter meet in a practical conclusion. In simulation, the rules are known and scale reveals their consequences. In learning, the rules are unknown and scale is used to approximate them from examples. The first can be wrong because its equations are incomplete, the second because its examples are. Both can produce detailed results that look more certain than they are. In both cases credibility comes from tests that the system's designers did not control, whether tomorrow's weather, an unpublished protein structure or an unfamiliar question."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Supercomputer",
+   "def": "A computer that ranks among the fastest of its period for large scientific or engineering calculations."
+  },
+  {
+   "term": "Floating-point operation",
+   "def": "One addition, multiplication or similar step on numbers stored with a movable decimal or binary point."
+  },
+  {
+   "term": "Vector processor",
+   "def": "A processor in which one instruction applies the same operation to a whole list of numbers."
+  },
+  {
+   "term": "Amdahl's law",
+   "def": "The rule that the speed-up from accelerating part of a task is limited by the part that is not accelerated."
+  },
+  {
+   "term": "Benchmark",
+   "def": "A standard task used to compare the performance of different systems."
+  },
+  {
+   "term": "Expert system",
+   "def": "A program that draws conclusions by applying explicit rules obtained from human specialists."
+  },
+  {
+   "term": "Backpropagation",
+   "def": "An efficient method for calculating how each weight in a layered network should change to reduce its error."
+  },
+  {
+   "term": "Token",
+   "def": "A word, word fragment or symbol treated as one unit by a language model."
+  },
+  {
+   "term": "Hallucination",
+   "def": "A fluent, plausible output of a language model that is factually wrong or unsupported."
+  }
+ ],
+ "check": [
+  {
+   "q": "If 90 percent of a program can be accelerated without limit, what is the greatest overall speed-up?",
+   "a": "10 times",
+   "wrong": [
+    "90 times",
+    "9 times",
+    "There is no limit"
+   ],
+   "why": "By Amdahl's law the unaccelerated tenth of the running time remains, so the total cannot fall below one tenth."
+  },
+  {
+   "q": "Why do supercomputers score far lower on HPCG than on LINPACK?",
+   "a": "HPCG does less arithmetic for each number moved, so memory and communication limit it",
+   "wrong": [
+    "HPCG is run on only one processor",
+    "LINPACK results are theoretical and never measured",
+    "HPCG uses only whole numbers"
+   ],
+   "why": "LINPACK does a great deal of regular arithmetic per data item, while HPCG represents programs that wait mainly for data."
+  },
+  {
+   "q": "On what evidence does Thomas Haigh question an AI winter in the 1970s?",
+   "a": "Membership of the field's professional group grew strongly",
+   "wrong": [
+    "Defence funding never fell",
+    "The Lighthill report was a forgery",
+    "Expert systems were already profitable in 1970"
+   ],
+   "why": "Membership rose from 1,241 in 1973 to about 3,500 in 1978, which suggests growth despite the loss of some contracts."
+  },
+  {
+   "q": "What did the Chinchilla study conclude about training language models with a fixed amount of computation?",
+   "a": "Model size and quantity of training text should be increased in equal proportion",
+   "wrong": [
+    "Only the number of weights matters",
+    "Smaller data sets always give better results",
+    "Computation has no effect on quality"
+   ],
+   "why": "A 70-billion-weight model trained on about four times more text outperformed one with 280 billion weights using the same computation."
+  }
+ ],
+ "discussion": [
+  "Should national laboratories continue to buy machines designed to lead the LINPACK ranking, or should they be judged by performance on their own programs?",
+  "Is a simulation more like an experiment, a calculation or an argument, and what follows for the trust placed in it?",
+  "What evidence, if any, would be sufficient to show that a language model understands what it writes?"
+ ],
+ "sources": [
+  {
+   "title": "CDC 6600",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/CDC_6600"
+  },
+  {
+   "title": "Cray-1",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cray-1"
+  },
+  {
+   "title": "TOP500 List, November 2026",
+   "publisher": "TOP500 project",
+   "url": "https://www.top500.org/lists/top500/2026/11/"
+  },
+  {
+   "title": "LINPACK benchmarks",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/LINPACK_benchmarks"
+  },
+  {
+   "title": "The ENIAC Forecasts: A Re-creation (Peter Lynch, 2008)",
+   "publisher": "Bulletin of the American Meteorological Society; author's copy, University College Dublin",
+   "url": "https://maths.ucd.ie/~plynch/Publications/ENIAC-BAMS-08.pdf"
+  },
+  {
+   "title": "Computing Machinery and Intelligence (A. M. Turing, 1950)",
+   "publisher": "Mind; copy at University of Maryland, Baltimore County",
+   "url": "https://courses.cs.umbc.edu/471/papers/turing.pdf"
+  },
+  {
+   "title": "AI winter",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/AI_winter"
+  },
+  {
+   "title": "Deep Blue (chess computer)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Deep_Blue_(chess_computer)"
+  },
+  {
+   "title": "AlexNet",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/AlexNet"
+  },
+  {
+   "title": "Training Compute-Optimal Large Language Models (J. Hoffmann et al., 2022)",
+   "publisher": "arXiv",
+   "url": "https://arxiv.org/abs/2203.15556"
+  },
+  {
+   "title": "AlphaFold",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/AlphaFold"
+  },
+  {
+   "title": "Large language model",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Large_language_model"
+  }
+ ]
+}

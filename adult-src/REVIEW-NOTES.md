@@ -126,6 +126,8 @@ Reported by the writers. Nothing here has been confirmed yet.
 - computer 06 (and outline keyFact): credits Hollerith's machines with the quick 1890 population total; that rough count used a keyboard-fitted machine, not punched cards.
 - computer 07 (minor): gives series = AND as Shannon's; his paper used 0 = closed and + = series.
 - internet 01: "80 times faster" and "one word every ten minutes" rest on the Queen's message, whose sixteen hours included a long interruption (Hunt); Hunt also says Whitehouse's voltage probably worsened an existing fault.
+- computer 17: says Spacewar's code was copied widely (Monnens and Goldberg find slow spread before 1967); blames Osborne's collapse on the early announcement (disputed); Sony's 1994 "GPU" expansion is disputed.
+- computer 20: IBM's Sycamore rebuttal was 2.5 days; a 2024 estimate is about 6 seconds.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -357,3 +359,8 @@ Reported by the writers. Nothing here has been confirmed yet.
 - internet 02: Kita (2003) carries most of the historiography; the saturation formula is uncited.
 - internet 03: survivability table is the writer's own simulation (labelled); Kleinrock's 2023 statement rests on Wikipedia.
 - internet 04: Roberts and Wessler's costs come from an OCR copy; delay, throughput and availability examples are the writer's calculations; the team's feelings about credit are uncited.
+- computer 17: 53 or 55 PDP-1s (both stated).
+- computer 17-20: Wikipedia is over a third of every source list.
+- computer 18: data centre and cobalt figures rest on Wikipedia; digital divide, privacy and passwords left out.
+- computer 19: AlphaGo and the 2024 Physics Nobel left out.
+- computer 20: the "X + Y > Z" (Mosca) credit is from general knowledge: confirm.
