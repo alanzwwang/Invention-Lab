@@ -46,6 +46,8 @@ Reported by the writers. Nothing here has been confirmed yet.
 - electricity 01: says the poorest used rushlights because candles cost too much; Gilbert White says the very poor bought halfpenny candles, less economically.
 - electricity 02: Gray's line "about 800 ft"; his longest was 765 ft.
 - electricity 03: Richmann killed by ball lightning; the 1755 account describes a discharge from his roof rod.
+- telephone 05: Peter's own statement has "Kupfer" misheard as "Zucker" and the horse sentence only half received: compare with the chapter.
+- telephone 07: says Bell and Gray built on Meucci; the writer found no support.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -132,3 +134,8 @@ Reported by the writers. Nothing here has been confirmed yet.
 - electricity 01: Gas Light and Coke capital (1 million or 200,000 pounds); whaling peak (1846 or 1858); open-fire efficacy is a 1994 draft figure.
 - electricity 03: Dalibard/kite dates; insulation of the Marly rod (silk cords or wine bottles).
 - electricity 04: Paris demonstration (Mottelay November 1800; November 1801 used); pile invention date; second metal in Nicholson's pile (Mottelay copper; calculated with zinc).
+- telephone 05-08: most pages read as summaries, so check the short quotations; worked examples use labelled inputs.
+- telephone 05: place and date of Peter's cucumber-salad test; vowel table is the writer's own model.
+- telephone 06: Boston University post 1872 or 1873; first membrane test early June or 1 July 1875.
+- telephone 07: arrival order; Bell reached Washington 24 or 26 February; Evenson, Shulman and Baker known only through Wikipedia.
+- telephone 08: date of the $100,000 offer; 1878 capital ($150,000 or $450,000); "early 1879" taken as February.
