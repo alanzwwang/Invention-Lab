@@ -17,6 +17,10 @@ Reported by the writers. Nothing here has been confirmed yet.
 - telescope 06: Io eclipse of 16 November 1676 seen about 10 minutes late; the writer's sources put that observation on 9 November. The August 1676 announcement text is Cassini's, not Romer's.
 - telescope 07: says no optician was able to make Gregory's mirrors; Reive tried and failed (check the wording).
 - telescope 08: "Watkin versus Dollond"; the DNB gives Peter Dollond's 1766 action against Champness (Champneys). Fraunhofer's partnership 1809 or 1811.
+- steam-engine (chapters 1-4, find the exact place): hemispheres dated to Regensburg, 8 May 1654, with 30 horses; Guericke's letters place it between July 1656 and August 1657 with 12 horses.
+- steam-engine (chapters 1-4, find the exact place): Huygens describing his engine in detail in 1678; full manuscript description and trials date from 1673.
+- steam-engine 03: Worcester's Vauxhall engine presented as steam-powered; neither the Act nor visitors' accounts mention steam or fire.
+- steam-engine 02: implies antiquity lacked pistons and cylinders; Hero describes lathe-bored cylinders with pistons.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -51,3 +55,4 @@ Reported by the writers. Nothing here has been confirmed yet.
 - telescope 05-06: Hevelius's longest telescope (140 or 150 ft); Titan lens focal length (337 or 377 cm).
 - telescope 07: dimensions of Newton's reflector differ by source.
 - telescope 08: Dorpat lens date (1817 or 1819); how much Dollond knew of Hall's work before 1757.
+- steam-engine 01-04: Ayanz's trial performance (secondary sources only); when coal overtook wood in England (1619 or 1660s-70s); replica efficiency data from a hobbyist site; date and number of horses for the hemispheres; whether Newcomen knew of Papin's work; Papin's death (about 1712-1714).

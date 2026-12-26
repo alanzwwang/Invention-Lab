@@ -1,0 +1,353 @@
+{
+ "n": 1,
+ "title": "Power Before the Heat Engine: Muscle, Water, Wind and the Economics of Mine Drainage",
+ "when": "Ancient times – about 1700",
+ "abstract": "Before the eighteenth century no machine converted heat into mechanical work on an industrial scale. Heat came from fuel, motion came from muscle, water and wind, and the two could hardly be exchanged. This chapter examines the capacities and limits of that system, with the evidence concentrated on England and Wales between about 1550 and 1700. It compares the output of men, horses, wheels and mills, uses Agricola's account of 1556 to reconstruct the cost of raising water from a mine by horse power, and sets the results beside modern estimates of national energy use. Three findings follow. First, water power was the best prime mover available, but it was tied to its site and was far from exhausted. Second, coal had come to supply about half of the country's energy by 1700 without contributing any motion at all. Third, historians no longer accept that a national famine of wood explains the change, and drainage was a serious local constraint on mining rather than a universal crisis. Steam power would first answer that local constraint.",
+ "sections": [
+  {
+   "heading": "Two separate energy economies",
+   "blocks": [
+    "A modern reader tends to treat energy as a single quantity that can be converted at will from fuel to motion to electricity. In 1600 the conversion of heat into continuous motion was not an industrial technology; its only everyday example was the smoke jack, a small fan turned by hot air in a kitchen chimney. An economy therefore had two energy supplies that met at almost no point. The thermal supply consisted of firewood, charcoal, peat and coal, and it was used to warm rooms, cook, brew, boil salt and work metals. The mechanical supply consisted of human and animal muscle, falling water and moving air. A shortage of one could not be relieved by a surplus of the other. A colliery might stand beside a mountain of unsaleable small coal and still lack the power to keep its workings dry.",
+    "Because muscle is fed by crops and firewood grows on land, the whole system rested on photosynthesis over a few recent years. The historian E. A. Wrigley called economies of this kind organic. His estimates for England and Wales, built largely on the reconstruction by Paul Warde, make it possible to describe the system in numbers [1, 2]. The figures count inputs rather than useful outputs: food eaten by people, fodder eaten by draught animals, the heat content of fuel, and the energy of the wind and water that struck sails and wheels. They are estimates with wide margins, but the proportions are robust enough to support the argument.",
+    {
+     "table": {
+      "caption": "Estimated annual energy consumption in England and Wales, in terajoules (1 TJ = 10¹² joules), with coal as a percentage of the total [1]",
+      "head": [
+       "Period",
+       "Human food",
+       "Draught animals",
+       "Firewood",
+       "Wind",
+       "Water",
+       "Coal",
+       "Total",
+       "Coal share"
+      ],
+      "rows": [
+       [
+        "1561-70",
+        "14,860",
+        "21,100",
+        "21,490",
+        "200",
+        "550",
+        "6,930",
+        "65,130",
+        "10.6%"
+       ],
+       [
+        "1600-9",
+        "19,190",
+        "21,430",
+        "21,810",
+        "390",
+        "700",
+        "14,540",
+        "78,060",
+        "18.6%"
+       ],
+       [
+        "1650-9",
+        "26,080",
+        "27,700",
+        "22,200",
+        "880",
+        "900",
+        "39,060",
+        "116,820",
+        "33.4%"
+       ],
+       [
+        "1700-9",
+        "27,330",
+        "32,780",
+        "22,480",
+        "1,360",
+        "990",
+        "84,000",
+        "168,940",
+        "49.7%"
+       ],
+       [
+        "1800-9",
+        "41,810",
+        "34,290",
+        "18,540",
+        "12,660",
+        "1,100",
+        "408,680",
+        "517,080",
+        "79.0%"
+       ]
+      ]
+     }
+    },
+    "Two features of the table deserve attention. In the 1560s people and animals together accounted for about 55 per cent of all energy consumed, and firewood for a further third. By the first decade of the eighteenth century coal alone supplied about half. This enormous change occurred before there was a single successful piston steam engine. Coal had transformed heating without transforming motion [1].",
+    "The second feature is the small size of the entries for wind and water, between about 1.1 and 1.5 per cent of the total at every date shown before 1800. This is partly an artefact of measurement. A horse is charged with all the fodder it eats, including what it burns while standing in a stable, and only about 10 per cent of that food energy ever appears as applied work [2]. A waterwheel is charged only with the water that reaches it. Ranked by useful mechanical output instead of by input, water and wind were much more important than the table suggests. The distinction between energy consumed and work delivered, which seems a matter of accounting here, became the central problem of steam engineering."
+   ]
+  },
+  {
+   "heading": "The output and upkeep of muscle",
+   "blocks": [
+    "Power is the rate of doing work, and the body is a poor source of it over long periods. A healthy person can deliver about 1.2 horsepower for a few moments but only about 0.1 horsepower, or roughly 75 watts, more or less indefinitely [3]. A horse can sustain about one horsepower, while measurements made at the Iowa State Fair in 1925 imply a peak of nearly 15 horsepower lasting only seconds [3]. The ratio between the peak and the sustained figure matters for engineering, since a pump that must run day and night is limited by the lower number.",
+    "Early engineers disagreed about what a horse could do, and the disagreement is informative. They were not careless. They were measuring different animals, working for different lengths of time, on machines with different friction. James Watt's figure, adopted commercially with Matthew Boulton in the 1780s, came from mill horses turning a wheel and was rounded up to 33,000 foot-pounds per minute [3]. It became the unit, although it lay well above some rival estimates and well below another.",
+    {
+     "table": {
+      "caption": "Contemporary estimates of the working rate of one horse [3]; conversion to watts by the author",
+      "head": [
+       "Estimator",
+       "Foot-pounds per minute",
+       "Watts"
+      ],
+      "rows": [
+       [
+        "John Smeaton",
+        "22,916",
+        "518"
+       ],
+       [
+        "Thomas Tredgold",
+        "27,500",
+        "621"
+       ],
+       [
+        "James Watt and Matthew Boulton",
+        "33,000",
+        "746"
+       ],
+       [
+        "John Desaguliers",
+        "44,000",
+        "994"
+       ]
+      ]
+     }
+    },
+    "Human effort was organised through machines that allowed the strongest muscles to act continuously: the windlass, the crank, the treadwheel. None of these creates power. Each trades force against speed, so that a small group can raise a heavy load slowly. The horse mill applied the same principle to animals. A horse harnessed to a horizontal beam walked in a circle and turned a vertical shaft, from which gearing or a rope drum took the motion. Rotary mills driven by animals were in use in the western Mediterranean by the fourth century BCE [4], and grinding grain and raising water remained their commonest tasks.",
+    "In mining the device was called a whim or gin. Its rope ran over pulleys and hung down both sides of a shaft, so that the ascending load was partly balanced by the descending empty vessel, and the machinery could stand clear of the crowded shaft mouth. The arrangement was adequate enough to survive long after steam arrived: whims worked at some coal mines until the end of the nineteenth century [5]. Persistence of this kind is a useful corrective to accounts in which each prime mover simply replaces its predecessor. For a shallow pit with a small and irregular load, a horse that could be hired, moved or sold was often the rational choice.",
+    "The real cost of the horse lay in its food. Warde cites estimates of between 20,000 and 25,000 kilocalories a day for a draught horse during ploughing, about 26,000 for a colliery horse in the early nineteenth century, and as much as 38,000 for a heavy dray horse at work [2]. An animal ate on rest days as well as working days, needed a stable and a handler, and occupied land that might have fed people. Warde's series rises from the equivalent of 476,000 draught horses in 1600 to 841,000 in 1700 [2]. In the organic economy more traction meant more fodder, and more fodder meant less land for bread, wool or wood."
+   ]
+  },
+  {
+   "heading": "Water power: efficient, durable and fixed in place",
+   "blocks": [
+    "Falling water was the strongest and steadiest source available. Vitruvius gave the first surviving technical description of a geared watermill in the first century BCE, and Pliny the Elder mentions water-driven hammers in Italy around 70 CE [6]. Scale was possible even in antiquity. At Barbegal, near Arles, sixteen overshot wheels stood in two parallel descending rows and worked from the early second century to about the end of the third. Its output of flour is usually put at about 4.5 tonnes a day, although some estimates go as high as 25 tonnes, a spread that shows how much such figures depend on assumed flow, efficiency and hours of operation [7].",
+    "In England the survey of 1086 known as Domesday Book records 5,624 watermills, and later work has raised the count to at least 6,082 [6]. Estimates for about 1300 lie between 10,000 and 15,000 [6]. For the middle of the sixteenth century Warde uses a lower figure of about 7,000 [2]. The power extracted by any one of them follows from a simple relation.",
+    {
+     "eq": "P = η ρ g Q h",
+     "where": "P is the power at the wheel shaft in watts, η the efficiency of the wheel, ρ the density of water (1,000 kg/m³), g = 9.81 m/s², Q the flow in m³/s and h the fall in metres"
+    },
+    "The efficiency depends on how the water acts. An undershot wheel dips into a stream and is driven by impact. An overshot wheel receives water at the top in buckets and is driven by weight. The difference was established by John Smeaton, whose paper to the Royal Society in 1759 reported controlled trials with a model wheel in which load, speed, head and flow were varied separately. He concluded that in large undershot works the ratio of the power expended to the effect produced was about 3 to 1, and that for overshot wheels it was about 3 to 2, so that the overshot wheel gave on average double the effect from the same water and fall [8].",
+    "Smeaton's explanation went beyond engineering. He reasoned that when water strikes a board, part of its motion is spent in changing its own shape and is lost to the machine [8]. That is a statement about dissipation, made nearly a century before the conservation of energy was formulated. The date is equally significant. The rigorous improvement of the waterwheel came after the first Newcomen engine, not before it. Water and steam were rivals that developed together, and many of the same engineers worked on both.",
+    "Before that improvement a typical English wheel was modest. Warde adopts an average of 4 horsepower for 1700 and an efficiency of about 25 per cent for the predominantly undershot wheels of the period [2]. Multiplying the figures gives a rough national capacity: 7,000 mills at 4 horsepower amount to 28,000 horsepower, or about 21 megawatts. A single large modern gas turbine exceeds that several times over. Yet the mills were not fully used. If each of four million people required ten bushels of grain a year, and one horsepower ground one bushel in an hour, the task needed 40 million horsepower-hours, which the 7,000 mills could provide in a little over 1,400 hours each. Warde infers that they ran at only about 35 per cent of their potential [2].",
+    "The binding limits on water power were thus geography and season rather than total quantity. A site needed a dependable stream, a usable fall, legal control of the banks, and customers within reach by cart. Mechanical power could be sent only as far as a shaft, a chain or a set of wooden rods would carry it. Even in the 1830s, after sixty years of factory building, one careful calculation cited by Warde found that between 0.8 and 7.2 per cent of the potential of English river basins was being used [2]. What a mine owner lacked was not water power in general but water power at the head of a particular shaft."
+   ]
+  },
+  {
+   "heading": "Wind power and the problem of intermittency",
+   "blocks": [
+    "Wind reached places that rivers did not. Practical windmills are recorded in Persia between about 700 and 900 CE, with sails turning about a vertical axis. The horizontal-axis type appeared in northern Europe in the twelfth century; the earliest certain reference there is to a mill at Weedley in Yorkshire in 1185 [9]. The post mill, in which the whole body turned to face the wind, was joined by the end of the thirteenth century by the tower mill, in which only the cap turned. From the early fifteenth century Dutch builders used wind-driven scoop wheels to lift water out of low-lying land [9], which is the most successful pre-industrial example of mechanical drainage on a large scale.",
+    "The success of Dutch drainage raises an obvious question. If wind could keep a polder dry, why not a mine? Part of the answer is lift. A scoop wheel raised a great deal of water through a small height, while a mine needed a smaller flow raised through tens or hundreds of metres. The more important part is time. A polder can store some days of rain in its ditches while the mill stands idle. A mine sump has little storage, and water that is not removed rises into the workings where people are employed.",
+    "Warde's assumptions express the constraint numerically. He supposes that English windmills could work effectively for only about a quarter of the year, even in the exposed eastern counties, and at full power for as little as a twentieth of it. His working estimate is 3 horsepower for 2,200 hours, out of the 8,760 hours in a year [2]. Smeaton, again working from experiment, reckoned that common Dutch sails 30 feet long were scarcely equal to two horses at a mean rate of working, while his own enlarged sails of the same length were equal to about three and two-thirds [8]. A mill was a substantial building, and it performed the work of a small team when the weather allowed.",
+    "Intermittency also affects capital. A mine that relied on wind would have needed a second system, probably horses, to cover calm weeks, and the horses had to be fed whether or not they were used. The expense of a reserve was therefore close to the expense of doing without the windmill. The same calculation, with different machines, still governs the economics of variable electricity supply. For drainage it meant that reliability was worth paying for, and that a machine of low efficiency could be attractive if it never had to stop."
+   ]
+  },
+  {
+   "heading": "Raising water: the mechanics of drainage in Agricola's mines",
+   "blocks": [
+    "The best technical record of early modern drainage is De re metallica by Georgius Agricola, published in 1556. Its sixth book classifies the machines by the way they hold the water: buckets and hide bags on ropes, chains of dippers, suction pumps, and rag-and-chain pumps, in which balls of horsehair sewn into covers were drawn upward through a pipe on an endless chain. Agricola matches device to duty. Small inflows were handled by dippers or suction pumps, and large ones by hide bags or the rag and chain [10].",
+    "The suction pump was simple but was subject to a limit that no improvement in workmanship could remove. It does not pull water. It lowers the pressure in the pipe, and the atmosphere pushes the water up until the weight of the column balances the external pressure. A measurement made around 1635 put the limit at 18 Florentine yards, about 10 metres, and Galileo's attempt to explain it in 1638 attributed it wrongly to the breaking of the column under its own weight [11].",
+    {
+     "eq": "h = p / (ρ g) = 101,325 / (1,000 × 9.81) ≈ 10.3 m",
+     "where": "h is the greatest height to which suction can raise cold water at sea level, p the standard atmospheric pressure in pascals, ρ the density of water and g the acceleration of gravity"
+    },
+    "Practical pumps fell short of the theoretical value because of leakage and friction. Agricola describes one type that raised water 24 feet, about 7 metres [10]. To drain 240 feet with lifts of that size would need ten pumps in series, each with its own cistern, rods and valves, and the failure of any stage would interrupt the whole sequence. Rag-and-chain pumps avoided the limit because the balls carry the water mechanically. Agricola gives figures of 210 feet for a machine driven by a waterwheel 24 feet in diameter and 240 feet for one of 30 feet, with the warning that such work needs a more powerful stream [10].",
+    "Where no stream was available, horses were used. A rag-and-chain machine drawing from 240 feet, of a type employed near the Harz mountains, required 32 horses: eight worked for four hours and then rested for twelve while other teams replaced them. At Schemnitz in the Carpathians (now Banska Stiavnica in Slovakia) three such machines in series were turned by 96 horses, which walked down to their stations along a spiral ramp, and the lowest stood 660 feet below the surface [10]. Those numbers allow an estimate of performance.",
+    "Take eight horses in harness at any moment, each delivering 746 watts, and assume that half the power is lost in gearing, chain friction and leakage. The assumption of one half is mine; Agricola gives no measure of flow. The useful power is 8 × 746 × 0.5, or about 2,980 watts. Raising water through 240 feet (73.2 metres) requires 1,000 × 9.81 × 73.2, or about 718,000 joules for each cubic metre. The machine could therefore deliver about 4.2 litres a second, or some 360 cubic metres a day. A modest inflow, which a small modern electric pump could manage, engaged 32 animals permanently.",
+    "Now consider fuel. At 20,000 kilocalories (84 megajoules) a day, 32 horses would consume about 2,680 megajoules of fodder. This equals the heat in roughly 92 kilograms of good coal at 29 megajoules per kilogram. The water raised represents about 258 megajoules of work, so the horses, viewed as heat engines, would be about 10 per cent efficient, in line with Warde's general estimate [2]. An engine that turned only one per cent of the heat of coal into work would need almost ten times as much fuel energy, close to 900 kilograms a day. At a colliery, however, that quantity of small coal cost very little, whereas oats, hay, grooms and replacement horses were bought at market prices. The first fuel-driven pumps did not have to be efficient. They had to burn something cheaper than fodder."
+   ]
+  },
+  {
+   "heading": "Drainage by gravity and the calculation of depth",
+   "blocks": [
+    "The cheapest way to raise water was to avoid raising it. Where a mine lay in high ground, a nearly level tunnel, called an adit in Cornwall and a sough in Derbyshire, could be driven from a valley side to meet the workings, and everything above that level then drained by itself. The capital cost was heavy and construction could take decades, but the running cost was small. The largest British example lies just beyond this chapter's period. The Great County Adit in Cornwall, begun in 1748, grew to more than 40 miles of tunnel, served over 100 mines at an average depth of 80 to 100 metres, and discharged some 66 million litres a day in 1839 [12].",
+    "The value of the investment can be calculated. A flow of 66 million litres a day is about 764 kilograms a second. Lifting it through 90 metres would require 764 × 9.81 × 90, or about 675 kilowatts of useful power, which is more than 900 horsepower delivered without interruption. Horses working eight hours in the twenty-four would have to number more than 2,700 before any mechanical losses were allowed for. No pre-steam installation approached that scale. The adit removed the need for it, at least down to its own level.",
+    "Below the adit every additional metre had to be paid for, and three costs increased together. The work of raising each tonne of water rises in direct proportion to depth. The quantity of water commonly increases as the workings extend and cut more fissures. The coal or ore must also be wound from the greater depth. If inflow itself grew in proportion to depth, the pumping power would increase with the square of the depth, so that a mine twice as deep would need four times the power. That is a simplified model, since real inflows depend on local geology, but it shows why pits tended to reach an economic floor rather than a physical one.",
+    "Agricola understood the point as a matter of accounts. Among the reasons for abandoning a mine he put first the failure of the metal itself. Water came second, and he distinguished three cases: no adit could be driven far enough, the shafts were too deep for the machines, or the machines could do the work but the owners declined to use them because the expenditure exceeded the return from a poor vein [10]. The third case is the most instructive. A mine was drowned, in economic terms, when the next lift of pumps cost more than the mineral it would uncover."
+   ]
+  },
+  {
+   "heading": "Why Britain turned to coal: the timber famine reconsidered",
+   "blocks": [
+    "The older explanation of Britain's early dependence on coal was scarcity. John Nef argued in 1932 that a national timber famine in the sixteenth century forced consumers to change fuel. Almost from the start others replied that shortages were local, a view developed by Michael Flinn and George Hammersley from the history of the iron industry and restated for Europe as a whole by Robert Allen from price data. Brinley Thomas revived the famine thesis in the 1980s and moved it to the middle of the seventeenth century [2]. The dispute has lasted because contemporaries did complain, loudly and often, and because the complaints are easier to find than measurements of woodland.",
+    "Warde's quantitative work changed the terms of the argument. He estimates that England and Wales could supply about 3.2 million cubic metres of firewood a year in 1550 and about 3.6 million in 1750, so that supply rose slightly while coal use multiplied. Woodland declined only from about 900,000 hectares in 1550 to 769,000 in 1905, and even at its peak the charcoal iron industry took no more than a fifth of woodland output [2]. In a later essay he states that the disappearance of wood is not a plausible cause of the rise of coal. Woods were cleared because farmland paid better, and those that were most used were often the best managed [13].",
+    "The same work contains a qualification that is easily lost. In 1550 each inhabitant had access to little more than one cubic metre of wood a year, a low figure for northern Europe. Warde therefore grants that the fear of a general shortage by the early seventeenth century may have been well founded, and that rapid growth in coal use may have relieved it, while denying that shortage caused the transition [2]. A fixed ceiling on wood supply and an absolute decline in wood are different claims. The evidence supports the first much better than the second.",
+    "The meaning of the ceiling can be illustrated from the figures already given. In the 1560s firewood supplied 21,490 terajoules. If this came from about 3.2 million cubic metres, each cubic metre represented about 6.7 gigajoules. The 84,000 terajoules of coal used each year in 1700-9 were thus equivalent to about 12.5 million cubic metres of wood. At a yield of 4 cubic metres per hectare, a figure recorded for coppice in the Forest of Dean in the 1690s [2], that would have required about 3.1 million hectares of managed woodland in addition to what existed, or more than three times the whole wooded area of the country. Coal functioned as an extension of the land.",
+    "What then drove the change? Warde emphasises ordinary causes. British seams were widespread and shallow, many lay near navigable water, a miner could cut more fuel per hour than a woodcutter, and coal needed no months of drying. There was no single national price for either fuel, because the cost of carriage dominated both. In London, where they competed directly, wood prices rose faster than coal prices in the late sixteenth and early seventeenth centuries. After about 1670 the growth in coal use came mainly from expansion within regions that already burned it [13].",
+    "Dating is also less settled than textbooks imply. Warde's study of 2007 placed the point at which coal overtook firewood at about 1619, and Wrigley's table is broadly consistent with that [1, 2]. The essay of 2025 puts it in the 1660s and 1670s [13]. The two statements may rest on different treatments of supply, output and exports, but the gap of about half a century is a reminder that these series are reconstructions. Readers should trust the direction and approximate scale of the change more than the year of any crossing."
+   ]
+  },
+  {
+   "heading": "How serious was the drainage crisis?",
+   "blocks": [
+    "Histories of the steam engine often describe British mining before 1700 as an industry about to drown. The motive is understandable, since invention seems to need a crisis. The evidence is mixed. British coal output is put at just under 3 million tons in 1700, following more than a century of growth without fuel-driven pumps, and collieries of the seventeenth century used chain pumps worked by waterwheels [14]. Warde judges that British seams generally lay close to the surface and did not present major challenges of drainage until the eighteenth century [13]. If so, there was no general crisis to which Savery and Newcomen were responding.",
+    "Against this may be set the experience of particular places. Coal was being worked beneath the Firth of Forth at Culross before 1600, through a shaft on an artificial island with additional shafts for drainage and ventilation [14]. Tyneside pits reached depths of between 300 and 1,000 feet before 1800 [14]. Metal mines met the problem sooner than coal mines, because a vein of tin or copper runs steeply downward and must be followed, while a coal seam can often be pursued sideways. Agricola's 96 horses at Schemnitz show what determined owners of valuable ore were already spending in the sixteenth century.",
+    "The two views can be reconciled if averages are separated from margins. Most coal came from shallow and tolerably dry workings, so aggregate output was not held back by water. The deepest and richest mines, however, were exposed to rapidly rising costs, and it was their owners who would pay for an untried machine. New technology usually enters at such a point, where existing methods are most expensive, rather than where they are typical. The early case for steam rested on a limited number of difficult shafts, not on the condition of the whole industry.",
+    "This conclusion also clarifies what the new machine had to do. It needed to run continuously in every season, to stand at the shaft rather than the river, to use a fuel available on the spot, and to lift from depths at which horses became ruinous. It did not need to be portable, smooth, fast or thermally efficient, and it did not need to turn a wheel. The specification was narrow, and that narrowness made it achievable. What was missing in 1600 was neither fuel nor demand. It was a physical principle by which the heat of a fire could be made to do work, and the search for one had a long and irregular history."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Prime mover",
+   "def": "A machine or organism that converts a natural source of energy, such as food, falling water, wind or fuel, into mechanical work."
+  },
+  {
+   "term": "Organic economy",
+   "def": "Wrigley's term for an economy whose food, heat, traction and raw materials nearly all depend on the annual growth of plants."
+  },
+  {
+   "term": "Whim or horse gin",
+   "def": "A drum on a vertical axle, turned by horses walking in a circle, used to wind loads or drive pumps at a mine."
+  },
+  {
+   "term": "Overshot wheel",
+   "def": "A waterwheel filled from above and driven mainly by the weight of water descending in its buckets."
+  },
+  {
+   "term": "Undershot wheel",
+   "def": "A waterwheel driven by the impact of a stream striking blades near its lowest point."
+  },
+  {
+   "term": "Rag-and-chain pump",
+   "def": "A pump in which balls or plugs on an endless chain are drawn up through a pipe, carrying water ahead of them."
+  },
+  {
+   "term": "Adit",
+   "def": "A nearly horizontal tunnel driven from a hillside into a mine to give access or to drain water by gravity; called a sough in Derbyshire."
+  },
+  {
+   "term": "Efficiency",
+   "def": "The fraction of the energy or power supplied to a machine that appears as useful output."
+  }
+ ],
+ "check": [
+  {
+   "q": "What did Smeaton's model experiments of 1759 show about waterwheels?",
+   "a": "For the same water and fall, overshot wheels gave about twice the effect of undershot wheels",
+   "wrong": [
+    "Undershot wheels were superior because impact transfers all of the water's motion",
+    "The two types were equally effective once friction was removed",
+    "Neither type could deliver more than one tenth of the power of the water"
+   ],
+   "why": "Smeaton found power-to-effect ratios of about 3 to 1 for undershot and 3 to 2 for overshot wheels, and attributed the difference to losses in the impact of the water."
+  },
+  {
+   "q": "Why could a suction pump not raise water much more than 10 metres?",
+   "a": "Atmospheric pressure can support a water column only about that high",
+   "wrong": [
+    "Sixteenth-century pistons could not be made airtight",
+    "The weight of the pump rods became greater than the load",
+    "Water vaporises whenever it is lifted through a pipe"
+   ],
+   "why": "The pump only lowers the pressure above the water. The atmosphere does the lifting, and its pressure balances a column of about 10.3 metres."
+  },
+  {
+   "q": "According to the estimates discussed here, what was coal's position in England and Wales by 1700-9?",
+   "a": "It supplied about half of all energy consumed, almost entirely as heat",
+   "wrong": [
+    "It was still a minor fuel used only near Newcastle",
+    "It had replaced firewood completely in all regions",
+    "It supplied about half of all energy, mainly by driving pumping engines"
+   ],
+   "why": "Wrigley's figures give coal 49.7 per cent of consumption in 1700-9, before the first successful piston engine of 1712."
+  },
+  {
+   "q": "What is the main objection to the idea that a national timber famine caused the change to coal?",
+   "a": "Estimated firewood supply was stable or rising slightly while coal use multiplied",
+   "wrong": [
+    "No contemporary writer ever complained about the supply of wood",
+    "England imported most of its firewood from Scandinavia",
+    "Coal was always dearer than wood in London"
+   ],
+   "why": "Warde estimates about 3.2 million cubic metres of firewood in 1550 and 3.6 million in 1750, so the change cannot be explained by disappearing woods."
+  }
+ ],
+ "discussion": [
+  "If horses converted food into work more efficiently than early engines converted coal, in what sense was the steam engine an improvement? What does the answer imply about using efficiency as a measure of progress?",
+  "Local shortage, a fixed ceiling on supply and absolute decline are three different forms of scarcity. Which is best supported for English firewood, and what further evidence would help to separate them?",
+  "Water power was far from exhausted even in the 1830s. Should steam then be seen as a response to scarcity of power, or to scarcity of power in particular places?"
+ ],
+ "sources": [
+  {
+   "title": "Energy and the English Industrial Revolution (tables to a paper by E. A. Wrigley)",
+   "publisher": "Energy Policy Research Group, University of Cambridge",
+   "url": "https://www.jbs.cam.ac.uk/wp-content/uploads/2024/01/eprg-Energy-and-the-English-industrial-revolution.pdf"
+  },
+  {
+   "title": "Paul Warde, Energy Consumption in England and Wales, 1560-2000 (2007)",
+   "publisher": "CNR, hosted by the Joint Center for History and Economics, Harvard University",
+   "url": "https://histecon.fas.harvard.edu/energyhistory/data/Warde_Energy%20Consumption%20England.pdf"
+  },
+  {
+   "title": "Horsepower",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Horsepower"
+  },
+  {
+   "title": "Horse mill",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Horse_mill"
+  },
+  {
+   "title": "Whim (mining)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Whim_(mining)"
+  },
+  {
+   "title": "Watermill",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Watermill"
+  },
+  {
+   "title": "Barbegal aqueduct and mills",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Barbegal_aqueduct_and_mills"
+  },
+  {
+   "title": "John Smeaton, An Experimental Enquiry Concerning the Natural Powers of Water and Wind to Turn Mills (1759), transcription",
+   "publisher": "Philosophical Transactions of the Royal Society, vol. 51; text hosted by Jim Clifford",
+   "url": "https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-105363/"
+  },
+  {
+   "title": "Windmill",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Windmill"
+  },
+  {
+   "title": "Georgius Agricola, De Re Metallica (1556), translated by H. C. and L. H. Hoover (1912)",
+   "publisher": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/files/38015/38015-h/38015-h.htm"
+  },
+  {
+   "title": "Suction pump",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Suction_pump"
+  },
+  {
+   "title": "Great County Adit",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Great_County_Adit"
+  },
+  {
+   "title": "Paul Warde, The Rise of Coal (2025)",
+   "publisher": "Cambridge Group for the History of Population and Social Structure",
+   "url": "https://www.campop.geog.cam.ac.uk/blog/2025/05/01/the-rise-of-coal/"
+  },
+  {
+   "title": "History of coal mining",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_coal_mining"
+  }
+ ]
+}
