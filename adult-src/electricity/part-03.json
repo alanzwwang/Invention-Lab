@@ -1,0 +1,267 @@
+{
+ "n": 3,
+ "title": "Capacitance, Charge Conservation and the Electrical Nature of Lightning",
+ "when": "1745 – 1760s",
+ "abstract": "The Leyden jar, found independently in Pomerania and Leiden in 1745 and 1746, increased the quantity of electricity that an experimenter could hold by roughly a hundred times and released it in a single shock. This chapter examines how that device was understood and used. It sets Benjamin Franklin's analysis of the jar, with its bookkeeping of equal gains and losses, beside modern capacitance, and recalculates the charge and energy involved. It then follows the argument from the behaviour of points to the sentry-box proposal, the trial at Marly-la-Ville in May 1752, the kite, and the death of Georg Wilhelm Richmann in 1753. Contemporary letters show how a hypothesis formed in Philadelphia was tested by a network of European observers. The lightning rod emerges as an effective invention defended at first by a partly mistaken theory. The final section considers disputes over priority, the evidence for the kite flight, the seat of the charge and the shape of rods.",
+ "sections": [
+  {
+   "heading": "The jar and its discoverers",
+   "blocks": [
+    "By 1745 rotating glass machines with insulated metal collectors could produce strong sparks, but the charge they supplied was small and leaked away quickly. Several experimenters were trying to extend Georg Matthias Bose's demonstrations, in which electricity was passed through water. On 11 October 1745 Ewald Georg von Kleist, dean of the cathedral at Cammin in Pomerania, charged a small medicine bottle filled with alcohol through a nail in its cork, while holding the bottle in his hand. When he touched the nail with the other hand he received a severe shock [8]. He wrote to at least five other experimenters, but none confirmed the result until the following spring, apparently because his letters did not make clear which circumstance was essential.",
+    "In Leiden the same arrangement was reached by a different route. Andreas Cunaeus, a lawyer who had seen Pieter van Musschenbroek's work, tried it at home. Not knowing the accepted rule that an electrified vessel should stand on an insulator, he held the glass while charging it and was struck when he touched the wire. Jean Allamand and Musschenbroek repeated the experiment, and Musschenbroek described it to René Réaumur in Paris in a letter of 20 January 1746 [8]. The amateur's ignorance of good practice was the enabling condition. The established rule, sound for every earlier experiment, forbade exactly the arrangement that worked.",
+    "The name Leyden jar was popularised by the Abbé Jean-Antoine Nollet, the French lecturer and instrument seller through whom Musschenbroek's associates sold apparatus. Musschenbroek did not himself claim to have invented the device [8]. The case shows several distinct forms of credit: first observation, first reproducible description, and successful naming. They belong here to different people, and modern accounts usually speak of independent discovery.",
+    "News travelled fast. On 4 July 1746 John Turberville Needham wrote from Paris to the president of the Royal Society that a phial charged at Louis-Guillaume Le Monnier's machine had been carried through the streets without noticeable loss, and was said to keep its power for as long as thirty-six hours in frosty weather [3]. The remark identifies what was new. Electricity could now be produced at one time and place and used at another."
+   ]
+  },
+  {
+   "heading": "What the jar does: a modern account",
+   "blocks": [
+    "A Leyden jar is a capacitor: two conductors separated by an insulator. In the first jars the conductors were the water inside and the hand outside; later they were linings of metal foil. For a thin layer of insulator the capacitance depends only on geometry and material.",
+    {
+     "eq": "C = ε₀ ε_r A / d",
+     "where": "C is the capacitance in farads, ε₀ = 8.85 × 10⁻¹² F/m, ε_r the relative permittivity of the glass, A the area of each conductor and d the thickness of the glass"
+    },
+    "Take illustrative values for a pint jar: a coated area of 0.03 square metres, glass 2 millimetres thick and a relative permittivity of 6. Then C = 8.85 × 10⁻¹² × 6 × 0.03 ÷ 0.002, or about 0.8 nanofarads, close to the figure of about 1 nanofarad usually given for a jar of that size [8]. An isolated metal sphere of 10 centimetres radius in open air has a capacitance of about 11 picofarads. At the same voltage the jar holds some ninety times more charge.",
+    {
+     "eq": "Q = C V and W = ½ C V²",
+     "where": "Q is the charge in coulombs, V the voltage between the conductors and W the stored energy in joules"
+    },
+    "If a jar of 1 nanofarad is charged to 30,000 volts, a plausible value for a good machine in dry air, it holds 30 microcoulombs and 0.45 joules. The energy is about that needed to lift a 100-gram weight by 46 centimetres. The violence of the shock came from the speed of release and from the voltage, not from any large store of energy. This explains why one jar startled people, while several large ones connected together could injure or kill.",
+    "Table 1 places these magnitudes in order. The figures for lightning are typical modern averages for a negative flash [11]; the others are calculated from the values above.",
+    {
+     "table": {
+      "caption": "Table 1. Approximate charge and energy of electrical discharges; the flash values are from [11], the jar capacitance from [8], and the rest calculated for 30,000 volts",
+      "head": [
+       "Source",
+       "Charge (coulombs)",
+       "Energy (joules)"
+      ],
+      "rows": [
+       [
+        "Metal sphere, 10 cm radius",
+        "3 × 10⁻⁷",
+        "0.005"
+       ],
+       [
+        "Pint Leyden jar, 1 nF",
+        "3 × 10⁻⁵",
+        "0.45"
+       ],
+       [
+        "Eleven such jars side by side",
+        "3 × 10⁻⁴",
+        "5"
+       ],
+       [
+        "Average negative lightning flash",
+        "15",
+        "1 × 10⁹"
+       ]
+      ]
+     }
+    },
+    "A lightning flash thus transfers as much charge as half a million such jars and releases about two thousand million times as much energy as one. When Franklin and others argued that the two phenomena were the same in kind, they were claiming that a single set of laws held across nine orders of magnitude. They had no means of knowing the ratio, but they understood that the difference in scale was immense."
+   ]
+  },
+  {
+   "heading": "Demonstrations, bodies and the speed of electricity",
+   "blocks": [
+    "The jar became famous through human circuits. Needham's letter reports that Nollet discharged one through 180 guards before Louis XV, who 'were all so sensible of it at the same Instant of Time, that the Surprize caused them all to spring up at once'. At the Carthusian convent in Paris the whole community was formed into a line of 900 toises, joined by iron wires, and all felt the shock together [3]. A toise was about 1.95 metres, so the line was about 1.75 kilometres long. These occasions are often recounted as entertainment, and they were, but they also established that a discharge required a complete path from the inside to the outside of the jar and that its passage was too rapid for the eye to follow.",
+    "William Watson and colleagues in London turned the question into a measurement. On 5 August 1748, at Shooter's Hill, a group including the president of the Royal Society and the Astronomer Royal, James Bradley, laid out 12,276 feet of wire on dry sticks. They placed an observer at the electrical middle of the circuit, holding one wire end in each hand, but physically in the same room as the jar, so that the flash and the convulsion of his arms could be seen in one view [4]. The design was careful. By putting the observer at the midpoint, it avoided the objection that the electricity might have started from the nearer side.",
+    "They found no delay and concluded that the velocity was 'instantaneous' [4]. The result should be read as a lower limit. If spectators could have detected an interval of a twentieth of a second, the 1,871 metres to the midpoint would imply a speed of at least 37 kilometres a second. In fact electrical signals along such a wire travel at a considerable fraction of the speed of light and would cover the distance in roughly 10 microseconds. The method fell short by a factor of several thousand. It nevertheless showed that electricity was vastly quicker than sound and that a very long metal wire was no obstacle, two facts on which later telegraph inventors relied.",
+    "The same report contains an observation that the group could not have explained. Although the shock felt through the long wire was severe, the noise of the discharge at the prime conductor was slight compared with the report heard when the circuit was short [4]. A modern reader recognises the influence of the circuit. The energy of the jar is fixed, and a long iron wire, damp ground and several human bodies slow its release and absorb much of it, leaving less to heat the air of the spark gap. The report also noted that an observer who held only one wire felt nothing, and that when the two wire ends touched each other the current passed through the metal instead of the man [4]. These are early statements of two rules of practical electricity: a circuit must be complete, and a good conductor in parallel with a poor one takes most of the discharge.",
+    "The human body served in these experiments as a detector, a conductor and a scale. Needham described the sensation as reaching no farther than the elbows, and reported that careless overcharging had numbed people's arms for a day or two [3]. Physicians began to try shocks for paralysis. The subjective intensity of the shock remained almost the only common measure of a jar's strength, which made quantitative comparison between laboratories very difficult."
+   ]
+  },
+  {
+   "heading": "Franklin's bookkeeping",
+   "blocks": [
+    "Benjamin Franklin, a prosperous printer in Philadelphia, took up electricity in the mid-1740s after his correspondent Peter Collinson sent the Library Company a glass tube. The letters he returned to Collinson were published in London in 1751. Their most influential idea is a system of accounts.",
+    "In a letter of 1747 he analysed three people, two of whom stood on insulating wax. The first rubbed the tube, and the second drew electricity from it. A third person on the floor received a spark from either; but the two on wax gave each other a stronger spark, after which neither showed any electricity. Franklin supposed that electrical fire was a common element of which everyone had an equal share. The rubber had lost some and the receiver had gained it. 'Hence have arisen some new terms among us', he wrote: the one was electrised positively, or plus, and the other negatively, or minus [1]. Electricity was not created by rubbing. It was collected and moved.",
+    "He applied the scheme to the jar. Let each part of the bottle contain 20 units in its normal state. Each stroke of the tube adds one inside and drives one out of the outer coating, so that after one stroke there are 21 and 19, and after twenty strokes 40 and none. From this followed two testable claims. A jar cannot be charged unless its outside is connected to the ground, and charging adds nothing to the total, because there is 'no more electrical fire in the phial after what is called its charging, than before' [1]. The first claim agreed with the accidental discovery at Leiden, where the experimenter's hand had provided the necessary connection.",
+    "The algebra was more durable than the picture. Franklin's units, his limiting state of an empty outer surface and his single fluid have gone, but the statement that charge is conserved is a fundamental law. His choice of sign was arbitrary, and in modern terms unlucky, since the mobile particles in metals later proved to carry the charge he called negative. The convention survives in circuit diagrams, where current is still drawn from plus to minus.",
+    "He was candid about what the theory could not do. In 1749 he described an experiment in which two bodies that had both been made minus repelled each other, and conceded that it 'surprizes us, and is not hitherto satisfactorily accounted for' [1]. If electricity was a self-repelling fluid, a shortage of it ought not to cause repulsion. The difficulty was later handled by supposing that ordinary matter deprived of its fluid also repels itself, which amounted to admitting a second active charge. The modern description, with positive nuclei and negative electrons, vindicates that amendment.",
+    "The proposed identity of gain and loss could be examined directly. Franklin hung a bullet near the wire of a jar and held his knuckle near the outer coating. Each spark entering at the top was accompanied by an exactly equal spark leaving at the bottom, 'spark for spark', and yet the bottle became charged [1]. The fire that left could therefore not be the fire that had entered. In present terms, no charge crosses the glass; the field of the charge on one surface drives an equal quantity away from the other. The experiment is an elegant example of reasoning from a balance sheet, since it allows an invisible process inside an insulator to be inferred from what passes on either side of it.",
+    "Franklin also combined units. In a letter dated 29 April 1749 he described 'an electrical-battery', eleven panes of window glass with lead plates on both sides, which were charged in succession and discharged together [1]. He had borrowed a military word for a group of guns that act together, and it was later transferred to the chemical source of current. In modern terms his switching from a chain connection to a side-by-side one was a sensible attempt to economise on turns of the machine. He admitted that it did not work as well as hoped."
+   ]
+  },
+  {
+   "heading": "Points, clouds and the sentry box",
+   "blocks": [
+    "The route to lightning began with a laboratory observation. Franklin found that a charged conductor 10 feet long and a foot in diameter could not be kept electrified while a person held a needle a foot or more away, whereas a blunt iron punch had to come within about three inches, and then drew a loud spark [1]. The point worked silently and at a distance. The modern explanation is that the electric field at a sharp tip is intense enough to ionise the air, producing a faint continuous discharge now called corona.",
+    "He next built a scale model. A pair of brass scales hung from a twisted cord, with one pan electrified, circled above an upright punch; it dipped towards the punch and sparked, but when a needle was fixed beside the punch the charge drained away and the pan rose. Franklin read the pan as a cloud and the punch as a hill or tall building. If the analogy held, he argued, houses, churches and ships might be protected by upright rods of iron 'made sharp as a needle', with a wire down the outside to the ground or the water. He expected them to draw the electrical fire silently out of the cloud before it came near enough to strike [1].",
+    "Before recommending the device he proposed a test of its main premise. A kind of sentry box should be placed on a high tower or steeple, with an insulated stand inside and an iron rod rising 20 or 30 feet from it. When low clouds passed, a man on the stand should be able to give sparks. Franklin suggested an earthed wire with a wax handle for anyone nervous about the danger, though he added 'I think there would be none' [1]. The proposal was specific, inexpensive and decisive, and it could be carried out by a stranger. That made it more effective than the earlier comparisons of thunder with sparks.",
+    "Those earlier comparisons did exist. When Nollet heard of the French success he reminded Watson that he had published a detailed analogy in the fourth volume of his physics lectures more than four years before, listing the universality of electric matter, the speed of its action and its power to set bodies on fire [5]. Nollet's claim was correct as far as it went. What Franklin added was a procedure."
+   ]
+  },
+  {
+   "heading": "Marly, London and the kite",
+   "blocks": [
+    "Franklin's book reached France, where Thomas-François Dalibard translated it at the suggestion of the naturalist Buffon. At Marly-la-Ville, about eighteen miles from Paris, he erected a pointed iron rod about 40 feet high, held by three wooden posts and insulated with silk cords. On 10 May 1752, while Dalibard was away, the old soldier left in charge heard thunder, presented a phial to the rod, and drew large sparks. He sent for the parish priest, who repeated the experiment, and Dalibard reported to the Academy of Sciences on 13 May [12]. The first deliberate demonstration that thunderclouds are electrified was thus made by a retired soldier and a priest, following a French naturalist's version of an American's printed instructions.",
+    "Repetition was neither uniform nor easy. In December Watson apologised to the Royal Society for the poor showing of English observers and blamed a cool, damp summer. London had had one thunderstorm, on 20 July, when rain wetted the apparatus. John Canton succeeded with a tin tube three or four feet long mounted on glass, from which he drew sparks at half an inch for less than two minutes, and Benjamin Wilson obtained snaps from an iron curtain rod held in a phial in an Essex garden [6]. These modest results are useful evidence. They show that a storm electrifies insulated conductors at ordinary heights, without any stroke of lightning, by influence and by charge gathered from the air.",
+    "Scale matters here as well. Canton's sparks faded within two minutes, and his tube stood lower than the chimneys of the house [6]. The charge on such an object comes from the general electric field between cloud and ground, which even without a stroke is large enough to separate charge along a vertical conductor and to produce corona at needle points. The observed sparks of half an inch imply some ten thousand volts or more between tube and knuckle, since air at ordinary pressure breaks down at roughly 30,000 volts for each centimetre between smooth surfaces and at less between irregular ones. That was well within the range familiar from the parlour machine, which is precisely why the comparison could be made safely in some cases and why it gave a misleading impression of the risk.",
+    "The same distinction governs the interpretation of the kite. Franklin's letter to Collinson, dated 1 October 1752 and read on 21 December, begins by saying that the experiment 'has succeeded in Philadelphia, tho' made in a different and more easy manner'. It then gives instructions: a silk handkerchief on a cedar cross, a pointed wire at the top, twine, a silk ribbon at the lower end and a key where the two meet. The person holding it must stand under cover so that the ribbon stays dry. Loose threads of the twine will stand out, and once rain has wetted it, sparks will pass from the key to the knuckle and a phial may be charged [2].",
+    "Nothing in the letter describes a lightning stroke, and nobody holding the line would have been likely to survive one. The kite collected charge in the strong field beneath a cloud. The logic lay in what followed: electricity taken from the cloud could kindle spirits, charge a jar and do whatever a rubbed globe could do. For Franklin, 'the sameness of the electric matter with that of lightning' was established by the identity of a set of effects, not by a visible resemblance [2]."
+   ]
+  },
+  {
+   "heading": "Richmann and the grounded rod",
+   "blocks": [
+    "Georg Wilhelm Richmann, professor of physics at the St Petersburg Academy, was attempting something more ambitious than sparks. He had an insulated iron rod on his roof, connected by chains to an indoor instrument in which a thread rose along a graduated arc. It was one of the first attempts to give atmospheric electricity a numerical value. On 26 July 1753 by the Russian calendar, 6 August by the Gregorian, he left a meeting of the Academy at the sound of thunder and went home with the engraver Sokolov, who was to illustrate a treatise [7].",
+    "According to the account sent to the Royal Society, the instrument showed only four degrees, and Richmann explained that a reading of 45 or more would be dangerous. He leaned forward to read it. Sokolov saw a bluish-white fire pass between the instrument and Richmann's head and was himself knocked down. Richmann died at once. There was a red spot on his forehead, one shoe was burst open, and the door frame near one of the chains was split [7]. The report concluded that the cloud's discharge had struck the bars on the roof and had been conducted into the room.",
+    "The technical lesson was exact. An insulated rod is an instrument for raising the voltage of whatever is connected to it. A protective rod must do the opposite and give the current a continuous low-resistance path to earth. Lightning currents are typically around 30,000 amperes [11]. If the connection to the ground has a resistance of 10 ohms, Ohm's law gives a potential of 300,000 volts at the foot of the conductor, enough to throw a side flash to pipes, wet walls or a person nearby. Modern practice therefore attends to good earthing, short routes and the bonding together of metal parts at least as much as to the rod itself [10].",
+    "Franklin's rod did not normally prevent strokes by draining clouds, as he had first hoped. The silent discharge from a point is far too small compared with the charge of a storm. The rod works by intercepting the stroke and carrying it to earth. Franklin's design included the wire to the ground from the beginning, so that a device proposed partly for the wrong reason was also correct for the right one. By the time he wrote the kite letter, pointed rods had been placed on the spires of the Philadelphia academy and state house [2]."
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "Whether the kite was flown, and when, has been argued for more than a century. The letter of October 1752 does not say that Franklin himself held the string, and gives no date or place. The familiar details, including June 1752, the shed and his son William, come from Joseph Priestley's history of 1767, for which Franklin was available as an informant. In 1906 Abbott Lawrence Rotch accepted the flight but proposed late summer or early autumn, on the ground that news from France had already arrived. Alexander McAdie in 1924 suspected that the letter described an experiment planned rather than performed. Tom Tucker argued in 2003 that the story was a hoax; Michael Schiffer and Walter Isaacson have answered that Franklin had much to lose by fabrication and no record of it [9]. The opening sentence of the letter does claim success in Philadelphia, so an outright denial requires that Franklin deceived the Royal Society. The more cautious position is that a kite experiment probably took place and that its date and particulars rest on a later, second-hand narrative.",
+    "The scientific result does not depend on the answer. By October 1752 the electrification of thunderclouds had been shown at Marly and elsewhere in France, and in England by Canton and Wilson. The prominence of the kite is a fact about public memory.",
+    "A second debate concerns where the charge of a jar resides. Franklin decanted the water of a charged jar and found that it carried no shock, whereas the original bottle refilled with fresh water did. He concluded that the power was in the glass itself [1]. Nollet reported the opposite, obtaining a shock from water poured into a second vessel, always successfully with mercury, and took this as evidence against him [5]. Franklin's demonstration with removable coatings was used in teaching for well over a century. In 1922 G. L. Addenbrooke showed that with dry or wax insulators the charge remains on the metal plates, and that in the classic version it is transferred to the surface of the glass by corona as the parts are separated [8]. A celebrated experiment had been reproducible and widely misinterpreted.",
+    "The third dispute, over the shape of rods, mixed physics with politics. During the conflict between Britain and its American colonies, British scientists tended to favour a ball at the top and Americans a point. Field tests by Charles Moore and colleagues, published in 2000, found that moderately blunt rods were slightly better receptors than sharp ones, because corona at a sharp tip weakens the field a short distance above it [10]. Neither party in the eighteenth century had the evidence for its confidence. The difference is also small compared with the benefit of having any properly grounded conductor.",
+    "Priority for the rod itself is qualified by the case of Prokop Diviš, a Moravian priest who put up a well-grounded apparatus in June 1754 with the aim of preventing storms. Whether that counts as an independent invention is still discussed [10]. Franklin's publication is earlier, his purpose was explicitly protective, and his influence is documented. Diviš's apparatus may nonetheless have been better earthed than some American installations of the time.",
+    "By the 1760s electricity had a conserved quantity, a storage device, a place among the large forces of nature and a useful application. It still lacked two things. There was no source that could maintain a flow for more than an instant, and there were no agreed units of quantity or tension. The remedy for the first came from a dispute about animals."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Capacitance",
+   "def": "The charge a pair of conductors stores for each volt of potential difference between them, measured in farads."
+  },
+  {
+   "term": "Leyden jar",
+   "def": "An early capacitor in which a glass vessel separates an inner conductor from an outer one."
+  },
+  {
+   "term": "Conservation of charge",
+   "def": "The principle that electric charge can be transferred or separated but its algebraic total in an isolated system does not change."
+  },
+  {
+   "term": "Corona discharge",
+   "def": "A faint continuous discharge caused by ionisation of the air where the electric field is intense, as at a sharp point."
+  },
+  {
+   "term": "Grounding",
+   "def": "The connection of a conductor to the earth through a path of low resistance so that charge or fault current can pass away."
+  },
+  {
+   "term": "Side flash",
+   "def": "A discharge that jumps from a lightning conductor to a nearby object because the two are at very different potentials."
+  },
+  {
+   "term": "Sentry-box experiment",
+   "def": "Franklin's proposal to test whether clouds are electrified by drawing sparks from an insulated, pointed rod on a high place."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why could von Kleist's and Cunaeus's jars be charged so strongly?",
+   "a": "The hand holding the glass acted as an outer conductor connected to the ground",
+   "wrong": [
+    "The liquid produced electricity by a chemical reaction",
+    "The glass was thick enough to generate its own charge",
+    "The nail attracted electricity from the air"
+   ],
+   "why": "Charge can accumulate inside only if an equal charge can leave the outside, as Franklin's analysis showed."
+  },
+  {
+   "q": "What does Watson's 1748 result actually establish about the speed of electricity?",
+   "a": "Only that it was too great for the observers to detect any delay over the length of wire",
+   "wrong": [
+    "That it is exactly equal to the speed of light",
+    "That it is infinite in every material",
+    "That it is slower in wire than in the human body"
+   ],
+   "why": "An unaided observer can notice only delays of some hundredths of a second, so the experiment gives a lower limit."
+  },
+  {
+   "q": "How does a grounded lightning rod mainly protect a building?",
+   "a": "By intercepting a stroke and conducting it to earth",
+   "wrong": [
+    "By draining thunderclouds so that no stroke occurs",
+    "By repelling lightning from the roof",
+    "By storing the charge until the storm has passed"
+   ],
+   "why": "Franklin hoped points would discharge clouds silently, but that leakage is far too small compared with the charge in a storm."
+  },
+  {
+   "q": "What did Addenbrooke's work of 1922 show about the dissectible Leyden jar?",
+   "a": "Charge moves onto the glass by corona as the jar is taken apart",
+   "wrong": [
+    "Franklin had never performed the experiment",
+    "Charge is always stored in the water",
+    "Glass jars cannot hold charge when dry"
+   ],
+   "why": "With wax or well-dried glass the charge stayed on the metal plates, so the classic demonstration did not reveal the normal seat of charge."
+  }
+ ],
+ "discussion": [
+  "Franklin's rod worked although his first explanation of it was partly mistaken. How common is this in the history of technology, and what follows for the relation between science and invention?",
+  "What standard of evidence should be applied to a famous experiment reported in detail only fifteen years after the event?",
+  "Human beings were routinely used as detectors in electrical experiments of the 1740s. What did this make possible, and what did it prevent?"
+ ],
+ "sources": [
+  {
+   "title": "Experiments and Observations on Electricity, Made at Philadelphia in America (Benjamin Franklin, 1751)",
+   "publisher": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/cache/epub/45515/pg45515-images.html"
+  },
+  {
+   "title": "A Letter of Benjamin Franklin to Peter Collinson, Concerning an Electrical Kite (1752)",
+   "publisher": "Philosophical Transactions, text archive by Jim Clifford",
+   "url": "https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-105108/"
+  },
+  {
+   "title": "Extract of a Letter from Turbervill Needham Concerning Some New Electrical Experiments Lately Made at Paris (1746)",
+   "publisher": "Philosophical Transactions, text archive by Jim Clifford",
+   "url": "https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-104816/"
+  },
+  {
+   "title": "An Account of the Experiments Made in Order to Measure the Absolute Velocity of Electricity (William Watson, 1748)",
+   "publisher": "Philosophical Transactions, text archive by Jim Clifford",
+   "url": "https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-104569/"
+  },
+  {
+   "title": "Extracts of Two Letters of the Abbé Nollet Relating to the Extracting Electricity from the Clouds (1752)",
+   "publisher": "Philosophical Transactions, text archive by Jim Clifford",
+   "url": "https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-105105/"
+  },
+  {
+   "title": "A Letter Concerning the Electrical Experiments in England upon Thunder-Clouds (William Watson, 1752)",
+   "publisher": "Philosophical Transactions, text archive by Jim Clifford",
+   "url": "https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-105109/"
+  },
+  {
+   "title": "An Account of the Death of Mr. George William Richman (1755)",
+   "publisher": "Philosophical Transactions, text archive by Jim Clifford",
+   "url": "https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-104909/"
+  },
+  {
+   "title": "Leyden jar",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Leyden_jar"
+  },
+  {
+   "title": "The great debate about if Benjamin Franklin really flew his kite",
+   "publisher": "National Constitution Center",
+   "url": "https://constitutioncenter.org/amp/blog/the-great-debate-about-if-benjamin-franklin-really-flew-his-kite"
+  },
+  {
+   "title": "Lightning rod",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lightning_rod"
+  },
+  {
+   "title": "Lightning",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lightning"
+  },
+  {
+   "title": "Bibliographical History of Electricity and Magnetism (Paul F. Mottelay, 1922)",
+   "publisher": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/cache/epub/74764/pg74764-images.html"
+  }
+ ]
+}

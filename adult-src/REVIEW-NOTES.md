@@ -43,6 +43,9 @@ Reported by the writers. Nothing here has been confirmed yet.
 - telephone 02: "well under an hour"; sources say within about an hour.
 - telephone 03: O'Reilly v. Morse dated 1853; decided on 30 January 1854.
 - telephone 04 (and story.json keyFacts): the Queen's message taking about 16 hours to send; Hunt says that included an interruption for cable work, Wikipedia gives 67 minutes, with 16 hours for the confirmation copy.
+- electricity 01: says the poorest used rushlights because candles cost too much; Gilbert White says the very poor bought halfpenny candles, less economically.
+- electricity 02: Gray's line "about 800 ft"; his longest was 765 ft.
+- electricity 03: Richmann killed by ball lightning; the 1755 account describes a discharge from his roof rod.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -126,3 +129,6 @@ Reported by the writers. Nothing here has been confirmed yet.
 - telephone 02: sources conflict on Chappe speeds; wage-bill estimate is the writer's illustration.
 - telephone 03: Vail/Morse code credit disputed; open/closed-circuit remark is uncited.
 - telephone 04: cable resistance, capacitance and tree counts are the writer's calculations: recompute. Cotton table uses the 2013 working paper, not the published 2018 version.
+- electricity 01: Gas Light and Coke capital (1 million or 200,000 pounds); whaling peak (1846 or 1858); open-fire efficacy is a 1994 draft figure.
+- electricity 03: Dalibard/kite dates; insulation of the Marly rod (silk cords or wine bottles).
+- electricity 04: Paris demonstration (Mottelay November 1800; November 1801 used); pile invention date; second metal in Nicholson's pile (Mottelay copper; calculated with zinc).
