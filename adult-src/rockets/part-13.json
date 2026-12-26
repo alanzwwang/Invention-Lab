@@ -1,0 +1,411 @@
+{
+ "n": 13,
+ "title": "Apollo 11 to Apollo 17: Margins, Failure and the Returns of Lunar Exploration, 1969-1972",
+ "when": "1969 – 1972",
+ "abstract": "Between July 1969 and December 1972 six American crews landed on the Moon, a seventh survived the loss of its spacecraft's main oxygen supply, and four Soviet attempts to launch a comparable rocket failed. This chapter asks what separated success from failure when the margins were so thin. It examines the Saturn V as a production system, the overloaded guidance computer and the disputed propellant reserve of the Apollo 11 landing, the chain of small oversights behind Apollo 13, the growth of scientific output across the later missions, and the contrasting test philosophy of the Soviet N1. The argument is that Apollo succeeded less through faultless hardware than through ground testing, spare capability and organisations able to interpret faults quickly, and that these qualities were expensive. The chapter closes with the budget, the polls and the unsettled question of how the programme's value should be measured.",
+ "sections": [
+  {
+   "heading": "A launch vehicle designed around one trajectory",
+   "blocks": [
+    "The Saturn V is usually introduced by its size, but its more interesting property is specialisation. It was 111 metres tall and 10 metres across at the base, and its fuelled mass on Apollo flights lay between about 2,820 and 2,965 tonnes. All of that existed to place roughly 43.5 tonnes on a path to the Moon [1]. The payload fraction for the mission was therefore about 1.5 per cent. That figure was itself the result of a contested decision. In June 1962 NASA settled on lunar orbit rendezvous, in which a small, purpose-built lander separates from a mother ship in lunar orbit, instead of landing the entire return vehicle on the surface. John Houbolt of the Langley Research Center had argued for the scheme when it was unpopular, and the choice allowed one Saturn V to do work that would otherwise have required a much larger rocket of the proposed Nova class. The historian James Hansen has argued that without it a landing before 1970 would probably not have happened [8].",
+    "The three stages came from three companies, and each was optimised for its part of the climb. Boeing built the first stage, the S-IC, whose five F-1 engines burned refined kerosene and liquid oxygen for about 150 seconds. North American Aviation built the second, the S-II, and Douglas Aircraft the third, the S-IVB; both used the J-2 engine, burning liquid hydrogen and liquid oxygen. IBM supplied the instrument unit, a ring less than a metre high that carried the guidance equipment [1]. Dividing the vehicle in this way spread the work across industry, but it also meant that the interfaces between contractors, the loads, voltages, connectors and timing signals each side assumed the other would provide, became engineering objects in their own right. Two of the best-known crises of the programme, discussed below, began at such interfaces.",
+    {
+     "table": {
+      "caption": "Principal characteristics of the Saturn V stages; propellant is gross mass minus empty mass [1]",
+      "head": [
+       "Stage",
+       "Builder",
+       "Engines",
+       "Gross mass (t)",
+       "Empty mass (t)",
+       "Propellant (t)",
+       "Specific impulse (s)"
+      ],
+      "rows": [
+       [
+        "S-IC (first)",
+        "Boeing",
+        "5 × F-1",
+        "2,214",
+        "137",
+        "2,077",
+        "about 260 (sea level)"
+       ],
+       [
+        "S-II (second)",
+        "North American Aviation",
+        "5 × J-2",
+        "470",
+        "43",
+        "427",
+        "about 424 (vacuum)"
+       ],
+       [
+        "S-IVB (third)",
+        "Douglas Aircraft",
+        "1 × J-2",
+        "120.5",
+        "15.2",
+        "105.3",
+        "about 424 (vacuum)"
+       ]
+      ]
+     }
+    },
+    "The rocket left the ground slowly. Taking the nominal sea-level thrust of 33,000 kilonewtons and a mass of 2,900 tonnes, the ratio of thrust to weight was only about 1.16, so the net upward acceleration was about one sixth of gravity. The value was a compromise. A larger surplus of thrust would have demanded heavier engines that would be dead weight later in the burn; a smaller one would have spent more propellant simply holding the vehicle up. As propellant drained at more than ten tonnes a second, acceleration rose steadily, which is why loads near the end of a stage's burn, and not at lift-off, governed much of the structural design [1].",
+    {
+     "eq": "a = F / m − g = 33.0 × 10⁶ / 2.9 × 10⁶ − 9.81 ≈ 1.57 m/s²",
+     "where": "F is first-stage thrust in newtons, m the lift-off mass in kilograms, g the acceleration due to gravity in m/s², and a the net upward acceleration at the moment of release"
+    },
+    "Equally specialised was the way the vehicle was tested. Instead of proving each stage in turn with dummy upper stages, NASA adopted what it called all-up testing, flying all three live stages together from the first launch, the uncrewed Apollo 4 of November 1967. The method saved time and vehicles, but it depended on extensive firing of engines and stages on the ground beforehand. It did not guarantee clean flights. On Apollo 6, in April 1968, two second-stage engines shut down early and the third stage failed to restart. Of thirteen Saturn V launches between 1967 and 1973, twelve are counted as successes and that one as a partial failure [1]."
+   ]
+  },
+  {
+   "heading": "The Apollo 11 descent as a computing problem",
+   "blocks": [
+    "Apollo 11 was launched at 13:32 UTC on 16 July 1969 and reached lunar orbit on 19 July. On the following day Neil Armstrong and Buzz Aldrin separated the lunar module Eagle from the command module Columbia, in which Michael Collins remained [2]. The powered descent that followed lasted a little over twelve and a half minutes [5]. During it the vehicle was flown by an onboard digital computer reading an inertial platform and a landing radar, with the crew supervising and later modifying its commands.",
+    "The Apollo Guidance Computer was a 32-kilogram machine with a word length of 16 bits, one of them for parity. It had 2,048 words of erasable memory and 36,864 words of fixed memory, the latter in the form of core rope, in which the program was literally determined by the path of wires through or around magnetic cores. Each memory cycle took about 11.7 microseconds [3]. Such a computer could not run its many functions one after another. Hal Laning of the MIT Instrumentation Laboratory designed a small operating system for it: an Executive, which ran jobs in order of priority, and a Waitlist, which triggered short tasks at set times [3, 4]. The main navigation and guidance job was started afresh every two seconds [4].",
+    "A little over five minutes into the descent, at about 33,500 feet, the computer displayed the code 1202 [5]. The code reported an executive overflow. Each scheduled job needed one of eight blocks of working storage called core sets, and jobs doing vector arithmetic needed one of five larger blocks called VAC areas. If a job asked for a block and none was free, the program raised alarm 1202 in the first case or 1201 in the second and forced a restart [4]. The shortage of storage was a symptom. The underlying shortage was of time: guidance jobs were not finishing within their two seconds, so new copies were being started while old ones still held their storage.",
+    "The lost time was traced to the rendezvous radar, an instrument meant for the return to Columbia. Its angle-measuring circuits were excited by an 800-hertz supply whose frequency was locked to the computer's reference but whose phase was not. The interface control document had asked only for matching frequency. Depending on the instant at which one unit began sending its signal, the phase difference could take any value, and at unfavourable values the coupling electronics counted almost continuously, as though the antenna were trembling. Each false count took one memory cycle from the processor [3, 4]. The defect had been seen in the testing of an earlier lunar module, documented, and left uncorrected [4].",
+    "The size of the theft can be estimated from the hardware limits. The counters for the two radar angles could each run at no more than 6,400 pulses a second, and each pulse cost one cycle of about 11.72 microseconds. The product is an upper bound of about 15 per cent of all available time. Tests by the lander's manufacturer, Grumman, later found a practical maximum of 13.36 per cent, close to the 13 per cent that the MIT programmers had conservatively assumed [4]. In normal descent the processor was about 85 per cent busy, so a loss of 13 per cent left almost nothing. When Aldrin called up a display comparing radar and computed altitude, which required roughly another tenth of the machine's capacity, demand exceeded supply [3].",
+    {
+     "eq": "T = 2 × 6,400 s⁻¹ × 11.72 × 10⁻⁶ s ≈ 0.150",
+     "where": "T is the greatest fraction of processor time that false counts on two radar angles could consume; the measured maximum was 0.1336"
+    },
+    "What saved the landing was the response to overload. The software had been written with restart protection. Programs recorded waypoints as they progressed, so that after a restart the essential jobs could resume from the last recorded point without, for example, adding the same increment twice; only the latest copy of each protected job was rebuilt, and unprotected functions simply vanished [4]. Steering and engine control thus survived while the optional display did not. In Houston, the guidance officer Steve Bales and the engineer Jack Garman judged that alarms of this kind need not stop the descent [2]. Credit for the design belongs to a group. Laning devised the scheduling system, Margaret Hamilton led the team that implemented the flight software, and Allan Klumpp and Don Eyles were among those who wrote the landing guidance and throttle programs [3, 4]."
+   ]
+  },
+  {
+   "heading": "How close was the landing? Propellant, position and a disputed margin",
+   "blocks": [
+    "The second difficulty was navigational. Eagle came in long. Small velocity errors accumulated while the lander was coasting put it about three miles further downrange than planned when the engine was lit, and it eventually touched down some 6.6 kilometres beyond the intended point. Armstrong himself noted that a timing error of one second corresponds to about a mile on the ground [5]. Several causes of the original error have been proposed, including residual air pressure in the docking tunnel at separation, a manoeuvre made for visual inspection, and the uneven lunar gravity produced by buried concentrations of mass [2].",
+    "The consequence was that the automatic targeting pointed at a field of boulders beside West Crater. At about 650 feet Armstrong changed the autopilot to an attitude-hold mode, and at about 430 feet he entered the semi-manual program in which he controlled attitude directly while the computer held a selected rate of descent [4]. This is often described as taking over from the computer. It was in fact a division of labour, since the digital autopilot still fired the thrusters and the computer still regulated the throttle. It also happened to reduce the processing load, and no further alarms occurred in the final two minutes and twenty seconds [4]. Touchdown came at 20:17:40 UTC on 20 July [2].",
+    "Accounts of the remaining propellant vary widely, partly because they answer different questions. The descent tanks carried a low-level sensor. When it was uncovered, controllers began a 94-second count towards a call, known as Bingo, after which the crew had 20 seconds either to land or to abort. On Apollo 11 the sensor tripped early, because the lander's movements were making the liquid slosh, and the crew lost about half a minute of apparent flight time as a result [5]. The contemporary impression of a margin of twenty seconds or so came from this premature clock. Post-flight analysis gave about 770 pounds of propellant on board at touchdown, of which about 100 pounds could not have been used. The remainder would have lasted about 45 seconds, including the 20 seconds reserved for an abort [5].",
+    "The figures can be tested against each other. Usable propellant of 670 pounds divided by 45 seconds implies consumption of about 14.9 pounds a second. Independently, the burn lasted 12 minutes 34 seconds against a planned 11 minutes 58 seconds, and the 36 extra seconds are said to have cost about 530 pounds, or 14.7 pounds a second [5]. The agreement suggests that both numbers describe the same near-hovering flight. The conclusion is that the landing was tight, although less desperate than the calls in the recording imply, and that most of the original reserve had been spent on the search for a clear site.",
+    "A less familiar risk came to light only afterwards. Telemetry from Apollo 11 and 12 showed the throttle oscillating by about a quarter of its value in the final phase. Clint Tillman at Grumman noticed the pattern. Eyles, who had written the throttle routine, later explained that the specification gave an engine lag of 0.3 seconds, that he had compensated for only 0.2 because simulations looked satisfactory, and that the real lag was about 0.075. Over-compensation had left the loop barely stable; full compensation for the documented figure would, by later analysis, have made it unstable. Eyles suggests that following the document exactly might have forced an abort, and expressly invites others to check the claim [4]. It remains one participant's inference, yet it illustrates how a correct specification and safe behaviour can come apart when an interface document is out of date."
+   ]
+  },
+  {
+   "heading": "Apollo 13: an accident assembled over years",
+   "blocks": [
+    "Apollo 13 was launched on 11 April 1970 with James Lovell, Jack Swigert and Fred Haise. Its first serious fault came during ascent. The centre engine of the second stage shut down about two minutes early because of severe pogo, a lengthwise oscillation in which structural vibration, propellant flow and engine thrust reinforce one another. A remedy existed but had not been fitted to that vehicle because of the schedule. The remaining engines burned longer and the mission continued [10]. The episode is overshadowed by what followed, although it was itself a near miss, and it shows that the system could absorb a fault without anyone fully appreciating how large the fault had been.",
+    "The failure that ended the landing happened almost 56 hours after launch. Swigert switched on the fans that stirred the contents of the service module's oxygen tanks. Damaged insulation on wires inside tank 2 allowed a short circuit, the insulation, made of Teflon, burned in the oxygen, and the rising pressure burst the tank. Tank 1 was damaged and drained over roughly the next two hours [9, 10]. Because the fuel cells consumed the same oxygen, the command module lost its supply of electricity and water together with its reserve of breathing gas. Swigert reported, \"Okay, Houston, we've had a problem here\" [10]. The popular version in the present tense is a later alteration.",
+    "The damage to the wiring had occurred on the ground, and its history is a textbook example of latent failure. The tank had been designed for the spacecraft's 28-volt supply. The requirement was later changed so that heaters could also run on 65-volt ground power at the launch site, and all the components were upgraded except the thermostatic switches that protected the heaters. The tank had also been dropped about two inches during earlier removal from another spacecraft, possibly loosening a fill line. When it would not empty normally after a countdown test, engineers boiled the oxygen off by running the heaters for about eight hours at the higher voltage. The switches, meant to open at 80 degrees Fahrenheit, probably welded shut. Local temperatures may have exceeded 1,000 degrees Fahrenheit. Nobody noticed, because the gauge could not read above about 80 to 85 degrees [9, 10].",
+    "No single action in that sequence was reckless by the standards of the time. A supplier missed one consequence of a revised specification, a minor handling accident was recorded and dismissed, a workaround was adopted under schedule pressure, and an instrument was built with a range that made the dangerous condition invisible. The review board under Edgar Cortright also criticised the design for placing combustible material and electrical wiring together inside a vessel of oxygen, and recommended that such material be reduced. That was done before Apollo 14 [10].",
+    "Survival depended on capability that had been carried for another purpose. The lunar module Aquarius had its own batteries, oxygen, water and engine. Its descent engine returned the spacecraft to a path that would swing round the Moon and back to Earth, and then, about two hours after closest approach, fired for 4 minutes 23 seconds to shorten the journey. The crew rationed water to about 200 millilitres each per day, the cabin cooled to about 3 degrees Celsius, and flight controllers worked out how to restart a command module that had never been meant to be shut down in flight. Because the two craft used differently shaped canisters of lithium hydroxide to absorb carbon dioxide, engineers devised an adapter from items on board, including duct tape and covers from manuals [10]. The mismatch was another interface that had seemed unimportant, because in normal operation neither vehicle needed the other's supplies.",
+    "The crew landed in the Pacific on 17 April. The board described the event as a near disaster averted by the performance of the crew and the ground team [10]. The verdict is fair, but it should not hide the role of timing. The explosion occurred on the way to the Moon, with a full lander attached. A similar failure after the landing, with the descent stage left behind on the surface, would have left no comparable reserve."
+   ]
+  },
+  {
+   "heading": "From demonstration to field science",
+   "blocks": [
+    "The Apollo 11 crew spent a little over two and a half hours outside, collected 21.55 kilograms of material, and installed a small package of instruments [2]. Later flights changed the balance between proving that a landing was possible and using it. Apollo 12 included two excursions; Apollo 15, 16 and 17 carried extended supplies and an electric roving vehicle, and each supported three excursions totalling eighteen to twenty-two hours. The table shows how rapidly the output rose. By the end, twelve men had worked on the surface for about eighty hours in all [8].",
+    {
+     "table": {
+      "caption": "Surface work and returned samples on the six landing missions [8]",
+      "head": [
+       "Mission",
+       "Year",
+       "Excursion time",
+       "Samples (kg)",
+       "Samples per hour outside (kg)"
+      ],
+      "rows": [
+       [
+        "Apollo 11",
+        "1969",
+        "2 h 31 min",
+        "21.55",
+        "8.6"
+       ],
+       [
+        "Apollo 12",
+        "1969",
+        "7 h 45 min",
+        "34.30",
+        "4.4"
+       ],
+       [
+        "Apollo 14",
+        "1971",
+        "9 h 21 min",
+        "42.80",
+        "4.6"
+       ],
+       [
+        "Apollo 15",
+        "1971",
+        "18 h 33 min",
+        "76.70",
+        "4.1"
+       ],
+       [
+        "Apollo 16",
+        "1972",
+        "20 h 14 min",
+        "94.30",
+        "4.7"
+       ],
+       [
+        "Apollo 17",
+        "1972",
+        "22 h 2 min",
+        "110.40",
+        "5.0"
+       ]
+      ]
+     }
+    },
+    "The last column is a warning against simple measures. By weight per hour, the first landing was the most productive, because Armstrong shovelled soil quickly at the end of a short excursion near one lander. The later crews collected at a lower rate because they were travelling, photographing rocks in place, drilling cores and choosing specimens for their geological setting. A documented rock whose position is known answers questions that a bulk scoop cannot. Samples are also not the only product: instruments left behind continued to report, and laser reflectors need no power at all.",
+    "The sample collection amounts to about 382 kilograms, divided into some 2,200 separate specimens, from six sites. Three Soviet robotic missions added about 300 grams from three more places. Most of the Apollo material is kept at the Johnson Space Center in Houston, and nearly 400 samples are still sent out each year for research and teaching [7]. That rate of use, half a century later, is a strong argument for sample return as a method, because laboratories can apply instruments that did not exist when the rocks were collected.",
+    "The rocks overturned several expectations. The dark plains proved to be basalt, with ages from about 3.2 billion years, while pieces of the bright highlands reached back towards 4.6 billion years, nearly the age of the Solar System. The light-coloured, feldspar-rich rock called anorthosite, including the Apollo 15 specimen nicknamed the Genesis Rock, was best explained as crystals that had floated to the top of a deep ocean of molten rock. A chemically distinct component rich in potassium, rare-earth elements and phosphorus, abbreviated KREEP, looked like the last residue of the same ocean as it solidified [8]. A body that had once been largely molten could not have been assembled gently from cold dust.",
+    "These results framed the modern theory of lunar origin. William Hartmann and Donald Davis proposed in 1975 that a large body had struck the early Earth, and Alastair Cameron and William Ward developed the idea of a glancing collision with an object the size of Mars. At a conference in Hawaii in 1984 the giant impact emerged as the preferred explanation. The same samples, however, supply its most awkward evidence. Lunar and terrestrial rocks have almost identical proportions of oxygen isotopes, although simple models predict that the Moon should be made mainly of the impactor [12]. The Apollo collection thus did not close the subject. It narrowed the choices and set the tests that any successful theory must pass."
+   ]
+  },
+  {
+   "heading": "The N1 and the cost of not testing",
+   "blocks": [
+    "The Soviet Union had a crewed lunar programme of its own, which it did not acknowledge at the time. Its launcher, the N1, stood about 105 metres high and weighed about 2,750 tonnes when fuelled, comparable to the Saturn V, but its thirty first-stage engines produced a greater thrust, about 45,400 kilonewtons. No other stage flown exceeded that until 2023. Because all its stages burned kerosene and not hydrogen, its payload was smaller, at about 95 tonnes to low orbit [11] against about 140 tonnes for the American rocket [1].",
+    "The choice of thirty engines followed from institutional conflict as well as from technical judgement. Sergei Korolev wanted kerosene and liquid oxygen. Valentin Glushko, the leading designer of large engines, favoured storable toxic propellants, and the two had a personal history that made compromise difficult. Korolev turned to Nikolai Kuznetsov, whose organisation came from aviation and offered a smaller engine. Meanwhile Vladimir Chelomei's bureau competed for lunar work and was given the circumlunar mission in 1965. Korolev died in January 1966, and Vasily Mishin inherited an underfunded programme with a divided industry behind it [11].",
+    "The decisive difference from Apollo lay on the ground. The complete first stage, with its thirty engines, was never fired on a test stand. Some valves operated by pyrotechnic charges could be used only once, so the engines actually installed could not be tested and then flown. Interactions between engines, pipework, structure and exhaust plumes therefore appeared for the first time in flight [11]. In effect the Soviet programme used all-up testing without the preparatory work that made the method tolerable at NASA.",
+    {
+     "table": {
+      "caption": "The four N1 launches, all without crews and all lost during first-stage flight [11]",
+      "head": [
+       "Date",
+       "Failure sequence",
+       "Outcome"
+      ],
+      "rows": [
+       [
+        "21 February 1969",
+        "Electrical transient, then vibration, leak and fire; control system stopped all engines at 68 s",
+        "Vehicle lost"
+       ],
+       [
+        "3 July 1969",
+        "Turbopump of one engine exploded at about lift-off",
+        "Fell back on the pad after about 23 s; rebuilding took 18 months"
+       ],
+       [
+        "26 June 1971",
+        "Unexpected flow under the base caused uncontrolled roll",
+        "Broke up at about 48 s"
+       ],
+       [
+        "23 November 1972",
+        "Planned shutdown of six centre engines burst fuel lines and led to fire",
+        "First stage broke up at about 107 s"
+       ]
+      ]
+     }
+    },
+    "A simple probability model shows why engine numbers matter and why they are not the whole explanation. Suppose each engine independently has a 99 per cent chance of completing its burn. Five engines all succeed with probability 0.951, while thirty all succeed with probability 0.740. If the vehicle can lose one engine and continue, however, the figure for thirty rises to about 0.964, better than that of the five-engine cluster with no such tolerance. The designers of the N1 understood this and provided a controller, called KORD, that could shut down a failing engine and its opposite number to keep thrust balanced. The model breaks down when failures are not independent. An exploding pump damages its neighbours, and in one case the controller itself misread an electrical signal and shut down healthy engines [11]. The later success of clusters of many engines on other vehicles suggests that the fault lay in unproven interactions and slow monitoring, not in the number thirty.",
+    {
+     "eq": "P₁ = p³⁰ + 30 p²⁹ (1 − p); for p = 0.99, P₁ ≈ 0.740 + 0.224 = 0.964",
+     "where": "p is the chance that one engine works for the full burn, and P₁ the chance that no more than one of thirty independent engines fails"
+    },
+    "The programme was suspended in 1974, after Glushko had replaced Mishin, and formally ended two years later [11]. Robotic spacecraft became the public face of Soviet lunar exploration. Luna 15 crashed in the Sea of Crises while Armstrong and Aldrin were still on the surface [2], but later missions in the series brought back the small samples mentioned above [7]. They were scientifically valuable and cost no lives, though each returned grams from a single spot where a trained crew returned tens of kilograms from many."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: what Apollo cost and what it was for",
+   "blocks": [
+    "The accounting is less settled than the engineering. The Planetary Society's reconstruction puts Project Apollo at 25.8 billion dollars in the money of the day for 1960 to 1973, or about 309 billion when adjusted with an index of aerospace costs to 2025 prices. Including the Gemini flights and the robotic lunar probes raises the current-dollar total to about 28 billion [6]. Other summaries give 25.4 billion dollars and an equivalent of about 257 billion in 2023 prices [8]. The differences reflect which facilities and salaries are charged to the programme and which price index is used, and they matter whenever Apollo is held up as a yardstick for a new project.",
+    {
+     "table": {
+      "caption": "Project Apollo spending, 1960-1973, as reconstructed by the Planetary Society [6]",
+      "head": [
+       "Element",
+       "Billion US dollars (then-year)",
+       "Billion US dollars (2025, as stated)"
+      ],
+      "rows": [
+       [
+        "Spacecraft",
+        "8.1",
+        "99"
+       ],
+       [
+        "Launch vehicles",
+        "9.4",
+        "118"
+       ],
+       [
+        "Development and operations",
+        "3.1",
+        "32"
+       ],
+       [
+        "Facilities, salaries and overhead",
+        "5.2",
+        "60.5"
+       ],
+       [
+        "Total",
+        "25.8",
+        "309"
+       ]
+      ]
+     }
+    },
+    "Dividing the total by the mass of samples gives about 67,500 then-year dollars a gram, a calculation sometimes used to ridicule the enterprise. It is arithmetically sound and historically misleading. The programme was approved as a demonstration of national capability during the Cold War, with science a passenger until its later flights. It is equally misleading to defend it by listing commercial spin-offs, since the same money might have produced other inventions if spent directly. One effect is better documented: by 1963 Apollo was consuming about 60 per cent of American production of integrated circuits, an early and demanding market for a young industry [8]. How far that hastened a development already under way, with missile programmes also buying, cannot be measured exactly.",
+    "Public support is another area where memory and record diverge. Roger Launius, comparing poll data from several sources, challenged the widespread belief that enthusiasm for spaceflight peaked in the Apollo years and declined afterwards, finding some of the usual assumptions wrong and others incomplete [13]. Spending reached its maximum in 1966, three years before the landing [6], so the retreat had begun well before the public celebration. The last planned flights were cancelled as budgets shrank and as the Skylab station and the Space Shuttle competed for money and vehicles [8]. Seen this way, the end of Apollo needs little special explanation. The political goal had been met, and no other purpose of equal weight had been found.",
+    "Historians also differ over whom to credit. Early accounts centred on astronauts and on leading managers. Later work has turned to contractors, programmers, technicians and seamstresses; Charles Fishman's estimate is that some 410,000 people at about 20,000 companies contributed [8]. The wider focus alters the explanation as well as the list of names. If success was produced by a few exceptional individuals, it is hard to repeat. If it came from methods of interface control, testing, simulation and review, it can in principle be learned, although the oxygen tank and the radar supply show how those methods could still miss a line in a document.",
+    "The claim that the landings were staged is not part of this debate, because it has no evidential standing. The rocks have been studied by laboratories in many countries, their properties agree with those of the separate Soviet samples in being unmistakably lunar, and spacecraft orbiting the Moon have photographed the landing sites and equipment [7, 8]. The serious questions concern choice. Six landings showed that people could do useful fieldwork on another world. They did not show that doing so was the best use of the money, or that a programme built for speed could be made to last."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Lunar orbit rendezvous",
+   "def": "A mission plan in which a small lander separates from a mother ship in lunar orbit and later returns to it, so that the heavy equipment for the journey home is never landed."
+  },
+  {
+   "term": "All-up testing",
+   "def": "The practice of flying a rocket with all its live stages from the first test launch instead of adding them one at a time."
+  },
+  {
+   "term": "Executive overflow",
+   "def": "The condition in which the Apollo computer's scheduler had no free storage block for a new job, reported as alarm 1201 or 1202."
+  },
+  {
+   "term": "Restart protection",
+   "def": "A programming method that records progress at waypoints so that essential jobs can resume correctly after the computer is restarted."
+  },
+  {
+   "term": "Cycle stealing",
+   "def": "The use of memory cycles by input counters, which delays the running program without interrupting it in the ordinary sense."
+  },
+  {
+   "term": "Pogo",
+   "def": "A lengthwise vibration of a rocket in which structural motion, propellant flow and engine thrust reinforce one another."
+  },
+  {
+   "term": "Latent failure",
+   "def": "A fault introduced long before an accident that stays unnoticed until other events make it dangerous."
+  },
+  {
+   "term": "Anorthosite",
+   "def": "A pale rock made mainly of calcium-rich feldspar that forms much of the ancient lunar highland crust."
+  },
+  {
+   "term": "KREEP",
+   "def": "Lunar material enriched in potassium, rare-earth elements and phosphorus, interpreted as a late residue of a crystallising magma ocean."
+  }
+ ],
+ "check": [
+  {
+   "q": "What was the underlying cause of the 1201 and 1202 alarms during the Apollo 11 landing?",
+   "a": "False counts from the rendezvous radar circuits took processor time that the guidance jobs needed",
+   "wrong": [
+    "A coding error made the engine throttle program run in an endless loop",
+    "The landing radar failed and sent no altitude data to the computer",
+    "The crew entered the wrong landing coordinates before the descent"
+   ],
+   "why": "The radar electronics and the computer had supplies matched in frequency but not in phase, so the counters ran almost continuously and used up to about 13 per cent of the machine's time."
+  },
+  {
+   "q": "Why did the Apollo 11 low-level propellant warning give too pessimistic a picture?",
+   "a": "Sloshing liquid uncovered the sensor early",
+   "wrong": [
+    "The gauge was calibrated for Earth's gravity",
+    "A leak was draining only one of the tanks",
+    "Controllers started the countdown at the wrong time by mistake"
+   ],
+   "why": "The movement of the lander made the liquid slosh, so the sensor tripped nearly 30 seconds early; later analysis found about 45 seconds of usable propellant."
+  },
+  {
+   "q": "Which oversight allowed the heaters to damage the wiring in Apollo 13's oxygen tank?",
+   "a": "Thermostatic switches suited to 28 volts were used with a 65-volt ground supply",
+   "wrong": [
+    "The tank was filled with hydrogen instead of oxygen during a test",
+    "The heaters were left running for two days after launch",
+    "The fans had been removed to save weight"
+   ],
+   "why": "The other components were upgraded for the higher ground voltage but the switches were missed, and they probably welded shut during the long boil-off."
+  },
+  {
+   "q": "What most clearly distinguished N1 development from that of the Saturn V?",
+   "a": "The complete N1 first stage was never fired on a test stand before flight",
+   "wrong": [
+    "The N1 used only solid propellant",
+    "The N1 was tested with crews on board from the start",
+    "The N1 had fewer first-stage engines than the Saturn V"
+   ],
+   "why": "Interactions among the thirty engines and their pipework were discovered only in flight, and all four launches failed."
+  }
+ ],
+ "discussion": [
+  "Several Apollo problems arose from interface documents that were followed correctly but were incomplete. How should an engineering organisation look for requirements that nobody has written down?",
+  "Is mass of samples per hour, or cost per gram, ever a useful way to compare human and robotic exploration? What measure would you propose instead?",
+  "If the Soviet programme had received full funding for ground testing after 1966, would the history of lunar exploration have been different? What evidence would bear on the answer?"
+ ],
+ "sources": [
+  {
+   "title": "Saturn V",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Saturn_V"
+  },
+  {
+   "title": "Apollo 11",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Apollo_11"
+  },
+  {
+   "title": "Apollo Guidance Computer",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Apollo_Guidance_Computer"
+  },
+  {
+   "title": "Tales from the Lunar Module Guidance Computer (Don Eyles)",
+   "publisher": "Don Eyles, paper for the American Astronautical Society",
+   "url": "https://www.doneyles.com/LM/Tales.html"
+  },
+  {
+   "title": "The First Lunar Landing: annotated transcript",
+   "publisher": "Apollo Lunar Surface Journal",
+   "url": "https://apollojournals.org/alsj/a11/a11.landing.html"
+  },
+  {
+   "title": "How much did the Apollo program cost?",
+   "publisher": "The Planetary Society",
+   "url": "https://www.planetary.org/space-policy/cost-of-apollo"
+  },
+  {
+   "title": "Lunar Rocks and Soils from Apollo Missions",
+   "publisher": "NASA Johnson Space Center, Astromaterials Curation",
+   "url": "https://curator.jsc.nasa.gov/lunar/"
+  },
+  {
+   "title": "Apollo program",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Apollo_program"
+  },
+  {
+   "title": "The Apollo 13 Accident",
+   "publisher": "NASA Space Science Data Coordinated Archive",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/ap13acc.html"
+  },
+  {
+   "title": "Apollo 13",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Apollo_13"
+  },
+  {
+   "title": "N1 (rocket)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/N1_(rocket)"
+  },
+  {
+   "title": "Giant-impact hypothesis",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Giant-impact_hypothesis"
+  },
+  {
+   "title": "Evolving public perceptions of spaceflight in American culture (R. D. Launius, 2003)",
+   "publisher": "Acta Astronautica, via NASA Technical Reports Server",
+   "url": "https://ntrs.nasa.gov/citations/20040093632"
+  }
+ ]
+}

@@ -272,3 +272,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - airplane 17-20: several pages read as summaries; worked-example inputs mostly labelled assumptions; general remarks in the debate sections are uncited (Reason's model, automation safety, European military orders).
 - airplane 19: composite shares read off a GAO chart; MCAS and drone-casualty figures rest on Wikipedia.
 - airplane 20: 2026 items will date; hydrogen, eVTOL and patent-war facts rest on Wikipedia.
+- rockets 13: Eyles's claim that "correct" throttle compensation would have forced an abort (given as Eyles's own inference); Apollo cost totals differ by source. 13 has 13 sources, 14 and 15 have 14.
+- rockets 14: Saturn V delta-v table is the writer's calculation with an assumed 2.8 km/s first-stage exhaust velocity: recompute.
+- rockets 15: average cost per flight at 500 flights mixes price years; Salyut 7's days in orbit counted from its dates.
+- rockets 16: 2026 facts (Tiangong visitor, spacewalk totals) rest on Wikipedia only; propellant figures are estimates.

@@ -1,0 +1,410 @@
+{
+ "n": 14,
+ "title": "Propulsion, Staging and Atmospheric Entry: The Energy Budget of Spaceflight",
+ "when": "Principles, with cases from 1810 to the present",
+ "abstract": "Chemical rockets work close to the limit of what their propellants allow, and most of their design follows from that fact. This chapter derives the main constraints and tests them against real hardware. It compares solid and liquid propellants, explains what a turbopump, injector and converging-diverging nozzle must do, and uses the rocket equation to show numerically why the Saturn V needed three stages when a single stage with the same propellant would have fallen short of orbit. It then follows the energy in the opposite direction, asking how a returning capsule can shed tens of megajoules per kilogram without being destroyed. The history of the F-1 injector and of the Apollo heat shield shows that calculation alone was not enough: both depended on large test programmes, and both produced misleading test results. The recent loss of char from the Orion heat shield indicates that the problem of representative testing has not been solved permanently.",
+ "sections": [
+  {
+   "heading": "Choosing a propellant: energy, density and control",
+   "blocks": [
+    "A rocket carries both a fuel and an oxidiser, together called propellant, and obtains thrust by expelling their combustion products. The most useful single measure of quality is specific impulse, the thrust obtained per unit weight of propellant consumed each second. It is expressed in seconds, and multiplying it by standard gravity gives the effective exhaust velocity. Propellants cannot be ranked by this figure alone, however. A vehicle designer also needs to know how large the tanks will be, how much thrust can be produced from a given area at the base, how long the vehicle can wait before launch, and whether the engine must be stopped or restarted.",
+    "Solid motors combine fuel and oxidiser in a single mass, the grain, cast inside the case that also serves as the combustion chamber. The rate at which gas is produced equals the density of the propellant multiplied by the rate at which the surface recedes and by the area exposed. The internal shape of the grain therefore acts as a programme written in advance: a star-shaped bore can hold thrust nearly level, while a plain cylindrical bore gives a thrust that varies as the hole widens [6]. The method is simple, compact and always ready. Its weaknesses follow from the same feature. A simple motor cannot be shut down once lit, and any crack, void or separation of the grain from the case exposes extra surface, raises the pressure and may rupture the case. The motor that will fly cannot be tested first, so confidence rests on control of manufacture [5, 6].",
+    "Liquid engines separate storage from combustion. They are more complicated, but they can be fired on a stand before flight, throttled within limits, shut down in an emergency and in some designs restarted [5]. Among liquids the main contrast is between refined kerosene and liquid hydrogen, each burned with liquid oxygen. Hydrogen gives much the higher exhaust velocity because its products are light. It is also remarkably thin: about 70 kilograms per cubic metre against about 820 for the kerosene grade known as RP-1 [5]. A hydrogen stage must therefore be bulky, insulated and served by larger pumps. The usual compromise is dense propellant or solid boosters at the bottom, where thrust and compactness count, and hydrogen above, where each tonne saved is worth most.",
+    "A third group trades performance for certainty. Hypergolic propellants ignite as soon as they meet, so no separate ignition system is required. That is a considerable advantage, because ignition is a dangerous moment: a delay of a few tens of milliseconds can allow unburned liquid to collect in the chamber, and the pressure surge when it finally lights can destroy an engine [5]. Such propellants are toxic and yield less impulse than hydrogen, but they can be stored for long periods. Apollo relied on them for the engines on which a crew's return depended. The lunar module's descent engine combined them with a pintle injector, which kept the mixture under control over a wide range of flow and so made deep throttling possible [5].",
+    {
+     "table": {
+      "caption": "Representative specific impulse of propellant types; values depend on chamber pressure and nozzle size as well as on chemistry [2, 3, 6]",
+      "head": [
+       "Type",
+       "Example",
+       "Specific impulse (s)",
+       "Exhaust velocity (km/s)"
+      ],
+      "rows": [
+       [
+        "Black powder",
+        "Early rockets",
+        "about 80",
+        "0.8"
+       ],
+       [
+        "Aluminised composite solid",
+        "Space Shuttle booster, vacuum",
+        "268",
+        "2.6"
+       ],
+       [
+        "Kerosene and oxygen",
+        "F-1, sea level",
+        "263",
+        "2.6"
+       ],
+       [
+        "Kerosene and oxygen",
+        "RD-180, vacuum",
+        "339",
+        "3.3"
+       ],
+       [
+        "Hydrogen and oxygen",
+        "J-2, vacuum",
+        "about 424",
+        "4.2"
+       ],
+       [
+        "Hydrogen and oxygen",
+        "RS-25, vacuum",
+        "452",
+        "4.4"
+       ]
+      ]
+     }
+    },
+    "The table also shows how much has not changed. Between the best kerosene engine and the best hydrogen engine listed there is a factor of about 1.3, and no widely used chemical combination does much better. Improvement since the 1960s has come mostly from higher chamber pressure, lighter structures, cheaper manufacture and, more recently, recovery of stages, and not from new chemistry. The upper limit is set by the energy of chemical bonds and the mass of the molecules produced, neither of which an engineer can alter."
+   ]
+  },
+  {
+   "heading": "Inside a large liquid engine",
+   "blocks": [
+    "The F-1, five of which lifted the Saturn V, illustrates what the abstract figures demand. Each engine consumed about 1,789 kilograms of liquid oxygen and 788 kilograms of kerosene every second and gave about 6,770 kilonewtons of thrust at sea level [2]. The product of mass flow and effective exhaust velocity should reproduce the thrust. With 2,577 kilograms a second and a specific impulse of 263 seconds, it gives about 6,650 kilonewtons, within two per cent of the published value; the remainder reflects rounding and differences between versions of the engine.",
+    {
+     "eq": "F = ṁ · Isp · g₀ = 2,577 × 263 × 9.81 ≈ 6.65 × 10⁶ N",
+     "where": "F is thrust, ṁ the propellant mass flow in kg/s, Isp the specific impulse in seconds and g₀ standard gravity in m/s²"
+    },
+    "Propellant must enter the combustion chamber at a pressure above that of the gas already there, which in the F-1 was about 70 bar. Tanks strong enough to hold such pressure would be far too heavy, so the liquids are stored at low pressure and raised by a turbopump. In the F-1 a single turbine delivered about 55,000 horsepower, or 41 megawatts, to both pumps. At one end of the assembly was gas at about 820 degrees Celsius and at the other liquid oxygen at about minus 184 [2]. NASA's history of the programme records that the turbopump absorbed more design effort than any other component and suffered eleven serious failures during development, nine of them explosions [1].",
+    "The turbine needs a source of hot gas, and engine cycles are classified by how that gas is made and what happens to it. In a gas-generator cycle, used by the F-1, a small part of the propellant is burned separately to drive the turbine and is then discharged; the arrangement is comparatively simple but wastes some energy. In staged combustion, the turbine exhaust passes on into the main chamber and burns completely, which permits higher pressure and efficiency at the price of severe conditions in the pumps and pipework. An expander cycle uses fuel warmed by cooling the engine, and is limited by the heat available [5]. The choice is an economic as well as a thermodynamic one, since the final few per cent of specific impulse can cost more in development than the added payload is worth.",
+    "No practical metal could survive unprotected contact with the F-1's exhaust, at around 3,200 degrees Celsius. The walls of the upper nozzle were therefore made from tubes through which fuel passed before being burned, a method known as regenerative cooling, while the spent turbine gas was fed into the lower extension to form a cooler film [2]. The construction used 178 primary tubes and 356 secondary ones, with about 900 metres of brazed joint between them. Joining a nickel alloy on this scale required furnace brazing in what was described as the largest furnace of its type [1]. In such details a rocket engine is as much a problem of manufacture as of combustion."
+   ]
+  },
+  {
+   "heading": "Combustion instability and the limits of theory",
+   "blocks": [
+    "The most serious obstacle to the F-1 was that it sometimes destroyed itself. Combustion releases energy close to the injector, a plate through which the propellants enter. If a pressure wave crossing the chamber causes slightly more propellant to burn at the moment of highest pressure, the wave is amplified. In a large chamber such oscillations can grow within milliseconds, strip away the insulating layer of gas at the wall and burn through the metal. In the F-1 the main frequency was about 4,000 cycles a second [2]. An engine was lost in this way on 28 June 1962, and two more had been lost by January 1963 [1].",
+    "Attempts to scale up the injector of a smaller engine, the H-1, failed. No reliable theory predicted which arrangement of holes would be stable. Rocketdyne and NASA's Marshall Space Flight Center formed specialist groups in 1962 and proceeded by controlled provocation. Small explosive charges were set off beside the burning propellants to create a disturbance on demand, and instruments recorded how long it took to die away. In early designs the oscillation could last more than 1,600 milliseconds, long enough to wreck the engine. By altering the size of the fuel holes, the angle at which jets met, and the arrangement of copper baffles that divided the face of the injector into compartments, the engineers brought the recovery time below 100 milliseconds. The flight design was approved in January 1965 [1].",
+    "The episode is sometimes presented as a triumph of trial and error over science. That is too simple. The tests were guided by physical reasoning about the coupling between pressure and burning, and the bomb technique turned an unpredictable accident into a repeatable measurement. What the programme did not produce was a general theory. Later work has improved understanding, but high-frequency instability is still described as poorly understood, and new large engines continue to be tested by deliberate disturbance [5]. A margin was demonstrated for one injector under defined conditions, and it could not be assumed to transfer to another."
+   ]
+  },
+  {
+   "heading": "The nozzle: turning heat into directed motion",
+   "blocks": [
+    "Hot gas in the chamber moves randomly in every direction. The nozzle converts that thermal motion into an ordered stream. In the converging part the gas accelerates until, at the narrowest section or throat, it reaches the local speed of sound. The flow is then said to be choked: the mass passing through is set by the throat area and by conditions in the chamber, and a further fall in outside pressure cannot increase it [9]. Beyond the throat the behaviour is the reverse of that seen in a garden hose. In supersonic flow the density of the gas falls faster than its speed rises, so a widening passage is required if the flow is to accelerate further. Gustaf de Laval used such a passage in a steam turbine in 1888, although the German engineer Ernst Körting had reportedly applied converging-diverging nozzles in steam jet pumps about ten years earlier. Robert Goddard was the first to use the form in a rocket engine [8].",
+    {
+     "eq": "vₑ = √{ (2γ/(γ − 1)) · (R T / M) · [1 − (pₑ/p)^((γ − 1)/γ)] }",
+     "where": "vₑ is ideal exhaust speed, γ the ratio of specific heats, R the universal gas constant, T the chamber temperature, M the molar mass of the exhaust, and pₑ and p the pressures at the exit and in the chamber"
+    },
+    "The formula explains several design choices at once. Speed rises with the square root of temperature divided by molar mass, so a light exhaust can be as valuable as a hot one. That is the main reason for hydrogen's advantage, and the reason such engines are run with more hydrogen than can be burned. For a chamber at 3,500 kelvin and 7 megapascals, γ of 1.22, a molar mass of 22 kilograms per kilomole and expansion to 0.1 megapascals, close to sea-level pressure, the ideal speed is about 2,800 metres a second [8]. Expanding the same gas to one tenth of that exit pressure raises it to about 3,190. The gain of 14 per cent requires a considerably larger bell and is available only at altitude.",
+    "Outside pressure matters because thrust has two parts, the momentum of the exhaust and the difference between exit pressure and ambient pressure acting on the exit area [9]. A bell large enough to work well in vacuum would, near the ground, expand the gas so far below atmospheric pressure that the flow could separate from the wall, producing sideways forces capable of damaging the structure [8]. A first-stage engine is therefore a compromise over a range of altitude. The F-1 had an expansion ratio of 16 with its extension fitted, and its specific impulse rose from about 263 seconds at sea level to about 304 in vacuum as the opposing pressure of the air disappeared [2]. A rocket consequently performs better, not worse, as it leaves the atmosphere."
+   ]
+  },
+  {
+   "heading": "The rocket equation and the arithmetic of staging",
+   "blocks": [
+    "The relation between propellant and speed was obtained several times. William Moore, a British mathematician, worked it out in 1810 and published it in 1813 in connection with military rockets. Konstantin Tsiolkovsky, who published it in 1903, is credited with being the first to use it to ask whether a rocket could reach the speeds needed for spaceflight. Goddard and Hermann Oberth derived it independently in the following two decades [4]. The change of speed available, called delta-v, depends only on the exhaust velocity and on the ratio of the vehicle's mass before and after the burn.",
+    {
+     "eq": "Δv = vₑ · ln(m₀/m₁)",
+     "where": "Δv is the ideal change of speed, vₑ the effective exhaust velocity, m₀ the mass at ignition and m₁ the mass when the burn ends"
+    },
+    "Because the logarithm grows slowly, speed is bought at an exponentially rising price. A common allowance for reaching low orbit, including what is lost to gravity and air resistance, is about 9.7 kilometres a second. With a hydrogen engine giving 4.5 kilometres a second throughout, the propellant would have to form about 88 per cent of the initial mass [4]. With an average of 3.3, typical of good kerosene engines, the figure is almost 95 per cent, leaving one twentieth for engines, tanks, guidance and payload together. The number looks attainable until it is compared with real stages, whose own empty mass is commonly between 5 and 10 per cent of the total.",
+    "Staging changes the calculation by discarding structure that is no longer useful. The Saturn V provides a test. Take rounded stage masses [3], a spacecraft of 43.5 tonnes and an instrument unit of 2 tonnes; ignore smaller items such as the escape tower. The ideal contributions of the three stages, shown in the table, add up to about 12.5 kilometres a second. That is enough for low orbit with its losses and for most of the additional speed needed to leave for the Moon, which agrees with what the vehicle did. Now suppose that nothing were discarded until all the propellant had been used. The same 2,609 tonnes of propellant, with the same engines, would act on a final mass of about 241 tonnes. The ratio of masses would be 11.8, the average exhaust velocity about 3.08 kilometres a second, and the total only 7.6. The vehicle would not have reached even low orbit.",
+    {
+     "table": {
+      "caption": "Ideal delta-v of the Saturn V by stage, calculated for this chapter from rounded masses in [3], with an assumed average exhaust velocity of 2.8 km/s for the first stage and 4.16 km/s for the others",
+      "head": [
+       "Burn",
+       "Mass at ignition (t)",
+       "Mass at end (t)",
+       "Mass ratio",
+       "Ideal delta-v (km/s)"
+      ],
+      "rows": [
+       [
+        "First stage",
+        "2,850",
+        "773",
+        "3.69",
+        "3.65"
+       ],
+       [
+        "Second stage",
+        "636",
+        "209",
+        "3.04",
+        "4.63"
+       ],
+       [
+        "Third stage (both burns)",
+        "166",
+        "60.7",
+        "2.73",
+        "4.18"
+       ],
+       [
+        "Sum",
+        "",
+        "",
+        "",
+        "12.46"
+       ],
+       [
+        "Same vehicle, nothing discarded",
+        "2,850",
+        "240.7",
+        "11.84",
+        "7.60"
+       ]
+      ]
+     }
+    },
+    "Further stages bring smaller and smaller gains, while each adds engines, connecting structure and another separation that can fail. This is why few launchers use more than three. Ideally the early stages, which carry everything above them, are the larger and may have the lower specific impulse, while the best engines are placed at the top [10]. Boosters may also burn beside the core, as on the Space Shuttle, so that engines are not carried unused. In hot staging the upper engines are lit before separation, which keeps the liquids settled in their tanks without additional small rockets [10].",
+    "The calculation also defines the dispute over single-stage vehicles. No launcher has reached orbit from Earth without dropping something [10]. Supporters argue that eliminating separation would simplify reuse. Critics answer that the margin is so narrow that a small overrun in structural mass removes the entire payload, whereas in a two-stage vehicle an extra kilogram on the first stage costs only a fraction of a kilogram delivered. The rocket equation does not prove that a single stage is impossible. It shows why such a vehicle has very little room for the heat shields, landing equipment and safety margins that reuse requires."
+   ]
+  },
+  {
+   "heading": "Keeping the thrust pointed correctly",
+   "blocks": [
+    "A long vehicle pushed from below is unstable unless it is actively controlled. Most large liquid rockets steer by gimballing, or swivelling, their engines so that the line of thrust passes to one side of the centre of mass. On the first and second stages of the Saturn V the four outer engines moved under hydraulic power and controlled pitch, yaw and roll. The third stage had one engine, which could not produce roll, so small auxiliary thrusters were added for that purpose [11].",
+    "The measurement came from an inertial platform kept at a fixed orientation in space by gyroscopes and carrying three accelerometers. Before launch it was aligned vertically to within about 2.5 seconds of arc. Two computers shared the work. A digital machine solved the slower question of where the vehicle ought to point, while an analogue one handled rapid stabilisation, including damping of the motions sensed by rate gyroscopes, for which the digital hardware of the day was too slow [11]. The division between slow guidance and fast control is still a standard way to organise the problem, although both now run on digital processors.",
+    "The guidance policy also changed during the ascent. While the first stage was burning, the vehicle followed a programme of attitude against time. Only above the dense atmosphere did the computer begin to correct the path according to measured position and speed [11]. The reason was structural. In dense air, turning a slender vehicle sharply to remove a small navigation error could impose sideways loads far more dangerous than the error. Precision was postponed until it could be bought cheaply."
+   ]
+  },
+  {
+   "heading": "Atmospheric entry: disposing of the energy",
+   "blocks": [
+    "A spacecraft returning to Earth must lose nearly all the energy that its launcher supplied. Apollo returned from the Moon at an inertial speed of about 36,200 feet a second, or 11.0 kilometres a second, against about 7.9 for craft in low orbit [12]. Kinetic energy depends on the square of speed, so the lunar return involved nearly twice as much energy per kilogram, but heating rises faster than that. Transfer of heat by convection grows roughly as the third power of speed, while radiation from the glowing gas grows roughly as the eighth [7]. The designers judged the overall heating environment to be about four times as severe as in the earlier orbital programmes [12].",
+    "The source of the heat is often misunderstood. It comes mainly from compression, not from friction against the surface. Air cannot move out of the way of a body travelling at many times the speed of sound. It is brought almost to rest behind a shock wave, and much of its energy of motion relative to the vehicle becomes heat, enough to break up molecules and ionise some of the atoms [7]. The practical question is how much of this reaches the vehicle. In work begun in 1951 and published openly later in the decade, H. Julian Allen and Alfred Eggers of the NACA's Ames laboratory analysed ballistic missiles and found that for a vehicle light enough to be slowed high in the atmosphere, a blunt shape with high drag was best, since it maximised the heat given to the air. The finding was conditional. A missile so heavy that it was hardly slowed at all was better served by a shape with low pressure drag [13]. Crewed capsules belong firmly to the first category.",
+    "Apollo's own data allow the size of the effect to be estimated. On Apollo 11 the speed relative to the air was about 10.7 kilometres a second, so a command module of about 5,600 kilograms carried roughly 320 gigajoules. The reference heat load was 26,482 British thermal units per square foot, or about 300 megajoules per square metre [12]. If this applied to the whole base, about 12 square metres, the heat delivered would be 3.6 gigajoules. That is a little over one per cent of the kinetic energy. The true fraction was different, because heating varied over the surface and the sides also received some, but the order of magnitude is clear. The shock wave and wake left almost all the energy in the atmosphere.",
+    {
+     "eq": "Q/E = q A / (½ m V²) ≈ (3.0 × 10⁸ × 12) / (½ × 5,600 × (1.07 × 10⁴)²) ≈ 0.011",
+     "where": "q is the reference heat load in J/m², A the base area in m², m the capsule mass in kg and V the speed relative to the air in m/s"
+    },
+    "That one per cent still had to be managed. Apollo used an ablator, a material that chars and is gradually consumed, carrying heat away and forming an insulating layer. Avcoat, an epoxy resin with quartz fibres and tiny hollow spheres, was injected by a special gun into about 370,000 cells of a honeycomb bonded to a steel shell. It was 2.7 inches, or nearly 7 centimetres, thick where the heat load was greatest and 0.7 inches where it was least. On the uncrewed Apollo 4 flight surface temperatures approached 5,000 degrees Fahrenheit, about 2,760 degrees Celsius, although less material was lost than ground tests had predicted [12].",
+    {
+     "table": {
+      "caption": "Entry conditions reported for selected Apollo flights; heating values are reference quantities converted from British units [12]",
+      "head": [
+       "Flight",
+       "Crew",
+       "Inertial speed (km/s)",
+       "Entry angle (degrees)",
+       "Peak heating (MW/m²)",
+       "Heat load (MJ/m²)"
+      ],
+      "rows": [
+       [
+        "AS-201 (1966)",
+        "No",
+        "8.07",
+        "-8.60",
+        "1.9",
+        "78"
+       ],
+       [
+        "Apollo 4 (1967)",
+        "No",
+        "11.14",
+        "-6.93",
+        "4.8",
+        "426"
+       ],
+       [
+        "Apollo 8 (1968)",
+        "Yes",
+        "11.04",
+        "-6.48",
+        "3.4",
+        "297"
+       ],
+       [
+        "Apollo 11 (1969)",
+        "Yes",
+        "11.03",
+        "-6.48",
+        "3.2",
+        "301"
+       ],
+       [
+        "Apollo 14 (1971)",
+        "Yes",
+        "11.02",
+        "-6.37",
+        "3.5",
+        "308"
+       ]
+      ]
+     }
+    },
+    "Entry also has to be steered. A path that is too steep produces extreme deceleration and heating rates, while one that is too shallow prolongs the heating and may carry the capsule back out of the atmosphere. The heat shield was sized for both extremes: the steep limit governed the rate of heating, and the shallow limit governed the total [7, 12]. By placing the centre of mass to one side, the designers made the capsule fly at an angle and generate a modest lift, about three tenths of its drag, which could be directed by rolling. This turned a falling object into a crude glider and allowed crews to aim for the middle of the corridor. Parachutes completed the descent, bringing the capsule to the water at about 28 feet, or 8.5 metres, a second [12]."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: what does a successful test prove?",
+   "blocks": [
+    "The history of heat shields is a history of arguments about whether a test resembled the flight it was supposed to represent. In August 1964 NASA launched a small sample of the Apollo ablator on a five-stage Scout rocket. The entire thickness of 1.25 inches eroded away, causing considerable alarm. Analysis persuaded managers that the rocket had matched the heating rate only by travelling fast at low altitude, where pressures were three times those Apollo would meet. The engineers later concluded that a flight test in an unrepresentative environment can mislead and cause unnecessary work [12]. An earlier subscale experiment, Project FIRE, was regarded as more useful because it measured heating at about the correct speed, reducing doubts about the radiation from the shocked gas [12].",
+    "The same report raises the opposite question, whether Apollo was too cautious. The shield was designed for a flight of up to 3,500 nautical miles through the atmosphere and a load of 44,500 British thermal units per square foot. Crews preferred shorter paths of no more than about 1,500 nautical miles and met loads of about 26,500. Its authors accordingly called the system overdesigned, though they also credited its success to a conservative philosophy [12]. Both judgements are defensible. The surplus weight was real, but nobody could have known before the flights that navigation would be accurate enough to make it unnecessary.",
+    "The issue returned with Orion. The Artemis I capsule, which came back from the Moon without a crew in 2022, used a modified Avcoat installed in blocks. It lost pieces of char from several places. NASA reported in December 2024 that the vehicle had flown a skip entry, dipping into the atmosphere, rising, and descending again. Between the dips the material continued to generate gas, and because the ablator was not sufficiently permeable the pressure cracked the char. Earlier ground tests had used higher heating rates than those met in flight and so had not reproduced the problem. The agency stated that a crew would have been safe, decided to keep the shield already fitted for Artemis II while changing the entry, and planned more permeable material for later vehicles [14].",
+    "That decision has been debated because it involves a familiar choice: replace a component whose fault is understood, with the risks of a new design, or keep it and avoid the conditions that revealed the fault. The available figures, about 200 samples cut from the flown shield and 121 thermal tests in eight campaigns [14], show how much work is needed to explain an anomaly in a material used since the 1960s. The comparison with Apollo is instructive in both directions. In 1964 a severe test produced a false alarm; before 2022 a severe test gave false reassurance. More heat is not always a more demanding trial. What matters is whether the test reproduces the mechanism that will govern in flight, and that is seldom known with certainty in advance."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Specific impulse",
+   "def": "Thrust divided by the weight of propellant used each second, expressed in seconds and proportional to effective exhaust velocity."
+  },
+  {
+   "term": "Turbopump",
+   "def": "A pump driven by a gas turbine that raises propellants from low tank pressure to the high pressure needed for injection into the combustion chamber."
+  },
+  {
+   "term": "Combustion instability",
+   "def": "Self-reinforcing pressure oscillation in an engine, caused by coupling between pressure waves and the release of heat."
+  },
+  {
+   "term": "Choked flow",
+   "def": "The condition in which gas reaches the speed of sound at the throat, so that lower downstream pressure cannot increase the mass flow."
+  },
+  {
+   "term": "Expansion ratio",
+   "def": "The area of a nozzle's exit divided by the area of its throat."
+  },
+  {
+   "term": "Delta-v",
+   "def": "The ideal change of speed that a rocket can produce, used as a budget for manoeuvres and losses."
+  },
+  {
+   "term": "Gimbal",
+   "def": "A pivoted mounting that allows an engine to swing so that its thrust can steer the vehicle."
+  },
+  {
+   "term": "Shock layer",
+   "def": "The region of compressed, very hot gas between the shock wave and the surface of a body travelling at high speed."
+  },
+  {
+   "term": "Ablator",
+   "def": "A heat-shield material that protects a vehicle by charring, releasing gas and being gradually consumed."
+  },
+  {
+   "term": "Entry corridor",
+   "def": "The range of approach angles between a path so steep that loads are excessive and one so shallow that capture or heating limits are not met."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why would the Saturn V have failed to reach orbit if no stage had been discarded until all the propellant was used?",
+   "a": "The empty structure of the lower stages would have made the final mass too large, limiting ideal delta-v to about 7.6 km/s",
+   "wrong": [
+    "The engines would have had less propellant in total",
+    "Hydrogen engines cannot operate once a vehicle has left the atmosphere",
+    "The exhaust would have had no air to push against"
+   ],
+   "why": "The rocket equation depends on the mass ratio. Carrying about 180 tonnes of dead structure cuts the ratio for the whole flight and leaves less than the 9 to 10 km/s needed with losses."
+  },
+  {
+   "q": "What does the small charge set off inside a test engine reveal?",
+   "a": "How quickly a pressure disturbance dies away",
+   "wrong": [
+    "How much thrust the engine gives in a vacuum",
+    "Whether the propellants were mixed in the right ratio before loading",
+    "The melting point of the nozzle metal"
+   ],
+   "why": "The deliberate disturbance shows whether oscillations grow or decay. The final F-1 injector recovered in under a tenth of a second."
+  },
+  {
+   "q": "Why must a rocket nozzle widen after the throat?",
+   "a": "In supersonic flow the gas expands so quickly that a larger area is needed for it to accelerate further",
+   "wrong": [
+    "A wider exit slows the gas and raises its pressure",
+    "It allows outside air to enter and burn the remaining fuel",
+    "It lets the gas fall below the speed of sound"
+   ],
+   "why": "Above the speed of sound, density falls faster than speed rises, so area must increase if the flow is to go on accelerating."
+  },
+  {
+   "q": "Why did ground tests before Artemis I fail to reveal the loss of char seen on the Orion heat shield?",
+   "a": "They used higher heating rates than the flight and did not reproduce the gas pressure that built up during the pause in heating",
+   "wrong": [
+    "No ground tests had been carried out",
+    "They were made on a metal shield instead of Avcoat",
+    "They were carried out at the correct conditions but the results were lost"
+   ],
+   "why": "The damage depended on gas generated while heating was reduced between the two dips, in material that was not permeable enough to release it."
+  }
+ ],
+ "discussion": [
+  "If launch cost were dominated by labour and not by hardware, would the best number of stages change? What would you need to know to decide?",
+  "How should an engineering team judge whether an unexpectedly bad test result shows a flaw in the design or a flaw in the test?",
+  "Was the Apollo heat shield overdesigned, or is that a judgement available only in hindsight?"
+ ],
+ "sources": [
+  {
+   "title": "Stages to Saturn (SP-4206), Chapter 4",
+   "publisher": "NASA History",
+   "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4206/ch4.htm"
+  },
+  {
+   "title": "Rocketdyne F-1",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rocketdyne_F-1"
+  },
+  {
+   "title": "Saturn V",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Saturn_V"
+  },
+  {
+   "title": "Tsiolkovsky rocket equation",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tsiolkovsky_rocket_equation"
+  },
+  {
+   "title": "Liquid-propellant rocket",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Liquid-propellant_rocket"
+  },
+  {
+   "title": "Solid-propellant rocket",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Solid-propellant_rocket"
+  },
+  {
+   "title": "Atmospheric entry",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Atmospheric_entry"
+  },
+  {
+   "title": "De Laval nozzle",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/De_Laval_nozzle"
+  },
+  {
+   "title": "Rocket Thrust Equations",
+   "publisher": "NASA Glenn Research Center",
+   "url": "https://www.grc.nasa.gov/www/k-12/airplane/rockth.html"
+  },
+  {
+   "title": "Multistage rocket",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Multistage_rocket"
+  },
+  {
+   "title": "Saturn V instrument unit",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Saturn_V_instrument_unit"
+  },
+  {
+   "title": "Apollo Experience Report: Thermal Protection Subsystem (J. E. Pavlosky and L. G. St. Leger, 1974)",
+   "publisher": "NASA Technical Note D-7564",
+   "url": "https://ntrs.nasa.gov/citations/19740007423"
+  },
+  {
+   "title": "A Study of the Motion and Aerodynamic Heating of Ballistic Missiles Entering the Earth's Atmosphere at High Supersonic Speeds (H. J. Allen and A. J. Eggers)",
+   "publisher": "NACA Report 1381",
+   "url": "https://ntrs.nasa.gov/citations/19930091020"
+  },
+  {
+   "title": "NASA Identifies Cause of Artemis I Orion Heat Shield Char Loss",
+   "publisher": "NASA",
+   "url": "https://www.nasa.gov/missions/artemis/nasa-identifies-cause-of-artemis-i-orion-heat-shield-char-loss/"
+  }
+ ]
+}
