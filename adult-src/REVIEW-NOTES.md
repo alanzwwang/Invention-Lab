@@ -143,6 +143,8 @@ Reported by the writers. Nothing here has been confirmed yet.
 - smartphone 15: says GPS positions would drift 10-11 km a day without the relativity correction; that is really a range/clock error shared by all satellites, which the receiver's clock term mostly absorbs (the writer's reasoning, no source states it). The outline's keyFacts repeat the claim.
 - smartphone 09: (update) the EU fine was finally upheld on 2 July 2026 (4.125bn euros).
 - smartphone 12: the 1 July 1991 "first GSM call" is disputed; frequency hopping was described before 1942 (1908, 1929, 1932); the 1962 Navy system came from Sylvania's separate work.
+- smartphone 17: "5.5 billion online, 2.6 billion offline" for 2024 was revised by ITU to 5.8 and 2.3 billion; 2026 is 6.3 billion online.
+- smartphone 19: (update) doesn't seem to mention Apple's 2026 foldable.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -404,3 +406,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - smartphone 09: the 2010 and 2016 concentration figures come from different analysts; the 4.63bn euro sales figure is inferred from the fine formula.
 - smartphone 11: the ~3 W heat limit, chip voltages and ~100 ns memory delay are the writer's, not sourced; worked examples in 10-12 are illustrative.
 - smartphone 12: uncited: GSM's 63-bit timing limit, 3G in Japan (2001), two-way authentication after GSM, Wi-Fi's large data share; only 3 of 12 sources are non-Wikipedia.
+- smartphone 17: Suri/Jack, Orben/Przybylski, Karipidis and Goodyear (17 and 18) were read as abstracts only.
+- smartphone 18: Fairphone totals are the writer's sums of the study's components; DRC cobalt share is from Wikipedia.
+- smartphone 19: iPhone Duo yields and hinge cracks, foldable sales and Starlink details rest on Wikipedia only; the 1.5 mm fold radius and battery figures are illustrative.
+- smartphone 20: the three-laureate Nobel rule and some table entries (display types, third-party software) are general knowledge, not from the cited pages.

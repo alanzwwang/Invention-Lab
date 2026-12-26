@@ -1,0 +1,295 @@
+{
+ "n": 19,
+ "title": "After the Slab: Physical Limits and Institutional Timetables in Smartphone Development since 2018",
+ "when": "2018 – future",
+ "abstract": "By the late 2010s the smartphone had settled into a standard form and its market had stopped growing quickly. This chapter examines the main attempts to move beyond that form: folding displays, links to satellites, artificial intelligence run on the device, sixth-generation networks, new batteries and glasses worn on the face. For each it asks what physical limit governs progress, what has been demonstrated, and what remains a forecast. Simple calculations show why very thin glass can fold, why a satellite message must be short, why a language model on a phone is limited by memory and not only by arithmetic, and why very high data rates demand new spectrum. The chapter argues that announcements are weak evidence, that standards bodies provide better calendars than companies do, and that the most probable near future is a phone which gains functions and companions without disappearing. All statements about later years are labelled as expectations.",
+ "sections": [
+  {
+   "heading": "How to read a forecast",
+   "blocks": [
+    "A mature product changes in a characteristic way. Once buyers agree on what it should be, firms compete by improving parts and lowering cost, and only occasionally does one of them propose a different whole. The smartphone reached that stage after about a decade. Worldwide shipments, which had passed one billion a year in 2013, stood at about 1.54 billion in 2019, a year in which sales fell by 3.2 per cent [1]. A market made up largely of people replacing one glass rectangle with another gives manufacturers a strong reason to look for something visibly new, and equally strong reasons to exaggerate what they have found.",
+    "It is therefore useful to divide claims about the future into four classes. The first contains products on sale, which can be bought and tested. The second contains demonstrations, in which something has worked once under conditions chosen by the demonstrator. The third contains commitments, such as the timetable of a standards organisation, which bind many parties and are costly to abandon. The fourth contains expectations. The error most often made in writing about technology is to treat a member of the second or fourth class as though it belonged to the first.",
+    {
+     "table": {
+      "caption": "Status of six proposed directions at the end of 2026, as assessed in this chapter [2, 4, 5, 7, 8, 9, 10]",
+      "head": [
+       "Direction",
+       "Evidence available",
+       "Principal limit",
+       "Class"
+      ],
+      "rows": [
+       [
+        "Folding displays",
+        "On sale since 2018",
+        "Bending strain, hinges, cost",
+        "Product"
+       ],
+       [
+        "Satellite links to ordinary phones",
+        "On sale since 2022",
+        "Signal strength and shared capacity",
+        "Product, still expanding"
+       ],
+       [
+        "Language models on the device",
+        "Deployed since 2024",
+        "Memory size and memory bandwidth",
+        "Product, still expanding"
+       ],
+       [
+        "Sixth-generation networks",
+        "Framework and requirements agreed",
+        "Spectrum and operators' willingness to invest",
+        "Commitment"
+       ],
+       [
+        "Solid-state phone batteries",
+        "Prototypes and industrial cells",
+        "Interfaces, dendrites, manufacture",
+        "Expectation"
+       ],
+       [
+        "Display glasses replacing phones",
+        "Early products that rely on a phone",
+        "Power, weight, social acceptance",
+        "Expectation"
+       ]
+      ]
+     }
+    },
+    "A second discipline is to ask what limit a proposal must overcome. Some limits are matters of cost, which fall with practice. Others are matters of physics, which do not fall at all but can sometimes be avoided by a different arrangement. The sections that follow identify the governing limit in each case and attach numbers to it, because a rough calculation often separates a difficult project from an impossible one more reliably than an expert's enthusiasm."
+   ]
+  },
+  {
+   "heading": "Folding displays and the mechanics of bending",
+   "blocks": [
+    "A display that folds became conceivable when organic light-emitting diodes, which produce their own light and need no rigid backlight, could be built on plastic. The Chinese company Royole sold the first such phone, the FlexPai, at the end of 2018. Earlier folding devices such as the Kyocera Echo of 2011 had simply joined two separate screens [2]. The Samsung Galaxy Fold, shown in February 2019 and released in September of that year, was the first made for a mass market [2, 3].",
+    "The mechanical problem can be stated in one line. When a sheet is bent, its outer surface is stretched and its inner surface compressed, and the strain at the surface depends on the ratio of thickness to radius.",
+    {
+     "eq": "ε = t / (2R)",
+     "where": "ε is the strain at the surface, t the thickness of the sheet and R the radius to which its middle layer is bent"
+    },
+    "Take a fold with a radius of 1.5 millimetres, a plausible figure for a phone that closes nearly flat. A glass sheet 0.7 millimetres thick would undergo a surface strain of 0.7 ÷ 3.0, or 23 per cent, far beyond what glass can survive. A sheet 30 micrometres thick, the figure given for the ultra-thin glass of the Galaxy Z Flip [2], undergoes 0.03 ÷ 3.0, or 1 per cent. That is still demanding, but it is within reach of carefully strengthened glass with few surface flaws. Halving the thickness or doubling the radius halves the strain, which explains why designers pursue both, and why hinges that let the panel curl into a wide loop inside the body are preferable to a sharp crease.",
+    "Thinness has a price. Thirty micrometres of glass offers almost no resistance to a point load, so it is covered with a layer of polymer, and that layer scratches easily. A widely reported test found marks made by a pick of hardness 2 on the Mohs scale, while the cover glass of ordinary phones usually resists until 6 or 7 [2]. A real display is also a stack of many layers glued together. The adhesives must be soft enough to let the layers slide slightly over one another as they bend, and stiff enough to bring the panel back to flatness. A visible crease is the record of thousands of small failures to return.",
+    "The first Galaxy Fold showed how much of the difficulty lay outside the panel. Samples sent to reviewers in April 2019 began to fail within days. Some reviewers had peeled off a clear layer that looked like a disposable protector and was in fact structural. In other cases debris had entered through gaps at the ends of the hinge and pressed upward beneath the screen. Samsung withdrew the launch four days before the intended date of 26 April. It capped the gaps, extended the protective layer beneath the bezel, added metal layers behind the display and released the phone in South Korea on 6 September [3].",
+    "Durability was specified as 200,000 folds. At 110 folds a day that is 200,000 ÷ 110 = 1,818 days, or almost exactly five years, which is the period Samsung advertised. A machine test arranged by the publication CNET ended at about 120,000, equivalent to three years at the same rate [3]. Neither number describes a typical owner, since a machine opens and closes the device rapidly in clean air and a pocket contains dust. Resistance to water was added in 2021 and protection against dust later still, with the Pixel 10 Pro Fold of 2025 the first folding model rated at the level common among ordinary phones [2].",
+    "Sales have remained modest relative to the attention given to the category. About 1 per cent of smartphone owners had a folding model in 2023 [2]. The entry of Apple in October 2026, with a phone priced at 1,999 dollars and weighing 254 grams, was treated by many as a sign that the form had matured. Demand exceeded early forecasts, but manufacturing yields were reported at only about 60 per cent in the first months, and some owners reported cracks in the inner display along the hinge [4]. It is too early to say how common that fault is. The episode does suggest that the engineering problem revealed in 2019 has been reduced and not eliminated."
+   ]
+  },
+  {
+   "heading": "Phones that reach satellites",
+   "blocks": [
+    "Telephones that communicate through satellites are not new. What changed after 2022 was that an ordinary pocket phone could do so. Apple announced emergency messaging for the iPhone 14 on 7 September 2022, using the satellites of Globalstar, which orbit at about 1,400 kilometres. Globalstar undertook to reserve 85 per cent of its network capacity for the service and expanded its ground stations to support it [6].",
+    "The obstacle is distance. In free space, received power falls with the square of the distance between transmitter and receiver.",
+    {
+     "eq": "ΔL = 20 log₁₀(d₂ / d₁)",
+     "where": "ΔL is the additional loss in decibels when the distance increases from d₁ to d₂, other things being equal"
+    },
+    "Compare a tower 5 kilometres away with a satellite 1,400 kilometres directly overhead. The ratio of distances is 280, the ratio of received powers is 280², or about 78,000, and the additional loss is 49 decibels. The real comparison is less bleak in one respect, because the path to a satellite is clear while the path to a tower is usually blocked by buildings, and worse in another, because the satellite is rarely directly overhead. The phone cannot compensate by transmitting more strongly, since its power is limited by the battery and by safety rules. Three remedies remain. The message can be sent slowly, so that more energy is spent on each bit. The user can be asked to point the phone towards the satellite. Or the satellite can carry a much larger antenna.",
+    "The first generation of services used the first two remedies. Conventional satellite telephone networks in low orbit carry only about 2.4 to 9.6 kilobits per second for each user [5]. At 2.4 kilobits per second, a text of 160 characters coded in 7 bits each, or 1,120 bits, needs about half a second of perfect transmission. A single photograph of 2 megabytes, or 16 million bits, would need nearly two hours. This is why emergency services began with short structured messages and did not attempt to imitate a normal connection.",
+    "The second generation uses the third remedy. Satellites with very large antennas in lower orbits can appear to a standard phone as an ordinary, if distant, base station. The satellite has to correct for its own motion of more than 7 kilometres per second, which shifts the received frequency, and for the changing delay. T-Mobile and SpaceX announced such a partnership in 2022. By 2026 the service was sold under the name Starlink Mobile through local operators, and in the United Kingdom, where Virgin Media O2 introduced it in February 2026, it used about 650 of Starlink's roughly 9,800 satellites. A rival, AST SpaceMobile, was still developing its network [5].",
+    "The correction for motion can be estimated. A satellite 1,400 kilometres up travels at about 7.2 kilometres per second, or 0.000024 of the speed of light. A signal at 2 gigahertz can therefore be shifted by at most about 48 kilohertz, and the shift changes from positive to negative as the satellite passes. Fourth-generation signals are divided into narrow channels spaced only 15 kilohertz apart, so an uncorrected shift of this size would make them unreadable. Because the operator knows the orbit exactly, it can calculate the shift for the centre of each beam and compensate before transmission, leaving the phone to deal with a small remainder of the kind it already meets in a fast train. The delay is a lesser problem: light covers 1,400 kilometres in less than five thousandths of a second.",
+    "Capacity is the constraint that publicity tends to omit. A satellite beam covers an area many times larger than a terrestrial cell, and all the users within it share its spectrum. The arrangement suits mountains, seas and roads where people are few, and is unsuited to a city. Satellite links therefore complete the terrestrial network and do not replace it, which is also how operators have chosen to sell them. The commercial structure is still moving. In April 2026 Amazon agreed to buy Globalstar for 11.57 billion dollars, with completion expected in 2027 [6]. A safety service used by the public thus depends on a small number of private constellations, whose continuity, pricing and access in wartime or in disputes between states are matters of public interest."
+   ]
+  },
+  {
+   "heading": "Artificial intelligence on the device",
+   "blocks": [
+    "Phones have used neural networks for years to sharpen photographs, recognise speech and unlock screens. These tasks involve small models with a single purpose. The change since 2024 has been the introduction of language models, which handle many tasks but are far larger. The question for the engineer is how much of such a model can be placed inside a pocket.",
+    "Apple published unusually specific figures. The model it introduced for its phones in 2024 had about 3 billion parameters, stored at an average of 3.7 bits each by a mixture of 2-bit and 4-bit numbers. On an iPhone 15 Pro it needed about 0.6 milliseconds to process each token of the user's text and produced about 30 tokens per second in reply [7]. A token is a word or a fragment of one.",
+    {
+     "eq": "M = N b / 8 = (3 × 10⁹ × 3.7) / 8 ≈ 1.4 × 10⁹ bytes",
+     "where": "M is the memory occupied by the model, N the number of parameters and b the average number of bits per parameter"
+    },
+    "The model occupies about 1.4 gigabytes. Stored in the 16-bit form common in data centres it would need 6 gigabytes, most of the memory of a phone of that period. Compression to a few bits is therefore not a refinement but a condition of the product. The same figures reveal a second limit. To generate one token, a simple implementation must read essentially every parameter once. At 30 tokens per second that means moving 1.4 × 30, or about 42 gigabytes per second, from memory to the processor. The advertised number of operations per second is often not the binding constraint. The rate at which memory can supply data is, and moving data also consumes much of the energy.",
+    "The practical experience follows directly. A prompt of 1,000 tokens is absorbed in about 0.6 seconds, and an answer of 300 tokens takes about 10 seconds. That is acceptable for summarising a message and slow for writing a long document. Tasks beyond the small model are sent to a larger one on servers, which Apple says run on its own processors under an arrangement it calls Private Cloud Compute [7]. The division of labour between phone and server matters to the user, because text processed on the phone never leaves it, while the protection of text sent to a server depends on the conduct and design of the operator.",
+    "Running a model locally has real advantages: it works without a connection, costs the supplier nothing for each use and need not reveal the content to anyone. It does not make the model more truthful. Smaller models generally know less and make more errors than larger ones, and an error in a summary of a message may pass unnoticed because the reader has been spared the original. Benchmarks published by a manufacturer, moreover, are selected by the manufacturer. The usefulness of these functions to ordinary owners, as opposed to their feasibility, was still poorly documented by independent research at the end of 2026, and this chapter makes no claim about it."
+   ]
+  },
+  {
+   "heading": "Sixth-generation networks: a calendar and an argument",
+   "blocks": [
+    "Generations of mobile network are defined by agreement. The International Telecommunication Union sets a framework and minimum requirements, industrial bodies write detailed specifications, and governments assign spectrum. For the sixth generation, called IMT-2030 by the Union, this process is well advanced on paper. The framework was approved in November 2023. Twenty minimum technical requirements were completed in February 2026 and approved in November of that year. Proposals for the radio technology may be submitted from February 2027 until February 2029 [8]. Commercial networks are generally expected in the early 2030s [9]. That date is a forecast, but one supported by a published sequence of decisions.",
+    "The framework names six uses. Three extend those of the fifth generation: immersive communication, very reliable links with little delay, and very large numbers of devices. Three are new: ubiquitous coverage, the combination of communication with artificial intelligence, and sensing, in which the network's own radio waves are used to detect and locate objects [8]. The research targets include peak rates of 50 to 200 gigabits per second and positioning to within 1 to 10 centimetres [8]. Such figures describe a laboratory ceiling, and past experience shows that users receive a small fraction of it.",
+    "Why peak rates demand new spectrum can be seen from the relation established by Claude Shannon in 1948.",
+    {
+     "eq": "C = n B log₂(1 + S/N)",
+     "where": "C is the greatest possible data rate in bits per second, B the bandwidth in hertz, S/N the ratio of signal to noise power and n the number of independent spatial streams, under ideal conditions"
+    },
+    "With a very good signal-to-noise ratio of 1,000, the logarithm is about 10, so each stream can carry at most 10 bits per second for every hertz. To reach 100 gigabits per second with one stream would require 10 gigahertz of bandwidth, and with eight streams 1.25 gigahertz. Contiguous blocks of that size exist only at very high frequencies, which walls, foliage and the user's own hand obstruct easily. Tests have reached 12 gigabits per second over 30 metres and, at the same firm, 2.3 gigabits per second over 120 metres [9]. The fall over a fourfold increase in distance illustrates the difficulty. Interest has accordingly shifted from terahertz frequencies towards the middle bands, which travel further but are already crowded [9].",
+    "The argument over whether a sixth generation is needed is mainly economic. Operators' revenue from the fifth grew more slowly than predicted, which has made them cautious, and an alliance of network operators has urged that new technology should answer demonstrable needs and avoid unnecessary replacement of radio equipment [9]. Equipment makers and governments have different interests. The former sell new hardware, and the latter regard leadership in standards as a strategic asset. There is also a risk that political rivalry will divide the standard [9]. A phone that works on almost every network in the world is an achievement of international agreement, and it is not guaranteed to last."
+   ]
+  },
+  {
+   "heading": "Batteries: gradual gain and the solid-state promise",
+   "blocks": [
+    "Every proposal considered so far consumes power, and the energy stored in a phone grows slowly. Conventional lithium-ion cells generally store less than 300 watt-hours per kilogram. Solid-state cells, which replace the liquid electrolyte with a solid and may permit an electrode of metallic lithium, are reported to exceed 350 [10].",
+    "The benefit to a phone can be estimated. A battery of 5,000 milliampere-hours at an average of 3.85 volts stores 5.0 × 3.85, or about 19 watt-hours. At 280 watt-hours per kilogram its cells weigh about 69 grams, and at 350 they weigh 55. The gain is 14 grams, or alternatively a quarter more energy for the same weight. That would be welcome, but would not change what a phone is. An improvement of this size has a much greater value in an electric car, whose battery weighs hundreds of kilograms, and it is no accident that car makers dominate announcements about the technology.",
+    "The obstacles are well understood. Lithium metal can grow filaments, called dendrites, which penetrate the electrolyte and cause a short circuit. The boundary between two solids conducts ions poorly unless they are pressed closely together, and the electrodes change volume with every cycle, which opens gaps. Some methods of manufacture depend on slow deposition in a vacuum [10]. Toyota said in 2023 that it would not have commercial cells before 2027 at the earliest and Nissan has aimed for the financial year 2028. At the beginning of 2026 many companies that had made announcements had not brought a product to market [10]. Dates in this field have often been postponed, and any prediction about phones should be treated with corresponding caution.",
+    "Meanwhile a less visible improvement is available without new chemistry. Rules in force in the European Union since June 2025 require phone batteries to retain at least 80 per cent of their capacity after 800 cycles, together with long availability of spare parts and at least five years of system upgrades [11]. For an owner who charges once a day, 800 cycles represent a little over two years. A battery that ages slowly, and can be replaced when it does, may add more useful life to a phone than a modest increase in energy density."
+   ]
+  },
+  {
+   "heading": "Glasses, wearables and the question of succession",
+   "blocks": [
+    "The most ambitious forecasts hold that the phone itself will give way to another device, usually glasses that place images in the wearer's view. The history of the idea advises caution. Google Glass was named among the best inventions of 2012 by the magazine Time. Its sale to the public ended in January 2015 after hostile reactions, its later version for businesses in 2023 [12]. Objections concerned the camera more than the display. People near the wearer could not tell whether they were being recorded, and some businesses, including casinos subject to rules on recording equipment, forbade the device [12].",
+    "A second attempt has gone further by promising less. Glasses made by Meta with the owner of the Ray-Ban brand offered cameras and sound from 2021 without any display. A version with a small display followed in September 2025, and models with displays or voice assistants from other companies were announced for 2026 [12]. Most still require a paired phone for full function [12]. This dependence is informative. A pair of spectacles comfortable enough to wear all day can weigh only a few tens of grams, and the battery can be only a fraction of that. If the cells weigh 5 grams, then at 280 watt-hours per kilogram they store 1.4 watt-hours, about one-fourteenth of the phone battery calculated above. Computing, long-range radio and most of the energy must therefore sit somewhere else.",
+    "The likely arrangement for some years is accordingly a division of functions. The watch, the earphone and the spectacles become places where information appears, and the phone remains the place where power, storage, identity and connection are concentrated. Such a phone might be looked at less often and be no less necessary. This is a judgment and not a finding. It would be overturned by a large improvement in energy storage, by displays that use far less power, or by wireless links so good that nearly all computing could be moved to the network.",
+    "Social acceptance is a limit of a different kind, since it cannot be calculated. A phone held up to take a photograph announces its purpose to everyone nearby. A camera in the frame of a pair of glasses does not, and an indicator light is a weak substitute because it can be overlooked or covered. The rules that will govern such devices in schools, courts, hospitals and changing rooms have scarcely been written. The precedent of 2013 suggests that people who do not own the device may have as much influence on its fate as those who do."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: has innovation slowed?",
+   "blocks": [
+    "Observers disagree about whether the period since 2018 represents stagnation. One view points out that a phone from 2018 performs most everyday tasks adequately in 2026, that annual changes are small and that folding screens remain a minority taste. By this account the industry has reached the flat part of a curve and is disguising it with novelty. The opposing view is that progress has moved to places which owners cannot see. Reaching a satellite from an unmodified phone, or running a model with billions of parameters on a few watts, would have seemed implausible in 2010.",
+    "Part of the disagreement is about measurement. If innovation means a change in what the object looks like, there has been little. If it means a change in what a given amount of energy, bandwidth or material can do, there has been a great deal. A third standard, the difference made to people's lives, may give another answer again, because the largest gains now available come from extending existing functions to those who lack them. For a hiker in trouble beyond the reach of any tower, a very slow text message is worth more than any improvement in a camera.",
+    "A second dispute concerns who should bear the cost of trying. Early buyers of the first folding phones paid about 1,980 dollars for a device whose faults were discovered in public [3]. Defenders reply that no laboratory test reproduces the behaviour of a million owners, and that sales to enthusiasts pay for improvements that later become cheap. Critics answer that the materials and energy embodied in short-lived experiments are paid for by everyone. European rules on durability and repair will test whether novelty and long life can be combined [11].",
+    "What can be said of the next decade with fair confidence is limited. Networks of the sixth generation will probably be introduced in the early 2030s, because institutions are committed to a schedule. Satellite links will probably spread to most new phones, because the technology exists and the necessary antennas are being launched. More computation will be done on the device, within limits set by memory. Whether folding becomes ordinary, whether solid-state cells reach phones and whether glasses displace the screen in the hand are open questions. The record of earlier parts of this history, in which the first examples of a successful idea so often failed, is a reason to doubt confident answers in either direction."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Bending strain",
+   "def": "The fractional stretching or compression at the surface of a bent sheet, which grows with its thickness and falls as the radius of the bend increases."
+  },
+  {
+   "term": "Ultra-thin glass",
+   "def": "Glass a few tens of micrometres thick that can be folded repeatedly to a small radius when it is strengthened and protected by a polymer layer."
+  },
+  {
+   "term": "Decibel",
+   "def": "A logarithmic unit for ratios of power, in which 10 decibels correspond to a factor of 10 and 20 to a factor of 100."
+  },
+  {
+   "term": "Direct-to-cell service",
+   "def": "A satellite service that connects to ordinary mobile phones without special equipment."
+  },
+  {
+   "term": "Quantisation",
+   "def": "The storage of a neural network's parameters with fewer bits each, which saves memory and energy at some cost in accuracy."
+  },
+  {
+   "term": "Token",
+   "def": "The unit of text, a word or part of a word, that a language model reads or produces in one step."
+  },
+  {
+   "term": "IMT-2030",
+   "def": "The International Telecommunication Union's name for the framework and requirements of sixth-generation mobile networks."
+  },
+  {
+   "term": "Dendrite",
+   "def": "A filament of metallic lithium that can grow through a battery's electrolyte and cause a short circuit."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why can a sheet of glass 30 micrometres thick be folded when ordinary glass of the same quality cannot?",
+   "a": "Surface strain is proportional to thickness, so a very thin sheet is stretched far less at a given radius",
+   "wrong": [
+    "Thin glass melts slightly each time it is folded",
+    "Thin glass contains no silicon and behaves like rubber",
+    "A thin sheet has a neutral layer while a thick one does not"
+   ],
+   "why": "The strain is the thickness divided by twice the radius: about 1 per cent for 30 micrometres at 1.5 millimetres, but about 23 per cent for 0.7 millimetres."
+  },
+  {
+   "q": "What does the chapter identify as a central limit on running a language model on a phone?",
+   "a": "The amount of memory and the speed at which parameters can be read from it",
+   "wrong": [
+    "The lack of any processor able to multiply numbers",
+    "The need for a permanent satellite connection",
+    "A legal ban on storing models outside data centres"
+   ],
+   "why": "A model of 3 billion parameters at 3.7 bits occupies about 1.4 gigabytes, and generating 30 tokens per second requires about 42 gigabytes per second."
+  },
+  {
+   "q": "Why are satellite links unlikely to replace terrestrial networks in cities?",
+   "a": "Each beam covers a very large area whose users must share its limited capacity",
+   "wrong": [
+    "Satellites cannot pass over cities for legal reasons",
+    "Radio waves from orbit cannot travel through air",
+    "Phones must be fitted with dish antennas to receive them"
+   ],
+   "why": "Capacity is shared across the beam, which suits sparsely populated regions and not dense ones."
+  },
+  {
+   "q": "Why is the expected arrival of 6G in the early 2030s treated as better supported than forecasts of solid-state phone batteries?",
+   "a": "It rests on a published schedule agreed by standards bodies",
+   "wrong": [
+    "Commercial 6G networks were already operating in 2026",
+    "Solid-state batteries have been proved impossible",
+    "6G requires no new spectrum or equipment"
+   ],
+   "why": "Requirements were approved in 2026 and proposals are invited from 2027 to 2029, whereas battery makers have repeatedly postponed their dates."
+  }
+ ],
+ "discussion": [
+  "Should emergency satellite messaging be treated as a public service with guaranteed access, and if so, who should pay for it?",
+  "What evidence would persuade you that a new device was replacing the smartphone and not merely accompanying it?",
+  "Is it reasonable for companies to discover the weaknesses of new forms through early buyers, or should durability be proved before sale?"
+ ],
+ "sources": [
+  {
+   "title": "Smartphone",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Smartphone"
+  },
+  {
+   "title": "Foldable smartphone",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Foldable_smartphone"
+  },
+  {
+   "title": "Samsung Galaxy Fold",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Fold"
+  },
+  {
+   "title": "iPhone Duo",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/IPhone_Duo"
+  },
+  {
+   "title": "Satellite phone (including direct-to-cell services)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Direct-to-cell"
+  },
+  {
+   "title": "Globalstar",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Globalstar"
+  },
+  {
+   "title": "Introducing Apple's On-Device and Server Foundation Models",
+   "publisher": "Apple Machine Learning Research",
+   "url": "https://machinelearning.apple.com/research/introducing-apple-foundation-models"
+  },
+  {
+   "title": "IMT towards 2030 and beyond (IMT-2030)",
+   "publisher": "International Telecommunication Union",
+   "url": "https://www.itu.int/en/ITU-R/study-groups/rsg5/rwp5d/imt-2030/Pages/default.aspx"
+  },
+  {
+   "title": "6G",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/6G"
+  },
+  {
+   "title": "Solid-state battery",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Solid-state_battery"
+  },
+  {
+   "title": "Smartphones and tablets: ecodesign and energy labelling",
+   "publisher": "European Commission",
+   "url": "https://energy-efficient-products.ec.europa.eu/product-list/smartphones-and-tablets_en"
+  },
+  {
+   "title": "Smartglasses",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Smartglasses"
+  }
+ ]
+}
