@@ -4,6 +4,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 
 ## On hold
 - rockets 01-04 (advanced edition): not written. A safety filter stopped the writer during chapter 01 (26 December 2026). Do not retry or reword around it. Alan agreed (26 December 2026): the adult course starts at chapter 5, with a short note that chapters 1-4 are only in family mode.
+- vaccines 08 (advanced edition): not written, also stopped by a safety filter (26 December 2026). Do not retry or reword around it; the course page says it is only in family mode.
 
 ## Possible mistakes in the family edition (check, then fix at the end)
 - printing-press 04: papermaking entering Europe through Sicily; Johns (Oxford, 2018) finds no evidence of papermaking in Muslim Sicily. Fabriano's water-driven hammers are disputed (Burns); first clear water-powered mill is Xativa, 1282.
@@ -106,6 +107,8 @@ Reported by the writers. Nothing here has been confirmed yet.
 - vaccines 03: Newgate prisoners apparently already had pardons conditional on transportation.
 - vaccines 04: Bernoulli did not present his 1760 paper himself; others read it in Paris.
 - vaccines 09: says the Lister Institute concluded Mulkowal contamination most likely happened after the vaccine left Haffkine's laboratory; Hawgood says it called the stage impossible to determine. Pertussis trial "1934-1937, more than 5,800 children"; Shapiro-Shapin gives 1,592 for 1934-35 (possibly a later total).
+- vaccines 05: Jenner's son Robert "did not receive the infection" (Inquiry, Case XXII); no evidence of formal Royal Society submission (Baxby); most of the 23 cases were natural infections.
+- vaccines 06: Stockholm epidemic was 1874, not 1873 (Wolfe and Sharp); Leicester prosecutions nearly 3,000, not over (Fraser).
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -306,3 +309,5 @@ Reported by the writers. Nothing here has been confirmed yet.
 - vaccines 10: Metchnikoff's thorns (rose or citrus); neutrophil lifespan (5-135 hours).
 - vaccines 11: Fine et al. is cited from a course-hosted copy; cell-growth numbers are illustrative.
 - vaccines 12: no listed source for RotaShield's withdrawal ending its prospects abroad, AIDS weakening confidence in plasma vaccine, or oral polio vaccine being replaced over reversion.
+- vaccines 05: Balmis boys (22, or 20 per WHO); Pacific children (25 or 26); Woodville's eruption share.
+- vaccines 06: Leicester crowd size.

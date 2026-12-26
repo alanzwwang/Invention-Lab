@@ -27,7 +27,7 @@ function home() {
 }
 function course(c) {
   const next = c.toc.find((x) => !isRead(c.slug, x[0])) || c.toc[0];
-  page(c.title, `<p class="crumbs"><a href="#/">Courses</a> / ${esc(c.title)}</p><h1>${esc(c.title)}</h1><p>${esc(c.blurb)}</p><p class="soft small">${c.toc.length} chapters, ${n0(c.words)} words, about ${Math.round(mins(c.words) / 60)} hours of reading.</p>${c.note ? `<p class="small"><b>Note:</b> ${esc(c.note.text)} <a href="${esc(c.note.link)}">Open chapter 1 in family mode</a></p>` : ""}
+  page(c.title, `<p class="crumbs"><a href="#/">Courses</a> / ${esc(c.title)}</p><h1>${esc(c.title)}</h1><p>${esc(c.blurb)}</p><p class="soft small">${c.toc.length} chapters, ${n0(c.words)} words, about ${Math.round(mins(c.words) / 60)} hours of reading.</p>${c.note ? `<p class="small"><b>Note:</b> ${esc(c.note.text)} <a href="${esc(c.note.link)}">${esc(c.note.open)}</a></p>` : ""}
     ${next ? `<p><a class="btn" href="#/${c.slug}/${next[0]}">Open chapter ${next[0]}</a></p>` : ""}
     <div class="tbl"><table class="toc"><thead><tr><th>No.</th><th>Chapter</th><th class="hide-s">Period</th><th>Length</th><th>Status</th></tr></thead><tbody>${c.toc.map((x) => `<tr><td>${x[0]}</td><td><a href="#/${c.slug}/${x[0]}">${esc(x[1])}</a></td><td class="hide-s">${esc(x[2])}</td><td>${mins(x[3])} min</td><td>${isRead(c.slug, x[0]) ? "Read" : ""}</td></tr>`).join("")}</tbody></table></div>`, "home", "../deep.html#/" + c.slug);
 }

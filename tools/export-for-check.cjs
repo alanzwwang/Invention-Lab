@@ -26,7 +26,7 @@ const text = (p) => [`${'='.repeat(70)}\nCHAPTER ${p.n}: ${p.title} (${p.when})\
   for (const slug of fs.readdirSync(SRC).filter((d) => fs.statSync(path.join(SRC, d)).isDirectory())) for (let a = 1; a <= 20; a += 5) {
     const got = [];
     for (let n = a; n < a + 5; n++) { const f = path.join(SRC, slug, `part-${pad(n)}.json`); if (fs.existsSync(f) && !(await check(slug, pad(n), false)).bad.length) got.push(JSON.parse(fs.readFileSync(f, 'utf8'))); }
-    const want = slug === 'rockets' && a === 1 ? 1 : 5; if (got.length < want) continue; // only finished groups
+    const want = slug === 'rockets' && a === 1 ? 1 : slug === 'vaccines' && a === 6 ? 4 : 5; if (got.length < want) continue; // only finished groups
     const mine = notes.filter((l) => { const m = l.match(/^- ([a-z-]+) (\d+)(?:-(\d+))?/); return m && m[1] === slug && +m[2] <= a + 4 && +(m[3] || m[2]) >= a; });
     fs.writeFileSync(path.join(OUT, `${slug} ${pad(got[0].n)}-${pad(got.at(-1).n)}.txt`), [HOW, `STORY: ${slug}`, `NOT SURE ABOUT\n${mine.join('\n') || '(nothing listed)'}`, ...got.map(text)].join('\n\n') + '\n');
     files++; chapters += got.length;

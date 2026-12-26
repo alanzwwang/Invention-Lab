@@ -18,7 +18,7 @@ const BLURB = {
   smartphone: 'Radio, batteries, displays, systems on a chip and mobile software markets.',
 };
 // Shown on the course page.
-const NOTE = { rockets: { text: 'Chapters 1 to 4 are only available in family mode.', link: '../deep.html#/rockets/1' } };
+const NOTE = { rockets: { text: 'Chapters 1 to 4 are only available in family mode.', link: '../deep.html#/rockets/1', open: 'Open chapter 1 in family mode' }, vaccines: { text: 'Chapter 8 is only available in family mode.', link: '../deep.html#/vaccines/8', open: 'Open chapter 8 in family mode' } };
 const pad = (n) => String(n).padStart(2, '0'), words = (s) => String(s || '').split(/\s+/).filter(Boolean).length;
 (async () => {
   global.window = {}; const OUT = path.join(R, 'adult', 'data'); fs.mkdirSync(OUT, { recursive: true });
