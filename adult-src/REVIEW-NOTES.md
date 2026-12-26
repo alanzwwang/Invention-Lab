@@ -131,6 +131,9 @@ Reported by the writers. Nothing here has been confirmed yet.
 - internet 06: the 8-bit network / 24-bit host split is the later 32-bit scheme; the May 1974 paper proposed 8 + 16 bits (24 in total).
 - internet 05: gives 3 May 1978 for the DEC mass mailing without mentioning that sources conflict (1, 2 or 3 May).
 - internet 19: dates the Carnegie Mellon Coke machine to 1982; the department's own history puts the first version in the mid-1970s, though its author is "a little fuzzy about the dates".
+- smartphone 02: Cooper's patent is dated 1 September 1975; Google Patents gives 16 September.
+- smartphone 02: (possible) calls NTT 1979 the first commercial network; a Cambridge textbook cites Bahrain, May 1978.
+- smartphone 03: calls Holkeri prime minister on 1 July 1991; he left office on 26 April 1991.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -375,3 +378,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - internet 18: MFA, deepfake and GDPR-concentration studies were read as abstracts or summaries only.
 - internet 19: IEA and water figures come via Wikipedia; the 65% video share via Tubefilter.
 - internet 20: Starlink and IPv6 figures are from Wikipedia and will date; uncited: QUIC's 2021 date, orbital decay times, criticism of the model-collapse study.
+- smartphone 01: New York IMTS users (2,000, 700 or 545); IMTS start 1964 or 1965.
+- smartphone 02: 1973 prototype weight; Motorola's development cost ($15M or $100M); Chicago launch 12 or 13 October 1983; Bahrain 1978 as first network (one source).
+- smartphone 03: claims about A5/1 key length rest on participants' recollections.
+- smartphone 04: Gartner's printed totals don't add up, so they were recalculated from the vendor rows; the explanations for the PDA's decline are partly the writer's own analysis.
