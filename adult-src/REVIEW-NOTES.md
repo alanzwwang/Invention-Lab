@@ -115,6 +115,8 @@ Reported by the writers. Nothing here has been confirmed yet.
 - computer 02: arithmometer sales look overstated for the early decades; about 1,500 sold by 1878 (Johnston).
 - computer 03: "60 to 90" Prony workers, many of them hairdressers; Roegel's archive study finds probably 20-25 at most, perhaps two or three hairdressers.
 - computer 04 (and outline): store fixed at 40 digits; Babbage's drafts vary (25, 40, 50), his 1864 book says 50. story.json: printer "added 2000"; sources say completed 2002.
+- vaccines 17: US measles 2026 is now 9,210 (17 December), not 4,852.
+- vaccines 19: WHO now gives 628,000 malaria deaths for 2024 (not 610,000) and 634,000 for 2025.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -326,3 +328,8 @@ Reported by the writers. Nothing here has been confirmed yet.
 - computer 02: Pascaline totals (about 20 or about 50).
 - computer 03: Halley prediction, 13 or 15 April 1759; almanac double-check uses an assumed 1% error rate.
 - computer 04: first grant 1,500 or 1,700 pounds, total 17,000 or 17,500; how far the Analytical Engine's conditional jumps worked.
+- vaccines 17: CDC page wording on autism (page updated July 2026): recheck before release; the "late 2025" date of that change is from memory. 1976 Guillain-Barre excess of about 6 per million is the writer's calculation, CDC says about 10.
+- vaccines 17-20: 14 sources each; papers read as abstracts, pages as summaries.
+- vaccines 18: molecules-per-dose figure is the writer's estimate.
+- vaccines 19: M72 phase 3 timing, and why it was delayed, have no listed source.
+- vaccines 20: the "decade or more" rich-poor vaccine lag has no listed source.
