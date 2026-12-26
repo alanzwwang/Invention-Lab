@@ -1,0 +1,285 @@
+{
+  "n": 12,
+  "title": "Cellular Radio: Spectrum Reuse, Channel Capacity and the Succession of Network Generations",
+  "when": "1947 – today",
+  "abstract": "Mobile communication rests on a scarce resource, the radio spectrum, shared among a very large number of users. This chapter asks how a fixed band of frequencies came to serve billions of telephones. It identifies three mechanisms: the reuse of frequencies in separate cells, the increase of information carried by each unit of bandwidth, and the use of several antennas to create parallel paths. The geometry of cells, the loss of radio signals with distance, and Shannon's limit on capacity are treated quantitatively. The chapter then follows the digital generations from GSM to 5G, explains how a subscriber is authenticated, and considers the short-range systems Wi-Fi and Bluetooth. The final part examines disputed claims, including the meaning of the labels 4G and 5G and the place of Hedy Lamarr's 1942 patent. The main conclusion is that denser networks and wider bands have mattered at least as much as improved modulation, and that their costs explain much of the present pattern of coverage.",
+  "sections": [
+    {
+      "heading": "Radio waves and the budget of a link",
+      "blocks": [
+        "A radio link carries information by varying an electromagnetic wave. The wave travels at the speed of light, so its frequency and wavelength are related by λ = c / f. At 700 megahertz the wavelength is about 43 centimetres, at 2 gigahertz about 15 centimetres, and at 28 gigahertz just over one centimetre. These lengths matter in practice. An efficient simple antenna is commonly a quarter or half a wavelength long, and obstacles interfere most strongly with waves that are short compared with their own size. Long waves bend round hills and pass through walls with moderate loss. Short ones behave more nearly like light.",
+        "Even with nothing in the way, a signal weakens as it spreads. For two simple antennas in free space, the loss is given by a standard formula.",
+        {
+          "eq": "L = 20 × log₁₀(4 × π × d / λ)",
+          "where": "L is the loss in decibels between two ideal antennas that radiate equally in all directions, d the distance and λ the wavelength"
+        },
+        "At one kilometre the result is about 89 decibels at 700 megahertz and 121 at 28 gigahertz. The difference of 32 decibels is a factor of 1,600 in power. It is often said that high frequencies fade faster in empty space, but that is not quite accurate. The formula assumes antennas scaled to the wavelength, so that a high-frequency antenna is tiny and collects little. If the area of the antenna is kept constant by using many small elements together, the loss can be recovered, provided that the resulting narrow beam is pointed correctly. The real handicap of short waves is that walls, foliage and the human body block them, and no arrangement of antennas can cure that. Signals in the millimetre-wave range travel short distances and are easily obstructed [5].",
+        "Over land the received power falls more rapidly than in free space, because waves reflected from the ground partly cancel the direct ones. Engineers approximate the result by saying that power declines as the distance raised to an exponent, commonly taken between 3 and 4. This inconvenience is also an opportunity. If signals did not fade, every transmitter would disturb every other over a wide region, and a frequency could be used only once. The decline of signals with distance is what makes a cellular network possible.",
+        "Two other effects complicate reception. The signal arrives by many paths, reflected from buildings and vehicles, and these copies may reinforce or cancel one another within a distance of a few centimetres. If the receiver moves, the frequency is shifted as well. For a car at 30 metres per second and a wavelength of 15 centimetres the largest shift is 30 / 0.15, or 200 hertz, a value that recent research on 5G receivers still uses as a test case [12]. A mobile receiver must therefore measure the condition of its radio channel repeatedly, many times a second, and correct for it."
+      ]
+    },
+    {
+      "heading": "The cellular principle",
+      "blocks": [
+        "Early radio telephone services used one powerful transmitter for a whole city, so that the number of simultaneous calls was limited to the number of channels. On 11 December 1947 Douglas H. Ring of Bell Laboratories set out an alternative in an internal memorandum: divide the territory into small areas, serve each with a transmitter of low power, and use the same frequencies again in areas far enough apart [1]. The memorandum attracted little public notice. Commercial use had to wait more than thirty years, for a regulator willing to assign enough spectrum and for electronics able to follow each telephone and switch its call between stations. The first commercial network was opened by NTT in Tokyo in 1979 [1].",
+        "In the classical plan, cells are represented by hexagons and arranged in clusters. The available channels are divided among the N cells of a cluster, and the pattern is repeated. The distance between two cells that use the same channels follows from geometry.",
+        {
+          "eq": "D = R × √(3 × N)",
+          "where": "D is the distance between the centres of cells using the same frequencies, R the radius of a cell and N the number of cells in a cluster [1]"
+        },
+        "Common values of N are 3, 4, 7, 9 and 12 [1]. The choice is a compromise. Suppose that an operator has 420 channels. With N = 7 each cell receives 60, and with N = 3 it receives 140. The smaller cluster gives more capacity but places the interfering stations closer. Their effect can be estimated by assuming six equal interferers at distance D and a power that falls as the fourth power of distance. The ratio of signal to interference is then (D / R)⁴ / 6 = (3N)² / 6. For N = 7 this is 441 / 6 = 73.5, or 18.7 decibels. For N = 3 it is 81 / 6 = 13.5, or 11.3 decibels.",
+        "The calculation shows why digital transmission increased capacity even before it increased speed. A digital signal protected by error-correcting codes can tolerate more interference than an analogue voice signal, so frequencies can be reused at shorter distances. Later systems use the same frequencies in every cell, and manage the resulting interference at the edges by coding and coordination.",
+        "The radius itself is the other adjustable quantity. Halving it divides the area by four, and so allows four times as many calls or four times as much data in the same territory with the same spectrum. This has been the principal method of expansion in cities, and it has no obvious technical limit. The limit is financial, since every cell requires a site, equipment, electric power and a connection to the network.",
+        {
+          "table": {
+            "caption": "Cell radius at different frequencies for one third-generation system (CDMA2000) [1], with area calculated as π × R²",
+            "head": [
+              "Frequency (MHz)",
+              "Cell radius (km)",
+              "Area covered (km²)",
+              "Sites needed for 10,000 km²"
+            ],
+            "rows": [
+              [
+                "450",
+                "48.9",
+                "7,512",
+                "2"
+              ],
+              [
+                "950",
+                "26.9",
+                "2,273",
+                "5"
+              ],
+              [
+                "1,800",
+                "14.0",
+                "616",
+                "17"
+              ],
+              [
+                "2,100",
+                "12.0",
+                "452",
+                "23"
+              ]
+            ]
+          }
+        },
+        "The last column ignores overlap and terrain, and therefore understates real numbers. The proportions are nevertheless instructive. Covering the same region at 2,100 megahertz takes about seventeen times as many cells as at 450, if fractions of a cell are counted. This is why low frequencies are valued for the countryside and why rural users are often the last to benefit from services that rely on high ones. With a radius of 0.5 kilometres, typical of dense urban networks, the same area would need almost 13,000 sites.",
+        "As a telephone moves, its connection must pass from one station to the next. The procedure, called handover or handoff, takes place electronically and without interruption noticeable to the user [1]. The telephone reports the strength of neighbouring stations, and the network decides when to transfer it. The rule for that decision requires care. If the call moves whenever another station is slightly stronger, a user standing at a boundary will be passed back and forth repeatedly. Networks therefore demand a definite margin, held for a definite time, before they act. Smaller cells make transfers more frequent, so the gain in capacity is partly paid for in signalling."
+      ]
+    },
+    {
+      "heading": "Shannon's limit and what it permits",
+      "blocks": [
+        "In 1948 Claude Shannon showed that every channel with noise has a maximum rate at which information can be transmitted with as few errors as desired. Together with earlier work by Ralph Hartley from 1928, this gives the central equation of communication engineering [2].",
+        {
+          "eq": "C = B × log₂(1 + S / N)",
+          "where": "C is the capacity in bits per second, B the bandwidth in hertz, and S / N the ratio of signal power to noise power, expressed as a plain number and not in decibels [2]"
+        },
+        "The consequences can be seen from figures. In a channel 20 megahertz wide with S / N = 1, capacity is 20 megabits per second. With S / N = 100, or 20 decibels, it is 20 × log₂(101), or about 133. With S / N = 1,000 it is about 199. Raising the power tenfold in the last step increased the rate by only half. Doubling the bandwidth at the same ratio of signal to noise, on the other hand, doubles the rate. Capacity is thus proportional to bandwidth but only logarithmic in power, and this explains why operators seek wide bands and small cells in preference to stronger transmitters.",
+        "The formula appears to set a firm ceiling, yet systems have been built that exceed it for a given band. They do not violate the theorem. They use several antennas at both ends, a technique known as MIMO, for multiple input and multiple output. In surroundings with many reflections, signals from different transmitting antennas reach the receiver by different combinations of paths, and calculation can separate them. Four antennas at each end can, in good conditions, carry four streams of data in the same band at the same time. Reflections, once regarded only as a defect, become the means of separation. Success depends on accurate knowledge of the channel, so a considerable part of the transmission consists of known reference signals from which the receiver estimates it [12].",
+        "The theorem also explains why advertised speeds are rarely met. The bandwidth is shared among all active users of the cell, and the ratio of signal to noise varies with position. A user near the station may have a ratio of 1,000, one at the edge a ratio close to 1. According to the formula, the first can receive about ten times as much as the second in the same channel. Peak rates describe a single user, close to the station, with nobody else present."
+      ]
+    },
+    {
+      "heading": "From GSM to LTE: changing how the channel is shared",
+      "blocks": [
+        "First-generation systems gave each call its own frequency for as long as it lasted. The second generation used digital speech and divided time as well. Development in Europe began in a committee of postal and telephone administrations in the early 1980s, and in 1987 representatives from 13 countries signed an agreement in Copenhagen to deploy a common system. The result was GSM. A call in Finland on 1 July 1991 is usually described as the first, although a former Nokia engineer later claimed to have made an earlier one [3].",
+        "In GSM each radio channel transmits 270.833 kilobits per second and is divided into frames of 4.615 milliseconds, each with eight time slots [3]. A slot lasts 4.615 / 8 = 0.577 milliseconds, and each user transmits in one of them. The gross rate for each user is about 34 kilobits per second, from which error protection and control information must be deducted. The arrangement saves equipment, because eight calls share one transmitter, and it saves energy in the telephone, which is active for only an eighth of the time.",
+        "Time division has an instructive side effect, a limit on distance. Bursts from different telephones must reach the station one after another without overlapping. A telephone at a distance of 35 kilometres is late by the time that the signal needs to travel there and back, 70 / 300,000 seconds, or about 233 microseconds. One bit lasts 1 / 270,833 seconds, or 3.69 microseconds, so the delay equals about 63 bits. The station tells each telephone how much earlier to transmit, and the command provides for a correction of at most 63 bit periods. The 35-kilometre limit for practical use of GSM [3] thus follows from the numbering of a control message, and not from the weakness of the signal.",
+        "Third-generation systems, introduced commercially in Japan in 2001, separated users by codes in place of time slots, and were designed for data as well as speech. The fourth generation changed the method again. LTE, for Long Term Evolution, was standardised in December 2008. It divides a wide channel into many narrow ones, each transmitting slowly, and assigns groups of these to users as needed. The method is called orthogonal frequency division. Its great advantage lies in the treatment of reflections. In a fast stream of short symbols, a delayed copy of one symbol overlaps the next. If the data are spread over many narrow channels, each symbol lasts far longer than the delays, and the echoes do little harm. In the opposite direction, from telephone to station, LTE uses a related form that places less strain on the transmitter's amplifier, in order to save battery power [4].",
+        "LTE accepts channels from 1.4 to 20 megahertz wide, which allowed operators to introduce it gradually in fragments of spectrum taken from older services. The specified peak was 300 megabits per second to the telephone and 75 from it, the former requiring the full 20 megahertz and four antennas at each end [4]. This gives 300 / (4 × 20), or 3.75 bits per second for each hertz and each stream. By Shannon's formula that rate requires a signal at least 12.5 times the noise. The figure is thus plausible, but only under good conditions.",
+        "The most radical feature of LTE was not in the radio. Earlier networks set up a circuit for each call. LTE carries only packets, as the internet does, and has no separate provision for speech. For several years many telephones returned to an older network whenever a call was made, until voice was transmitted as data in its own right [4]. TeliaSonera opened the first public LTE service in Stockholm and Oslo on 14 December 2009. The first users connected with a small modem for a computer, and the first LTE telephone followed in September 2010 [4]."
+      ]
+    },
+    {
+      "heading": "The fifth generation: promise and measurement",
+      "blocks": [
+        "The first specification of 5G, known as Release 15, was functionally complete in June 2018 [6]. South Korea opened a national commercial service on 3 April 2019, and Verizon began limited service in some American cities within hours [5]. The standard resembles LTE in its basic form of transmission, but is more flexible and covers a much wider range of frequencies.",
+        "There are two principal ranges. The lower extends from 410 megahertz to 7.125 gigahertz, with channels up to 100 megahertz wide. The upper lies between 24.25 and 71 gigahertz, with channels up to 400 megahertz [5]. The attraction of the upper range is explained by Shannon's formula. With a ratio of signal to noise of only 10, a channel of 400 megahertz has a capacity of 400 × log₂(11), or nearly 1,400 megabits per second for a single stream, about ten times that of a 20-megahertz channel with a ratio of 100. The price is a range of a few hundred metres or less, and the loss of the signal when a user turns a corner.",
+        "The compromise that proved most useful lies between them, in bands of a few gigahertz combined with large arrays of antennas. Such an array, often called massive MIMO, consists of many elements whose signals are timed so that they add in chosen directions. It can serve several users at once on the same frequencies by sending each a separate beam [5]. In terms of the earlier discussion this is a further form of spatial reuse. Cells once separated users by distance, and beams now separate them by direction.",
+        "Many early networks used the so-called non-standalone arrangement, in which 5G radio equipment was attached to a 4G core network. This accelerated introduction, but the specification itself notes that only 4G services were then supported, although with better performance. The full set of features requires a new core, constructed from software functions that can be placed where they are needed [6]. Among the promised features was the division of one physical network into several virtual ones with guaranteed properties.",
+        "Measured results have been solid but less dramatic than the early publicity. Average download speeds were about 430 megabits per second in South Korea in 2022, and about 186 for one large American operator. Typical delay over the radio link has been 8 to 12 milliseconds, not the single millisecond often quoted, and transfers between cells can add 50 to 150 [5]. The quoted figure was not false, but it referred to a special mode under ideal conditions and only to part of the journey. Data that travel to a server 1,000 kilometres away in glass fibre, where light moves at about 200,000 kilometres per second, need 10 milliseconds for the return trip even if everything else is instantaneous. No radio system can remove that delay. It can only be avoided by moving the server closer."
+      ]
+    },
+    {
+      "heading": "Identity and security",
+      "blocks": [
+        "A network must know who is using it, both to send calls to the right place and to charge for them. In GSM this function was assigned to a separate smart card, the subscriber identity module or SIM. The first cards were made by Giesecke+Devrient of Munich in 1991, and the first 300 were delivered to the Finnish operator Radiolinja [7]. The separation had commercial significance. A customer could change telephones without informing the operator, or change operators without buying a new telephone, which strengthened competition in both markets.",
+        "The card holds a subscriber number and a secret key of 128 bits. A copy of the key is kept by the operator. To check identity, the network sends a random number. The card combines this with the key by a one-way calculation and returns a 32-bit answer, while the network performs the same calculation and compares the two. The key is never transmitted. The calculation also yields a temporary key with which the conversation is encrypted [7]. Since the challenge changes each time, a recorded answer is useless later. The chance of guessing a correct one is 1 in 2³², or about 1 in 4.3 billion.",
+        "The design had a structural weakness visible in the procedure itself: the telephone proves its identity to the network, but the network proves nothing to the telephone. A false station could therefore present itself as genuine. Later generations added authentication in both directions. The original encryption methods were also too weak. Two were in general use, the weaker of which could be broken almost at once, and the stronger was defeated in practice by published research between about 2000 and 2011 [3]. Some cards were found in 2013 to rely on an outdated cipher [7]. The history illustrates a recurrent difficulty. Security is fixed at the time of design, but the equipment remains in use for decades while the means of attack improve. It also shows the value of public examination, since the early algorithms were developed in private and their faults were discovered by outsiders.",
+        "Physical cards are now being replaced by a module soldered into the device and loaded with operator data over the network. The standard was introduced in 2016 [7]. This saves space and permits rapid changes of operator, but it also moves some control from the user, who could once simply remove the card, to the companies that manage the software."
+      ]
+    },
+    {
+      "heading": "Unlicensed radio: Wi-Fi and Bluetooth",
+      "blocks": [
+        "Cellular operators hold exclusive licences. A telephone also contains radios that follow the opposite principle, sharing a band that anyone may use within limits of power. The basis was a decision by the American regulator, the Federal Communications Commission, in 1985 to open certain bands for unlicensed communication, among them the band at 2.4 gigahertz already occupied by microwave ovens [9]. The band was available because it was considered poor. Freedom of access led to a rapid growth of inexpensive products.",
+        "Wi-Fi developed from work at NCR's laboratory in the Netherlands, which wanted to connect cash registers without cables, and sold a system called WaveLAN from 1990. Vic Hayes led the standards committee for ten years. The first standard, 802.11, appeared in 1997 with up to 2 megabits per second, and 802.11b raised this to 11 in 1999 [9]. The maximum link rate specified for the seventh generation is about 23,000. In the absence of a central controller, stations listen before they transmit and wait if the channel is busy. This works well with few users and poorly with many, because collisions and waiting consume a growing share of the time.",
+        "Bluetooth was intended for a different purpose, the replacement of short cables at very low cost and power. Development began at Ericsson in Lund, where Jaap Haartsen and Sven Mattisson worked on the design from 1994. Ericsson, IBM, Intel, Nokia and Toshiba announced an industry group in May 1998. Classic Bluetooth divides its band into 79 channels of 1 megahertz and changes channel about 1,600 times a second [8], remaining for 625 microseconds on each. A disturbance on one channel damages only a small portion of the data, which can be repeated. Newer versions observe which channels are occupied and avoid them.",
+        "The two philosophies have different merits. A licence gives an operator a reason to invest in expensive coverage, since nobody else can disturb the band. Common use encourages experiment, since nobody's permission is required. Most telephones pass between both many times a day, and a large share of the data attributed to mobile devices is in fact carried by Wi-Fi and a fixed line. Any judgement of the efficiency of mobile networks has to take that partnership into account."
+      ]
+    },
+    {
+      "heading": "Debate: labels, origins and credit",
+      "blocks": [
+        "The names of the generations are partly technical and partly commercial. The International Telecommunication Union had set requirements for the fourth generation that the original LTE did not meet. Operators nevertheless used the term 4G in advertising, and the Union later accepted this use for LTE and similar systems. Only the improved version, LTE-Advanced, met the original requirements [4]. In the next round an American operator described an enhanced LTE service as '5G Evolution', and an advertising review board recommended that it stop [5]. Critics conclude that the numbers are of little use to customers. Defenders reply that a common name coordinates a large industry: manufacturers, operators and regulators invest together only if they believe that the others will do so at the same time.",
+        "There is a more substantial disagreement about whether the fifth generation has justified its cost. In a survey in 2020 operators named few uses that would be profitable immediately, and the practical benefit for ordinary users has been described as modest [5]. Others regard this as the wrong test. In their view the main result is a lower cost for each unit of data, which users do not notice directly but which allows consumption to grow without congestion. Both positions can be supported from the evidence, since they measure different things.",
+        "Claims of invention require similar care. In Wi-Fi, organisations in Australia, the United States and the Netherlands all have a case. The Australian research organisation CSIRO, which applied for a patent in 1992 on a method of dealing with reflections, received about 200 million dollars in a settlement with 14 companies in 2009 and a further 220 million in 2012 [9]. The payments show that one contribution was legally valuable, not that one organisation invented the whole.",
+        "The best-known case is that of the actress Hedy Lamarr. With the composer George Antheil she applied in June 1941 for a patent on a secret system for controlling torpedoes, granted on 11 August 1942 under her married name, Hedy Kiesler Markey. Transmitter and receiver were to change frequency together under the control of identical perforated paper strips, like those of a player piano. The patent notes that a normal piano roll with 88 rows would permit 88 frequencies, although the version illustrated is much simpler, and it includes false channels to mislead an opponent [11]. It was an ingenious and complete design for a specific problem.",
+        "It was not the first description of frequency hopping. Jonathan Zenneck's textbook of 1908 mentioned changes of wavelength according to an agreed programme, the German army used a limited form in the First World War, Leonard Danilewicz proposed the method to the Polish General Staff in 1929, and Willem Broertjes received an American patent for a related idea in 1932 [10]. The later military equipment used by the American navy in 1962 came from work at the company Sylvania that began in 1957 with transistors [10]. Whether that work owed anything to the patent is uncertain. Bluetooth does use frequency hopping, but it was developed half a century later by other people for other purposes. The accurate conclusion is that Lamarr and Antheil made an original contribution to a line of ideas with several independent sources.",
+        "The pattern is general. The cellular network has no single inventor, and neither do its generations. The LTE standard alone had attracted declarations of essential patents from about 50 companies by 2012 [4]. Such a system is better understood as an agreement than as an invention. Its history is that of committees, licences and compromises as much as of discoveries, and its success is measured by the fact that a telephone made in one country works, without any adjustment, in almost every other."
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "Frequency reuse",
+      "def": "The assignment of the same radio channels to cells far enough apart that their signals do not seriously disturb one another."
+    },
+    {
+      "term": "Cluster",
+      "def": "A group of neighbouring cells that together use all available channels once, and whose pattern is repeated across the network."
+    },
+    {
+      "term": "Handover",
+      "def": "The transfer of an active connection from one base station to another as a user moves or as traffic is redistributed."
+    },
+    {
+      "term": "Channel capacity",
+      "def": "The highest rate at which information can be sent through a noisy channel with as few errors as desired."
+    },
+    {
+      "term": "MIMO",
+      "def": "The use of several antennas at both transmitter and receiver to send separate streams of data in the same frequency band."
+    },
+    {
+      "term": "Orthogonal frequency division",
+      "def": "A method that spreads data over many narrow, slowly modulated channels, which makes a signal resistant to delayed reflections."
+    },
+    {
+      "term": "Challenge-response authentication",
+      "def": "A procedure in which a party proves that it knows a secret by answering a random question without revealing the secret."
+    },
+    {
+      "term": "Unlicensed band",
+      "def": "A range of frequencies that anyone may use without an individual licence, provided that limits on power and conduct are respected."
+    },
+    {
+      "term": "Frequency hopping",
+      "def": "The rapid change of a transmission from one frequency to another in a sequence known to both transmitter and receiver."
+    }
+  ],
+  "check": [
+    {
+      "q": "In a cellular plan with N = 7, how far apart are the centres of cells that use the same frequencies, in terms of the cell radius R?",
+      "a": "About 4.6 R",
+      "wrong": [
+        "About 7 R",
+        "About 2.6 R",
+        "About 21 R"
+      ],
+      "why": "D = R × √(3 × 7) = R × √21, which is about 4.58 R."
+    },
+    {
+      "q": "Which change doubles the theoretical capacity of a channel at a constant ratio of signal to noise?",
+      "a": "Doubling its bandwidth",
+      "wrong": [
+        "Doubling the transmitter power",
+        "Halving the number of users",
+        "Doubling the distance to the receiver"
+      ],
+      "why": "Capacity is proportional to bandwidth, but depends only logarithmically on the ratio of signal to noise."
+    },
+    {
+      "q": "What was the structural weakness of authentication in GSM?",
+      "a": "The network did not prove its identity to the telephone",
+      "wrong": [
+        "The secret key was sent by radio in every call",
+        "The random number was always the same",
+        "The card could not perform calculations"
+      ],
+      "why": "The card answered the network's challenge, but nothing in the procedure showed that the challenge came from a genuine network."
+    },
+    {
+      "q": "Which statement about Lamarr and Antheil's patent agrees with the evidence?",
+      "a": "It was an original design within a line of ideas that already had several sources",
+      "wrong": [
+        "It was the first mention of frequency hopping",
+        "It described the system now used in Wi-Fi",
+        "It was used in torpedoes from 1942 onward"
+      ],
+      "why": "Earlier descriptions date from 1908, 1929 and 1932, and the later naval equipment came from separate work at Sylvania."
+    }
+  ],
+  "discussion": [
+    "Should regulators reserve more spectrum for unlicensed use, even if exclusive licences would bring greater income to the state?",
+    "If market forces lead to slow coverage in thinly populated regions, what obligations should be attached to a radio licence?",
+    "Do the numbered generations inform the public, or would a statement of measured speed and coverage serve users better?"
+  ],
+  "sources": [
+    {
+      "title": "Cellular network",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cellular_network"
+    },
+    {
+      "title": "Shannon-Hartley theorem",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shannon%E2%80%93Hartley_theorem"
+    },
+    {
+      "title": "GSM",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/GSM"
+    },
+    {
+      "title": "LTE (telecommunication)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/LTE_(telecommunication)"
+    },
+    {
+      "title": "5G",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/5G"
+    },
+    {
+      "title": "5G System Overview",
+      "publisher": "3GPP (3rd Generation Partnership Project)",
+      "url": "https://www.3gpp.org/technologies/5g-system-overview"
+    },
+    {
+      "title": "SIM card",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/SIM_card"
+    },
+    {
+      "title": "Bluetooth",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bluetooth"
+    },
+    {
+      "title": "Wi-Fi",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Wi-Fi"
+    },
+    {
+      "title": "Frequency-hopping spread spectrum",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Frequency-hopping_spread_spectrum"
+    },
+    {
+      "title": "US Patent 2,292,387, Secret Communication System (1942)",
+      "publisher": "United States Patent Office, via Google Patents",
+      "url": "https://patents.google.com/patent/US2292387A/en"
+    },
+    {
+      "title": "Le et al., Machine Learning-Based 5G-and-Beyond Channel Estimation for MIMO-OFDM Communication Systems (2021)",
+      "publisher": "Sensors, via PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8309705/"
+    }
+  ]
+}
