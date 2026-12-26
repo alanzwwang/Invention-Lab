@@ -1,0 +1,272 @@
+{
+ "n": 4,
+ "title": "Babbage's Engines: Finite Differences, Architecture and the Failure of a Research Programme",
+ "when": "1821 – 1871, with the reconstruction of 1985 – 2002",
+ "abstract": "Charles Babbage designed two kinds of automatic calculating engine and completed neither. This chapter analyses what the designs could do, why the first project collapsed, and what later evidence has shown. The Difference Engine generated tables by repeated addition, and a worked example shows why Difference Engine No. 2 needed as many as 31 digits. The Analytical Engine, developed from 1834, separated a store from a mill, took instructions from punched cards and could change its course according to a result. The chapter examines anticipating carriage, micro-programmed control and Babbage's own estimates of speed. It then turns to the project of 1823 to 1842, on which the government spent about £17,000, and to the dispute with Joseph Clement. The Science Museum's construction of Difference Engine No. 2, completed in stages in 1991 and 2002, removed one common explanation of the failure by showing that the necessary accuracy was attainable. The remaining explanations, managerial, financial, political and personal, are compared, along with claims about authorship and influence.",
+ "sections": [
+  {
+   "heading": "The problem of tables",
+   "blocks": [
+    "Babbage's engines were intended first of all to remove errors from printed tables. In the summer of 1821 he and the astronomer John Herschel were checking tables calculated by hand, and Babbage is said to have exclaimed: \"I wish to God these calculations had been executed by steam\" [1]. In other recollections he placed the origin of the idea in 1812 or 1813, when he was looking at a table of logarithms and thought that such tables might be calculated by machinery [2]. The two stories need not conflict. The first concerns a decision to act and the second an earlier thought. Both are retrospective, however, and cannot be treated as a record made at the time.",
+    "An error could enter a table at several stages: in calculation, in copying, in setting type, and in the correction of proofs. A machine that calculated correctly but required a clerk to write down its results would deal only with the first. Babbage therefore planned from the beginning to join calculation to printing. His later printing apparatus was designed to make an inked copy for checking and, more importantly, an impression from which a printing plate could be cast, with adjustable line spacing, columns and margins [4]. The product of the engine was to be the plate. This point is easily missed when the engine is described simply as a calculator. It was conceived as an integrated system for manufacturing reliable books.",
+    "Other people had approached the subject before. Johann Helfrich Müller, an engineer in the Hessian army, described the principle of a difference machine in a book published in 1786, but found no money to develop it [5]. Gaspard de Prony had used the method of differences to organise human calculators in the 1790s, and the example was known to Babbage [6]. His originality lay in turning the principle into a detailed design for automatic machinery on a very large scale."
+   ]
+  },
+  {
+   "heading": "How a difference engine works, and why it needs many digits",
+   "blocks": [
+    "For a polynomial of degree n, tabulated at equal intervals, the n-th differences are constant. An engine with a register for the function and one for each order of difference can therefore produce every further value by addition. The small engine that Babbage completed by 1822 calculated the expression n² + n + 41, delivering about 60 values in five minutes, which an assistant wrote down [2]. Its values for n = 0, 1, 2, 3 and 4 are 41, 43, 47, 53 and 61. The first differences are 2, 4, 6 and 8, and the second difference is always 2. Registers for these three quantities are enough to continue the series for as long as the digits permit.",
+    {
+     "eq": "f(x + h) = f(x) + Δf(x);  Δf(x + h) = Δf(x) + Δ²f(x);  …;  Δⁿf(x) = constant",
+     "where": "h is the interval between entries, Δ, Δ², … are successive differences and n is the degree of the polynomial"
+    },
+    "Read literally, these equations suggest that n additions must be performed one after another for each new entry. In Difference Engine No. 2 the work is arranged so that they overlap. The even-numbered columns are added to the odd-numbered ones and the carries completed. Then the odd-numbered columns are added to the even-numbered ones and the carries completed again [5]. The time for one entry therefore does not depend on the number of differences. An engine of seven orders runs as quickly as one of two. The initial values must be adjusted to allow for the half-step between the two sets of columns, a small complication in preparation that buys a large gain in speed. In modern language this is a pipeline.",
+    "The functions that navigators and engineers needed are mostly not polynomials. They must be replaced over a limited range by polynomials that approximate them closely, after which the engine is reset with new starting values. The number of digits required can be found from an example. Suppose that sines are wanted at intervals of one minute of arc from 0 to 0.1 radian, about 5.7 degrees. The polynomial x − x³/6 + x⁵/120 − x⁷/5,040 differs from the true sine by less than x⁹/362,880, which at x = 0.1 is about 0.000000000000003, or 3 × 10⁻¹⁵. A single setting of a seventh-order engine could therefore supply about 340 entries correct to some fourteen places.",
+    "The starting differences, however, have to be rounded to the number of digits the engine can hold, and a rounding error in a high order is added again and again.",
+    {
+     "eq": "E ≈ e × m! / [k! (m − k)!]",
+     "where": "E is the error in the function after m steps caused by a constant error e in the k-th difference"
+    },
+    "With m = 343 steps and k = 7, the multiplier is about 1.04 × 10¹⁴. If the engine holds 31 decimal places, the rounding error e is at most 0.5 × 10⁻³¹, and the resulting error is about 5 × 10⁻¹⁸. This is small enough to leave fourteen good places untouched. If only 20 places were available, the same calculation gives an error of about 5 × 10⁻⁷, and the table would be useless after the sixth place. The 31 digits of the design were thus not an extravagance. Most of them exist to protect a much shorter printed result from the accumulation of rounding."
+   ]
+  },
+  {
+   "heading": "The first project, 1823 to 1842",
+   "blocks": [
+    "Babbage announced his invention to the Astronomical Society on 14 June 1822 [5]. The government sought the opinion of the Royal Society, which was favourable, and made a first payment in 1823, given as £1,500 or £1,700 in different accounts [2, 5]. Babbage expected to finish in about three years [2]. He engaged Joseph Clement, one of the most accomplished tool makers in London, whose improved lathe won a medal in 1827 and who worked on the engine from 1824 to 1833 [7].",
+    "The scale of the undertaking grew. By 1830 the design called for sixteen digits and six orders of difference, with about 25,000 parts and an estimated weight of four tons, standing some eight feet high [4]. The same shapes had to be repeated hundreds of times with sufficient accuracy to be interchangeable in use, at a period when general standards for screws did not exist. Clement himself urged a standard system of threads in 1828, and Joseph Whitworth, later the leading figure in the subject, was one of his journeymen [7]. Before the parts could be made, some of the machines that made them had to be designed. The Treasury was, without having quite intended it, paying for research in production engineering as well as for a calculator.",
+    "The choice of number system affected the size of the work. Babbage considered binary and several other bases, including 3, 4, 5, 12, 16 and 100, and kept to ten because it needed fewer moving parts than the smaller bases and was familiar to users [4]. A number of sixteen decimal digits requires sixteen wheels, but the same range in base two would need 54 separate elements, each with its own provision for carrying. In a mechanical technology, in which each moving part has to be cut, fitted and driven, that consideration is decisive. A century later electronic switches reversed the balance, because an element with only two states was far simpler and more dependable than one with ten.",
+    "Payments followed the work irregularly. The government had paid or promised £9,000 by February 1830 [2]. In 1832 Clement delivered an assembled portion, about one seventh of the calculating section, with some 2,000 parts [4]. It worked, and it still exists. In 1833, however, a disagreement over compensation for moving the workshop closer to Babbage's house brought construction to a halt, and Clement dismissed his men [1]. By the custom of the trade he was entitled to keep the special tools made in the course of the work, even though they had been paid for by the project [7]. Whoever wished to continue would have had to come to terms with Clement or make them again. About 12,000 finished parts were eventually melted down [1].",
+    "The government did not decide the matter until 1842, when Robert Peel's administration withdrew [2]. The total public expenditure is given as £17,000 or £17,500, and Babbage had spent £6,000 of his own [1, 2]. The larger sum would have bought twenty-two new steam locomotives from Robert Stephenson's works in 1831 [1], or about £800 for each. The comparison shows the scale of the investment, and also the political difficulty. A locomotive produced visible revenue. The engine had produced a handsome fragment and an argument about why more money was needed.",
+    {
+     "table": {
+      "caption": "Table 1. Babbage's principal designs compared [1, 4, 5, 6, 8]",
+      "head": [
+       "Design",
+       "Date of design",
+       "Digits",
+       "Capacity",
+       "Approximate parts",
+       "Outcome"
+      ],
+      "rows": [
+       [
+        "Difference Engine No. 1",
+        "1821 to about 1833",
+        "16 (20 in some accounts)",
+        "Six orders of difference",
+        "25,000",
+        "One seventh of the calculating section assembled in 1832"
+       ],
+       [
+        "Analytical Engine",
+        "From 1834, with later revisions",
+        "25, 40 or 50 in different drafts",
+        "Up to 1,000 stored numbers proposed",
+        "Never settled",
+        "Small experimental portions only"
+       ],
+       [
+        "Difference Engine No. 2",
+        "1847 to 1849",
+        "31",
+        "Seven orders of difference",
+        "8,000, including the printer",
+        "Built in London, 1985 to 2002"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "heading": "From accumulators to a store and a mill",
+   "blocks": [
+    "The idea of a more general machine grew out of the difference engine itself. Babbage saw that if the result could be fed back to influence the highest difference, functions more complicated than polynomials could be generated, an arrangement he described as the engine eating its own tail [6]. The difference engine is a chain of registers, each of which both holds a number and adds to it. Raúl Rojas, who has traced the designs through the surviving drawings, explains the economic weakness of this plan. Every register needs its own mechanism for carrying. If there are to be many registers, most of that expensive mechanism will be idle for most of the time [6].",
+    "Babbage's solution, reached early in the work, was to separate the two functions. Simple columns of wheels in the store would hold numbers and do nothing else. The complicated apparatus for arithmetic would be concentrated in one place, the mill, to which numbers were brought and from which results were returned [6]. The names came from the cotton industry, but the reasoning was that of an engineer counting parts. The same separation of memory from processing is found in most electronic computers, for the same reason: storage is needed in quantity and must be cheap, while arithmetic circuits are costly and should be kept busy.",
+    "The size of the store was never fixed. Babbage considered numbers of 25, 40 and 50 digits in different drafts [6], and in his autobiography of 1864 wrote of a thousand columns with up to fifty digits each [8]. Such a store would have needed 50,000 figure wheels. Since one decimal digit carries log₂10, or about 3.32 bits, the capacity would have been approximately 166,000 bits, a little under 21,000 bytes. With 40 digits the figure is about 16,600 bytes. Plan 13 of 1837, by contrast, provided for about 100 variables [6]. It is therefore misleading to quote a single specification for \"the\" Analytical Engine. The name covers a sequence of designs, with at least three main versions [4] and many intermediate plans.",
+    "Multiplication was carried out by a method that also has modern parallels. The mill first formed and stored the nine multiples of the multiplicand. For each digit of the multiplier it then selected the right multiple, added it to an accumulator and shifted [6]. Preparing the table costs nine steps at the start, but afterwards each digit requires only one addition in place of an average of four and a half. For a multiplier of 40 digits this means about 49 main steps where the crank-and-shift method would need 180 turns on average. Efficiency of this kind, bought with extra hardware, is a constant theme in the notebooks."
+   ]
+  },
+  {
+   "heading": "Carrying, control and choice",
+   "blocks": [
+    "Carrying dominated the design of large mechanical adders. In the ordinary successive method, a carry produced in the lowest place may have to travel through every other place in turn. With 50 digits the worst case requires 50 steps after the digits themselves have been added. Babbage wrote that, having exhausted the principle of successive carriage, he looked for a way to make the machine foresee the carries, and so arrived at what he called anticipating carriage [8]. Wherever a digit stands at nine it will pass on any carry that reaches it. A chain of movable links can sense all such places at once, and transmit every carry in a single movement.",
+    {
+     "eq": "T_successive ≈ 9 + d;  T_anticipating ≈ 9 + 1",
+     "where": "T is the time for an addition in Babbage's units, d the number of digits through which a carry may have to pass, and 9 the units needed to add the largest digit"
+    },
+    "For 50 digits this reduces the worst case from about 59 units to 10, although Babbage allowed five or six more for preparation [8]. His son Henry later reported that a carriage of this kind for twenty-nine figures had been made and worked perfectly [9]. Electronic designers meet the same difficulty under the name of carry propagation, and carry look-ahead circuits resolve it on the same principle, by computing in advance where a carry will pass and where it will stop.",
+    "Control was organised at two levels. At the lower level, rotating barrels fitted with studs directed the many small movements that make up a multiplication or a division. This is close to what is now called microprogramming [6]. At the upper level the sequence of operations was at first to have been set on a barrel as well. In 1836 Babbage replaced this with punched cards of the kind used on the Jacquard loom [6]. Operation cards specified the arithmetic, variable cards the columns of the store to be used, and number cards supplied constants [8, 10]. A barrel has a fixed length, but a string of cards can be extended as far as the problem requires.",
+    "The machine could also choose. If, for example, a result passed below zero, the carry running out at the highest wheel could move a lever that ordered the cards to be turned to another set [8]. Babbage wrote in 1864 that the operation cards could be backed or advanced to any extent [8], which would permit repetition, although Rojas considers it uncertain whether the conditional facility in the plans up to 1840 covered both directions [6]. Repetition governed by a result is what distinguishes a general computer from an automatic calculator. For this reason modern commentators usually describe the design as equivalent in principle to a universal machine, given unlimited cards and time [11]. The judgement is retrospective. Babbage had no theory of computability, but he did state that a finite machine could make calculations of unlimited extent if time were substituted for space [8].",
+    "The arrangement had weaknesses that a present-day programmer would notice at once. Operations and the addresses on which they act were held in separate streams of cards, which could move independently. A program could not be understood by reading either stream alone. One had to follow the course of the calculation step by step [6]. Nor was the program kept in the same store as the numbers, so instructions could not be altered in the way that later stored-program machines allowed.",
+    "Babbage also planned for human error. If the engine needed a logarithm, it would ring a bell and stop, and an attendant would supply a card. The card carried both the logarithm and the number to which it belonged. The engine subtracted that number from the one it had requested, and if the difference was not zero it rang a louder bell and displayed the words \"Wrong tabular number\" [8]. This is validation of input at the point of entry. In the difference engines, a wheel that stopped between two figures jammed the machine, so that an ambiguous state led to a halt and not to a wrong digit [4]. In both cases Babbage preferred a visible failure to a silent one.",
+    "Estimates of speed varied. Luigi Menabrea, after hearing Babbage's explanations in Turin, reported in 1842 that two numbers of twenty figures could be multiplied in three minutes [10]. In 1864 Babbage claimed sixty additions a minute, and one multiplication of two fifty-figure numbers in the same time [8]. Rojas calls these later figures optimistic, and observes that they differ from estimates written on the drawings [6]."
+   ]
+  },
+  {
+   "heading": "Building Difference Engine No. 2",
+   "blocks": [
+    "Between 1847 and 1849 Babbage applied what he had learned to a new difference engine. It had the same purpose as the first but required only about a third as many parts for similar computing power [4]. It was not built in his lifetime. Others had meanwhile shown that a working difference engine could be made. Georg and Edvard Scheutz in Sweden completed a machine of fifteen digits and fourth-order differences in 1853. It was sold to the Dudley Observatory in Albany, New York, and a second was made for the British government in 1859 [5]. The Scheutz engine was smaller and less ambitious, and it was finished.",
+    "Later builders followed the same path. In Sweden Martin Wiberg made a more compact machine, which he used to produce interest tables in 1860 and logarithmic tables in 1875. In the United States George Grant began work without knowing of Babbage or Scheutz, and a large engine of his, weighing about 910 kilograms, was built in 1876 [5]. None of these machines created a lasting industry. A table, once calculated, does not need to be calculated again, so the world's demand for difference engines was limited by the very durability of what they made. The commercial future of mechanical calculation lay with office machines that solved a new small problem every few seconds, and not with an engine that solved a large one once.",
+    "In 1985 the Science Museum in London, under its curator of computing Doron Swade, began to construct Difference Engine No. 2 from the original designs. Twenty large drawings survived, but they did not give enough information for manufacture, and new drawings had to be made to specify each part. The composition of metals in Babbage's surviving pieces was analysed to find suitable equivalents. Modern machine tools were used, with care that the precision of the parts should not exceed what Babbage could have obtained [12]. The calculating section was completed in 1991 for the bicentenary of his birth and the printing and stereotyping apparatus in 2002, seventeen years after the start. The whole has about 8,000 parts, divided equally between the two sections, weighs five tons and is eleven feet long and seven feet high [12].",
+    "The engine works, but its construction also supplied information about practical difficulty. In the original design the crank acted directly on the main shaft. The force required was too great for comfortable operation by hand, so the built engines have a reduction gear, with four turns of the crank for each complete cycle [5]. The project itself passed through funding crises and manufacturing problems [12]. A museum with modern workshops, a stable design and a fixed anniversary still needed six years for the calculating section and eleven more for the printer.",
+    "What exactly was proved? The construction showed that the logic of the design was sound, and that parts made to accuracies available in the 1840s are good enough. It did not show that Clement or any other contractor could have made 8,000 such parts at an acceptable price, nor that Difference Engine No. 1, with three times as many, would have worked. Nor is it a test of the Analytical Engine, for which no final design existed. Experimental history of this kind can eliminate an explanation. It cannot by itself supply the right one."
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "The oldest explanation of the failure is that Babbage was ahead of the engineering of his time. The museum's engine has made this difficult to maintain in its simple form, and its builders conclude that politics, economics and personalities had as much to do with the outcome as technology [12]. A revised technical argument remains possible. If accuracy could be achieved only slowly and with special tools, then cost and time were themselves technical consequences. The question moves from whether a part could be made to whether thousands could be made at a price that a sponsor would continue to pay.",
+    "A second explanation concerns design management. Rojas maintains that Babbage never completed the first engine mainly because he did not stop improving it and never settled on a definitive set of drawings. He cites Allan Bromley's judgement that Babbage became so absorbed in refining speed and efficiency that he gave excessive time to details [6]. Against this it can be said that the revisions were often real simplifications, as the smaller number of parts in Difference Engine No. 2 shows. The difficulty was not that the later designs were worse. It was that each arrived after commitments had been made to an earlier one.",
+    "A third group of explanations looks to institutions. The state paid for a design that was still changing and for tools that it did not own, and after work had ceased it took until 1842 to reach a decision [2, 7]. Experts questioned whether new tables were needed at all, and the engines were judged mainly by practical utility [1]. The hostility of the Astronomer Royal, George Biddell Airy, contributed to the loss of support [3]. Henry Babbage, defending the Analytical Engine later in the century, identified no insuperable technical obstacle, but admitted that it offered no prospect of profit to whoever built it [9]. These causes are not alternatives. An expensive, changing project with a disputed purpose is exactly the kind that depends most on patient sponsors and good personal relations.",
+    "There is also disagreement about authorship. Babbage wrote about two dozen programs between 1837 and 1840 [11], before Ada Lovelace's notes of 1843 included the well known table for calculating Bernoulli numbers. Rojas regards that program as probably Babbage's work, quoting Babbage's statement that he had offered to do the algebra and that she had returned it after finding a serious mistake [6]. Other scholars give Lovelace a larger share, and there is documentary evidence in her own hand [3]. The next chapter takes up the question. Here it is enough to note that both people were working on a machine that did not exist, so that neither could test a program by running it.",
+    "The Analytical Engine received one formal assessment soon after Babbage's death. In 1878 a committee of the British Association for the Advancement of Science called it a marvel of mechanical ingenuity but advised against constructing it [11]. That verdict is sometimes quoted as an example of official blindness. Given the state of the drawings, which Henry Babbage himself described as provisional [9], it can also be read as sensible caution. Henry later assembled a portion of the mill, which had no store and could not be programmed [11]. In 2010 a new campaign, Plan 28, proposed to study the drawings and construct a virtual model before attempting anything in metal, and by 2016 no physical construction had begun [11]. The order of that programme is itself a comment on the evidence: scholars must first decide what the machine was.",
+    "Finally, there is the matter of influence. The resemblance between the Analytical Engine and the electronic computer is striking, but resemblance is not descent. Many of those who designed the machines of the 1930s and 1940s, including the Harvard Mark I and ENIAC, were largely unaware of the details of Babbage's work [11]. The clear line of influence runs through difference engines, from Babbage to Scheutz and to the makers who followed. For the general-purpose machine, the more interesting conclusion is that similar pressures led engineers a century apart to similar arrangements: cheap storage kept apart from costly arithmetic, control by coded instructions, early detection of carries, and a machine that stops when it cannot be sure of its result."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Difference engine",
+   "def": "A machine that tabulates polynomials by repeatedly adding successive orders of differences."
+  },
+  {
+   "term": "Analytical Engine",
+   "def": "Babbage's series of designs, from 1834, for a general-purpose calculating machine controlled by punched cards."
+  },
+  {
+   "term": "Store",
+   "def": "The part of the Analytical Engine that held numbers, corresponding to the memory of a modern computer."
+  },
+  {
+   "term": "Mill",
+   "def": "The part of the Analytical Engine that carried out arithmetic on numbers brought from the store."
+  },
+  {
+   "term": "Anticipating carriage",
+   "def": "A mechanism that detects in advance where carries will pass and performs them all in one movement."
+  },
+  {
+   "term": "Microprogramming",
+   "def": "The control of a machine operation by a stored sequence of more elementary steps."
+  },
+  {
+   "term": "Conditional control",
+   "def": "The selection of the next operation according to the result of an earlier one."
+  },
+  {
+   "term": "Stereotype plate",
+   "def": "A solid printing plate cast from a mould, which prevents the type from being disturbed after correction."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why did Difference Engine No. 2 need 31 digits when printed tables used far fewer?",
+   "a": "Rounding errors in the higher differences are multiplied enormously by repeated addition",
+   "wrong": [
+    "Each order of difference occupied its own share of the 31 digits",
+    "Printing plates could be cast only for numbers of that length",
+    "The digits were needed to represent both the sine and its angle"
+   ],
+   "why": "An error in the seventh difference is multiplied by about 10¹⁴ after 343 steps, so many guard digits are needed to protect the printed figures."
+  },
+  {
+   "q": "What was the engineering reason for separating the store from the mill?",
+   "a": "It avoided giving every number register its own expensive carrying mechanism",
+   "wrong": [
+    "It allowed the program to be held in the same place as the numbers",
+    "It made it possible to use binary wheels in the store",
+    "It was required by the contract with the Treasury"
+   ],
+   "why": "In a difference engine every register both stores and adds. Concentrating arithmetic in one place let storage be simple and numerous. Instructions were on cards, not in the store."
+  },
+  {
+   "q": "What did the completion of Difference Engine No. 2 demonstrate?",
+   "a": "That the design was logically sound and could work with parts of nineteenth-century accuracy",
+   "wrong": [
+    "That the Analytical Engine would have worked if it had been funded",
+    "That Clement could have completed the first engine within its budget",
+    "That the original drawings were complete enough to manufacture every part"
+   ],
+   "why": "The project tested accuracy and logic. It did not test Victorian cost, the earlier engine or the Analytical Engine, and new detailed drawings were required."
+  },
+  {
+   "q": "Why could the Clement dispute stop the whole project?",
+   "a": "The specialised tools and skilled workforce were under his control, not that of Babbage or the government",
+   "wrong": [
+    "He held the patent on the method of finite differences",
+    "He had designed the mathematical tables that the engine was to print",
+    "He was the government's representative and controlled its payments"
+   ],
+   "why": "Trade custom allowed an engineer to keep tools made in the course of the work. When he dismissed his men, the means of production were no longer available."
+  }
+ ],
+ "discussion": [
+  "Does the success of the museum's engine make Babbage's failure easier or harder to explain?",
+  "How should a government contract for a machine whose production tools have yet to be invented, and which risks should fall on the sponsor?",
+  "Is it reasonable to call the Analytical Engine a computer when no complete design was fixed and no complete machine was built?"
+ ],
+ "sources": [
+  {
+   "title": "A Brief History (The Babbage Engine)",
+   "publisher": "Computer History Museum",
+   "url": "https://www.computerhistory.org/babbage/history/"
+  },
+  {
+   "title": "Charles Babbage (J. J. O'Connor and E. F. Robertson)",
+   "publisher": "MacTutor, University of St Andrews",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Babbage/"
+  },
+  {
+   "title": "Charles Babbage",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Charles_Babbage"
+  },
+  {
+   "title": "The Engines (The Babbage Engine)",
+   "publisher": "Computer History Museum",
+   "url": "https://www.computerhistory.org/babbage/engines/"
+  },
+  {
+   "title": "Difference engine",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Difference_engine"
+  },
+  {
+   "title": "How Charles Babbage Invented the Computer (Raúl Rojas, 2023)",
+   "publisher": "arXiv",
+   "url": "https://arxiv.org/abs/2311.04371"
+  },
+  {
+   "title": "Joseph Clement",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Joseph_Clement"
+  },
+  {
+   "title": "Of the Analytical Engine (chapter VIII of Passages from the Life of a Philosopher, Charles Babbage, 1864)",
+   "publisher": "Fourmilab",
+   "url": "https://www.fourmilab.ch/babbage/lpae.html"
+  },
+  {
+   "title": "The Analytical Engine (Henry P. Babbage)",
+   "publisher": "Fourmilab",
+   "url": "https://www.fourmilab.ch/babbage/hpb.html"
+  },
+  {
+   "title": "Sketch of the Analytical Engine (L. F. Menabrea, translated with notes by Ada Augusta, Countess of Lovelace)",
+   "publisher": "Fourmilab",
+   "url": "https://www.fourmilab.ch/babbage/sketch.html"
+  },
+  {
+   "title": "Analytical engine",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Analytical_engine"
+  },
+  {
+   "title": "A Modern Sequel (The Babbage Engine)",
+   "publisher": "Computer History Museum",
+   "url": "https://www.computerhistory.org/babbage/modernsequel/"
+  }
+ ]
+}

@@ -109,6 +109,12 @@ Reported by the writers. Nothing here has been confirmed yet.
 - vaccines 09: says the Lister Institute concluded Mulkowal contamination most likely happened after the vaccine left Haffkine's laboratory; Hawgood says it called the stage impossible to determine. Pertussis trial "1934-1937, more than 5,800 children"; Shapiro-Shapin gives 1,592 for 1934-35 (possibly a later total).
 - vaccines 05: Jenner's son Robert "did not receive the infection" (Inquiry, Case XXII); no evidence of formal Royal Society submission (Baxby); most of the 23 cases were natural infections.
 - vaccines 06: Stockholm epidemic was 1874, not 1873 (Wolfe and Sharp); Leicester prosecutions nearly 3,000, not over (Fraser).
+- vaccines 13: the hygiene explanation leaves out a 2015 PLOS Biology study crediting birth rates for the mid-century rise.
+- vaccines 14: "about 200 paralysed" (Cutter); Wikipedia's breakdown gives 169, CDC says over 250 cases.
+- vaccines 16: US measles "eliminated in 2000" is out of date; the writer read on a CDC page that the status was lost in 2026: confirm. Edmonston's age: CDC 13, Wikipedia 11.
+- computer 02: arithmometer sales look overstated for the early decades; about 1,500 sold by 1878 (Johnston).
+- computer 03: "60 to 90" Prony workers, many of them hairdressers; Roegel's archive study finds probably 20-25 at most, perhaps two or three hairdressers.
+- computer 04 (and outline): store fixed at 40 digits; Babbage's drafts vary (25, 40, 50), his 1864 book says 50. story.json: printer "added 2000"; sources say completed 2002.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -311,3 +317,12 @@ Reported by the writers. Nothing here has been confirmed yet.
 - vaccines 12: no listed source for RotaShield's withdrawal ending its prospects abroad, AIDS weakening confidence in plasma vaccine, or oral polio vaccine being replaced over reversion.
 - vaccines 05: Balmis boys (22, or 20 per WHO); Pacific children (25 or 26); Woodville's eruption share.
 - vaccines 06: Leicester crowd size.
+- vaccines 13: the 1949 poliovirus passage stays general on purpose (safety filter): do not add detail. Flexner is left out.
+- vaccines 14: Horstmann and Thompson read as abstracts only; Cutter totals and Copenhagen mortality vary by source. 14-16 list 14 sources.
+- vaccines 15: Leicester-style precedents are uncited; Greenough read as abstract only.
+- vaccines 16: uncited: McKeown's thesis, Britain's girls-only rubella policy, Takahashi; Chang read as abstract only.
+- computer 01-04: many facts rest on Wikipedia, read through summaries.
+- computer 01: Sumerian abacus dates and Ishango age (both given as disputed).
+- computer 02: Pascaline totals (about 20 or about 50).
+- computer 03: Halley prediction, 13 or 15 April 1759; almanac double-check uses an assumed 1% error rate.
+- computer 04: first grant 1,500 or 1,700 pounds, total 17,000 or 17,500; how far the Analytical Engine's conditional jumps worked.
