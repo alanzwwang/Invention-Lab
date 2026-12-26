@@ -117,6 +117,8 @@ Reported by the writers. Nothing here has been confirmed yet.
 - computer 04 (and outline): store fixed at 40 digits; Babbage's drafts vary (25, 40, 50), his 1864 book says 50. story.json: printer "added 2000"; sources say completed 2002.
 - vaccines 17: US measles 2026 is now 9,210 (17 December), not 4,852.
 - vaccines 19: WHO now gives 628,000 malaria deaths for 2024 (not 610,000) and 634,000 for 2025.
+- computer 10: Los Alamos run using "about a million" cards has no source found; "5 million" solder joints, Penn says 500,000.
+- computer 11: "3.5 million operations" for the Baby; Manchester says about 2.1 million instructions and 3.5 million store accesses.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -333,3 +335,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - vaccines 18: molecules-per-dose figure is the writer's estimate.
 - vaccines 19: M72 phase 3 timing, and why it was delayed, have no listed source.
 - vaccines 20: the "decade or more" rich-poor vaccine lag has no listed source.
+- computer 09: Colossus Mark 1 valves (1,500 or 1,600).
+- computer 10: cost, power, floor area and solder joints vary by source (tabled); M. H. Weik credited as survey author from memory: confirm.
+- computer 11: Lyons's EDSAC grant (2,500 or 3,000 pounds).
+- computer 12: 1952 licensees (30 or 40); 1955 Manchester transistor count and type; transit-time formula and band-gap values are uncited.

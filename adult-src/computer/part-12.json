@@ -1,0 +1,339 @@
+{
+ "n": 12,
+ "title": "The Transistor and the Solid-State Computer, 1947-1960: Device Physics, Licensing and the Origins of an Industry",
+ "when": "1947 – 1960",
+ "abstract": "The transistor is commonly described as a discovery of December 1947 that made valves obsolete. This chapter shows that the process was longer and more uncertain. It explains the failure of William Shockley's first field-effect proposal, the point-contact device of John Bardeen and Walter Brattain, and the junction transistor on which industry actually relied, using simple equations for current gain, switching voltage and transit time. It then examines materials, since the purification of germanium and later silicon determined what could be made. The chapter considers how licensing under antitrust pressure spread the technology, how the first transistor computers compared with valve machines, and why magnetic-core memory was equally necessary to the computers of the period. A section on Shockley's laboratory and the founding of Fairchild Semiconductor treats the financial and organisational origins of the Californian industry. The final section assesses disputes over priority, over the effect of licensing and over the meaning of a fully transistorised computer.",
+ "sections": [
+  {
+   "heading": "A failed amplifier and what it revealed",
+   "blocks": [
+    "The Bell Telephone System depended on two devices that were both unsatisfactory. Valves amplified signals on long lines, and electromechanical switches connected calls. The first consumed power and wore out; the second were slow. Mervin Kelly, a senior executive of Bell Telephone Laboratories, encouraged William Shockley to organise a group in solid-state physics in 1945 with the replacement of both in view [1]. This was directed research in a long-term sense. The company did not specify a product, but it had a clear idea of what a useful result would be.",
+    "A semiconductor such as germanium or silicon conducts much less well than a metal, because only a few of its electrons are free to move. The number can be altered by adding small quantities of other elements. Some additions supply extra electrons, giving what is called n-type material. Others leave vacancies, known as holes, which behave as positive charges, giving p-type. Shockley's proposal of April 1945 was to vary the number of carriers from outside. An electric field applied through an insulator to a thin layer of semiconductor should attract or repel carriers and so change its ability to conduct. A small voltage would then control a larger current. The calculation was encouraging, but the experiment showed almost no effect [1].",
+    "About a year later John Bardeen offered an explanation. Electrons might become trapped at the surface of the crystal, where the regular arrangement of atoms is interrupted. A layer of trapped charge would screen the interior from the applied field, much as a metal sheet would [1]. This turned a failure into a subject of study. Bardeen, a theorist, and Walter Brattain, an experimenter, spent the next two years investigating these surface states. The sequence matters for any general view of invention. The theory did not predict the transistor, but it identified what stood in the way and directed attention to the place, the surface, at which the next observation was made.",
+    "The principle that Shockley tried to use was also not new. Julius Lilienfeld had filed a patent for a device controlled by an electric field in Canada in October 1925, and Oskar Heil obtained another in 1934 [3]. Lilienfeld published no scientific papers, and industry took no notice. The materials of the time were too impure for reliable results. An idea may be correct and still have no consequences for twenty years because the means of realising it do not exist."
+   ]
+  },
+  {
+   "heading": "The point-contact transistor",
+   "blocks": [
+    "On 16 December 1947 Bardeen and Brattain obtained amplification from a small slab of germanium touched by two gold contacts, which had been made by slitting a strip of foil at the edge of a plastic wedge [1]. The distance between the contacts was about 4 × 10⁻³ centimetres, or 40 micrometres [3]. A signal applied to one contact changed the current through the other. The notes of that day record a power gain of 1.3 and a voltage gain of 15. In a demonstration to managers on 23 December the device amplified speech with a power gain of 18 [3]. Later versions reached about 100 [1].",
+    "Amplification depended on the injection of holes at the first contact. The holes moved through the germanium to the second contact and there increased a current that would otherwise have been small. The two contacts had to be very close, because holes in n-type material soon meet electrons and are neutralised. In 1947 it was not certain whether they travelled along the surface or through the body of the crystal. The question was important, because a device that depended on the surface would inherit all its irregularities, while one that used the interior might be designed by calculation.",
+    "The laboratory made the invention public on 30 June 1948, after patent applications had been filed. The patent on the point-contact device was issued to Bardeen and Brattain in October 1950 as US Patent 2,524,035 [1]. Commercial production began at the Allentown works of Western Electric on 1 October 1951 [3]. The first type was useful but unsatisfactory. Its properties depended on the pressure and position of two fine wires, which made it noisy, fragile and hard to reproduce. Shockley judged that such a delicate mechanical arrangement would be difficult to manufacture reliably [2].",
+    "The same discovery was made elsewhere. Herbert Mataré and Heinrich Welker, two German physicists working for a Westinghouse company near Paris, applied for a patent on a similar device, the transistron, on 13 August 1948. It was shown publicly in May 1949 and was used by the French telephone service [3]. Their work arose from wartime research on radar detectors. The coincidence is best explained by common causes. Several countries had learned during the war to prepare good germanium and to work with fine contacts, and the discovery had thus become accessible to any capable group that studied two contacts at close range."
+   ]
+  },
+  {
+   "heading": "The junction transistor: why it amplifies",
+   "blocks": [
+    "Shockley had taken no part in the decisive experiment and resented the fact. In the following weeks he worked intensively on a different structure, which he conceived on 23 January 1948. It contained no contacts that needed to be positioned by hand. Three layers of a single crystal, n-type, p-type and n-type, or the reverse, would do the work, and the control would take place inside the material [2]. On 16 February John Shive found transistor action in a thin sliver of germanium with contacts on opposite sides, evidence that carriers could pass through the body of the crystal [2]. Shockley's patent was filed in June 1948, and his full theory was published in 1949 [2].",
+    "The three layers are called the emitter, base and collector. When a small voltage is applied in the forward direction between base and emitter, carriers pass from the emitter into the base. The base is made so thin that most of them cross it before they are lost, and the voltage on the collector then draws them away [4]. The current that reaches the collector depends exponentially on the control voltage.",
+    {
+     "eq": "I_C ≈ I_S e^(V_BE / V_T), where V_T = kT/q ≈ 26 mV at room temperature",
+     "where": "I_C is the collector current, I_S a small constant of the device, V_BE the voltage between base and emitter, k Boltzmann's constant, T the absolute temperature and q the charge of the electron"
+    },
+    "The current increases tenfold for each additional V_T × ln 10 ≈ 26 × 2.303 ≈ 60 millivolts [4]. A valve needed a change of several volts to control its current. The transistor could therefore work with low supply voltages, and it required no heated filament at all.",
+    "A few carriers are lost in the base, and a small current must be supplied to replace them. If α is the fraction that crosses successfully, the ratio of collector current to base current follows by simple algebra.",
+    {
+     "eq": "β = I_C / I_B = α / (1 − α)",
+     "where": "β is the current gain, I_B the base current and α the fraction of the emitter current that reaches the collector"
+    },
+    "For α = 0.98 the gain is 0.98 / 0.02 = 49. For α = 0.99 it is 99, and for α = 0.998 it is 499. Slight improvements in the proportion of carriers that cross the base thus produce very large changes in gain. This explains why early transistors made to the same specification differed widely, and why circuit designers learned to use arrangements in which the exact gain did not matter.",
+    "The thickness of the base also determines speed. Carriers cross it mainly by diffusion, which is a random movement and becomes slow over long distances. A standard result gives the average transit time.",
+    {
+     "eq": "t ≈ W² / 2D",
+     "where": "t is the time to cross the base, W its width and D the diffusion constant of the carriers"
+    },
+    "Taking D ≈ 100 square centimetres a second for electrons in germanium and a base of 25 micrometres, or 2.5 × 10⁻³ centimetres, the time is (2.5 × 10⁻³)² / 200 ≈ 3 × 10⁻⁸ seconds, or 30 nanoseconds. Halving the width reduces it by a factor of four. The history of the junction transistor in the 1950s is largely the history of methods for making this layer thinner. Successive techniques drew crystals from a melt while the composition was changed, melted small pellets of metal into a wafer, and finally allowed impurities to diffuse into the crystal from a gas, a method developed at Bell in 1954-55 [3]. The last of these gave the finest control, since diffusion is slow and predictable, and it became the basis of later manufacture."
+   ]
+  },
+  {
+   "heading": "Materials: from germanium to silicon",
+   "blocks": [
+    "None of these structures could be made without extremely pure crystals. Electrical behaviour is governed by impurities present in proportions of parts per million or less, so accidental impurities must be reduced to far smaller amounts before intended ones can be added. Single crystals were equally necessary, because the boundaries between small crystals act as traps for carriers. Gordon Teal, at Bell Laboratories and later at Texas Instruments, was a persistent advocate of growing large single crystals, at first with little support.",
+    "Germanium was used first because it melts at a lower temperature and is easier to purify. Its weakness lies in the small energy needed to release an electron from its bond. At higher temperatures, heat alone creates so many carriers that a transistor which should be switched off continues to conduct. The number of such carriers varies approximately as follows.",
+    {
+     "eq": "nᵢ ∝ e^(−E_g / 2kT)",
+     "where": "nᵢ is the density of carriers released by heat, E_g the energy gap of the material, k Boltzmann's constant and T the absolute temperature"
+    },
+    "With the accepted values of about 0.66 electronvolts for germanium and 1.12 for silicon, and with 2kT ≈ 0.052 electronvolts at room temperature, the exponential factor alone favours silicon by e^(0.46/0.052) ≈ 7,000. Other factors in the full expression reduce the ratio, but it remains in the thousands. In practice early germanium transistors were limited to a range of about 0 to 70 degrees Celsius, while silicon devices could operate between −55 and 125 degrees [5]. For a household radio this was a minor advantage. For equipment in an aircraft or a missile it was decisive.",
+    "Silicon was much harder to prepare. Its high melting point and its tendency to react with containers made purification difficult, and useful devices became possible only when DuPont began to supply a sufficiently pure grade [5]. Morris Tanenbaum made a silicon transistor at Bell in January 1954, but the laboratory considered the process unattractive for production. At Texas Instruments a group under Willis Adcock, whom Teal had recruited, succeeded on 14 April. On 10 May 1954 Teal announced at a conference in Dayton, Ohio, that silicon transistors were already in production and for sale [5].",
+    "The episode is a useful corrective to the belief that the larger laboratory always leads. Bell had the earlier device, but Texas Instruments had a reason to sell one. For some years it was the principal supplier, and it gained rapidly on Raytheon, then the largest independent maker [5]. By the end of the decade silicon was the preferred material of the industry [5]. The choice had been made by military users, who paid for performance, before it was confirmed by the general market."
+   ]
+  },
+  {
+   "heading": "Licensing and the spread of the technology",
+   "blocks": [
+    "Bell did not keep the transistor to itself. In September 1951 and April 1952 it held meetings to instruct others in the technology. More than 100 representatives of 40 companies attended the nine-day meeting in 1952, which included a visit to the Allentown factory [6]. A licence required an advance payment of 25,000 dollars, credited against future royalties. The royalty was at first 5% of the net selling price and was reduced to 2% in 1953 [6].",
+    {
+     "table": {
+      "caption": "Terms and spread of the transistor licences [6]",
+      "head": [
+       "Item",
+       "Figure"
+      ],
+      "rows": [
+       [
+        "Companies represented at the April 1952 meeting",
+        "40"
+       ],
+       [
+        "Companies that took a licence afterwards",
+        "30"
+       ],
+       [
+        "Advance payment",
+        "$25,000"
+       ],
+       [
+        "Royalty before and after 1953",
+        "5%, then 2%"
+       ],
+       [
+        "Patents opened without royalty by the 1956 decree",
+        "7,820"
+       ],
+       [
+        "Share of all unexpired US patents",
+        "1.3%"
+       ]
+      ]
+     }
+    },
+    "The size of the advance can be put in perspective. At a royalty of 5%, it corresponded to sales of 25,000 / 0.05 = 500,000 dollars, and at 2% to 1.25 million dollars. This was a considerable commitment for a small firm but a modest one for a manufacturer of valves. The instruction may have been worth more than the legal permission, since much of the necessary knowledge concerned the handling of crystals and could not be learned from a patent.",
+    "The policy was not simply generous. In January 1949 the government had begun an antitrust action that sought to separate Bell from its manufacturing company, and the management was reluctant to draw attention to its power by charging high prices or refusing licences [6]. The case was settled in January 1956. Bell kept its structure but had to license all its existing patents without royalty and was confined to telecommunications [6]. It could therefore not become a general supplier of transistors, and the most capable developer of the device was excluded from the market it had made possible.",
+    "Economists have used these events to study the effect of patents. Watzinger, Fackler, Nagler and Schnitzer compared later citations of Bell patents with those of similar patents held by others. They found that the decree increased subsequent innovation based on the affected patents by about 17% over five years, mainly through young and small companies and only outside telecommunications. For patents connected with the transistor team, with 1953 taken as the starting date, the estimated increase was 52% [6]. The authors acknowledge that the second result depends on assuming that such exceptional patents would otherwise have followed the trend of ordinary ones [6].",
+    "Consumer products appeared quickly where the special properties of the device justified its price. A hearing aid of 1952 combined one transistor with two valves and cost 229.50 dollars. By 1954, 97% of hearing aids used transistors only [12]. The Regency TR-1 radio, sold from late 1954 at 49.95 dollars, used four germanium transistors made by Texas Instruments, and more than 100,000 were sold [12]. In both cases small size and long battery life were worth more to the buyer than quality of sound. Computers presented a different problem, because they needed hundreds or thousands of identical devices."
+   ]
+  },
+  {
+   "heading": "Transistors in computers",
+   "blocks": [
+    "Switching is less demanding than amplification in one respect, since only two states need to be distinguished, but it is more demanding in another, since every device must work every time. The first experimental machine was built at the University of Manchester by Richard Grimsdale and Douglas Webb in Tom Kilburn's group, and it was demonstrated on 16 November 1953. It used 92 point-contact transistors and 550 diodes and had words of 48 digits [8]. An enlarged version followed in 1955. It consumed about 150 watts, but its average run without error was only about an hour and a half [7]. The transistors of the day were less dependable than a well-managed valve.",
+    "At Bell Laboratories a group under Jean Felker built TRADIC for the United States Air Force. Completed in January 1954, it contained about 700 transistors and more than 10,000 diodes, worked at one megahertz and used less than 100 watts [8]. The numbers show the design policy. Diodes, which were cheaper and more reliable, performed most of the logic, and transistors were used mainly to restore the strength of signals. A later airborne version replaced an analogue computer for navigation and bombing in a test aircraft [8].",
+    {
+     "table": {
+      "caption": "Early computers using transistors [7, 8]",
+      "head": [
+       "Machine",
+       "Date",
+       "Transistors",
+       "Notes"
+      ],
+      "rows": [
+       [
+        "Manchester prototype",
+        "November 1953",
+        "92",
+        "550 diodes; valves in the clock circuit"
+       ],
+       [
+        "TRADIC Phase One",
+        "January 1954",
+        "About 700",
+        "More than 10,000 diodes; valve amplifier for the clock"
+       ],
+       [
+        "Metrovick 950",
+        "From 1956",
+        "Junction types",
+        "Six or seven built by Metropolitan-Vickers"
+       ],
+       [
+        "ETL Mark III, Japan",
+        "1956",
+        "130",
+        "1,800 diodes"
+       ],
+       [
+        "IBM 608",
+        "Shipped December 1957",
+        "Fully transistorised",
+        "Often called the first such machine sold commercially"
+       ],
+       [
+        "IBM 7090",
+        "1959",
+        "Fully transistorised",
+        "Large scientific computer with words of 36 digits"
+       ]
+      ]
+     }
+    },
+    "The saving in power should not be misunderstood. A computer such as UNIVAC required over 100 kilowatts, but it had far greater capacity than these experimental machines, so a direct comparison exaggerates the difference. The real advantages were cumulative. Lower power meant less heat, which allowed parts to be placed closer together. Closer spacing reduced the delay of signals in the wiring. The absence of filaments removed the principal cause of gradual failure. By 1960 new computer designs were fully transistorised [8].",
+    "Reliability in turn made larger machines practicable. If a system contains N parts that fail independently at rate λ, its mean time between failures is 1/(Nλ). A tenfold improvement in the parts allows either a machine that runs ten times longer or one with ten times as many parts and the same dependability. Designers generally preferred the second, and the number of components grew. This created the problem of assembly with which the decade ended. Transistors were made many at a time on a slice of crystal, then cut apart, enclosed, tested and wired together again by hand. The cost of a circuit came to be dominated not by its active devices but by the connections between them."
+   ]
+  },
+  {
+   "heading": "Magnetic cores: the other half of the machine",
+   "blocks": [
+    "Fast logic is of little use without fast memory, and here the solution of the 1950s was not a semiconductor. A small ring of ferrite, a magnetic ceramic, can be magnetised in either of two directions and remains so without power. The difficulty is selection. A memory with a separate wire for every ring would be impossibly large.",
+    "Jay Forrester at the Massachusetts Institute of Technology used the fact that a suitable material does not respond to half the current needed to reverse it but responds fully to the whole. Rings are placed at the intersections of a grid. Half the necessary current is sent along one row and half along one column, and only the ring at the crossing receives enough to change [9]. The economy is great, because a square grid of N² rings needs only 2N lines. With 32 rows and 32 columns, 64 lines select any one of 1,024 rings, and with 128 of each, 256 lines select any one of 16,384.",
+    "Reading requires an attempt to set the ring to zero. If it was storing a one, its reversal induces a pulse in a third wire. The stored information is destroyed in the process, so each reading must be followed by writing it back [9]. An Wang and Way-Dong Woo at Harvard had devised the principle of rewriting for a different kind of magnetic memory in 1949-51 [9].",
+    "The first full memory was installed in MIT's Whirlwind computer in the summer of 1953, with 1,024 words of 16 digits. Access took about 9 microseconds, against about 25 for the storage tubes that it replaced [9]. The new memory was also far more reliable. Whirlwind had been intended to respond to events as they happened, and the machine became the prototype of the computers in the American air-defence system.",
+    "The economics are instructive. In 1953 a tested ring cost about 33 cents before wiring [9], so the 16,384 rings of the Whirlwind memory represented about 5,400 dollars of material. The greater expense was in threading fine wires through them. That work was done by hand under magnification, and full automation was never achieved, although one IBM machine reduced the threading of the row and column wires of a plane of 16,384 rings from 25 hours to 12 minutes, a factor of 125. By 1970 IBM alone was making 20 billion rings a year at about 0.03 cents each, and the cost of storage had fallen from about a dollar per digit to about a cent [9]. A hundredfold reduction was therefore achieved without any change of principle, by smaller parts, larger volume and better handling.",
+    "Ownership was expensive to settle. IBM bought Wang's patent for 500,000 dollars. MIT asked for a royalty of two cents for each digit on Forrester's, and in 1964 IBM paid 13 million dollars for the rights, at that time the largest settlement of its kind [9]. Core memory remained the normal main store of computers until semiconductor memories displaced it in the 1970s."
+   ]
+  },
+  {
+   "heading": "Shockley, Fairchild and a pattern of enterprise",
+   "blocks": [
+    "Shockley left Bell and in 1955 obtained the support of Arnold Beckman, a maker of scientific instruments, for a laboratory in California. By September 1956 it had 32 employees, among them Robert Noyce, Gordon Moore and Jean Hoerni [10]. Shockley had an excellent eye for ability and very little for management. A group led by Moore asked Beckman in May 1957 to change the direction of the laboratory. When this failed, eight of them resigned on 18 September [10].",
+    "The financing of their new company is of more general interest than the quarrel. The eight had no substantial capital, no product and no experience of running a firm. An investment bank, Hayden, Stone and Company, looked for a sponsor and eventually found Sherman Fairchild. The company was divided into 1,325 shares: 100 for each of the eight, 225 for the bank and 300 held in reserve. Fairchild provided a loan of 1.38 million dollars and received control of the votes, together with the right to buy all the shares for three million [10]. He used the right in 1959. The founders were thus well rewarded but did not share in later growth, and four of them left in 1961 [10]. Later founders of technology firms sought terms under which the people who did the work would keep a larger part of the ownership.",
+    "Fairchild Semiconductor's first order, early in 1958, was for 100 transistors at 150 dollars each from a division of IBM. They were needed to drive the core memory of a computer for the B-70 bomber, and no established manufacturer could meet the specification [11]. The total of 15,000 dollars was small, but the price per device was about twenty times that of a Raytheon germanium transistor sold to hobbyists for 7.60 dollars in 1953 [3]. Within five months the company had set up crystal growing, photographic masking and testing. It introduced the product as the 2N697 in August 1958 [11]. A military customer with an exacting requirement and little concern for price had allowed a new firm to learn a difficult process.",
+    "Late in 1958 a serious fault appeared. Loose particles of metal inside the package could cause a short circuit across the exposed junctions. Hoerni's answer was to leave a layer of silicon dioxide over the junctions as protection, an idea he had recorded in December 1957 [10, 11]. The flat, or planar, transistor that resulted in 1959 was more stable than its predecessors, and its flat insulating surface could also carry metal connections. A remedy for a fault in single transistors had supplied the basis for making complete circuits, the subject of the next chapter."
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "Credit for the transistor has been argued over since 1948. The 1956 Nobel Prize in Physics was shared by Bardeen, Brattain and Shockley [6], which recognises a joint programme but obscures two separate achievements. The point-contact transistor was the work of the first two. The junction transistor was Shockley's in conception, although it became practical only through the crystal growers and process engineers, among them Teal and Morgan Sparks. Mataré and Welker have a sound claim to independent discovery at a slightly later date [3]. Later experiments have suggested that one of Lilienfeld's designs could have worked [3], but there is no evidence that he demonstrated it at the time. The most reasonable conclusion distinguishes the first proposal, the first demonstration and the first useful product, which have different authors.",
+    "Judgements of the licensing policy depend on what is supposed to have been the alternative. The authors of the citation study argue that without the antitrust action Bell's terms would probably have been less liberal. They also admit that the records do not show clearly why the company chose to license, and they note that Jack Morton, who directed development, favoured sharing for a technical reason: Bell would benefit from the advances of others [6]. The military, which had an interest in several suppliers, was another influence. Sources also differ on simple facts. The Computer History Museum implies that all 40 companies at the meeting of 1952 had paid the fee, while the study based on congressional records states that 30 took licences afterwards. The second account is preferred here because it cites the documents.",
+    "The question of the first transistor computer shows once more how such claims depend on definition. The Manchester prototype was earliest, but it used valves to generate its timing signals. TRADIC also relied on a valve amplifier for its clock [7]. A British machine at Harwell called CADET, which operated in 1955, is often put forward as the first with no valves at all [7]. Even published descriptions of the same machine disagree. The enlarged Manchester computer is said in one source to have had 200 point-contact transistors and in another 250 of the junction type [7, 8]. It is safest to state the qualification together with the claim.",
+    "There is finally the matter of explanation. It is tempting to regard Silicon Valley as the consequence of one difficult personality. Shockley's behaviour explains why eight people left on a particular day. It does not explain why there was a banker willing to look for capital, a military market ready to pay 150 dollars for a transistor, a body of licensed technical knowledge that no single firm controlled, and a legal settlement that kept the strongest competitor out of the business. Individual decisions operated within these conditions. The field-effect principle offers a similar lesson about technology. Its failure in 1945 led to the bipolar transistor, but once an oxide layer had been found to calm the surface of silicon, Mohamed Atalla and Dawon Kahng at Bell were able to demonstrate a working field-effect device in 1960 [3]. The first idea returned when the materials were ready for it, and it later became the most widely manufactured device in the world."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Semiconductor",
+   "def": "A material whose conductivity lies between those of metals and insulators and can be controlled by small additions of other elements."
+  },
+  {
+   "term": "Hole",
+   "def": "A vacancy in the bonding electrons of a crystal that moves and behaves like a positive charge."
+  },
+  {
+   "term": "Surface state",
+   "def": "An electron energy level at the boundary of a crystal that can trap charge and screen the interior from an electric field."
+  },
+  {
+   "term": "Junction transistor",
+   "def": "A device of three layers of alternating type in a single crystal, in which a small base current controls a larger collector current."
+  },
+  {
+   "term": "Current gain",
+   "def": "The ratio of collector current to base current in a junction transistor."
+  },
+  {
+   "term": "Coincident-current selection",
+   "def": "A method of choosing one magnetic ring in a grid by sending half the switching current along its row and half along its column."
+  },
+  {
+   "term": "Consent decree",
+   "def": "A court-approved settlement in which a defendant accepts obligations without a full trial."
+  },
+  {
+   "term": "Planar process",
+   "def": "A method of making transistors in a flat silicon surface whose junctions stay covered by a protective oxide layer."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why did Shockley's field-effect device of 1945 fail?",
+   "a": "Charge trapped at the surface screened the interior from the applied field",
+   "wrong": [
+    "The germanium melted when a voltage was applied",
+    "Lilienfeld's patent prevented the experiment",
+    "The voltage was applied to a metal instead of a semiconductor"
+   ],
+   "why": "Bardeen proposed that surface states held electrons that shielded the interior of the crystal."
+  },
+  {
+   "q": "If the fraction of carriers crossing the base rises from 0.98 to 0.99, what happens to the current gain?",
+   "a": "It approximately doubles",
+   "wrong": [
+    "It rises by about 1%",
+    "It falls by half",
+    "It does not change"
+   ],
+   "why": "The gain is α/(1 − α), which increases from 49 to 99."
+  },
+  {
+   "q": "What was the chief practical advantage of silicon over germanium in the 1950s?",
+   "a": "It worked over a wider range of temperatures",
+   "wrong": [
+    "It melted at a lower temperature",
+    "It needed no purification",
+    "It was protected by no patents"
+   ],
+   "why": "Silicon's larger energy gap reduced the leakage caused by heat, which was vital for military equipment."
+  },
+  {
+   "q": "How did Forrester's scheme reduce the number of wires in a core memory?",
+   "a": "A ring changed only where a row current and a column current met",
+   "wrong": [
+    "Each ring stored several digits",
+    "Rings were read by a moving beam of electrons",
+    "Wires were replaced by printed metal lines"
+   ],
+   "why": "Each line carried half the switching current, so 2N lines could select any one of N² rings."
+  }
+ ],
+ "discussion": [
+  "To what extent did antitrust policy, and not scientific leadership, determine the structure of the early semiconductor industry?",
+  "Should credit for an invention go mainly to those who propose a principle, demonstrate a device or make it manufacturable?",
+  "Would the transition from germanium to silicon have occurred as early without military purchasers?"
+ ],
+ "sources": [
+  {
+   "title": "1947: Invention of the Point-Contact Transistor",
+   "publisher": "Computer History Museum, The Silicon Engine",
+   "url": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"
+  },
+  {
+   "title": "1948: Conception of the Junction Transistor",
+   "publisher": "Computer History Museum, The Silicon Engine",
+   "url": "https://www.computerhistory.org/siliconengine/conception-of-the-junction-transistor/"
+  },
+  {
+   "title": "History of the transistor",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_the_transistor"
+  },
+  {
+   "title": "Bipolar junction transistor",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bipolar_junction_transistor"
+  },
+  {
+   "title": "1954: Silicon Transistors Offer Superior Operating Characteristics",
+   "publisher": "Computer History Museum, The Silicon Engine",
+   "url": "https://www.computerhistory.org/siliconengine/silicon-transistors-offer-superior-operating-characteristics/"
+  },
+  {
+   "title": "M. Watzinger, T. A. Fackler, M. Nagler and M. Schnitzer, How Antitrust Enforcement Can Spur Innovation: Bell Labs and the 1956 Consent Decree (2017)",
+   "publisher": "Working paper, via Yale University Department of Economics",
+   "url": "https://economics.yale.edu/sites/default/files/how_antitrust_enforcement.pdf"
+  },
+  {
+   "title": "Transistor computer",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Transistor_computer"
+  },
+  {
+   "title": "1953: Transistorized Computers Emerge",
+   "publisher": "Computer History Museum, The Silicon Engine",
+   "url": "https://www.computerhistory.org/siliconengine/transistorized-computers-emerge/"
+  },
+  {
+   "title": "Magnetic-core memory",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Magnetic-core_memory"
+  },
+  {
+   "title": "Traitorous eight",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Traitorous_eight"
+  },
+  {
+   "title": "1958: Silicon Mesa Transistors Enter Commercial Production",
+   "publisher": "Computer History Museum, The Silicon Engine",
+   "url": "https://www.computerhistory.org/siliconengine/silicon-mesa-transistors-enter-commercial-production/"
+  },
+  {
+   "title": "1952: Transistorized Consumer Products Appear",
+   "publisher": "Computer History Museum, The Silicon Engine",
+   "url": "https://www.computerhistory.org/siliconengine/transistorized-consumer-products-appear/"
+  }
+ ]
+}

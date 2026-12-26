@@ -1,0 +1,285 @@
+{
+ "n": 11,
+ "title": "The Stored-Program Computer: Architecture, Memory Technology and the First Commercial Machines, 1945-1952",
+ "when": "1945 – 1952",
+ "abstract": "This chapter examines how the electronic computer acquired the form it has kept. It begins with the First Draft of a Report on the EDVAC of 1945 and asks what that document proposed, to whom its ideas belonged and why it was so widely followed. The argument is that the attraction of the new design lay less in an abstract principle than in economy: a large, cheap memory allowed most of the special equipment of earlier machines to be removed. Memory was accordingly the decisive engineering problem, and the chapter compares the cathode-ray and mercury systems used at Manchester and Cambridge, with worked calculations of capacity and delay. It then considers programming practice, including subroutines and self-modifying instructions, and the first machines offered to industry, among them the Ferranti Mark 1, UNIVAC and LEO. The final section reviews disputes over authorship, over competing claims to be first, and over whether the phrase stored-program concept is still useful to historians.",
+ "sections": [
+  {
+   "heading": "What the 1945 report proposed",
+   "blocks": [
+    "In June 1945 a typed document of 101 pages began to circulate among people connected with the ENIAC project in Philadelphia. It was called First Draft of a Report on the EDVAC, and it bore the name of John von Neumann alone. Herman Goldstine sent out 24 copies on 25 June, five days before the date on the title page, and interest soon spread far beyond the project [1]. The report was unfinished. It described some parts of a proposed machine in minute detail and others hardly at all, and it was written as an argument about a particular design and not as a general theory of computers [2].",
+    "The machine was to have a central arithmetic part, a central control, a memory, and means of input and output, together with a slower external store. Numbers were to be binary, in words of 32 digits. The memory was to be very large by the standards of the time, with 8,192 words as the goal and 2,048 as a useful minimum [1]. Von Neumann described the logical elements in terms borrowed from a mathematical model of nerve cells by McCulloch and Pitts, which allowed him to discuss logical structure without deciding on circuits [1].",
+    "Two features set the plan apart from ENIAC. The first was the shared memory. The report states that the orders for the control \"come from M, i.e. from the same place where the numerical material is stored\" [1]. The language in which this is introduced is cautious. Von Neumann observed that different parts of the memory would have different functions but found it \"tempting to treat the entire memory as one organ\" [2]. The reason was practical. Numerical data would need a large memory in any case, the instructions would need little room by comparison, and it would be wasteful to build two mechanisms where one would serve.",
+    "The second feature was strict succession. ENIAC could perform many operations at once. The report rejected this, arguing that the device should have as few elements as possible and that \"this can be achieved by never performing two operations simultaneously\" [2]. Even the digits of a number were to be processed one after another. The loss of parallel operation would be made good by the speed of electronic parts, which the report put at about one microsecond, against about ten milliseconds for a relay [1]. A machine that did one thing at a time was slower than it might have been, but it was much cheaper, and it was easier to reason about.",
+    "One provision has often been overlooked. Each word was to carry a digit marking it as either number or instruction, and arithmetic results sent to an instruction could replace only its address [2]. The unrestricted ability of a program to rewrite itself, which later writers often regarded as the essence of the idea, was therefore deliberately excluded from the document usually cited as its source. Later designs, including that of von Neumann's own group, dropped the restriction [2]."
+   ]
+  },
+  {
+   "heading": "The economics of simplicity",
+   "blocks": [
+    "Contemporaries were quite explicit about why they found the design attractive. Lecturing at the Moore School in the summer of 1946, Presper Eckert presented it as a response to the faults of ENIAC. The older machine had a writable electronic memory of only 200 decimal digits, but its switches, cables and function tables in effect held some 7,000 further digits of program and data. With a larger and cheaper memory there was no reason to keep that information in separate forms. Eckert added a second argument. The proportion of program to data differs from one problem to another, and a common store left the user free to choose it instead of fixing it in the hardware [2].",
+    "The effect on equipment was dramatic. ENIAC used some 11,000 of its nearly 18,000 valves for its small high-speed memory, and each of its accumulators contained its own circuits for addition [2]. In a machine of the new type there was one adder and one memory. The table shows the result.",
+    {
+     "table": {
+      "caption": "Approximate number of valves in selected machines",
+      "head": [
+       "Machine",
+       "Type",
+       "Valves"
+      ],
+      "rows": [
+       [
+        "ENIAC",
+        "Pre-EDVAC design",
+        "Nearly 18,000 [2]"
+       ],
+       [
+        "UNIVAC I",
+        "Commercial, for business data",
+        "6,103 [9]"
+       ],
+       [
+        "Ferranti Mark 1",
+        "Commercial, for science",
+        "About 4,050 [8]"
+       ],
+       [
+        "EDSAC",
+        "University service machine",
+        "About 3,000 [2]"
+       ],
+       [
+        "Manchester Mark 1",
+        "University prototype",
+        "About 1,300 [2]"
+       ],
+       [
+        "Pilot ACE",
+        "National laboratory prototype",
+        "About 800 [2]"
+       ]
+      ]
+     }
+    },
+    "Fewer valves meant lower cost, less heat, less space and fewer failures. If failures are independent, the average time between them is inversely proportional to the number of components, so a reduction from 18,000 valves to 3,000 should by itself increase the average interval by a factor of six. Simplicity was therefore a means to reliability as well as to economy. Small teams with modest budgets could consider building a computer, which had not been true of ENIAC.",
+    "There was also a change in the nature of the limits on a program. In ENIAC, the complexity of a calculation was restricted by the number of switches and counters of each kind. In the new design it was restricted only by the space available for instructions and data [2]. One general resource had replaced many special ones. The benefit applied equally to loading. The time needed to prepare the machine for another problem became the time needed to read a paper tape and not the time needed to rearrange cables.",
+    "The arrangement had a cost that became apparent later. Every instruction and every number had to pass between the memory and the processor over the same path, one item at a time. An instruction that adds a number from memory requires at least two such transfers, one for the instruction and one for the number.",
+    {
+     "eq": "T ≈ n (t_fetch + t_data + t_op)",
+     "where": "T is the time for a program of n instructions that each use one number from memory, t_fetch the time to obtain an instruction, t_data the time to obtain its number and t_op the time for the operation itself"
+    },
+    "When the memory is slow, the first two terms dominate, and making the arithmetic faster has little effect. Designers have worked on this problem ever since."
+   ]
+  },
+  {
+   "heading": "Two ways to remember: charge and sound",
+   "blocks": [
+    "In 1945 no suitable memory existed. The report considered two possibilities, an electronic screen on which digits would be held as electric charges and a delay line in which they would circulate as pulses [1]. Both were made to work, and the choice between them shaped the machines.",
+    "Frederic Williams and Tom Kilburn developed the first at Manchester. Williams had begun to work on it in July 1946 at the radar establishment at Malvern, and in October he demonstrated the storage of a single digit [3]. A beam of electrons striking the screen of a cathode-ray tube leaves a small region of charge that can be detected by a metal plate outside the glass when the beam returns. The charge leaks away within a second or less, so each digit has to be read and rewritten repeatedly, a process called regeneration. By December 1947 a standard tube could hold 2,048 digits [3]. The advantage of the method was that the beam could be directed to any position at once. The disadvantages were that the signals were weak and that the tubes were sensitive to imperfections and to electrical interference.",
+    "Before committing themselves to a large machine, the group built a small one to test the memory under realistic conditions. The Small-Scale Experimental Machine, later known as the Baby, had one storage tube with 32 words of 32 digits, or 1,024 digits in all. It had seven types of instruction, with subtraction as its only arithmetic operation, and took about 1.2 milliseconds for each instruction [3]. On 21 June 1948 it ran a program by Kilburn to find the highest factor of a number. The first number was small. Within days the program had been run on 2¹⁸ = 262,144, and it found the answer after 52 minutes, having carried out about 2.1 million instructions and about 3.5 million references to the store [3].",
+    "These figures can be checked. The method was to try every number downwards from 262,143 until one divided exactly. The answer is 131,072, so 131,072 candidates were tested, at a cost of about 2,100,000 / 131,072 ≈ 16 instructions each. The rate was 2,100,000 / (52 × 60) ≈ 673 instructions a second. A more intelligent method would have obtained the result in a few steps. The purpose was to exercise the memory for nearly an hour without error, and an inefficient program was well suited to it.",
+    "The other system stored digits as sound. During the war, pulses had been delayed for radar purposes by sending them through a column of mercury. Eckert's group at the Moore School had developed such a device [7], and he saw that if the pulses leaving the column were amplified and returned to its beginning they would circulate for as long as power was supplied. A quartz crystal at one end converted electrical pulses to sound, and another at the far end converted them back.",
+    "Sound travels in mercury at about 1,450 metres a second [7]. A line of the Cambridge machine, EDSAC, held 560 digits [7]. If digits follow one another at 500,000 a second, the rate also used in LEO, its commercial derivative [10], the length of the column can be deduced.",
+    {
+     "eq": "L = v × N / f = 1,450 × 560 / 500,000 ≈ 1.62 m",
+     "where": "L is the length of the mercury column, v the speed of sound, N the number of digits in circulation and f the number of digits a second"
+    },
+    "This agrees well with the tubes of about five feet, or 1.5 metres, reported for LEO [11]. The same figures give the principal drawback. A digit returns to the exit every 560 / 500,000 = 1.12 milliseconds, and a word that has just passed cannot be read until it comes round again. The average wait is half the circulation time, or about 0.56 milliseconds, which is a large part of the 1.5 milliseconds that EDSAC needed for an ordinary instruction [5]. The speed of sound also varies with temperature, so the mercury had to be kept at a constant warmth, 40 degrees Celsius in some designs [7]. After a loss of power, the memory of UNIVAC could take many hours to settle [9]."
+   ]
+  },
+  {
+   "heading": "EDSAC and the invention of programming practice",
+   "blocks": [
+    "Maurice Wilkes, director of the Mathematical Laboratory at Cambridge, was lent a copy of the EDVAC report and had to read it in one night because it could not be copied. He travelled to Philadelphia in August 1946 for the final two weeks of the Moore School lectures, and work on EDSAC began that October [6, 12]. His aim was to provide the university with a dependable service and not to design the most advanced machine, so he used only proven methods [12]. EDSAC ran its first logged program, a table of squares, on 6 May 1949 [6]. It had 512 words of memory and used punched paper tape for input and a teleprinter for output [5].",
+    "The Cambridge laboratory's most enduring contributions concerned the use of the machine. The first was a small permanent program, the initial orders, held on switches and read into the memory when the machine was started. By May 1949 it had become what would now be called a simple assembler. In 31 words it accepted instructions written with letters and decimal addresses, translated them to binary and adjusted addresses so that a section of program could be placed anywhere in the memory [5]. The machine was thus used to prepare its own programs, an application that the report of 1945 had not anticipated [2].",
+    "The second contribution was a library of subroutines, tested pieces of program that could be copied into any new program. By 1951 there were 87, covering such tasks as floating-point arithmetic, complex numbers and differential equations [5]. A subroutine presents a small logical problem. It may be required at several places in a program, and when it has finished it must return to the correct one. EDSAC had no spare register in which to keep the return address. In the solution devised by David Wheeler, the calling program left its own position in the accumulator, and the first orders of the subroutine used this to construct a jump instruction and place it at the end of the subroutine [4]. The program was altering its own instructions as it ran, and the shared memory made this possible.",
+    "The same technique was needed to go through a list of numbers. An instruction to add the contents of address 100 always refers to address 100. To add a hundred numbers in a loop, the program must increase the address within the instruction at each repetition. This was normal practice on early machines, but it made programs difficult to follow, because the text in the memory was no longer the text that had been written. The Manchester engineers offered a better method, an additional register whose contents were added to the address before use. The original instruction remained unchanged. This index register was widely copied [2], and EDSAC itself received one in 1953 [5].",
+    "Practical experience also revealed how hard programming was. Wilkes recalled in his memoirs the moment at which he realised that \"a good part of the remainder of my life was going to be spent in finding errors in my own programs\" [12]. Tested subroutines were partly a response to that discovery. In 1951 Wilkes, Wheeler and Stanley Gill published the first textbook on programming [5], and summer schools that had begun in 1950 with 51 participants spread the Cambridge methods to other institutions [6]. Researchers prepared their own tapes and left them in a queue for the operators, an organisation that separated the use of a computer from its construction [5]. Several scientists who later received Nobel Prizes, including John Kendrew and Max Perutz for their work on protein structure, acknowledged the use of EDSAC [5]."
+   ]
+  },
+  {
+   "heading": "Selling computers: Ferranti and UNIVAC",
+   "blocks": [
+    "The first machines for sale appeared in 1951, and their histories show that technical priority and commercial success required different abilities. Ferranti, an electrical manufacturer near Manchester, turned the university's design into a product. The first Mark 1 was delivered to the university in February 1951. It kept its main memory of eight pages of 64 words on cathode-ray tubes and used a magnetic drum for a larger, slower store [8]. A second machine, for the atomic energy establishment, was lost when a change of government led to the cancellation of large contracts. It was sold instead to the University of Toronto at what has been called a \"fire sale\" price of about 30,000 dollars. At least seven of an improved version were delivered between 1953 and 1957 [8]. The market consisted largely of laboratories, and it was small.",
+    "Eckert and Mauchly aimed at another market. They left the Moore School in March 1946, unable to accept a new policy on patents, and founded a company to make computers for offices and government departments. They had great difficulty in estimating costs. The UNIVAC was first offered at 159,000 dollars, and the price eventually rose to between 1.25 and 1.5 million dollars [9]. The final price was thus about eight to nine times the original. Customers who had signed at the lower figure represented a serious liability. The company was bought by Remington Rand, which made office equipment, and two early contracts were later cancelled [9].",
+    "The machine itself was well adapted to its purpose. The Census Bureau accepted the first on 31 March 1951 [9]. It worked in decimal and could handle letters as well as numbers. Its memory held 1,000 words of 12 characters in mercury. Addition took 525 microseconds and multiplication 2,150 [9]. Compared with ENIAC it was slower at arithmetic, but in business work arithmetic was seldom the limiting factor.",
+    "The more important innovation was magnetic tape. A drive could read about 7,200 characters a second. By comparison, UNIVAC's own equipment for transferring data from punched cards handled 240 cards a minute [9], which for cards of 80 columns is 240 × 80 / 60 = 320 characters a second. Tape was therefore more than twenty times as fast. Reading could also proceed while calculation continued [9]. For an insurance company or a census office with millions of records, this mattered more than any improvement in the arithmetic unit. It also changed the form of the work. Records on tape can be reached only in sequence, so files had to be sorted, and updating a file meant reading the old tape and writing a new one.",
+    "In all, 46 machines were delivered. The early customers were chiefly federal and military, and the first sale to a private business was to General Electric in 1954 [9]. The number appears small, but at the later price each sale was equivalent to a substantial building, and it was enough to show the established makers of punched-card equipment that the market was real."
+   ]
+  },
+  {
+   "heading": "The election forecast of 1952",
+   "blocks": [
+    "UNIVAC became widely known through an experiment in publicity. On 4 November 1952 the CBS television network used a machine in the factory to forecast the presidential election from early returns. With about 5.5% of the vote counted, the program gave Dwight Eisenhower 438 electoral votes to 93 for Adlai Stevenson and put the odds in his favour at 100 to 1. The final count was 442 to 89 [9].",
+    "The episode is instructive as a case of statistical inference. Early returns are not a random sample, since some places count faster than others and their voters differ. The raw proportion of votes for each candidate is therefore a poor guide. A useful forecast has to be based on a model that relates early results to those that have yet to arrive. The program contained a parameter, described as a national trend factor, that expressed how far the movement seen in the early returns should be applied to the whole country [9].",
+    "The forecast contradicted the expectation of a close contest. The staff changed the factor from 40% to 4%, and the machine then gave a narrow result of 268 to 263, which looked more plausible [9]. As further returns arrived it became clear that the original setting had been better, and it was restored. The incident is sometimes told as a victory of the computer over human judgement. This is misleading. Both forecasts were computed correctly from the assumptions supplied, and both sets of assumptions were human. The error was to adjust a model because its conclusion was unwelcome, without evidence that the model was wrong. The popular vote predicted for Eisenhower, 32,915,949, differed from the actual 34,075,029 by about 3.4%, a good result that also owed something to fortune, because a single success cannot show how accurate a method is on average."
+   ]
+  },
+  {
+   "heading": "LEO and routine clerical work",
+   "blocks": [
+    "The first regular use of a computer for office work took place not at a manufacturer of machines but at J. Lyons and Company, a British caterer with a chain of teashops and large bakeries. Lyons had many small transactions with low profit on each, and its management had long taken an interest in clerical efficiency. Two managers, Oliver Standingford and Raymond Thompson, visited the United States in 1947 to study office methods and learned about electronic computers from Goldstine [10]. The company then supported EDSAC with money and the loan of an engineer. The Cambridge laboratory records a grant of 3,000 pounds without conditions [6], while another account gives 2,500 [10].",
+    "LEO, the Lyons Electronic Office, was built under John Pinkerton on the general plan of EDSAC, with four times its memory: 2,048 words of 35 digits [10]. The significant changes were at the edges of the machine. Scientific problems typically involve much calculation on few data. Payroll involves little calculation on a great many data, and a processor modelled on EDSAC would have spent most of its time waiting. LEO was therefore given several channels for input and output, using fast paper tape, punched cards and a printing tabulator [10].",
+    "The first business application, the valuation of bakery output, ran successfully on 5 September 1951, and the machine took over the work completely on 29-30 November of the same year [10]. Payroll followed. According to one published account an experienced clerk needed eight minutes to calculate the pay of an employee, and LEO needed one and a half seconds [11]. The ratio is 480 / 1.5 = 320. For 10,000 employees the clerical work would amount to about 1,333 hours, and the machine time to about 4.2 hours.",
+    "Such comparisons need care. They omit the preparation of the data on tape or cards, which was still done by people, and the cost of the machine, its operators and its programmers. They do show where the gain was found. Lyons did not simply transfer existing clerical procedures to the computer. Orders telephoned by the teashops each afternoon determined the night's production, the deliveries, the invoices and the reports to management, and a single set of data served them all [10]. Such integration was the true advantage, and it depended on knowledge of the business and not only on electronics.",
+    "Lyons formed a subsidiary in 1954 to make computers for others and performed payroll work for outside firms, including Ford [10]. The enterprise was technically respected but was not strong enough to compete for long. It was merged with English Electric in 1963, and its successor became part of ICL in 1968 [10]. A company may understand the use of a technology better than its competitors and still lack the capital to manufacture it."
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "The dispute over authorship began almost as soon as the report was circulated. Eckert and Mauchly maintained that its main ideas had been worked out in earlier meetings at the Moore School, and that von Neumann had restated them in logical form. Since the draft named no one else, he received the credit [1]. There was a legal consequence as well. A court later held that distribution of the report amounted to publication, and because this took place more than a year before a patent application was filed, the ideas in it could not be protected [1]. Most historians accept that the design was collective in origin and that von Neumann's formulation, which was clear, general and free of commercial restrictions, explains its influence. These are separate questions, and much of the bitterness came from treating them as one.",
+    "A second debate concerns Alan Turing. His paper of 1936 had described a universal machine that reads a description of another machine from its tape, and some writers therefore regard him as the originator of the stored program. Haigh, Priestley and Rope reply that references to Turing's theoretical work are rare in the discussions of those who were building computers in the 1940s, and they suggest that the connection was emphasised later, when computer science sought theoretical foundations [2]. The question of what von Neumann privately took from Turing cannot be settled on the available evidence. A related claim, that the Manchester machine was designed independently of the EDVAC report, was advanced by Jack Copeland. After further research he concluded that the design was in fact derived from von Neumann's reports [2]. This is a good example of a historian revising a position in the light of documents.",
+    "Third, there is the matter of priority. The Baby was the first machine to run a program from a writable electronic memory, but it was a test apparatus and was soon rebuilt. EDSAC was the first complete machine of the type to provide a regular service, a description that its own laboratory has preferred [6]. The converted ENIAC, discussed in the previous chapter, ran a much larger program in April 1948 from read-only switches. A relay machine built by Andrew Booth in London is reported to have operated in May of that year, but it was not electronic [2]. Each claim is correct with its qualifications and wrong without them.",
+    "Finally, the vocabulary itself has a history. Haigh and his colleagues could not find the phrase \"stored program\" in any publication of the 1940s. The earliest use they traced was by an IBM group in 1949, which needed to distinguish instructions held in memory from those wired on a plugboard. Historians took it up in the 1970s, and it gradually came to stand for the entire design [2]. They propose to replace it with three narrower ideas: a hardware model based on few components and a large memory, an architecture of separate organs working in sequence, and a style of coding. The advantage of the proposal is that these had different fates. The hardware was obsolete within about ten years. The strictly sequential architecture has been modified in many ways. The form of the instructions, a sequence of simple coded orders with jumps and variable addresses, is still recognisable in present-day processors [2]."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Stored-program computer",
+   "def": "A computer that executes coded instructions held in an addressable memory, in most definitions the same writable memory that holds its data."
+  },
+  {
+   "term": "Von Neumann architecture",
+   "def": "An organisation in which separate units for control, arithmetic and memory work in sequence, with instructions and data sharing one memory."
+  },
+  {
+   "term": "Delay line",
+   "def": "A device that stores digits as a train of pulses travelling through a medium such as mercury and returned repeatedly to the start."
+  },
+  {
+   "term": "Williams tube",
+   "def": "A memory that holds digits as patterns of electric charge on the screen of a cathode-ray tube."
+  },
+  {
+   "term": "Regeneration",
+   "def": "The regular reading and rewriting of stored digits before they fade."
+  },
+  {
+   "term": "Random access",
+   "def": "The ability to reach any location in a memory in about the same time, regardless of its position."
+  },
+  {
+   "term": "Subroutine",
+   "def": "A self-contained section of program that can be entered from several places and returns control to the point from which it was called."
+  },
+  {
+   "term": "Index register",
+   "def": "A register whose contents are added to the address in an instruction, so that the instruction can refer to successive locations without being altered."
+  },
+  {
+   "term": "Assembler",
+   "def": "A program that translates instructions written in symbolic form into the binary codes of a machine."
+  }
+ ],
+ "check": [
+  {
+   "q": "According to Eckert in 1946, what was a practical advantage of holding program and data in one memory?",
+   "a": "The division of space between them could be left to the user of the machine",
+   "wrong": [
+    "Programs could no longer contain errors",
+    "The machine could carry out many operations at the same moment",
+    "Data would no longer have to be converted to binary"
+   ],
+   "why": "The proportion varies between problems, and a common store removes the need for the designer to fix it."
+  },
+  {
+   "q": "Why was the average waiting time of a mercury delay line longer than that of a Williams tube?",
+   "a": "A word could be read only when it reached the end of the line",
+   "wrong": [
+    "Mercury conducts electricity more slowly than glass",
+    "Delay lines had to be rewound after each word",
+    "Williams tubes held far more digits"
+   ],
+   "why": "Digits circulated in sequence, so on average the machine waited half a circulation, whereas an electron beam could be directed to any position at once."
+  },
+  {
+   "q": "What did the Baby's 52-minute calculation principally demonstrate?",
+   "a": "That the cathode-ray memory could work without error for a long run",
+   "wrong": [
+    "That 262,144 had no factors",
+    "That multiplication could be done faster than on ENIAC",
+    "That a computer could be sold at a profit"
+   ],
+   "why": "The method was deliberately simple; the test was of the reliability of the store over millions of references."
+  },
+  {
+   "q": "What lesson does the UNIVAC election forecast most clearly support?",
+   "a": "Changing a model only because its result is unexpected can make a forecast worse",
+   "wrong": [
+    "Early returns form a random sample of all voters",
+    "Computers do not depend on human assumptions",
+    "One accurate forecast proves that a method is reliable"
+   ],
+   "why": "The staff altered a trend factor to obtain a plausible result, although the original assumption proved closer to the outcome."
+  }
+ ],
+ "discussion": [
+  "Should the design of modern computers continue to carry von Neumann's name, and what criteria ought to decide such questions?",
+  "Was the success of the EDVAC design due mainly to its logical elegance or to the reduction in the number of components?",
+  "Why might a catering company have been better placed than an electronics firm to discover how computers could be used in business?"
+ ],
+ "sources": [
+  {
+   "title": "First Draft of a Report on the EDVAC",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/First_Draft_of_a_Report_on_the_EDVAC"
+  },
+  {
+   "title": "T. Haigh, M. Priestley and C. Rope, Reconsidering the Stored-Program Concept",
+   "publisher": "IEEE Annals of the History of Computing 36 (2014), author's copy",
+   "url": "https://www.tomandmaria.com/Tom/Writing/ReconsideringTheStoredProgramConcept.pdf"
+  },
+  {
+   "title": "The Manchester Small Scale Experimental Machine: \"The Baby\"",
+   "publisher": "University of Manchester, Computer 50 archive",
+   "url": "https://curation.cs.manchester.ac.uk/computer50/www.computer50.org/mark1/new.baby.html"
+  },
+  {
+   "title": "Wheeler Jump",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wheeler_Jump"
+  },
+  {
+   "title": "EDSAC",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/EDSAC"
+  },
+  {
+   "title": "A Brief Informal History of the Computer Laboratory",
+   "publisher": "University of Cambridge, EDSAC 99",
+   "url": "https://www.cl.cam.ac.uk/events/EDSAC99/history.html"
+  },
+  {
+   "title": "Delay-line memory",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Delay-line_memory"
+  },
+  {
+   "title": "Ferranti Mark 1",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ferranti_Mark_1"
+  },
+  {
+   "title": "UNIVAC I",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/UNIVAC_I"
+  },
+  {
+   "title": "LEO (computer)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/LEO_(computer)"
+  },
+  {
+   "title": "From baking to business computing",
+   "publisher": "BCS, The Chartered Institute for IT",
+   "url": "https://www.bcs.org/articles-opinion-and-research/from-baking-to-business-computing/"
+  },
+  {
+   "title": "Maurice Wilkes",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Maurice_Wilkes"
+  }
+ ]
+}

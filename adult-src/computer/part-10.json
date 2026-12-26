@@ -1,0 +1,341 @@
+{
+ "n": 10,
+ "title": "ENIAC, 1943-1955: Parallel Electronic Calculation, Its Labour and Its Contested Legacy",
+ "when": "1943 – 1955",
+ "abstract": "ENIAC is often presented as a machine that was revolutionary in 1946 and obsolete almost at once. This chapter argues that both descriptions are partial. It examines the ballistic computing problem that justified the project, the arithmetic structure of a decimal machine built from about 17,500 valves, and the engineering of reliability, for which the statistics are set out in a worked example. It then considers programming. In its original form ENIAC was configured by cables and switches and executed operations in parallel; from April 1948 it interpreted numerical instruction codes, running several times slower but changing problems far more quickly. An analysis of set-up time shows why this was a good bargain. The final sections treat the people who programmed and built the machine, the 1973 judgment that invalidated its patent, and recent scholarship that has revised the accepted account of the programmers, the conversion and the meaning of the term stored program.",
+ "sections": [
+  {
+   "heading": "A bottleneck in ballistic computation",
+   "blocks": [
+    "The project began with a shortage of labour. A new artillery piece could not be used accurately until tables had been prepared giving the settings required for each range and set of conditions, and each table summarised a large number of computed trajectories. The motion of a projectile under gravity and air resistance has no convenient exact solution, because the resistance varies with speed and with the density of the air, both of which change along the path. The trajectory must be built up numerically. Position and velocity at one instant are used to estimate their values a short interval later, and the process is repeated until the projectile reaches the ground.",
+    {
+     "eq": "vₙ₊₁ = vₙ + a(vₙ, yₙ) Δt,  yₙ₊₁ = yₙ + vₙ Δt",
+     "where": "v is velocity, y position, a the acceleration given by the physical law and Δt the time step; practical methods used more accurate versions of this simple rule"
+    },
+    "The work consists mainly of multiplications, additions and the reading of values from a table, repeated many times with little variation. According to the method used, one trajectory took a human computer between twenty minutes and several days [3]. The University of Pennsylvania gives twelve hours for a representative hand calculation [6]. The Army's Ballistic Research Laboratory at Aberdeen, Maryland, recruited about 200 women to do this work and took over the use of the differential analyser at the university's Moore School of Electrical Engineering [3]. That analogue machine was faster than desk calculation, but its precision was limited by its mechanical parts.",
+    "John Mauchly, a physicist who had joined the Moore School, proposed a fully electronic calculator in August 1942 [1]. The proposal gained force the following spring because an Army officer, Herman Goldstine, was responsible for relations between the laboratory and the school, and could present it as an answer to an acknowledged military need. The first agreement was a six-month research contract worth 61,700 dollars. The main contract was signed on 5 June 1943, and the total cost eventually rose to about 487,000 dollars [1], almost eight times the initial sum. A later survey by the laboratory estimated the basic system at about 750,000 dollars [4], which presumably includes later additions or a different basis of accounting.",
+    "The administrative form deserves notice. ENIAC was not built by the Army, nor by two inventors on their own. The university built it under contract, with John Brainerd as principal investigator and in charge of the budget with the dean, Harold Pender. J. Presper Eckert led the engineering. Design and the testing of components occupied 1943, and construction began in 1944 [1, 9]. The machine was not finished until late 1945, after the war had ended, so its original justification had partly lapsed before the first useful run."
+   ]
+  },
+  {
+   "heading": "Architecture: twenty electronic adding machines",
+   "blocks": [
+    "ENIAC was designed by analogy with a room full of mechanical calculators, which explains features that seem strange to later eyes. It consisted of 40 panels and contained, in the most careful count, 17,468 valves [4]. Its principal units were 20 accumulators, each capable of holding a signed ten-digit decimal number and adding to it a number received from another unit. There were also a multiplier, a unit for division and square roots, three function tables whose switches held numerical constants, a unit for reading cards and one for punching them, and a master programmer that counted repetitions [1].",
+    "Numbers were represented in decimal. Each digit was held in a ring of ten electronic stages, of which one was active, so that a train of pulses advanced the ring by the appropriate number of steps, in direct imitation of a toothed wheel. This was wasteful of components. About 36 valves were needed for each decimal digit [1]. Twenty accumulators of ten digits therefore used roughly 20 × 10 × 36 = 7,200 valves for the digits alone, or about 41% of all the valves in the machine. An estimate that includes the associated circuits puts the figure at about 11,000 [11]. Since one decimal digit carries log₂10 ≈ 3.32 bits of information, the total internal capacity was equivalent to about 664 bits. The cost was thus about eleven valves for each bit stored. No design on these lines could have had a large memory, and this was among the strongest reasons for the search for other forms of storage described in the next chapter.",
+    "Timing was governed by a central clock of 100,000 pulses a second. The basic cycle for an addition occupied 20 pulses, or 200 microseconds [1]. A multiplication by a number of d digits took d + 4 of these cycles.",
+    {
+     "eq": "t = 200 μs × (d + 4)",
+     "where": "t is the time for one multiplication and d the number of digits in the multiplier; for d = 10, t = 14 × 200 = 2,800 μs, or about 357 multiplications a second"
+    },
+    {
+     "table": {
+      "caption": "Speed of ENIAC as designed, for ten-digit numbers [1]",
+      "head": [
+       "Operation",
+       "Addition cycles",
+       "Time",
+       "Approximate rate per second"
+      ],
+      "rows": [
+       [
+        "Addition or subtraction",
+        "1",
+        "0.2 ms",
+        "5,000"
+       ],
+       [
+        "Multiplication, 10 × 10 digits",
+        "14",
+        "2.8 ms",
+        "357"
+       ],
+       [
+        "Division or square root, worst case",
+        "143",
+        "28.6 ms",
+        "35"
+       ]
+      ]
+     }
+    },
+    "The figure of 5,000 additions a second, always quoted, applies to one accumulator. In principle all twenty could work at once, because control was distributed. Each unit had its own set of switches that determined what it would do when a control pulse arrived, and it sent out a further pulse when it had finished. Haigh, Priestley and Rope compare the arrangement to a platoon of autonomous adding machines marching to a common beat [2]. There was no single place at which an instruction was read and obeyed. ENIAC was, in modern terms, a parallel machine programmed by means of its interconnections.",
+    "The gain over manual work was nevertheless very large. The university compares a hand calculation of 12 hours with a machine time of 30 seconds, a ratio of 1,440 to 1 [6]. The effect on a complete project can be estimated. If a set of tables required 3,000 trajectories, a figure chosen here only for illustration, the hand work would amount to 36,000 hours, or about 180 hours for each member of a staff of 200. ENIAC would need 3,000 × 30 seconds = 25 hours. Even several days of preparation would be a small addition to such a run. The original design was thus well matched to the task for which it was ordered, a single program repeated thousands of times with different starting values. It was badly matched to the varied scientific work that it was in fact given, in which many different problems each needed a short run.",
+    "The parallelism was difficult to use, and the input and output equipment imposed a different limit. Standard punched-card units transferred about 133 characters a second [2], so a single card of 80 columns took about 0.6 seconds. In that interval ENIAC could have performed 3,000 successive additions. For any problem that required frequent use of cards, the electronic circuits spent most of their time waiting. The mismatch between processor and external storage, a permanent theme of computer design, is therefore as old as the electronic computer itself."
+   ]
+  },
+  {
+   "heading": "Reliability as a problem in statistics",
+   "blocks": [
+    "The most serious objection made to the project was that no machine with so many valves could work for long enough to be useful. The argument is sound as arithmetic. If each of N components fails independently at a constant rate λ, and the failure of any one stops the machine, the rates add.",
+    {
+     "eq": "P(t) = e^(−Nλt)",
+     "where": "P(t) is the probability of running for time t without a failure, N the number of components and λ the failure rate of each"
+    },
+    "Suppose, as an illustration, that a valve lasted 10,000 hours on average. A machine with 17,468 of them would expect a failure every 10,000 / 17,468 ≈ 0.57 hours, or 34 minutes. Many problems could never have been completed. Conversely, the performance eventually achieved, about one valve failure in two days [1], implies an average of 48 × 17,468 ≈ 838,000 valve-hours for each failure. No individual valve ran for so long, but as a rate this was a remarkable result for components that had been developed for radio sets.",
+    "It was achieved by design rules and not by the discovery of better valves. Eckert kept the components far below their rated limits, and the university states that the valves worked at one-quarter power [6]. Since most failures occurred when valves were heating or cooling, the machine was left switched on [1]. Circuits were designed to depend on the presence or absence of a pulse, so that a gradual decline in the strength of a valve did not produce a small error in the answer but had no effect at all until a definite threshold was passed. Tolerance of imperfect parts was one of the principal advantages of digital over analogue methods.",
+    "Practice was less impressive than the best figures suggest. In the first period several valves failed almost every day, and the machine was unusable for about half the time. Special high-reliability valves were not available until 1948 [1]. The laboratory's survey reported that at the end of its life ENIAC gave about 113 good hours of 164 attempted each week in 1955, a ratio of 0.69, with an average error-free run of 5.6 hours [4]. With the exponential model, the chance of completing a one-hour calculation without a fault was then about e^(−1/5.6) ≈ 0.84, and for an eight-hour calculation only about 0.24.",
+    "Such figures explain working habits. Long problems were divided into sections, with intermediate results punched on cards from which work could be resumed. Eckert recalled that a failed valve could usually be found within 15 minutes [1], but the more troublesome faults were those that came and went. The operating log for April 1948 is full of what the staff called \"intermittents\" and \"transients\", and dependable running was restored only when the clock was reduced from 100 to 60 kilohertz [2]. The adjustment gave up 40% of the nominal speed in return for a large gain in completed work."
+   ]
+  },
+  {
+   "heading": "Configuring the machine: programming before instructions",
+   "blocks": [
+    "To prepare a problem in the original manner, the planners first reduced the mathematics to operations that the units could perform, then assigned the operations to particular accumulators and settled the order in which control pulses should pass from one to another. The result was a diagram showing cables and switch positions. Planning commonly took weeks, and setting up the machine could take days [1]. Barkley Fritz, a member of the laboratory staff, later wrote that the process was \"analogous to the design and development of a special-purpose computer out of ENIAC component parts for each new application\" [2].",
+    "This method set limits of an unfamiliar kind. The size of a program was not restricted by the capacity of a single memory but by the number of control switches of each type. There were 240 program controls spread over the 20 accumulators, 24 on the multiplier and 10 counting devices, called steppers, in the master programmer [2]. A calculation could be impossible because it needed an eleventh stepper, although thousands of other components stood idle. A conditional test consumed not only a stepper but also an output of an accumulator, which reduced the usefulness of that unit for other purposes [2]. The programmer was therefore engaged in the allocation of scarce and dissimilar resources, a problem more like planning a workshop than writing a text.",
+    "ENIAC could nevertheless repeat sequences, choose between alternatives according to the sign of a result and combine these facilities in nested form. The capacity was designed into the master programmer from the beginning and was not discovered later by users [9]. For this reason the machine is properly described as general in purpose, within the limits of its size. This distinguishes it from the Atanasoff-Berry Computer, which was built only to solve systems of linear equations and performed about 30 additions or subtractions a second [8], and from Colossus, which was programmable but restricted to logical counting on teleprinter characters.",
+    "The first substantial calculation had nothing to do with firing tables. On 10 December 1945 the machine began work for the Los Alamos laboratory on a simplified study of whether a thermonuclear weapon was feasible [1]. The date given in some accounts, October, is contradicted by the operating log [9]. The equations had been simplified to such an extent that the relevance of the result has been questioned [9]. Trajectories were not forgotten. They were among the first production jobs in the summer of 1946 and formed about a fifth of the work in the 1950s [9]. The balance of use between ballistics, nuclear research and other scientific problems shows how quickly a machine funded for one purpose was claimed for others."
+   ]
+  },
+  {
+   "heading": "The people who made it work",
+   "blocks": [
+    "In 1945 six women were selected from the staff of human computers to learn the operation of the machine: Kathleen McNulty, Frances Bilas, Betty Jean Jennings, Elizabeth Snyder, Ruth Lichterman and Marlyn Wescoff [1]. They had been trained in mathematics, and they were familiar with the numerical methods for which ENIAC was intended. McNulty recalled being given a stack of wiring diagrams with the instruction to work out how the machine functioned and then how to program it [3]. At first they lacked security clearance to see the equipment and had to proceed from drawings and from conversations with engineers [10].",
+    "The official classification of their work was at odds with its content. The laboratory placed such appointments in a subprofessional grade even where a degree in mathematics was required [3]. The historian Jennifer Light has argued that this reflected a broader pattern. Calculation had been defined as clerical and therefore as suitable for women, while the construction of machines was defined as engineering and therefore as suitable for men. Programming began on the clerical side of the line, although it proved to demand detailed understanding of the hardware, including the ability to trace a fault to a particular valve [3].",
+    "The public demonstration of February 1946 fixed this division in the record. A press conference on 1 February and the dedication on 15 February both included demonstrations [3]. Snyder and Jennings had developed the trajectory program that formed the centrepiece [3, 10]. Newspaper accounts praised the speed of the machine. The New York Times wrote of a problem that would have taken \"several weeks' work by a trained man\", at a time when the people trained to do such work were in fact mostly women [3]. The programmers were not mentioned in the coverage, and most were not invited to the dinner that followed [1].",
+    "The language of the press also had lasting effects. Reporters described the machine as a \"giant brain\" [1], a phrase that attributed to the equipment the abilities of those who had analysed the problem. It concealed the point that matters most for the later history of computing: the cost of preparing a calculation was a cost in skilled human time, and it did not fall when the electronics became faster. An observer who believed that the machine had solved the problem had no reason to ask who had set it up, or how long they had taken.",
+    "Another group has received even less attention. The physical assembly of the panels, with a very large number of soldered joints, was carried out by technicians and wirers, who were also largely women [9]. They were neither engineers nor programmers, and few accounts of the machine name them. A complete account of who built ENIAC therefore has to include at least four groups: the engineers who designed the circuits, the workers who assembled them, the operators who configured and maintained the calculation, and the mathematicians, among them Adele Goldstine, who wrote the technical description from which others learned the machine [2].",
+    "Later careers show the value of the experience. Snyder, under her married name Betty Holberton, and Jennings, as Jean Bartik, both worked on the UNIVAC, and together they produced a system for sorting and merging data [10]. Bartik also led a group of contractors that worked on the most important alteration of ENIAC itself."
+   ]
+  },
+  {
+   "heading": "The conversion of 1948",
+   "blocks": [
+    "ENIAC was shut down in November 1946, dismantled and moved to Aberdeen, where the log records its restart on 29 July 1947 [1, 2]. By then the reports of John von Neumann and his colleagues had set out a different style of machine, in which a single control unit reads a list of instructions one after another. No such computer yet existed. In the spring of 1947 von Neumann recognised that ENIAC could be wired once, permanently, so that it would behave like one [2]. The immediate motive was practical. He and scientists at Los Alamos wanted to follow the random histories of neutrons in a chain reaction, the technique known as the Monte Carlo method, and the calculation was too intricate for the old form of set-up [2].",
+    "In the new arrangement the function tables, which had been provided to hold numerical constants, held instructions in the form of two-digit codes. There was space for about 3,600 decimal digits, against 200 in the accumulators. Some accumulators were given fixed duties: one became the central register for arithmetic, and three were used for control, including the address of the current line of instructions. The rest served as a small working memory [2]. In later vocabulary, the cables and switches of the original machine were used to implement an interpreter for a different and simpler computer.",
+    "The design was a collective effort. Adele Goldstine prepared the first detailed plan with 51 order types in July 1947. Bartik's group in Philadelphia and the Aberdeen staff developed a plan with 60 orders. Nicholas Metropolis and Klara von Neumann then devised a larger set that used a newly delivered decoding unit, the converter [2]. The operating log shows that the plan with 60 orders was never installed, contrary to several earlier accounts. A version with 79 orders was working by 6 April 1948, a demonstration on 12 April ran without faults, and the first production run of the Monte Carlo program began on 17 April [2].",
+    "The cost was speed. Addition time increased from 200 to about 1,200 microseconds, a factor of six, and most of the capacity for simultaneous operation was abandoned [1, 2]. Whether this was worth accepting depends on the ratio of preparation to running. Let S₁ be the time needed to set up a problem by cable, S₂ the time needed under the new system, T the original running time, and 6T the new running time.",
+    {
+     "eq": "S₁ + T = S₂ + 6T, so T = (S₁ − S₂) / 5",
+     "where": "T is the running time at which both systems take equally long in total; for shorter runs the converted machine finishes first"
+    },
+    "If, for illustration, the old set-up took 48 hours and the new one 4 hours, the two systems would be equal at T = 44 / 5 = 8.8 hours of running at the original speed. Any problem shorter than this was completed sooner by the slower machine. The comparison understates the advantage, because many problems were limited by the card equipment and did not become six times longer, and because a program expressed as a list of codes was easier to plan, check and correct. By August 1952 about 75 problems had been run in the new form [2]. Users had discovered that human time was the scarcer resource, a finding that has since been repeated with every generation of programming tools.",
+    "The Monte Carlo program itself was elaborate. Its second version had about 840 instructions, with loops, conditional jumps, a subroutine called from two places and calculated addresses [2, 7]. By comparison, the program run on the Manchester experimental machine two months later had 17 instructions [7]. It should be added that the two were intended for different purposes: one produced results for a weapons laboratory, while the other was a test of a new form of memory."
+   ]
+  },
+  {
+   "heading": "The patent and the court",
+   "blocks": [
+    "Eckert and Mauchly applied for a patent on 26 June 1947, and it was issued on 4 February 1964 as US Patent 3,120,606 [5]. The delay gave it great commercial importance. A patent then ran for seventeen years from the date of issue. One granted promptly in 1947 would have expired by 1964, but one issued in 1964 covered an industry that had grown up in the meantime. Sperry Rand, which had acquired the rights, asked for a sum first put at 250 million dollars from Honeywell and for 150 million from other manufacturers [5].",
+    "Honeywell and Sperry Rand filed suits against each other on 26 May 1967. The trial in Minneapolis lasted from 1 June 1971 to 13 March 1972, with 135 days of oral evidence from 77 witnesses, a transcript of 20,667 pages and more than 30,000 exhibits. Judge Earl Larson gave his decision on 19 October 1973 and held the patent invalid and unenforceable on several separate grounds [5].",
+    {
+     "table": {
+      "caption": "Main grounds on which the ENIAC patent failed, 1973 [5]",
+      "head": [
+       "Ground",
+       "Substance of the finding"
+      ],
+      "rows": [
+       [
+        "Public use",
+        "The machine was in use more than a year before the application of 26 June 1947"
+       ],
+       [
+        "Sale",
+        "The contract for its delivery also preceded the critical date"
+       ],
+       [
+        "Publication",
+        "The First Draft of a Report on the EDVAC, circulated in June 1945, disclosed relevant matter"
+       ],
+       [
+        "Derivation",
+        "The subject matter was derived from John Atanasoff's earlier work"
+       ],
+       [
+        "Delay and conduct",
+        "Delay and errors before the Patent Office made the patent unenforceable"
+       ]
+      ]
+     }
+    },
+    "The first two grounds depended on a rule of American law that an inventor must apply within one year of public use or sale. The dates were enough to defeat the patent without any decision about who had invented the computer. The finding on derivation is the one that has been remembered. Mauchly had spent several days in Ames, Iowa, in June 1941 and had examined Atanasoff's unfinished machine. In September of that year he wrote to ask whether Atanasoff would object to his building a computer that used some of its features [5]. Larson concluded from this and other evidence that the claimed invention had been derived from Atanasoff.",
+    "The court also found that Eckert and Mauchly were the inventors of ENIAC, and that several engineers who wished to be added as joint inventors did not qualify [5]. The two findings are compatible in law, because the patent claimed much more than the particular machine. They are easily confused in popular accounts, some of which state that Atanasoff was found to have invented ENIAC, which is not what was decided. The practical result was that no one held a controlling patent on the electronic digital computer. The judgment also examined an agreement of 1956 by which IBM and Sperry Rand shared patents, which the judge regarded as an attempt to monopolise the data-processing industry, although no damages were awarded [5]. The importance of the case for the industry thus went well beyond the question of priority."
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "Even the simplest physical facts about ENIAC vary between sources, and the variation is instructive.",
+    {
+     "table": {
+      "caption": "Differences between sources on basic facts",
+      "head": [
+       "Quantity",
+       "One value",
+       "Another value"
+      ],
+      "rows": [
+       [
+        "Valves",
+        "17,468 [4]",
+        "About 18,000 [1, 6]"
+       ],
+       [
+        "Soldered joints",
+        "About 5,000,000 [1]",
+        "500,000 [6]"
+       ],
+       [
+        "Power",
+        "150 kW [1, 6]",
+        "174 kW [4]"
+       ],
+       [
+        "Floor area",
+        "300 square feet, equipment only [1]",
+        "1,800 square feet, whole installation [4]"
+       ],
+       [
+        "Cost",
+        "About $487,000 [1]",
+        "About $750,000 [4]"
+       ]
+      ]
+     }
+    },
+    "Some of these differences reflect definitions, and others reflect changes made during ten years of use. The numbers of soldered joints differ by a factor of ten and cannot both be right for the same machine. With 17,468 valves, five million joints would mean about 286 for each valve and its share of resistors and other parts, while 500,000 would mean about 29. The lower number looks more plausible, although neither source explains how the count was made. A figure repeated in many places is not for that reason well established.",
+    "The second dispute concerns the programmers. Work by Light and by Kathy Kleiman restored six people to a history from which they had been removed [1, 3]. More recent research by Haigh, Priestley and Rope accepts their importance but questions some of the claims that followed. Arthur Burks had prepared a detailed configuration for a trajectory calculation before the six were recruited, and loops and repeated sequences were part of the original design [9]. Herman Goldstine claimed that he and Adele Goldstine had prepared most of the demonstration problems, while Light finds that Snyder and Jennings developed the trajectory program [3]. The evidence includes recollections written decades later by people with reasons to disagree, and contemporary documents are given greater weight where they survive. The effect of the revision is not to diminish the programmers but to place them within a larger group whose work was shared.",
+    "The third dispute is about definitions. If a stored-program computer is one that executes coded instructions from an addressable memory, ENIAC became one in April 1948, about ten weeks before the Manchester machine. If the instructions must be held in the same writable memory as the data, it never did, because its program was set on switches that the machine could read but not alter. Metropolis proposed calling it the first computer to run \"with a read-only stored program\" [2]. Haigh and his colleagues prefer to abandon the general label. They separate the electronic hardware, the architecture and what they call the modern code paradigm, and claim priority for ENIAC only in the last [2]. Leonard Shustek of the Computer History Museum has observed that many present-day microprocessors run programs from read-only memory and are still regarded as computers [7].",
+    "The question of influence should be kept apart from all of these. As converted, ENIAC was not a model for later builders, who were attracted by the prospect of machines with far fewer valves [2]. Its original form had no direct successors either. Its influence was exerted in other ways. It demonstrated that electronic calculation on a large scale was dependable enough to be worth buying, it trained a group of people in a new occupation, and its deficiencies gave its designers a precise list of what the next machine must avoid. ENIAC was switched off on 2 October 1955 [1], having spent more than seven of its ten years working in a way that its designers had not intended."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Accumulator",
+   "def": "In ENIAC, a unit that both stored a signed ten-digit number and added incoming numbers to it."
+  },
+  {
+   "term": "Ring counter",
+   "def": "A closed chain of electronic stages of which one is active, advanced by one stage for each pulse received."
+  },
+  {
+   "term": "Function table",
+   "def": "A bank of manually set switches holding digits that could be read at electronic speed, used first for constants and later for instructions."
+  },
+  {
+   "term": "Master programmer",
+   "def": "The ENIAC unit that counted repetitions and directed control pulses to different sequences of operations."
+  },
+  {
+   "term": "Monte Carlo method",
+   "def": "The estimation of a quantity by simulating many random histories and taking statistics of the results."
+  },
+  {
+   "term": "Order code",
+   "def": "The set of numerical instruction types that a machine can execute, now called an instruction set."
+  },
+  {
+   "term": "Derating",
+   "def": "The operation of a component well below its rated limits to lengthen its life."
+  },
+  {
+   "term": "Statutory bar",
+   "def": "A rule that prevents a patent when the invention was in public use, on sale or published more than a set time before the application."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why did ENIAC's designers have only 20 accumulators for working storage?",
+   "a": "Storing digits in valve ring counters cost about 36 valves for each digit",
+   "wrong": [
+    "The Army limited the machine to 20 numbers by contract",
+    "Punched cards could hold only 20 numbers",
+    "More than 20 would have dimmed the lights of the city"
+   ],
+   "why": "Even 200 digits used about 7,200 valves, some 41% of the total, so a larger memory of this type was impractical."
+  },
+  {
+   "q": "What was given up and what was gained by the conversion of 1948?",
+   "a": "Arithmetic became slower, but problems could be set up far more quickly",
+   "wrong": [
+    "Accuracy fell, but the machine became portable",
+    "Card input was removed, but arithmetic became faster",
+    "Programs became shorter, but could no longer contain loops"
+   ],
+   "why": "Addition slowed by a factor of about six, while reprogramming fell from days to hours."
+  },
+  {
+   "q": "Which statement about the 1973 judgment is accurate?",
+   "a": "It held the patent invalid on several grounds, including public use and derivation from Atanasoff",
+   "wrong": [
+    "It decided that Atanasoff had designed ENIAC",
+    "It transferred the patent to Honeywell",
+    "It found that Eckert and Mauchly had taken no part in designing ENIAC"
+   ],
+   "why": "The court named Eckert and Mauchly as ENIAC's inventors but found the patent invalid for several independent reasons."
+  },
+  {
+   "q": "Under the exponential failure model, what happens to the average time between failures if the number of valves doubles?",
+   "a": "It halves",
+   "wrong": [
+    "It stays the same",
+    "It doubles",
+    "It falls to a quarter"
+   ],
+   "why": "The failure rates of the components add, so the mean time between failures is inversely proportional to their number."
+  }
+ ],
+ "discussion": [
+  "Should the converted ENIAC be called a stored-program computer, or does the disagreement show that the term should be abandoned?",
+  "How should historians weigh the later recollections of participants against contemporary logs and reports when the two conflict?",
+  "Would the computer industry have developed differently if the ENIAC patent had been upheld in 1973?"
+ ],
+ "sources": [
+  {
+   "title": "ENIAC",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/ENIAC"
+  },
+  {
+   "title": "T. Haigh, M. Priestley and C. Rope, Engineering \"The Miracle of the ENIAC\": Implementing the Modern Code Paradigm",
+   "publisher": "IEEE Annals of the History of Computing 36 (2014), author's copy",
+   "url": "https://www.tomandmaria.com/Tom/Writing/EngineeringtheMiracleoftheENIAC-Published.pdf"
+  },
+  {
+   "title": "J. S. Light, When Computers Were Women",
+   "publisher": "Technology and Culture 40 (1999), via Brown University",
+   "url": "https://cs.brown.edu/courses/cs1951i/lightWhenComputersWereWomen.pdf"
+  },
+  {
+   "title": "M. H. Weik, A Survey of Domestic Electronic Digital Computing Systems: ENIAC entry",
+   "publisher": "Ballistic Research Laboratories, transcribed by E. Thelen",
+   "url": "https://www.ed-thelen.org/comp-hist/BRL-e-h.html"
+  },
+  {
+   "title": "Honeywell, Inc. v. Sperry Rand Corp.",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Honeywell,_Inc._v._Sperry_Rand_Corp."
+  },
+  {
+   "title": "ENIAC",
+   "publisher": "University of Pennsylvania, School of Engineering and Applied Science",
+   "url": "https://www.engineering.upenn.edu/about/history-heritage/eniac/"
+  },
+  {
+   "title": "L. J. Shustek, Programming the ENIAC: an example of why computer history is hard",
+   "publisher": "Computer History Museum",
+   "url": "https://computerhistory.org/blog/programming-the-eniac-an-example-of-why-computer-history-is-hard/"
+  },
+  {
+   "title": "Atanasoff-Berry computer",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Atanasoff%E2%80%93Berry_computer"
+  },
+  {
+   "title": "ENIAC Errors in Isaacson's The Innovators",
+   "publisher": "ENIAC in Action project (T. Haigh and M. Priestley)",
+   "url": "https://eniacinaction.com/the-articles/eniac-errors-in-isaacsons-the-innovators/"
+  },
+  {
+   "title": "Jean Bartik",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jean_Bartik"
+  },
+  {
+   "title": "T. Haigh, M. Priestley and C. Rope, Reconsidering the Stored-Program Concept",
+   "publisher": "IEEE Annals of the History of Computing 36 (2014), author's copy",
+   "url": "https://www.tomandmaria.com/Tom/Writing/ReconsideringTheStoredProgramConcept.pdf"
+  }
+ ]
+}
