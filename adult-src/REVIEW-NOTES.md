@@ -10,6 +10,9 @@ Reported by the writers. Nothing here has been confirmed yet.
 - telescope 13: interferometer dated 1920; one page says 1919.
 - telescope 15: "over 4,000 wire antennas"; Bell Burnell says more than 2,000 dipoles.
 - telescope 20: LIGO "a thousandth of a proton's width"; peak strain gives about 1/400. Roman status is out of date, also "planned launch" in story.json.
+- telescope 01: says Tycho was about five times as accurate as Wilhelm of Hesse; arXiv 2103.03034 finds Kassel about twice as accurate once a 6 arcminute offset is removed. Also treats 1 arcminute as a hard limit; Tycho's best instruments averaged about 35 arcseconds.
+- telescope 03 (and its outline): calls 2 October 1608 the oldest telescope record; a Zeeland letter of 25 September 1608 is earlier.
+- telescope 11: Yerkes floor-collapse story not confirmed by the writer.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -29,3 +32,11 @@ Reported by the writers. Nothing here has been confirmed yet.
 - telescope 18: WASP-39's radius and the gas mean mass are uncited inputs.
 - telescope 19: 1998 Hawaii audit only partly readable; TMT protests page has a neutrality tag.
 - telescope 19-20: 2026 items will date.
+- telescope 02: Willach's lens tests have no citation.
+- telescope 03: 25 September and 5 October 1608 come from tertiary sources.
+- telescope 03-04: field-of-view and brightness figures are the writer's own estimates.
+- telescope 04: date Galileo recognised the satellites (11 or 15 January); both given.
+- telescope 09: 2,400 star-gauge fields (Clerke) or 683 regions (Timberlake, used).
+- telescope 10: Nelson's exact words.
+- telescope 11: secondary-spectrum figure is uncited; Amalthea 1892 or 1893.
+- telescope 12: uncited: Huggins's 1868 Sirius shift, Maury's luminosity criterion, Slipher's fast camera. Sources differ on whether Payne removed or qualified her hydrogen conclusion. Becker read only as a chapter summary.

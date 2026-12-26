@@ -1,0 +1,328 @@
+{
+ "n": 10,
+ "title": "The Telescope as Infrastructure: Navigation, Survey, Signalling and the Mass Market",
+ "when": "1600s – 1900s",
+ "abstract": "Histories of the telescope usually follow discoveries in the sky. This chapter follows the instrument into work on the ground, where most telescopes were actually used. Its question is what a telescope contributed to navigation, mapping, communication, warfare and popular science, and its argument is that the decisive contribution was seldom magnification for its own sake. It was the conversion of sight into measurement or into a reliable channel for messages. The chapter examines the longitude problem, in which telescopic methods succeeded on land but were impracticable at sea; the Greenwich observatory as a public timing service; the theodolite and the national triangulations; the optical telegraph of the Chappe brothers; the prism binocular as an industrial product that depended on glass chemistry; and the twentieth-century amateurs who made large apertures affordable. It closes with debates about longitude rewards, the Nelson anecdote and whether instruments change societies or merely serve purposes that already exist.",
+ "sections": [
+  {
+   "heading": "What a telescope does for a user on Earth",
+   "blocks": [
+    "An observer on the ground who looks through a telescope gains three separable things. The first is angular magnification, which spreads a small angle over more of the retina. The second is light, collected over an aperture larger than the pupil. The third, available only when a mark is placed in the focal plane, is the ability to define a direction. The first two help in recognising a sail or a landmark. The third turns the telescope into a component of a measuring instrument, and it is the third that transformed cartography and timekeeping.",
+    "The principle is simple. A real image formed by the objective lies in a definite plane inside the tube. A thread or wire in that plane appears superimposed on the distant scene without parallax between them, so the line through the centre of the objective and the wire becomes a sighting axis. William Gascoigne worked out the arrangement in England around 1640, but it did not circulate widely. Jean Picard in France was the first to fit a telescope with crosswires to a quadrant for systematic measurement [7]. It requires a converging eyepiece, because the Galilean type of telescope, with its diverging eye lens, forms no accessible real image. The astronomical arrangement of two converging lenses inverted the view, which mattered little to a surveyor or astronomer, and was therefore the ancestor of precision instruments.",
+    "The gain can be estimated. If the unaided eye can align an open sight with a target to about one arcminute, a telescope of magnifying power M reduces that part of the error by about the same factor.",
+    {
+     "eq": "δ ≈ 60″ / M,  and  x = L × δ / 206,265",
+     "where": "δ is the pointing error in arcseconds, M the magnifying power, x the resulting sideways error at distance L; 206,265 is the number of arcseconds in a radian"
+    },
+    "At 20 kilometres, an error of one arcminute corresponds to a sideways displacement of about 5.8 metres. With a 20-power telescope the pointing component falls to 3 arcseconds, or about 0.3 metre. The rest of the instrument must then improve to match: the circle has to be divided, the axes made perpendicular and the scale read to the same standard. Picard's improvements are credited with reducing uncertainty to about ten arcseconds, compared with some four arcminutes for the best open-sight work of Tycho Brahe [7]. The telescope did not merely add precision. It exposed the inadequacy of every other part of the apparatus and so created demand for dividing engines, micrometers and better clocks."
+   ]
+  },
+  {
+   "heading": "Longitude: a telescopic solution that worked only on land",
+   "blocks": [
+    "Longitude is a difference of time. The Earth turns through 360 degrees in 24 hours, so a difference of one hour in local time corresponds to 15 degrees of longitude, and four minutes to one degree. Local time can be found from the Sun or stars. The difficulty is to know, at the same instant, the time at a reference meridian. Governments offered rewards for a solution from 1567, when Philip II of Spain promised one, and the Dutch followed in the early seventeenth century [1].",
+    {
+     "eq": "Δλ = 15° × Δt (hours);  1 minute of time = 0.25° ≈ 28 km at the equator",
+     "where": "Δλ is the difference of longitude and Δt the difference between local time and the time at the reference meridian"
+    },
+    "Galileo realised by 1612 that the satellites of Jupiter supplied a clock visible from half the Earth at once. Their configurations, and especially their disappearances into the planet's shadow, occur at the same instant for all observers. With tables calculated for a reference place, anyone who saw an event could read the reference time from the sky. He offered the scheme to Spain in 1616 and later to the Dutch, and devised a helmet carrying a telescope, the celatone, together with a scheme for seating the observer in a vessel floating in oil to absorb the motion of a ship [1]. Neither government adopted it.",
+    "The method failed at sea for reasons that were physical and not political. The satellites cannot be seen without a telescope, and a telescope powerful enough to show them has a narrow field in which a rolling deck will not keep the planet. The tables were at first inadequate, eclipses do not occur at convenient moments, cloud intervenes, and for part of each year Jupiter is lost in the glare of the Sun. On land, with a firm support and time to wait, every one of these objections weakens. Giovanni Domenico Cassini published serviceable tables in 1668, and the comparison of eclipses observed in Paris with those observed elsewhere became a standard way to fix longitudes [1].",
+    "The geographical effect was immediate. In 1671-72 Picard, at Tycho Brahe's old site on the island of Hven, and Cassini, in Paris, found a difference of 42 minutes 10 seconds of time, equal to 10 degrees 32.5 minutes of longitude and about 12 arcminutes, or a fifth of a degree, above the modern value [1]. A fifth of a degree is less than one minute of time. Applied to the coasts of France the method showed by 1684 that existing maps placed the Atlantic shore too far west, so that the kingdom was smaller than its rulers had supposed. By the 1720s, longitudes determined on land were consistently good to within a degree [1].",
+    "At sea two other solutions matured together. The lunar-distance method also treated the sky as a clock, with the Moon as its hand. The Moon moves against the stars by only a little more than half a degree an hour, while the Earth turns 15 degrees, so any error in the measured angle is multiplied nearly thirtyfold in longitude: two arcminutes produce about one degree [1]. The method therefore demanded an accurate theory of the Moon, an instrument that could be used on a moving deck, and tables that spared the navigator much of the labour. Tobias Mayer's tables, the marine sextant and the Nautical Almanac, first issued for 1767 under Nevil Maskelyne, supplied them [3, 12]. On his voyage to St Helena in 1761 Maskelyne obtained a longitude about one and a half degrees in error, when dead reckoning could be wrong by as much as ten [12].",
+    "The rival method was mechanical. If half a degree is the target, the accumulated error of a clock may not exceed two minutes. Over a passage of six weeks that is less than three seconds a day, an unforgiving limit for a machine exposed to motion, humidity and changes of temperature. John Harrison's H4 satisfied the condition in trials in the early 1760s [1]. For decades, however, timekeepers of that quality were scarce and expensive, and the lunar method, needing only a sextant, an almanac and competence in arithmetic, remained in general use. It was displaced by about 1850, when chronometers had become cheap and passages shorter [3].",
+    "On land the telescopic clocks were in turn superseded by electricity, although the telescope kept its place at each end of the line. Charles Wilkes tried the telegraphic comparison of clocks between Washington and Baltimore in 1844, and automatic circuit-breaking clocks and pen recorders followed in 1849. After the transatlantic cable of 1866 the difference between Greenwich and Cambridge, Massachusetts, was determined with a probable error of about 0.04 second, equivalent to some 45 feet on the ground [1]. At both stations local time still came from stars timed across the wires of a transit telescope. The cable replaced the satellites of Jupiter as the shared signal; it did not replace the observation of the sky.",
+    {
+     "table": {
+      "caption": "Four ways of obtaining reference time for longitude [1, 3, 12]",
+      "head": [
+       "Method",
+       "Reference clock",
+       "Equipment",
+       "Typical weakness",
+       "Main period and place"
+      ],
+      "rows": [
+       [
+        "Jupiter's satellites",
+        "Eclipses of the satellites",
+        "Telescope, tables, local clock",
+        "Unusable on a moving ship",
+        "On land, from the 1660s"
+       ],
+       [
+        "Lunar distances",
+        "Moon against Sun or stars",
+        "Sextant, almanac, long calculation",
+        "Angular error multiplied about 30 times",
+        "At sea, 1760s to about 1850"
+       ],
+       [
+        "Marine chronometer",
+        "Mechanical timekeeper",
+        "Chronometer, altitude observation",
+        "High early cost; drift undetected without checks",
+        "At sea, general from the early 1800s"
+       ],
+       [
+        "Telegraph and radio signals",
+        "Observatory clock",
+        "Receiver and local observation",
+        "Needs a network",
+        "On land from the 1840s; at sea from the 1900s"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "heading": "Greenwich: positional astronomy as a public service",
+   "blocks": [
+    "The Royal Observatory was founded because a method for longitude had been proposed and its data did not exist. A scheme for using the Moon's position was put to Charles II; John Flamsteed, asked to assess it, replied that the catalogues and lunar tables were not good enough. On 4 March 1675 the king appointed him astronomical observator, and the foundation stone was laid on 10 August [3, 4]. The building cost £520, which was £20 over its budget [4]. Flamsteed's instruments and assistants were another matter, for the crown did not provide adequately for them, and important equipment came from patrons, including two clocks by Thomas Tompion given by Sir Jonas Moore. Each had a 13-foot pendulum and kept time to about seven seconds a day [4].",
+    "From 1689 Flamsteed observed with a mural arc: a large graduated arc fixed to a wall in the plane of the meridian and carrying a telescope with crosswires [3]. The principle is worth stating, because it linked the telescope and the clock for more than two centuries. As the Earth rotates, each star crosses the meridian once a day. The time of the crossing gives one coordinate, right ascension, and the angle on the arc gives the other, declination. If star positions are known, the same observation run in reverse gives the time. An observatory is thus a place where a telescope checks a clock against the rotation of the Earth, and where a clock allows a telescope to measure the sky.",
+    "The product was distributed in several forms. The Nautical Almanac carried it as printed prediction. The time ball installed in 1833, which still falls daily at 13:00, carried it as a visual signal to ships in the Thames, whose officers could rate their chronometers without coming ashore. From 1852 an electrical master clock released the ball and sent signals along telegraph wires [4]. In each case the user did not need to look at the sky at all. Precision had been separated from the instrument that produced it and turned into a utility.",
+    "The clearest token of that service is the prime meridian. George Airy's transit circle, installed in 1851, defined by its optical axis the meridian adopted by an international conference in Washington in October 1884 [4]. The zero of longitude was thus literally the line of sight of a telescope. The modern reference meridian used in satellite navigation runs about 102.5 metres east of the strip laid out for visitors [4]. At the latitude of Greenwich that distance corresponds to about 5.3 arcseconds. Neither line is a mistake: Airy's instrument was levelled by local gravity, which at Greenwich does not point exactly to the centre of the reference figure of the Earth, whereas the satellite system is defined with respect to the planet as a whole."
+   ]
+  },
+  {
+   "heading": "Triangulation and the measurement of states",
+   "blocks": [
+    "Triangulation replaces the measurement of long distances, which is slow and unreliable, with the measurement of angles, which can be done quickly from hilltops. One baseline is measured on the ground with great care. From its ends the angles to a third point are observed, the triangle is solved, and its sides become baselines for further triangles. Picard's survey of 1669-70 carried a chain linking thirteen points from Paris to the neighbourhood of Amiens and gave 110.46 kilometres for a degree of latitude, implying a radius for the Earth within about half a per cent of the modern polar value [7].",
+    "The method concentrates all the demands on two operations: the baseline and the angle. For the first, William Roy's survey linking the observatories of Greenwich and Paris, carried out between 1784 and 1790, tried wooden rods, found that they changed length with humidity, and turned to glass tubes. Jesse Ramsden's steel chain of 100 feet, supported on trestles under constant tension and corrected for thermal expansion, was later used to about 3 inches in 5 miles, or roughly one part in 100,000 [6].",
+    "For the second, Ramsden built a theodolite with a horizontal circle 36 inches across, read by micrometer microscopes to one arcsecond. The instrument weighed about 200 pounds, with as much again in cases and accessories, and arrived some three years after it was ordered, a delay attributed to the maker's perfectionism as well as to accidents in his workshop [6]. It was the first instrument able to detect the spherical excess of a large survey triangle, the amount by which its angles exceed 180 degrees because it lies on a curved surface [6].",
+    {
+     "eq": "E = (A / R²) × 206,265″;  A = 500 km², R = 6,371 km  →  E ≈ 2.5″",
+     "where": "E is the spherical excess in arcseconds, A the area of the triangle and R the radius of the Earth. The example corresponds to an equilateral triangle with sides of about 34 km"
+    },
+    "The example makes the point quantitatively. An excess of two and a half arcseconds, divided among three angles, is invisible to an instrument that reads to ten arcseconds and evident to one that reads to one. At that level surveying became geodesy: the figure of the Earth entered as a correction to ordinary mapping. Atmospheric refraction, the thermal expansion of metal and the deflection of plumb lines by mountains had to be treated in the same way.",
+    "Large triangulations were state enterprises. Ramsden's first theodolite served the British survey for more than sixty years, and a second, ordered by the East India Company, refused when the price rose and bought instead by the Board of Ordnance, was used until the Principal Triangulation closed in 1853 [6]. The purposes were mixed. Armies wanted maps of invasion coasts, treasuries wanted cadastral and tax information, and scientific societies wanted the shape of the Earth. In India the survey also served colonial rule. The accuracy of the angles is not in doubt, but the resulting maps were not neutral, since they determined whose boundaries and names were recorded."
+   ]
+  },
+  {
+   "heading": "Signals by sight: optical telegraphs and naval command",
+   "blocks": [
+    "Before electricity, a message could outrun a horse only if it was seen. The French system begun by Claude Chappe and his brothers in the 1790s eventually comprised 556 stations over about 4,800 kilometres of line [8]. Each station had a mast carrying a crossbar with a jointed arm at each end. An operator watched the neighbouring station through a telescope, copied its position, and checked that the next station had copied it in turn.",
+    "The telescope determined the economics. The number of stations, and therefore the cost of staff, falls as the spacing grows, but the spacing is limited by what can be distinguished. The arms were about 2 metres long [8]. At the average spacing of 8.6 kilometres, obtained by dividing the length of the network by the number of stations, such an arm subtends about 48 arcseconds, below the usual one-arcminute threshold of the unaided eye. A telescope of power 10 enlarges it to about 8 arcminutes, enough to read its angle. Without telescopes the stations would have had to stand several times closer together to work with comparable reliability, multiplying the capital and the payroll.",
+    "The performance can be expressed in modern terms. Operators used a codebook of 92 basic symbols taken in pairs, giving 92 × 92 = 8,464 entries [8]. A pair therefore selects among 8,464 possibilities, equivalent to about 13 bits. At two to three symbols a minute the channel carried about 13 to 20 bits a minute. That is negligible by later standards, yet latency was impressive: a complete message of 36 symbols could reach Lille from Paris in about half an hour [8]. The system stopped at night and in fog, was costly, and was reserved for government. Electrical telegraphs replaced it after a decision taken in 1846 [8].",
+    "Navies faced a similar problem without fixed stations. Signal flags are small, coloured and often hidden by smoke or by the angle of the wind, so a fleet's capacity for coordinated movement depended partly on the telescopes in the hands of signal officers. The most famous incident in this history is a refusal to read. At Copenhagen on 2 April 1801 Sir Hyde Parker, his view obscured by smoke, ordered a recall at about 1.30 in the afternoon. Horatio Nelson, blind in one eye, had the signal acknowledged but not repeated, and is said to have put a telescope to the blind eye and declared that he did not see it [9].",
+    "The story has an operational core. Parker is reported to have told his flag captain that he was making the signal for Nelson's sake, so that it could be used as cover for a withdrawal if one was needed. Rear-Admiral Graves repeated it where most ships could not see it and left Nelson's order for close action flying. Captain Riou, who could not see Nelson's ship, obeyed the recall and was killed as he withdrew [9]. What the episode shows is that visual signalling carried authority as well as information, and that its ambiguities could be exploited by commanders or prove fatal to those who lacked a line of sight."
+   ]
+  },
+  {
+   "heading": "From spyglass to prism binocular",
+   "blocks": [
+    "For most users the relevant instrument was hand-held, and hand-held telescopes are constrained by length, orientation of the image and steadiness. The Galilean form gives an upright image in a short tube but has a small field that shrinks quickly as power rises, so it survives in opera glasses and simple binoculars at low powers. The two-lens astronomical form has a wide field and higher usable power but inverts the image; additional erecting lenses cure this at the cost of a long tube. Early nineteenth-century twin telescopes of this second kind were awkward and difficult to manufacture [10].",
+    "Ignazio Porro's patent of 1854 used internal reflection in right-angled prisms to turn the image upright. In each prism the light is reflected twice, and a pair set at right angles to one another reverses the image both vertically and horizontally [10]. The folded path shortens the instrument, and the sideways displacement allows the objectives to stand further apart than the eyes, which increases the stereoscopic effect. The design was sound, but the glass was not. Ernst Abbe exhibited a prism telescope in 1873, and poor material prevented exploitation until he and Otto Schott had developed better crown glass by 1888. Carl Zeiss brought the modern prism binocular to market in 1894 [10]. Forty years thus separated the idea from the product.",
+    "Prisms and additional lenses introduce another cost: more surfaces. Untreated glass reflects about 4 per cent of the light at every boundary with air. An instrument with 16 such surfaces transmits only 0.96 raised to the power 16, or about 52 per cent. A single coating of magnesium fluoride, which lowers the loss to about 1.5 per cent, raises the figure to about 78.5 per cent [10]. The anti-reflection coating developed by Olexander Smakula at Zeiss in 1935 therefore made complex designs practicable, and its military value is evident, since the largest benefit appears at dusk [10].",
+    {
+     "table": {
+      "caption": "Exit pupil and light grasp of common binocular formats. Exit pupil is aperture divided by magnification [10]; light grasp is calculated relative to a 7 mm pupil",
+      "head": [
+       "Format",
+       "Magnification",
+       "Aperture (mm)",
+       "Exit pupil (mm)",
+       "Light grasp"
+      ],
+      "rows": [
+       [
+        "7 × 21",
+        "7",
+        "21",
+        "3.0",
+        "9"
+       ],
+       [
+        "8 × 30",
+        "8",
+        "30",
+        "3.8",
+        "18"
+       ],
+       [
+        "10 × 42",
+        "10",
+        "42",
+        "4.2",
+        "36"
+       ],
+       [
+        "7 × 50",
+        "7",
+        "50",
+        "7.1",
+        "51"
+       ]
+      ]
+     }
+    },
+    "The table explains a naval preference. A 7 × 50 delivers a beam about as wide as the pupil of a dark-adapted eye, roughly 7 millimetres, so that none of the collected light is wasted and small movements of the head do not lose the image [10]. In daylight, when the pupil contracts to about 3 millimetres, most of that light falls on the iris and a 7 × 21 appears just as bright. The specification of an optical instrument is thus partly a specification of its user."
+   ]
+  },
+  {
+   "heading": "Amateurs, cheap aperture and a wider public",
+   "blocks": [
+    "Popular interest in telescopes is old. Fontenelle's dialogues of 1686 on the plurality of worlds carried a Copernican universe into polite conversation, and the discoveries described in earlier chapters gradually made a decentred Earth part of general culture. Ownership of a capable instrument remained expensive, however, because the labour of figuring an objective was skilled and because refractors needed four optical surfaces and two kinds of glass. The Newtonian reflector needs one accurate surface. After silvering replaced speculum metal, an ordinary glass disc could be worked at home.",
+    "The institutional beginning in the United States can be dated exactly. On 17 August 1920 Russell W. Porter opened a class at Springfield, Vermont, for fifteen men and one woman. Most of the men were machinists, toolmakers and pattern makers at the Jones and Lamson Machine Company [11]. The composition of the group matters: these were people who already understood tolerances, abrasives and patient hand work, and the project translated an industrial skill into a scientific hobby. In 1925 Albert G. Ingalls of Scientific American visited the club's hilltop building, Stellafane, and published two articles based on Porter's material. The response was large enough to justify a regular department in the magazine [11]. Print turned a local class into a national movement, and annual conventions have continued with interruptions, notably during the Second World War [11].",
+    "John Dobson changed the economics a second time. A chemist by training and a monk of the Vedanta Society in San Francisco from 1944 until his expulsion in 1967, he built large reflectors from salvaged porthole glass, cardboard construction tubes, plywood and plastic pipe fittings [2]. The mechanical insight lay in the mounting. A conventional equatorial mount for a large tube is heavy and costly because it must turn smoothly about an inclined axis. Dobson used a plain altitude-azimuth box turning on pads whose friction was low enough to move at a touch and high enough to stay where it was left. The arrangement cannot track automatically or serve for long photographic exposures. For visual observers it removed the largest item of expense. A 24-inch telescope could be built for about 300 dollars [2].",
+    "With the San Francisco Sidewalk Astronomers, founded in 1968, Dobson placed such instruments on public pavements and invited passers-by to look [2]. The design was adopted commercially and is now standard for large amateur telescopes. The movement reversed the usual logic of access: instead of bringing the public to an observatory, it brought aperture to the public. It also had consequences for research, because people with large light grasp, good knowledge of the sky and no obligation to a programme continue to find comets, monitor variable stars and detect supernovae."
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "The best-known controversy concerns longitude. A popular account presents Harrison as a lone craftsman obstructed by astronomers, with Maskelyne as the villain. Recent historians reject the simplicity of the picture. Research on the Board of Longitude's papers, published in 2025 as a full history, argues that dealings with Harrison have dominated the subject to the point of distortion, and presents the Board as an early body for science policy that judged proposals and supported a wide range of work until its dissolution in 1828 [5]. The Commissioners had to decide whether a single superb watch, whose construction was not yet public, constituted a method that others could reproduce. That is a real question about what an innovation prize should reward. It does not follow that Harrison was fairly treated: he received a large part of the money only after long dispute and an intervention by Parliament in 1773 [1].",
+    "A second question is how much weight to give to dramatic anecdotes. The Nelson story rests on testimony written down after the event by people with reasons to polish it. The movement of ships and the fact that the recall was not repeated are well supported; the exact words and the gesture are less secure. The cautious course is to treat the anecdote as evidence of how the navy wished to remember initiative, and the signal log and manoeuvres as evidence of what was done [9].",
+    "A third debate concerns causation. It is tempting to write that the telescope produced accurate maps, national time and modern command. The record supports a weaker claim. States already wanted revenue surveys and secure navigation; clocks, printed tables, trigonometry and trained staff were equally necessary; and telescopic sights had been demonstrated for decades before anyone built an organisation able to exploit them. The delay between Gascoigne and Picard, and that between Porro and Zeiss, suggest that the limiting factor was often a complementary technology or an institution, not the optical idea.",
+    "Finally, there is a historical bias towards surviving objects. Brass theodolites and presentation telescopes are preserved in museums, while the computers who reduced the observations are harder to see. Among those who prepared the Nautical Almanac was Mary Edwards, one of the few women known in the work, who later trained other computers, including her daughters [12]. The accuracy of a ship's position depended on such people as directly as it did on the instrument maker."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Crosswires",
+   "def": "Fine threads placed in the focal plane of a telescope so that they appear superimposed on the scene and define a precise sighting axis."
+  },
+  {
+   "term": "Lunar distance",
+   "def": "The measured angle between the Moon and the Sun or a star, compared with tables to obtain the time at a reference meridian."
+  },
+  {
+   "term": "Mural arc",
+   "def": "A large graduated arc fixed to a wall in the plane of the meridian and fitted with a sight or telescope for measuring altitudes at transit."
+  },
+  {
+   "term": "Theodolite",
+   "def": "A surveying instrument with a telescope mounted on graduated horizontal and vertical circles for measuring angles."
+  },
+  {
+   "term": "Spherical excess",
+   "def": "The amount by which the angles of a triangle on a curved surface sum to more than 180 degrees, proportional to its area."
+  },
+  {
+   "term": "Triangulation",
+   "def": "The determination of positions by measuring angles in a network of triangles in which at least one side is known."
+  },
+  {
+   "term": "Porro prism",
+   "def": "A right-angled glass prism used in pairs to erect an inverted image by total internal reflection while folding the light path."
+  },
+  {
+   "term": "Exit pupil",
+   "def": "The width of the beam that leaves an eyepiece, equal to the aperture divided by the magnification."
+  },
+  {
+   "term": "Dobsonian",
+   "def": "A Newtonian reflector on a simple, low-cost altitude-azimuth mounting of the kind popularised by John Dobson."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why did the method of Jupiter's satellites succeed on land but not at sea?",
+   "a": "A telescope strong enough to show the satellites has too narrow a field to be held on Jupiter from a moving ship",
+   "wrong": [
+    "The satellites are visible only from continental latitudes",
+    "The eclipses occur at different instants for observers on ships",
+    "Marine telescopes were not made until the nineteenth century"
+   ],
+   "why": "Eclipses are simultaneous for all observers, so the principle was sound everywhere. The practical requirement was a steady telescope and time to wait."
+  },
+  {
+   "q": "Approximately what error in longitude results from an error of two arcminutes in a measured lunar distance?",
+   "a": "About one degree",
+   "wrong": [
+    "About two arcminutes",
+    "About one tenth of a degree",
+    "About fifteen degrees"
+   ],
+   "why": "The Moon moves roughly thirty times more slowly against the stars than the Earth rotates, so angular errors are multiplied by about thirty."
+  },
+  {
+   "q": "What did a telescope with crosswires add to surveying that magnification alone did not?",
+   "a": "A precisely defined line of sight that could be referred to a graduated circle",
+   "wrong": [
+    "Automatic correction for atmospheric refraction",
+    "A direct reading of the distance to the target",
+    "An upright image for the surveyor"
+   ],
+   "why": "The wires lie in the plane of the real image and define an axis. That made it possible to measure directions to a few arcseconds."
+  },
+  {
+   "q": "Why did Porro's prism design of 1854 not become a successful product until the 1890s?",
+   "a": "Optical glass of sufficient quality for the prisms was not available until Abbe and Schott's work",
+   "wrong": [
+    "The design produced an inverted image",
+    "Governments had restricted the sale of binoculars",
+    "Prisms could not be used without anti-reflection coatings"
+   ],
+   "why": "Abbe's demonstration of 1873 was limited by poor glass. Better crown glass came by 1888 and Zeiss began sales in 1894."
+  }
+ ],
+ "discussion": [
+  "Should a prize for solving a practical problem reward the first device that works, or only a method that others can reproduce at reasonable cost?",
+  "Which of the applications in this chapter would have developed without telescopes, and how much later or less effectively?",
+  "Does the prime meridian's origin in the axis of one British telescope matter now that it is defined by satellites?"
+ ],
+ "sources": [
+  {
+   "title": "History of longitude",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_longitude"
+  },
+  {
+   "title": "John Dobson (amateur astronomer)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/John_Dobson_(amateur_astronomer)"
+  },
+  {
+   "title": "A (not so) brief history of lunar distances: Lunar longitude determination at sea before the chronometer (R. de Grijs, 2020)",
+   "publisher": "arXiv",
+   "url": "https://arxiv.org/pdf/2007.14504"
+  },
+  {
+   "title": "Royal Observatory, Greenwich",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Royal_Observatory,_Greenwich"
+  },
+  {
+   "title": "Book Spotlight: The Board of Longitude",
+   "publisher": "American Institute of Physics",
+   "url": "https://www.aip.org/history/book-spotlight-the-board-of-longitude"
+  },
+  {
+   "title": "Ramsden surveying instruments",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ramsden_theodolite"
+  },
+  {
+   "title": "Jean Picard",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jean_Picard"
+  },
+  {
+   "title": "Semaphore telegraph",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Semaphore_telegraph"
+  },
+  {
+   "title": "Battle of Copenhagen (1801)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Copenhagen_(1801)"
+  },
+  {
+   "title": "Binoculars",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Binoculars"
+  },
+  {
+   "title": "A Brief History of Stellafane",
+   "publisher": "Springfield Telescope Makers",
+   "url": "https://stellafane.org/history/early/brief-history.html"
+  },
+  {
+   "title": "How did astronomers including Nevil Maskelyne, fifth Astronomer Royal, help solve the longitude problem?",
+   "publisher": "Royal Museums Greenwich",
+   "url": "https://www.rmg.co.uk/stories/topics/longitude-found-nevil-maskelyne-lunar-method"
+  }
+ ]
+}

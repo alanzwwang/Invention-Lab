@@ -1,0 +1,331 @@
+{
+ "n": 4,
+ "title": "From Spyglass to Scientific Instrument: Galileo's Telescopes and the Argument of the Sidereus Nuncius",
+ "when": "1609 – 1610",
+ "abstract": "Between the summer of 1609 and March 1610 Galileo Galilei raised the magnification of the Dutch spyglass from three to about twenty and used it to argue for conclusions about the Moon, the stars and Jupiter. This chapter treats those months as a problem in instrument development and in evidence. Measurements of the two surviving telescopes show long, weak objectives stopped down to small apertures, with a resolution limited by diffraction and a field of view smaller than the Moon. The lunar mountain calculation, the star counts and the sixty-odd records of Jupiter's satellites are examined quantitatively, using Galileo's own text and a recent statistical reanalysis that recovers the satellites' periods to within a fraction of one per cent. The chapter then considers how unfamiliar observations gained acceptance, what patronage contributed, and what historians still dispute: whether Galileo possessed an optical theory, when he recognised that the satellites were in orbit, and how his work relates to that of Harriot and Marius.",
+ "sections": [
+  {
+   "heading": "Padua, Venice and the first instruments",
+   "blocks": [
+    "In 1609 Galileo was 45 years old and had been professor of mathematics at Padua, in the territory of the Venetian Republic, since 1592. His own account of the beginning is given in the Sidereus Nuncius. A report reached him that a Dutchman had made an instrument that brought distant objects near. It was confirmed a few days later in a letter from Paris by Jacques Badovere, and he then worked out the principle \"through deep study of the theory of Refraction\" [1]. His first instrument was a tube of lead with two lenses, each flat on one side, the other side being convex in one and concave in the other. It brought objects to one-third of their distance [1].",
+    "The account is accurate in outline but designed to impress. Paolo Sarpi, a close acquaintance and adviser to the Venetian government, had known of the Dutch device since November 1608 and informed Galileo of it [3, 4]. The three-power version could be assembled from shop lenses by anyone who had heard that two were needed. What distinguishes Galileo from other makers is the next step. By late August 1609 he had an instrument of eight or nine power, and by the end of the autumn one of about twenty [2, 3].",
+    "The nine-power instrument was presented to the authorities in Venice towards the end of August. It was a commercial and political transaction as well as a demonstration. Galileo offered the government rights over the manufacture of his telescopes. The Senate confirmed his professorship for life and voted a large increase in salary, roughly a doubling [3, 4]. The exclusive right was of doubtful value, since the device was not his invention and spyglasses were already on general sale, and the promised increase was afterwards restricted [3]. A disappointment on both sides helps to explain why, within a year, he was looking for a post elsewhere.",
+    "The episode follows the pattern seen in The Hague in the previous year. A government was attracted by a military advantage, wished to have exclusive control, and found that exclusivity could not be bought. There was one important difference. Lipperhey offered an object that others could imitate at once. Galileo's advantage lay in his ability to make a better object, and this could not be copied by inspection. For more than a year very few other makers produced lenses good enough to show what he reported."
+   ]
+  },
+  {
+   "heading": "Engineering the instrument: what the surviving telescopes show",
+   "blocks": [
+    "Two complete telescopes attributed to Galileo are preserved in the Museo Galileo in Florence, and both have been measured with modern methods. They are the best evidence for his practice, better than his published words, which gave readers no dimensions and stated that a good telescope was required without saying how to make one [5, 6, 7].",
+    {
+     "table": {
+      "caption": "The two telescopes attributed to Galileo in the Museo Galileo, Florence [5, 6, 7]",
+      "head": [
+       "Property",
+       "Inventory 2427",
+       "Inventory 2428"
+      ],
+      "rows": [
+       [
+        "Approximate magnification",
+        "14",
+        "21"
+       ],
+       [
+        "Objective focal length (mm)",
+        "1,330",
+        "980"
+       ],
+       [
+        "Eyepiece focal length (mm)",
+        "−94",
+        "−47.5 (nineteenth-century replacement)"
+       ],
+       [
+        "Objective diameter (mm)",
+        "51",
+        "37"
+       ],
+       [
+        "Working aperture (mm)",
+        "26",
+        "15–16"
+       ],
+       [
+        "Tube length (mm)",
+        "1,273",
+        "927"
+       ],
+       [
+        "Field of view (arcminutes)",
+        "about 15",
+        "about 15"
+       ]
+      ]
+     }
+    },
+    "The magnification can be checked from the focal lengths: 1,330 / 94 = 14.1 and 980 / 47.5 = 20.6. The powers of the lenses are equally instructive. The objective of the second instrument has a power of 1 / 0.98 ≈ 1.0 dioptre, a weak spectacle lens. The eyepiece has a power of 1 / 0.0475 ≈ 21 dioptres, about four times as strong as the strongest lens in the normal stock of a spectacle-maker [5]. The difficulty therefore lay at both ends of the tube, but for different reasons. The eyepiece needed a curve that no customer had ever ordered. The objective had an ordinary curve that had to be executed with extraordinary regularity, because its errors were enlarged twenty times.",
+    "A comparison of the third and fourth rows with the fifth shows the principal remedy. In both cases a large lens is covered by a ring that leaves only the centre open. In the second telescope the open area is (15 / 37)² ≈ 16 per cent of the whole. Optical tests of the 37-millimetre objective show strong defects over the full diameter and good performance over the part that was used [5]. In a letter of January 1610 Galileo recommended covering part of the lens, and even making the opening oval, which would compensate for a surface with unequal curvature in two directions [5]. In December 1610 Christoph Clavius wrote from Rome to ask why such large lenses were used if most of the glass was hidden. Galileo's reply mentioned grinding and field of view but did not state plainly that the ring was the key to a sharp image [5]. He was protecting a trade advantage.",
+    "He also devised a procedure for measuring magnification. Two circles or squares, one having twenty times the diameter of the other, are fixed to a wall. The observer looks at the smaller through the telescope with one eye and at the larger directly with the other. If they appear equal, the magnification is twenty [1]. The method needs no knowledge of focal lengths and incidentally tests the sharpness of the image. An observer could thus state the power of an instrument in a way that a distant correspondent could repeat."
+   ]
+  },
+  {
+   "heading": "Resolution, light and field: performance limits",
+   "blocks": [
+    "What could such a telescope show? Three quantities matter. The first is the finest detail that the aperture allows, given by the Rayleigh criterion of nineteenth-century optics.",
+    {
+     "eq": "θ = 1.22 λ / D",
+     "where": "θ is the smallest resolvable angle in radians, λ the wavelength and D the working aperture"
+    },
+    "With green light of 550 nanometres and an aperture of 15 millimetres, θ = 1.22 × 5.5 × 10⁻⁷ / 0.015 = 4.5 × 10⁻⁵ radian, or about 9 arcseconds. An eye that resolves one arcminute, aided by a magnification of 20.6, could in principle separate details of 60 / 20.6 ≈ 3 arcseconds. The aperture and not the magnification was therefore the limit. The result agrees with the observations. Stillman Drake concluded that Galileo could separate satellites about 10 arcseconds apart, and a more recent analysis by Enrico Bernieri gives a practical figure of nearly 20 arcseconds for two satellites and about 50 for a satellite close to the bright planet [8].",
+    "The second quantity is light. A star is a point, and its apparent brightness in a telescope increases with the area of the aperture. Compared with a pupil of 7 millimetres, an opening of 15 millimetres collects (15 / 7)² ≈ 4.6 times as much light, a gain of 1.7 magnitudes. An opening of 26 millimetres gives (26 / 7)² ≈ 13.8, a gain of 2.8 or 2.9 magnitudes. Yet the faintest stars that can be identified in Galileo's drawing of the Pleiades are of about ninth magnitude, about three magnitudes beyond the usual naked-eye limit [8]. This suggests that he removed or enlarged the ring when looking for faint stars. Magnification helped as well. The bundle of light leaving the eyepiece was only 15 / 20.6 ≈ 0.7 millimetre wide, which darkened the background of the sky by a factor of about (7 / 0.73)² ≈ 90 while leaving the point image of a star concentrated.",
+    "The third quantity is the field. In a convex-concave telescope of high power the field is governed by the pupil of the observer's eye, because the emerging bundles diverge. Calculations for the 21-power telescope give about 10 arcminutes by day, with a pupil of 3 millimetres, and about 20 at night with a pupil of 7 [5]. The full Moon is 30 arcminutes across, so at most a quarter or so of its area could be seen at once [2]. Observations made with a modern replica confirm that finding and holding an object was laborious, that the sky drifted through the field quickly, and that a firm mounting was essential [8]. Galileo's drawings of large star groups are distorted in a way that would be expected if they had been pieced together from many small views [8]."
+   ]
+  },
+  {
+   "heading": "The Moon: a geometrical argument from light and shadow",
+   "blocks": [
+    "Galileo followed the Moon through its phases from 30 November to about 17 December 1609 [8]. The traditional natural philosophy taught that celestial bodies were perfectly smooth, and most medieval commentators explained the dark spots as differences in density [12]. The new evidence consisted of changing patterns. The boundary between light and dark was jagged. Bright points appeared inside the dark part and in the course of hours grew and joined the lit region. Small dark areas had their shadow always on the side nearest the Sun, and these shadows shortened as the Sun rose above them [1, 12].",
+    "The inference does not depend on the eye's impression of relief. It rests on an analogy with sunrise in a mountainous district, and it makes predictions that can be tested night after night: the shadows must have the right direction and must change length in the right sense. The step from spots to mountains is a change in what counts as an explanation. The same law of illumination is assumed to hold above and below the Moon's orbit.",
+    "Galileo then calculated a height. Suppose that a summit is seen lit at a distance d inside the dark part. The ray that touches the surface at the terminator and passes on to the summit forms a right angle with the radius R, so that the height h satisfies the theorem of Pythagoras.",
+    {
+     "eq": "h = √(R² + d²) − R ≈ d² / 2R",
+     "where": "h is the height of the summit, R the radius of the Moon and d the distance of the lit point from the terminator"
+    },
+    "He had found cases in which d exceeded one-twentieth of the Moon's diameter. With a diameter of 2,000 Italian miles, R = 1,000 and d = 100. The square root of 1,010,000 is 1,004.99, and the height is \"more than 4 Italian miles\" [1]. In fact it is very nearly 5; Galileo rounded down. With the modern lunar radius of 1,737 kilometres the same proportions give 8.7 kilometres, which is too high for typical lunar mountains, though of the right order.",
+    "The approximate form shows where the uncertainty lies. The height depends on the square of d, so that an error of 10 per cent in estimating the distance produces an error of about 20 per cent in the result. A peak 5 kilometres high would first catch the light at d = √(2 × 1,737 × 5) ≈ 132 kilometres, or 3.8 per cent of the diameter. The difference between 3.8 and 5 per cent was at the limit of what could be judged by eye across a boundary that is itself irregular. Galileo also asserted that no mountain on Earth reached even one mile in perpendicular height [1], a serious underestimate that was common in his day. The rhetorical point, that the Moon is rougher than the Earth, thus depended on an error about the Earth more than on an error about the Moon.",
+    "He added an explanation of the faint light on the dark part of the crescent Moon as sunlight reflected from the Earth [1]. The argument placed the Earth among the bodies that shine by reflected light, and so weakened the distinction between it and the planets."
+   ]
+  },
+  {
+   "heading": "Fixed stars, the Milky Way and the problem of apparent size",
+   "blocks": [
+    "The telescope affected stars and planets differently. Planets appeared as small round discs. Stars grew brighter but hardly larger. Galileo explained that to the naked eye a star is surrounded by \"adventitious\" rays that inflate its size, and that the telescope strips these away before it magnifies the remainder [1]. He was right that the naked-eye disc is spurious. The remaining telescopic disc is also spurious, produced by diffraction and by defects in the lenses, but this was not understood until much later.",
+    "The remark touches on the strongest contemporary argument against Copernicus. Tycho Brahe had calculated that stars at Copernican distances must be immense, because he took their apparent diameters to be one or two arcminutes. If those diameters were an illusion, the calculation lost its premise. The Sidereus Nuncius did not draw this conclusion explicitly, and seventeenth-century opponents continued to use telescopic star discs in a revised form of the objection.",
+    "On the number of stars Galileo gave two samples. To the nine well-known stars in the Belt and Sword of Orion he added eighty. Around the six stars usually visible in the Pleiades he noted more than forty and plotted thirty-six in all, according to the caption of the figure, or thirty-five according to a modern count [1, 11]. He had intended to draw the whole of Orion but gave up, overwhelmed by more than 500 new stars within one or two degrees [1]. A recent comparison with modern positions found an unambiguous counterpart for almost every star in the Pleiades drawing, whereas the drawings of the Orion region and the cluster Praesepe are considerably less faithful [8].",
+    "He then stated that the Milky Way was \"nothing else but a mass of innumerable stars planted together in clusters\" [1], and that the patches called nebulous by earlier astronomers were groups of small stars. The first statement was correct and settled an ancient dispute for those who could repeat the observation. The second was an extrapolation from a few cases, chiefly the head of Orion and Praesepe. It proved to be true for many nebulae and false for others, and the question whether every nebula would resolve into stars with a sufficiently powerful telescope remained open into the second half of the nineteenth century."
+   ]
+  },
+  {
+   "heading": "Jupiter: from three stars to a system",
+   "blocks": [
+    "On 7 January 1610, with Jupiter not long past opposition and conspicuous in the evening sky, Galileo noticed three small bright stars in a line with the planet, two to the east and one to the west [1, 9]. On the following night all three were to the west. His first thought was that Jupiter was moving in the wrong direction. Clouds prevented observation on 9 January, and on the 10th only two were visible, both to the east. As the planet could not have moved back and forth in this way, he transferred the motion to the stars. Four were seen together for the first time on 13 January [1, 10].",
+    "The reasoning is a clear example of how a hypothesis is replaced. The initial assumption, that these were background stars, accounted for the first night. It required an anomaly in Jupiter's motion on the second. It failed on 10 January, because the change of sign could not be reconciled with any smooth path. What made the inference possible was a series of dated records with estimated angular distances, and the resolution to continue. He made over sixty dated sketches up to early March, working while the book was already being printed [8].",
+    {
+     "table": {
+      "caption": "The four satellites: periods recovered from Galileo's 1610 records compared with modern values, and calculated maximum separation from Jupiter for a planetary disc of 45 arcseconds [8, 10]",
+      "head": [
+       "Satellite",
+       "Period from 1610 data (days)",
+       "Modern period (days)",
+       "Mean orbital radius (km)",
+       "Maximum separation (arcminutes)"
+      ],
+      "rows": [
+       [
+        "Io",
+        "1.773 ± 0.002",
+        "1.769",
+        "421,800",
+        "2.2"
+       ],
+       [
+        "Europa",
+        "3.555 ± 0.005",
+        "3.551",
+        "671,100",
+        "3.5"
+       ],
+       [
+        "Ganymede",
+        "7.118 ± 0.009",
+        "7.155",
+        "1,070,400",
+        "5.6"
+       ],
+       [
+        "Callisto",
+        "16.67 ± 0.04",
+        "16.689",
+        "1,882,700",
+        "9.9"
+       ]
+      ]
+     }
+    },
+    "In 1610 Galileo said that lack of time had prevented him from determining the periods, although he observed that the inner satellites moved fastest and guessed that the outermost took about half a month. By 1612 he had printed values for all four: about 1 day 18.5 hours, 3 days 13.3 hours, 7 days 4 hours and 16 days 18 hours, each within a few hours of the modern figure [1]. The figures in the table come from a statistical fit made by Andrea Longhin more than four centuries later. They agree with modern values to half a per cent or better [8]. That the information was present in the sketches is a strong demonstration that they record real observations of real objects. It also shows that the difficulty in 1610 lay in the identification of the satellites, which look alike, and not in the quality of the data.",
+    "Accurate periods had a practical attraction. If the positions of the satellites could be predicted, their eclipses and alignments would serve as a clock visible at the same moment from every place where Jupiter could be seen, and comparison with local time would give longitude. Galileo pursued the idea, but the required tables were not good enough for almost two centuries, and the small field of the telescope made the method unworkable on a moving ship [9].",
+    "The same study brings out the errors. The angular distances are too large by a factor of roughly 1.4 to 1.5, mainly because Galileo took the disc of Jupiter as his unit and assumed it to be one arcminute, whereas it was between 38 and 45 arcseconds. About 33 appearances of satellites that ought to have been visible were not recorded, most of them close to the planet, where glare hid them. Io was missed 17 times [8].",
+    "The system obeys the relation between period and distance that Kepler would announce for the planets in 1619.",
+    {
+     "eq": "(T₂ / T₁)² = (a₂ / a₁)³",
+     "where": "T₁ and T₂ are the orbital periods of two bodies around the same centre and a₁ and a₂ their mean orbital radii"
+    },
+    "For Callisto and Io the ratio of periods is 16.689 / 1.769 = 9.434, and raising this to the power two-thirds gives 4.46. The ratio of the radii is 1,882,700 / 421,800 = 4.46. Nobody could have made this comparison in 1610, but the satellites later provided a valuable independent test of the law and, through Newton, of the claim that a single kind of force acts throughout the solar system."
+   ]
+  },
+  {
+   "heading": "Publication, patronage and the making of credibility",
+   "blocks": [
+    "The Sidereus Nuncius was published in Venice on 13 March 1610, just over nine weeks after the first observation of the satellites [11]. It contained more than seventy drawings and diagrams, was written in Latin for an international readership, and reported results without an elaborate theoretical framework. The haste was deliberate. Galileo understood that others possessed telescopes and that an unpublished discovery could be lost.",
+    "The satellites were named for the Medici. He first proposed a name honouring Cosimo II alone, and on the advice of the court adopted \"Medicean Stars\", which matched the four brothers of the ruling house [9, 11]. The dedication belonged to a negotiation. By the summer he had resigned from Padua and become mathematician and philosopher to the Grand Duke of Tuscany, with a chair at Pisa that carried no obligation to teach [3]. The title of philosopher mattered to him. A mathematician was expected to calculate appearances; a philosopher could claim to say what the heavens were made of.",
+    "The new position did not make the claims true, but it supplied means to have them tested. The Medici court paid for telescopes that were sent to other European courts [11]. This was a solution to a difficult problem. Most people who tried to see the satellites with ordinary spyglasses failed, and their failure could be read as evidence against the discovery. Martin Horký, the secretary of the Bologna astronomer Giovanni Antonio Magini, published a pamphlet attributing the new objects to bad lenses and ambition [11]. Such a criticism was not foolish. A device made of two irregular lenses does produce ghosts and coloured fringes, and no theory was available to show which features of the image should be trusted.",
+    "Acceptance came in stages. Johannes Kepler supported Galileo in an open letter of April 1610 before he had seen the satellites himself, relying on the coherence of the report, and in August, once he had access to an adequate instrument, he published a confirmation [11]. The Jesuit mathematicians in Rome, whose first attempts with their own telescopes had little success, obtained better ones and by the end of the year were corresponding with Galileo about details [5]. By the spring of 1611 the existence of the satellites was no longer seriously disputed by competent observers. On 14 April of that year, at a banquet given for Galileo in Rome by Federico Cesi, founder of the Accademia dei Lincei, the word telescope was introduced; it is credited to the Greek scholar Giovanni Demisiani [4].",
+    "Several features of the case recur in later episodes. The result was checked by independent observers with independent instruments. The objects behaved in a regular manner that no defect of a lens could imitate, since a ghost image would not revolve about Jupiter in 1.77 days. And the same instrument could be tested on terrestrial objects, where its reports could be verified by walking to the place."
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "The most technical dispute concerns Galileo's knowledge of optics. He claimed to have used the theory of refraction. Many historians have doubted this, because he never published such a theory and because the sine law was unknown to him. On the usual view he found by systematic trial that weaker objectives gave higher magnification, and had suitable lenses made or made them himself. Yaakov Zik and Giora Hon argue that this cannot be the whole account. They point out that the instrument shown in Venice was about 60 centimetres long and magnified nine times, which requires an eyepiece of roughly 14 dioptres. A maker who had varied only the objective, using eyepieces from the shop, would have arrived at a tube of about 1.6 metres. They infer that he understood the separate roles of the two lenses [5]. Their opponents may reply that trial could include eyepieces as well. The absence of any written theory from a man who was seldom reticent about his achievements remains difficult to explain, unless one accepts that he was deliberately guarding it.",
+    "A second question is when Galileo realised that the satellites orbit Jupiter. The printed text says that he decided on 11 January that three stars were moving about the planet \"as Venus and Mercury round the Sun\" [1]. Modern accounts based on the manuscripts usually place the full conclusion on or about 15 January [9, 10]. The difference is small but instructive, because a published narrative of discovery is a reconstruction in which hesitation tends to be shortened. The comparison with Venus and Mercury is remarkable in itself, since it takes for granted an arrangement held by Copernicans and Tychonians but not by Ptolemy.",
+    "Thirdly, there is the question of priority. Thomas Harriot had drawn the Moon some four months before Galileo but published nothing [12]. Simon Marius stated in 1614 that he had seen the satellites at about the same time. His first dated record, 29 December 1609 in the Julian calendar, corresponds to 8 January 1610 in the Gregorian, one day after Galileo's [10]. Galileo later accused him of plagiarism, but independent discovery is now widely accepted. Marius published the names Io, Europa, Ganymede and Callisto, on a suggestion from Kepler, and these prevailed only much later [9, 10].",
+    "Finally, there is the question of what the discoveries proved. The satellites showed that a body could be a centre of revolution without being the centre of the universe. They also answered those who thought that the Earth could not move without losing the Moon, since Jupiter, which moved in every system, kept four; Galileo called this a \"notable and splendid argument\" [1]. They did not show that the Earth moves. Every observation in the Sidereus Nuncius was compatible with the system of Tycho Brahe. Galileo's Copernican sympathies are evident in the book, but he presented the satellites as an answer to a scruple and not as a demonstration. The evidence that would exclude Ptolemy, the phases of Venus, was obtained only after the book had been published.",
+    "The achievement can therefore be stated without exaggeration. Galileo did not invent the telescope, was not the first to look at the sky with one, and did not prove the motion of the Earth. He was the first to convert a commercial novelty into an instrument with a known magnification, a controlled aperture and a stated method of measurement, to use it for sustained series of observations, and to put the results before the public in a form that others could check. The physical limits he encountered, a tiny field, coloured fringes and a small usable aperture, defined the programme of telescope makers for the rest of the century."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Dioptre",
+   "def": "The unit of lens power, equal to the reciprocal of the focal length in metres; it is negative for a diverging lens."
+  },
+  {
+   "term": "Working aperture",
+   "def": "The part of an objective actually left open to light when its outer zone is covered by a ring."
+  },
+  {
+   "term": "Rayleigh criterion",
+   "def": "A conventional measure of the finest detail that diffraction allows an aperture of given size to resolve."
+  },
+  {
+   "term": "Opposition",
+   "def": "The position of an outer planet when it lies opposite the Sun in the sky, at its brightest and nearest to the Earth."
+  },
+  {
+   "term": "Elongation",
+   "def": "The angular distance of one body from another, here of a satellite from Jupiter."
+  },
+  {
+   "term": "Earthshine",
+   "def": "Sunlight reflected from the Earth that faintly illuminates the dark part of the Moon."
+  },
+  {
+   "term": "Medicean Stars",
+   "def": "Galileo's name for the four large satellites of Jupiter, given in honour of the ruling family of Tuscany."
+  },
+  {
+   "term": "Exit pupil",
+   "def": "The narrow bundle of light leaving an eyepiece, whose width equals the aperture divided by the magnification."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why did Galileo cover most of the area of his objectives?",
+   "a": "Only the central zone was regular enough to give a sharp image",
+   "wrong": [
+    "To reduce the weight of the tube",
+    "To increase the magnification",
+    "To protect the eye from starlight"
+   ],
+   "why": "Tests of the 37-millimetre objective show strong defects over the full width and good performance over the central 15 or 16 millimetres."
+  },
+  {
+   "q": "In the lunar mountain calculation, how does the result change if the distance from the terminator is overestimated by 10 per cent?",
+   "a": "The height is overestimated by about 20 per cent",
+   "wrong": [
+    "The height is overestimated by about 5 per cent",
+    "The height is underestimated by about 10 per cent",
+    "The height does not change"
+   ],
+   "why": "For small distances h ≈ d² / 2R, so the height varies as the square of the measured distance."
+  },
+  {
+   "q": "What did the modern statistical fit to the 1610 sketches show?",
+   "a": "The four satellites' periods can be recovered to half a per cent or better",
+   "wrong": [
+    "The sketches were drawn from tables and not from observation",
+    "The angular distances were systematically too small",
+    "Only two satellites were ever recorded"
+   ],
+   "why": "The sketches contain precise timing information, although the angular scale is too large by a factor of roughly 1.4 to 1.5."
+  },
+  {
+   "q": "What did the satellites of Jupiter establish about the arrangement of the planets?",
+   "a": "That there is a centre of revolution other than the Earth, which removed an objection to Copernicus without proving that he was right",
+   "wrong": [
+    "That the Earth moves round the Sun",
+    "That Tycho Brahe's system was impossible",
+    "That Jupiter does not move"
+   ],
+   "why": "The observations were compatible with both the Copernican and the Tychonic systems."
+  }
+ ],
+ "discussion": [
+  "If most contemporaries with ordinary spyglasses could not see the satellites, when did it become reasonable to believe the report?",
+  "Galileo withheld details of his lenses while claiming that others could verify his results. Is there a point at which protecting a technique conflicts with scientific publication?",
+  "How far did court patronage merely reward the discoveries, and how far did it help to establish them as facts?"
+ ],
+ "sources": [
+  {
+   "title": "The Sidereal Messenger of Galileo Galilei (trans. E. S. Carlos)",
+   "publisher": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/46036"
+  },
+  {
+   "title": "The Telescope",
+   "publisher": "The Galileo Project, Rice University",
+   "url": "https://galileo.library.rice.edu/sci/instruments/telescope.html"
+  },
+  {
+   "title": "Galileo Galilei: biography",
+   "publisher": "MacTutor History of Mathematics Archive, University of St Andrews",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Galileo/"
+  },
+  {
+   "title": "History of the telescope",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_the_telescope"
+  },
+  {
+   "title": "Galileo's Knowledge of Optics and the Functioning of the Telescope (Y. Zik and G. Hon)",
+   "publisher": "arXiv",
+   "url": "https://arxiv.org/pdf/1307.4963v3"
+  },
+  {
+   "title": "Galileo's telescope (Inv. 2428)",
+   "publisher": "Museo Galileo, Florence",
+   "url": "https://catalogue.museogalileo.it/object/GalileosTelescope_n01.html"
+  },
+  {
+   "title": "Galileo's telescope (Inv. 2427)",
+   "publisher": "Museo Galileo, Florence",
+   "url": "https://catalogue.museogalileo.it/object/GalileosTelescope.html"
+  },
+  {
+   "title": "A quantitative analysis of Galilei's observations of Jupiter satellites from the Sidereus Nuncius (A. Longhin, 2025)",
+   "publisher": "arXiv",
+   "url": "https://arxiv.org/html/2503.12543v3"
+  },
+  {
+   "title": "Satellites of Jupiter",
+   "publisher": "The Galileo Project, Rice University",
+   "url": "https://galileo.library.rice.edu/sci/observations/jupiter_satellites.html"
+  },
+  {
+   "title": "Galilean moons",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Galilean_moons"
+  },
+  {
+   "title": "Sidereus Nuncius",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sidereus_Nuncius"
+  },
+  {
+   "title": "The Moon",
+   "publisher": "The Galileo Project, Rice University",
+   "url": "https://galileo.library.rice.edu/sci/observations/moon.html"
+  }
+ ]
+}
