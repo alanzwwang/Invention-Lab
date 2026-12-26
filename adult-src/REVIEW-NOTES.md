@@ -34,6 +34,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - railways 06: Robert Stephenson & Co partners leave out Michael Longridge; Locomotion called original (a 2023 study doubts any 1825 component survives); only one 1828 explosion killed its driver; cast-iron rails covered about a third of the line, not 4 miles.
 - railways 07: the 1831 account blames Sans Pareil's stop on its pump and melted plug, not a cracked cylinder; overweight by about 560-616 lb, not 300.
 - railways 08: Booth dates Rocket's Chat Moss crossing 1 January 1830, not 28 December 1829.
+- steam-engine (chapters 13-16, find the exact place): Nasmyth's steam-hammer patent dated 9 December 1842, as on Wikipedia; his memoir says June 1842.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -96,3 +97,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - railways 07: Rocket's heating surface (118-138 sq ft).
 - railways 08: line cost (637,000 or 820,000 pounds); 3d transshipment cost is illustrative.
 - railways 05-08: fuel values in worked examples are assumed; Wikipedia pages read as summaries.
+- steam-engine 13: Nuffield PDF link (Allen) sometimes times out; estimates of steam horsepower in 1800 conflict (10,000 to 35,000); Kanefsky's printed 1830 total does not match its parts.
+- steam-engine 14: Charlotte Dundas trial (1802 or 1803); the Savannah's engine use.
+- steam-engine 15: Sultana deaths 1,100 to 1,547; 1833 Act's daily limit for ages 9-12 given as 8 or 9 hours; safety-table averages are the writer's own: recompute.
+- steam-engine 16: efficiencies recalculated by the writer from Thomson's 1849 data: recompute.

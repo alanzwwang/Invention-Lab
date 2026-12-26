@@ -1,0 +1,365 @@
+{
+ "n": 16,
+ "title": "From Engine Practice to Thermodynamics: Carnot, Joule, Clausius and Thomson",
+ "when": "1824 – 1860s",
+ "abstract": "For more than a century engineers built and improved steam engines without any general theory of what heat was or how much work it could yield. This chapter follows the construction of that theory between Sadi Carnot's Reflections of 1824 and Rudolf Clausius's definition of entropy in 1865. It sets out Carnot's argument for a limit that depends on temperature alone, and explains why the argument survived although it was first stated in terms of a conserved fluid of heat. It reconstructs James Joule's paddle-wheel experiment from his published figures, and shows how Clausius and William Thomson reconciled the convertibility of heat with Carnot's principle. Thomson's survey of working engines, published in 1849, is recalculated in modern terms and compared with twentieth-century power stations. The chapter then considers the disputes over priority, the role of the steam engine in the origin of the science, and the limits of the ideal efficiency as a guide to practice. It closes with the units that commemorate the participants.",
+ "sections": [
+  {
+   "heading": "Practice without a theory",
+   "blocks": [
+    "By 1820 the steam engine had been in commercial use for more than a hundred years. It had acquired a separate condenser, expansive working, high pressure and compound cylinders. None of these improvements had been deduced from a science of heat, for no science existed that could connect the heat supplied to an engine with the work obtained from it. Sadi Carnot, a French military engineer, opened his book of 1824 with this contrast. Machines driven by falling water, wind or muscle could be studied to their smallest details by the established theory of mechanics. For heat engines, he wrote, a similar theory was evidently needed, and attempts to improve them were still directed almost by chance [1].",
+    "This does not mean that engineers worked blindly. John Smeaton doubled the efficiency of the Newcomen engine by changing one dimension at a time, and Watt's circle devised the indicator diagram, in which the work of a stroke appears as an area on paper [8]. Joseph Black and Watt had studied the latent heat of steam, and tables relating its pressure to its temperature were available well before 1824 [3]. What was missing was a standard of comparison. An engineer could say that one engine burned less coal than another for the same work. Nobody could say how far the better engine still fell short of what was possible, or whether any limit existed.",
+    "The prevailing account of heat gave little help. Many authorities regarded it as a weightless and indestructible fluid, called caloric, which flowed from hot bodies to cold ones. The account was not foolish. It explained calorimetry, in which the heat lost by one body reappears in another, and it could be stretched to cover much else. Benjamin Thompson, Count Rumford, had shown in 1798 that boring a cannon produced heat for as long as the boring continued, which suggested that heat was a kind of motion. Yet the friction experiments could still be interpreted within the caloric theory, for instance by supposing that the fluid was extremely abundant in all bodies, and many investigators used whichever conception suited the problem in hand [8].",
+    "The history that follows has two threads. One concerns the conditions under which heat can do work, and begins with Carnot. The other concerns the quantity of heat that corresponds to a quantity of work, and is associated above all with James Joule. For some years the two appeared to contradict each other. The science of thermodynamics came into being when they were shown to be compatible."
+   ]
+  },
+  {
+   "heading": "Carnot's question and his answer",
+   "blocks": [
+    "Carnot published his Reflections on the Motive Power of Fire in June 1824, at the age of 28, and paid for the printing of 600 copies himself [2]. The question he asked was general. Is the motive power of heat unbounded, or do the possible improvements of the steam engine have a limit that no means whatever can pass? And would some other substance, such as air, serve better than steam? To answer, he set aside valves, beams and boilers and considered only what every heat engine must do [1].",
+    "His first conclusion was that heat alone is not sufficient. In a working steam engine heat passes from the furnace to the boiler, is carried by the steam into the cylinder, and ends in the cold water of the condenser. The production of power accompanies this passage from a warm body to a cold one. If everything around us were as hot as the furnace, the steam could not be condensed and the heat would be useless. Conversely, wherever a difference of temperature exists, power can in principle be produced from it. An engine without a condenser is no exception, since the atmosphere performs the office of a vast cold body [1].",
+    "His second conclusion concerned waste. Whenever heat passes directly from a hot body to a colder one without causing a change of volume, an opportunity to produce work is lost. The best engine must therefore avoid all contact between bodies at appreciably different temperatures. Carnot described an ideal cycle that meets the condition. The working substance expands while in contact with the hot body, continues to expand in isolation until its temperature falls to that of the cold body, is compressed in contact with the cold body, and is finally compressed in isolation until it regains the first temperature. Every step can be performed in the opposite direction, so that the engine, driven backwards, carries heat from cold to hot [2].",
+    "This reversibility supplies the proof. Suppose that some engine were better than the reversible one and obtained more work from the same heat between the same two temperatures. Part of its work could drive the reversible engine backwards, restoring the heat to the hot body, and the rest would remain as a clear gain. The combination would produce work without end and without any expenditure, which Carnot regarded as contrary to the laws of mechanics. No engine can therefore surpass the reversible one, and all reversible engines between the same temperatures are equal. The motive power of heat depends on the temperatures and not on the agent employed [2].",
+    "Carnot compared the process with a waterfall, whose power depends on the quantity of water and on the height through which it descends. Heat likewise has what he called the height of its fall, namely the difference of temperature. He was careful about the limits of the comparison. He stated that he did not know whether a fall of heat from 100 to 50 degrees yields more or less than an equal fall from 50 to zero [1]. The question was a good one. The modern answer is that the lower fall yields more, and the reason was not understood until temperature itself had been redefined."
+   ]
+  },
+  {
+   "heading": "What Carnot said about real engines",
+   "blocks": [
+    "The abstract argument had practical consequences, which Carnot drew. The superiority of high-pressure steam, in his view, lay essentially in the greater fall of heat that it makes available, because steam at higher pressure is also hotter. The advantage would be lost unless the steam was afterwards expanded far enough to become cool. He therefore approved of the double-cylinder engines of Hornblower and Woolf, in which steam works first in a small cylinder and then in a large one. He also saw how much was being neglected. Steam was seldom raised above six atmospheres, corresponding to about 160 degrees Celsius, and seldom condensed much below 40 degrees. The available fall was thus 120 degrees, whereas burning coal could supply one of more than 1,000 [1].",
+    "He then attempted a numerical comparison. The best Cornish pumping engines known to him raised 195 cubic metres of water through one metre for each kilogram of coal. From the imperfect data of the time he estimated the greatest motive power of a kilogram of carbon, using the full temperature of combustion, at 3,920 of the same units. The best engines therefore achieved about one-twentieth of the maximum, and an old engine at Chaillot in Paris about one part in 180 [1].",
+    "The comparison reveals both the strength and the weakness of the theory. Carnot took the heat of combustion of carbon as 7,000 units per kilogram, a unit being the heat that warms a kilogram of water by one degree. With the modern equivalent of about 427 kilogram-metres for each unit [2], his theoretical maximum of 3,920,000 kilogram-metres corresponds to about 9,200 units of heat. It is larger than the heat supposed to produce it. In the caloric theory this was not absurd, since heat was not consumed but only lowered in temperature, as water is lowered by a mill. Once heat is recognised as a form of energy the result is impossible. By the same modern conversion, the best Cornish engine of his example turned about 6.5 per cent of the heat of its fuel into work, which agrees with other estimates of 5 to 7 per cent for engines of the period [2].",
+    "Carnot himself suspected the foundation. He remarked in the book that the theory of heat did not appear to be of unquestionable solidity, and that new experiments alone could decide [1]. Notes published by his brother in 1878 show that by 1832 he had gone further. In them he described heat as motion that has changed its form, asserted that motive power is never created or destroyed, and estimated that one unit of motive power requires the destruction of 2.70 units of heat. That is equivalent to about 370 kilogram-metres per unit, some 13 per cent below the modern figure. He even listed experiments to be made, including a repetition of Rumford's boring with a measurement of the power consumed [1][2]. He died in August 1832, aged 36, and none of this was known to those who later established the same results.",
+    "The book itself was presented to the Academy of Sciences and reviewed, and then almost forgotten. It survived through Emile Clapeyron, another French engineer, who restated the argument in 1834 with a diagram of pressure and volume [2]. His version was translated into English in 1837 and into German in 1843, and it was from Clapeyron that both Thomson and Clausius first learned of Carnot's work [2]."
+   ]
+  },
+  {
+   "heading": "Joule and the measurement of equivalence",
+   "blocks": [
+    "James Prescott Joule belonged to a brewing family of Salford, near Manchester. He had been taught by John Dalton and worked in a private laboratory without any institutional post [5]. His investigations began about 1840 with the heat produced by electric currents. In 1843 he announced that the heat evolved by a magneto-electric machine is proportional to the mechanical force absorbed in turning it, and gave a first estimate of the ratio, 838 foot-pounds for each unit. The unit was the heat that raises one pound of water by one degree Fahrenheit. The compression of air and the forcing of water through narrow tubes gave him comparable values [4].",
+    "The experiment for which he is remembered was described to the Royal Society in 1849 and published in the following year. Two leaden weights, each of about 29 pounds, hung from strings and turned a brass paddle-wheel inside a copper vessel of water. Fixed vanes prevented the water from simply rotating with the wheel. The weights descended about 63 inches to the floor of his cellar, were wound up, and descended again, twenty times in succession. One such experiment lasted 35 minutes, and each was accompanied by a trial without stirring, in order to find how much heat was exchanged with the air [4].",
+    "Joule's own figures permit the result to be recalculated. After corrections for the friction of the pulleys and for the small velocity with which the weights struck the floor, the work done was 6,067.114 foot-pounds. The water, together with the vessel and wheel expressed as an equivalent quantity of water, amounted to 97,470 grains, or 13.924 pounds. The mean rise of temperature was 0.563209 of a degree Fahrenheit [4]. The heat was therefore 13.924 × 0.563209 = 7.842 units, and the ratio follows.",
+    {
+     "eq": "J = W / Q = 6,067.114 / 7.842 ≈ 773.6 foot-pounds per unit of heat",
+     "where": "W is the work done by the falling weights in foot-pounds and Q is the heat produced, in units that each raise one pound of water by 1 °F"
+    },
+    "A reduction to weighing in a vacuum gave 772.692, and Joule adopted 772 as his conclusion. Friction in mercury and between plates of cast iron gave values from about 774 to 776 [4]. The figure now accepted is 778.0, so that he was within one per cent [5]. In present-day units 772 corresponds to about 4,150 joules for each kilogram and degree Celsius, against a modern value of about 4,186.",
+    "The difficulty lay in the smallness of the effect. The whole labour of 35 minutes warmed the water by about a third of a degree Celsius. Joule claimed that long practice enabled him to read a two-hundredth of a degree Fahrenheit [4], a claim that a modern commentator, John Young, calls a trifle optimistic. His answer to doubt was disclosure, since he printed nearly every reading and correction [5]. More persuasive still was the agreement between different methods. If electricity, compressed air, water, mercury and iron all yield nearly the same number, the number is unlikely to be a property of any one of them.",
+    "The Society's referee, now identified as Michael Faraday, accepted the measurements but not the largest inference. Joule had added a third proposition, that friction consists in the conversion of mechanical power into heat. It was removed before publication, and Joule recorded the suppression when the paper was reprinted [5]. The episode shows accurately where matters stood. A constant ratio had been demonstrated, but what the ratio meant was still open to argument."
+   ]
+  },
+  {
+   "heading": "The contradiction and its resolution",
+   "blocks": [
+    "William Thomson, who later became Lord Kelvin, heard Joule speak at Oxford in 1847 and was both impressed and troubled [6]. He had learned Carnot's theory through Clapeyron and regarded it as securely established. In Carnot's scheme the heat that leaves the boiler arrives undiminished at the condenser. In Joule's, some of it must have ceased to be heat. In 1848 Thomson wrote that the conversion of heat into mechanical effect was 'probably impossible, certainly undiscovered', and added in a note that Joule held the contrary opinion [7].",
+    "His paper of 1849, a long account of Carnot's theory, states the dilemma with unusual candour. When heat merely leaks through a solid from a hot place to a cold one, the work that an engine might have obtained is not obtained. 'Nothing can be lost in the operations of nature', Thomson wrote, and he asked what was produced instead. No answer could be given in the present state of science. To abandon Carnot's axiom would remove the puzzle, but it would raise innumerable others and require the whole theory of heat to be rebuilt [1].",
+    "Clausius rebuilt it in 1850. He saw that Carnot's argument contained two separate statements. One was that the performance of a perfect engine depends only on the temperatures. The other was that no heat is consumed. The second is false and can be given up without loss of the first. When an engine works, part of the heat drawn from the hot body is converted into work, and the remainder passes to the cold body [9]. The first of the two laws of the new theory expresses the balance.",
+    {
+     "eq": "W = Q₁ − Q₂",
+     "where": "W is the net work done in a complete cycle, Q₁ is the heat taken from the hot body and Q₂ is the heat given to the cold body, all in the same unit of energy"
+    },
+    "The proof of Carnot's theorem now required a new premise. In the corrected theory, a pair of engines that surpassed the reversible one would not create work from nothing. It would instead carry heat from a cold body to a hot one with no other effect. Clausius therefore laid down that this does not happen, and in doing so introduced what became the second law [8]. The law does not deny that heat can be moved from cold to hot, which is what a refrigerator does. It denies that this can be the only change.",
+    "Thomson accepted Joule's position in 1851. He based the subject on two propositions, the first derived chiefly from Joule and the second from Carnot and Clausius. His form of the second is, in effect, that heat cannot be converted into work with no other change, and he showed it to be equivalent to that of Clausius. In the same work he gave the new science its noun, thermo-dynamics [8]. William Rankine at Glasgow reached many of the same results from a mechanical hypothesis of whirling molecules, and Thurston credits him with the first complete treatise on the theory of the steam engine in its revised form [3]. The four were not a school, and their arguments differed, but within about two years the main structure stood."
+   ]
+  },
+  {
+   "heading": "Temperature, efficiency and entropy",
+   "blocks": [
+    "An ordinary thermometer depends on the expansion of some particular substance. Thomson noticed in 1848 that Carnot's result offers an escape. If the performance of a perfect engine depends only on temperature, then the engine can serve to define temperature, independently of mercury, alcohol or air [7]. In his first scale every degree was to yield the same work from the same quantity of heat. That scale is not the one now in use. It was a logarithmic function of the temperature of the gas thermometer [8], and on it the point corresponding to −273 degrees lay infinitely far below zero [7]. Following a suggestion of Joule's, Thomson later turned to a scale proportional to that of an ideal gas [8].",
+    "With temperature measured from absolute zero, the limit that Carnot had proved to exist but could not calculate takes a very simple form.",
+    {
+     "eq": "η = W / Q₁ ≤ 1 − T₂ / T₁",
+     "where": "η is the thermal efficiency, T₁ is the absolute temperature of the hot body and T₂ that of the cold body, in kelvins"
+    },
+    "The formula answers Carnot's own question about two equal falls. Between 100 and 50 °C the limit is 50 / 373 = 13.4 per cent, while between 50 and 0 °C it is 50 / 323 = 15.5 per cent. It also shows why the condenser matters so much, and why perfect conversion is excluded. An efficiency of 100 per cent would require a cold body at absolute zero.",
+    "In 1854 Clausius found a deeper expression of the same fact. In a reversible cycle the quantities of heat are not equal, but the quantities of heat divided by the absolute temperatures are. This suggests that every body possesses a property that changes by just that amount, and that returns to its first value when the body does. He called its changes equivalence values, and in 1865 gave the property the name entropy [8].",
+    {
+     "eq": "ΔS = Q / T for heat Q received reversibly at temperature T; ΔS (total) ≥ 0",
+     "where": "S is entropy, T is absolute temperature and the total is taken over all the bodies that take part"
+    },
+    "A short calculation shows what the quantity measures, and also answers the question that had perplexed Thomson in 1849. Let 1,000 joules leak directly from a boiler at 140 °C (413 K) to a condenser at 30 °C (303 K). The boiler loses 1,000 / 413 = 2.42 joules per kelvin of entropy and the condenser gains 1,000 / 303 = 3.30, so that the total rises by 0.88. A perfect engine between the same temperatures would have obtained 266 joules of work. The increase of entropy multiplied by the lower temperature, 0.88 × 303, is also about 266. No energy has been lost, but work that could have been done can no longer be done. Entropy keeps the account of such lost opportunities.",
+    "Clausius ended his paper with two sentences on the largest scale, which state that the energy of the universe is constant and that its entropy tends to a maximum [9]. A theory that had begun with the coal consumption of pumping engines had become a statement about the direction of natural change."
+   ]
+  },
+  {
+   "heading": "Engines measured against the limit",
+   "blocks": [
+    "Thomson applied the theory to working engines as early as 1849, with information from Lewis Gordon, a professor at Glasgow. He assumed a boiler at 140 °C and a condenser at 30 °C, and compared the actual work with that of a perfect engine. As his theoretical figure still rested on the conservation of heat, his percentages need correction. The table repeats his data for work and recalculates the rest. The share of heat converted uses Joule's equivalent of 1,390 foot-pounds for the heat that warms a pound of water by one degree Celsius, and the limit is 110 / 413 = 26.6 per cent.",
+    {
+     "table": {
+      "caption": "Performance of engines about 1840 to 1849, from Thomson's Table A [1], with recalculated percentages",
+      "head": [
+       "Engine",
+       "Work per unit of heat (foot-pounds)",
+       "Thomson's percentage of theoretical duty",
+       "Share of heat converted (recalculated)",
+       "Share of the modern limit (recalculated)"
+      ],
+      "rows": [
+       [
+        "Fowey Consols, Cornwall, trial reported in 1845",
+        "253",
+        "57.5",
+        "18.2%",
+        "68%"
+       ],
+       [
+        "Taylor's engine, United Mines, 1840",
+        "198.4",
+        "45.1",
+        "14.3%",
+        "54%"
+       ],
+       [
+        "French mill engines, by contract",
+        "159",
+        "36.1",
+        "11.4%",
+        "43%"
+       ],
+       [
+        "English engines, by contract",
+        "130.8",
+        "29.7",
+        "9.4%",
+        "35%"
+       ],
+       [
+        "Cornish engines, actual average",
+        "111.3",
+        "25.3",
+        "8.0%",
+        "30%"
+       ],
+       [
+        "Improved engines with expansion cylinders",
+        "114.4",
+        "26",
+        "8.2%",
+        "31%"
+       ],
+       [
+        "Common engines burning 12 lb of coal per horsepower-hour",
+        "38.1",
+        "8.6",
+        "2.7%",
+        "10%"
+       ]
+      ]
+     }
+    },
+    "Several cautions apply. The reported trial at Fowey Consols was more than twice as good as the average of Cornish engines, and Thomson called such results alleged performances. The quantity of steam raised by a pound of coal was assumed rather than measured, and the figures refer to heat that reached the water, not to all the heat of the coal. The French engines may also have worked at a lower temperature, in which case they came closer to their limit than the table suggests [1]. The pattern is nevertheless clear. The best working engines did about five times as much with each unit of heat as the common ones, and that difference had nothing to do with any law of nature. It arose from expansion, insulation and care.",
+    "Even so, theory indicated where the greater prize lay. An engine that reached two-thirds of its limit had little to gain from better workmanship and much to gain from hotter steam. Thomson drew this conclusion plainly. The boiler should be as hot as is consistent with safety and the condenser as near as possible to the temperature of the surroundings [1]. Progress was slow. In his history of the steam engine Robert Thurston estimated that the best marine compound engines used only about 10 per cent of the heat of their fuel, with 70 per cent rejected in the exhaust steam and 20 per cent lost by conduction, radiation and faults of design [3]. The next table carries the comparison into the twentieth century.",
+    {
+     "table": {
+      "caption": "Temperature limits and observed efficiencies. The first row uses Carnot's temperatures [1], and the observed value is calculated from his coal figures; the other rows are from [11]",
+      "head": [
+       "Plant",
+       "Hot side",
+       "Cold side",
+       "Limit 1 − T₂/T₁",
+       "Observed"
+      ],
+      "rows": [
+       [
+        "Good steam engine described by Carnot, 1824",
+        "160 °C",
+        "40 °C",
+        "28%",
+        "about 6.5% of the heat of the fuel"
+       ],
+       [
+        "Larderello, Italy, geothermal",
+        "250 °C",
+        "80 °C",
+        "33%",
+        "16%"
+       ],
+       [
+        "CANDU reactor, Canada, nuclear",
+        "300 °C",
+        "25 °C",
+        "48%",
+        "30%"
+       ],
+       [
+        "West Thurrock, England, coal",
+        "565 °C",
+        "25 °C",
+        "64%",
+        "36%"
+       ]
+      ]
+     }
+    },
+    "More recent coal stations with steam at about 600 °C reach some 42 per cent. The gain comes from pressure and temperature, exactly as Carnot's reasoning implies, and the main obstacle is the endurance of materials. Where a gas turbine, whose gases enter at up to about 1,500 °C, passes its exhaust heat to a steam plant, the two together use a longer fall of temperature than either can use alone [10]."
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "Three questions have occupied historians. The first is who discovered the equivalence of heat and work. Julius Robert Mayer, a physician of Heilbronn, published a statement of it in 1842 and derived a value from the specific heats of gases. Joule published measurements in 1843. Ludwig Colding in Denmark had worked on similar lines from 1840. Mayer asserted his priority in 1848 before the French Academy. Thomson and Joule agreed to concede him the idea while claiming the experimental proof for Joule. In 1862 John Tyndall praised Mayer in a public lecture, and a bitter exchange with Thomson and his ally Peter Guthrie Tait followed [6]. Clausius was drawn in and supported Mayer [9].",
+    "The quarrel was partly national and partly personal, but it also turned on a real question of method. If a discovery is the first clear statement of a principle, Mayer has a strong claim. If it is the evidence that compels assent, Joule has. Wayne Saslow, a physicist who has examined the original papers, declares this dispute a draw. In a separate dispute, over the relation between Carnot's function and temperature, he finds the claim of Clausius stronger than that made by Thomson on behalf of Joule. He also points to the work of Thomas Kuhn, who considered as many as a dozen contributors and treated the conservation of energy as a case of simultaneous discovery [8]. On that view the search for a single author is mistaken, and the interesting problem is why so many people came upon the idea within a few years.",
+    "The second question concerns the debt of science to the steam engine. The case for a large debt is direct. Carnot's title, Clapeyron's diagram and Thomson's tables all refer to engines, and the collected memoirs of Clausius advertised applications to the steam engine on their title page. Saslow argues that modern textbooks conceal this origin and so make the subject look more arbitrary than it is [8]. There is evidence on the other side as well. Joule started from electric currents, and Mayer was a physician. Carnot's first page speaks of winds, rain and ocean currents before it reaches the condenser [1]. The engine supplied the central problem and much of the data, but the solution also drew on electricity, physiology, chemistry and the study of gases.",
+    "The third question is how much the new science gave back to engineering at first. The usual answer is very little. Carnot's book brought no immediate improvement, and only towards the end of the century did engineers apply his principles deliberately, Rudolf Diesel being the best-known example [2]. Hornblower, Woolf and the Cornish engineers had found the value of expansion by trial. Theory nevertheless changed the way in which engineers judged their results. Rankine's work showed that steam which does work as it expands must partly condense, and Gustave Hirn afterwards made the mist visible by building an engine cylinder of glass [3]. Such results replaced isolated rules with reasons, even where the rules were already known.",
+    "There is, finally, a debate about the ideal limit itself. A perfectly reversible engine must run infinitely slowly, since heat then passes across no difference of temperature, and it therefore delivers no power. If heat is allowed to flow at a finite rate, a simple model gives a lower efficiency at the point of greatest power, namely one minus the square root of T₂ / T₁. For the temperatures of West Thurrock this is 1 − √(298 / 838) = 40 per cent, much closer to the observed 36 than the ideal 64. The formula has been derived independently several times, and its assumptions have been criticised [11]. It is a useful estimate and not a law. The Canadian reactor in the same table does slightly better than the formula allows, whereas no engine has ever passed the limit of Carnot."
+   ]
+  },
+  {
+   "heading": "Consequences and commemoration",
+   "blocks": [
+    "The importance of the result lies in its generality. Carnot had insisted that his principles should apply to every imaginable heat engine, whatever the working substance [1]. Petrol engines, diesel engines, gas turbines and nuclear power stations are all subject to the same limit, and the refrigerator is the same cycle driven backwards. The theory also separates two kinds of loss that practice had confused. Friction, leakage and cooling can be reduced without any limit fixed in advance. The heat that must be given to the cold body cannot be removed by any skill. Much of the warm water discharged by a power station is therefore no evidence of incompetence.",
+    "The caloric theory left a more general lesson. Carnot reached a true theorem from a false belief about the nature of heat, because the proof relied on comparing complete cycles and hardly at all on the belief. Clausius's achievement was to find out which part of the argument carried the weight. Thomson, who had resisted the change, later wrote that the merit of first establishing the theorem on correct principles was entirely due to Clausius [9].",
+    "The units of the modern system preserve several of the names. The joule measures energy of every kind, whether heat, work or electricity, and so embodies in daily use the equivalence for which its namesake argued. One joule per second is a watt, so that the ratings of an engine, a lamp and an electric heater can be compared directly. The kelvin, the unit of absolute temperature, was defined in 1954 by assigning the value 273.16 to the triple point of water. Under the revision approved in 2018 it is fixed instead by an exact value of the Boltzmann constant, which relates temperature to energy [12]. Thomson's aim of a scale that depends on no particular substance has thus been carried further than he could have proposed.",
+    "By the 1860s, then, engineers possessed what Carnot had found lacking, a complete theory of the limits within which they worked. It told them to seek higher temperatures and longer expansion. The reciprocating engine was poorly suited to both, because very low-pressure steam requires enormous cylinders and because the metal of a cylinder is alternately heated and cooled at every stroke. The full use of the available fall of temperature called for a machine in which steam could flow continuously. That machine, the steam turbine, is the subject of the next chapter."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Caloric",
+   "def": "The weightless, conserved fluid with which heat was identified in much eighteenth- and early nineteenth-century theory."
+  },
+  {
+   "term": "Heat reservoir",
+   "def": "A body large enough to give or receive heat without an appreciable change in its own temperature."
+  },
+  {
+   "term": "Reversible process",
+   "def": "An ideal process that can be made to retrace its path exactly, leaving no change in the bodies concerned."
+  },
+  {
+   "term": "Carnot cycle",
+   "def": "A reversible cycle of two stages at constant temperature and two stages in thermal isolation, which has the greatest efficiency possible between two temperatures."
+  },
+  {
+   "term": "Mechanical equivalent of heat",
+   "def": "The fixed quantity of work that produces one unit of heat, about 4,186 joules for each kilogram of water warmed by one degree Celsius."
+  },
+  {
+   "term": "First law of thermodynamics",
+   "def": "The principle that energy is conserved when heat and work are both counted as transfers of energy."
+  },
+  {
+   "term": "Second law of thermodynamics",
+   "def": "The principle that heat cannot pass from a colder to a hotter body as the sole result of a process; equivalently, that total entropy never decreases."
+  },
+  {
+   "term": "Absolute temperature",
+   "def": "Temperature measured from absolute zero on a scale that does not depend on the properties of a particular substance."
+  },
+  {
+   "term": "Entropy",
+   "def": "A property of a body whose change equals the heat received reversibly divided by the absolute temperature."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why did Carnot's theorem survive the rejection of the caloric theory?",
+   "a": "The dependence of the limit on temperature alone could be proved from a new premise about the direction of heat flow",
+   "wrong": [
+    "Later experiments showed that heat is conserved in every engine",
+    "Carnot had never made use of the caloric theory in his book",
+    "The theorem applies only to engines that consume no fuel"
+   ],
+   "why": "Clausius separated the theorem from the assumption that heat is not consumed, and based it on the statement that heat does not pass from cold to hot by itself."
+  },
+  {
+   "q": "What is the greatest possible efficiency of an engine working between 140 °C and 30 °C?",
+   "a": "About 27 per cent",
+   "wrong": [
+    "About 79 per cent",
+    "About 57 per cent",
+    "About 10 per cent"
+   ],
+   "why": "In absolute terms the temperatures are 413 K and 303 K, and 1 − 303/413 = 0.266."
+  },
+  {
+   "q": "What made Joule's value for the equivalent of heat especially persuasive?",
+   "a": "Different methods and materials gave nearly the same number",
+   "wrong": [
+    "The water in his vessel was brought to the boil",
+    "His referee accepted all three of his conclusions",
+    "It agreed exactly with a value published by Carnot in 1824"
+   ],
+   "why": "Electrical, pneumatic and frictional experiments agreed closely, so the ratio could not be a peculiarity of one substance."
+  },
+  {
+   "q": "What happens when heat leaks directly from a boiler to a condenser?",
+   "a": "Energy is conserved, but total entropy rises and possible work is lost",
+   "wrong": [
+    "Energy is destroyed in proportion to the leak",
+    "Total entropy falls because the boiler cools",
+    "Nothing changes, because no engine is involved"
+   ],
+   "why": "The cold body gains more entropy than the hot body loses, and the increase multiplied by the lower temperature equals the work forgone."
+  }
+ ],
+ "discussion": [
+  "Should the credit for a scientific principle go to the person who first states it, to the person who proves it by measurement, or to the person who fits it into a consistent theory? Apply your answer to Mayer, Joule and Clausius.",
+  "Would thermodynamics have developed in much the same form without the steam engine? Which parts of the evidence support your view?",
+  "Engineers improved engines for a century without a theory of heat. What can theory provide that systematic trial cannot, and in which circumstances is trial sufficient?"
+ ],
+ "sources": [
+  {
+   "title": "Reflections on the Motive Power of Heat (Sadi Carnot, edited by R. H. Thurston, second edition, 1897; includes William Thomson's Account of Carnot's Theory, 1849)",
+   "publisher": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/cache/epub/78610/pg78610.txt"
+  },
+  {
+   "title": "Nicolas Léonard Sadi Carnot",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nicolas_L%C3%A9onard_Sadi_Carnot"
+  },
+  {
+   "title": "A History of the Growth of the Steam-Engine (Robert H. Thurston, second revised edition, 1886)",
+   "publisher": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/cache/epub/35916/pg35916-images.html"
+  },
+  {
+   "title": "On the Mechanical Equivalent of Heat (James Prescott Joule, Philosophical Transactions, 1850)",
+   "publisher": "Royal Society; copy at Lawrence University",
+   "url": "https://www2.lawrence.edu/fast/STONEKIM/COURSES/Joule_1850.pdf"
+  },
+  {
+   "title": "Commentary on Joule (1850), On the Mechanical Equivalent of Heat (John Young, 2015)",
+   "publisher": "Philosophical Transactions of the Royal Society A, via PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4360093"
+  },
+  {
+   "title": "Mechanical equivalent of heat",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mechanical_equivalent_of_heat"
+  },
+  {
+   "title": "On an Absolute Thermometric Scale (William Thomson, Philosophical Magazine, 1848)",
+   "publisher": "Zapato Productions, Kelvin papers",
+   "url": "https://zapatopi.net/kelvin/papers/on_an_absolute_thermometric_scale.html"
+  },
+  {
+   "title": "A History of Thermodynamics: The Missing Manual (Wayne M. Saslow, Entropy, 2020)",
+   "publisher": "MDPI, via PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7516509"
+  },
+  {
+   "title": "Rudolf Julius Emmanuel Clausius",
+   "publisher": "MacTutor, University of St Andrews",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Clausius.html"
+  },
+  {
+   "title": "Rankine cycle",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rankine_cycle"
+  },
+  {
+   "title": "Endoreversible thermodynamics",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Endoreversible_thermodynamics"
+  },
+  {
+   "title": "Kelvin: Introduction",
+   "publisher": "U.S. National Institute of Standards and Technology",
+   "url": "https://www.nist.gov/si-redefinition/kelvin-introduction"
+  }
+ ]
+}
