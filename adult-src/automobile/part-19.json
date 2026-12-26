@@ -1,0 +1,356 @@
+{
+ "n": 19,
+ "title": "Automated Driving: Perception, Responsibility and the Measurement of Safety",
+ "when": "1925 – today",
+ "abstract": "Attempts to remove the driver from the car are nearly as old as mass motoring, but their technical basis has changed completely. This chapter follows three strategies: remote control, automated highways that guided vehicles from the road, and autonomous vehicles that perceive the road for themselves. It explains how machine vision, learning from data and probabilistic estimation made the third approach feasible between the 1980s and the 2000s, and why a demonstration that succeeds for 95 or 98 percent of a route is still far from a product. The central problem is one of evidence and responsibility. Fatal crashes are so rare per mile that testing alone can hardly prove safety, and partial automation leaves people to supervise systems that rarely fail. The fatal collision at Tempe in 2018 and the Cruise case of 2023 show that organizational failures can matter as much as faulty software. Recent data from driverless taxis indicate substantially fewer injuries than human benchmarks, but the comparison depends on geography, reporting rules and the company's own operating limits.",
+ "sections": [
+  {
+   "heading": "Remote Control and the Automated Highway",
+   "blocks": [
+    "The first driverless cars had drivers elsewhere. In 1925 the Houdina Radio Control company sent a car through the streets of New York under radio command from a vehicle that followed it. It nearly struck several vehicles and then hit a sedan, and a report of 1927 alleged that a hidden driver had been steering [1]. Whether or not that charge was justified, the demonstration automated nothing. It moved the human controller by a few meters and gave that person a poorer view.",
+    "A more serious idea was to put the intelligence into the road. Norman Bel Geddes's Futurama exhibit, sponsored by General Motors at the New York World's Fair of 1939, showed cars controlled by radio and powered by circuits in the roadway, and his book of the following year expected the system by 1960 [1]. Engineers then tried to build parts of it. RCA guided a miniature car by wires on a laboratory floor in 1953, and in 1957 RCA and the state of Nebraska demonstrated a system on a 400-foot section of highway near Lincoln, using detector circuits buried in the pavement [1]. In the 1960s the British Transport and Road Research Laboratory ran a Citroën DS along magnetic cables on a test track at 80 miles per hour [1].",
+    "Two attractions explain the persistence of this approach. Sensing was simple, since a coil can follow a cable in darkness or fog. The second attraction was capacity. A lane carries the number of vehicles given by speed divided by the distance that each one occupies.",
+    {
+     "eq": "C = 3600 × v / (L + h × v)",
+     "where": "C is the lane flow in vehicles per hour, v the speed in meters per second, L the vehicle length in meters and h the time gap between vehicles in seconds"
+    },
+    "At 100 kilometers per hour, or 27.8 meters per second, with vehicles 5 meters long and a gap of 1.5 seconds, the formula gives about 2,140 vehicles per hour. If automatic control allowed a gap of half a second, the flow would be about 5,300. The benefit was therefore potentially enormous. It would be achieved, however, only when every vehicle in the lane was equipped, and there was no reason for a buyer to pay for equipment until the roads were ready, or for a road authority to install cables until there were vehicles to use them.",
+    "The last large attempt followed the American transportation act of 1991, which directed the Department of Transportation to demonstrate an automated highway by 1997. About 20 vehicles, including cars, buses and trucks, ran on Interstate 15 near San Diego, and the program was then cancelled as budgets tightened [1]. The engineering had worked. The obstacles were investment, liability and the difficulty of a transition in which automated and ordinary vehicles share the same road. Autonomous cars, which can operate among human drivers without new infrastructure, owe much of their appeal to the fact that they avoid this problem of coordination."
+   ]
+  },
+  {
+   "heading": "Machines That Read the Road",
+   "blocks": [
+    "A camera image is a grid of brightness values, and nothing in it is labeled as road, shadow or truck. In the 1980s the computing power available in a vehicle was too small to analyze full images at video rate. Ernst Dickmanns, at the Bundeswehr University Munich, reduced the problem by using knowledge of physics. His 4-D approach maintained a model of the vehicle and road in three dimensions of space and one of time. The model predicted where features such as lane edges should appear in the next image, the program examined those places, and the difference between prediction and observation was used to correct the model [4]. The mathematical tool was the Kalman filter, extended to the geometry of perspective.",
+    {
+     "eq": "x̂ = x_p + K × (z − z_p)",
+     "where": "x̂ is the corrected estimate of a quantity such as lateral position, x_p the value predicted from the model, z the measurement, z_p the measurement the model expected, and K a gain between 0 and 1 that reflects the relative reliability of the two (simplified to one directly measured quantity)"
+    },
+    "If the sensor is noisy, K is small and the system relies on its prediction; if the prediction is uncertain, K is large and the measurement dominates. The method neither trusts nor ignores any single image. It remains a foundation of vehicle tracking.",
+    "His five-ton van, VaMoRs, drove itself in 1986 and reached 96 kilometers per hour by 1987 [4]. The European carmakers' research program Prometheus, which ran from 1987 to 1995 and is credited in different accounts with a budget of 749 or 800 million euros, supported further work [1]. At its final presentation near Paris in October 1994, two sedans covered more than 1,000 kilometers in ordinary heavy traffic at up to 130 kilometers per hour. In 1995 a car traveled 1,758 kilometers from Munich to Odense in Denmark and back, with 95 percent of the distance under automatic control [4].",
+    "The published details show how to read such a figure. The mean distance without a reset was about 9 kilometers, and the longest was 158 [4]. A trip of 1,758 kilometers therefore included something like 195 resets, and although more than half were resolved without the human, the safety driver probably acted dozens of times. At highway speed an interval of 9 kilometers lasts about five minutes. The achievement was remarkable for its time. As a product, the same system would have been unusable."
+   ]
+  },
+  {
+   "heading": "Learning from Examples",
+   "blocks": [
+    "Carnegie Mellon University pursued a different method. Dean Pomerleau's ALVINN of 1988 was a neural network, a set of simple units whose connections are adjusted by training and not programmed by hand. It received a video image of 30 by 32 points, a range image of 8 by 32 and one feedback signal, 1,217 inputs in all. These were connected to 29 intermediate units and then to 46 outputs, 45 of which represented possible curvatures of the steering path [2]. The network had only about 36,600 adjustable connections, a minute number by present standards.",
+    "The early version was trained on 1,200 artificial road images because gathering enough real ones, under varied conditions, was impractical. It chose a steering direction within two units of the correct one about 90 percent of the time on new simulated images, and it drove a test van at half a meter per second along a 400-meter path through a wooded part of the campus [2]. Two features of the experiment anticipate later debates. The network formed its own internal representation, which depended strongly on what roads it had seen. The training data therefore became part of the design. And its author described performance only \"under certain field conditions\" [2], a phrase whose importance grew with the technology.",
+    "In 1995 Pomerleau and Todd Jochem drove the Navlab 5 minivan from Pittsburgh to San Diego. The steering program, called RALPH, was in control for 2,797 of 2,849 miles, or 98.2 percent, while the researchers operated the throttle and brake [3]. A comparison with the German journey is instructive, because the two percentages measure different tasks. One system controlled steering and speed; the other controlled only steering. Percentages of distance also conceal difficulty, since the remaining two percent, 52 miles, contained the situations that the software could not handle. A human who drove well for 98.2 percent of the time would soon cause a crash."
+   ]
+  },
+  {
+   "heading": "The DARPA Challenges",
+   "blocks": [
+    "Military interest changed the scale of the work. Congress wanted a third of ground military vehicles to operate without crews by 2015, and it authorized the Defense Advanced Research Projects Agency to award prizes [5]. A prize competition pays only for success, attracts teams that would never bid for a government contract, and produces a public comparison under equal conditions. It also shifts most of the development cost onto the entrants.",
+    {
+     "table": {
+      "caption": "The three DARPA competitions for autonomous vehicles [5]",
+      "head": [
+       "Date",
+       "Environment",
+       "Course",
+       "Result",
+       "Winning time"
+      ],
+      "rows": [
+       [
+        "13 March 2004",
+        "Mojave Desert",
+        "240 km",
+        "No finisher; best vehicle covered 11.78 km",
+        "none"
+       ],
+       [
+        "8 October 2005",
+        "Desert roads and tunnels",
+        "212 km",
+        "Five vehicles completed the course; Stanford first",
+        "6 h 54 min"
+       ],
+       [
+        "3 November 2007",
+        "Streets of a former air base, with traffic rules",
+        "96 km",
+        "Six vehicles finished; Carnegie Mellon first",
+        "4 h 10 min"
+       ]
+      ]
+     }
+    },
+    "In 2004 the best vehicle completed about 5 percent of the course. Nineteen months later, all but one of the 23 finalists exceeded that distance, and Stanford's winning average was close to 31 kilometers per hour. The improvement is too rapid to be explained by new hardware. Teams had learned how to combine information from laser scanners, cameras, satellite positioning and inertial sensors, and how to test systematically before the event.",
+    "Lidar became central in this period. It emits a laser pulse and measures the time taken by its reflection to return.",
+    {
+     "eq": "d = c × t / 2",
+     "where": "d is the distance to the object, c the speed of light (3.00 × 10⁸ meters per second) and t the time between emission and return"
+    },
+    "An object at 300 meters returns a pulse after 2.0 microseconds, and a distance resolution of 3 centimeters requires timing to about 0.2 nanoseconds. The result is a direct three-dimensional measurement that does not depend on ambient light. Radar measures relative speed and works in rain and fog, but its angular resolution is poor. Cameras provide color, text and fine detail, but distance has to be inferred. A system that uses all three can detect the failure of one by its disagreement with the others. Such redundancy is expensive, and whether cameras alone could suffice, as they broadly do for human eyes, has remained a point of contention among manufacturers.",
+    "The Urban Challenge of 2007 introduced other moving vehicles and the rules that govern them. Robots collided and also blocked one another in what a newspaper called traffic jams [5]. The task had changed from following terrain to predicting intentions. Within little more than a year Google had begun its own project, in January 2009 [13], drawing on people trained by these contests.",
+    "Prediction is harder than perception in one important respect. The position of a cyclist can be measured, but the cyclist's intention cannot. Software therefore assigns probabilities to several possible paths and chooses a maneuver that is acceptable under all the plausible ones. If it guards against every conceivable movement, the vehicle will not leave a busy junction. If it considers only the most likely one, it will eventually be surprised. The position of the balance is a judgment about risk, although it appears in the program as a set of numerical weights. Detailed maps reduce the burden by telling the vehicle in advance where lanes, signals and crossings are, but they must be kept current, and they are one reason why driverless services expand city by city."
+   ]
+  },
+  {
+   "heading": "Levels of Automation and the Supervising Human",
+   "blocks": [
+    "The standard vocabulary dates from 2014, when SAE International published J3016, a classification with six levels [6]. Its main merit is that it assigns duties.",
+    {
+     "table": {
+      "caption": "Allocation of driving duties in the SAE classification, simplified [6]",
+      "head": [
+       "Level",
+       "Steering and speed",
+       "Monitoring the road",
+       "Fallback when the system reaches its limit"
+      ],
+      "rows": [
+       [
+        "0",
+        "Driver",
+        "Driver",
+        "Driver"
+       ],
+       [
+        "1",
+        "Driver and system share",
+        "Driver",
+        "Driver"
+       ],
+       [
+        "2",
+        "System",
+        "Driver",
+        "Driver"
+       ],
+       [
+        "3",
+        "System",
+        "System",
+        "Driver, when requested"
+       ],
+       [
+        "4",
+        "System, within defined conditions",
+        "System",
+        "System"
+       ],
+       [
+        "5",
+        "System, in all conditions",
+        "System",
+        "System"
+       ]
+      ]
+     }
+    },
+    "The essential boundary lies between levels 2 and 3, where responsibility for watching the road passes from person to machine. A second concept is the operational design domain, the set of roads, speeds, weather and times for which a system is designed. A level 4 taxi may be fully competent in one city and unable to operate in another. Level 5 has no such limits and does not exist as a product.",
+    "Critics object that numbered levels suggest a ladder, on which each step is safer and more advanced than the last. This need not be true [6]. At level 2 a person must supervise a system that performs well nearly all the time, a task for which people are poorly suited. The better the automation, the less practice the supervisor gets and the less likely an unexpected failure is to be noticed. Psychologists call the result automation complacency. The National Transportation Safety Board has examined it in several crashes, including one in Williston, Florida, in 2016 that involved a partially automated car [7]. An imperfect system that obviously needs help may be safer than a nearly perfect one that appears not to.",
+    "The fallback problem at level 3 is similar. If the car asks for help, a person who has been reading must understand the scene and act within seconds. Many developers therefore chose to omit level 3 and to aim at level 4, accepting geographic restrictions in exchange for the removal of the human supervisor."
+   ]
+  },
+  {
+   "heading": "Two Failures: Tempe and San Francisco",
+   "blocks": [
+    "On 18 March 2018 a test vehicle operated by the Uber Advanced Technologies Group struck and killed Elaine Herzberg as she walked a bicycle across a road in Tempe, Arizona, at night and away from a crosswalk. A safety operator was at the wheel. The report of the National Transportation Safety Board reconstructs the final seconds from recorded data [7].",
+    "The system detected her 5.6 seconds before impact, when the car was traveling at about 45 miles per hour. It classified her at different moments as a vehicle, an unknown object and a bicycle, and each time the classification changed it discarded the history of her movement, so it could not predict that she was crossing. It had not been designed to expect pedestrians outside crosswalks. At 1.2 seconds it recognized an emergency. The design then suppressed any action for one second, a measure adopted because false alarms were common. The software was also designed not to brake hard when hard braking could reduce the severity of a collision but not prevent it. The manufacturer's own emergency braking had been disabled to avoid interference [7].",
+    "The concern about false alarms was not foolish, and a short calculation shows why. Suppose, purely for illustration, that one scene in 10,000 contains a real emergency, that a detector recognizes 99.9 percent of these, and that it raises a false alarm in only 0.1 percent of ordinary scenes. In a million scenes there will be about 100 real alarms and 1,000 false ones, so that ten of every eleven alarms are wrong. Hard braking at each would be uncomfortable and would invite collisions from behind. When the event sought is rare, even an accurate detector is wrong most of the time that it speaks. The solution is to improve detection or to respond in proportion to the probability and severity of harm. The solution adopted at Tempe was to wait and to rely on the operator.",
+    "The physical consequences can be estimated from elementary mechanics.",
+    {
+     "eq": "v_f² = v² − 2 × a × s",
+     "where": "v_f is the speed remaining after braking over distance s, v the initial speed and a the deceleration"
+    },
+    "At 1.2 seconds the car was moving at 43.2 miles per hour, or 19.3 meters per second, and was about 23 meters away. The system's braking limit was 0.71 times the acceleration of gravity, or 6.97 meters per second squared. A stop requires 19.3² / (2 × 6.97), or about 27 meters, so the collision could not have been avoided at that point. But immediate braking at the limit would have reduced the speed over 23 meters to about 7 meters per second, or 16 miles per hour. The actual speed at impact was 39. This idealized calculation ignores the time needed for the brakes to respond, yet it shows how much was lost by treating an unavoidable collision as a reason not to brake. At 5.6 seconds, when she was over 100 meters away, moderate braking would have been enough.",
+    "The Board gave the probable cause as the operator's failure to monitor the road because she was distracted by her cell phone. It added that the company's risk assessment, its supervision of operators and its measures against complacency were inadequate, \"all a consequence of its inadequate safety culture\" [7]. It also criticized Arizona's oversight and noted the pedestrian's own impairment. The structure of the finding is significant. The immediate failure was human, but the report describes an organization that had assigned a person a task known to be difficult, removed an independent layer of protection and not checked whether the task was being performed.",
+    "The second case involved a car with no operator. On 2 October 2023 in San Francisco a human driver struck a pedestrian and fled. The victim was thrown into the path of a Cruise driverless taxi, which braked, hit her, and then, treating the event as one that required it to clear the lane, pulled over and dragged her about 20 feet [12]. The initial impact may have been difficult to avoid. The second movement resulted from a rule that was reasonable for minor collisions and dangerous when a person was under the vehicle. California suspended the permit on 24 October. The motor vehicle department said that the company had not disclosed the full recording of the maneuver, which Cruise disputed. An investigation commissioned by the company blamed deficient leadership, and the federal regulator later fined it 1.5 million dollars for incomplete reporting [12]. General Motors, which had committed billions of dollars, ended the taxi business in December 2024 [12]. A technical error had become fatal to the enterprise mainly through a loss of trust."
+   ]
+  },
+  {
+   "heading": "The Statistics of Rare Events",
+   "blocks": [
+    "How many miles of testing would show that an automated vehicle is safe? Nidhi Kalra and Susan Paddock of the RAND Corporation answered this in 2016 with a simple model. Human drivers in the United States were involved in 1.09 fatalities per 100 million miles in 2013 [8]. Suppose that a vehicle drives n miles without a fatality. The number of miles needed to conclude with confidence C that its true rate is no higher than F is:",
+    {
+     "eq": "n = −ln(1 − C) / F",
+     "where": "n is the number of failure-free miles, C the required confidence and F the failure rate per mile to be ruled out"
+    },
+    "With C = 0.95 and F = 1.09 × 10⁻⁸, n is 2.996 / (1.09 × 10⁻⁸), or 275 million miles. A fleet of 100 cars driving day and night at 25 miles per hour covers 21.9 million miles a year and would need 12.5 years. Showing that the vehicle is 20 percent better than human drivers, with reasonable statistical power, would need about 11 billion miles and 500 years [8]. The same tests for reported injuries, which are about 70 times more frequent, require 161 million miles, and for all reported crashes 65 million [8].",
+    "Two conclusions follow. Proof of a lower fatality rate cannot be demanded before deployment, because only deployment can supply the mileage. And evidence must come first from less serious events, supplemented by simulation, tests of rare scenarios and analysis of the design process. Each alternative has a weakness. Less serious crashes may not predict fatal ones, and simulation covers only situations that someone thought to include. Updating the software also raises the question of whether earlier miles still count.",
+    "The argument for automation usually begins with human error, which is said to cause more than nine out of ten crashes. Researchers at the Insurance Institute for Highway Safety examined over 5,000 police-reported crashes and separated the errors by type. About a third involved only failures of perception or an incapacitated driver, 23 and 10 percent respectively, and these are the errors that a machine should avoid by virtue of being a machine. About 40 percent involved decisions such as excessive speed or illegal maneuvers [11]. Automation prevents that group only if it is programmed to give safety priority over speed and the passenger's convenience. The benefit is not automatic but depends on policy expressed in software."
+   ]
+  },
+  {
+   "heading": "Driverless Taxis in Service",
+   "blocks": [
+    "Google's project became Waymo in 2016 and opened a service without safety drivers to the public in Phoenix in October 2020. By June 2026 it was reported to operate about 4,000 vehicles and to provide 500,000 paid rides a week [13]. In China, Baidu's service was operating 400 driverless cars in Wuhan by August 2024 and had recorded 7 million rides in total [14].",
+    "The first substantial safety comparison, by Kristofer Kusano and colleagues at Waymo, covered 7.1 million miles without a human driver to October 2023. The rate of crashes with any reported injury was 0.6 per million miles, against 2.80 for the human benchmark, a reduction of about 80 percent. For crashes reported to the police the rates were 2.1 and 4.68, a reduction of 55 percent [9]. The company's published figures to September 2026 cover 339 million miles and report 84 percent fewer injury crashes and 95 percent fewer crashes with serious injury than its benchmark [10].",
+    "The size of the sample can be judged from the serious cases. The reported difference of 71 crashes at a reduction of 95 percent implies that about 75 would have been expected at the benchmark rate and that about four occurred. A gap of that size is very unlikely to be chance. What remains uncertain is whether the benchmark represents the right comparison.",
+    "These results are the strongest evidence yet that automated driving can reduce harm, and they require careful reading. The authors are employees of the company, although the crash reports are made to the government and can be examined by others. The benchmark includes a correction of 32 percent for injuries that people do not report, which increases the apparent advantage. Human data come from police records, while the company must report even trivial contact, which works in the other direction [10]. The taxis operate in cities without appreciable snow, and the comparison covers surface streets and excludes freeways. No conclusion about fatalities is offered, because the mileage is still insufficient [10].",
+    "Average rates can also hide unfamiliar kinds of failure. Waymo recalled its software in December 2025 because vehicles had passed stopped school buses, and in November 2026 the federal regulator asked whether the remedy had worked. In the same month California ordered freeway operations to stop after incidents in a construction zone and at a police traffic break, and the company withdrew from freeways nationally [13]. Such errors are rare in human drivers of ordinary competence. They are also correlated: one mistaken rule is present in every vehicle at once. The compensating advantage is that a correction can be distributed to the entire fleet, whereas human drivers must each learn the same lesson.",
+    "The commercial case is less certain than the technical one. An estimate for 2025 put operating costs at seven to nine dollars a mile, against about one dollar for a private car, and the services were still making losses [14]. Remote staff advise vehicles that are uncertain. At Cruise, a request arose every four to five miles, according to a company spokesperson [12]. Even if vehicles become cheaper, a driverless service must pay for cleaning, charging, storage, insurance and maintenance that an owner or a taxi driver would otherwise supply. The effect on employment is likewise uncertain in timing, though clear in direction: driving is a common occupation, and the savings that investors expect are largely the wages of drivers. The driver has not vanished entirely; part of the work has moved to a control room, a distant echo of 1925."
+   ]
+  },
+  {
+   "heading": "Evidence and Debate: What Should Count as Safe Enough",
+   "blocks": [
+    "Engineers disagree about architecture. One school favors separate modules for perception, prediction and planning, which can be inspected and tested individually. Another favors networks trained to convert sensor data directly into control, a descendant of ALVINN, which may handle situations that no programmer foresaw but whose reasoning is difficult to audit. In practice most systems combine them. The dispute matters to regulators, because a rule that demands an explanation of each decision would favor the first approach, and a rule that measures only outcomes would favor the second.",
+    "A second disagreement concerns the threshold for deployment. If automated cars were only slightly safer than the average driver, early adoption would prevent deaths in the aggregate, and delay would have a cost measured in lives. Against this, the average includes drunk and reckless drivers, so a careful person could be worse off in such a car. The risk also shifts from those who choose it to others who do not, such as pedestrians. A utilitarian calculation and a principle of fairness can lead to different answers from the same data. RAND's authors recommended adaptive regulation, meaning rules designed in advance to be revised as evidence accumulates [8].",
+    "Historians, finally, should be cautious about the pattern of prediction. Automated highways were expected by 1960 and again by 1975 [1]. A third of military ground vehicles were to be autonomous by 2015 [5]. Each forecast extended a successful demonstration in a straight line and neglected the infrequent situations that make up the last few percent. Yet skepticism based on those failures would also have been wrong about the driverless taxi, which now exists. The more accurate lesson is that capability arrives unevenly, by place and condition, and that institutions for testing, reporting and assigning responsibility determine how far it spreads. Those institutions belong to the wider account of the automobile with which this history concludes."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Operational design domain",
+   "def": "The set of roads, speeds, weather and other conditions within which an automated driving system is designed to work."
+  },
+  {
+   "term": "Kalman filter",
+   "def": "A recursive method that combines a model's prediction with a noisy measurement, weighting each according to its uncertainty."
+  },
+  {
+   "term": "Neural network",
+   "def": "A computational model made of connected units whose connection strengths are set by training on examples."
+  },
+  {
+   "term": "Lidar",
+   "def": "A sensor that measures distance by timing the reflection of laser pulses and so produces a three-dimensional image."
+  },
+  {
+   "term": "Automation complacency",
+   "def": "The decline in a person's vigilance when supervising a system that is usually reliable."
+  },
+  {
+   "term": "Fallback",
+   "def": "The action, by a person or the system, that brings a vehicle to safety when automation reaches its limits or fails."
+  },
+  {
+   "term": "Safety culture",
+   "def": "The shared values and practices of an organization that determine the priority it gives to managing risk."
+  },
+  {
+   "term": "Benchmark",
+   "def": "A reference rate, such as crashes per million miles by human drivers on comparable roads, against which a system is judged."
+  },
+  {
+   "term": "Adaptive regulation",
+   "def": "Rules designed from the start to be revised as new evidence is collected."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why did the automated highway fail to spread although its technology was demonstrated?",
+   "a": "Buyers would not pay for equipment without equipped roads, and road authorities had little reason to equip roads without such vehicles",
+   "wrong": [
+    "Cables in the road could not be followed at night",
+    "Automatic control reduced the capacity of a lane",
+    "The demonstration of 1997 ended in a fatal collision"
+   ],
+   "why": "Its benefits required roads and vehicles to change together, so the obstacles were investment, coordination and liability more than engineering."
+  },
+  {
+   "q": "How many failure-free miles are needed to show with 95 percent confidence that a rate is below 2 events per million miles?",
+   "a": "About 1.5 million",
+   "wrong": [
+    "About 500,000",
+    "About 6 million",
+    "About 275 million"
+   ],
+   "why": "n = 2.996 / (2 × 10⁻⁶), which is about 1.5 million miles."
+  },
+  {
+   "q": "What separates SAE level 2 from level 3?",
+   "a": "At level 3 the system and not the driver monitors the road while it is engaged",
+   "wrong": [
+    "Level 3 vehicles have no steering wheel",
+    "Level 2 controls only speed and never steering",
+    "Level 3 operates in all weather and on all roads"
+   ],
+   "why": "Responsibility for monitoring passes to the system at level 3, although the driver must still respond to a request to take over."
+  },
+  {
+   "q": "Which design choice in the Tempe vehicle most directly raised the speed of the impact?",
+   "a": "Withholding hard braking when it could lessen but not prevent the collision",
+   "wrong": [
+    "Relying on radar signals from the road surface",
+    "Driving well above the limit for the test route",
+    "Using satellite positioning in place of cameras"
+   ],
+   "why": "The software suppressed action for one second and did not apply maximum braking merely to reduce severity, leaving the response to a distracted operator."
+  }
+ ],
+ "discussion": [
+  "If a company's automated cars injure fewer people than human drivers but make errors that no competent person would make, how should a regulator respond?",
+  "Who should be legally responsible when a partially automated car crashes while its owner is failing to supervise it?",
+  "Should safety data from automated vehicles be collected and analyzed by the companies, by government or by independent bodies, and what would each choice cost?"
+ ],
+ "sources": [
+  {
+   "title": "History of self-driving cars",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_self-driving_cars"
+  },
+  {
+   "title": "ALVINN: An Autonomous Land Vehicle in a Neural Network (Dean A. Pomerleau, 1988)",
+   "publisher": "Advances in Neural Information Processing Systems 1",
+   "url": "https://proceedings.neurips.cc/paper/1988/file/812b4ba287f5ee0bc9d43bbf5bbe87fb-Paper.pdf"
+  },
+  {
+   "title": "No Hands Across America",
+   "publisher": "Carnegie Mellon University, School of Computer Science",
+   "url": "https://www.cs.cmu.edu/~tjochem/nhaa/nhaa_home_page.html"
+  },
+  {
+   "title": "Ernst Dickmanns",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ernst_Dickmanns"
+  },
+  {
+   "title": "DARPA Grand Challenge",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/DARPA_Grand_Challenge"
+  },
+  {
+   "title": "SAE J3016",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/SAE_J3016"
+  },
+  {
+   "title": "Collision Between Vehicle Controlled by Developmental Automated Driving System and Pedestrian, Tempe, Arizona, March 18, 2018 (HAR-19/03)",
+   "publisher": "National Transportation Safety Board",
+   "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/HAR1903.pdf"
+  },
+  {
+   "title": "Driving to Safety: How Many Miles of Driving Would It Take to Demonstrate Autonomous Vehicle Reliability? (Kalra and Paddock, 2016)",
+   "publisher": "RAND Corporation",
+   "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1478/RAND_RR1478.pdf"
+  },
+  {
+   "title": "Comparison of Waymo Rider-Only Crash Data to Human Benchmarks at 7.1 Million Miles (Kusano et al.)",
+   "publisher": "arXiv",
+   "url": "https://arxiv.org/abs/2312.12675"
+  },
+  {
+   "title": "Safety Impact (data to September 2026)",
+   "publisher": "Waymo",
+   "url": "https://waymo.com/safety/impact/"
+  },
+  {
+   "title": "Self-Driving Vehicles Could Struggle to Eliminate Most Crashes (2020)",
+   "publisher": "Insurance Institute for Highway Safety",
+   "url": "https://www.iihs.org/news/detail/self-driving-vehicles-could-struggle-to-eliminate-most-crashes"
+  },
+  {
+   "title": "Cruise (autonomous vehicle)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cruise_(autonomous_vehicle)"
+  },
+  {
+   "title": "Waymo",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Waymo"
+  },
+  {
+   "title": "Robotaxi",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Robotaxi"
+  }
+ ]
+}

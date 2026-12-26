@@ -79,6 +79,9 @@ Reported by the writers. Nothing here has been confirmed yet.
 - automobile 11 (and outline, keyFacts): black "dried fastest" is not supported by Ford's archives; "728 minutes" but Ford's 12 h 28 min is 748; turnover "32 percent in 1913" looks monthly, the annual rate was 370 percent.
 - automobile 05: Benz's memoirs (1925, ghostwritten, on Zeno.org) say the sons proposed the trip, Eugen steered at departure, the brake blocks already had leather and were re-faced on the way, and mention no pharmacy stop.
 - automobile 07: the 40/38/22 split is one year's US output, not cars in use (Kirsch and Mom); Kettering's was not the first electric starter (Arnold, 1896; Coleman patent, 1903).
+- automobile 13: convoy "a few days" late; Wikipedia says about seven.
+- automobile 15: says every petrol starter finished Paris-Rouen; Wikipedia's results conflict on one retirement's engine type.
+- automobile 19: says ALVINN (1988) learned by watching a human drive; Pomerleau's 1988 paper says it was trained on simulated road images. Leaves out Waymo's November 2026 freeway suspension.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -224,3 +227,13 @@ Reported by the writers. Nothing here has been confirmed yet.
 - automobile 05-08: worked-example inputs are assumed, only mostly labelled: label the rest.
 - automobile 06: Jellinek order, 500,000 or 550,000 marks.
 - automobile 07: 2021 Nature Energy study cited through Scientific American.
+- automobile 13-16: most pages read as summaries, so check short quotations.
+- automobile 13: Eisenhower memo read through poor OCR. Outline topics left out: Lincoln Highway, Route 66, stop signs, filling stations.
+- automobile 14: Baum-Snow figures (18%, 6%) come from the 2005 working paper; the published abstract gives 17% decline and 8% growth: use the published ones. 10,000 sundown towns is an estimate.
+- automobile 15: 1894 times and 1903 deaths vary by source; drag areas are the writer's calculations.
+- automobile 16: lives-saved totals come from The Regulatory Review.
+- automobile 17-20: each lists 14 sources (12 wanted); most pages read as summaries, so check short quotations.
+- automobile 17: 1920s TEL deaths (15 or 17); 1926 panel report month; ethanol history rests on Kitman.
+- automobile 18: break-even, range and hydrogen inputs are labelled assumptions; Holland subsidy figures use the May 2016 PDF, the author's page gives different ones.
+- automobile 19: Waymo's 2026 items will date; false-alarm and Tempe braking examples are the writer's calculations: recompute.
+- automobile 20: world vehicle counts conflict (flagged); parking, fleet-life and hover figures are illustrative; Dargay data come from a 2006 draft.

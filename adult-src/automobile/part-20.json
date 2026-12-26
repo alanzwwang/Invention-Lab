@@ -1,0 +1,357 @@
+{
+ "n": 20,
+ "title": "The Automobile as a System: Retrospect, Constraints and Prospects",
+ "when": "1769 – the future",
+ "abstract": "This concluding chapter treats the automobile not as an object but as a system of vehicles, roads, fuels, laws and habits, and asks what two and a half centuries of development suggest about its future. It argues that the car emerged through the accumulation of separate solutions, that its spread followed income in a predictable S-shaped pattern, and that its costs are now governed less by the design of individual vehicles than by their number, speed and use of space. Evidence on road building, travel time and safety shows that technical improvements are partly absorbed by changes in behavior. Simple models indicate why fleets change slowly even when new sales change quickly, why denser batteries would not relieve congestion and why flight is an energy-intensive substitute for driving. The debate over whether the car's dominance was inevitable, engineered or chosen cannot be settled by any single case. It does show that technology sets limits, while prices, rules and the allocation of land decide what happens within them.",
+ "sections": [
+  {
+   "heading": "From Invention to System",
+   "blocks": [
+    "The question of who invented the car has no useful answer unless the invention is defined. Nicolas-Joseph Cugnot is widely credited with the first full-scale self-propelled road vehicle, a steam tricycle of 1769. François Isaac de Rivaz ran a vehicle with an internal combustion engine in 1807 or 1808. Karl Benz patented his Motorwagen in 1886, an event that many historians take as the birth of the modern car, and Bertha Benz made the first long road trip in 1888. Ransom Olds was producing affordable cars on a stationary production line by 1901, and Ford introduced the moving assembly line for cars in 1913 [1]. Each date marks a different achievement: motion without animals, a compact engine, a coherent design, proof of use, volume and low cost.",
+    "The intervals are as informative as the dates. More than a century separates Cugnot from Benz, and the delay was not due to a lack of desire. A road vehicle needs an engine that delivers enough power for its weight, and until the 1880s none did. After 1886 progress was rapid because complementary technologies had matured elsewhere, among them precision machining, electrical ignition, bicycle bearings, wire wheels and rubber tires. Invention in this sense is a matter of combination. The person who receives the credit has usually added the component that made the others work together.",
+    "A system also has parts that nobody would call inventions. Paved surfaces, fuel depots, licensing, insurance, traffic signals, parking rules and driving schools were all needed before the car could become ordinary. They were supplied by different institutions, often at public expense, and they made each vehicle more useful to its owner. Economists describe this as a network effect: every additional driver strengthens the case for another filling station or road, and each of these attracts more drivers. The same feedback makes a mature system hard to change, since a competing technology must be compared not with the car alone but with everything built around it.",
+    "This view also changes the interpretation of failure. Steam and electric cars of 1900 did not lose because they could not run. They lost as members of systems that grew more slowly: soft water for boilers, battery charging and skilled attention were less easily supplied across a continent than gasoline. A century later the electric car returned under conditions in which electricity supply was universal and the battery had been improved by another industry. The vehicle had changed less than its surroundings. A sound forecast for any proposed successor to the present car should therefore begin with the supporting parts, ask who would build them and pay for them, and only then consider the vehicle."
+   ]
+  },
+  {
+   "heading": "The Growth and Saturation of the Vehicle Stock",
+   "blocks": [
+    "Growth can be followed through registrations. The available series is imperfect. Countries classify vehicles differently and some never remove scrapped cars from the register. The first table gives one widely used compilation.",
+    {
+     "table": {
+      "caption": "World motor vehicle registrations, millions, with calculated average growth since the previous date shown [2]",
+      "head": [
+       "Year",
+       "Cars",
+       "Trucks and buses",
+       "Total",
+       "Average annual growth, percent"
+      ],
+      "rows": [
+       [
+        "1960",
+        "98.3",
+        "28.6",
+        "126.9",
+        "none"
+       ],
+       [
+        "1980",
+        "320.4",
+        "90.6",
+        "411.0",
+        "6.1"
+       ],
+       [
+        "2000",
+        "548.6",
+        "203.3",
+        "751.8",
+        "3.1"
+       ],
+       [
+        "2019",
+        "1,083.5",
+        "406.8",
+        "1,490.3",
+        "3.7"
+       ]
+      ]
+     }
+    },
+    "The total multiplied almost twelvefold in 59 years. Growth slowed as the rich countries approached their limits and then recovered as China motorized. Joyce Dargay, Dermot Gately and Martin Sommer modeled the process with data from 45 countries for 1960 to 2002. They related the number of vehicles per thousand people to income per head by a Gompertz curve, an asymmetric S-shape.",
+    {
+     "eq": "V = γ × exp(α × exp(β × G))",
+     "where": "V is long-run vehicles per 1,000 people, γ the saturation level, G income per head in thousands of 1995 dollars at purchasing power parity, and α and β negative constants (α = −5.90 for all countries)"
+    },
+    "Ownership grows slowly at very low incomes, about twice as fast as income between 3,000 and 10,000 dollars a head, and hardly at all once saturation is near [3]. For China the authors estimated γ as 807 and β as −0.14. At an income of 10 the inner exponential is exp(−1.4), or 0.247; multiplied by −5.90 it gives −1.45; and exp(−1.45) is 0.234. Long-run ownership is then 0.234 × 807, or about 189 vehicles per thousand, close to the authors' statement that China would reach 200 at about 10,000 dollars.",
+    {
+     "table": {
+      "caption": "Vehicles per 1,000 people and estimated saturation levels [3]",
+      "head": [
+       "Country",
+       "1960 (China 1962)",
+       "2002",
+       "Estimated saturation level"
+      ],
+      "rows": [
+       [
+        "United States",
+        "411",
+        "812",
+        "852"
+       ],
+       [
+        "Germany",
+        "73",
+        "586",
+        "728"
+       ],
+       [
+        "Japan",
+        "19",
+        "599",
+        "732"
+       ],
+       [
+        "China",
+        "0.38",
+        "16",
+        "807"
+       ],
+       [
+        "India",
+        "1.0",
+        "17",
+        "683"
+       ]
+      ]
+     }
+    },
+    "The model allows a rare opportunity to test a forecast. In 2006 the authors projected growth from 812 million vehicles in 2002 to 2.08 billion in 2030 [3], an average of 3.4 percent a year. That path passes through about 1.44 billion in 2019. The registration series gives 1.49 billion [2]. The agreement is good, although the two compilations are not identical and one success does not validate a model. Its implication is more important. If income continues to rise and nothing else changes, much of the growth in cars is still to come, in countries where the streets are already full. Saturation was estimated to be lower in densely populated and urbanized countries [3], which indicates that the final level is partly a matter of how people live and not of income alone."
+   ]
+  },
+  {
+   "heading": "Time, Speed and Induced Travel",
+   "blocks": [
+    "A faster vehicle might be expected to save time. In aggregate it seems mainly to buy distance. The analyst Yacov Zahavi observed that people spend a fairly constant amount of time traveling each day, and Cesare Marchetti generalized the idea to about one hour [5]. As a statement about individuals this is false, since commutes differ enormously. As a statement about averages over large populations it is roughly supported, for example by British travel surveys [5].",
+    "Its spatial consequence is large. If people accept half an hour each way, a town based on walking at 5 kilometers per hour has a radius of about 2.5 kilometers and an area of 20 square kilometers. At an average of 40 kilometers per hour the radius becomes 20 kilometers and the area about 1,260, which is 64 times greater. Suburban growth was thus not merely a matter of taste. Once cars were available, a far greater area of cheaper land came within the same daily allowance of time.",
+    "The road-building programs of the twentieth century were justified largely by reductions in congestion. Gilles Duranton and Matthew Turner tested the premise with data on American metropolitan areas. They needed to separate the effect of roads on traffic from the effect of expected traffic on the decision to build roads, and they did so by using historical variables, such as old railway routes and early highway plans, that influenced where roads were placed but had no direct bearing on modern traffic. Their preferred estimate of the elasticity of travel with respect to interstate lane length was 1.03 [4].",
+    {
+     "eq": "ΔQ/Q ≈ ε × ΔL/L",
+     "where": "Q is vehicle-kilometers traveled on the network, L the lane-kilometers of road and ε the elasticity"
+    },
+    "A 10 percent increase in lanes therefore produces about 10.3 percent more travel, and vehicles per lane are unchanged. The additional traffic came from more driving by residents, more trucking and new residents, with little diversion from other roads. Public transport did not reduce traffic either, for the same reason: road space that is released is filled [4]. The authors concluded that pricing was the main remaining candidate for reducing congestion [4]. This does not show that roads are worthless. The additional trips have value to those who make them. It shows that a promise of free-flowing traffic is usually a poor argument for a road, and that similar promises for automated cars deserve the same scrutiny."
+   ]
+  },
+  {
+   "heading": "Safety as a Property of the System",
+   "blocks": [
+    "The World Health Organization estimates that road crashes kill about 1.16 million people a year and injure between 20 and 50 million. Low- and middle-income countries have about 60 percent of the world's vehicles and 92 percent of the deaths. More than half of the victims are pedestrians, cyclists and motorcyclists, and crashes are the leading cause of death from ages 5 to 29 [6]. These figures establish that the problem is not solved by the vehicle technology described in earlier chapters, most of which protects people inside cars.",
+    "In 1949 the statistician R. J. Smeed found that deaths in 20 countries could be represented by a simple function of vehicles and population [7].",
+    {
+     "eq": "D = 0.0003 × (n × p²)^(1/3)",
+     "where": "D is annual road deaths, n the number of registered vehicles and p the population"
+    },
+    "Divided by population, the formula implies that deaths per person increase with the cube root of vehicles per person. If ownership doubles, deaths per person rise by 26 percent, but deaths per vehicle fall by 37 percent. Smeed attributed the pattern to collective psychology: people tolerate a certain level of danger and then react against it [7]. The relation held remarkably well across countries for decades, and it conveyed an uncomfortable suggestion that engineering made little difference.",
+    "Later data weakened that inference. A study of 139 countries in 2007 found the formula still applicable at about 0.2 to 0.3 vehicles per person, but it found fewer deaths than predicted at higher levels of ownership. In the Australian state of Victoria, deaths rose above the prediction until about 1970 and then fell from about 1,000 a year to fewer than 300 by 2009, while vehicles and population increased [7]. Critics credit laws on seat belts, speed and alcohol together with better cars and roads. Others attribute the improvement mainly to economic conditions and not to particular interventions. The dispute is about causes; the decline itself is not in doubt, and it shows that the historical curve was a description and not a law.",
+    "Speed is the variable that links design with policy. The WHO reports that each increase of 1 percent in mean speed raises the risk of a fatal crash by about 4 percent [6]. A fourth-power relation of this kind implies that reducing mean speed by 5 percent multiplies fatal crashes by 0.95⁴, or 0.81, a fall of nearly one-fifth. Speed also decides whether a crash occurs at all. Compare two cars that brake at 7 meters per second squared after a reaction time of one second. From 50 kilometers per hour the first stops in about 28 meters. The second, traveling at 60, covers 16.7 meters before braking begins and is still moving at about 40 kilometers per hour at the point where the first has stopped. A pedestrian standing there is missed by one car and struck by the other. The WHO adds that a pedestrian's risk of death rises 4.5 times as the speed of impact increases from 50 to 65 kilometers per hour [6]. Few technical devices promise so much at so little cost as moderate speed. That such a measure is often resisted illustrates how the benefits of driving are felt by individuals each day, whereas the reduction in risk is a statistical fact that nobody experiences directly."
+   ]
+  },
+  {
+   "heading": "Space, Parking and the Price of Streets",
+   "blocks": [
+    "A private car is in use for about 4 to 5 percent of the time and parked for the rest [10]. Its demand for space is thus mostly a demand for storage, multiplied because a car needs a place at home, at work and at other destinations. The amount is surprisingly uncertain. Mikhail Chester and colleagues found so little national data for the United States that they constructed five scenarios, which ranged from 105 million to 2 billion spaces. Including the construction and maintenance of parking added 6 to 23 grams of carbon dioxide equivalent to the 230 to 380 emitted per passenger-kilometer over the life cycle [9]. In Los Angeles about 14 percent of land was devoted to parking [10].",
+    "Taking 25 square meters per space, including access lanes, as an illustrative value, one billion spaces would occupy 25,000 square kilometers. Neither a cleaner engine nor an automated driver changes the size of a stationary car. Only fewer cars, smaller cars or more intensive use can do so.",
+    "Street space in most cities is allocated by waiting. Congestion pricing substitutes a charge, on the principle that a driver entering a crowded street should face the delay imposed on others. A simple case shows the size of the effect. If one additional car on a crowded route delays each of 1,000 others by a single second, it causes 1,000 seconds, or almost 17 minutes, of delay in total. At a value of 20 dollars per hour, that is worth about 5.60 dollars. The driver, who experiences only the average delay, does not notice the cost and has no reason to consider it. A charge of that amount makes the driver compare the value of the trip with its full cost.",
+    "Such charges raise a question of fairness. A flat fee takes a larger share of a small income than of a large one. Against this, the poorest residents of large cities often do not own cars and gain if buses move faster and receive the revenue. Whether a scheme is regressive thus depends on who drives at present and on how the money is spent, and New York included a discount of 50 percent on daytime charges for drivers with low incomes after their first ten trips in a month [8]. Leaving streets unpriced is not neutral either, since it distributes space to those who have a car and time to wait.",
+    "Singapore, London and Stockholm adopted forms of congestion pricing, and New York followed on 5 January 2025 with a daytime charge of 9 dollars for most cars entering Manhattan south of 61st Street. Over the first eleven months, vehicle counts in the zone were about 11 percent lower than before. Estimated revenue for the year was about 548 million dollars, which was to support investment in public transport [8].",
+    "The results also show how difficult evaluation can be, even with a clear date of introduction and dense instrumentation. Travel times improved within the zone, while those on some highways in the Bronx lengthened in the first weeks. On air quality, one study found a fall of 22 percent in peak fine-particle pollution in the zone and others found little or no change [8]. The studies used different baselines, measures and periods. The policy survived a series of lawsuits and an attempt by the federal government to withdraw its approval, which a judge ruled unlawful in 2026 [8]. Its legal history suggests that the main obstacle to pricing is not technical. Drivers have regarded access to streets as a right acquired by custom."
+   ]
+  },
+  {
+   "heading": "The Slow Replacement of the Fleet",
+   "blocks": [
+    "By 2025 about one new car in four was electric or a plug-in hybrid, but only about one in twenty of the cars in use [1]. The difference is a consequence of durability. Suppose that a fleet of constant size retires a fraction 1/T of its vehicles each year and that a share s of replacements are electric.",
+    {
+     "eq": "E(t) = s × (1 − exp(−t/T))",
+     "where": "E is the electric share of the fleet after t years, s the electric share of new sales, held constant, and T the average vehicle life in years"
+    },
+    "Even if every new car sold were electric from tomorrow, with T equal to 18 years the share would be 43 percent after ten years and would need about 41 years to reach 90 percent. The model is crude, because real vehicles rarely disappear when new and are more likely to be scrapped when old, which delays the early change and hastens its completion. The qualitative conclusion is secure. Decisions about new cars today determine emissions for about two decades, and policies directed only at new sales act slowly. Faster reductions require less driving, cleaner electricity or earlier retirement of the most polluting vehicles. Exported used cars complicate the calculation, since retirement in one country may be the start of a second life in another.",
+    "Batteries could improve the electric car considerably. In a solid-state battery a ceramic, glass or polymer replaces the liquid electrolyte, which may permit an anode of lithium metal and a higher specific energy. Conventional cells are generally below 300 watt-hours per kilogram, and some solid-state designs are reported to exceed 350. The obstacles are filaments of lithium that penetrate the electrolyte, resistance and loss of contact at the interfaces as the electrodes swell and shrink, the need for sustained pressure, and cost [11]. Announced dates have repeatedly passed. Firms promised volume production for 2020, 2021, 2022 and 2024, and at the start of 2026 the market had not reached scale [11]. The record recommends caution about forecasts made by those who seek investment, without implying that the technology will fail.",
+    "It is also useful to ask what success would achieve. A battery with 30 percent more energy per kilogram would make a lighter or longer-range car, and lower cost would widen the market. It would not affect the space the car occupies, and by making driving cheaper it might increase traffic. Improvement in a component solves the problem of the component."
+   ]
+  },
+  {
+   "heading": "Automated, Shared and Airborne Futures",
+   "blocks": [
+    "Projections of automated driving differ mainly in their assumptions about behavior. In an optimistic scenario, shared vehicles replace most private ones. If a car is used for 5 percent of the time, a fleet used for 40 percent could in principle carry the same trips with one-eighth of the vehicles. That arithmetic fails at the morning peak, when many people want to travel at once, unless they agree to share a vehicle and not merely to use it in succession. Shared cars also travel empty between customers.",
+    "In a pessimistic scenario private automated cars make time in traffic less burdensome, so people accept longer trips. Reviews conclude that private automated vehicles may increase total travel [10], as the evidence on induced demand would suggest. One engineering study estimated that a lane now carrying about 2,200 vehicles an hour could carry 8,200 if vehicles were automated [10]. If Duranton and Turner's result applies to capacity created by software as it does to capacity created by concrete, much of that gain would be filled. The outcome will depend on whether empty and single-occupant trips are priced, and on whether street space is reassigned before the vehicles arrive.",
+    "Electric aircraft that take off vertically are often presented as a way to escape congestion. The physics of hovering sets a severe limit. An aircraft supports its weight by accelerating air downward, and for an ideal rotor the power needed is as follows.",
+    {
+     "eq": "P = T × √(T / (2 × ρ × A))",
+     "where": "P is the ideal hover power in watts, T the thrust in newtons (equal to weight), ρ the air density and A the total rotor disk area"
+    },
+    "Consider an aircraft of 2,000 kilograms, with a weight of 19,600 newtons, in air of density 1.225 kilograms per cubic meter. With the low disk loading of a light helicopter, 14 kilograms per square meter [12], ideal hover power is about 147 kilowatts. With the high disk loading of a tiltrotor such as the V-22, 130 kilograms per square meter [12], it is about 450. Losses increase both figures by roughly 40 percent. The car analyzed in Chapter 18 needs about 14 kilowatts at the wheels to maintain 100 kilometers per hour. A design with wings hovers only briefly and may be reasonably efficient in cruise, but short urban trips contain a large proportion of hover, and reserves must be carried for safety. Such aircraft may find markets in medical transport, airport connections and regions with poor roads. They cannot move more than a small fraction of the people who now travel by road, and their noise and landing sites would impose external costs of a familiar kind."
+   ]
+  },
+  {
+   "heading": "Evidence and Debate: Was the Car's Dominance Inevitable?",
+   "blocks": [
+    "Three kinds of explanation are offered for the central place of the car in modern societies. The first is close to technological determinism: the car was superior to the alternatives, and rising income made its adoption inevitable. The regularity of the ownership curves gives this view some support. The second treats dominance as engineered by interested parties. Its best-known example is the American streetcar. In 1949 General Motors, Firestone, Standard Oil of California and others were convicted of conspiring to monopolize the sale of buses and supplies to transit companies controlled by National City Lines, although they were acquitted of conspiring to monopolize the ownership of those companies [14]. In 1974 a Senate staff member, Bradford Snell, argued that the scheme had destroyed urban rail. Most transit scholars disagree. They emphasize fixed fares during inflation, the obligation to pay for street paving, the Depression, a law of 1935 that separated electric utilities from transit, congestion, suburban growth and public subsidy of highways. One estimate is that the companies' activities reached only about 10 percent of transit systems [14]. The conspiracy was real, but as a general explanation it is inadequate.",
+    "The third explanation is social constructivism, developed in the 1980s by Trevor Pinch and Wiebe Bijker, among others. It holds that an artifact has different meanings for different social groups, and that its form becomes stable only when a dispute among them is closed [13]. The street is a good example. In about 1900 it was a place for walking, trade and play as well as transport. Its redefinition as a channel for motor traffic was the result of campaigns, ordinances and engineering standards. Critics such as Langdon Winner object that this approach explains origins well but neglects consequences, and that it overlooks groups too weak to take part in the dispute [13]. Both criticisms apply here. Those who are too young, old, poor or disabled to drive have seldom been consulted about the form of a society that assumes driving.",
+    "Quantitative evidence and social history can be reconciled if they are understood as answering different questions. Income explains much of the variation in the number of cars. It does not explain why cities of similar wealth differ in how much their residents drive, how many pedestrians die or how much land is paved. Those differences reflect decisions about prices, rules and space, and decisions can be changed, although at a cost that increases with the capital already invested.",
+    "The numbers themselves remain subject to revision. The registration series used here gives 1.49 billion motor vehicles of all types in 2019, whereas another current summary gives more than 1.6 billion cars alone in 2025 [1, 2]. The difference is too great to be explained by six years of growth in cars, and it must partly reflect different definitions and methods. A field in which even the basic count is uncertain should be modest about precise predictions."
+   ]
+  },
+  {
+   "heading": "What the Record Supports",
+   "blocks": [
+    "Several conclusions seem robust. Major changes in the automobile have come from combinations of technologies developed for other purposes: the bicycle's tire, the meatpacker's overhead line and the video camera's battery. Technical feasibility has usually preceded wide adoption by decades, and the delay has been caused by cost, infrastructure and institutions. Harms have been recognized late, commonly through measurement by people outside the industry, and regulation has worked best when it specified a result, tested it honestly and allowed time for engineers to respond. Gains in efficiency have been partly consumed by more travel, greater mass and higher speed.",
+    "The same record warns against two errors of prediction. One is to assume that a visible trend will continue without limit; the ownership curve bends, and learning becomes slower. The other is to assume that nothing fundamental will change because the system is so large. The horse-drawn economy was also large, well capitalized and supported by law, and in the cities of rich countries it disappeared within a few decades. What replaced it was not foreseen in detail by anyone, including those who built the first engines.",
+    "About 1.16 million deaths a year [6], roughly a tenth of energy-related carbon dioxide from cars and vans [1], and a large share of urban land are the present costs of a technology that also gives billions of people access to work, care and one another. The task is not to pass judgment on the car as a whole. It is to determine, place by place, which journeys need it, what kind of vehicle they need and who should pay for the consequences. Those are questions of engineering and economics, but they are also questions of politics, and the history of the automobile suggests that they are answered by default when they are not answered deliberately."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Network effect",
+   "def": "The increase in the value of a product or system to each user as the number of users and supporting facilities grows."
+  },
+  {
+   "term": "Gompertz curve",
+   "def": "An asymmetric S-shaped function used to describe growth that begins slowly, accelerates and then approaches a saturation level."
+  },
+  {
+   "term": "Travel time budget",
+   "def": "The hypothesis that the average time people spend traveling each day is roughly stable across periods and places."
+  },
+  {
+   "term": "Induced demand",
+   "def": "Additional travel that results from an increase in road capacity or a reduction in the cost of driving."
+  },
+  {
+   "term": "Elasticity",
+   "def": "The percentage change in one quantity associated with a one percent change in another."
+  },
+  {
+   "term": "Congestion pricing",
+   "def": "A charge for using roads at busy places or times, intended to reflect the delay each vehicle imposes on others."
+  },
+  {
+   "term": "Fleet turnover",
+   "def": "The gradual replacement of vehicles in use through scrappage and new sales."
+  },
+  {
+   "term": "Solid-state battery",
+   "def": "A battery in which a solid electrolyte replaces the liquid one, potentially allowing higher specific energy."
+  },
+  {
+   "term": "Disk loading",
+   "def": "The weight supported by a rotor divided by the area it sweeps, which determines the ideal power needed to hover."
+  },
+  {
+   "term": "Social constructivism",
+   "def": "The view that the form and meaning of a technology are settled through negotiation among social groups and not by technical merit alone."
+  }
+ ],
+ "check": [
+  {
+   "q": "According to Duranton and Turner, what is the likely effect of increasing a city's interstate lane-kilometers by 10 percent?",
+   "a": "About 10 percent more vehicle travel, leaving traffic per lane roughly unchanged",
+   "wrong": [
+    "A lasting fall of 10 percent in travel times",
+    "No additional travel, only diversion from other roads",
+    "A fall in population as residents leave the city"
+   ],
+   "why": "The estimated elasticity is 1.03, and little of the extra traffic is diverted from other roads."
+  },
+  {
+   "q": "If every new car were electric and the average vehicle life were 18 years, what share of the fleet would be electric after 18 years in the simple model?",
+   "a": "About 63 percent",
+   "wrong": [
+    "100 percent",
+    "About 50 percent",
+    "About 18 percent"
+   ],
+   "why": "E = 1 − exp(−1), which is about 0.63. The model assumes that a constant fraction of the fleet is retired each year."
+  },
+  {
+   "q": "Why does an aircraft with small, highly loaded rotors need more hover power than a helicopter of the same weight?",
+   "a": "It must accelerate a smaller mass of air to a higher speed, which takes more energy for the same thrust",
+   "wrong": [
+    "Small rotors generate no lift near the ground",
+    "Its batteries are always heavier than the airframe",
+    "Air becomes denser as rotor size falls"
+   ],
+   "why": "Ideal hover power varies with the inverse square root of disk area, so less area means more power."
+  },
+  {
+   "q": "What did the 1949 conviction involving National City Lines establish?",
+   "a": "A conspiracy to monopolize the sale of buses and supplies to certain transit companies",
+   "wrong": [
+    "That General Motors had closed every streetcar line in the country",
+    "A conspiracy to monopolize ownership of transit companies",
+    "That buses were more dangerous than streetcars"
+   ],
+   "why": "The defendants were acquitted on the ownership charge, and most scholars attribute the decline of streetcars mainly to other causes."
+  }
+ ],
+ "discussion": [
+  "If gains in road capacity are filled by new traffic, on what grounds should a government decide whether to build a road?",
+  "Should cities restrict or price empty automated vehicles before they become common, or wait for evidence of harm?",
+  "Which decisions made between 1900 and 1960 did most to fix the car's place in daily life, and which of them could realistically be reversed?"
+ ],
+ "sources": [
+  {
+   "title": "Car",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Car"
+  },
+  {
+   "title": "Motor vehicle",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Motor_vehicle"
+  },
+  {
+   "title": "Vehicle Ownership and Income Growth, Worldwide: 1960-2030 (Dargay, Gately and Sommer, April 2006 draft)",
+   "publisher": "New York Energy Forum",
+   "url": "https://www.nyenergyforum.org/Data/Sites/1/media/resources/Gately_Vehicle_Projections_3m6.pdf"
+  },
+  {
+   "title": "The Fundamental Law of Road Congestion: Evidence from US Cities (Duranton and Turner, American Economic Review, 2011)",
+   "publisher": "Brown University, Department of Economics",
+   "url": "https://economics.brown.edu/sites/g/files/dprerj726/files/news/Duranton_Turner_AER_2011.pdf"
+  },
+  {
+   "title": "Marchetti's constant",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Marchetti%27s_constant"
+  },
+  {
+   "title": "Road Traffic Injuries (fact sheet)",
+   "publisher": "World Health Organization",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries"
+  },
+  {
+   "title": "Smeed's law",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Smeed%27s_law"
+  },
+  {
+   "title": "New York congestion pricing",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/New_York_congestion_pricing"
+  },
+  {
+   "title": "Parking Infrastructure: Energy, Emissions, and Automobile Life-Cycle Environmental Accounting (Chester, Horvath and Madanat, 2010)",
+   "publisher": "Environmental Research Letters",
+   "url": "https://iopscience.iop.org/article/10.1088/1748-9326/5/3/034001"
+  },
+  {
+   "title": "Impact of self-driving cars",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Impact_of_self-driving_cars"
+  },
+  {
+   "title": "Solid-state battery",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Solid-state_battery"
+  },
+  {
+   "title": "Disk loading",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Disk_loading"
+  },
+  {
+   "title": "Social construction of technology",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Social_construction_of_technology"
+  },
+  {
+   "title": "General Motors streetcar conspiracy",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/General_Motors_streetcar_conspiracy"
+  }
+ ]
+}

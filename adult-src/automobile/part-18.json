@@ -1,0 +1,361 @@
+{
+ "n": 18,
+ "title": "The Return of the Electric Car: Electrochemistry, Policy and Industrial Learning",
+ "when": "1990s – today",
+ "abstract": "Electric cars disappeared from general use in the early twentieth century because batteries could not match liquid fuel. This chapter asks why they returned and how far the usual explanation, a cheaper battery, is sufficient. It follows the California zero-emission rule of 1990 and the General Motors EV1, the development of the lithium-ion cell, the physical basis of the vehicle's efficiency, and the subsidies that created mass markets in Norway and China. It argues that technical and political causes cannot be separated. The cell was developed for portable electronics, and public policy then paid for the early vehicles through which manufacturers learned to make large packs cheaply. The environmental balance is favorable in most settings but depends on the electricity supply, on the vehicle replaced and on where pollution falls. Economists have reached different conclusions because they count different things. Mining, cold-weather range, and access to charging remain practical limits, and hydrogen fuel cells face a disadvantage in energy efficiency that better engineering can reduce but not remove.",
+ "sections": [
+  {
+   "heading": "The Storage Problem",
+   "blocks": [
+    "An electric vehicle has always had an excellent motor and an inadequate store of energy. Gasoline releases about 12 kilowatt-hours of heat per kilogram, and the oxygen needed to burn it is taken from the air and need not be carried. A battery contains all its reactants. The first car to use lithium-ion cells in series production, the Tesla Roadster of 2008, had a pack of 53 kilowatt-hours with a mass of 450 kilograms, or about 118 watt-hours per kilogram [4]. In stored energy alone gasoline was therefore about a hundred times better.",
+    "The comparison of stored energy overstates the difficulty, because the two drivetrains use energy so differently. According to the Environmental Protection Agency, a gasoline vehicle converts about 16 to 25 percent of the energy in its fuel into movement, whereas an electric vehicle uses about 87 to 91 percent of the energy drawn from its battery and recovered in braking [10]. At 20 percent, a kilogram of gasoline yields about 2.4 kilowatt-hours of useful work. At 88 percent, a kilogram of the Roadster's pack yields about 0.10. The practical ratio is then about 23 to 1. That was still a severe handicap, but a car can tolerate it. A gasoline car carries perhaps 40 kilograms of fuel and a heavy engine, and an electric car carries several hundred kilograms of battery and a small motor.",
+    "The demand side can be estimated from the forces that oppose steady motion on a level road.",
+    {
+     "eq": "E = (C_rr × m × g + ½ × ρ × C_d × A × v²) / η",
+     "where": "E is battery energy per meter in joules, C_rr the rolling-resistance coefficient, m the mass, g the acceleration due to gravity, ρ the air density, C_d × A the drag area, v the speed and η the efficiency from battery to wheels"
+    },
+    "Consider an illustrative modern car with a mass of 1,900 kilograms, a rolling coefficient of 0.010, a drag area of 0.65 square meters and an efficiency of 0.85, in air of density 1.2 kilograms per cubic meter. At 100 kilometers per hour the rolling force is about 186 newtons and the drag about 301, a total of 487. That corresponds to 0.16 kilowatt-hours per kilometer from the battery, so 60 kilowatt-hours would last about 380 kilometers. At 130 kilometers per hour drag rises to about 509 newtons and the range falls to about 265 kilometers. Heating is a further load, since an efficient motor offers little waste heat for the cabin. The EPA states that cold weather and the use of heat can reduce range by about 40 percent [10].",
+    "These relations explain the engineering priorities of the field. Reducing drag and rolling resistance saves battery as well as energy, and the battery saved reduces mass. The history of the modern electric car is largely the history of making the energy store lighter and, above all, cheaper."
+   ]
+  },
+  {
+   "heading": "The California Mandate and the EV1",
+   "blocks": [
+    "The first impulse came from air-quality policy. In 1990 the California Air Resources Board adopted rules requiring the seven largest manufacturers to offer zero-emission vehicles as 2 percent of their sales by 1998, 5 percent by 2001 and 10 percent by 2003 [3]. The board was the agency responsible for the state's smog, and the aim was cleaner urban air. The measure followed the logic of technology forcing described in the previous chapter. It differed in one respect. Converters were an addition to an established car, whereas the mandate required a different kind of vehicle and a public willing to buy it.",
+    "General Motors produced the EV1 for the 1997 and 1999 model years. The car was an impressive piece of energy accounting. Its drag coefficient was 0.19, its drag area only 0.367 square meters, and a three-phase induction motor supplied 102 kilowatts through a transistor inverter [3]. The weakness was the battery. The first version carried 16.5 kilowatt-hours in lead-acid cells and weighed 1,400 kilograms. Under current EPA procedures its range is put at 55 miles, against 105 miles for the later version with 26.4 kilowatt-hours in nickel-metal hydride cells [3]. Only 1,117 were built. They were leased and never sold, and the contracts prohibited purchase [3].",
+    "The industry resisted the mandate throughout. After trials with drivers in 1994, General Motors concluded that electric cars were not yet commercially viable and asked regulators to postpone or cancel the deadline [3]. The rule was later relaxed. General Motors stopped production in 1999, declined in 2002 an offer by 58 drivers to extend their leases, and recalled the cars from late 2003. About 40 went to museums and schools without working drivetrains, and most of the rest were crushed [3].",
+    "The episode has been read in two ways. Former lessees and advocates accused the company of sabotaging a promising product to protect its income from parts, or in alliance with oil interests [3]. The company replied that the niche was unprofitable. The accounts give some support to the company's reading. It spent just under 500 million dollars on the EV1 and related technology, more than 1 billion in total by one reckoning, and unofficial estimates of the cost of each car run from 80,000 to 100,000 dollars [3]. Divided by 1,117 cars, 500 million dollars amounts to nearly 450,000 dollars apiece. No plausible lease could recover it. Yet a loss on early units is normal for a new technology, and the relevant question is whether the company abandoned knowledge that would have become valuable. Its chief executive later named the discontinuation as his greatest regret [3]. The strongest conclusion is modest: with the batteries of 1999 the EV1 was not a commercial car, and the decision to stop left the field open to firms that began with a different battery.",
+    "A second response to the same technical limits was to reduce the battery and not eliminate the engine. Toyota began selling the Prius in Japan in December 1997. It carried a nickel-metal hydride pack of only 1.78 kilowatt-hours, less than a tenth of the later EV1's, which weighed about 53 kilograms [2]. A power-split transmission let engine and motor drive the car separately or together. The battery stored braking energy and supplied bursts of power, so that the engine, operating on the efficient but weak Atkinson cycle, could run nearer its best conditions [2]. All the energy still came from gasoline, but the car needed no charger and had no limit of range. Toyota executives admitted that the company lost money on each car of the first version, and that it broke even with the second [2]. Sales passed one million in 2008 and five million by 2022 [2]. The comparison with the EV1 is instructive. Both firms lost money at first; one had a product that existing roads, fuel stations and customers could absorb at once, and it continued. The hybrid also gave manufacturers experience with motors, inverters and battery control that applied directly to later electric cars."
+   ]
+  },
+  {
+   "heading": "The Lithium-Ion Cell",
+   "blocks": [
+    "Lithium attracts battery designers because it is the lightest metal and one of the most ready to give up an electron, a combination that yields high voltage for low mass. The difficulty was to exploit lithium without the hazards of the metal. In the 1970s M. Stanley Whittingham demonstrated a cathode of titanium disulfide, a layered solid into which lithium ions can be inserted without destroying the structure [1]. The process is called intercalation. In 1980 John Goodenough and Koichi Mizushima replaced the sulfide with lithium cobalt oxide, which works at a higher voltage. In 1985 Akira Yoshino found that petroleum coke could serve as a stable anode, so that metallic lithium was no longer needed, and Sony sold the first commercial cells in 1991 [1]. Whittingham, Goodenough and Yoshino shared the Nobel Prize in Chemistry for 2019.",
+    {
+     "eq": "LiC₆ + CoO₂ ⇌ C₆ + LiCoO₂",
+     "where": "Discharge proceeds from left to right in a cell with a graphite anode: lithium leaves the graphite, crosses the electrolyte as an ion and enters the cobalt oxide, while its electron passes through the external circuit"
+    },
+    "The reaction shows why the cell can be recharged many times. Neither electrode dissolves and reforms, as lead does in a starter battery; each acts as a host that lithium enters and leaves. The cell depends as well on an accident of surface chemistry. The electrolyte is not stable against a charged anode. In the presence of ethylene carbonate, it decomposes to form a thin film that then prevents further decomposition [1]. This layer, the solid electrolyte interphase, uses up a little lithium and is one source of gradual loss of capacity. Loss accelerates at high temperature, at low temperature and when a cell is held at full charge, and a cell is conventionally regarded as worn when about 80 percent of its original capacity remains [1].",
+    "The same energy that makes the cell useful makes it hazardous if control is lost. In thermal runaway a cell generates heat faster than it can shed it. Temperatures can exceed 500 °C, and some cathodes release oxygen that feeds the fire. Damage, overcharging and internal short circuits are typical causes, and charging below freezing can deposit metallic lithium on the anode [1]. A vehicle pack therefore needs cooling, monitoring of individual groups of cells and barriers between them.",
+    "There is no single lithium-ion battery but a family, distinguished mainly by the cathode. Nickel-rich oxides store the most energy per kilogram. Lithium iron phosphate stores less, at a nominal 3.2 volts instead of about 3.7, but it is less prone to thermal runaway, lasts longer and contains neither cobalt nor nickel [1]. The choice is a compromise among range, cost, safety and supply. In 2025 packs of iron phosphate cost 81 dollars per kilowatt-hour on average and packs of nickel-manganese-cobalt chemistry 128 [5]. For a pack of 60 kilowatt-hours the difference is about 2,800 dollars, which is large enough to decide the design of an inexpensive car.",
+    "Tesla's Roadster shows how the new cell entered the vehicle industry. The firm did not wait for an automotive battery. It used 6,831 small cylindrical cells of a type already mass-produced for electronics, arranged as 99 groups in series, each of 69 cells in parallel [4]. The arithmetic follows directly. At about 3.7 volts per cell, 99 in series give about 366 volts. At the early motor's rating of 185 kilowatts, the pack must deliver about 505 amperes, or a little over 7 amperes from each cell. Small cells also limit the energy available if one fails, provided that failure does not spread. The price of around 100,000 dollars and total sales of about 2,450 cars made the Roadster a demonstration rather than a mass product [4], but the demonstration established that the relevant scale economies already existed in another industry."
+   ]
+  },
+  {
+   "heading": "Motors, Inverters and Regenerative Braking",
+   "blocks": [
+    "The traction motor is comparatively old technology, but the electronics that govern it are not. An induction or permanent-magnet motor runs on alternating current whose frequency sets its speed. The battery supplies direct current. An inverter, a set of high-power transistors switched thousands of times a second, synthesizes the required waveform and so controls torque and speed continuously. In the EV1 this function was performed by insulated-gate bipolar transistors [3].",
+    "Torque is available from rest, and it is held roughly constant up to a certain speed, after which the motor delivers roughly constant power. This curve closely matches the demand of a vehicle, so that one fixed reduction gear is enough; the Roadster's was 8.27 to 1 [4]. Clutch, multi-speed transmission and starter disappear.",
+    "A motor driven by the wheels acts as a generator, so part of the kinetic energy of the car can be returned to the battery.",
+    {
+     "eq": "E_rec = η_rt × ½ × m × v²",
+     "where": "E_rec is the energy available for reuse after a stop, η_rt the round-trip efficiency from wheels to battery and back to wheels, m the mass and v the initial speed"
+    },
+    "A car of 1,900 kilograms traveling at 50 kilometers per hour, or 13.9 meters per second, has a kinetic energy of about 183 kilojoules, or 0.051 kilowatt-hours. If two-thirds survives the round trip, each stop returns about 0.034 kilowatt-hours, enough to drive roughly 200 meters at the highway consumption calculated above. The benefit is thus considerable in a city with many stops and small on an open road. This reverses the usual pattern of a gasoline car, which is least efficient in traffic. Recovery is limited by the power the battery can accept, which falls when it is cold or full, and only the driven wheels contribute, so friction brakes remain necessary.",
+    "Efficiency also determines the cost of charging. The Roadster drew 28 kilowatt-hours from the wall for each 100 miles but used 21.7 at the battery [4], so about 22 percent of the purchased energy was lost in charging and storage. Later systems do better, but the difference between energy bought and energy used should not be ignored when electric and gasoline cars are compared."
+   ]
+  },
+  {
+   "heading": "Learning Curves and the Price of a Pack",
+   "blocks": [
+    "The decisive change after 1991 was economic. The price of lithium-ion cells per kilowatt-hour fell by about 99 percent between 1991 and 2024, while the energy stored per unit volume more than tripled between 1991 and 2018 [1]. BloombergNEF, whose annual survey is the usual reference, reported an average pack price of 108 dollars per kilowatt-hour across all uses in 2025. For battery-electric vehicles the average was 99 dollars, the second year below 100 [5].",
+    "Such declines are often summarized by a learning curve, in which price falls by a fixed proportion each time cumulative production doubles.",
+    {
+     "eq": "P = P₀ × (1 − L)ⁿ",
+     "where": "P is the price after n doublings of cumulative output, P₀ the starting price and L the learning rate, about 0.19 for lithium-ion batteries [1]"
+    },
+    "To reduce a price to one percent of its starting value at this rate requires n = ln(0.01) / ln(0.81), or about 22 doublings. That is an increase in cumulative output of about four million times, from a very small beginning. The calculation indicates why percentage declines must eventually slow. Each doubling is easy when output is tiny and difficult when the industry is already vast.",
+    "A learning curve describes a correlation and not a cause. Price may fall because output grows, but output also grows because price falls, and research may drive both. Micah Ziegler, Juhyun Song and Jessika Trancik of the Massachusetts Institute of Technology tried to separate the mechanisms by modeling the cost of a cell from its components. They concluded that research and development, especially in chemistry and materials science, played \"an outsized role in cost reduction\" [7]. The finding matters for policy. If scale were the only cause, any subsidy for purchase would do equally well. If research was more important, public money spent only on deployment may be poorly allocated.",
+    "Regional differences persist even in a global industry. In 2025 the average pack cost 84 dollars per kilowatt-hour in China; prices were about 44 percent higher in North America and 56 percent higher in Europe [5]. The implied figures are about 121 and 131 dollars. On a pack of 60 kilowatt-hours the European disadvantage is about 2,800 dollars. Lower prices in China reflect a combination of scale, supply chains, competition and the greater use of iron phosphate, and they help to explain why tariffs on electric cars became a matter of dispute."
+   ]
+  },
+  {
+   "heading": "Making a Market: Norway and China",
+   "blocks": [
+    "Prices alone did not create the early market, as the variation among countries demonstrates.",
+    {
+     "table": {
+      "caption": "Plug-in share of new car sales, percent, battery-electric and plug-in hybrid combined [8]",
+      "head": [
+       "Year",
+       "World",
+       "China",
+       "Europe",
+       "United States",
+       "Norway"
+      ],
+      "rows": [
+       [
+        "2013",
+        "0.3",
+        "0.08",
+        "0.49",
+        "0.60",
+        "6.1"
+       ],
+       [
+        "2016",
+        "0.86",
+        "1.31",
+        "1.3",
+        "0.90",
+        "29.1"
+       ],
+       [
+        "2019",
+        "2.5",
+        "4.9",
+        "3.6",
+        "1.9",
+        "55.9"
+       ],
+       [
+        "2021",
+        "8.6",
+        "15.0",
+        "19.0",
+        "4.0",
+        "86.2"
+       ],
+       [
+        "2023",
+        "16.0",
+        "37.0",
+        "23.4",
+        "9.4",
+        "90.4"
+       ],
+       [
+        "2025",
+        "25.0",
+        "54.0",
+        "29.1",
+        "9.1",
+        "97.4"
+       ]
+      ]
+     }
+    },
+    "All these markets had access to broadly similar technology. Their shares in 2019 nevertheless ranged from 1.9 to 55.9 percent. The source compiles several series, and its figures for particular years differ slightly from one table to another, but no plausible revision would remove the contrast [8].",
+    "Norway acted by reducing the relative price of electric cars. It taxed the purchase of conventional cars heavily and exempted electric ones, from import tax in 1990, from road tolls in 1997 and from value-added tax of 25 percent in 2001. Access to bus lanes and free public parking followed [6]. The results were strong but not free. The exemptions from purchase taxes cost the state about 3 billion kroner in 2014 [6]. The economist Bjart Holtsmark argued that the scheme encouraged households to buy a second car and to drive on routes served by public transport, and he put the cost of avoided carbon dioxide at 13,600 dollars per tonne. The advocacy group Grønn bil disputed the assumptions and calculated 2,499 dollars [6]. Even the lower figure was far above the price of reducing emissions elsewhere, so the defense of the policy depends on its later influence on technology and markets. Norway's hydroelectric supply, high incomes and lack of a domestic car industry also make it an uncertain model for others.",
+    "China pursued an industrial as well as an environmental aim. Scott Kennedy of the Center for Strategic and International Studies estimated government support for electric vehicles at 230.9 billion dollars between 2009 and 2023, consisting mostly of purchase rebates and exemption from sales tax. Support per vehicle fell from 13,860 dollars in 2018 to just under 4,800 in 2023 [9]. The estimate is uncertain in both directions. Official figures for the tax exemption in 2023 would cut the total for that year by about half, while cheap land, credit and local equity investments were not counted [9]. Kennedy observes that the same numbers fit two interpretations: persistent distortion of a market, or temporary support for an infant industry that declined as the industry matured [9].",
+    "By 2025 worldwide sales of plug-in cars exceeded 20 million, a quarter of the total, and China accounted for a majority of its own market [8]. The American share, by contrast, was slightly lower in 2025 than in 2023. Diffusion is not automatic, even when the price of the main component is falling."
+   ]
+  },
+  {
+   "heading": "The Environmental Balance",
+   "blocks": [
+    "An electric car moves pollution from the street to the power station and the factory. Whether it reduces the total is an empirical question that requires a life-cycle assessment, the counting of emissions from materials, manufacture, energy supply, use and disposal. The International Council on Clean Transportation compared medium-size cars registered in 2021.",
+    {
+     "table": {
+      "caption": "Life-cycle greenhouse gas emissions of battery-electric cars relative to comparable gasoline cars registered in 2021 [11]",
+      "head": [
+       "Region",
+       "Reduction, percent"
+      ],
+      "rows": [
+       [
+        "Europe",
+        "66 to 69"
+       ],
+       [
+        "United States",
+        "60 to 68"
+       ],
+       [
+        "China",
+        "37 to 45"
+       ],
+       [
+        "India",
+        "19 to 34"
+       ]
+      ]
+     }
+    },
+    "The order of the regions follows the carbon intensity of their electricity. Manufacturing emissions are higher for the electric car, mainly because of the battery, and the EPA reports that total lifetime emissions are nevertheless lower [10]. The structure of the comparison can be expressed as a break-even distance.",
+    {
+     "eq": "D = B / (g − c × k)",
+     "where": "D is the distance at which life-cycle emissions are equal, B the additional manufacturing emissions of the electric car, g the gasoline car's emissions per kilometer including fuel supply, c the electricity drawn per kilometer and k the carbon intensity of that electricity"
+    },
+    "Take illustrative values: an additional 4.5 tonnes in manufacture, 200 grams per kilometer for the gasoline car and 0.19 kilowatt-hours per kilometer for the electric one. With electricity at 400 grams per kilowatt-hour the electric car emits 76 grams per kilometer and breaks even after about 36,000 kilometers. With electricity at 900 grams, typical of old coal plants, it emits 171 and needs about 155,000 kilometers, much of a car's working life. The example shows why both advocates and skeptics can produce a favorable calculation by choosing their inputs.",
+    "Local air pollution introduces geography. Stephen Holland, Erin Mansur, Nicholas Muller and Andrew Yates estimated the damage caused by emissions according to where and when a car was charged. The purchase subsidy justified by environmental benefits was 2,785 dollars in California but minus 4,964 dollars in North Dakota, and the average across the United States was minus 1,095. A negative figure means that a tax would be justified. About 90 percent of the local pollution caused by charging in one state fell on others [12]. On this evidence a national subsidy was poorly targeted.",
+    "The two studies do not contradict each other as directly as they seem to. The first counts greenhouse gases over a vehicle's life, allowing for a changing grid. The second values deaths and illness from sulfur and particulate emissions as well as carbon, using the American power system of 2010 to 2012, and it asks about the additional electricity generated at the moment of charging. As coal plants have closed, the conditions that produced its negative results have become less common. The method, however, remains valid: benefits depend on the marginal generator, not on the national average."
+   ]
+  },
+  {
+   "heading": "Materials, Charging and the Hydrogen Alternative",
+   "blocks": [
+    "A battery economy replaces a continuous flow of oil with a stock of metals. That is an advantage, since metals can be recovered, but the stock must first be mined. Cobalt has caused the greatest concern. In a report of 2016, Amnesty International and Afrewatch found that the Democratic Republic of the Congo supplied at least half of the world's cobalt, that some was dug by hand without basic protection and that at least 80 such miners had died underground in the south of the country between September 2014 and December 2015. The report cited an estimate by the United Nations Children's Fund that about 40,000 children worked in mines across the region in 2014 [13]. None of the 16 companies approached could give details that allowed the origin of its cobalt to be verified [13]. Manufacturers have responded with tracing schemes and with chemistries that use less cobalt or none. Substitution removes the buyer's difficulty, but it does not by itself improve the condition of the miners.",
+    "Charging is a constraint of a different kind. In the United States in 2022, 98 percent of passenger trips on roads were shorter than 75 miles [10], so an ordinary battery meets daily needs if it can be filled overnight. That condition favors people with a private parking space. The remaining journeys require fast chargers, and these must be numerous enough to be reliable although each is used most intensively on a few holidays. The problem is one of coordination, because drivers wait for chargers and investors wait for drivers.",
+    "Hydrogen avoids long charging stops. A fuel cell combines hydrogen with oxygen and produces electricity, water and heat, and a tank at 10,000 pounds per square inch can be filled in three to five minutes [14]. One kilogram of hydrogen contains about as much energy as a gallon of gasoline, and a fuel-cell drivetrain is two to three times as efficient as a gasoline engine [14]. The handicap appears earlier in the chain. Most hydrogen in the United States is made from natural gas by steam reforming, which releases carbon dioxide [14]. If it is made instead with electricity, losses multiply. Assume efficiencies of 70 percent for electrolysis, 85 for compression and delivery, 55 for the fuel cell and 90 for the motor and inverter. The product is about 29 percent. A battery car that loses 10 percent in charging and uses 88 percent of the remainder achieves about 79. For the same renewable electricity, the battery car travels about 2.7 times as far. Better components can narrow the gap, but the extra conversions cannot be avoided. Hydrogen may still suit uses in which mass and refueling time outweigh the cost of energy."
+   ]
+  },
+  {
+   "heading": "Evidence and Debate: Technology, Policy or Entrepreneurship",
+   "blocks": [
+    "Three explanations of the electric revival compete. The first is technological: once lithium-ion cells became cheap, electric cars were bound to follow. It accounts for the timing, since vehicles of similar concept failed in the 1990s and succeeded after 2010. It does not account for the differences between countries that faced the same battery prices. The second is political. Norway's taxes and China's industrial plan created demand before the product could compete. This accounts for geography, but California's rule of 1990 had similar ambition and failed when the battery was inadequate. The third emphasizes firms and individuals, notably Tesla. The company showed that a car designed around the battery could command a high price, and it adopted cells from the electronics industry when established manufacturers did not. Its founders, however, were inspired by an earlier car, the tzero of AC Propulsion, and first licensed that company's technology [4].",
+    "The evidence favors an interaction. Demand for portable electronics paid for the early improvement of the cell. Public policy paid for the transition from small cells to large packs. Firms chose whether to exploit the opportunity, and those with the most to lose were often the slowest. Such an account is less satisfying than a story with one hero or one cause, but it leads to testable questions. One is whether growth continues when subsidies end. China's shift from rebates averaging 13,860 dollars per vehicle to much smaller support while its market share rose suggests that it can [8, 9]. The stagnation of the American share suggests that it need not.",
+    "A final dispute concerns the object of comparison. Life-cycle studies usually set an electric car against a gasoline car of the same size. That is suitable for a buyer who has decided to replace one car with another. It is less suitable for a city that could invest in public transport, or for a household considering a smaller vehicle. An electric car removes the exhaust, but it occupies the same road space and requires the same parking. Those limits, and the claim that automated driving might relax them, are the subjects of the next two chapters."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Intercalation",
+   "def": "The reversible insertion of ions into the layers or channels of a solid without destroying its structure."
+  },
+  {
+   "term": "Solid electrolyte interphase",
+   "def": "A thin film formed from decomposed electrolyte on the anode of a lithium-ion cell that protects it from further reaction."
+  },
+  {
+   "term": "Thermal runaway",
+   "def": "A self-reinforcing process in which a cell produces heat faster than it can lose it, which can lead to fire."
+  },
+  {
+   "term": "Inverter",
+   "def": "An electronic device that converts direct current from the battery into alternating current of controlled frequency and amplitude for the motor."
+  },
+  {
+   "term": "Regenerative braking",
+   "def": "The use of the traction motor as a generator to slow a vehicle and return part of its kinetic energy to the battery."
+  },
+  {
+   "term": "Learning rate",
+   "def": "The proportional fall in unit price associated with each doubling of cumulative production."
+  },
+  {
+   "term": "Life-cycle assessment",
+   "def": "The systematic counting of the environmental effects of a product from raw materials through manufacture and use to disposal."
+  },
+  {
+   "term": "Marginal generator",
+   "def": "The power plant whose output rises to meet an additional unit of demand at a particular time and place."
+  },
+  {
+   "term": "Fuel cell",
+   "def": "An electrochemical device that produces electricity continuously from a supplied fuel, such as hydrogen, and an oxidant."
+  }
+ ],
+ "check": [
+  {
+   "q": "Gasoline stores roughly 100 times more energy per kilogram than the Roadster's pack. Why is the practical disadvantage smaller?",
+   "a": "An electric drivetrain converts a much larger share of its stored energy into motion",
+   "wrong": [
+    "Batteries draw oxygen from the air while discharging",
+    "Electric cars have no rolling resistance",
+    "Gasoline loses most of its energy while stored in the tank"
+   ],
+   "why": "At about 20 percent efficiency for gasoline and 88 percent for the battery, the ratio of useful work per kilogram falls to about 23 to 1."
+  },
+  {
+   "q": "At a learning rate of 19 percent, what is the price after three doublings of cumulative output, as a share of the original?",
+   "a": "About 53 percent",
+   "wrong": [
+    "About 43 percent",
+    "About 19 percent",
+    "About 81 percent"
+   ],
+   "why": "Each doubling multiplies the price by 0.81, and 0.81 × 0.81 × 0.81 is about 0.53."
+  },
+  {
+   "q": "Why did Holland and colleagues find a negative justified subsidy in North Dakota?",
+   "a": "The additional electricity used for charging there came largely from coal plants whose pollution caused more damage than the gasoline avoided",
+   "wrong": [
+    "Electric cars were not sold in the state",
+    "The state had already banned gasoline cars",
+    "Batteries were manufactured there with high emissions"
+   ],
+   "why": "The study valued damage from the power plants that responded to charging, and in that region the damage exceeded that of a comparable gasoline car."
+  },
+  {
+   "q": "What limits hydrogen cars in energy terms when the hydrogen is made from renewable electricity?",
+   "a": "The extra conversion steps of electrolysis, compression and the fuel cell each lose energy",
+   "wrong": [
+    "Hydrogen contains less energy per kilogram than gasoline",
+    "Fuel cells are less efficient than gasoline engines",
+    "Hydrogen tanks need longer to fill than batteries"
+   ],
+   "why": "With the assumed efficiencies the chain delivers about 29 percent of the electricity to the wheels, against about 79 percent for a battery car."
+  }
+ ],
+ "discussion": [
+  "Should governments end support for electric cars once they reach a certain market share, and how should that point be identified?",
+  "Was General Motors right to withdraw the EV1, given what was known in 1999 and what was learned later?",
+  "Which comparison is most appropriate for judging electric cars: the car each replaces, the average new car or a transport system with fewer cars?"
+ ],
+ "sources": [
+  {
+   "title": "Lithium-ion battery",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lithium-ion_battery"
+  },
+  {
+   "title": "Toyota Prius",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Toyota_Prius"
+  },
+  {
+   "title": "General Motors EV1",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/General_Motors_EV1"
+  },
+  {
+   "title": "Tesla Roadster (first generation)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tesla_Roadster_(first_generation)"
+  },
+  {
+   "title": "Lithium-Ion Battery Pack Prices Fall to $108 per Kilowatt-Hour, Despite Rising Metal Prices",
+   "publisher": "BloombergNEF",
+   "url": "https://about.bnef.com/insights/clean-transport/lithium-ion-battery-pack-prices-fall-to-108-per-kilowatt-hour-despite-rising-metal-prices-bloombergnef/"
+  },
+  {
+   "title": "Plug-in electric vehicles in Norway",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Plug-in_electric_vehicles_in_Norway"
+  },
+  {
+   "title": "Determinants of Lithium-Ion Battery Technology Cost Decline (Ziegler, Song and Trancik, 2021)",
+   "publisher": "DSpace, Massachusetts Institute of Technology",
+   "url": "https://dspace.mit.edu/handle/1721.1/145588"
+  },
+  {
+   "title": "Electric car use by country",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Electric_car_use_by_country"
+  },
+  {
+   "title": "The Chinese EV Dilemma: Subsidized Yet Striking (Scott Kennedy, 2024)",
+   "publisher": "Center for Strategic and International Studies",
+   "url": "https://www.csis.org/blogs/trustee-china-hand/chinese-ev-dilemma-subsidized-yet-striking"
+  },
+  {
+   "title": "Electric Vehicle Myths",
+   "publisher": "US Environmental Protection Agency",
+   "url": "https://www.epa.gov/greenvehicles/electric-vehicle-myths"
+  },
+  {
+   "title": "A Global Comparison of the Life-Cycle Greenhouse Gas Emissions of Combustion Engine and Electric Passenger Cars (2021)",
+   "publisher": "International Council on Clean Transportation",
+   "url": "https://theicct.org/publication/a-global-comparison-of-the-life-cycle-greenhouse-gas-emissions-of-combustion-engine-and-electric-passenger-cars/"
+  },
+  {
+   "title": "Are There Environmental Benefits from Driving Electric Vehicles? The Importance of Local Factors (Holland, Mansur, Muller and Yates, May 2016)",
+   "publisher": "Tuck School of Business, Dartmouth College",
+   "url": "https://revers.tuck.dartmouth.edu/uploads/centers/files/Holland_Mansur_Muller_Yates_ElecCarSubsidy.pdf"
+  },
+  {
+   "title": "Child Labour Behind Smart Phone and Electric Car Batteries (2016)",
+   "publisher": "Amnesty International",
+   "url": "https://www.amnesty.org/en/latest/news/2016/01/child-labour-behind-smart-phone-and-electric-car-batteries/"
+  },
+  {
+   "title": "Hydrogen Basics",
+   "publisher": "Alternative Fuels Data Center, US Department of Energy",
+   "url": "https://afdc.energy.gov/fuels/hydrogen-basics"
+  }
+ ]
+}
