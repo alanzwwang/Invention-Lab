@@ -1,0 +1,291 @@
+{
+  "n": 11,
+  "title": "High-Pressure Steam, 1800-1850: Boilers, Expansive Working and the Cornish System of Open Reporting",
+  "when": "1800 – 1850",
+  "abstract": "When James Watt's patent expired in 1800, British and American engineers were free to use steam at several atmospheres. Two different technologies followed. One was the compact non-condensing engine of Richard Trevithick and Oliver Evans, which gave up economy of fuel for small size, low first cost and mobility. The other was the Cornish pumping engine, which combined high pressure, long expansion and condensation and reached a fuel economy unmatched elsewhere for decades. This chapter examines the mechanics of the boiler, the logic of the two designs, Arthur Woolf's compound engine, and the drainage of the Haarlemmermeer as the Cornish system's largest demonstration. It argues that institutions mattered as much as invention: the monthly publication of engine performance from 1811, together with a local reluctance to patent, supported steady cumulative improvement. It then asks why Lancashire was slow to follow, and shows how coal prices, the need for smooth rotation, doubts about the figures and habit have each been offered as the explanation.",
+  "sections": [
+    {
+      "heading": "Watt's objection and the boiler problem",
+      "blocks": [
+        "Watt's engines worked with steam at very little more than atmospheric pressure. The Encyclopaedia Britannica of 1911 put his usual limit at about 7 pounds per square inch above the atmosphere [4], and a modern study gives a maximum of about 10 [1]. He knew that steam could be used expansively and claimed the principle, but he resisted going further. The usual explanation is that he feared boiler explosions, and in particular the damage that they would do to public confidence in steam. The historian Richard Hills has added a more commercial motive. High pressure could make the separate condenser unnecessary, and the separate condenser was what Watt's patent protected [1]. The two explanations are compatible, and no document settles their relative weight.",
+        "The fear itself had a physical basis. A boiler is a store of energy, and the danger lies less in the steam than in the water. Water at 10 bar absolute boils at 180 °C and holds 763 kilojoules per kilogram, against 419 for water at its normal boiling point [8]. If the shell fails and the pressure drops suddenly to that of the atmosphere, the excess heat turns part of the water to steam at once. The fraction can be estimated by dividing the excess by the latent heat.",
+        {
+          "eq": "x = (h₁ − h₀) / L₀ = (763 − 419) / 2,256 ≈ 0.15",
+          "where": "x is the fraction of the water that flashes to steam, h₁ the enthalpy of water at 10 bar in kJ/kg, h₀ its enthalpy at 100 °C and L₀ the latent heat at atmospheric pressure"
+        },
+        "Each kilogram of water would thus release about 0.15 kilograms of steam, occupying roughly a quarter of a cubic metre, some 225 times the volume of the hot water from which it came. For a boiler of Watt's type at 1.4 bar absolute the same calculation gives less than 2 per cent. The difference between an accident with a low-pressure boiler and one with a high-pressure boiler was therefore a difference in kind.",
+        "The second problem was strength. The shapes in use before 1800 were chosen to suit the fire and not the pressure. The rounded \"haystack\" boiler and the long \"waggon\" boiler that replaced it had broad flat or concave surfaces that tended to bulge, and neither could hold high-pressure steam [1]. A cylinder can. In a thin cylindrical shell the pull that tends to split it lengthwise is easily calculated.",
+        {
+          "eq": "σ = P r / t",
+          "where": "σ is the hoop stress in the wall in pascals, P the internal gauge pressure in pascals, r the radius of the shell and t its thickness, both in metres"
+        },
+        "The stress along the length is only half as great, a relation that William Fairbairn established in the mid nineteenth century while studying boiler failures, and which determined how the riveted seams should be arranged [9]. As an illustration, a shell 1.5 metres in diameter with plates 12 millimetres thick, at a gauge pressure of 50 pounds per square inch or 345 kilopascals, carries a hoop stress of 345,000 × 0.75 / 0.012, or about 21.6 megapascals. That is modest for sound wrought iron. It is a good deal less comfortable once allowance is made for the metal lost in rivet holes, for corrosion, for overheated plates and for the brittleness of cast iron, which some early builders used. The formula also shows why small boilers were safer than large ones at the same pressure, since the stress rises in proportion to the radius."
+      ]
+    },
+    {
+      "heading": "Trevithick and the non-condensing engine",
+      "blocks": [
+        "Richard Trevithick came to high pressure through the disputes over Watt's patent. In the 1790s he worked with Edward Bull in Cornwall on engines designed to avoid royalties, and Boulton and Watt served him with an injunction at the Ding Dong mine [2]. The simple high-pressure engine that he introduced around 1800 dropped nearly everything that Watt's patent covered. It had no condenser, no air pump and no beam. The piston acted directly on the crank, and the used steam was released into the air with a sharp noise that gave the type its nickname of \"puffer\". In typical working the steam entered at about 25 pounds per square inch and had fallen to about 4 by the end of the stroke [1].",
+        "The advantages were mechanical and commercial. The engine was compact and cheap to install, it needed no large supply of cold water, and it could be moved. Its disadvantage was coal: such engines used about 25 per cent more than Watt's [1]. The result is what the properties of steam would suggest. An engine that exhausts to the atmosphere throws away the whole of the vacuum. At a pressure of a few atmospheres, and with only moderate expansion, that loss cannot be fully made good. The puffer was therefore chosen where the bill for fuel was small compared with the cost of the machine, or where a condensing engine could not be used at all. It was preferred to Watt's design mainly at low powers [1].",
+        "Trevithick patented the engine in March 1802. In that year a stationary example at the Coalbrookdale works in Shropshire was reported to be running at 40 strokes a minute with a boiler pressure of 145 pounds per square inch, ten times that of the atmosphere [2]. His steam road carriage had been shown at Camborne on Christmas Eve 1801. It was lost a few days later, when it was left unattended and the boiler ran dry [2]. A second carriage ran in London in 1803 but was uncomfortable and cost more to run than a horse-drawn vehicle [2]. These trials showed that an engine could now be light enough to carry itself. The later history of steam on rails belongs to another subject.",
+        "In 1803 a pumping engine of his at Greenwich exploded and killed four men. Trevithick blamed careless operation, and Boulton and Watt drew attention to the case as evidence against high pressure [2]. His response is of more lasting interest than the quarrel. He fitted two safety valves, only one of them under the control of the attendant; a lead plug that would melt if the furnace plate was left uncovered; a mercury gauge; and he had boilers tested with water under pressure before use [2]. Each measure answered a specific mode of failure: tampering, low water, ignorance of the actual pressure, and hidden defects of construction. This is an early case of an engineer treating safety as a system and not as a single device.",
+        "Trevithick's own career shows how little the inventor might gain. His partnership was declared bankrupt in 1811. He went to Peru in 1816, following the successful use of one of his engines at a silver mine more than 4,300 metres above sea level, where the thin air had left low-pressure engines too weak. He died without means in 1833 [2]. The choice of Peru was technically apt. The force on the piston of a condensing engine of low pressure depends on the difference between admission pressure and vacuum, and nearly all of that was supplied by the atmosphere. At such an altitude the atmosphere supplies only about three-fifths of its sea-level value, while a high-pressure engine loses almost nothing."
+      ]
+    },
+    {
+      "heading": "Evans and high pressure in the United States",
+      "blocks": [
+        "Oliver Evans of Delaware, already known for his automatic flour mill, reached a similar design independently. He completed a working engine in Philadelphia in 1803 after about two years of work, and obtained a patent in 1804 [3]. The first engine had a double-acting cylinder 6 inches in diameter with a stroke of 18 inches, and gave about 5 horsepower. A low-pressure engine at the city's waterworks gave about 12 horsepower and occupied more than twenty-five times the volume [3]. In proportion to power, Evans's machine was thus about ten times smaller.",
+        "A simple check shows what pressure was implied. The piston area is 28.3 square inches. Five horsepower is 165,000 foot-pounds per minute. If the engine made 30 double strokes a minute, the piston would travel 90 feet a minute and the mean effective pressure would have to be 165,000 / (28.3 × 90), or about 65 pounds per square inch. The speed is an assumption, since it is not given in the source, but at any plausible speed the figure is far beyond the 7 to 10 pounds of a Watt engine. Later American engines of the Evans type used steam at more than 100 pounds per square inch, against 30 to 50 in Cornish practice [1].",
+        "Evans's Mars Works, founded in 1806, is credited with more than a hundred steam engines by the time of his death in 1819 [3]. He is also remembered for a steam dredger of about 17 tons that he built for the Philadelphia Board of Health in 1805 and named Oruktor Amphibolos. The claim that it travelled through the streets under its own power rests largely on his own statements, which changed over the years. Few independent accounts survive, land travel over any distance seems improbable for its engine, and it failed as a dredger and was scrapped in 1808 [3]. The more important result was regional. Condensing engines of Watt's kind remained the usual choice on the American east coast, while high-pressure engines prevailed further west [1].",
+        "Did either man take the idea from the other? There is no proof that Trevithick knew of Evans's work, and Evans is generally assumed to have been unaware of Trevithick's [3]. The principle had been stated in print long before, and Watt's patent of 1769 itself mentions engines worked by the force of steam alone and discharged into the air [4]. The simplest conclusion is that a known possibility became practicable at about the same time in two places, when boilers improved and, in Britain, when the law allowed it."
+      ]
+    },
+    {
+      "heading": "The Cornish engine: high pressure with condensation",
+      "blocks": [
+        "Cornwall had deep, wet, metal-bearing mines and no coal. Every ton was brought by sea from South Wales [1]. Mine owners therefore had a direct interest in economy, and it was there that the two principles of high pressure and condensation were combined. In 1812 Trevithick installed at the Wheal Prosper mine the engine that is usually taken as the first of the Cornish type [1]. It was, in outline, a Watt single-acting pumping engine supplied with steam at higher pressure from a new kind of boiler.",
+        "The Cornish boiler, developed around 1811, was a horizontal cylinder with flat ends and a single large flue running through it, with the fire inside the flue and surrounded by water. Heat passed directly to the water and not through brickwork. It was suited to about 40 pounds per square inch. At around 50 the internal flue, which was pressed from outside and not from within, showed a tendency to collapse [1]. The two-flue form that Fairbairn and Hetherington patented in 1844 divided the flue into smaller tubes, and the later Lancashire boiler was descended from it [1].",
+        "The working cycle was deliberately uneven. Steam was admitted above the piston for a short part of the downward stroke, in some cases as little as one-tenth, and expanded for the rest while the space below was open to the condenser. The stroke lifted the heavy pump rods. An equilibrium valve then connected the two sides of the piston, and the rods descended slowly under their own weight, driving the water up with plunger pumps [1, 4]. The mass of the rods played an essential part. When the steam was at full pressure, much of its force went into setting them in motion; when the steam had expanded and weakened, their momentum completed the stroke. A regulator called a cataract could hold the engine still between strokes to match the flow of water [4].",
+        "The effect of this arrangement on economy can be estimated with a simple expansion law, in which pressure falls inversely with volume. If steam is cut off at one-fifth of the stroke, the work obtained from each kilogram, before the back pressure is deducted, is 1 + ln 5, or 2.6 times as much as it would give without expansion. A flywheel engine in a cotton mill could not easily tolerate a force that varied fivefold within each stroke. A mine pump could. The irregularity that made the Cornish engine unsuitable for a factory was the source of its economy [1].",
+        "Improvement did not stop with the valve gear. In the later 1820s Samuel Grose clad cylinders, pipes and boilers against the loss of heat, and reported performance rose first above 60 million and then above 80 million foot-pounds for each bushel of coal [1]. William Pole, who wrote the standard treatise of 1844, stressed that the gains since 1821 had come from higher pressure, earlier cut-off, larger boilers and scrupulous care, introduced so gradually that it was hard to say when or by whom each had been made. The average had risen from 28 million to more than 50 million, and the best from 47 million to more than 100 million [1]."
+      ]
+    },
+    {
+      "heading": "Woolf and the compound engine",
+      "blocks": [
+        "Arthur Woolf pursued the same end by a different route. In 1804 he patented an engine in which steam expanded first in a small cylinder and then in a larger one, before passing to the condenser. The idea was not new. Jonathan Hornblower had patented a two-cylinder engine in 1781, but its low steam pressure gave it no advantage over Watt's, and it was held back by the patent on the separate condenser [1, 7]. Woolf had worked with Hornblower as a young man, and applied higher pressure to the older layout [1].",
+        "Dividing the expansion has two benefits. The mechanical one is that the total force varies less during the stroke, and that only the smaller cylinder has to withstand the full pressure. The thermal one is that each cylinder passes through a smaller range of temperature, so that less steam condenses on its walls. The second advantage was not understood at the time, because engineers thought of the engine as worked by pressure and not by heat. It is significant only above about 60 to 70 pounds per square inch, and Cornish engines seldom or never reached that level [1].",
+        "Woolf began to build compound engines in Cornwall in the 1810s and at first outperformed his rivals. In service his engines were hard to keep steam-tight, needed constant attention, and used cast-iron boilers that were liable to crack. The question was put to a direct test in 1825, when a compound and a single-cylinder engine of comparable size were set to work at the Wheal Alfred mine. Both gave about 42 million. Since the compound cost more to build and maintain, it was given up, and Woolf himself went over to the single cylinder [1]. The outcome is instructive. The design that eventually became standard in mills and steamships lost its first fair trial, because the conditions that would have shown its merit did not yet exist. In France, where his former partner Edwards built engines on the same plan, about 300 were said to have been erected by 1824 [1].",
+        "Compounding returned in the 1840s. In 1845 William McNaught patented a method of adding a small high-pressure cylinder to an existing beam engine, on the opposite side of the beam. It increased power considerably and saved some fuel, and mill owners could adopt it without scrapping their engines [1, 7]. John Elder applied compounding to ships in the 1850s [7]."
+      ]
+    },
+    {
+      "heading": "Publishing performance: a case of collective invention",
+      "blocks": [
+        "After 1800 Cornish mines stopped ordering engines from Boulton and Watt. For about a decade the standard of performance slipped, since owners were content with being free of premiums. In 1811 a group of mine managers arranged for a respected colleague, Joel Lean, to inspect engines and to publish their results each month [1]. For every engine the reports gave details of design, load and working, and its duty, calculated from the size of the pumps, the number of strokes recorded by a locked counter, and the coal consumed. The publication, known as Lean's Engine Reporter, was carried on by Lean's family and lasted until 1904 [1].",
+        {
+          "table": {
+            "caption": "Changes in the reported average and best performance of Cornish engines, in millions of foot-pounds per bushel (94 lb) of coal, with approximate efficiency calculated on the assumption of 10 million foot-pounds of heat per pound of coal [1, 11]",
+            "head": [
+              "Date and engines",
+              "Duty (millions)",
+              "Approx. efficiency"
+            ],
+            "rows": [
+              [
+                "Three Dolcoath engines in Lean's first month, 1811",
+                "8, 8 and 13",
+                "0.9-1.4%"
+              ],
+              [
+                "Average, 1821",
+                "28",
+                "3.0%"
+              ],
+              [
+                "Best, 1821",
+                "47",
+                "5.0%"
+              ],
+              [
+                "Wheal Alfred trial, 1825, both types",
+                "about 42",
+                "4.5%"
+              ],
+              [
+                "Grose's engine at Wheal Towan, late 1820s",
+                "nearly 80",
+                "8.5%"
+              ],
+              [
+                "Average, about 1844",
+                "more than 50",
+                "5.3%"
+              ],
+              [
+                "Best, about 1844",
+                "more than 100",
+                "10.6%"
+              ]
+            ]
+          }
+        },
+        "The money at stake was considerable. John Lean stated in 1827 that coal for the Dolcoath mine had cost £11,179 in 1811 and £4,593 in 1823, although more engines were by then at work and the price of coal had changed little. He credited the saving to the publicity given to performance [1]. A reader could see within weeks which engines were doing well and ask their engineers why.",
+        "The economic historian Alessandro Nuvolari has interpreted this as an instance of \"collective invention\", a term introduced by Robert Allen for settings in which competing firms share technical information. Three local conditions helped. The engine was a complex system in which small changes had effects that nobody could predict, so that pooled experience was valuable. Investors commonly held shares in several mines at once, and gained from improvement in the district as a whole. Engineers were independent consultants whose reputation depended on published results [1, 10]. The attitude to patents changed as well. Cornwall's share of British steam patents fell from 9.38 per cent in 1698-1812 to 0.89 per cent in 1813-1852, the very period in which the Cornish engine was developed [1]. Trevithick did not patent his engine of 1812, Woolf did not patent his double-beat valve, and Grose left his system of insulation free to all. When James Sims patented a compound engine in 1841, mine owners largely avoided it in spite of its good performance [1].",
+        "It is tempting to treat this as proof that patents hinder progress. Nuvolari's own claim is more limited. In a technology that advances by many small, related steps, strong rights over one component may obstruct the rest, and the experience of Watt's monopoly had made Cornish owners hostile to such rights. In simpler technologies, where inventions stand alone, patents may work better [1]. The case also required an unusual local structure, with overlapping ownership and a common enemy in the price of coal, that few other industries possessed."
+      ]
+    },
+    {
+      "heading": "Demonstration abroad: the Haarlemmermeer",
+      "blocks": [
+        "The largest application of the Cornish engine was in the Netherlands. The Haarlemmermeer, a lake of more than 170 square kilometres between Amsterdam, Haarlem and Leiden, had grown over three centuries by eroding its shores, and storms in November and December 1836 drove its water as far as Amsterdam and Leiden. A royal commission was appointed in 1837, and work was approved in 1839 [6]. Earlier Dutch drainage had relied on windmills. The new scheme used three steam pumping stations, the Leeghwater, the Lijnden and the Cruquius, with engines on the Cornish principle designed by Joseph Gibbs and Arthur Dean [5].",
+        "The Cruquius engine, built by Harvey and Company of Hayle in Cornwall, has a high-pressure cylinder 84 inches in diameter placed inside a ring-shaped low-pressure cylinder with an outer diameter of 144 inches. The stroke is 10 feet, and the normal speed was 5 strokes a minute. It worked eight pumps through eight beams arranged round the engine house [5]. The arrangement can be analysed simply. The inner piston has an area of about 5,540 square inches and the ring about 10,740, so the low-pressure space is nearly twice as large as the high-pressure one. Steam cut off part-way in the first cylinder could therefore be expanded several times in all, while a very heavy weight stored the work of the early part of the stroke and returned it later.",
+        "The task was enormous. About 800 million tonnes of water were removed between 1848 and July 1852 [6]. The American Society of Mechanical Engineers gives the output of the Cruquius as 55,000 gallons a minute raised 15 feet [5]. If US gallons are meant, that is 208 cubic metres a minute, or 155 kilowatts of useful work in lifted water, about 208 horsepower. Three such stations running without a stop would have needed about 890 days to move 800 million tonnes. Pumping in fact took between three and four years, so the average load was a large fraction of capacity, a severe test for machines of such size. Thurston recorded a duty of 75 to 87 million foot-pounds for 94 pounds of coal, in line with good Cornish practice [12].",
+        "The finances were also favourable. The sale of the recovered land brought in 9.4 million guilders, about £780,000, and covered the cost of the project, apart from interest [6]. The Cruquius station continued in service, with interruptions, until the early 1930s and is preserved with its original engine [5]."
+      ]
+    },
+    {
+      "heading": "Evidence and debate: why was Lancashire slow?",
+      "blocks": [
+        "By the 1830s Cornish engineers were reporting two or three times the economy of ordinary mill engines, yet high pressure spread slowly in the manufacturing districts. Contemporaries were severe. John Farey complained of apathy about fuel in the North, and Fairbairn recalled years of contending with the fears and prejudices of manufacturers [1]. Others simply did not believe the figures. In 1838 G. H. Palmer argued that such results exceeded the limits that nature had set for steam, and a year later Robert Armstrong called them gross exaggerations, putting the true duty at about 30 million [1]. Palmer relied on the caloric theory of heat, which gave him a maximum of 44 million. The episode shows a sound measurement being rejected because it conflicted with an unsound theory.",
+        "Was fear of explosion the reason? The evidence is against it, or at least against fear based on experience. No boiler explosions are recorded for Cornwall in the years 1831 to 1850, the best period of the Cornish engine, while elsewhere in Britain explosions increased when high pressure was at last adopted from the 1840s [1]. The records may be incomplete, but the contrast suggests that skilled supervision mattered more than pressure alone.",
+        "A second explanation is economic. Nick von Tunzelmann calculated that in about 1835 a high-pressure rotary engine was worth its extra cost only where coal was dearer than about 12 shillings a ton. In Lancashire and Yorkshire it had been cheaper than that since the early 1820s, so manufacturers were behaving sensibly [1]. Nuvolari repeated the exercise with a price list of 1841 from the engine builder Benjamin Hick, and reached a very different result. A 40-horsepower engine with its boiler cost £1,200 in the low-pressure form and £1,450 as a compound. Interest and depreciation came to £4.05 and £4.93 a year for each horsepower. The low-pressure engine burned 14 pounds of coal per horsepower-hour and the compound 5 [1]. The calculation is easily followed.",
+        {
+          "eq": "p = ΔK / (ΔC × H)",
+          "where": "p is the coal price at which the two engines cost the same, ΔK the extra annual capital cost per horsepower, ΔC the coal saved per horsepower-hour and H the hours worked per year"
+        },
+        "With ΔK of £0.88, or 17.6 shillings, a saving of 9 pounds an hour and 3,800 hours a year, the coal saved is 34,200 pounds, or 15.3 long tons, and the break-even price is a little over one shilling a ton. That was less than the cost of the poorest coal at the pithead. On these figures almost every mill should have changed by the early 1840s [1]. The difference between the two studies comes mainly from the assumed cost of the boiler. Nuvolari thinks that the earlier estimate was too high, and that the charge of complacency may be partly justified for the 1830s.",
+        "A third explanation is technical. The very early cut-off that made the Cornish engine economical produced an irregular motion, and cotton spinning needed steady speed. Until a satisfactory rotary engine using expansion was available, the Cornish example was of limited use to a mill owner [1]. On this view, engineers in each region improved the engine they already had, and the regions drifted apart, with atmospheric engines on the coalfields, Watt engines in the towns and high pressure in Cornwall. Prices, theory, temperament and technical interdependence are not exclusive alternatives, and most recent writers combine them.",
+        "There is finally the reliability of the source on which so much depends. Bridget Howard has argued that Woolf influenced the founding of the Reporter in order to promote his own engine, and that one of the Lean brothers was open to pressure when recording results. Nuvolari replies that the trial of 1825, reported by the Leans, ended to Woolf's disadvantage, and that informed contemporaries with no stake in his success accepted the figures as reasonably accurate [1]. Contemporary tests give some measure of the errors. Water lifted was calculated from the size of the pumps, and direct measurement found it to be about 4 to 13 per cent less than the calculated weight; a trial of the stroke counter in 1839 showed it reading about 2.5 per cent high. Participation was voluntary and biased toward large engines: in 1838 about 40 per cent of the county's 153 engines were reported, but none of the smallest and all of the largest [1]. The averages therefore describe the better part of the engine stock. The careful position is to trust the trend, to allow for an upward bias of perhaps a tenth, and to treat individual records with reserve. What is not in doubt is that by the middle of the century steam at several atmospheres, used expansively, had become the accepted direction of development, and that the main obstacle to going further was no longer the engine but the boiler."
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "High-pressure steam",
+      "def": "In early nineteenth-century usage, steam supplied at a pressure well above that of the atmosphere, commonly from about 25 pounds per square inch upward."
+    },
+    {
+      "term": "Puffer",
+      "def": "A non-condensing high-pressure engine that releases its used steam directly into the air."
+    },
+    {
+      "term": "Expansive working",
+      "def": "Closing the admission valve before the end of the stroke so that the steam continues to do work while its pressure falls."
+    },
+    {
+      "term": "Cornish boiler",
+      "def": "A horizontal cylindrical boiler with one large internal flue containing the fire."
+    },
+    {
+      "term": "Compound engine",
+      "def": "An engine in which the same steam expands in two or more cylinders in succession."
+    },
+    {
+      "term": "Hoop stress",
+      "def": "The tension around the circumference of a cylindrical shell caused by internal pressure."
+    },
+    {
+      "term": "Collective invention",
+      "def": "A setting in which competing firms freely exchange technical information and improve a technology by building on one another's results."
+    },
+    {
+      "term": "Threshold price",
+      "def": "The price of an input, here coal, at which two alternative techniques have the same total cost."
+    },
+    {
+      "term": "Cataract",
+      "def": "A regulator using the controlled escape of water to time the strokes of a pumping engine."
+    }
+  ],
+  "check": [
+    {
+      "q": "Why did Trevithick's 'puffer' generally burn more coal than a Watt engine of the same power?",
+      "a": "It exhausted to the atmosphere and so gave up the work available from a vacuum",
+      "wrong": [
+        "Its boiler could not be fired with good coal",
+        "It admitted cold water into the cylinder",
+        "It used a heavier beam"
+      ],
+      "why": "Without a condenser the steam could expand only down to atmospheric pressure, which at moderate pressures was a serious loss."
+    },
+    {
+      "q": "What did the Wheal Alfred trial of 1825 show?",
+      "a": "Compound and single-cylinder engines gave about the same duty, so the cheaper single cylinder was preferred",
+      "wrong": [
+        "The compound engine used half as much coal",
+        "High-pressure steam was unsafe in mines",
+        "Watt's low-pressure engine was the most economical"
+      ],
+      "why": "Both reached about 42 million, and the compound cost more to build and maintain."
+    },
+    {
+      "q": "Which change in Cornwall accompanied the publication of Lean's Engine Reporter?",
+      "a": "The county's share of British steam patents fell sharply while engine performance rose",
+      "wrong": [
+        "Boulton and Watt regained the Cornish market",
+        "Mine owners stopped measuring coal consumption",
+        "Engineers began to keep their results secret"
+      ],
+      "why": "The share fell from 9.38 to 0.89 per cent, which Nuvolari links to a local practice of open sharing."
+    },
+    {
+      "q": "In the calculation based on Hick's 1841 prices, why was the break-even price of coal so low?",
+      "a": "The compound saved a great deal of coal for a small extra capital cost",
+      "wrong": [
+        "The low-pressure engine cost more to buy",
+        "Coal was free at most mills",
+        "The engines worked only a few hours a year"
+      ],
+      "why": "An extra £0.88 a year per horsepower saved about 15 tons of coal, so the compound paid at almost any price."
+    }
+  ],
+  "discussion": [
+    "Would the Cornish system of open reporting have worked in an industry whose firms sold competing products to the public?",
+    "How far should Watt be blamed for delaying high-pressure steam, given what was known about boilers before 1800?",
+    "When a new measurement conflicts with an accepted theory, as in Palmer's case, what is a reasonable response?"
+  ],
+  "sources": [
+    {
+      "title": "The Making of Steam Power Technology: A Study of Technical Change during the British Industrial Revolution, by Alessandro Nuvolari (2004)",
+      "publisher": "Eindhoven University of Technology, copy at Sant'Anna School of Advanced Studies",
+      "url": "https://www.iris.sssup.it/bitstream/11382/303321/1/MakingFinal.pdf"
+    },
+    {
+      "title": "Richard Trevithick",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Richard_Trevithick"
+    },
+    {
+      "title": "Oliver Evans",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Oliver_Evans"
+    },
+    {
+      "title": "Steam Engine (Encyclopaedia Britannica, 11th edition, 1911)",
+      "publisher": "Wikisource",
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Steam_Engine"
+    },
+    {
+      "title": "Cruquius Pumping Station, Landmark 153",
+      "publisher": "American Society of Mechanical Engineers",
+      "url": "https://www.asme.org/about-asme/engineering-history/landmarks/153-cruquius-pumping-station"
+    },
+    {
+      "title": "Haarlemmermeer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Haarlemmermeer"
+    },
+    {
+      "title": "Compound steam engine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Compound_steam_engine"
+    },
+    {
+      "title": "Thermophysical Properties of Fluid Systems: saturation properties of water",
+      "publisher": "NIST Chemistry WebBook",
+      "url": "https://webbook.nist.gov/cgi/fluid.cgi?Action=Load&ID=C7732185&Type=SatT&Digits=5&PLow=1&PHigh=15&PInc=1&RefState=DEF&TUnit=C&PUnit=bar&DUnit=kg%2Fm3&HUnit=kJ%2Fkg&WUnit=m%2Fs&VisUnit=uPa*s&STUnit=N%2Fm"
+    },
+    {
+      "title": "Hoop stress",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hoop_stress"
+    },
+    {
+      "title": "Lean's Engine Reporter (chapter by Alessandro Nuvolari)",
+      "publisher": "Presses universitaires du Midi, via OpenEdition Books",
+      "url": "https://books.openedition.org/pumi/41013?lang=en"
+    },
+    {
+      "title": "Cornish engine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cornish_engine"
+    },
+    {
+      "title": "A History of the Growth of the Steam-Engine, by Robert H. Thurston (1886)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/35916.txt.utf-8"
+    }
+  ]
+}

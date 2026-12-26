@@ -1,0 +1,362 @@
+{
+  "n": 10,
+  "title": "The Reciprocating Steam Engine as a Heat Engine: Properties of Steam, Valve Events and Losses",
+  "when": "Science explained (applies 1700s – today)",
+  "abstract": "This chapter analyses the piston steam engine with the methods of engineering thermodynamics. It asks where the energy of the fuel goes, why so little of it reached the shaft, and which design changes mattered most. Modern property data for water show that most of the heat needed to raise steam is latent heat, and that only a small part of the energy supplied can become work at the pressures used before 1800. Four idealised cases, calculated from the same data, separate the effects of pressure, expansion and condensation, and show that the condenser was indispensable at low pressure but less decisive at high pressure. The chapter then follows the steam through boiler, valves, cylinder and condenser, explains the indicator diagram as an instrument of diagnosis, and examines the exchange of heat with the cylinder walls, the largest avoidable loss. Recorded performance is converted to a common scale, from under 1 per cent for early atmospheric engines to about 13 per cent for good triple-expansion engines.",
+  "sections": [
+    {
+      "heading": "The working fluid: what the property tables show",
+      "blocks": [
+        "A steam engine does not run on steam in the sense in which a petrol engine runs on petrol. The energy comes from the fuel, and water is a carrier that is heated, expanded, cooled and either returned or thrown away. The behaviour of the carrier nevertheless sets the terms of the problem. When liquid water is heated at constant pressure its temperature rises until it reaches the saturation temperature for that pressure. Further heat then produces no rise in temperature but converts liquid to vapour. Only when the last of the liquid has gone does the temperature rise again, and the vapour is then described as superheated [11].",
+        "Dry steam, whether saturated or superheated, is an invisible gas. The white plume over a kettle or a chimney is a mist of droplets formed when the vapour has already begun to condense [11]. The distinction matters in the cylinder as well as in the kitchen, because steam that carries liquid water behaves differently from dry steam, and much of the later history of the engine is a struggle to keep it dry.",
+        {
+          "table": {
+            "caption": "Properties of water and dry saturated steam at selected absolute pressures. Latent heat is the difference between the vapour and liquid enthalpies [1]",
+            "head": [
+              "Pressure (bar)",
+              "Boiling point (°C)",
+              "Enthalpy of liquid (kJ/kg)",
+              "Latent heat (kJ/kg)",
+              "Volume of steam (m³/kg)"
+            ],
+            "rows": [
+              [
+                "0.1",
+                "45.8",
+                "192",
+                "2,392",
+                "14.67"
+              ],
+              [
+                "1.013 (standard atmosphere)",
+                "100.0",
+                "419",
+                "2,256",
+                "1.673"
+              ],
+              [
+                "2",
+                "120.2",
+                "505",
+                "2,202",
+                "0.886"
+              ],
+              [
+                "5",
+                "151.8",
+                "640",
+                "2,108",
+                "0.375"
+              ],
+              [
+                "10",
+                "179.9",
+                "763",
+                "2,015",
+                "0.194"
+              ],
+              [
+                "15",
+                "198.3",
+                "845",
+                "1,946",
+                "0.132"
+              ]
+            ]
+          }
+        },
+        "Three features of these figures govern everything that follows. The first is the size of the latent heat. To turn a kilogram of water at 0 °C into steam at atmospheric pressure takes about 2,676 kilojoules, of which 2,256, or 84 per cent, is absorbed during boiling with no change of temperature. The second is volume. A kilogram of cold water occupies about one litre, and the same mass of steam at atmospheric pressure about 1,673 litres [1]. The third is the shape of the curve relating pressure and temperature. Raising the absolute pressure from one to ten atmospheres raises the boiling point by only about 80 degrees, while the volume of each kilogram of steam falls to less than an eighth.",
+        "The work done in simply making room for the steam can be calculated directly. Pushing back the atmosphere through 1.672 cubic metres at 101.3 kilopascals takes 169 kilojoules, which is 7.5 per cent of the latent heat. The remaining 92.5 per cent goes into separating the molecules of the liquid from one another. An engine that admits steam at atmospheric pressure for the whole stroke, without expansion, and then condenses it recovers something close to that 7.5 per cent and no more. The rest is handed over to the cooling water. The low efficiency of early engines was therefore not only a matter of crude workmanship. It was built into the way they used the fluid.",
+        "The idea that heat could be absorbed without a rise in temperature was itself a discovery of the period. Joseph Black studied the melting of ice and the boiling of water in the years around 1760 and called the heat \"latent\", from the Latin for hidden. Comparing times of heating under steady conditions, he estimated a value of about 830 on his scale for vaporisation, against a modern equivalent of about 967 [5]. Watt, working with a small Newcomen engine, found by separate experiment that a pound of steam could raise about six pounds of cold water to the boiling point [3]. From the modern table the figure for water starting at 11 °C should be 2,256 divided by about 373, or 6.0. The agreement shows how good simple calorimetry could be."
+      ]
+    },
+    {
+      "heading": "Four ideal engines compared",
+      "blocks": [
+        "The merits of pressure, expansion and condensation are often discussed as if they were separate virtues. They are better seen as interacting, and the interaction can be displayed by applying the same property data to four imaginary engines without friction, leakage or loss of heat. In each, one kilogram of dry saturated steam is supplied. The condenser, where there is one, is at 0.1 bar, corresponding to about 46 °C, which is a good vacuum for a piston engine. The feed water is assumed to return at the exhaust temperature, and the small work of the feed pump is ignored.",
+        "The first engine takes steam at 1.2 bar, slightly above the atmosphere, for the whole stroke, and then opens the cylinder to the condenser. The work is the difference of pressure multiplied by the volume, (120 − 10) × 1.428, or 157 kilojoules, from a heat supply of 2,491. The efficiency is 6.3 per cent. The second uses the same steam but closes the valve early and lets the steam expand fully down to the condenser pressure. The work rises to 371 kilojoules and the efficiency to 14.9 per cent. The third expands steam from 10 bar down to the same condenser and gives 692 kilojoules, or 26.8 per cent. The fourth expands steam from 10 bar but exhausts to the atmosphere. It gives 389 kilojoules, or 16.5 per cent. All of these are calculated from the enthalpies and entropies in the standard data [1], using the cycle that bears Rankine's name [9].",
+        {
+          "eq": "η = (h₁ − h₂) / (h₁ − h₃)",
+          "where": "η is the efficiency of the ideal Rankine cycle with pump work neglected, h₁ the enthalpy of steam at admission, h₂ its enthalpy after expansion without loss or gain of heat, and h₃ the enthalpy of the water returned to the boiler, all in kJ/kg"
+        },
+        "Several conclusions follow. Expansion more than doubles the return from low-pressure steam, though it needs a much larger cylinder for the same power. Pressure and expansion belong together: if steam at 10 bar is admitted for the full stroke and then released to the condenser, the efficiency is only 7.4 per cent, hardly better than the low-pressure engine. High pressure is valuable because it makes a long expansion possible, not in itself. The gain from the condenser depends strongly on the pressure. With steam at 1.2 bar and exhaust to the atmosphere, even full expansion yields only about 29 kilojoules, so the condenser multiplies the output about thirteen times. With steam at 10 bar it raises the output by about 78 per cent. A builder at the higher pressure could leave the condenser out, accept the loss, and gain a much smaller and simpler machine. A builder at the lower pressure had no such choice.",
+        "There is an upper limit that no arrangement can pass. Sadi Carnot's reasoning, in its later form, shows that the fraction of heat converted to work cannot exceed one minus the ratio of the absolute temperatures at which heat is rejected and received [7].",
+        {
+          "eq": "η(max) = 1 − Tc / Th",
+          "where": "Tc and Th are the absolute temperatures, in kelvins, of the cold and hot reservoirs"
+        },
+        "For the first two engines the limit is 1 − 319.0/377.9, or 15.6 per cent, and for the third it is 1 − 319.0/453.0, or 29.6 per cent. The ideal figures of 14.9 and 26.8 per cent lie slightly below because the feed water has to be warmed over a range of temperatures and not at the highest one. The lower temperature is fixed in practice by the cooling water available. The upper was limited, as the Encyclopaedia Britannica observed in 1911, by the strength and lubrication problems of high-pressure steam, and engines of ordinary construction then rarely exceeded 250 pounds per square inch [2]. Because the boiling point climbs so slowly with pressure, each further gain in temperature had to be bought with a disproportionate gain in the strength of the boiler."
+      ]
+    },
+    {
+      "heading": "Raising steam: combustion, heat transfer and pressure",
+      "blocks": [
+        "The boiler must do two things at once: transfer heat from burning fuel to water, and contain the result. The first job was never done completely. Robert Thurston, a professor of engineering writing in the later nineteenth century, estimated that about 30 per cent of the heat generated in a furnace was usually lost up the chimney [3]. Some of that loss was unavoidable while boilers relied on natural draught, because a column of hot gas was needed to pull air through the fire. More could be recovered by lengthening the path of the gases, by adding tubes, and later by warming the feed water in the flue. Smeaton's Long Benton engine shows the scale of the surfaces involved: its boilers had 35 square feet of grate and about 459 square feet of heating surface in all, for an engine of some 40 horsepower. They evaporated 7.88 pounds of water for each pound of coal [3].",
+        "That last figure can be tested. Evaporating 7.88 pounds of water with a heat requirement of roughly 2,500 kilojoules per kilogram uses about 19,700 kilojoules for each kilogram of coal. If good coal yields about 30,000 kilojoules per kilogram, the boiler was passing on about two-thirds of the heat, close to Thurston's general estimate of 70 per cent. The boiler of an eighteenth-century engine was thus a tolerable piece of apparatus. The great losses lay elsewhere.",
+        "Heat passes readily from hot metal to boiling water, and it is this that keeps a furnace plate far cooler than the fire. If the plate is left dry, or if it becomes so hot that a film of vapour separates metal from water, the transfer collapses. The nineteenth-century boiler engineer William Fairbairn drew attention to the effect: in experiments that he cited, a drop of water which vanished almost at once on iron at 168 °C lasted 152 seconds at 202 °C [10]. Keeping the water level above the furnace crown was accordingly the first duty of an attendant. Water gauges, feed pumps and alarms were not accessories but conditions of safe working.",
+        "Pressure in a closed boiler rises quickly once steam is made faster than it is used, because the relation between temperature and saturation pressure is steep. Water at 120 °C exerts 2 bar, at 152 °C 5 bar and at 180 °C 10 bar [1]. A safety valve sets an upper limit by opening at a chosen load. Denis Papin used a weighted lever valve on his digester of 1679, and the principle did not change for more than a century. Its weakness was human: a weight could be moved or added, and spring-loaded valves could be screwed down for more power. After an accident at Greenwich in 1803 Richard Trevithick fitted a second valve, enclosed and out of reach, and the interlinked spring valve that John Ramsbottom introduced in 1855-56 was meant to be proof against tampering [12]."
+      ]
+    },
+    {
+      "heading": "Distribution: valves, lap, lead and expansion",
+      "blocks": [
+        "An engine cylinder is governed by four events for each side of the piston: admission, when steam enters; cut-off, when the supply is closed; release, when the exhaust opens; and compression, when the exhaust closes and the steam left behind is squeezed ahead of the returning piston. Early engines used separate lifting valves worked by tappets on a rod hung from the beam [2]. The slide valve combined these functions in one moving part. A hollow box slides on a flat face containing three openings. The outer two lead to the ends of the cylinder and the middle one to the exhaust. As the box moves, it uncovers one end passage to live steam and at the same time connects the other, through its own cavity, to the exhaust [2]. The long D-shaped version is credited to William Murdoch and dates from 1799 [8].",
+        "The valve is normally driven by an eccentric, a disc mounted off-centre on the shaft, which acts as a crank of small radius. If the edges of the valve just matched the edges of the openings, steam would enter for exactly half a revolution, with no expansion at all. The remedy is to make the valve longer, so that in its middle position it overlaps the openings. This overlap is called lap. It delays admission and hastens cut-off. The eccentric is then turned forward on the shaft so that the opening has already begun when the piston starts its stroke, an allowance known as lead [2]. Two dimensions and one angle therefore determine the whole timing of the engine.",
+        "The simplicity had a price. All four events are tied together, so an early cut-off brings an early release and early compression. The common slide valve was for this reason unsuited to cut-off early in the stroke, which was exactly what economical expansion at high pressure demanded [2]. There were two further defects. Live steam pressed the valve against its face and caused friction and wear, which led to balanced designs, and later to the piston valve [8]. And incoming steam had to pass through the same passage that had just carried the cold exhaust, so it was chilled before doing any work. Engines with separate admission and exhaust valves, such as those of the Corliss type, avoided this, and many of the best test results belonged to them [2].",
+        "The work gained from expansion can be estimated by supposing that the pressure falls inversely with volume. This is not exact for steam but is close enough for design, and it was used throughout the nineteenth century.",
+        {
+          "eq": "pm = p₁ (1 + ln r) / r − pb",
+          "where": "pm is the mean effective pressure on the piston, p₁ the absolute admission pressure, r the ratio of final to initial volume and pb the back pressure on the other side of the piston"
+        },
+        "With steam at 10 bar cut off at one-quarter of the stroke, r is 4, the mean forward pressure is 10 × 2.386 / 4, or 5.97 bar, and with a back pressure of 1 bar the mean effective pressure is about 4.97 bar. If the same steam had been admitted for the full stroke the mean would have been 9 bar. The early cut-off therefore gives 55 per cent of the work from 25 per cent of the steam, or about 2.2 times as much work from each kilogram. It also gives a force that varies from 9 bar at the start of the stroke to 1.5 bar at the end, so the flywheel, the rods and the bearings must all be designed for the peak and not for the mean."
+      ]
+    },
+    {
+      "heading": "The indicator: seeing inside the cylinder",
+      "blocks": [
+        "The pressure in a working cylinder changes too quickly for an ordinary gauge to follow. Watt's response was a small auxiliary cylinder containing a light piston held by a spring, so that the movement of the piston showed the pressure from moment to moment [3]. In 1796 his assistant John Southern turned this from a gauge into a recorder. A board moved with the engine piston, while a pencil attached to the gauge moved at right angles to it, so that each cycle drew a closed curve of pressure against volume [4].",
+        "Because work is force multiplied by distance, the area enclosed by the curve measures the work done on that side of the piston in one cycle. Dividing the area by its length gives the mean effective pressure, and from this comes the indicated power [2].",
+        {
+          "eq": "P = 2 pm A L n",
+          "where": "P is the indicated power in watts for a double-acting cylinder, pm the mean effective pressure in pascals, A the piston area in m², L the stroke in metres and n the number of revolutions per second"
+        },
+        "For a mill engine with a cylinder 0.6 metres in diameter and a stroke of 1.2 metres, running at 60 revolutions a minute with a mean effective pressure of 3 bar, the area is 0.283 square metres, and the power is 2 × 300,000 × 0.283 × 1.2 × 1, or about 204 kilowatts, equal to 273 horsepower. The power at the shaft was a little lower. Thurston put the friction of a large, well-designed engine at between 5 and 7 per cent of its total power, and noted that the share rose as engines became smaller [3].",
+        "The diagram was more than a means of measuring power. Its shape showed faults. A sloping admission line meant that steam was being throttled in a narrow passage; a rounded corner at cut-off meant a slow valve; a high exhaust line meant a poor vacuum or an obstructed outlet. An engineer could reset a valve, take a second diagram and see the result within minutes. Boulton and Watt regarded the method as valuable enough to keep to themselves, and it became generally known only after a letter published in 1822. John Farey reported meeting the device in Russia in 1826 [4]. In 1834 Émile Clapeyron used a pressure-volume diagram to represent Carnot's cycle, and what had been a workshop record became the standard language of thermodynamics [4]. The movement of ideas here ran from practice to theory.",
+        "The instrument had errors of its own. The connecting pipe, the friction of the pencil and the inertia of the moving parts all distorted the trace, and at high speed the spring and piston could set up oscillations which appeared as waves on the curve. Later indicators used stiffer springs and lighter linkages for this reason [2]."
+      ]
+    },
+    {
+      "heading": "Cylinder walls and the missing steam",
+      "blocks": [
+        "If the ideal engine working between ordinary limits could convert 15 to 30 per cent of the heat, why did real engines do so much worse? The most important single cause was the exchange of heat between the steam and the metal of the cylinder. Watt identified the crude form of the problem in the Newcomen engine, where cold water was sprayed into the cylinder at every stroke. He found that at least three-quarters of the steam supplied was wasted in reheating the metal [3]. His principle, that the cylinder must be kept as hot as the steam that enters it, led to the separate condenser and to the steam jacket [2].",
+        "The separate condenser reduced the evil but did not abolish it. During expansion and exhaust the steam in the cylinder is much cooler than the steam that enters next. The walls are chilled, and moisture on them evaporates and draws off further heat. When fresh steam arrives, part of it condenses at once. By the time admission is complete, 20 or 30 per cent of what the boiler supplied dry may be water [2]. Much of this re-evaporates later in the stroke or during exhaust, when it is too late to do useful work. The effect became worse as expansion was extended, because a greater fall in pressure means a greater fall in temperature. Beyond a certain point, further expansion in a single cylinder cost more than it returned.",
+        "Three remedies were tried. The steam jacket kept the walls warm from outside, and proved most useful in slow-running pumping engines, where each cycle gave more time for heat to pass. Compounding divided the expansion among two or more cylinders, so that each had a smaller range of temperature. Superheating supplied steam hot enough to lose some heat to the walls without condensing [2]. Superheating is an instructive case, because theory gave it little credit. In the ideal cycle, even a large amount of superheat raises the efficiency only slightly. In practice, trials by the Alsatian Society of Steam Users in 1892 showed average savings in coal of about 20 per cent when the superheater was heated by waste gases in the boiler flue, and 12 per cent when it was fired separately [2]. The gain came from the reduction of a loss that the ideal cycle does not contain. The practice had been known and used at sea by about 1860, but was soon given up because lubricants failed at the higher temperature. It returned when heavy mineral oils became available [2]."
+      ]
+    },
+    {
+      "heading": "Balance sheets: performance on a common scale",
+      "blocks": [
+        "Eighteenth- and nineteenth-century engineers did not usually speak of efficiency as a percentage. For pumping engines they used duty, the work in foot-pounds obtained from a bushel or a hundredweight of coal, and for later engines the coal or steam used per horsepower-hour. These can be placed on one scale if a heating value is assumed for the coal. Thurston used 10 million foot-pounds of energy per pound, equivalent to about 30,000 kilojoules per kilogram [3], and the same value is used in the table.",
+        {
+          "table": {
+            "caption": "Recorded fuel economy converted to approximate efficiency, assuming 10 million ft·lb of heat per pound of coal [2, 3]",
+            "head": [
+              "Engine or group",
+              "Reported performance",
+              "Work per lb of coal (ft·lb)",
+              "Efficiency (approx.)"
+            ],
+            "rows": [
+              [
+                "57 atmospheric engines near Newcastle, 1767, average",
+                "5.59 million ft·lb per 84 lb",
+                "66,500",
+                "0.7%"
+              ],
+              [
+                "Best of the same group",
+                "7.44 million ft·lb per 84 lb",
+                "88,600",
+                "0.9%"
+              ],
+              [
+                "Smeaton's engine, Long Benton",
+                "9.5 million ft·lb per 84 lb",
+                "113,000",
+                "1.1%"
+              ],
+              [
+                "Watt's engines at their best",
+                "320,000 ft·lb per lb",
+                "320,000",
+                "3.2%"
+              ],
+              [
+                "Cornish engines, district average, 1844",
+                "68 million ft·lb per 112 lb",
+                "607,000",
+                "6.1%"
+              ],
+              [
+                "Good marine compound engines, 1870s",
+                "2 lb per horsepower-hour",
+                "990,000",
+                "9.9%"
+              ],
+              [
+                "Triple-expansion engines, late 1800s",
+                "1.5 lb per horsepower-hour",
+                "1,320,000",
+                "13.2%"
+              ]
+            ]
+          }
+        },
+        "Two cautions apply. The pumping figures measure water actually raised, so they include losses in the pumps, while the figures per horsepower-hour usually refer to indicated work in the cylinder. And coal varied in quality, so the same engine could appear better or worse according to what was burned under it. The general movement is nevertheless clear. Over about 130 years the useful return from a pound of coal rose roughly twenty times, and no single invention was responsible for most of it.",
+        "An account of the losses is just as informative. For the best compound engines of his day Thurston gave a round division of the energy: 10 per cent turned into work, 70 per cent carried off in the exhaust steam, and 20 per cent lost by conduction, radiation and faults of design [3]. The large item was the latent heat given up in the condenser, and it could be reduced only by raising the temperature of admission. The smaller item, the 20 per cent, was the field in which better valves, jackets and workmanship could act.",
+        "Engineers therefore came to judge engines by comparison with an ideal cycle working between the same limits, and not against the total heat. On that basis the best piston engines were good. An engine by Sulzer tested by Professor Stodola in the 1890s used 11.52 pounds of steam per indicated horsepower-hour at 160 pounds per square inch, nearly 69 per cent of the ideal performance. In general 60 to 65 per cent was the most that could be expected with saturated steam, and 13 or 14 pounds per horsepower-hour was more usual even for large triple-expansion engines [2]. In modern units 11.52 pounds per horsepower-hour is 514 kilojoules of work from each kilogram of steam, or about one-fifth of the heat put into it.",
+        "The same thermal properties explain why steam is dangerous to people. A gram of steam at 100 °C that condenses on skin gives up about 2,256 joules, and the resulting water about 260 more in cooling to body temperature. A gram of boiling water would give up only the latter, so weight for weight steam delivers more than nine times as much heat. Laboratory work on pig skin published in 2018 suggests a further mechanism. Vapour passes through the outer layer in the first seconds, raises the water content beneath, and condenses there, so that deeper tissue may be injured while the surface looks little affected. The authors present the link to burn severity as an inference, since they measured water and not temperature [6]."
+      ]
+    },
+    {
+      "heading": "Evidence and debate",
+      "blocks": [
+        "The size of the wall effect was itself disputed. Engineers commonly compared the weight of steam supplied per stroke with the weight of dry steam that the indicator showed to be present at cut-off, and assigned the whole difference, known as the missing quantity, to condensation on the walls. In 1897 H. L. Callendar and J. T. Nicolson measured the temperature inside the metal of a working cylinder with thermocouples at several depths. The surface temperature varied much less than that of the steam, and the heat absorbed was too small to explain the missing quantity. They argued that a good part of it was steam leaking past the valve directly to the exhaust. Later summaries accepted the correction in part, while still holding that condensation was real and was the most powerful single reason why engines fell short of the ideal [2]. The episode is a warning about inference by subtraction: a residual includes every process that has not been measured.",
+        "Records of performance raise a similar difficulty. The Fowey Consols engine in Cornwall was credited in 1835 with a duty of 125 million foot-pounds per hundredweight, or about 1.75 pounds of coal per horsepower-hour, which would have been excellent seventy years later. The author of the 1911 Britannica article found such figures hard to credit for a machine without compound expansion, and doubted the accuracy of the reports in general, while granting that their publication had directed attention to economy [2]. Short trials, selected coal and generous estimates of the water lifted all push in the same direction. On the other side, the Cornish engine really did combine favourable conditions, notably higher pressure and a long expansion, so a high value for a short test is not absurd. The average for the district is safer evidence than the record.",
+        "There is a broader historical question about the relation of science and practice. One view, encouraged by the friendship of Black and Watt, holds that the theory of latent heat led to the separate condenser. Watt's own investigation started from the measured waste of steam in a model engine, and his list of findings includes the bulk of steam, the water evaporated by a pound of coal and the steam used per stroke, as well as heat capacities [3]. That is systematic experiment, but it is not the application of a completed theory. Expansion, jacketing, compounding and superheating were all in use before there was a satisfactory account of why they worked. When theory did arrive, in the version set out by Rankine in 1859, it at first assumed that the steam exchanged no heat with the cylinder, which later proved to be the very point on which practice depended [2].",
+        "It would be equally wrong to conclude that theory was idle. The ideal cycle told engineers how much could still be gained, and showed that the largest loss was not a defect to be repaired but a consequence of the temperatures chosen. It also explained the central choice facing builders after 1800. Low-pressure steam needed a condenser, a cold-water supply and a large cylinder. Steam at several atmospheres could do without all three, at some cost in fuel and a larger cost in the strength required of the boiler. Whether that exchange was worth making depended on the price of coal, the need for mobility and the quality of iron plate, and engineers in different places answered it differently."
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "Saturation temperature",
+      "def": "The temperature at which water boils, or steam condenses, at a given pressure."
+    },
+    {
+      "term": "Latent heat of vaporisation",
+      "def": "The heat needed to turn unit mass of liquid at its boiling point into vapour without a change of temperature."
+    },
+    {
+      "term": "Enthalpy",
+      "def": "The internal energy of a fluid plus the product of its pressure and volume, used to account for heat and work in steadily flowing steam."
+    },
+    {
+      "term": "Cut-off",
+      "def": "The point in the stroke at which the admission valve closes and the steam in the cylinder begins to expand."
+    },
+    {
+      "term": "Lap",
+      "def": "The amount by which a slide valve in its middle position overlaps the edges of the steam ports."
+    },
+    {
+      "term": "Mean effective pressure",
+      "def": "The constant pressure that, acting through the whole stroke, would do the same work as the varying pressure in the cylinder."
+    },
+    {
+      "term": "Indicated power",
+      "def": "The power developed by the steam in the cylinder, calculated from the indicator diagram before friction is deducted."
+    },
+    {
+      "term": "Initial condensation",
+      "def": "The condensation of entering steam on cylinder walls that were cooled during the previous expansion and exhaust."
+    },
+    {
+      "term": "Duty",
+      "def": "The useful work, in foot-pounds, that a pumping engine performs for a fixed quantity of coal, usually a bushel or a hundredweight."
+    },
+    {
+      "term": "Rankine cycle",
+      "def": "The ideal cycle of a steam plant with a separate boiler, expansion engine, condenser and feed pump."
+    }
+  ],
+  "check": [
+    {
+      "q": "In the ideal comparison, why was a condenser nearly indispensable at 1.2 bar but not at 10 bar?",
+      "a": "Low-pressure steam can do very little work if it exhausts against the atmosphere",
+      "wrong": [
+        "High-pressure steam cannot be condensed by water",
+        "Condensers work only when the piston is single-acting",
+        "Latent heat is zero at 10 bar"
+      ],
+      "why": "With exhaust to the atmosphere, steam at 1.2 bar yields about 29 kJ per kilogram and steam at 10 bar about 389 kJ."
+    },
+    {
+      "q": "What does the area enclosed by an indicator diagram represent?",
+      "a": "The work done on that side of the piston in one cycle",
+      "wrong": [
+        "The heat supplied by the boiler in one cycle",
+        "The mass of steam condensed on the walls",
+        "The friction of the piston and rod"
+      ],
+      "why": "The curve plots pressure against volume, and pressure multiplied by change of volume is work."
+    },
+    {
+      "q": "Why did superheating save much more fuel in practice than the ideal cycle predicted?",
+      "a": "It reduced condensation on the cylinder walls, a loss that the ideal cycle leaves out",
+      "wrong": [
+        "It lowered the boiling point of the feed water",
+        "It allowed the condenser to be removed",
+        "It made the steam denser at cut-off"
+      ],
+      "why": "Superheated steam can give up some heat to the metal without turning to water, so more of it remains to do work."
+    },
+    {
+      "q": "What did Callendar and Nicolson conclude about the 'missing quantity' of steam?",
+      "a": "A good part of it was leakage past the valve and not condensation",
+      "wrong": [
+        "It was entirely an error in weighing the coal",
+        "It proved that latent heat did not exist",
+        "It was caused only by friction of the piston"
+      ],
+      "why": "Their thermocouple measurements showed that the walls absorbed too little heat to account for the whole difference."
+    }
+  ],
+  "discussion": [
+    "If theory explained the steam engine only after it had been greatly improved by trial, what exactly did theory add?",
+    "How should historians treat record performance figures that were reported by people with an interest in the result?",
+    "Which is the more useful measure of an engine: the share of the fuel's heat turned into work, or the share of the ideal performance that is achieved?"
+  ],
+  "sources": [
+    {
+      "title": "Thermophysical Properties of Fluid Systems: saturation properties of water",
+      "publisher": "NIST Chemistry WebBook",
+      "url": "https://webbook.nist.gov/cgi/fluid.cgi?Action=Load&ID=C7732185&Type=SatT&Digits=5&PLow=1&PHigh=15&PInc=1&RefState=DEF&TUnit=C&PUnit=bar&DUnit=kg%2Fm3&HUnit=kJ%2Fkg&WUnit=m%2Fs&VisUnit=uPa*s&STUnit=N%2Fm"
+    },
+    {
+      "title": "Steam Engine (Encyclopaedia Britannica, 11th edition, 1911)",
+      "publisher": "Wikisource",
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Steam_Engine"
+    },
+    {
+      "title": "A History of the Growth of the Steam-Engine, by Robert H. Thurston (1886)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/35916.txt.utf-8"
+    },
+    {
+      "title": "Indicator diagram",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Indicator_diagram"
+    },
+    {
+      "title": "Latent heat",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Latent_heat"
+    },
+    {
+      "title": "Prediction of Steam Burns Severity using Raman Spectroscopy on ex vivo Porcine Skin (2018)",
+      "publisher": "Scientific Reports, via PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5932075"
+    },
+    {
+      "title": "Thermal efficiency",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Thermal_efficiency"
+    },
+    {
+      "title": "Slide valve",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Slide_valve"
+    },
+    {
+      "title": "Rankine cycle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Rankine_cycle"
+    },
+    {
+      "title": "Leidenfrost effect",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Leidenfrost_effect"
+    },
+    {
+      "title": "Steam",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Steam"
+    },
+    {
+      "title": "Safety valve",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Safety_valve"
+    }
+  ]
+}
