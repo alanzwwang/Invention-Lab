@@ -119,6 +119,9 @@ Reported by the writers. Nothing here has been confirmed yet.
 - vaccines 19: WHO now gives 628,000 malaria deaths for 2024 (not 610,000) and 634,000 for 2025.
 - computer 10: Los Alamos run using "about a million" cards has no source found; "5 million" solder joints, Penn says 500,000.
 - computer 11: "3.5 million operations" for the Baby; Manchester says about 2.1 million instructions and 3.5 million store accesses.
+- computer 15: Apollo 11 radar "left switched on"; Robert Wills disputes this.
+- computer 16: says Bill English built the first mouse; the Engelbart Institute says SRI's machine shop built it from a draftsman's drawings.
+- computer story.json: Margaret Hamilton "born 1936"; Wikipedia now gives a death date of 30 September 2026: confirm before changing.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -339,3 +342,6 @@ Reported by the writers. Nothing here has been confirmed yet.
 - computer 10: cost, power, floor area and solder joints vary by source (tabled); M. H. Weik credited as survey author from memory: confirm.
 - computer 11: Lyons's EDSAC grant (2,500 or 3,000 pounds).
 - computer 12: 1952 licensees (30 or 40); 1955 Manchester transistor count and type; transit-time formula and band-gap values are uncited.
+- computer 13: 8080 transistor count (4,500 or 6,000); Fairchild's first monolithic chip (May or September 1960); the text says so.
+- computer 15: cites Haigh's 2010 draft, not the published version.
+- computer 16: yearly shipment estimates are weak (1977, 1978 and 1980 left out); C64 figures conflict; uncited background: Apple's 1979 PARC visit, Time 1982, Microsoft's founding.

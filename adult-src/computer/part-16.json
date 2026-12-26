@@ -1,0 +1,366 @@
+{
+ "n": 16,
+ "title": "The Personal Computer as Technology, Market and Standard: From Interactive Research Systems to the Compatible PC",
+ "when": "1968 – 1985",
+ "abstract": "The personal computer is often presented as an invention with a birthday. This chapter treats it as the joining of two developments that began apart. Research groups led by Douglas Engelbart and at Xerox showed how one person might work with a computer through a display and pointing device, at a cost that ruled out sale. Hobbyists and small firms built very limited machines at prices that individuals could pay. The microprocessor, cheap memory and standard buses joined the two over about fifteen years. The chapter examines the cost structure of the Altair, the effect of the spreadsheet on demand, IBM's decision to assemble its machine from purchased parts, the licence that made MS-DOS an industry standard, and the price war in home computers. Shipment estimates and the first national survey of computer use, taken in the United States in October 1984, are used to test claims of a revolution. The final section considers which machine deserves to be called first and how reliable the sales figures are.",
+ "sections": [
+  {
+   "heading": "Interaction as a research problem",
+   "blocks": [
+    "In the early 1960s most users never touched a computer. They submitted work and collected results. Douglas Engelbart, at the Stanford Research Institute, proposed a different relation in a report of 1962 entitled \"Augmenting Human Intellect: A Conceptual Framework\". One of its illustrations was an architect seated at a display about three feet across, who examined and altered a design with a pointer and a keyboard [1]. The proposal was not chiefly about machines. Engelbart regarded a person's tools, language, methods and training as a system that could be improved as a whole, and the computer was the component whose improvement might allow all the others to change.",
+    "The pointing device was treated as a question for experiment. With a small grant from NASA his group compared several means of selecting text on a screen, among them a light pen, a joystick, a tracking ball, a modified commercial tablet device, a lever moved by the knee, and an idea from Engelbart's own notebook, a small box resting on two wheels set at right angles. The box was made in the institute's machine shop in the autumn of 1964. The report of 1965 found it faster and less prone to error than the others [1]. A patent was filed in 1967 and granted in 1970 for an \"X-Y position indicator for a display system\" [1]. The mouse was thus selected by measurement from a field of competitors, which is not how it is usually remembered.",
+    "On 9 December 1968 the group showed its complete system to an audience of more than a thousand at a computer conference in San Francisco. The demonstration included the mouse and a five-key device for the other hand [1], together with linked documents, divided screens and shared editing with colleagues at the laboratory. It established that such work was possible. It did not show that it was affordable, since the system depended on a large computer shared by a few people, and its users were specialists who had trained for it.",
+    "The next step was taken at the Palo Alto Research Center, opened by Xerox in 1970. Its Alto of 1973 gave each user a complete machine with a mouse, a removable disk, a network connection and a screen of about 600 by 800 separately controlled points. Text editors showed pages as they would be printed, and the Smalltalk system used overlapping windows. Charles Thacker, the lead engineer, gave the cost of the first as 12,000 dollars, and estimated that a commercial version might have sold for 40,000. None was sold [2].",
+    "The display accounts for part of that expense, because every point must be held in memory.",
+    {
+     "eq": "B = w × h × d / 8",
+     "where": "B is the memory needed for one screen in bytes, w and h its width and height in points, and d the number of bits stored for each point"
+    },
+    "A screen of 600 by 800 with one bit for each point needs 60,000 bytes. A page of 80 columns and 25 lines stored as character codes needs 2,000, thirty times less. In 1973 the difference was a matter of thousands of dollars. Research at Xerox was in effect conducted at the prices of the future, on the assumption that memory would become cheap enough. The assumption was correct, but it required more than ten years, and a company that sold its product too early could fail with the right design."
+   ]
+  },
+  {
+   "heading": "The hobby computer and its real price",
+   "blocks": [
+    "The other line began with components. Before 1974 a few small computers had been offered to individuals. John Blankenbaker's Kenbak-1 of 1971 used no microprocessor, had 256 bytes of memory and cost 750 dollars; about 40 were sold. The French Micral of 1973 used Intel's 8008 and cost 1,700 dollars, but it was mostly bought for industrial and administrative tasks [3].",
+    "The Altair 8800, designed at the firm of Ed Roberts, MITS, in Albuquerque, combined a stronger processor, the Intel 8080, with a low price and a large magazine audience. It was announced on the cover of Popular Electronics for January 1975 at 439 dollars as a kit and 621 assembled [4]. The price depended on a purchase agreement. Intel's list price for a single 8080 was 360 dollars, which would have consumed 82 per cent of the price of the kit. Roberts, who had bought calculator components in bulk, obtained them for 75 dollars each, or 17 per cent [4].",
+    "What was sold for 439 dollars was, however, barely a usable computer. It had 256 bytes of memory, switches and lamps. To write programs in BASIC a customer needed a 4,096-word memory board at 264 dollars, a serial interface at 119 and the language itself at 60 when bought with them. That brings the total to 882 dollars before any terminal had been attached, and a Teletype printer from the same firm cost 1,500 more [4]. The advertised price drew attention, and the useful system cost over five times as much.",
+    "Demand was nevertheless far above expectation. The company had needed to sell about 200 machines to avoid a loss. It received about 1,000 orders in February 1975 and had shipped over 5,000 by August [4]. Its own memory boards were unreliable, and other firms offered replacements, which was possible because the machine carried the signals of the processor on an open set of 100-pin connectors. The connection was copied by other makers, became known as the S-100 bus and was later adopted as a formal standard [4]. A supplier's weakness had created an industry of accessories. That industry then made the design more valuable than its originator could have done alone.",
+    "Total sales of the Altair were only about 25,000, and MITS itself was sold to another company in 1977 [4]. Its importance lay in what it revealed. Several thousand people were willing to pay, and to wait, for a machine that did very little on delivery, because they valued ownership and the prospect of extension. No survey of demand would have been likely to discover this, since the potential buyers had no comparable product by which to state a preference. Larger firms that had considered small computers and rejected them were not necessarily careless. They lacked evidence that a small firm obtained by accepting a risk of ruin.",
+    "Bill Gates and Paul Allen founded Microsoft in 1975 to supply the BASIC. Their position was new in one respect. Earlier software had largely been provided with computers or written by their owners, and here a separate firm was selling a program for a mass-produced machine made by somebody else. Many customers copied the tape without paying. The dispute that followed concerned the central economic feature of software, that the first copy is expensive and all the others cost almost nothing."
+   ]
+  },
+  {
+   "heading": "Complete machines and the discovery of a use",
+   "blocks": [
+    "In 1977 three firms offered computers that needed no assembly: the Apple II, the Commodore PET and the Tandy TRS-80. They had keyboards, could display text on a screen and started with BASIC held in permanent memory. Tandy could sell through its own chain of electronics shops, while Apple's design had internal slots for additional circuit boards, an idea consistent with the lesson of the Altair. For the general buyer the difficulty was no longer how to build the machine, but what to do with it.",
+    "The most convincing answer came in the form of a program. Dan Bricklin and Bob Frankston's VisiCalc went on sale for the Apple II on 17 October 1979 at under 100 dollars. It presented a grid in which any cell could contain a number, a label or a formula that referred to other cells, and it recalculated the results whenever an entry was changed. It required 32K of memory, which was a large amount at the time [5]. A planner who altered one assumption in a budget of 12 months and 20 lines had previously to rework as many as 240 figures by hand. The gain was in the number of alternatives that could be considered, and not only in the time saved on one of them.",
+    "More than a quarter of the Apple IIs sold in 1979 are reported to have been bought for the program [5]. It sold over 700,000 copies in six years, and its price rose to 250 dollars by 1982 [5]. A program at 100 dollars was selling a machine that cost, with sufficient memory and a disk drive, many times that sum. The relation between complementary products explains why computer makers courted software writers and why the leading position of a platform could be self-reinforcing.",
+    {
+     "eq": "AC = F / Q + c",
+     "where": "AC is the average cost of a copy, F the fixed cost of writing the program, Q the number of copies and c the cost of making and distributing one"
+    },
+    "Suppose that a program costs one million dollars to develop and 10 dollars to reproduce. At 10,000 copies the average cost is 110 dollars, and at 700,000 it is about 11.43. Such figures are illustrative, but the structure is that of the whole industry. The publisher on the most common machine can charge less, spend more on improvement or earn more than its rivals. Writers of programs therefore prefer the largest platform, and buyers prefer the platform with most programs. Hardware does not have to be the best to benefit.",
+    "The advantage was not permanent. Lotus 1-2-3, introduced in 1983, was written to use the larger memory and screen of the IBM PC, and VisiCalc's sales collapsed: from about 39,000 copies in January 1983 to 5,700 in December [5]. The leading firm on one platform had failed to lead on the next. Economists would later describe such markets as having high concentration at any moment and occasional sudden replacement."
+   ]
+  },
+  {
+   "heading": "IBM's purchased computer",
+   "blocks": [
+    "IBM considered entering the market in 1979 and declined. Reports that Tandy had shipped over 100,000 machines in that year led to a reappraisal. In 1980 a unit under William Lowe and Philip Don Estridge, at Boca Raton in Florida, was authorised to build a small computer within a year, outside the company's normal procedures [6]. Such procedures had been designed for expensive systems that IBM made, sold and maintained itself.",
+    "The group bought almost everything. The processor was Intel's 8088, whose eight-bit external connection permitted cheaper supporting parts, and disk drives, printer and software came from other suppliers. Accounts differ on the motive. One emphasises the shortage of time. Another reports that dealers wanted standard parts so that they could carry out repairs [6]. The specification of the expansion bus and memory map was published, which invited others to make additional boards. The machine was launched on 12 August 1981 at 1,565 dollars with 16K of memory and no disk drive [6].",
+    "The operating system was obtained in a similar manner. Microsoft first licensed and then, in July 1981, bought outright a system called 86-DOS from Seattle Computer Products; the final purchase cost 25,000 dollars. IBM offered it as PC DOS. Microsoft remained free to supply the same product to others as MS-DOS, and within a year it had licensed over 70 companies [7]. IBM did in fact offer three operating systems. One, CP/M-86, arrived about six months late and received very few orders [6]. The choice was therefore made partly by delay and price, in a period when customers wished to know which system would become normal.",
+    "The business plan had forecast 220,000 sales over three years. In 1983 alone the company sold more than 750,000, and in 1984 its revenue from personal computers was about 4 billion dollars, more than twice Apple's [6]. The name reassured commercial buyers. A study in 1983 found that two thirds of large companies that had settled on one type of computer had chosen IBM's [6].",
+    "The openness that had made speed possible also limited control. The only important component belonging to IBM was the BIOS, a program of 8 kilobytes in permanent memory that started the machine and managed basic input and output [6]. Copying it would have infringed copyright, but its behaviour could be reproduced. In clean-room design one group writes a specification of what the original does and a second group, which has never seen the original code, writes a new program to match. The first legal compatible computer, from Columbia Data Products, appeared in June 1982, and Compaq, Phoenix and others followed the same approach [6].",
+    "Once the BIOS had been duplicated, a computer able to run the same programs could be made by any competent assembler from parts on the open market, with an operating system licensed from Microsoft. Price competition fell on the assemblers, including IBM. The suppliers of the two components that could not easily be replaced, the processor and the operating system, faced much less of it. A survey of American companies in 1985 found that 56 per cent of those with personal computers used IBM's and 16 per cent Apple's [6], so the standard was secure at the moment when its owner's hold on it was weakening. This division of profit was not foreseen by most observers in 1981, and it is a frequently used case in the study of how standards allocate gains."
+   ]
+  },
+  {
+   "heading": "Home computers: price war and public policy",
+   "blocks": [
+    "A separate market grew around machines that used the family television and cost a few hundred dollars. The Commodore 64, shown in January 1982 and sold from August at 595 dollars, had 64K of memory and special circuits for sound and moving images. Its estimated production cost was only 135 dollars, because Commodore owned the semiconductor company MOS Technology and made many of the parts itself [8]. By June 1983 the price had been cut to 300 dollars, and some shops charged 199 [8].",
+    "Few competitors could follow. Texas Instruments was selling its TI-99/4A at a loss at 99 dollars, and left the home market in October 1983 [8]. The episode reversed the calculator war of the middle 1970s, in which Texas Instruments had used its control of chips to undercut firms such as Commodore. The rule was the same in both cases. When a product consists mainly of a few integrated circuits, the firm that makes them can survive prices at which an assembler cannot. It also shows how brittle such markets were, since a customer who had paid 595 dollars could see the same article for 300 within a year.",
+    "Britain combined a commercial market with public instruction. The BBC planned a Computer Literacy Project, following research completed in 1979, and in February 1981 contracted with Acorn, a small Cambridge firm, for a computer to accompany its programmes. The BBC Micro was launched on 1 December 1981 at 235 and 335 pounds, soon raised to 299 and 399. Acorn expected to sell about 12,000 and eventually sold over 1.5 million. By 1985 about 80 per cent of British schools had at least one [9]. Critics objected that a public broadcaster was favouring one manufacturer. Supporters answered that a common machine permitted common teaching material. Both statements were true, and the case remains a useful example of public procurement creating a standard deliberately where private markets had created one by accident."
+   ]
+  },
+  {
+   "heading": "Measuring the revolution",
+   "blocks": [
+    "Estimates of shipments show a rapid expansion and a rapid concentration. They also have to be read with caution, as the last section explains.",
+    {
+     "table": {
+      "caption": "Estimated worldwide shipments of personal computers by type, in thousands; columns do not include every type [10]",
+      "head": [
+       "Year",
+       "All types",
+       "IBM PC and compatible",
+       "Apple II",
+       "Macintosh",
+       "Commodore 64",
+       "TRS-80"
+      ],
+      "rows": [
+       [
+        "1979",
+        "580",
+        "0",
+        "35",
+        "0",
+        "0",
+        "200"
+       ],
+       [
+        "1981",
+        "1,400",
+        "35",
+        "210",
+        "0",
+        "0",
+        "250"
+       ],
+       [
+        "1982",
+        "2,800",
+        "240",
+        "279",
+        "0",
+        "200",
+        "300"
+       ],
+       [
+        "1983",
+        "4,920",
+        "1,300",
+        "420",
+        "0",
+        "2,000",
+        "200"
+       ],
+       [
+        "1984",
+        "6,322",
+        "2,000",
+        "1,000",
+        "372",
+        "2,500",
+        "50"
+       ],
+       [
+        "1985",
+        "7,610",
+        "3,700",
+        "900",
+        "200",
+        "2,500",
+        "10"
+       ],
+       [
+        "1986",
+        "9,000",
+        "5,020",
+        "700",
+        "380",
+        "2,500",
+        "0"
+       ]
+      ]
+     }
+    },
+    "On these figures annual shipments grew by a factor of about 15.5 between 1979 and 1986, or 48 per cent a year. Machines of the IBM type accounted for 8.6 per cent of the total in 1982, 26 per cent in 1983, 49 per cent in 1985 and 56 per cent in 1986. In 1983 and 1984 the most numerous single type was not the business machine but the Commodore 64, with about 40 per cent of each year's total. Two different markets were growing at the same time, and histories that attend only to offices miss one of them.",
+    "Shipments do not show who used the machines. The Bureau of the Census included questions on computers in its national household survey in October 1984. It found a computer in 8.2 per cent of American households, or 6.98 million. About 70 per cent of these had been acquired in 1983 or 1984 [11]. Ownership followed income closely: 22.9 per cent of households with 50,000 dollars or more had one, against 1.7 per cent of those below 10,000 [11].",
+    {
+     "table": {
+      "caption": "Computer access and use in the United States, October 1984, in per cent [11]",
+      "head": [
+       "Group",
+       "Measure",
+       "Per cent"
+      ],
+      "rows": [
+       [
+        "All households",
+        "computer at home",
+        "8.2"
+       ],
+       [
+        "Households with school-age children",
+        "computer at home",
+        "16.0"
+       ],
+       [
+        "Households without school-age children",
+        "computer at home",
+        "5.1"
+       ],
+       [
+        "Adults with a computer at home",
+        "used it",
+        "53.3"
+       ],
+       [
+        "Boys aged 3-17 with a computer at home",
+        "used it",
+        "80.3"
+       ],
+       [
+        "Girls aged 3-17 with a computer at home",
+        "used it",
+        "66.4"
+       ],
+       [
+        "Employed men",
+        "used a computer at work",
+        "21.2"
+       ],
+       [
+        "Employed women",
+        "used a computer at work",
+        "29.0"
+       ]
+      ]
+     }
+    },
+    "Nearly half of the adults who had a computer at home did not use it. Among children who had access, 77.9 per cent were reported to play games, 71.4 per cent to be learning to use the machine and 34.8 per cent to use it for school work [11]. The two results for sex point in opposite directions. Boys were given more access and used it more, while employed women used computers at work more often than employed men, partly because so many worked in clerical occupations and in finance. The report itself warned that a higher rate of use did not imply greater skill, pay or prestige [11]. The computer at home and the computer at work were different social objects.",
+    "Differences in access among children were large. A computer was present at home for 30.4 per cent of children living with a householder who had four or more years of college, and for 3.5 per cent of those whose householder had eight years of schooling or fewer. The figures were 17.1 per cent for White children and 6.1 per cent for Black children. Once a computer was present, however, the survey found no measurable difference in use by race. Schools reduced these gaps only in part. About 28 per cent of all pupils used a computer at school, but school use also tended to rise with family income [11]. The survey was the first of its kind, and it already contained the main terms of the later debate about unequal access to information technology.",
+    "The survey therefore supports a moderate conclusion. By 1984 the personal computer was familiar, and at work it was becoming ordinary. More than nine households in ten did not own one. Time magazine had selected the computer as Machine of the Year for 1982, which records public expectation accurately and domestic practice much less so."
+   ]
+  },
+  {
+   "heading": "The graphical interface reaches the market",
+   "blocks": [
+    "In December 1979 a party from Apple, including Steve Jobs, saw the software of the Xerox laboratory. Apple was already planning new computers, and the visit gave direction to that work. The result that reached a wide public was the Macintosh, introduced on 24 January 1984 at 2,495 dollars [12]. It had a mouse, windows, icons and menus as standard, and it did not offer the user a command line.",
+    "The compromises needed to reach that price are instructive. The screen of 512 by 342 points with one bit for each needs, by the formula given earlier, 21,888 bytes. This was about a sixth of the machine's entire 128K of memory. The operating software took more, and about 88K remained for programs and data. The word processor supplied with it could handle documents of only about 24K [12]. The processor, a Motorola 68000 running at 7.8 megahertz, had to share access to memory with the display circuit, which lowered its effective rate to about 6 [12]. A considerable part of the interface code was placed in 64K of permanent memory, where it did not consume the scarce working space [12].",
+    "About 50,000 were sold by April 1984 [12], but the estimates in the table show fewer for 1985 than for 1984. Users of the first model met its limits quickly, and software was scarce at the beginning because programs had to be written anew for a different style of interaction. The case supports the argument of the first section. The ideas had been demonstrated in 1968 and developed by 1973, and in 1984 the cost of memory was only just low enough to permit them in a reduced form. What Apple contributed was selection, simplification and a price about one sixteenth of Thacker's estimate for a commercial Alto. This contribution was substantial, and it was not the invention of the mouse or of windows."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: firsts, numbers and causes",
+   "blocks": [
+    "In 1986 the Computer Museum in Boston held a competition to identify the first personal computer, and the judges chose the Kenbak-1 [3]. The decision is defensible if the test is a complete machine offered to individuals at a modest price. On other criteria the answer is the Micral, as the first complete computer based on a microprocessor; the Alto, for its manner of use; the Altair, for the size of its market; or the machines of 1977, for readiness to use. Each answer contains a theory of what matters about a personal computer: ownership, components, interaction, diffusion or convenience. The dispute cannot be settled by better dates, since the dates are mostly known.",
+    "The invention of the mouse illustrates another type of correction. It is commonly said that William English built the first one. The institute that maintains Engelbart's papers states instead that a draftsman prepared the drawings and the machine shop at the Stanford Research Institute made it, after Engelbart had discussed his notes with English, who directed the tests and was the first author of the published comparison [1]. The small point matters because technical staff without authorship often disappear from such accounts.",
+    "The sales figures are less secure than their precision suggests. The table is derived from a journalist's compilation of industry reports and company statements. In some years its columns do not add up to its totals, for which reason 1977, 1978 and 1980 have been omitted here. Figures for the Commodore 64 have been given as 17, 22 or even 30 million over its lifetime, whereas an examination of company records indicates about 12.5 million. Those records suggest about 1.3 million in 1983 [8], well below the 2 million in the table. The general pattern of growth and concentration would survive corrections of that size, but rankings in a particular year might not.",
+    "A larger disagreement concerns causes. One interpretation places the hobbyists at the centre and describes a movement of individuals against large institutions. Another emphasises the semiconductor industry, whose falling prices would have produced small computers in any case. A third stresses government, since the research at Stanford was supported by NASA and defence agencies [1], and the Intel 8080 descended from an industry that military demand had helped to establish. The interpretations are not exclusive. The components explain why a cheap computer became possible in the middle of the 1970s and not earlier. They do not explain why it was sold as an open machine to individuals, or why makers of large computers were slow to respond.",
+    "The outcome on which historians and economists most agree is also the least romantic. By 1985 the central fact of the industry was compatibility. A design assembled quickly from purchased parts had become a standard that its originator could not withdraw or control. Whether this was good for users is still debated. It lowered prices and ensured a large supply of programs, and it also fixed in place many technical limitations of 1981, which later engineers spent years in circumventing."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Bitmapped display",
+   "def": "A screen on which each point is controlled by its own bits in memory, allowing arbitrary shapes and typefaces."
+  },
+  {
+   "term": "Expansion bus",
+   "def": "A shared set of electrical connections through which additional circuit boards communicate with a computer's processor and memory."
+  },
+  {
+   "term": "Platform",
+   "def": "A combination of hardware and operating software for which other parties write programs or make accessories."
+  },
+  {
+   "term": "Complementary product",
+   "def": "A product whose value to a buyer rises with the availability of another, as a computer's does with its programs."
+  },
+  {
+   "term": "BIOS",
+   "def": "The basic input/output system, a program in permanent memory that starts a computer and offers standard routines for controlling its devices."
+  },
+  {
+   "term": "Clean-room design",
+   "def": "The recreation of a product's behaviour from a written specification by people who have had no access to the original code."
+  },
+  {
+   "term": "Network effect",
+   "def": "The increase in the value of a product or standard to each user as the number of its users grows."
+  }
+ ],
+ "check": [
+  {
+   "q": "How much memory does a display of 600 by 800 points need at one bit per point?",
+   "a": "60,000 bytes",
+   "wrong": [
+    "480,000 bytes",
+    "6,000 bytes",
+    "2,000 bytes"
+   ],
+   "why": "The product is 480,000 bits, and division by 8 gives 60,000 bytes."
+  },
+  {
+   "q": "What allowed MITS to sell the Altair kit for 439 dollars?",
+   "a": "A bulk price of about 75 dollars for a processor listed at 360",
+   "wrong": [
+    "A government subsidy for educational computers",
+    "Manufacture of its own processors",
+    "The inclusion of the terminal in a later instalment"
+   ],
+   "why": "At the list price the processor alone would have taken 82 per cent of the kit price."
+  },
+  {
+   "q": "Why did IBM lose control of the PC standard?",
+   "a": "Its parts and operating system could be bought by others, and its BIOS could be lawfully reproduced",
+   "wrong": [
+    "It refused to publish any technical information",
+    "Its machine sold far below the original forecast",
+    "Microsoft was legally barred from supplying it"
+   ],
+   "why": "Only the BIOS was exclusive to IBM, and clean-room versions removed that barrier."
+  },
+  {
+   "q": "What did the American survey of October 1984 find about home computers?",
+   "a": "About 8 per cent of households had one, and nearly half of the adults in those homes did not use it",
+   "wrong": [
+    "Over half of all households had one, mostly for school work",
+    "Ownership was unrelated to household income",
+    "Women used computers at work less often than men"
+   ],
+   "why": "The Census Bureau reported 8.2 per cent ownership and 53.3 per cent use among adults with a computer at home."
+  }
+ ],
+ "discussion": [
+  "Xerox had the design and Apple had the price. What would Xerox have needed to do differently in the 1970s, and would it have been rational at the time?",
+  "Compare the BBC Micro and the IBM PC as standards. Which is the better model if a public authority wishes to encourage a new technology?",
+  "If a technology is owned by 8 per cent of households, on what evidence could one reasonably call it a revolution?"
+ ],
+ "sources": [
+  {
+   "title": "The First Mouse: historic firsts",
+   "publisher": "Doug Engelbart Institute",
+   "url": "https://www.dougengelbart.org/content/view/162/"
+  },
+  {
+   "title": "Input and Output: Xerox Alto (Revolution exhibition)",
+   "publisher": "Computer History Museum",
+   "url": "https://www.computerhistory.org/revolution/input-output/14/347"
+  },
+  {
+   "title": "Personal Computers: What Was the First PC? (Revolution exhibition)",
+   "publisher": "Computer History Museum",
+   "url": "https://www.computerhistory.org/revolution/personal-computers/17/297"
+  },
+  {
+   "title": "Altair 8800",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Altair_8800"
+  },
+  {
+   "title": "VisiCalc",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/VisiCalc"
+  },
+  {
+   "title": "IBM Personal Computer",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/IBM_Personal_Computer"
+  },
+  {
+   "title": "MS-DOS",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/MS-DOS"
+  },
+  {
+   "title": "Commodore 64",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Commodore_64"
+  },
+  {
+   "title": "BBC Micro",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/BBC_Micro"
+  },
+  {
+   "title": "Market share of personal computer vendors",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Market_share_of_personal_computer_vendors"
+  },
+  {
+   "title": "Computer Use in the United States: 1984 (R. Kominski, 1988)",
+   "publisher": "US Bureau of the Census, via ERIC",
+   "url": "https://files.eric.ed.gov/fulltext/ED296705.pdf"
+  },
+  {
+   "title": "Macintosh 128K",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Macintosh_128K"
+  }
+ ]
+}

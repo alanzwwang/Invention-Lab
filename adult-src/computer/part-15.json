@@ -1,0 +1,293 @@
+{
+ "n": 15,
+ "title": "The Economics and Organisation of Software: Compilers, Compatibility, Time-Sharing and Real-Time Control",
+ "when": "1947 – 1970s",
+ "abstract": "Between the late 1940s and the middle of the 1970s, the program replaced the machine as the scarce element in computing. This chapter traces the change through its economics. John Backus's own account shows that by 1954 programming and debugging could take three quarters of the cost of running a computer, and that FORTRAN was accepted only because its compiler generated code nearly as efficient as hand coding. COBOL addressed a different cost, that of moving programs between makers' machines, and was the work of a committee under pressure. IBM's System/360 separated an architecture from its implementations at a cost of about five billion dollars, while its operating system fell behind schedule. Time-sharing at MIT and Dartmouth changed who could use a computer, and Unix reacted against the scale of its predecessor. The Apollo flight software shows design for overload. The final section weighs claims to the first compiler and examines Thomas Haigh's argument that the software crisis of 1968 was largely constructed afterwards.",
+ "sections": [
+  {
+   "heading": "What a program cost in 1954",
+   "blocks": [
+    "A stored-program computer obeys only numerical instruction codes. Early programmers wrote these directly, and then through assemblers, which substitute the codes and addresses for symbolic names but keep a relation of roughly one written line to one machine instruction. The method gives complete control and makes a program as long as the machine's own account of it. By the middle of the 1950s that length had become an accounting problem.",
+    "John Backus of IBM, who led the FORTRAN project, later set out the figures as he had understood them. The programmers attached to a computer centre usually cost at least as much as the computer. In addition, between a quarter and a half of the machine's time went on debugging. He concluded that programming and debugging accounted for as much as three quarters of the cost of operating a computer, and he expected the share to rise as machines became cheaper [1]. The estimate is easy to reconstruct.",
+    {
+     "eq": "s = (P + d·M) / (P + M)",
+     "where": "s is the share of total cost due to programming and debugging, P the cost of programmers, M the cost of the machine and d the fraction of machine time spent on debugging"
+    },
+    "If P equals M, a value for d of one quarter gives a share of 62.5 per cent and a value of one half gives 75 per cent. The hardware had not become unimportant, but most of the money was being spent on the act of instructing it. Any method that shortened coding and testing would be worth paying for, provided that it did not waste the machine in the process.",
+    "That proviso was the obstacle. Several \"automatic programming\" systems already existed in the early 1950s. Many of them supplied a more convenient imaginary computer, with floating-point arithmetic and automatic indexing, which was simulated by the real one. They slowed the machine by a factor of five or ten [1]. On computers without floating-point hardware the loss was partly hidden, since most of the time went on floating-point subroutines in any case. The IBM 704 had floating-point arithmetic and index registers built in, and in Backus's words this left inefficiencies \"nowhere to hide\" [1].",
+    "Consider an illustrative job. Coding by hand takes 100 hours at 10 dollars, and the finished program will run for 10 hours in all on a machine that costs 300 dollars an hour. The total is 1,000 plus 3,000, or 4,000 dollars. A system that cuts the coding to 10 hours but runs five times slower costs 100 plus 15,000. One that runs only 20 per cent slower costs 100 plus 3,600, or 3,700, and is cheaper than hand coding. In this example the point of indifference is a slowdown of 30 per cent. The sceptics of 1954 were therefore not merely defending a craft. With machine time at that price, an automatic system had to be nearly as good as a competent coder or it was of no use for long calculations."
+   ]
+  },
+  {
+   "heading": "FORTRAN and the proof by optimisation",
+   "blocks": [
+    "Backus proposed the project in a letter to his superior, Cuthbert Hurd, probably in December 1953 [1]. The group expected to finish the compiler in about six months, and he recalled that this remained the interval to completion until it was in fact completed more than two years later, in April 1957 [1]. One history gives the effort as 18 person-years [3]. The design of the language took second place. The team thought the notation comparatively easy to devise and the translation hard, which reverses the emphasis of many later projects. By his account the language was made up as the work went along, and changes were adopted casually when the compiler writers found them desirable [1].",
+    "The compiler was built in six sections. The first read the source program and compiled its arithmetic. The second, invented by Robert Nelson and Irving Ziller, analysed the loops as a whole, so that when an array was processed in regular order the address could be advanced by simple addition and not computed afresh for each element. The fourth and fifth dealt with a scarcity. Earlier sections had been allowed to assume an unlimited number of index registers, while the 704 had three. The compiler therefore simulated the flow of the program statistically to estimate how often each part would be executed, and assigned the real registers so as to reduce traffic to memory [1].",
+    "Backus judged that the optimisation of indexing and loops in the second section was not equalled until the middle and late 1960s [1]. Members of the team were sometimes surprised by the output, since the program rearranged calculations in ways that the authors of its individual parts had not foreseen. This was a new situation in engineering. The behaviour of the translator was fully determined by its text, yet it could not be predicted in detail by the people who had written it.",
+    "Acceptance followed quickly. A survey in April 1958 found that over half of 26 installations of the 704 were using FORTRAN for more than half of their problems [1]. FORTRAN II, issued in 1958, allowed subroutines to be compiled separately, so that a long program no longer had to be translated again in full after each correction. The limits of the original aims also became clear. The careful optimisation made compilation slow, and it was wasted on programs still being tested. Backus repeatedly asked for a fast compiler without optimisation for that purpose [1]. The conflict between speed of translation and quality of code remains a feature of compilers today.",
+    "Expectations had been too high in another respect. A report of 1954 had suggested that the new system would virtually eliminate coding and debugging, a passage that Backus later cited as an example of hopeless optimism [1]. High-level languages removed whole classes of clerical error, such as wrong addresses. They did not remove errors of understanding, and by making larger programs practicable they exposed more of them."
+   ]
+  },
+  {
+   "heading": "COBOL: a language as a trade agreement",
+   "blocks": [
+    "Scientific users wrote formulas; commercial users maintained files. Their difficulty was that programs outlasted machines. A survey made in 1959 put the programming cost of a data-processing installation at about 800,000 dollars and the cost of translating its programs for new hardware at about 600,000 [2]. A firm that had chosen one maker was thus tied to it by an investment that the next maker's lower prices could not offset. The largest customer felt this most. The United States Department of Defense had 225 computers installed and 175 on order, and had invested over 200 million dollars in programs for them [2]. That comes to nearly 900,000 dollars for each installed machine, which agrees well with the survey.",
+    "Mary Hawes of Burroughs called a first meeting in April 1959, and the Department of Defense agreed to act as sponsor. A larger meeting at the Pentagon on 28 and 29 May brought together 41 people. A short-range committee of six manufacturers and three government agencies was given three months to produce specifications, a timetable that Betty Holberton called \"gross optimism\" [2]. The result was approved on 8 January 1960. A six-person group did most of the drafting [2].",
+    "The proceedings show how a standard is made from existing interests. The committee considered three working or proposed languages. Grace Hopper's FLOW-MATIC, built for Univac machines, had the advantage of having been implemented. IBM's COMTRAN was regarded partly as a competitor's product, though several of its ideas were adopted. In October 1959 some members attempted to change the basis of the work to another language, FACT, and were blocked [2]. Hopper served as adviser. She maintained that the result was mostly FLOW-MATIC, while Jean Sammet, a member of the drafting group, denied that Hopper was its mother, creator or developer [2]. Both positions can be understood if a distinction is kept between ancestry and authorship.",
+    "The design separated the description of data from the description of procedure, which suited an environment in which many programs read the same files. Its English-like verbs were intended to help inexperienced programmers and to make programs readable by supervisors. On 6 and 7 December 1960 the same program ran on computers made by RCA and by Remington Rand Univac [2]. This was the achievement that the sponsors had paid for. The gain was not speed or elegance but a reduction in the cost of leaving a supplier.",
+    "Academic computer scientists took little part and generally disliked the outcome. Their own tradition ran through ALGOL and through LISP, which John McCarthy began at the Massachusetts Institute of Technology in 1958 for processing symbolic lists. In 1962 Tim Hart and Mike Levin wrote a LISP compiler in LISP itself, using an existing interpreter to translate it [3]. Edsger Dijkstra, a severe critic of most languages, said that LISP had assisted gifted people \"in thinking previously impossible thoughts\" [12]. The remark points to a criterion that the economic argument leaves out: a language affects what its users attempt."
+   ]
+  },
+  {
+   "heading": "System/360: compatibility as a product",
+   "blocks": [
+    "IBM met the same problem of conversion from inside a single company. By 1961 it sold several lines of computers that could not run one another's programs, and a task force recommended replacing all of them with one family [4]. The announcement of 7 April 1964 presented six models. The central idea was to distinguish architecture, meaning the instruction set and data formats visible to a programmer, from implementation, the circuits that carry them out. A small model could interpret the instructions slowly by means of microcode stored in a control memory, while a large one executed them directly in logic [5].",
+    "The range this allowed was very wide. The slowest of the early models could execute up to 34,500 instructions per second, and the Model 91 of 1967 up to 16.6 million [5], a ratio of about 480. A customer could move between them without rewriting. The design fixed the eight-bit byte as the unit of addressing and the 32-bit word as the standard number [5]. These were choices with long consequences, since a public architecture must be kept once customers have invested in it.",
+    {
+     "table": {
+      "caption": "Selected software and system projects, 1953-1973 [1, 2, 3, 4, 6, 7, 10]",
+      "head": [
+       "Project",
+       "Sponsor",
+       "Dates",
+       "Problem addressed",
+       "Recorded scale or cost"
+      ],
+      "rows": [
+       [
+        "FORTRAN compiler",
+        "IBM",
+        "proposed 1953, delivered 1957",
+        "cost of coding numerical work",
+        "about 18 person-years"
+       ],
+       [
+        "COBOL",
+        "manufacturers and US government",
+        "April 1959 to January 1960",
+        "cost of changing supplier",
+        "short-range committee: 6 makers, 3 agencies"
+       ],
+       [
+        "CTSS",
+        "MIT",
+        "shown November 1961",
+        "delay of batch processing",
+        "3 users at first showing; later up to 112 terminals connected"
+       ],
+       [
+        "Dartmouth time-sharing and BASIC",
+        "Dartmouth College",
+        "first run 1 May 1964",
+        "access for all students",
+        "3 terminals in spring 1964, 20 by autumn"
+       ],
+       [
+        "System/360",
+        "IBM",
+        "announced 7 April 1964",
+        "incompatible product lines",
+        "about $5 billion over four years"
+       ],
+       [
+        "Unix",
+        "Bell Laboratories",
+        "begun 1969; kernel in C 1973",
+        "loss of a shared working environment",
+        "ran in 24K bytes of main memory on its first PDP-11"
+       ]
+      ]
+     }
+    },
+    "The programme cost about 5 billion dollars over four years. More than 1,000 systems were ordered in the first month, and in 1989 products derived from the architecture still supplied over half of the company's revenue [4]. Gene Amdahl was the chief architect, and Frederick Brooks led the project and then its software [4, 5].",
+    "The operating system was the weakness. It had been conceived as one system for the entire range, from small machines to large. It could not be fitted into the memory planned for it, took much longer than expected, and had to be supplemented by simpler interim systems so that hardware could be delivered. The version that managed a variable number of tasks took years to become dependable, and a separate time-sharing system was delayed and finally cancelled in 1971 [5]. The hardware engineers had been able to divide their work among models along a clearly written boundary. The software had to embody all of the interactions between devices, programs and memory sizes that the boundary allowed, and no comparable method existed for dividing it. Brooks drew on the experience in The Mythical Man-Month of 1975, which became one of the most widely cited books on managing programmers [11]."
+   ]
+  },
+  {
+   "heading": "Time-sharing and the change in who computed",
+   "blocks": [
+    "Under batch processing, a programmer handed in a deck of cards and received a printed result hours later. The arrangement kept the machine busy and the programmer idle. Christopher Strachey presented a paper in June 1959 that envisaged one person debugging at a console while another program ran, and McCarthy urged a similar scheme at MIT [6]. The argument depends on a difference of speed. A person at a keyboard thinks and types for most of the time, so that a processor switching rapidly among many users can seem to serve each one continuously.",
+    "Fernando Corbató's group showed an experimental system in November 1961 to which three users were connected, and a developed version, the Compatible Time-Sharing System, offered regular service from 1963 [6]. It required changes to the hardware. One bank of memory was reserved for the supervisor and another for users' programs, and a user program could reach the supervisor only through a controlled interruption, so that a mistake by one person would not destroy the work of others [6].",
+    "Scheduling was the intellectual core. Suppose that n users are always ready to run and each receives a time slice q in simple rotation.",
+    {
+     "eq": "T = n · q",
+     "where": "T is the interval between a user's successive turns, n the number of users with work waiting and q the time slice"
+    },
+    "With a slice of 200 milliseconds and 30 active users, each would wait 6 seconds between turns, even to have a single line of typing acknowledged. The system instead kept several queues of different priority, in the form known as a multilevel feedback queue [6]. New and brief requests were served first, and long computations sank to lower levels. The rule favours people in conversation with the machine and costs the long jobs relatively little. Descendants of it can be found in most later operating systems.",
+    "Dartmouth College gave the technique a different purpose. John Kemeny and Thomas Kurtz held that every student should have access to a computer, including those not studying science. They concluded that neither FORTRAN nor ALGOL could be simplified enough, and designed BASIC, first run on 1 May 1964. The compiler translated and ran a program at once, so that no separate steps had to be learned. A review in 1968 found that 80 per cent of the students and 70 per cent of the faculty had used the system, and that 57 per cent of processor time went to coursework, 16 per cent to research and 27 per cent to recreation [7]. Recreation was tolerated on purpose, as a means of removing fear. At a time when machine hours were rationed in most institutions, that was a policy decision about the purpose of a computer, made possible by cheaper cycles but not required by them."
+   ]
+  },
+  {
+   "heading": "Software that had to meet deadlines: Apollo",
+   "blocks": [
+    "In most computing of the period a late answer was an inconvenience. In a spacecraft it was a failure. The guidance computer of the lunar module had to divide a single slow processor among navigation, engine control, displays and radar, with only a small erasable memory. The software of MIT's Instrumentation Laboratory used an asynchronous executive designed by J. Halcombe Laning, in which each job carried a priority and the most urgent runnable job was given the processor [9]. Margaret Hamilton directed the division that produced the onboard software for the command and lunar modules, and she devised displays that could interrupt the crew's normal screens when a serious condition arose [9].",
+    "The memory for running jobs was rationed explicitly. Each scheduled job received a set of 12 erasable words, called a core set, of which there were seven. A job needing space for vector arithmetic also received one of five areas of 44 words. If a job was requested and no core set was free, the computer raised alarm 1202; if no vector area was free, alarm 1201 [8]. Together the two pools occupy 7 × 12 plus 5 × 44, or 304 words. A programmer accustomed to later machines may find it surprising that the number of simultaneous activities was fixed by so small a table.",
+    "During the landing of Apollo 11 on 20 July 1969 the pools were exhausted. Radar switches were in a configuration that caused jobs to be scheduled for radar data that were not in fact useful, and unfinished jobs accumulated until no space was left [8]. The response had been designed beforehand. The software restarted itself, cleared the tables, and resumed selected programs from points close to where they had been. Steering of the descent engine and the principal displays were on the list to be restored, and the spurious radar work was not [8]. Because the restart had been tested at length, the controllers knew that the landing could continue.",
+    "The incident is commonly told as a rescue by clever programming, and sometimes as an error by the crew. Neither version is quite right. The program was doing what it had been built to do under overload, and Robert Wills has disputed the claim that the astronauts had mistakenly left the radar switched on [9]. For the history of software the notable feature is the attitude to error. The designers did not assume that the load analysis was correct. They assumed that it might be wrong in some unknown way and defined which functions must survive. Hamilton used the expression software engineering in this setting to claim for the work the same standing as other engineering disciplines; by her account it was treated for some time as a joke [9]."
+   ]
+  },
+  {
+   "heading": "Unix: a small system from the loss of a large one",
+   "blocks": [
+    "Bell Laboratories, with MIT and General Electric, had been developing Multics, a time-sharing system of great ambition. When the laboratory withdrew in 1969, a few researchers lost a working environment that they had valued. Dennis Ritchie wrote that they wished to preserve not just a good place in which to program but \"a system around which a fellowship could form\" [10]. Their requests for a large computer were never clearly refused and never accepted. Ken Thompson began instead on a little-used PDP-7. His game Space Travel, which cost about 75 dollars in processor time for each session on the laboratory's main computer, was among the programs he moved to it [10].",
+    "A PDP-11 was obtained by proposing a system for preparing documents. In the second half of 1971 it supported three typists of the patent department, who entered patent applications while the researchers continued their own work on the same machine. It had 24K bytes of main memory, of which 16K belonged to the system, and a disk of 512K bytes [10]. Such limits rewarded economy in design. Files were plain sequences of bytes without imposed structure, devices were given names in the same directory system as files, and commands were ordinary programs and not parts of the operating system.",
+    "Pipes, which send the output of one program directly to the input of another, were added in 1972 at the insistence of Douglas McIlroy, who had argued for some years that programs should be joinable in this way [10]. Ritchie noted that the communication files of the Dartmouth system did very nearly the same thing but had not been used as fully [10]. The novelty was therefore in the convention that grew around the mechanism: programs were written in the expectation that their output would be another program's input, which encouraged small tools with simple text formats.",
+    "The original system was written in assembly language. Thompson's language B and then Ritchie's C were developed on it, and in 1973 the kernel was rewritten in C. Ritchie called this perhaps the most important watershed, since the system then took its modern form and gained the ability to run several programs in memory at once [10]. A language intended for systems work, giving direct access to memory while hiding registers and instruction formats, had shown that an operating system need not be written for one machine only. In this respect Unix repeated for systems software the argument that FORTRAN had won for numerical work sixteen years before: the loss in efficiency was small, and the gain in the ease of change was large."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: the first compiler and the software crisis",
+   "blocks": [
+    "Three systems compete for the title of first compiler, and the dispute depends on the meaning of the word. Hopper used it by 1952 for her A-0, which assembled a program from subroutines selected by codes; in current terms its function was that of a linker or loader. Alick Glennie's Autocode for the Manchester Mark 1, also of 1952, translated a symbolic notation into machine code [3]. J. Halcombe Laning and Neal Zierler's system for the Whirlwind computer at MIT accepted ordinary algebra. Backus called it the world's first operating algebraic compiler, and declined to regard the Autocode examples he had seen as algebraic [1]. Corrado Böhm, who described a compiler in its own language in a thesis of 1951, is a further candidate [3].",
+    "Backus's testimony also shows how memory misleads. For years he believed and said that the use of algebraic notation in FORTRAN had been suggested by a demonstration of the Laning and Zierler system. When he examined letters and papers from 1954 he found that his group had been considering such notation before it knew of their work, and he corrected the record against his earlier statements [1]. Recollections by leading participants are valuable for motives and atmosphere, but they need to be tested against dated documents.",
+    "The larger debate concerns the software crisis. The usual account holds that the NATO conference at Garmisch in 1968 recognised a general crisis of late, costly and unreliable software and founded software engineering as the remedy. Dijkstra gave the story authority in his Turing lecture of 1972, when he called the conference the first open admission of the crisis and explained the problem as a consequence of more powerful machines [12]. In the same lecture he argued that testing can show the presence of errors but is \"hopelessly inadequate for showing their absence\" [12].",
+    "Thomas Haigh has examined the evidence and proposed a revision. In the proceedings, the phrase software crisis occurs only in editorial matter and not in the quoted discussion. Nearly all the participants were concerned with research and with systems software, such as operating systems and compilers, and hardly any with the business applications that employed most programmers. One speaker remarked that payroll programs and sorting routines were not in crisis. Managers of data processing had many complaints in the late 1960s, but they did not describe them in these terms. On Haigh's reading the crisis became a general historical event largely through Dijkstra's lecture and through later authors who wished to recommend their own methods [11].",
+    "His evidence also shows that disappointment with software was much older than 1968. General Electric's appliance plant at Louisville, Kentucky, began to process its payroll on a Univac in 1954. The project was publicised as a showcase of automation and became known among specialists as a badly managed one, late, over budget and without important features, while the savings on clerks were small beside the new expense [11]. If such experience was already familiar fourteen years before Garmisch, the conference cannot mark the point at which software began to fail. It marks at most the point at which one community began to describe failure as a general condition.",
+    "The revision does not deny that OS/360 was late, or that large systems were hard to build. It limits the claim. Historians had taken the anxieties of a small and articulate group as the condition of an industry, partly because that group left accessible documents. Payroll departments left fewer. The same caution applies to this chapter, whose best-documented projects belonged to IBM, MIT, Bell Laboratories and Dartmouth. Most programs of the period were written in ordinary firms and offices by people whose names and working methods are poorly recorded, and any general statement about the productivity or quality of early software should be read with that gap in mind."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Assembler",
+   "def": "A program that converts symbolic names for instructions and addresses into numerical machine code, normally line for line."
+  },
+  {
+   "term": "Compiler",
+   "def": "A program that translates a complete source text in one language into an equivalent program in another, usually machine code; in the early 1950s the word also covered programs that assembled stored subroutines."
+  },
+  {
+   "term": "Optimisation",
+   "def": "The transformation of a program by a compiler so that it runs faster or uses less memory while giving the same results."
+  },
+  {
+   "term": "Architecture",
+   "def": "The instruction set and data formats of a computer as seen by a programmer, considered apart from the circuits that implement them."
+  },
+  {
+   "term": "Time-sharing",
+   "def": "A method of operation in which a computer switches rapidly among several interactive users."
+  },
+  {
+   "term": "Multilevel feedback queue",
+   "def": "A scheduling scheme that moves jobs among queues of different priority according to how much processor time they have used."
+  },
+  {
+   "term": "Asynchronous executive",
+   "def": "A control program that starts and suspends jobs according to priority and not in a fixed cyclic order."
+  },
+  {
+   "term": "Pipe",
+   "def": "An operating-system mechanism that passes the output of one running program directly to the input of another."
+  }
+ ],
+ "check": [
+  {
+   "q": "If programmers cost as much as the machine and half of machine time is spent on debugging, what share of the total cost is due to programming and debugging?",
+   "a": "75 per cent",
+   "wrong": [
+    "50 per cent",
+    "62.5 per cent",
+    "100 per cent"
+   ],
+   "why": "Taking each cost as 1, the share is (1 + 0.5) / 2, which is 0.75, the figure Backus gave as an upper value."
+  },
+  {
+   "q": "Why did the FORTRAN group give priority to optimisation over the design of the language?",
+   "a": "On the IBM 704 an inefficient program could no longer hide behind slow floating-point subroutines",
+   "wrong": [
+    "The 704 had no index registers to manage",
+    "The contract with customers required COBOL compatibility",
+    "Users had asked for the fastest possible compilation"
+   ],
+   "why": "Hardware floating point and indexing removed the main delay, so any overhead introduced by the compiler would have been obvious."
+  },
+  {
+   "q": "What did alarm 1202 indicate during the Apollo 11 descent?",
+   "a": "No core set was free for a newly requested job",
+   "wrong": [
+    "The landing radar had failed",
+    "The fixed memory had been corrupted",
+    "The descent engine had stopped responding"
+   ],
+   "why": "Core sets were small blocks of erasable memory allotted to each job, and spurious radar jobs had used all of them."
+  },
+  {
+   "q": "What is Thomas Haigh's main objection to the usual story of the 1968 software crisis?",
+   "a": "It generalises the concerns of a small group of systems-software researchers to the whole field",
+   "wrong": [
+    "The conference at Garmisch never took place",
+    "OS/360 was delivered on time and within budget",
+    "The term software engineering was unknown before 1975"
+   ],
+   "why": "He shows that participants came mostly from research and systems software and that the phrase itself appears only in editorial text."
+  }
+ ],
+ "discussion": [
+  "COBOL was designed by a committee in a few months and stayed in use for decades. Does its survival count as evidence of good design, of high conversion costs, or of both?",
+  "System/360 made compatibility a promise to customers. What did that promise prevent IBM from doing later?",
+  "How should historians describe the condition of an industry when most of its practitioners left few records?"
+ ],
+ "sources": [
+  {
+   "title": "The History of FORTRAN I, II, and III (J. Backus, 1978)",
+   "publisher": "ACM, hosted by the Computer History Museum Software Preservation Group",
+   "url": "https://softwarepreservation.computerhistory.org/FORTRAN/paper/p25-backus.pdf"
+  },
+  {
+   "title": "COBOL",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/COBOL"
+  },
+  {
+   "title": "History of compiler construction",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_compiler_construction"
+  },
+  {
+   "title": "The IBM System/360",
+   "publisher": "IBM",
+   "url": "https://www.ibm.com/history/system-360"
+  },
+  {
+   "title": "IBM System/360",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/IBM_System/360"
+  },
+  {
+   "title": "Compatible Time-Sharing System",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Compatible_Time-Sharing_System"
+  },
+  {
+   "title": "Dartmouth BASIC",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dartmouth_BASIC"
+  },
+  {
+   "title": "Apollo 11 Program Alarms (P. Adler)",
+   "publisher": "Apollo Lunar Surface Journal",
+   "url": "https://www.apollojournals.org/alsj/a11/a11.1201-pa.html"
+  },
+  {
+   "title": "Margaret Hamilton (software engineer)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer)"
+  },
+  {
+   "title": "The Evolution of the Unix Time-sharing System (D. M. Ritchie)",
+   "publisher": "Bell Laboratories, copy at Harvard University",
+   "url": "https://read.seas.harvard.edu/~kohler/class/aosref/ritchie84evolution.pdf"
+  },
+  {
+   "title": "\"Crisis, What Crisis?\" Reconsidering the Software Crisis of the 1960s and the Origins of Software Engineering (T. Haigh, 2010 draft)",
+   "publisher": "University of Wisconsin-Milwaukee, author's site",
+   "url": "https://www.tomandmaria.com/Tom/Writing/SoftwareCrisis_SofiaDRAFT.pdf"
+  },
+  {
+   "title": "The Humble Programmer (E. W. Dijkstra, 1972 Turing Lecture)",
+   "publisher": "E. W. Dijkstra Archive, University of Texas at Austin",
+   "url": "https://www.cs.utexas.edu/~EWD/transcriptions/EWD03xx/EWD340.html"
+  }
+ ]
+}
