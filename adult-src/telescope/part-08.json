@@ -1,0 +1,354 @@
+{
+ "n": 8,
+ "title": "Achromatic Objectives, Optical Glass and the First Stellar Distances",
+ "when": "1730s – 1838",
+ "abstract": "Between the 1730s and 1838 the refracting telescope was changed from an instrument limited by colour into the most exact measuring device in astronomy. This chapter follows that change through three linked problems. The first was optical: whether two glasses could cancel each other's dispersion while still forming an image, a possibility that Newton had seemed to exclude and that Chester Moor Hall and John Dollond realised in turn. The second was industrial: large pieces of uniform flint glass could not be bought, and the supply was created by Pierre-Louis Guinand's stirring process and by Joseph Fraunhofer's measurements in Bavaria. The third was astronomical: the detection of annual parallax. The chapter works through the achromatic condition, the dark lines that made refractive indices measurable, the mounting of the Dorpat refractor, and the results of Bessel, Struve and Henderson. It argues that the decisive advances lay in measurement and production as much as in the original idea, and it examines the disputes over priority that surround both the lens and the parallax.",
+ "sections": [
+  {
+   "heading": "A theoretical obstacle and its removal",
+   "blocks": [
+    "A simple lens focuses blue light nearer to itself than red, because the refractive index of glass is larger for blue. Newton had concluded that the spreading of colours always accompanies refraction in a fixed proportion, and it followed that a combination of lenses free from colour would also be free from any power to form an image. The conclusion carried his authority for decades. It was questioned on theoretical grounds in 1747, when Leonhard Euler proposed that objectives made of glass and water might be corrected for colour, and again when the Swedish mathematician Samuel Klingenstierna showed that Newton's rule of dispersion could not hold generally [4].",
+    "John Dollond (1706-1761), a London silk weaver who had joined the optical business of his son Peter in 1752, at first took Newton's side [4]. He called it \"somewhat strange that anybody nowadays should attempt to do that which so long ago has been demonstrated impossible\" [3]. After learning of Klingenstierna's objections in 1755 he nevertheless repeated the critical experiment. He placed a glass prism inside a prism of water and adjusted the angles until the two refractions were equal and opposite. By Newton's rule the emerging light should have been white. It was in fact strongly coloured, although it left parallel to its original direction. Early in 1757 he achieved the converse, a refraction without colour [3].",
+    "The two results together are what matter. If refraction can be cancelled while colour remains, then colour can be cancelled while refraction remains, and the second case is an achromatic lens. Late in 1757 Dollond turned from water to solid media and ground wedges of flint and crown glass until an object seen through the pair appeared without fringes. The work was read to the Royal Society on 8 June 1758 [3]. The Society gave him the Copley Medal in the same year and elected him a Fellow in 1761, a few months before his death [4].",
+    "Crown glass was the ordinary glass of the period, free of lead. Flint glass, which contained much lead, refracts a little more strongly and disperses far more. The difference between those two increments, small in the one case and large in the other, is the physical basis of the achromatic objective: a converging lens of crown is joined to a weaker diverging lens of flint, and the flint removes most of the colour but only part of the converging power [6]."
+   ]
+  },
+  {
+   "heading": "The achromatic condition",
+   "blocks": [
+    "The requirement can be written compactly. Let the power of a thin lens be the reciprocal of its focal length, and let the dispersing quality of a glass be summarised by its Abbe number V, which is large when dispersion is small. (The Abbe number is a later nineteenth-century measure, used here for convenience.) Two thin lenses in contact add their powers, and they bring two chosen colours to one focus when the sum of the powers, each divided by its own Abbe number, is zero [1].",
+    {
+     "eq": "P = P₁ + P₂,  P₁ / V₁ + P₂ / V₂ = 0",
+     "where": "P is the power of the doublet (1/focal length), P₁ and V₁ are the power and Abbe number of the crown lens, and P₂ and V₂ those of the flint lens"
+    },
+    "Solving the two equations gives the power of each component in terms of the power of the whole. Both are larger than the total, because the lenses work against each other, and both grow without limit as the Abbe numbers approach equality. Two similar glasses would need impossibly steep curves; the greater the contrast between them, the gentler the curves can be [1].",
+    {
+     "eq": "P₁ = P · V₁ / (V₁ − V₂),  P₂ = −P · V₂ / (V₁ − V₂)",
+     "where": "symbols as above; the negative sign shows that the flint lens diverges light"
+    },
+    "Igor Nesterenko, who has recalculated the main eighteenth-century designs, takes as representative of the period a crown of index 1.526 and Abbe number 60.08 and a flint of index 1.582 and Abbe number 42.12 [1]. With these figures the crown lens must have 60.08/17.96 = 3.35 times the power of the finished objective and the flint 42.12/17.96 = 2.35 times, with opposite sign. An objective of 640 mm focal length therefore needs a crown lens of 640/3.345 = 191 mm and a flint lens of -640/2.345 = -273 mm. The ratio of these focal lengths is -0.70, close to the value of about -2/3 that Dollond's prism experiments yielded [1, 2].",
+    "The gain can be estimated by considering the same aperture, 32 mm, with a single crown lens. The separation of the red and blue foci is approximately the focal length divided by the Abbe number, 640/60.08 = 10.7 mm. At the best compromise focus the image of a point is a disc whose diameter is about half the aperture divided by the Abbe number, 16/60.08 = 0.27 mm, or some 86 seconds of arc as seen from the lens. The limit set by diffraction for the same aperture is about 4.3 seconds. This calculation, based on the constants in [1], overstates the visible harm, because the eye gives little weight to the extremes of the spectrum, but it shows why seventeenth-century observers had resorted to enormous focal lengths, and why the doublet made these unnecessary.",
+    "Correction is never complete. The condition brings two wavelengths to a common focus and leaves the intermediate ones slightly displaced, an error known as the secondary spectrum. Peter Dollond introduced a three-element objective in 1763 that is often described as an early step towards the better-corrected type later called apochromatic [6]. The immediate advantage of the simple doublet was already great: achromatic telescopes three feet long were found to equal older refractors of forty-five feet [3]."
+   ]
+  },
+  {
+   "heading": "From principle to workable lens",
+   "blocks": [
+    "Colour was not the only difficulty. Because each component must be several times stronger than the finished lens, its surfaces are strongly curved, and spherical surfaces of deep curvature do not bring the outer and central rays to the same focus. Dollond described his disappointment plainly: \"the removal of one impediment had introduced another equally detrimental\" [1]. His first combinations were free from colour but indistinct.",
+    "The remedy again lay in opposition. The spherical error of the diverging lens has the contrary sign to that of the converging lens, and the achromatic condition fixes only the powers of the two components, not the shapes. The designer remains free to choose how each lens is bent, that is, how its power is divided between its two surfaces, and can use this freedom to make the spherical errors cancel. The patent granted to Dollond on 19 April 1758, for fourteen years, was accordingly concerned with both faults [1, 4].",
+    "Nesterenko's calculations allow the various solutions to be compared at a focal ratio of 20. He expresses quality by the Strehl ratio, the peak brightness of a star image as a fraction of that produced by a perfect lens, for which values above about 0.8 are normally regarded as excellent. The form attributed to the Dollond firm reaches 0.952. A design published by the French mathematician Alexis Clairaut in 1761 reaches 0.998, and the first telescope made to it was finished by the optician de l'Étang at the end of July of that year. A simplified form with a flat face on each lens, described in evidence at a later trial, reaches only 0.614 [1].",
+    "The best design was not the one that prevailed. Clairaut himself feared that his telescopes would remain uncommon because they were hard to manufacture, and he was right. In the workshop a form that tolerated small errors and used convenient curves was worth more than a slightly higher theoretical performance. Another practical matter decided the order of the components. Early doublets were often made with the flint in front, but crown glass resists weathering better, and the crown-forward arrangement eventually became standard [1]. The history of the lens is thus partly a history of compromises between optical theory, the grinding shop and the chemistry of glass."
+   ]
+  },
+  {
+   "heading": "Hall, Dollond and the courts",
+   "blocks": [
+    "Dollond was not the first to make such a lens. Around 1733 the barrister Chester Moor Hall had concluded that two glasses could correct each other. According to the usual account he ordered one component from Edward Scarlett and the other from James Mann, so that neither would understand the purpose, but both passed the work to the same subcontractor, George Bass, who recognised that the lenses belonged together [6]. Hall neither published nor patented the idea. Bass told Dollond of it in the 1750s [6], although it was Dollond who carried out and published the systematic experiments.",
+    "John Dollond did not use the patent against his competitors. Peter Dollond did, after his father's death, and the opposition included Bass himself, Benjamin Martin, Robert Rew and Jesse Ramsden [4]. In 1765 he brought a complaint against five London opticians, Francis Watkins, Addison Smith, William Eastland, Christopher Stedman and James Champneys [2]. In the decisive action of 1766, against Champneys, the defence showed that Hall had made similar instruments some thirty-three years before. The court accepted the fact and rejected the inference. Lord Mansfield held that because \"Hall had confined the discovery to his closet\" he was not to be regarded as the inventor in the sense that mattered, and Dollond received 250 pounds in damages [3].",
+    "The reasoning expresses a particular view of what a patent is for. It is treated as a bargain in which the public grants a temporary monopoly in exchange for disclosure and use, so that a discovery kept private gives the public nothing and can defeat no later claim. The economic effects were considerable. Several of the opticians who contested the patent were ruined by the cost of the proceedings, and when it expired in 1772 the price of achromatic doublets in Britain fell by about half [4]. The fall is a rough measure of what the monopoly had cost purchasers, although some part of it may reflect improvement in manufacture during the same years.",
+    "The surviving legal documents are difficult evidence. Eastland testified that in 1752 the optician James Ayscough had given him a recipe from Hall in which a crown lens of two feet focal length was combined with a flint lens to give a compound focus of three feet [2]. The flint lens implied by those numbers can be calculated: 1/3 - 1/2 = -1/6, so its focal length was -6 feet. The ratio of crown to flint is then 2/(-6) = -1/3, only half of what the achromatic condition requires for the glasses of the period, and the lens would have remained visibly coloured [2]. Either the recipe was not achromatic or the numbers are wrong.",
+    "Nesterenko reports that figures in the sworn answers have been scratched out and altered, and suggests that some defendants may have tried to mislead the court. He offers this as a hypothesis that an examination of the handwriting could test, and he regards it as still an open question whether achromatic telescopes were on public sale before 1758 [2]. Hall's priority in making a lens is generally accepted. What is uncertain is how far knowledge of it had spread through the trade by the time of the patent."
+   ]
+  },
+  {
+   "heading": "The glass problem",
+   "blocks": [
+    "Demand for achromatic telescopes grew quickly, and so did awareness of their limit. Agnes Clerke, the historian of nineteenth-century astronomy, recorded that pieces of flint glass uniform enough for optical use were extremely rare above two or three inches in diameter [5]. The chemistry explains the difficulty. Lead oxide is much denser than the other constituents of the melt and tends to settle, so that the cooled glass contains layers and threads of varying composition. Each thread, called a stria, has a slightly different refractive index and bends light by a slightly different angle. A flaw that is invisible in a decanter ruins an objective.",
+    "Before about 1800 optical glass came almost wholly from two English glassworks, which supplied too little and often of indifferent quality [7]. The British excise duty on glass added to the problem, since the tax made experimental melts too expensive to repeat [5]. The nation that had created the achromatic telescope was therefore badly placed to enlarge it.",
+    "The solution came from outside the established trade. Pierre-Louis Guinand, a Swiss craftsman who made bells for repeating watches, found the English flint glass he had bought unsatisfactory and set out to make his own. Seven years of trials, from 1784 to 1790, failed. He then built a larger furnace near Les Brenets, and in 1799 he was able to show the astronomer Lalande in Paris flawless discs four to six inches across [5]. His central innovation was to stir the melt, adapting a process used by bell-founders, so that the heavy and light constituents were kept mixed and bubbles were released [7].",
+    "In 1805 Guinand was brought to Bavaria, where the official and entrepreneur Joseph von Utzschneider was establishing a glassworks in the secularised monastery of Benediktbeuern to supply the Munich instrument business that he ran with the engineer Georg von Reichenbach [5, 7]. The reasons were commercial: the lack of suitable glass was a major obstacle to production. Nor did stirring by itself settle the matter. Streaks persisted, particles flaked from the crucible walls into the melt, and customers complained of poor glass and long delays [7].",
+    "Guinand returned to Switzerland in 1814 and continued independently. He learned to cut out the streaked portions of a melt and to fuse the sound pieces together, and he eventually produced discs of up to eighteen inches. The glass for a lens of about twelve inches by the Paris optician Cauchoix was his [5]. He deserves to be remembered as more than Fraunhofer's teacher: his process supplied two competing centres of large-lens manufacture, in Bavaria and in France."
+   ]
+  },
+  {
+   "heading": "Fraunhofer: from trade secret to measurement",
+   "blocks": [
+    "Joseph Fraunhofer was born in Straubing in 1787, the eleventh child of a glazier. Orphaned at twelve, he was apprenticed to a Munich mirror-maker named Weichselberger, who discouraged his reading. In July 1801 the house collapsed and he was dug out alive. The Elector Maximilian Joseph, who had come to the scene, gave him money, and Utzschneider helped him with his studies [5, 7]. Fraunhofer entered the Munich institute in 1806 after an examination lasting several days, took charge of glass-melting in 1811, and became Utzschneider's sole partner in 1814 [7].",
+    "His importance lies in the way he joined workshop and laboratory. An achromatic lens can be calculated only as accurately as the refractive indices of its glasses are known, and an index has meaning only for a definite colour. The spectrum offers no natural boundaries: one observer's \"yellow\" is not another's, and an uncertainty in the colour passes directly into the calculated dispersion. Fraunhofer needed reference marks. He found them when he examined sunlight with a prism and a small telescope and saw that the spectrum was crossed by a great number of dark lines [7, 8].",
+    "William Hyde Wollaston had noticed a few such gaps in 1802 [8]. Fraunhofer counted 574, drew them, assigned letters to the most prominent, and satisfied himself by many trials that they were an inherent property of sunlight and not a fault of the apparatus. His account, submitted to the Bavarian Academy in April 1817, was presented as a study of the refractive and dispersive powers of kinds of glass with a view to perfecting achromatic telescopes [7]. The lines were for him first of all an instrument of industrial metrology.",
+    {
+     "table": {
+      "caption": "Selected dark lines of the solar spectrum with Fraunhofer's letters: modern wavelengths and later identifications [9]",
+      "head": [
+       "Letter",
+       "Wavelength (nm)",
+       "Region",
+       "Origin"
+      ],
+      "rows": [
+       [
+        "C",
+        "656.281",
+        "Red",
+        "Hydrogen"
+       ],
+       [
+        "D₁",
+        "589.592",
+        "Yellow",
+        "Sodium"
+       ],
+       [
+        "D₂",
+        "588.995",
+        "Yellow",
+        "Sodium"
+       ],
+       [
+        "F",
+        "486.134",
+        "Blue-green",
+        "Hydrogen"
+       ],
+       [
+        "H",
+        "396.847",
+        "Violet",
+        "Ionised calcium"
+       ],
+       [
+        "K",
+        "393.366",
+        "Violet",
+        "Ionised calcium"
+       ]
+      ]
+     }
+    },
+    "With such marks a glassmaker could state the index of a melt for a specified line, compare one melt with the next, and calculate curves before grinding began. Modern glass catalogues still define dispersion by the difference in index between fixed spectral lines, a direct continuation of the practice. Fraunhofer also turned his apparatus on Sirius and other bright stars and found that their lines differed from those of the Sun [8]. The explanation, that each chemical element absorbs its own set of wavelengths, had to wait for Kirchhoff and Bunsen in 1859 [8].",
+    "A prism ranks wavelengths but does not measure them. For that purpose Fraunhofer took up diffraction in the early 1820s, using gratings that included fine parallel lines ruled in glass with a diamond at a spacing of 0.00330 mm [7]. Light passing through such a grating is strengthened in directions that depend only on the spacing and on the wavelength.",
+    {
+     "eq": "d · sin θ = m · λ",
+     "where": "d is the spacing of the lines, θ the angle of the bright beam from the direct direction, m a whole number (the order) and λ the wavelength"
+    },
+    "For the first order and the sodium line at 588.995 nm the sine is 0.000588995/0.00330 = 0.1785 and the angle 10.28 degrees. Its companion at 589.592 nm appears at 10.29 degrees. The difference, about 38 seconds of arc, is within reach of a good divided circle and telescope, which indicates why the measured wavelengths could be so accurate.",
+    "Commercial secrecy marked the other side of this work. The composition and treatment of the melts were closely guarded [7], while the optical measurements were published. Fraunhofer's lack of academic training also provoked opposition: the Academy made him a corresponding member in 1817, but his appointment as an extraordinary visiting member in 1821 followed heated debate [7]. He was knighted in 1824 and died on 7 June 1826, aged thirty-nine [7]."
+   ]
+  },
+  {
+   "heading": "The Dorpat refractor as a system",
+   "blocks": [
+    "The results can be read in the size of the lenses. The largest objectives of the institute grew from 83 mm in 1813 to 245 mm for the refractor ordered for the observatory at Dorpat, now Tartu in Estonia, and there were plans for 490 mm [7]. Since the light collected is proportional to the area, the increase from 83 to 245 mm represents a factor of (245/83)² = 8.7. Clerke dates the completion of the Dorpat lens to December 1817 and gives its focal length as fourteen feet, or about 4.3 m; the telescope was erected late in 1824 [5]. The Bavarian history of the glassworks gives 1819 for its production [7], and the difference may reflect the separate dates of the lens and the complete instrument.",
+    "At a wavelength of 550 nm a perfect aperture of 245 mm has a diffraction limit of about 0.56 seconds of arc. Such an image is useful only if the telescope can be pointed and held steadily. The sky turns through about 15 seconds of arc in each second of time at the celestial equator, so that a star crosses a field of five minutes of arc in roughly twenty seconds. At high magnification an observer with an unguided telescope has little time in which to set the threads of a micrometer on two stars.",
+    "Fraunhofer's answer was a mounting with one axis parallel to that of the Earth and a second at right angles to it, carrying the tube at one end and a counterweight at the other. Clockwork turned the first axis once in a sidereal day, so that a star, once found, stayed in the field [5, 11]. The arrangement became known as the German equatorial mount. The separate ideas were old. Robert Hooke had proposed a clock-driven telescope in 1674, and James Bradley observed Mars in 1721 with an instrument moved by a machine to keep pace with the stars, but such attempts had little practical effect [5]. The Dorpat instrument is considered the first practical clock-driven telescope and served as the model for the large refractors that followed [11].",
+    "Its user was Friedrich Georg Wilhelm Struve. In February 1825 he began a survey of the sky from the north celestial pole to 15 degrees south of the equator. In a little over two years he examined more than 120,000 stars and found about 2,200 previously unrecorded double or multiple systems. The measurements, published in 1837, long served as a reference against which orbital motion could be detected [5]. The productivity of the survey owed as much to the mounting as to the lens, since time not spent in recovering lost stars was available for measurement."
+   ]
+  },
+  {
+   "heading": "Annual parallax, 1832-1840",
+   "blocks": [
+    "If the Earth moves round the Sun, a nearby star must appear to describe a small annual path against more distant ones. Half of the total shift is the star's parallax. The absence of any detectable effect had been an argument against Copernicus, and a series of announcements in the following centuries had proved mistaken, so that by the 1820s new claims were met with scepticism [5]. The relation between parallax and distance is simple.",
+    {
+     "eq": "d = 1 / p",
+     "where": "d is the distance in parsecs and p the parallax in seconds of arc; one parsec is 206,265 times the Earth-Sun distance, or 3.26 light-years"
+    },
+    "Friedrich Wilhelm Bessel at Königsberg chose 61 Cygni, an inconspicuous double star. His criterion was proper motion and not brightness: the star moves more than five seconds of arc a year across the sky, which suggested that it was near [5]. His instrument was a heliometer of 157.5 mm aperture from Fraunhofer's workshop, delivered after the maker's death [12]. The objective is cut along a diameter, and each half forms its own image. The observer slides the halves until the image of one star made by the first half coincides with that of another star made by the second, and reads the displacement from a screw [5]. The device can span much wider angles than an ordinary micrometer, and coincidence can be judged even when the air makes both images move [12].",
+    "Bessel measured the distance of 61 Cygni from two faint comparison stars, about 462 and 706 seconds of arc away, on roughly one hundred occasions each over a year. His result, published at the end of 1838, was a parallax of 0.314 seconds with an uncertainty of 0.020 [10]. The distance follows: 1/0.314 = 3.18 parsecs, or 10.4 light-years. The modern parallax of 0.28615 seconds gives 3.49 parsecs, or 11.4 light-years [10]. Bessel's parallax was therefore about 10 per cent too large. The angle itself is that subtended by one millimetre at about 657 metres. It is well below the diffraction limit of his telescope, some 0.9 seconds, and was reached only by locating the centres of images and averaging many settings.",
+    "Two other observers were working at the same time. Struve had used the Dorpat refractor and a micrometer on Vega, publishing a tentative value in 1837 and a fuller one in 1840. Thomas Henderson had observed Alpha Centauri from the Cape of Good Hope in 1832-1833 with a mural circle, an instrument fixed in the meridian that measured the star's position on the sky and not its separation from a neighbour. He analysed the observations only after returning to Britain [10], and communicated the result on 9 January 1839, about two months after Bessel [5].",
+    {
+     "table": {
+      "caption": "The first stellar parallaxes compared with modern values, in seconds of arc [10]. Distances in light-years are calculated here from the parallaxes",
+      "head": [
+       "Observer and star",
+       "Published value",
+       "Modern value",
+       "Distance then",
+       "Distance now"
+      ],
+      "rows": [
+       [
+        "Bessel, 61 Cygni (1838)",
+        "0.314 ± 0.020",
+        "0.286",
+        "10.4",
+        "11.4"
+       ],
+       [
+        "Struve, Vega (1837)",
+        "0.125 ± 0.055",
+        "0.130",
+        "26.1",
+        "25.1"
+       ],
+       [
+        "Struve, Vega (1840)",
+        "0.261 ± 0.025",
+        "0.130",
+        "12.5",
+        "25.1"
+       ],
+       [
+        "Henderson, Alpha Centauri (1840)",
+        "1.06 ± 0.12",
+        "0.755",
+        "3.1",
+        "4.3"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "Who measured the first stellar distance? Mark Reid and Karl Menten, who re-analysed all three sets of observations in 2020, note that the question of priority is still discussed. They could reproduce Bessel's least-squares calculation almost exactly, obtaining 0.313, and found no arithmetical error in work done entirely by hand [10]. They also confirmed a weakness that Bessel had seen himself: his two comparison stars gave different answers, 0.369 and 0.260, each with an uncertainty of 0.028. The difference of 0.109 is 2.7 times its own uncertainty of 0.040, more than chance would normally produce. Reid and Menten attribute much of the discrepancy, and the excess in the average, to the effect of temperature on the measuring screw [10]. An error of this kind is especially dangerous in parallax work, since temperature and parallax both follow an annual cycle.",
+    "Struve's case is more complicated. His value of 1837 lies very close to the truth, and this has been used to claim priority for him. The agreement is misleading. The two coordinates he measured gave 0.252 and -0.225, and a negative parallax has no physical meaning, so the average was near the modern figure by accident. His later value of 0.261 is about twice the true one. Even so, the preliminary result had an effect, since it encouraged Bessel to begin his own intensive programme [10].",
+    "Henderson had the earliest observations and the largest parallax, but he hesitated to publish until further measurements supported it. Clerke thought that his caution had cost him a priority that was his due [5]. Reid and Menten find his detection statistically significant, although they judge that both he and Struve underestimated their errors [10]. The usual verdict in favour of Bessel thus rests on a specific standard: not the first observation, nor the first number in print, but the first result accompanied by enough data and analysis to persuade other astronomers.",
+    "The same standard bears on the earlier dispute. Hall had an achromatic lens about twenty-five years before Dollond, just as Wollaston saw dark lines before Fraunhofer. In each instance the later figure is given greater credit because he investigated the effect systematically, published it and made it usable by others. This is a defensible convention, but it is a convention, and it tends to favour those with workshops, institutional audiences or the means to go to law. Bass, a subcontractor who recognised what the two lenses were for, appears in the story mainly through the testimony of others.",
+    "A final question concerns causes. It is tempting to say that Newton's error delayed the achromatic refractor by half a century. The evidence supports a more limited statement. His authority did discourage experiment, as Dollond's own remark shows [3]. Yet Hall's success in the 1730s had little consequence, and even after 1758 the size of objectives was held down for some fifty years by the quality of flint glass [5]. The obstacle in theory was removed by a few prisms. The obstacle in materials required furnaces, capital, secrecy, patient failure and, at last, a way of measuring what the furnaces produced."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Dispersion",
+   "def": "The variation of a material's refractive index with wavelength, which separates light into its colours."
+  },
+  {
+   "term": "Achromatic doublet",
+   "def": "An objective of two lenses made from glasses of different dispersion, proportioned so that two chosen wavelengths share the same focus."
+  },
+  {
+   "term": "Abbe number",
+   "def": "A measure of optical glass equal to its mean refracting power divided by its dispersion, so that a high value denotes low dispersion."
+  },
+  {
+   "term": "Secondary spectrum",
+   "def": "The small colour error that remains in an achromatic lens because wavelengths between the two corrected ones focus at slightly different distances."
+  },
+  {
+   "term": "Stria",
+   "def": "A streak or thread in glass whose composition and refractive index differ from those of the surrounding material."
+  },
+  {
+   "term": "Fraunhofer lines",
+   "def": "Dark lines in the spectrum of the Sun produced by the absorption of particular wavelengths by atoms, mainly in the solar atmosphere."
+  },
+  {
+   "term": "German equatorial mount",
+   "def": "A telescope mounting with one axis parallel to the Earth's axis and a perpendicular second axis carrying the tube and a counterweight."
+  },
+  {
+   "term": "Heliometer",
+   "def": "A refracting telescope with a divided objective whose halves can be displaced by a measured amount to determine the angle between two objects."
+  },
+  {
+   "term": "Annual parallax",
+   "def": "The angle subtended at a star by the mean radius of the Earth's orbit, equal to half of the star's total yearly shift."
+  },
+  {
+   "term": "Proper motion",
+   "def": "The slow continuing change in a star's direction caused by its movement relative to the Sun."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why must both components of an achromatic doublet be stronger than the finished lens?",
+   "a": "Their powers oppose each other, so the crown must supply the final power and also overcome that of the flint",
+   "wrong": [
+    "Each component loses about half of the light by reflection at its surfaces",
+    "The flint lens must cancel the whole converging power of the crown lens",
+    "Strong curves remove the spherical error of the image"
+   ],
+   "why": "With typical eighteenth-century glasses the crown has about 3.35 times and the flint about -2.35 times the total power, and only the difference remains."
+  },
+  {
+   "q": "On what ground did Lord Mansfield reject the argument that Hall's earlier lenses defeated Dollond's patent?",
+   "a": "Hall had kept the discovery private and had given the public no benefit from it",
+   "wrong": [
+    "Hall's lenses were shown in court not to have existed",
+    "Hall had sold his rights in the invention to the Dollond family",
+    "Hall's lenses were made of glass and water, not of two glasses"
+   ],
+   "why": "The court accepted that Hall had made similar instruments, but held that a discovery confined to his closet did not make him the inventor for the purposes of the patent."
+  },
+  {
+   "q": "What was the first practical use of the dark solar lines for Fraunhofer?",
+   "a": "They were fixed reference marks for measuring the refractive index of glass at definite colours",
+   "wrong": [
+    "They identified the chemical elements present in the Sun",
+    "They showed how far away the brighter stars were",
+    "They revealed bubbles and streaks inside finished lenses"
+   ],
+   "why": "His paper of 1817 concerned the refractive and dispersive powers of glass, and the chemical meaning of the lines was explained only in 1859."
+  },
+  {
+   "q": "Why is the close agreement of Struve's 1837 parallax of Vega with the modern value regarded as fortuitous?",
+   "a": "It averaged two inconsistent coordinate results, one of which was negative",
+   "wrong": [
+    "It was calculated with a wrong value for the size of the Earth's orbit",
+    "It was copied from an earlier result that Henderson had obtained",
+    "It was based on a different star that lies at the same distance"
+   ],
+   "why": "The separate results were 0.252 and -0.225 seconds of arc, and their combination happened to fall near the true value of 0.130."
+  }
+ ],
+ "discussion": [
+  "Was Lord Mansfield right to value disclosure and use above first discovery, and would the same reasoning be suitable for scientific credit?",
+  "Fraunhofer published his optical measurements but kept his glass recipes secret. Was this a reasonable division between science and commerce?",
+  "Bessel, Struve and Henderson each have some claim to the first stellar distance. Which criterion of priority would you adopt, and what would it leave out?"
+ ],
+ "sources": [
+  {
+   "title": "The Initial Approximations for Achromatic Doublets of the XVIII Century (I. Nesterenko)",
+   "publisher": "arXiv",
+   "url": "https://arxiv.org/pdf/1802.06500"
+  },
+  {
+   "title": "Analysis of Ayscough's Telescope Adapted to Use at Sea (I. Nesterenko)",
+   "publisher": "arXiv",
+   "url": "https://arxiv.org/pdf/2210.12876"
+  },
+  {
+   "title": "Dollond, John (Dictionary of National Biography, 1885-1900)",
+   "publisher": "Wikisource",
+   "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Dollond,_John"
+  },
+  {
+   "title": "John Dollond",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/John_Dollond"
+  },
+  {
+   "title": "A Popular History of Astronomy during the Nineteenth Century (Agnes M. Clerke, fourth edition)",
+   "publisher": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/cache/epub/28247/pg28247.txt"
+  },
+  {
+   "title": "Achromatic lens",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Achromatic_lens"
+  },
+  {
+   "title": "Fraunhofer in Benediktbeuern: Glassworks and Workshop",
+   "publisher": "Fraunhofer-Gesellschaft (copy hosted by Boston University)",
+   "url": "https://www.bu.edu/fhcmi/includes/assets/publications/Glashuette_engl_tcm6-106162_tcm63-778.pdf"
+  },
+  {
+   "title": "Joseph von Fraunhofer",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Joseph_von_Fraunhofer"
+  },
+  {
+   "title": "Fraunhofer lines",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fraunhofer_lines"
+  },
+  {
+   "title": "The First Stellar Parallaxes Revisited (M. J. Reid and K. M. Menten, 2020)",
+   "publisher": "arXiv; Astronomische Nachrichten",
+   "url": "https://arxiv.org/pdf/2009.11913"
+  },
+  {
+   "title": "Clock drive",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Clock_drive"
+  },
+  {
+   "title": "Heliometer",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Heliometer"
+  }
+ ]
+}

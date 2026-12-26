@@ -14,6 +14,9 @@ Reported by the writers. Nothing here has been confirmed yet.
 - telescope 03 (and its outline): calls 2 October 1608 the oldest telescope record; a Zeeland letter of 25 September 1608 is earlier.
 - telescope 11: Yerkes floor-collapse story not confirmed by the writer.
 - printing-press 12: sack of Mainz dated to the night of 28 October 1462; the Gutenberg Museum gives 29 October.
+- telescope 06: Io eclipse of 16 November 1676 seen about 10 minutes late; the writer's sources put that observation on 9 November. The August 1676 announcement text is Cassini's, not Romer's.
+- telescope 07: says no optician was able to make Gregory's mirrors; Reive tried and failed (check the wording).
+- telescope 08: "Watkin versus Dollond"; the DNB gives Peter Dollond's 1766 action against Champness (Champneys). Fraunhofer's partnership 1809 or 1811.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -45,3 +48,6 @@ Reported by the writers. Nothing here has been confirmed yet.
 - printing-press 10: paper/vellum copy counts vary; De Vinne's 40 where the total needs 140 (inferred, same as chapter 08).
 - printing-press 11: composing rates are labelled assumptions.
 - printing-press 12: Sweynheym and Pannartz 11,475 or 12,475 volumes; town counts and total copies vary; Dondi's 18 ducats = 1,240 soldi does not match her own rate (2,232).
+- telescope 05-06: Hevelius's longest telescope (140 or 150 ft); Titan lens focal length (337 or 377 cm).
+- telescope 07: dimensions of Newton's reflector differ by source.
+- telescope 08: Dorpat lens date (1817 or 1819); how much Dollond knew of Hall's work before 1757.

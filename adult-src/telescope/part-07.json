@@ -1,0 +1,304 @@
+{
+ "n": 7,
+ "title": "The Reflecting Telescope from Gregory to Hadley: Dispersion, Metallurgy and the Problem of Figure",
+ "when": "1663 – 1720s",
+ "abstract": "The reflecting telescope was described in print in 1663, built in miniature in 1668 and made into a competitive astronomical instrument only in about 1720. This chapter asks why half a century separated the working model from the useful tool. Drawing on Isaac Newton's letters of 1672 and his Opticks, it reconstructs his quantitative argument that colour error exceeds spherical error in a long refractor by a factor of several thousand, and his scaling law for reflectors. It then examines the constraints that theory did not remove: a mirror doubles every error of slope, speculum metal absorbed a third of the light at each reflection, and no maker could test a surface to the necessary fraction of a wavelength. The final sections assess the dispute over Cassegrain's design, John Hadley's instrument of 1721, and the limits of the word invention.",
+ "sections": [
+  {
+   "heading": "Mirrors before Newton",
+   "blocks": [
+    "That a concave mirror can form an image was known long before the telescope, and the idea of replacing the objective lens by a mirror occurred to several people soon after 1608. The Jesuit Niccolò Zucchi reported in a book of 1652 that he had tried a concave bronze mirror in 1616, looking into it through a concave lens held in the hand. The result was unsatisfactory, whether because the mirror was poor, because it had to be tilted, or because his own head obstructed the light [12]. The episode identifies the two difficulties that governed the next century. One was the quality of the surface. The other was topological: a mirror returns the light towards its source, so that the observer who wants to see the image stands in the way.",
+    "The second difficulty invited ingenious geometry. Marin Mersenne described in 1636 an arrangement with a paraboloidal primary and a second curved mirror that sent the light back through a hole in the first [12]. In 1663 the Scottish mathematician James Gregory published the most complete design in his Optica Promota. A concave paraboloidal primary, perforated at the centre, forms an image; a small concave ellipsoidal secondary beyond that image relays it through the hole to an eyepiece [7]. The conic sections were not decorative. A paraboloid brings rays parallel to its axis to a single point, and an ellipsoid carries light from one of its foci to the other without error, so that the combination is free from spherical aberration on the axis. Gregory's motive was therefore the correction of spherical error. The theory of colour that later became the main argument for mirrors did not yet exist.",
+    "Gregory stated that he lacked mechanical skill. In London in 1663 John Collins put him in touch with Richard Reive, one of the leading opticians of the city, who attempted a six-foot instrument. It failed, and Gregory abandoned the project; a Gregorian telescope was successfully built only about ten years later, by Robert Hooke [4, 7]. The failure of the best available craftsman is the central fact in the early history of the reflector. The design was sound. What was missing was a way to produce, and to recognise, a correct surface."
+   ]
+  },
+  {
+   "heading": "Newton's argument from dispersion",
+   "blocks": [
+    "Newton approached the problem from the opposite side. In early 1666 he was grinding lenses of non-spherical form, hoping like others to remove the blur attributed to spherical surfaces, when he examined the spectrum thrown by a triangular prism. Light from a hole in a shutter fell on a wall 22 feet away. The image should have been circular, but it was about five times as long as it was wide. From the geometry he found that for a sine of incidence of 44 parts the sines of refraction ran from 68 at the red end to 69 at the other [1]. In modern terms, the refractive index of the glass varied from about 1.545 to 1.568.",
+    "The consequence for lenses followed at once. The power of a lens is proportional to the index less one, so the relative spread of power is (69 - 68)/(68.5 - 44), or one part in 24.5. Red and violet rays accordingly come to focus at distances that differ by about a twenty-fifth of the focal length, and the smallest circle that contains them all has a diameter of about one fiftieth of the aperture. In the letter that he sent to the Royal Society on 6 February 1672 Newton concluded that the perfection of telescopes was limited not so much by the figure of the glasses as \"because that Light it self is a Heterogeneous mixture of differently refrangible Rays\" [1]. In the Opticks, after more careful measurement, the fraction became one fifty-fifth [5].",
+    "He then compared this error with the one that everyone had been trying to cure. For a plano-convex objective he gave the diameter of the circle of spherical confusion as a formula.",
+    {
+     "eq": "d = (R² / I²) × (S³ / D²)",
+     "where": "d is the diameter of the blur circle, S half the aperture, D the diameter of the sphere to which the glass is ground, and I : R the ratio of the sines of incidence and refraction out of glass into air, taken as 20 : 31 [5]"
+    },
+    "For a telescope of 100 feet with an aperture of four inches he put S equal to 2 inches and D to 1,200 inches. The result is 961/72,000,000 of an inch, or about 0.000013 inch. The chromatic circle is 4/55, or 0.073 inch. The ratio is 1 to 5,449 [5]. The generation that had looked to hyperbolic lenses for salvation had been attacking an error more than five thousand times smaller than the one that mattered.",
+    "Newton saw that this proved too much. If images were really blurred by a fiftieth of the aperture, long telescopes would be nearly useless, and they were not. He answered that the light is distributed very unequally over the circle, being concentrated towards the centre, and that the brightest colours are the yellow and orange, whose foci lie close together. The visible blur was therefore perhaps a 250th of the aperture. Even so the spherical error was smaller by a factor of about 1,200 [5]. The passage is notable because it treats image quality as a matter of the distribution of energy and the sensitivity of the eye, not of geometrical extremes alone."
+   ]
+  },
+  {
+   "heading": "Reflection as a remedy, and its price",
+   "blocks": [
+    "Reflection offered an escape because the angle of reflection equals the angle of incidence for every colour. A mirror has no chromatic aberration whatever its material. Newton wrote that by means of reflection optical instruments might be brought to \"any degree of perfection imaginable\", but he added conditions: a reflecting substance must be found that would polish as finely as glass and return as much light as glass transmits, and the art of giving it a parabolic figure must be attained [1].",
+    "The most severe condition concerned accuracy. If a small part of a mirror is tilted by an angle ε from its proper direction, the reflected ray is turned by 2ε. A similar error on a lens surface turns the refracted ray by only (n - 1)ε, which for glass is about half of ε.",
+    {
+     "eq": "δ(mirror) = 2 ε,   δ(lens surface) = (n - 1) ε",
+     "where": "δ is the error in direction of the ray, ε the error of slope of the surface and n the refractive index of the glass, about 1.5"
+    },
+    "The simple modern ratio is thus about four. Newton stated that irregularities in a reflecting surface make rays stray \"5 or 6 times more\" than like irregularities in a refracting one [1]; in the Opticks, where he was speaking of a glass mirror silvered on its rear face, he gave the figure as about six, which agrees with the geometry of that case, since the light then passes twice through the glass [5]. For an instrument with two reflections the tolerances are correspondingly tighter. The reflector exchanged an unavoidable error of nature for an avoidable error of workmanship. This was a good bargain only if the workmanship could be supplied, and Newton admitted that he had at first thought the difficulties almost insuperable [1]."
+   ]
+  },
+  {
+   "heading": "The instruments of 1668 and 1671",
+   "blocks": [
+    "After an interruption that he attributed to the plague, Newton devised what he called a tender way of polishing suited to metal, and completed a first telescope in 1668. He could see the four satellites of Jupiter and, with some difficulty, the crescent of Venus [1, 6]. A second and better instrument was made in the autumn of 1671. Isaac Barrow showed it to members of the Royal Society at the end of that year and it was demonstrated to Charles II in January 1672; the Philosophical Transactions published an illustrated description in March, by which time Newton was himself a Fellow [2, 6].",
+    "Several sets of dimensions survive and they do not agree exactly, partly because later writers have confused the two or three instruments that he made. The account in the Opticks gives a metal ground to a sphere of about 25 inches diameter, hence a focal length of about 6.25 inches; a disk two inches broad with an effective aperture of one inch and a third; and a magnification of about 35 [5]. The published description of 1672 gives a radius of about 12⅔ to 13 inches, an eyepiece with a focal length of a sixth of an inch and a magnification of 38 [2]. The focal ratio of the working aperture was about 4.7.",
+    "Newton's contribution to the layout was the flat diagonal. Placed at 45 degrees near the top of the tube, it sends the converging cone out through the side without altering its shape. He explained in 1672 that he had read Gregory's book, had judged the perforated design to be at a serious disadvantage, and had therefore moved the eyepiece to the side before attempting anything in practice [4]. The diagonal needs only to be flat, whereas a curved secondary must match the primary. Even so he found the flat difficult, and reported that the one in the instrument sent to London was imperfect, so that objects were less distinct in the middle of the field than at the edge [3].",
+    "One further property of his design should be noted, because it recurs in every later reflector. The diagonal stands in the incoming beam and blocks part of it. Newton kept it as small as possible, \"the less to obstruct\" the entering light, in the words of the published description [2]. The loss of light is slight, since a flat a quarter as wide as the primary covers only one sixteenth of its area. A more subtle consequence, which could be analysed only with the wave theory of the nineteenth century, is that an obstructed aperture throws a little more light into the rings round the image of a star and so reduces contrast. The refractor, with its clear aperture, retained this small advantage.",
+    "The performance claims were careful and testable. He compared the instrument with a refractor of Galilean type four feet long and found that he could read at a greater distance with his own. Pages of the Philosophical Transactions could be read at 100 to 120 feet [3, 5]. He also reported the faults: objects were darker than in the glass, partly from loss of light in the metal and partly because the instrument was overcharged, that is, magnified too much for its aperture. At 25 or 30 times the view would have been more pleasant [5]. By his own account, then, the telescope proved a principle. It surpassed a refractor nearly eight times its length for reading print by daylight, and it was not an astronomical instrument of the first rank."
+   ]
+  },
+  {
+   "heading": "Newton's scaling law and what it implied",
+   "blocks": [
+    "In a further letter printed in the Philosophical Transactions in 1672 Newton supplied a table for makers who wished to build larger instruments. The refractors of the time obeyed the rule that aperture grows as the square root of length. For reflectors, with no colour to consider, he assumed that the limiting error was the spherical figure of the mirror and obtained a more favourable law.",
+    {
+     "eq": "D ∝ L^(3/4),   M ∝ L^(3/4)",
+     "where": "D is the aperture, L the focal length and M the magnification at equal distinctness"
+    },
+    "The reason can be recovered easily. The angular blur caused by a spherical mirror varies as (D/L)³. Multiplied by a magnification proportional to the aperture, it gives an apparent blur proportional to D⁴/L³. Holding this constant makes D vary as the three-quarter power of L. The entries in the table below follow Newton's proportions, scaled from his assumption that a telescope of half a foot would magnify 30 times with one inch of aperture.",
+    {
+     "table": {
+      "caption": "Newton's proportions for reflecting telescopes, 1672, scaled to an aperture of 1 inch and a magnification of 30 for a length of half a foot [3]; the last two columns are calculated here from his published ratios",
+      "head": [
+       "Length (feet)",
+       "Newton's ratio",
+       "Aperture (inches)",
+       "Magnification"
+      ],
+      "rows": [
+       [
+        "1/2",
+        "100",
+        "1.00",
+        "30"
+       ],
+       [
+        "1",
+        "168",
+        "1.68",
+        "50"
+       ],
+       [
+        "2",
+        "283",
+        "2.83",
+        "85"
+       ],
+       [
+        "4",
+        "476",
+        "4.76",
+        "143"
+       ],
+       [
+        "6",
+        "645",
+        "6.45",
+        "194"
+       ],
+       [
+        "12",
+        "1,084",
+        "10.84",
+        "325"
+       ],
+       [
+        "24",
+        "1,824",
+        "18.24",
+        "547"
+       ]
+      ]
+     }
+    },
+    "The table made a remarkable promise. Huygens would need a refractor of about 50 feet to magnify 143 times on his rule of the 1680s; Newton offered the same in four feet. He added a caution: \"But what the event will really be, we must wait to see determined by experience\" [3]. The wait lasted almost fifty years. When John Hadley completed a reflector of 5¼ feet focal length, Newton's law predicted an aperture of 5.8 inches and a magnification of about 175. The actual instrument had an aperture of 5⅞ inches and magnified nearly 200 times [10, 11]. The agreement shows that the theory had been adequate from the beginning, and that the obstacles lay elsewhere."
+   ]
+  },
+  {
+   "heading": "Speculum metal: optical and metallurgical constraints",
+   "blocks": [
+    "No durable method existed for depositing a reflecting film on the front of a glass disk, so the mirror had to be metallic throughout. The usual material was speculum metal, a bronze unusually rich in tin, near two parts of copper to one of tin and often containing a little arsenic. Ordinary bronze is yellow; as the proportion of tin rises the alloy becomes whiter, harder and more brittle. A figure of about 68 per cent copper and 32 per cent tin is quoted as ideal [9]. It could be ground and polished like glass, but it could not be hammered, and a large casting might crack as it cooled.",
+    "Newton's comments on composition concern structure as much as colour. He warned against alloys that looked bright but were full of pores visible only under a microscope, because the edges of the pores wear away faster than the surrounding metal and the polished surface no longer reflects regularly. He found that arsenic whitened the metal without making it porous, but that too much made it brittle, and that the silver which he had added to the metal sent to London made it too soft to polish well [2]. The surface, in other words, was limited by the microstructure of the material, a consideration that belongs to materials science and that opticians working in glass had not had to face.",
+    "The optical penalty was severe. Freshly polished speculum metal reflects about 66 per cent of the light that falls on it [9]. A telescope with a primary and a secondary therefore passes 0.66 × 0.66, or 44 per cent, before the eyepiece is reached. A single objective lens loses only a few per cent at each face. Because light-gathering power is proportional to the square of the aperture, a two-mirror telescope needs an aperture about 1.45 times that of a simple refractor to deliver an equally bright image, if the lens is taken to transmit 92 per cent.",
+    "The surface also deteriorated. Speculum metal tarnishes, especially in damp air, and removing the tarnish by polishing alters the figure. Owners of later instruments commonly kept two mirrors, one in use and one with the polisher [9]. Newton noted that his own had been tarnished and cleaned several times and was no longer as good as at first [5]. A lens, once made, was good for generations. A metal mirror was a consumable, and its owner needed either the skill to refigure it or regular access to someone who had it. The effect on the market is obvious.",
+    "Newton proposed a way round the difficulty: a concave mirror of glass, silvered with mercury amalgam on the back, both faces being ground to the same curve. He had one made by a London artist for a four-foot telescope intended to magnify about 150 times. The glass seemed as well worked as ordinary objectives, but when it was silvered \"the Reflexion discovered innumerable Inequalities all over the Glass\" [5]. Glass that was good enough for a lens was not good enough for a mirror, exactly as the factor of six would suggest."
+   ]
+  },
+  {
+   "heading": "Cassegrain and the quarrel over the secondary",
+   "blocks": [
+    "In April 1672 a French journal printed an extract from a letter by a Monsieur de Bercé of Chartres. It described a telescope invented by one Cassegrain in which a convex secondary, placed before the focus of a perforated concave primary, returned the light through the hole [8]. De Bercé claimed three advantages over Newton's design: the aperture could be of any size, the reflection took place along the axis and was more natural, and the observer was shielded from stray light [4].",
+    "Newton replied on 4 May with a list of seven objections. The convex mirror would lose more light than an oblique flat; it would have to be hyperbolic, a figure incomparably harder to make than a plane; it would magnify the errors of the primary; the great distance from secondary to eyepiece would increase its own errors; it could therefore bear only a small aperture; and because it increased the effective focal length, the magnification would be excessive for the light available, giving an image dark and confused. He also doubted that the reflection was any more on the axis in one case than in the other. He ended with a craftsman's rebuke, that \"such projects are of little moment till they be put in practise\" [4]. Christiaan Huygens attacked the design in June [8].",
+    "It is instructive to separate what was correct in this criticism from what was contingent. The curved secondary does demand a precise conic figure, and an error in its position or shape is amplified. In 1672, when a small flat was already troublesome, that was a sufficient reason to reject it. But the property that Newton listed as a defect, the multiplication of focal length by a convex mirror inside the primary focus, is precisely what made the form attractive once accurate figuring was possible. It gives a long effective focal length in a short tube, with the image at an accessible place behind the primary. Together with Gregory's arrangement it eventually became the predominant form for large reflectors [11]. A judgement that was right for the technology of its time was wrong as a general principle.",
+    "The inventor remains obscure. Reference books long gave no reliable first name, and several candidates were proposed. In 1997 André Baranne and Françoise Launay argued from archival and parish records for Laurent Cassegrain, a priest who taught at the college of Chartres and died in 1693. The identification is widely accepted but is described as probable, since no document in his hand concerning the telescope is known [8]. An original publication survives at two removes: a letter by another person, printed as an extract."
+   ]
+  },
+  {
+   "heading": "Hadley and the control of figure",
+   "blocks": [
+    "For nearly fifty years after 1672 no reflector of consequence is recorded. The change came with John Hadley, a gentleman of independent means who worked with his brothers George and Henry. By about 1719 he had produced paraboloidal mirrors of speculum metal superior to those of the London trade, and he constructed two Newtonian telescopes of 5⅞ inches aperture and 5¼ feet focal length, one of which he presented to the Royal Society in 1721 [10, 11].",
+    "James Pound and James Bradley compared it with the Society's aerial refractor, which had an objective of 7.5 inches and a focal length of 123 feet. They reported that the reflector would bear as high a magnification and showed objects as distinctly, though not altogether so clear and bright [12]. The qualification can be checked against the figures for reflectivity. If the lens transmitted about 92 per cent and the two mirrors together 44 per cent, the refractor delivered (7.5² × 0.92)/(5.875² × 0.44), or 3.4 times as much light. The reflector, on the other hand, was about 23 times shorter, had a mounting with controlled motions in altitude and azimuth, and could be directed to an object in moments. The observers saw several of Saturn's satellites and the division in its ring [11].",
+    "What had Hadley achieved? The usual answer is that he replaced the sphere by a paraboloid. The numbers call for some refinement. For a mirror of aperture D and focal length f, the greatest separation between a sphere and the paraboloid that touches it at the centre with the same curvature is D⁴/1024f³. For Hadley's mirror, with D of 149 mm and f of 1,594 mm, this is about 0.00012 mm, or a fifth of the wavelength of green light. For Newton's effective aperture of 34 mm and focal length of 160 mm the value is about 0.0003 mm. In both cases the distinction between the two curves is comparable with the unavoidable irregularities of hand polishing. Hadley's decisive skill was thus the production of a smooth surface of revolution true to a small fraction of a wavelength, and with it a method for judging the surface by the appearance of the image it formed. A maker who could do this could also deepen the centre slightly to approach a parabola. One who could not gained nothing from knowing the right equation.",
+    "Testing deserves emphasis because it set the real limit of accuracy. A lathe or a grinding tool can be checked with a template, but a template accurate to a hundredth of a millimetre is a hundred times too coarse for a mirror. The only sufficiently delicate gauge available was light itself. The maker examined the image of a small bright object and looked for differences between the focus of the central zone and that of the outer zones. The historical survey of the American Institute of Physics makes the general point in connection with Hadley: a curve cannot be polished better than it can be tested [11]. Newton's trial of two metals, in which he kept the better and reground the other in the hope of surpassing it, was a primitive form of the same procedure, comparison without measurement [5]. It could improve a mirror by selection but could not say in what respect the rejected one was wrong.",
+    "Equally important was what followed. Hadley taught his methods to Bradley and Samuel Molyneux, who passed them on to London opticians, and he encouraged the young James Short, the Scottish maker of Gregorian telescopes. His own account of grinding, polishing and testing was printed in Robert Smith's Compleat System of Opticks in 1738 [10]. Newton had published a description of his process as well, but remarked that the art would \"be better learn'd by repeated Practice than by my Description\" [5]. The reflector became an instrument of commerce when tacit skill was transferred by personal instruction and then codified."
+   ]
+  },
+  {
+   "heading": "Interpretation: invention, delay and authority",
+   "blocks": [
+    "Who invented the reflecting telescope? The answer depends on the criterion. If a published and optically correct design is enough, priority belongs to Gregory, with Mersenne as a predecessor; if an experiment counts, Zucchi has a claim by his own later testimony; if a working instrument is required, the credit is Newton's, and for one that rivalled the best refractors, Hadley's. Newton did not claim the general idea and named Gregory as a source [4]. National partisanship entered the matter early, when the French account presented Cassegrain's plan as wittier than the English one, and the editor of the Philosophical Transactions printed the two side by side with Newton's comments attached.",
+    "A second question is why the interval was so long. One explanation stresses materials: speculum metal was brittle, dim and perishable. Another stresses skill, since the metal did not change between 1672 and 1720 and Hadley's success came from technique. A third is economic. Until a reflector was clearly better than a refractor, no optician had reason to invest in learning a difficult and unprofitable process, and Newton reported that a London artist who had tried to imitate his telescope by a different way of polishing fell far short of it [5]. It is significant that the breakthrough was made by a wealthy amateur who could afford years of unsold experiments. These explanations are complementary, but the evidence of the scaling law favours the second and third over any defect of theory.",
+    "The third debate concerns Newton's influence on the refractor. In the Opticks he judged the improvement of refracting telescopes of a given length to be \"desperate\", in the sense of hopeless [5]. The conclusion rested on the belief that dispersion is tied to refraction in a fixed manner, so that no combination of glasses could cancel colour without also cancelling the power of the lens. It has often been said that his authority delayed the achromatic lens by half a century. The charge is hard to prove. The premise was an empirical generalisation from few materials, and it could have been tested by anyone with prisms of two kinds of glass. His assessment of the single lens was correct, and his pessimism had one productive effect, since it sent him, and in time Hadley, to the mirror.",
+    "He was also the first to state the limit that would outlast both forms of telescope. Even a perfect instrument, he wrote, must look through air in perpetual tremor, and the only remedy was a serene and quiet atmosphere such as might be found on the tops of the highest mountains [5]. That observation was of little use to an owner of a six-inch reflector in London. It became the governing consideration in the siting of observatories two centuries later. In the meantime the immediate challenge to the reflector came from glass, when it was shown that two kinds of it, properly combined, could do what Newton had thought impossible."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Speculum metal",
+   "def": "A hard, brittle, white bronze containing about one third tin, used for telescope mirrors until the middle of the nineteenth century."
+  },
+  {
+   "term": "Figure",
+   "def": "The exact geometrical shape of an optical surface, as distinct from its smoothness or polish."
+  },
+  {
+   "term": "Paraboloid",
+   "def": "The surface obtained by rotating a parabola about its axis, which reflects rays parallel to that axis to a single point."
+  },
+  {
+   "term": "Newtonian telescope",
+   "def": "A reflector in which a small flat diagonal mirror sends the light to an eyepiece at the side of the tube."
+  },
+  {
+   "term": "Gregorian telescope",
+   "def": "A reflector in which a concave secondary placed beyond the primary focus returns the light through a hole in the primary."
+  },
+  {
+   "term": "Cassegrain telescope",
+   "def": "A reflector in which a convex secondary placed inside the primary focus returns the light through a hole in the primary and lengthens the effective focus."
+  },
+  {
+   "term": "Dispersion",
+   "def": "The variation of refractive index with colour, which causes a prism or lens to separate white light."
+  },
+  {
+   "term": "Overcharging",
+   "def": "In the language of the period, the use of an eyepiece that magnifies more than the aperture and brightness of the telescope justify."
+  },
+  {
+   "term": "Tacit skill",
+   "def": "Practical knowledge that is acquired by doing and supervised practice and cannot be fully conveyed in writing."
+  }
+ ],
+ "check": [
+  {
+   "q": "What did Newton's calculation for a 100-foot refractor of 4 inches aperture show?",
+   "a": "The chromatic error exceeds the spherical error by a factor of about 5,400",
+   "wrong": [
+    "The spherical error exceeds the chromatic error by a factor of about 50",
+    "The two errors are nearly equal, so that both must be corrected",
+    "Neither error is large enough to affect the image"
+   ],
+   "why": "He found circles of 4/55 inch and 961/72,000,000 inch respectively, a ratio of 5,449 to 1."
+  },
+  {
+   "q": "Why must a mirror surface be made more accurately than a lens surface for the same quality of image?",
+   "a": "An error of slope deflects a reflected ray by twice the error, but a refracted ray by only about half of it",
+   "wrong": [
+    "A mirror absorbs a third of the light that falls upon it",
+    "A mirror brings different colours to different foci",
+    "A mirror must always be larger than the lens it replaces"
+   ],
+   "why": "The deviation is 2ε for reflection and (n - 1)ε for refraction, a ratio of about four for a single glass surface with n near 1.5."
+  },
+  {
+   "q": "Why did a Hadley reflector of 5⅞ inches give a fainter image than a 7.5-inch refractor by more than the ratio of their areas?",
+   "a": "Each of its two speculum-metal reflections returned only about 66 per cent of the light",
+   "wrong": [
+    "Its paraboloidal figure spread the light over a larger area",
+    "Its shorter focal length reduced the amount of light collected",
+    "Its eyepiece had to be placed at the side of the tube"
+   ],
+   "why": "Two reflections pass about 44 per cent, against more than 90 per cent for a simple lens, so the difference in brightness was about 3.4 times and not 1.6."
+  },
+  {
+   "q": "Which statement about Newton's objections to Cassegrain's design is best supported?",
+   "a": "They were reasonable given the workmanship of 1672, but one listed defect, the lengthened focus, later became the design's main advantage",
+   "wrong": [
+    "They showed that the design violates the law of reflection",
+    "They were withdrawn after Huygens defended the design",
+    "They were based on tests of a Cassegrain telescope built in London"
+   ],
+   "why": "Newton argued from the difficulty of figuring a convex hyperbolic mirror and from excessive magnification; accurate figuring later turned the long effective focus into a benefit."
+  }
+ ],
+ "discussion": [
+  "Newton wrote that optical projects are of little moment until they are put into practice. Is this a fair standard by which to judge Gregory and Cassegrain?",
+  "What does the interval between 1672 and 1720 suggest about the relative importance of theory, materials and skill in technological change?",
+  "When a leading authority declares an improvement hopeless, who bears responsibility if the claim is not tested?"
+ ],
+ "sources": [
+  {
+   "title": "A Letter of Mr. Isaac Newton ... containing his New Theory about Light and Colors (Philosophical Transactions, no. 80, 1672)",
+   "publisher": "The Newton Project, University of Oxford",
+   "url": "https://www.newtonproject.ox.ac.uk/view/texts/normalized/NATP00006"
+  },
+  {
+   "title": "An Accompt of a New Catadioptrical Telescope invented by Mr. Newton (Philosophical Transactions, no. 81, 1672)",
+   "publisher": "The Newton Project, University of Oxford",
+   "url": "https://www.newtonproject.ox.ac.uk/view/texts/normalized/NATP00007"
+  },
+  {
+   "title": "Mr. Newton's Letter ... containing some more suggestions about his New Telescope, and a Table of Apertures and Charges (Philosophical Transactions, no. 82, 1672)",
+   "publisher": "The Newton Project, University of Oxford",
+   "url": "https://www.newtonproject.ox.ac.uk/view/texts/normalized/NATP00008"
+  },
+  {
+   "title": "Mr. Isaac Newton's Considerations upon part of a Letter of Monsieur de Bercé (Philosophical Transactions, no. 83, 1672)",
+   "publisher": "The Newton Project, University of Oxford",
+   "url": "https://www.newtonproject.ox.ac.uk/view/texts/normalized/NATP00010"
+  },
+  {
+   "title": "Opticks (Isaac Newton; text of the fourth edition, 1730)",
+   "publisher": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/cache/epub/33504/pg33504.txt"
+  },
+  {
+   "title": "Newton's reflector",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Newton%27s_reflector"
+  },
+  {
+   "title": "James Gregory (1638-1675)",
+   "publisher": "MacTutor History of Mathematics, University of St Andrews",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Gregory/"
+  },
+  {
+   "title": "Laurent Cassegrain",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Laurent_Cassegrain"
+  },
+  {
+   "title": "Speculum metal",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Speculum_metal"
+  },
+  {
+   "title": "John Hadley (H. C. King, Complete Dictionary of Scientific Biography)",
+   "publisher": "MacTutor History of Mathematics, University of St Andrews",
+   "url": "https://mathshistory.st-andrews.ac.uk/DSB/Hadley.pdf"
+  },
+  {
+   "title": "Tools of Cosmology: Early Reflectors",
+   "publisher": "American Institute of Physics, Center for History of Physics",
+   "url": "https://history.aip.org/exhibits/cosmology/tools/tools-early-reflectors.htm"
+  },
+  {
+   "title": "History of the telescope",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_the_telescope"
+  }
+ ]
+}

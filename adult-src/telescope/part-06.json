@@ -1,0 +1,337 @@
+{
+ "n": 6,
+ "title": "The Long Refractor: Keplerian Optics, Chromatic Error and Precision Measurement in the Seventeenth Century",
+ "when": "1611 – 1690s",
+ "abstract": "Between 1611 and the 1690s the astronomical telescope changed from a hand-held tube of a few feet into an apparatus sometimes longer than the building that served it. This chapter asks why, and what was gained. It derives the quadratic law connecting aperture, magnification and length from the colour error of a single lens, and compares it with the working rules that Christiaan Huygens recorded in the 1680s. It argues that the lasting achievement of Kepler's two-lens design was not length but the real image inside the tube, which allowed threads and screws to turn the telescope into a measuring instrument. Three case studies follow: Huygens's interpretation of Saturn, Hevelius's defence of naked-eye sights, and the discovery at Paris in 1676 that light takes time to travel. The last includes archival evidence that Cassini announced the idea before Rømer and then abandoned it.",
+ "sections": [
+  {
+   "heading": "Two convex lenses: what the Keplerian design changed",
+   "blocks": [
+    "The first telescopes combined a convex objective with a concave eyepiece placed inside the focus. The arrangement is short and gives an upright image, but its field of view is severely restricted, because the concave lens bends rays from the edge of the field away from the axis and only a narrow bundle enters the pupil. The field of a typical Galilean instrument was about 15 arcminutes, enough to show roughly a quarter of the full Moon at one time, and it contracted further as the magnification rose [2]. An observer could not simply buy more power. Beyond about twenty or thirty times the object became almost impossible to find and to hold.",
+    "In the Dioptrice of 1611 Johannes Kepler showed that a telescope could be made from two convex lenses. The objective forms an image at its focus; the eyepiece, placed beyond that focus, acts as a magnifying glass directed at the image. The result is inverted, and Kepler noted that a third convex lens could set it upright again [2]. In both types the magnification is the ratio of the focal lengths.",
+    {
+     "eq": "M = fₒ / fₑ",
+     "where": "M is the angular magnification, fₒ the focal length of the objective and fₑ that of the eyepiece"
+    },
+    "The new design was not adopted at once. Christoph Scheiner used convex eyepieces to project the Sun and then noticed that when he looked through the same instrument directly the view was brighter and wider than in the Galilean form. His Rosa Ursina of 1630 began the spread of the arrangement, and by the middle of the century it was generally accepted for astronomy [2]. The delay of a generation has a plain explanation. Inversion was a real defect to military and maritime buyers, who dominated the market, and the advantage in field became decisive only when astronomers sought magnifications at which the Galilean type was useless. Later a third lens near the focal plane, the field lens, enlarged the field again and allowed still higher powers [2].",
+    "The deeper difference lies elsewhere. In the Galilean telescope the converging rays are intercepted before they meet, so no image exists inside the instrument. In the Keplerian telescope there is a real image in a definite plane, and any material object placed in that plane is seen in sharp focus, superimposed on the sky. This feature, not noticed as important in 1611, made the telescope capable of measurement."
+   ]
+  },
+  {
+   "heading": "Colour error and the quadratic law of length",
+   "blocks": [
+    "Two defects limit an objective made from a single piece of glass with spherical surfaces. Spherical aberration arises because rays passing through the outer zone come to a focus nearer the lens than rays passing close to the axis. Chromatic aberration arises because the refractive index of glass is higher for blue light than for red, so that every colour has its own focus. Seventeenth-century opticians had a geometrical understanding of the first and believed it to be the chief cause of poor images. Only after Isaac Newton's work on colour, published in 1672, did it become clear that the two were distinct [1]. For lenses of long focus the second is by far the more serious.",
+    "The effect can be estimated simply. The foci of blue and red light are separated by a distance of about f/V, where f is the focal length and V, the Abbe number, measures how little the glass disperses colour; a value of 60 has been derived from measurements on surviving Huygens lenses [1]. If the eyepiece is set midway between the extremes, light at either end of the spectrum has converged to, or diverged from, a disk of diameter D/2V, where D is the aperture. Dividing by the focal length gives the angular size of the blur.",
+    {
+     "eq": "β = D / (2 V f),   seen through the eyepiece as   M β = M D / (2 V f)",
+     "where": "β is the angular diameter of the chromatic blur in radians, D the aperture, f the objective's focal length, V the Abbe number and M the magnification"
+    },
+    "Now suppose the designer wants greater magnification with the image neither dimmer nor visibly more coloured. Constant brightness of an extended object requires D to rise in proportion to M. Constant apparent colour requires MD/f to stay fixed. Together these imply that the focal length must grow as the square of the aperture, and therefore as the square of the magnification. To double the power, the telescope must be four times as long. This is the origin of the so-called telescope race. It was not an absurd fashion but the rational response of makers who had one kind of glass, spherical tools and no means of cancelling colour.",
+    "Lengthening also reduces spherical aberration, whose angular size falls with the cube of the ratio of focal length to aperture. The long telescopes of the period worked at focal ratios above 100, where this error is negligible [1]. Aspherical surfaces, which mathematicians recommended, would therefore have brought almost no benefit even if they could have been ground.",
+    "A further consequence follows for the resolving power that could actually be used. Because the rule makes the aperture grow only as the square root of the length, each additional centimetre of glass became steadily more expensive in timber, rope and labour. Going from 30 to 120 feet doubled the aperture and quadrupled the light collected, but the instrument passed from something that two people could manage to something that required a mast and a team. The race therefore had diminishing returns built into it from the start, and the practical limit was mechanical and organisational before it was optical."
+   ]
+  },
+  {
+   "heading": "Huygens's working rules compared with modern optics",
+   "blocks": [
+    "In 1684 or 1685 Christiaan Huygens drew up a table connecting objective focal length, aperture, eyepiece and magnification, and he summarised it for his brother Constantijn in two rules of thumb. To find the aperture in hundredths of an inch, multiply the focal length in feet by 3,000 and take the square root; to find the magnification, multiply the length in feet by 480 and take the square root [1]. Both express the quadratic law. The basis was empirical. Huygens began from one well-tried telescope of 30 Rhineland feet (each 31.4 cm), with an aperture of three inches and a magnification of 109, and scaled the other entries from it.",
+    {
+     "table": {
+      "caption": "Huygens's proportions for single-lens telescopes, calculated here from the relations f = 15.29 D² and M = 13.89 D (centimetres), with the length that modern criteria would demand, f = 126.3 D² [1]",
+      "head": [
+       "Focal length (Rhineland feet)",
+       "Focal length (m)",
+       "Aperture (cm)",
+       "Magnification",
+       "Length for near-perfect colour correction (m)"
+      ],
+      "rows": [
+       [
+        "10",
+        "3.1",
+        "4.5",
+        "63",
+        "26"
+       ],
+       [
+        "30",
+        "9.4",
+        "7.8",
+        "109",
+        "78"
+       ],
+       [
+        "60",
+        "18.8",
+        "11.1",
+        "154",
+        "156"
+       ],
+       [
+        "100",
+        "31.4",
+        "14.3",
+        "199",
+        "259"
+       ],
+       [
+        "200",
+        "62.8",
+        "20.3",
+        "282",
+        "519"
+       ]
+      ]
+     }
+    },
+    "The table can be used to test the argument of the previous section. For the 30-foot telescope the chromatic blur is 7.85 cm divided by 2 × 60 × 942 cm, which is 6.9 × 10⁻⁵ radians or 14 arcseconds; magnified 109 times it becomes about 26 arcminutes. For the 200-foot telescope the blur is 5.5 arcseconds, and at 282 times it appears again as 26 arcminutes. The scaling rule keeps the visible colour constant. The figure refers to the extreme colours. The eye is most sensitive in the yellow-green, where the light is far better concentrated, so that a planet was seen as a fairly sharp disk with a faint coloured halo and not as a uniform blur.",
+    "Alexander Pietrow has compared the rules with modern optical criteria. To make the colour error negligible, a lens of 20 cm would need a focal length of about 505 m, whereas Huygens allowed about 60. He had accepted a substantial residual error in return for a length that could be managed. More surprisingly, his eyepieces were too strong. The resolution set by diffraction justifies a magnification of about 4.3 per centimetre of aperture for an eye that resolves one arcminute, and Huygens used 14 to 15, an excess of about 3.5 times [1]. Pietrow suggests that Huygens may have been mildly short-sighted and unaware of it, and estimates a visual acuity of 20/70 on the assumption that his eyes account for the whole discrepancy. The author presents this as a possibility and an upper limit. Polishing errors, atmospheric turbulence and the ordinary preference of observers for a large image are alternatives that the surviving evidence does not exclude.",
+    "The comparison also corrects a common impression that the lenses themselves were crude. Measurements of several of Campani's surviving objectives have shown that most were good enough to form an image limited by diffraction, that is, by the wave nature of light, and those of the Huygens brothers have long been described as excellent [1]. Frederik Kaiser, who examined the Huygens telescopes in 1846, praised the glass but found the resolving power inferior to that of achromatic instruments of smaller aperture [1]. The weakness lay in the physics of a single lens and in the way in which objectives and eyepieces were matched, not in the polishing."
+   ]
+  },
+  {
+   "heading": "Tubes, masts and the aerial telescope",
+   "blocks": [
+    "Mechanical history followed optical law. A Galilean telescope was typically five or six feet long. Keplerian instruments reached 15 to 20 feet by the middle of the century, and in the early 1670s Johannes Hevelius of Danzig displayed one of about 140 or 150 feet, the sources differing on the figure, with an objective of eight inches [2, 3]. Its tube was an open framework of wood and wire suspended from a mast. Such structures bent under their own weight, shook in slight winds and sometimes collapsed [3]. The two lenses had to remain on a common axis within a small tolerance along the whole length, and a wooden beam could not guarantee it.",
+    "From about 1675 the Huygens brothers dispensed with the tube. The objective was mounted in a short cell on a ball joint at the top of a pole, and the observer on the ground held the eyepiece, connected to the cell by a taut cord that brought the lens into line. For a bright planet the image could first be caught on a ring of white pasteboard; for faint objects the observer looked for the reflection of a lantern in the distant glass [3]. Christiaan published the method in 1684. In 1686, by his own account, the brothers had made objectives of 8 inches with a focal length of 170 feet and 8.5 inches with 210 feet, and in 1690 Constantijn gave the Royal Society a lens of 7.5 inches and 123 feet. Adrien Auzout was credited with lenses of 300 to 600 feet and proposed one of 1,000, although there is little sign that the greatest lengths were used productively [3].",
+    "What these instruments achieved is a matter of judgement. Giovanni Domenico Cassini used an aerial telescope with an objective by Giuseppe Campani of Rome when he found the satellites Tethys and Dione in 1684, and James Bradley measured the diameter of Venus with a focal length of 212 feet in 1722 [3]. Against this, the pupil of light leaving Huygens's eyepieces was only about 0.7 mm wide, so that the eye had to be placed with great exactness while the target drifted across the field [1]. The method survived because nothing better existed. Reflecting telescopes took over the pursuit of higher power from the 1730s, and achromatic lenses removed the need for extreme length after the middle of the century [2, 3]."
+   ]
+  },
+  {
+   "heading": "Threads in the focal plane: Gascoigne and the micrometer",
+   "blocks": [
+    "In the late 1630s William Gascoigne, working at Middleton near Leeds, found that a spider's thread had settled at the common focus of the two lenses of his telescope and appeared bright and sharp against the field [4]. He drew two conclusions. A pair of crossed threads at that point would define the axis of the telescope exactly, so that it could replace the open sights of a measuring instrument; he fitted such a sight to a sextant of about five feet radius of Tycho Brahe's pattern. And a pair of pointers moved by a screw of known pitch would measure the size of the image itself [4]. The second device is the micrometer, and its principle is contained in a single relation.",
+    {
+     "eq": "θ = s / f",
+     "where": "θ is the angular size of the object in radians, s the separation of the pointers in the focal plane and f the focal length of the objective"
+    },
+    "With an objective of 1.5 m focal length, one arcminute corresponds to a separation of 0.44 mm. A screw advancing half a millimetre per turn and read to a tenth of a turn would therefore respond to about seven arcseconds. These dimensions are illustrative and are not Gascoigne's, but they show why the invention mattered. The limit of measurement was no longer set by the unaided eye, at about an arcminute, but by the quality of the image and the uniformity of the screw thread.",
+    "Gascoigne corresponded with William Crabtree, who reported the instruments to Jeremiah Horrocks, and the group used the measurements to test Horrocks's elliptical theory of the Moon. The network was destroyed by early deaths and civil war. Horrocks died before he could try the instruments, and Gascoigne was killed at Marston Moor on 2 July 1644. His micrometer reached the Royal Society through Richard Towneley and Robert Hooke in the 1660s, and some of the letters were printed by John Flamsteed only in 1725 [4]. The episode shows how strongly the effect of an invention depends on publication. A device that existed in Yorkshire around 1640 had to be introduced to the learned world a quarter of a century later.",
+    "The delay also produced a methodological loss. Because the device was unknown, astronomers of the 1640s and 1650s who already owned Keplerian telescopes continued to estimate planetary diameters by comparison with the width of the field or by eye. Such estimates mattered. The apparent sizes of the planets entered into every attempt to judge the scale of the solar system, and a systematic error in them passed directly into the inferred dimensions. The micrometer remained a central tool of astronomical measurement into the twentieth century [4], a longer working life than that of any telescope design described in this chapter."
+   ]
+  },
+  {
+   "heading": "Hevelius, Halley and the case for the naked eye",
+   "blocks": [
+    "The superiority of telescopic sights seems obvious in retrospect, which makes the resistance of Hevelius instructive. He used telescopes freely to study the Moon and planets but refused to fit them to the instruments with which he measured the positions of stars. In 1679 the Royal Society's envoy Edmond Halley spent several weeks at Danzig comparing methods, and found that the naked-eye instruments gave results as good as, or better than, those of contemporary instruments with telescopic sights [5].",
+    "Hevelius's catalogue of 1,564 entries, printed in 1687 and published in 1690 by his widow and collaborator Elisabeth Koopman, permits a modern test. Frank Verbunt and Robert van Gent matched the entries with stars in the Hipparcos satellite catalogue. The typical error is about two arcminutes in longitude and latitude, similar to that of Tycho Brahe a century earlier, while the proportion of gross errors, larger than one degree, is about 1.5 per cent against 5 per cent for Brahe [5]. The comparison supports two different statements. Hevelius was a careful observer whose method was not inferior to the telescopic practice of his own day. But a century of further effort with open sights had scarcely reduced the typical error, which suggests that the technique had reached its natural limit.",
+    "The new sights had not. Their early disadvantages lay in unfamiliar adjustments: the line joining the crossed threads and the optical centre of the lens had to be made parallel to the plane of the instrument and to remain so. Once those errors were understood, the magnification of the telescope could be turned into accuracy. The controversy was thus not between reason and obstinacy but between a mature technology and an immature one with greater room for growth. The extent of Koopman's own part in the observations is not recorded; Verbunt and van Gent infer from the engravings, which show her at the instruments, that it was significant [5]."
+   ]
+  },
+  {
+   "heading": "Saturn: from appearances to a model",
+   "blocks": [
+    "On 25 March 1655 Huygens turned a newly finished telescope on Saturn. The objective, which survives at Leiden, has a diameter of 5.7 cm; its focal length has been given as about 377 cm, and the magnification was about 50 [6]. A small star near the planet moved with it, and after following four revolutions Huygens was certain by June that it was a satellite. His later value for the period, 15 days, 22 hours, 41 minutes and 11 seconds, hardly differs from the modern one [6]. The body is now called Titan.",
+    "The satellite influenced his interpretation of the planet's changing outline. Observers since 1610 had recorded companions, handles and crescents, and by the mid-1650s there were several competing explanations. Hevelius proposed in 1656 an ellipsoidal body with two attached crescents; Christopher Wren in 1658 described a thin corona touching the planet and rocking with it. Huygens argued in Systema Saturnium of 1659 for a thin flat ring, nowhere touching the globe and inclined to the ecliptic [7]. He had secured priority with an anagram [8]. His own best views were not decisively better than those of his rivals. The strength of the theory was that one rigid object, keeping a fixed direction in space, accounted for the entire sequence of shapes.",
+    {
+     "eq": "b / a = sin B",
+     "where": "b/a is the ratio of the ring's apparent minor to major axis and B the angle of the line of sight above the ring plane"
+    },
+    "When B is 20 degrees the ring appears as an ellipse about one third as wide as it is long. When B is zero the ring is seen edge-on, which happens at intervals of roughly 13 to 15 years, twice in each orbit of the planet [8]. The main rings are between about ten metres and one kilometre thick, so that at Saturn's distance the edge subtends well under a thousandth of an arcsecond, far below the reach of any telescope of the period. The disappearance that had defeated Galileo in 1612 became a prediction.",
+    "Huygens believed that the ring was solid, and its physical nature remained in dispute. In 1675 Cassini detected a dark division, now measured at about 4,700 or 4,800 km across, which showed that the ring was not a single uniform sheet [8]. Laplace argued in 1787 that a uniform solid ring would be unstable, and James Clerk Maxwell concluded in 1859 that only a multitude of small independent particles could survive [8]. The geometrical solution of 1659 therefore preceded the physical one by two centuries."
+   ]
+  },
+  {
+   "heading": "State observatories and the timing of Jupiter's satellites",
+   "blocks": [
+    "After 1660 precise astronomy acquired permanent institutions. The observatory of Paris was founded in 1667 in association with the new Academy of Sciences, and the Royal Observatory at Greenwich in 1675, the latter with the explicit purpose of finding \"the so much desired longitude of places for the perfecting of the art of navigation\" [10, 12]. The building at Greenwich cost £520, and much of its essential equipment, including two clocks by Thomas Tompion, was paid for by a private patron, Sir Jonas Moore [12]. Cassini, brought from Bologna, directed the work at Paris, where he added Iapetus in 1671 and Rhea in 1672 to the known satellites of Saturn [9].",
+    "His most useful programme concerned Jupiter. Longitude is a difference of local time, and an event seen simultaneously from two places allows their clocks to be compared. The eclipses of Jupiter's innermost large satellite, Io, occur every 42 and a half hours. In 1668 Cassini published tables predicting them, and the Academy sent observers abroad to use them. The method corrected many errors on maps, although it was impracticable on a moving ship [10]. Cassini claimed an accuracy of 15 seconds of time; a modern study by Suzanne Débarbat finds that observers of the same eclipse could differ by half a minute [10]. An error of that size corresponds to an eighth of a degree of longitude, small enough to transform cartography and also to expose the irregularities that followed.",
+    "Cassini, Jean Picard and the young Danish assistant Ole Rømer found that the eclipses ran late as the Earth receded from Jupiter and early as it approached. If light needs time to travel, the reason is clear. Near quadrature, when the line to Jupiter is at right angles to the line to the Sun, the Earth recedes at nearly its full orbital speed of about 29.8 km per second. Over one revolution of Io it moves some 4.55 million km further away, a distance that light covers in 15 seconds. That is too little to detect in one interval but accumulates over many. Rømer reported that light would require about 22 minutes to cross the diameter of the Earth's orbit, or 11 minutes for the radius [11]. The modern value for the radius is 8 minutes 19 seconds.",
+    "The accumulation can be followed in Rømer's own data. Between 7 March and 29 April 1672 Io completed thirty revolutions, and the mean interval between emergences was 42 hours, 29 minutes and 3 seconds, against 42 hours, 28 minutes and 31 seconds for a group of four revolutions in the first half of March, just after Jupiter's opposition [11]. The difference is only 32 seconds in a day and three quarters. Multiplied by thirty, however, it amounts to 16 minutes, far more than the uncertainty of a single timing. The method thus converted an interval too small to be measured into a displacement too large to be ignored, provided that the clock and the tables remained trustworthy for months."
+   ]
+  },
+  {
+   "heading": "Who discovered the speed of light, and was it measured?",
+   "blocks": [
+    "The customary account gives the discovery to Rømer alone. Laurence Bobis and James Lequeux have published evidence that complicates it. A manuscript at the Paris Observatory, copied from lost minutes of the Academy, contains an announcement by Cassini dated 22 August 1676. It predicts that the emergence of Io on 16 November would occur about ten minutes later than the tables indicated, and says that the irregularity \"seems to come from the fact that light arrives from the satellites with a delay\", ten or eleven minutes for the radius of the Earth's orbit [10]. Rømer read his own account on 21 November, and it was printed on 7 December. It is often stated that the predicted eclipse of 16 November was duly observed. The records show only that a delay of ten minutes was observed on 9 November; whether the event of the 16th was seen is unknown [10, 11].",
+    "Cassini soon withdrew. His reason was methodological: a delay caused by light should affect all four satellites equally, and he could not find it in the outer three. Rømer replied, in a letter to Huygens of 1677, that their eclipses were rarer, slower and disturbed by other irregularities two or three times larger than the effect sought [10]. Both descriptions were accurate. The irregularities were real and arose largely from the mutual attraction of the satellites, which could not be calculated before Newtonian mechanics had been developed. Cassini demanded that a hypothesis fit every case; Rømer trusted the clearest case. Edmond Halley took Rømer's side in 1694, and suspected that Cassini's tables for the outer satellites had been made to look inconsistent with it [10].",
+    {
+     "table": {
+      "caption": "Light time for the radius of the Earth's orbit, with the speed that each value implies if the modern distance of 149.6 million km is used; speeds calculated for this chapter [10, 11]",
+      "head": [
+       "Source",
+       "Light time",
+       "Implied speed (km/s)"
+      ],
+      "rows": [
+       [
+        "Rømer, 1676",
+        "11 min",
+        "227,000"
+       ],
+       [
+        "Newton, Opticks, 1704",
+        "7 to 8 min",
+        "356,000 to 312,000"
+       ],
+       [
+        "Bradley, from aberration, 1729",
+        "8 min 13 s",
+        "303,000"
+       ],
+       [
+        "Delambre, 1809",
+        "8 min 12 s",
+        "304,000"
+       ],
+       [
+        "Modern",
+        "8 min 19 s",
+        "299,792"
+       ]
+      ]
+     }
+    },
+    "A second dispute concerns what was measured. Rømer stated a time and no speed. Huygens combined it with an estimate of the size of the orbit, 24,000 Earth diameters for its full width, and obtained a figure equivalent to about 230,000 km per second. For this reason I. Bernard Cohen and Andrzej Wróblewski held that credit for a speed belongs to Huygens. Others point out that the data fix a ratio that needs no terrestrial units. If τ is the light time for the orbital radius and P the length of the year, the speed of light divided by the Earth's orbital speed is P/2πτ [11]. With 11 minutes the ratio is about 7,600; the correct figure is close to 10,000. There is no evidence that Rømer thought in those terms [11].",
+    "Acceptance was gradual. Huygens, Flamsteed, Halley and Newton were convinced, while the Paris astronomers remained doubtful into the eighteenth century, until Bradley's discovery of the aberration of starlight gave an independent proof [10, 11]. The case summarises the achievement of the period. The number was a third too large, the priority is shared, and the principal observer rejected the conclusion. Yet an effect of seconds per event had been drawn out of years of recorded timings, made with pendulum clocks and long single-lens telescopes, by an institution able to sustain the work. The next advance in the instrument itself came from abandoning the lens."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Real image",
+   "def": "An image formed where rays actually converge, so that it can be caught on a screen or measured by an object placed in the same plane."
+  },
+  {
+   "term": "Chromatic aberration",
+   "def": "The failure of a lens to bring all colours to one focus, caused by the variation of refractive index with wavelength."
+  },
+  {
+   "term": "Spherical aberration",
+   "def": "The failure of a spherical surface to bring rays from its outer and inner zones to the same focus."
+  },
+  {
+   "term": "Abbe number",
+   "def": "A measure of the dispersion of a glass, high when the refractive index changes little across the visible spectrum."
+  },
+  {
+   "term": "Focal ratio",
+   "def": "The focal length of an objective divided by its aperture."
+  },
+  {
+   "term": "Aerial telescope",
+   "def": "A refractor without a tube, in which the objective is mounted on a mast and aligned with a separate eyepiece by means of a cord."
+  },
+  {
+   "term": "Micrometer",
+   "def": "A device in the focal plane that measures small angles by the movement of pointers or threads driven by a calibrated screw."
+  },
+  {
+   "term": "Quadrature",
+   "def": "The position of a planet when its direction is at right angles to that of the Sun as seen from the Earth."
+  },
+  {
+   "term": "Emersion",
+   "def": "The reappearance of a satellite as it leaves the shadow of its planet."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why did the length of single-lens telescopes have to increase as the square of the magnification?",
+   "a": "Brightness requires aperture to rise with magnification, and constant visible colour requires the product of the two divided by focal length to stay fixed",
+   "wrong": [
+    "Diffraction blur increases with the square of the aperture",
+    "The field of view of a convex eyepiece falls with the square of its focal length",
+    "Spherical aberration depends only on the length of the tube"
+   ],
+   "why": "The apparent blur is proportional to MD/f; if D grows with M, then f must grow as M squared."
+  },
+  {
+   "q": "Which property of the Keplerian telescope made crosshairs and micrometers possible?",
+   "a": "It forms a real image in a plane inside the instrument",
+   "wrong": [
+    "It gives an upright image",
+    "It is shorter than a Galilean telescope of equal power",
+    "It is free from chromatic aberration"
+   ],
+   "why": "An object placed in the plane of a real image is seen in focus together with the sky, which is impossible in a Galilean telescope."
+  },
+  {
+   "q": "What does the comparison of Hevelius's catalogue with Hipparcos data show?",
+   "a": "Typical errors of about two arcminutes, similar to Tycho Brahe's, but with fewer gross errors",
+   "wrong": [
+    "Typical errors of about two arcseconds, better than any telescope of the time",
+    "Errors ten times larger than those of Tycho Brahe",
+    "That the positions were copied from Brahe without new measurement"
+   ],
+   "why": "Verbunt and van Gent found a standard error of about 2 arcminutes, and 1.5 per cent of entries wrong by more than a degree against 5 per cent for Brahe."
+  },
+  {
+   "q": "Why did Cassini reject the explanation of Io's irregularities by the finite speed of light?",
+   "a": "He could not find the same delay in the eclipses of the other three large satellites",
+   "wrong": [
+    "He had measured the speed of light in a laboratory and found it infinite",
+    "He believed that the Earth's orbit was too small to matter",
+    "He had shown that Io's orbit was perfectly regular"
+   ],
+   "why": "A delay due to light must be the same for all satellites; larger irregularities, not then understood, masked it in the outer three."
+  }
+ ],
+ "discussion": [
+  "Was Cassini's refusal to accept a hypothesis that failed for three satellites out of four good scientific practice, given what was known in 1676?",
+  "What does the unpublished work of Gascoigne suggest about the meaning of the word invention in the history of instruments?",
+  "The aerial telescope was the optimal solution to a problem that was later removed altogether. How can engineers recognise that a line of development is approaching such a limit?"
+ ],
+ "sources": [
+  {
+   "title": "Did Christiaan Huygens need glasses? A study of Huygens' telescope equations and tables (A. G. M. Pietrow, 2023)",
+   "publisher": "Notes and Records of the Royal Society; arXiv",
+   "url": "https://arxiv.org/pdf/2303.05170"
+  },
+  {
+   "title": "The Telescope",
+   "publisher": "The Galileo Project, Rice University",
+   "url": "https://galileo.library.rice.edu/sci/instruments/telescope.html"
+  },
+  {
+   "title": "Aerial telescope",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Aerial_telescope"
+  },
+  {
+   "title": "William Gascoigne (scientist)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/William_Gascoigne_(scientist)"
+  },
+  {
+   "title": "The Star Catalogue of Hevelius (F. Verbunt and R. H. van Gent, 2010)",
+   "publisher": "Astronomy & Astrophysics; arXiv",
+   "url": "https://arxiv.org/pdf/1003.3841"
+  },
+  {
+   "title": "Huygens and Titan",
+   "publisher": "University of Cologne, Institute of Geophysics and Meteorology",
+   "url": "https://geomet.uni-koeln.de/en/research/group-saur/space-physics/titan/huygens-titan"
+  },
+  {
+   "title": "Saturn",
+   "publisher": "The Galileo Project, Rice University",
+   "url": "https://galileo.library.rice.edu/sci/observations/saturn.html"
+  },
+  {
+   "title": "Rings of Saturn",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rings_of_Saturn"
+  },
+  {
+   "title": "Giovanni Domenico Cassini",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Giovanni_Domenico_Cassini"
+  },
+  {
+   "title": "Cassini, Rømer and the Velocity of Light (L. Bobis and J. Lequeux, 2008)",
+   "publisher": "Journal of Astronomical History and Heritage",
+   "url": "https://articles.adsabs.harvard.edu/pdf/2008JAHH...11...97B"
+  },
+  {
+   "title": "Rømer's determination of the speed of light",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/R%C3%B8mer%27s_determination_of_the_speed_of_light"
+  },
+  {
+   "title": "Royal Observatory, Greenwich",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Royal_Observatory,_Greenwich"
+  }
+ ]
+}

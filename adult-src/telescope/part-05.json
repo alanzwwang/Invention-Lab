@@ -1,0 +1,306 @@
+{
+ "n": 5,
+ "title": "Telescopic Evidence and the Copernican Question: Venus, Sunspots, Saturn and the Proceedings of 1616 and 1633",
+ "when": "1610 – 1642",
+ "abstract": "What did the telescope actually prove about the structure of the planetary system, and why did the proof not settle the matter? This chapter separates three questions that are often run together: what Galileo and his contemporaries observed between 1610 and 1613, what those observations logically excluded, and what the Roman authorities prohibited in 1616 and punished in 1633. It shows geometrically that a Venus confined below the Sun can never appear more than half lit, so that the gibbous phase refuted Ptolemy's arrangement while leaving Tycho Brahe's untouched. It reconstructs the foreshortening argument that placed sunspots on or very near the solar surface, and assesses the physical arguments, from tides and sunspot paths, on which Galileo relied in 1632. It then follows the documentary problem at the centre of the trial, the disputed injunction of 26 February 1616, and surveys the disagreements among modern historians.",
+ "sections": [
+  {
+   "heading": "Three systems and one instrument",
+   "blocks": [
+    "At the end of 1610 a competent astronomer could choose among three geometrical arrangements of the heavens. In the system descended from Ptolemy the Earth was at rest at the centre, and Venus travelled on a small circle, the epicycle, whose centre was carried round the Earth on a larger circle, the deferent, always in line with the Sun. In the Copernican system the Earth was a planet and all planets circled the Sun. In the system proposed by Tycho Brahe the planets circled the Sun, while the Sun, with the planets in train, circled a stationary Earth. The last two assign identical relative positions to the Sun, Earth and planets at every moment. They differ only in which body is taken to be at rest, and no observation confined to the directions, distances or illumination of the planets can tell them apart [2, 7].",
+    "This equivalence governs everything that follows. An observation that shows Venus circling the Sun is fatal to Ptolemy, neutral between Tycho and Copernicus, and therefore not a proof that the Earth moves. Johannes Kepler had already described the field in these terms: around 1600 he wrote that practically no one doubted what the Copernican and Tychonic hypotheses had in common, namely that the Sun was the centre of motion of the five planets, and that the doubt concerned the motion or rest of the Sun itself [2]. That was the judgement of an expert about other experts, and it probably overstated the consensus outside mathematical astronomy. It does show that the choice between Ptolemy and Copernicus, which Galileo made the subject and title of his great book of 1632, was not the choice that divided specialists.",
+    "The instrument itself was modest. Galileo's best telescopes reached about twentyfold magnification by late 1609, and with them he had reported a mountainous Moon, four satellites of Jupiter and many previously unseen stars in the Sidereus nuncius of March 1610 [5]. Those discoveries, treated in the previous chapter, bore on Copernicanism mainly by removing objections. If Jupiter could carry moons, then the Earth could carry one while moving; if the Moon was rough, then the division between a changeable terrestrial region and a perfect celestial one was in doubt. What they did not supply was a direct test of any planetary arrangement. Venus did."
+   ]
+  },
+  {
+   "heading": "What the phases of Venus prove",
+   "blocks": [
+    "Venus shines by reflected sunlight, so half of its globe is always lit and what is seen from Earth depends on the angle at Venus between the direction of the Sun and the direction of the Earth. This is the phase angle. When it is zero the whole lit hemisphere faces the observer; at 90 degrees exactly half the disk is lit, a condition called dichotomy; as it approaches 180 degrees the disk shrinks to a thin crescent.",
+    {
+     "eq": "k = (1 + cos α) / 2",
+     "where": "k is the illuminated fraction of the disk and α is the phase angle Sun-Venus-Earth"
+    },
+    "The Ptolemaic prediction can be derived without choosing any numbers. A theorem of elementary geometry states that the points from which a given line segment subtends exactly 90 degrees form a circle with that segment as its diameter; from points inside the circle the segment subtends more than 90 degrees. Take the segment from the Earth to the Sun. If the epicycle of Venus is centred on that line and lies wholly between the Earth and the Sun, then the epicycle lies wholly inside the circle, because it is a smaller circle, centred on the same line and fitting between the same endpoints. The phase angle is then always greater than 90 degrees and the illuminated fraction always less than one half. In an idealised Ptolemaic system with Venus below the Sun, a gibbous Venus is not merely unusual but impossible.",
+    "A Ptolemaic astronomer could move Venus above the Sun instead, since nothing in the angular theory fixes the order. The same argument then runs in reverse: Venus would always be more than half lit and could never be a crescent. The decisive observation is therefore not one phase but the sequence, gibbous on one side of dichotomy and crescent on the other. Only an orbit that encloses the Sun allows both. This is a rare case in which a qualitative observation with a crude instrument excludes an entire class of models, whatever parameters are chosen.",
+    "The change in apparent size supplies an independent check. Modern values put the distance between Earth and Venus at 38.2 million km at its least and 261.0 million km at its greatest, with corresponding apparent diameters of 66.1 and 9.7 arcseconds [1]. The ratio is nearly seven. The table below uses a deliberately simple model, with circular, coplanar orbits and uniform motion, a semi-major axis of 0.7233 astronomical units (the mean distance from the Earth to the Sun being one unit) and a synodic period of 583.92 days [1]. It is anchored to dichotomy on 18 December 1610, the date obtained in modern reconstructions [2].",
+    {
+     "table": {
+      "caption": "Appearance of Venus in the winter of 1610-11, calculated for this chapter from a circular-orbit model anchored to dichotomy on 18 December 1610 [1, 2]",
+      "head": [
+       "Date",
+       "Distance (astronomical units)",
+       "Illuminated fraction",
+       "Apparent diameter (arcseconds)"
+      ],
+      "rows": [
+       [
+        "1 October 1610",
+        "1.25",
+        "0.80",
+        "13"
+       ],
+       [
+        "1 November 1610",
+        "1.05",
+        "0.70",
+        "16"
+       ],
+       [
+        "1 December 1610",
+        "0.82",
+        "0.58",
+        "20"
+       ],
+       [
+        "18 December 1610",
+        "0.69",
+        "0.50",
+        "24"
+       ],
+       [
+        "8 January 1611",
+        "0.53",
+        "0.37",
+        "32"
+       ],
+       [
+        "29 January 1611",
+        "0.38",
+        "0.20",
+        "44"
+       ],
+       [
+        "15 February 1611",
+        "0.30",
+        "0.05",
+        "56"
+       ]
+      ]
+     }
+    },
+    "As a check on one row, at dichotomy the triangle formed by the Earth, Venus and the Sun has its right angle at Venus, so the distance from the Earth is √(1 - 0.7233²), or 0.691 units. A globe of radius 6,051.8 km at that distance, about 103 million km, subtends 24 arcseconds. Magnified twenty times this becomes some eight arcminutes, about a quarter of the diameter of the Moon as seen with the unaided eye. The shape was therefore well within reach of Galileo's instrument, provided that its optical quality was sufficient and that the observer was attending to the shape. During October and November the planet was visibly less than round but not strikingly so, a point that matters to the dispute over what Galileo saw and when."
+   ]
+  },
+  {
+   "heading": "The chronology of the Venus discovery: an unresolved priority dispute",
+   "blocks": [
+    "The surviving correspondence gives three secure points. On 5 December 1610 Benedetto Castelli, Galileo's former student, wrote to him suggesting that phases of Venus, if they could be seen with the telescope, would confirm the Copernican hypothesis. On 11 December Galileo sent out an anagram, later deciphered, announcing something newly observed that contained a strong argument for the Copernican system. On 30 December he gave an account of about three months of observations, describing a small and nearly round disk that became a half circle and lingered in that state before turning into a crescent [2].",
+    "The sequence is open to two readings. Richard Westfall noted in 1985 that no record before 11 December shows Galileo aware of the phases, and argued from postal evidence that he could easily have received Castelli's letter before composing the anagram. Stillman Drake, using different postal evidence and other references in the letters, considered the chance vanishingly small. There is a further awkward document, a letter of 13 November in which Galileo appears to say that he had no new planetary discoveries to report. His defenders read the phrase as meaning that he had found nothing new around the planets, that is, no additional moons [2].",
+    "Paolo Palmieri strengthened the defence in 2001 with an argument from content. The visible change from gibbous to half-lit is fairly quick, while the nearly half-lit state persists for weeks. Galileo reported this uneven rhythm correctly. If he had begun observing only in mid-December he would have missed it, and, Palmieri argued, he lacked the mathematics to reconstruct it backwards. Viktor Blåsjö replied that no advanced mathematics was needed: a half-painted ball viewed from the correct relative positions reproduces the pattern, as he demonstrated with a lamp, a measuring tape and a camera [2]. Blåsjö's demonstration establishes that fabrication was possible. It does not establish that it occurred, and his essay is openly polemical, written to support the thesis that Galileo was a weak mathematician.",
+    "The reasonable conclusion is limited. Galileo was observing Venus carefully by December 1610, understood its significance, and secured public credit; whether Castelli's letter prompted the insight or merely coincided with it cannot be decided from the documents known at present. The dispute is instructive because it turns on delivery times, the wording of a single phrase and a counterfactual about mathematical ability, not on the astronomy, which nobody questions."
+   ]
+  },
+  {
+   "heading": "Sunspots as a problem in projection",
+   "blocks": [
+    "Sunspots were seen through telescopes by several people within a few months. Thomas Harriot drew them in December 1610 but did not publish. Johannes Fabricius issued the first printed treatise in 1611, a work that Galileo did not know when he composed his own. Christoph Scheiner, a Jesuit at Ingolstadt, saw spots in March 1611 and again from October, and described them in three letters to Mark Welser of Augsburg, who published them in 1612 under the pseudonym Apelles, a device intended to keep the Jesuit order out of any controversy [3]. Galileo's claims to have seen spots in 1610 were made later, and Drake thought it significant that he had not advanced that date when priority was first contested [2].",
+    "Scheiner's interpretation was that the spots were small bodies circling close to the Sun. It was a serious hypothesis. Jupiter's satellites had just shown that unseen companions could exist, and he believed that spots did not return after passing the western edge, as marks fixed on a rotating globe should [3]. Galileo replied in letters dated 4 May, 14 August and 1 December 1612, which the Accademia dei Lincei published at Rome in 1613. The production was substantial: 1,400 copies, 38 copperplate engravings by Matthaeus Greuter based chiefly on observations from 2 June to 8 July 1612, and a total cost of 258.70 scudi, about half of it due to the plates [3]. The quantity of successive, full-disk images was itself an argument, because it let readers follow individual spots from day to day.",
+    "The drawings were made by projection. The telescope was aimed at the Sun and the image allowed to fall on paper, where the spots could be traced, a method that Galileo owed to Castelli [2, 3]. Projection removed both the danger and the subjectivity of direct viewing. The danger was real and remains so: unfiltered sunlight concentrated by a telescope can destroy retinal tissue almost at once, and no instrument should be pointed at the Sun for viewing without a certified solar filter fitted over its front aperture.",
+    "Galileo's strongest argument was geometrical. Consider a mark on a sphere of radius R at angular distance θ from the centre of the visible disk. It appears at a distance R sin θ from the centre, and its breadth in the radial direction is compressed by the factor cos θ. A flat patch at 60 degrees is therefore seen at half its true width, and at 80 degrees at only 17 per cent of it. Spots do narrow in this way as they approach the edge. Small globes would not, since a globe looks round from every side [3].",
+    "The same geometry limits the height of the spots. If a body circles at a height h above the surface, it enters the visible disk only when its projected distance from the centre falls to R.",
+    {
+     "eq": "sin θ₀ = R / (R + h)",
+     "where": "θ₀ is the angle from the centre of the disk at which a circling body crosses the visible edge, R the solar radius, h the height above the surface"
+    },
+    "Take h as one twentieth of the solar diameter, or 0.1 R, the figure that Galileo used to illustrate the sensitivity of the test [3]. Then sin θ₀ = 1/1.1 and θ₀ is 65.4 degrees. The body is in front of the disk for 130.8 degrees of its circuit instead of 180. With an apparent rotation period of 27 days, a surface mark crosses in 13.5 days and the raised body in 9.8. A discrepancy of nearly four days in a two-week transit is easily measured by eye. The observed motions were those of features on the surface or extremely close to it. Galileo inferred that the Sun rotates on its axis in about a month, and compared the spots with clouds while declining to claim that they were made of the same material [3]."
+   ]
+  },
+  {
+   "heading": "The second phase of solar research: Scheiner's Rosa Ursina",
+   "blocks": [
+    "The usual account ends with Galileo's victory. The scientific history does not. Scheiner went on observing, accepted that the spots belong to the Sun, and published his results in Rosa Ursina, printed between 1626 and 1630, which became the standard reference on the subject [3]. Two of its findings went well beyond the Letters. First, spots at different solar latitudes take different times to go round, contrary to Galileo's explicit statement that all share the same period [2]. Second, the axis of the Sun is tilted by a little more than seven degrees to the perpendicular of the Earth's orbital plane; Scheiner's figure of 7 degrees 15 minutes agrees with the value of 7.25 degrees that Richard Carrington obtained in 1863 [2, 4].",
+    "The first result is now called differential rotation. The modern surface rate is commonly expressed as a function of latitude.",
+    {
+     "eq": "ω = 14.713 - 2.396 sin² φ - 1.787 sin⁴ φ",
+     "where": "ω is the sidereal rotation rate in degrees per day and φ the solar latitude"
+    },
+    "At the equator the formula gives 360/14.713, or 24.5 days relative to the stars [4]. At 30 degrees latitude it gives 14.00 degrees per day, or 25.7 days. An observer on the orbiting Earth sees longer periods, about 26.2 and 27.7 days respectively, because the Sun must turn further to bring the same meridian round to a moving viewpoint. The difference between the two latitudes, about a day and a half in a rotation, could be found only by patient tracking of many spots over several rotations. A gas or liquid body can rotate in this way and a rigid one cannot, although that inference lay well in the future.",
+    "The tilt had an immediate cosmological use. Because the axis keeps a fixed direction in space while the Earth moves round the Sun, the paths of spots across the disk should be curved one way at one season, straight and inclined three months later, and curved the opposite way after half a year. Galileo had asserted in 1612 that the paths were parallel to the ecliptic, the plane of the Earth's orbit. In the Dialogue of 1632 he presented the seasonal curvature as one of his three principal arguments for the Earth's annual motion and claimed independent discovery. Several modern scholars, including Drake and David Wootton, have concluded that he took the phenomenon from Scheiner's book without acknowledgement [2].",
+    "As evidence for a moving Earth the argument has some force but is not conclusive. A geostatic astronomer could reproduce the appearances by giving the Sun an annual conical motion of its axis in addition to its rotation and its yearly circuit. Galileo called such a combination incongruous for a single body. Yet the Copernican Earth has just such a combination of motions, since its own axis moves conically in the slow precession of the equinoxes [2]. The appeal was to physical plausibility, and in 1632 there was no agreed physics by which plausibility could be judged."
+   ]
+  },
+  {
+   "heading": "Saturn and the limits of inference from a blurred image",
+   "blocks": [
+    "Saturn shows the opposite case, in which more observation brought less understanding. In July 1610 Galileo saw the planet as a central globe flanked by two smaller ones and announced it as a triple body. He was confident enough to state in the first sunspot letter of May 1612 that he had examined it a thousand times and that no change was to be expected. Before the end of the same year the companions had disappeared [2].",
+    "The cause was geometrical. The feature was a thin flat ring, and in 1612 the Earth passed through its plane, so that the ring was presented edge-on and vanished. Galileo asked whether Saturn had devoured his children, an allusion to the myth, and predicted that the companions would return. They did, but in another form; in 1616 he drew two half-ellipses attached to the planet. The drawing resembles a ring to anyone who already knows the answer. Galileo did not, and in the Dialogue he returned to lateral globes. The correct explanation was published by Christiaan Huygens in 1659 [2].",
+    "Two lessons follow for the reliability of early telescopic evidence. An instrument that cannot resolve a structure does not return a blank; it returns a definite but misleading picture, which the observer completes from a stock of familiar forms. In 1610, with Jupiter's moons just discovered, the natural form was a pair of satellites. Moreover, the claim that the appearance was constant had been presented as the outcome of long experience when only two years of a cycle lasting nearly thirty had been sampled. Critics who asked how telescopic images were to be validated were not all obscurantists. Some philosophers did decline to look, as Galileo complained to Kepler in August 1610, but the Jesuit mathematicians of the Collegio Romano looked, and by 1611 had repeated his principal observations [12]."
+   ]
+  },
+  {
+   "heading": "The proceedings of 1616",
+   "blocks": [
+    "The theological difficulty was old, but it became urgent when Galileo and others began to propose how Scripture should be interpreted. He argued in a letter to Castelli in 1613, and in the expanded letter to the Grand Duchess Christina of 1615, that passages implying a moving Sun were accommodated to common speech and should not be used to decide physical questions [5, 12]. Cardinal Robert Bellarmine set out the opposing position in a letter of April 1615 to Paolo Antonio Foscarini, a Carmelite who had defended the compatibility of Copernicus and the Bible. The new system might be used as a mathematical hypothesis. It could not be asserted as physical truth unless conclusively proved, in which event the scriptural passages would have to be reconsidered [5, 12]. Bellarmine doubted that any such proof would appear.",
+    "On 24 February 1616 a panel of eleven theological consultants to the Inquisition reported on two propositions. The first, that the Sun is at rest at the centre of the world, was found foolish and absurd in philosophy and formally heretical. The second, that the Earth moves as a whole and also with a daily rotation, received the same censure in philosophy and was judged at least erroneous in faith [7]. \"Philosophy\" here includes what would now be called natural science. Christopher Graney has shown from images of the manuscript that a semicolon separates the philosophical from the theological judgement in the first censure, a mark that many printed editions replaced by a comma or omitted. On his reading, the consultants were making a separate finding that the theory was scientifically untenable, and not merely deriving its absurdity from its conflict with Scripture [7].",
+    "The report was internal, and the Inquisition issued no public declaration of heresy. The public act came on 5 March from another body, the Congregation of the Index, which called the doctrine false and altogether contrary to Holy Scripture, prohibited Foscarini's book outright and suspended Copernicus's De revolutionibus until corrected [6, 7]. The decree did not name Galileo. The corrections were announced in 1620 and were limited in extent, aimed at passages that presented the Earth's motion as fact [5, 12]. In formal terms the doctrine was restricted rather than declared heretical by the Pope or by a council, a distinction that would matter to later Catholic discussion.",
+    "Galileo was dealt with privately, and two accounts of that dealing survive. A minute in the Inquisition's file, dated 26 February, states that Bellarmine warned him to abandon the opinion and that the commissary, Michelangelo Seghizzi, then ordered him in the name of the Pope not to \"hold, teach, or defend it in any way whatever, either orally or in writing\". It records that he agreed, but it does not bear his signature. A certificate that Bellarmine wrote at Galileo's request on 26 May says only that he had not been made to abjure, and that he had been told of the declaration that the doctrine was contrary to Scripture and could not be defended or held [6]. The first text forbids all discussion. The second leaves room for treating the theory as a hypothesis."
+   ]
+  },
+  {
+   "heading": "The Dialogue, the tides and the trial of 1633",
+   "blocks": [
+    "Maffeo Barberini, elected as Urban VIII in 1623, received Galileo six times and allowed him to write on the subject provided that he treated it hypothetically [12]. The resulting book, the Dialogue Concerning the Two Chief World Systems, was printed at Florence by February 1632. Its first two days are chiefly defensive: they argue that falling bodies, projectiles and birds would behave in the same way on a moving Earth as on a stationary one, because everything on the Earth shares its motion. This removed the traditional physical objections, but by the same reasoning it implied that no terrestrial experiment of that kind could reveal the motion [5].",
+    "The fourth day nevertheless offered one. Galileo held that the tides arise because the daily rotation and annual revolution add on one side of the Earth and subtract on the other. The orbital speed is about 29.8 km per second and the rotational speed at the equator about 0.47, so in his scheme each point would pass daily between roughly 29.3 and 30.3 km per second, and the seas would surge like water in a barge whose speed is altered. The theory yields one high tide a day where two are generally observed, and he had to assign the second to the dimensions of sea basins [2, 5]. It also contradicts his own principle of relativity. A reader's objection of 1633, relayed by Jean-Jacques Bouchard, made the essential point: relative to the Earth and its water, the speeds of the parts never change [2]. He dismissed as occult the lunar attraction that Kepler favoured and that proved, in Newton's hands, to be correct.",
+    "Sales of the book were stopped in the summer of 1632 and Galileo was summoned. A special commission noted that he had placed the Pope's own argument, that divine omnipotence could produce the appearances in ways beyond human reasoning, in the mouth of Simplicio, the losing speaker. More seriously, the minute of 1616 had been found in the file [2]. The central question was now disciplinary: had he violated a personal order, and had he concealed it from the officials who licensed the book?",
+    "The depositions are precise on this. On 12 April 1633 Galileo said that Bellarmine had told him the opinion might be used suppositionally but neither held nor defended, that he did not remember any order against teaching it, and that he had not mentioned the matter to the licensers because his book argued against Copernicus. The last claim was not credible. On 30 April, after rereading the work, he conceded that the arguments from sunspots and tides were put too strongly, and blamed \"vain ambition, pure ignorance, and inadvertence\". On 10 May he submitted Bellarmine's certificate. On 21 June, questioned under formal threat of torture, he denied having held the doctrine since 1616. There is no indication in the record that the threat was carried out [10].",
+    "The sentence of 22 June found him vehemently suspected of heresy, a technical category below formal heresy that required abjuration. It banned the Dialogue, imposed imprisonment at the tribunal's pleasure and required the weekly recitation of penitential psalms for three years. The court treated the certificate as aggravating the offence, since it showed that he knew the doctrine had been declared contrary to Scripture, and it described the licence as \"artfully and cunningly extorted\". Seven of the ten cardinals named as judges signed [11]. Whether the three missing signatures indicate dissent or simple absence is not stated in the document. Imprisonment was at once commuted to confinement, first at Siena and from December 1633 at Galileo's villa at Arcetri [5]."
+   ]
+  },
+  {
+   "heading": "Evidence, interpretation and the long aftermath",
+   "blocks": [
+    "Three debates remain active. The first concerns the minute of 26 February 1616. Suspicion that it was forged goes back to the nineteenth century. Thomas Mayer, comparing seven texts, rejects forgery and concludes that Galileo probably did receive the order in its strictest form, while warning that certainty is unattainable [9]. Maurice Finocchiaro separates three questions, whether the document is authentic, whether it is accurate and whether the order was legally valid. He observes that the Pope had authorised a formal injunction only if Galileo refused Bellarmine's warning, that no refusal is recorded, that the order went beyond the Pope's instructions, and that Bellarmine's report of 3 March does not mention it. A genuine document may thus record an irregular act [8].",
+    "The second debate concerns motive. In 1983 Pietro Redondi argued that the charge of Copernicanism was a screen for a graver accusation, that Galileo's atomism endangered the doctrine of the Eucharist. Most specialists have rejected the thesis for lack of direct documentary support [5, 12]. More widely accepted are contextual explanations: the pressure on Urban VIII during the Thirty Years War, the fragility of patronage, and the Pope's sense of having been deceived. These explain the timing and severity of the case. They do not displace the documentary fact that the sentence itself names the doctrine of the Earth's motion as the offending opinion [5, 11].",
+    "The third debate is scientific, and concerns whether opponents of Copernicus had reasonable grounds. Graney emphasises the problem of star sizes. Observers, with or without telescopes, saw stars as small disks. If the annual shift of a star, its parallax, was too small to detect, then the star was very distant, and its apparent disk implied an enormous body. The scale is easily estimated. For a star of angular diameter δ and annual parallax p, the real diameter is δ/p times the distance from the Earth to the Sun. If both were one arcminute, the star would be as wide as the radius of the Earth's orbit, over 100 times the diameter of the Sun, and any smaller parallax would make it larger. Copernicans sometimes appealed to divine omnipotence in reply. The disks were later shown to be optical artefacts, but this was not known in 1616 [7]. Blåsjö objects that it is wrong to conclude that science then favoured a stationary Earth, because the strongest contemporary case for Copernicus was Kepler's, based on physical causes and planetary latitudes, and Galileo hardly used it [2].",
+    "Taken together, these studies support a layered verdict. By 1613 the Ptolemaic order of the planets had been refuted by observation. The motion of the Earth had not been demonstrated, and the demonstrations that Galileo himself valued most were defective. That does not vindicate the prohibition, since a contested scientific question was closed by authority on textual grounds, but it does explain how informed people could disagree. The restrictions ended slowly: the general ban on books teaching the Earth's motion was dropped from the Index in 1758, a dispute over Giuseppe Settele's textbook in 1820 was resolved in the author's favour, and the works of Copernicus and Galileo disappeared from the edition of 1835. A papal commission formed in 1981 reported in 1992, when John Paul II publicly acknowledged the error of the theologians [5, 12]. Galileo had died at Arcetri in January 1642. By then the design of his telescope was obsolescent, and the next generation of planetary discoveries would be made with a different arrangement of lenses."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Phase angle",
+   "def": "The angle at a planet between the direction to the Sun and the direction to the observer, which determines how much of the visible disk is lit."
+  },
+  {
+   "term": "Dichotomy",
+   "def": "The moment at which exactly half of the visible disk of a planet or moon is illuminated, corresponding to a phase angle of 90 degrees."
+  },
+  {
+   "term": "Geo-heliocentric system",
+   "def": "An arrangement, such as Tycho Brahe's, in which the planets circle the Sun while the Sun circles a stationary Earth."
+  },
+  {
+   "term": "Foreshortening",
+   "def": "The apparent compression of a surface feature in the direction in which the surface slopes away from the observer."
+  },
+  {
+   "term": "Differential rotation",
+   "def": "Rotation in which different latitudes of a fluid body turn at different angular rates, as on the Sun."
+  },
+  {
+   "term": "Synodic period",
+   "def": "The time between successive returns of a body to the same position relative to the Sun as seen from the Earth."
+  },
+  {
+   "term": "Special injunction",
+   "def": "In the 1616 file, a formal personal order forbidding Galileo to hold, teach or defend the Earth's motion in any way, distinct from Bellarmine's milder warning."
+  },
+  {
+   "term": "Vehement suspicion of heresy",
+   "def": "An inquisitorial category of guilt short of formal heresy, which required the accused to abjure the suspected opinion."
+  },
+  {
+   "term": "Abjuration",
+   "def": "A formal, sworn renunciation of an opinion before an ecclesiastical court."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why does a gibbous (more than half-lit) Venus refute a Ptolemaic model in which Venus always lies between the Earth and the Sun?",
+   "a": "In that model the phase angle always exceeds 90 degrees, so less than half the disk could ever be lit",
+   "wrong": [
+    "In that model Venus would keep a constant apparent diameter",
+    "In that model Venus would shine by its own light and show no phases",
+    "In that model Venus would always be more than half lit"
+   ],
+   "why": "An epicycle lying between the Earth and the Sun is inside the circle whose diameter is the Earth-Sun line, and from any point inside that circle the line subtends more than 90 degrees."
+  },
+  {
+   "q": "Which rival system was left untouched by the phases of Venus?",
+   "a": "Tycho Brahe's, because it gives the same relative positions of Sun, Earth and planets as Copernicus's",
+   "wrong": [
+    "Ptolemy's with Venus permanently above the Sun",
+    "Ptolemy's with Venus permanently below the Sun",
+    "None, since the phases proved that the Earth moves"
+   ],
+   "why": "The Tychonic and Copernican systems differ only in the choice of the body at rest, so planetary phases and sizes are identical in both."
+  },
+  {
+   "q": "A body circles the Sun at a height of one tenth of the solar radius. Compared with a surface spot of the same period, how does its passage across the disk differ?",
+   "a": "It is shorter, because the body is in front of the disk for about 131 degrees of its circuit instead of 180",
+   "wrong": [
+    "It is longer, because the body has a larger circle to travel",
+    "It is the same, because the period is the same",
+    "It is shorter, because the body is in front of the disk for about 90 degrees"
+   ],
+   "why": "The body crosses the edge where sin θ = 1/1.1, or 65.4 degrees from the centre on each side, giving 130.8 degrees in all."
+  },
+  {
+   "q": "What is the essential discrepancy between the Inquisition's minute of 26 February 1616 and Bellarmine's certificate of 26 May?",
+   "a": "The minute forbids teaching or treating the doctrine in any way, while the certificate says only that it may not be held or defended",
+   "wrong": [
+    "The minute records an abjuration, while the certificate records a prison sentence",
+    "The minute permits hypothetical discussion, while the certificate forbids it",
+    "The minute names Copernicus, while the certificate names only Kepler"
+   ],
+   "why": "The stricter wording made the Dialogue a violation of a personal order; the milder wording left room to argue that hypothetical discussion was allowed."
+  }
+ ],
+ "discussion": [
+  "If two theories are observationally equivalent at a given time, what kinds of argument may legitimately be used to choose between them, and how well did Galileo and Kepler use them?",
+  "Is it useful to judge the consultants of 1616 by whether their scientific assessment was reasonable for its date, or does that question distract from the use of authority to close an inquiry?",
+  "How should historians weigh a circumstantial case, such as the one concerning Castelli's letter, when the surviving documents permit more than one reading?"
+ ],
+ "sources": [
+  {
+   "title": "Venus Fact Sheet",
+   "publisher": "NASA Space Science Data Coordinated Archive",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html"
+  },
+  {
+   "title": "Galileo, Ignoramus: Mathematics versus Philosophy in the Scientific Revolution (V. Blåsjö, 2021)",
+   "publisher": "arXiv",
+   "url": "https://arxiv.org/pdf/2102.06595"
+  },
+  {
+   "title": "Letters on Sunspots",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Letters_on_Sunspots"
+  },
+  {
+   "title": "Solar rotation",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Solar_rotation"
+  },
+  {
+   "title": "Galileo Galilei",
+   "publisher": "Stanford Encyclopedia of Philosophy",
+   "url": "https://plato.stanford.edu/entries/galileo/"
+  },
+  {
+   "title": "Galileo Trial: 1616 Documents",
+   "publisher": "SHiPS Resource Center",
+   "url": "https://shipseducation.net/galileotrial/library/1616docs.htm"
+  },
+  {
+   "title": "The Inquisition's Semicolon: Punctuation, Translation, and Science in the 1616 Condemnation of the Copernican System (C. M. Graney, 2014)",
+   "publisher": "arXiv",
+   "url": "https://arxiv.org/abs/1402.6168"
+  },
+  {
+   "title": "Galileo's First Confrontation with the Inquisition (1616): Four Orders and Three Issues (M. A. Finocchiaro, 2016)",
+   "publisher": "Galilaeana; University of Nevada, Las Vegas repository",
+   "url": "https://oasis.library.unlv.edu/philosophy_fac_articles/40"
+  },
+  {
+   "title": "The Roman Inquisition's Precept to Galileo (1616) (T. F. Mayer, 2010)",
+   "publisher": "The British Journal for the History of Science",
+   "url": "https://www.cambridge.org/core/journals/british-journal-for-the-history-of-science/article/roman-inquisitions-precept-to-galileo-1616/056497F7D37EDF0BE8096DA87AE73B11"
+  },
+  {
+   "title": "Galileo's Depositions (1633)",
+   "publisher": "Famous Trials, UMKC School of Law",
+   "url": "https://famous-trials.com/galileotrial/1006-depositions"
+  },
+  {
+   "title": "Papal Condemnation (Sentence) of Galileo, June 22, 1633",
+   "publisher": "Famous Trials, UMKC School of Law",
+   "url": "https://famous-trials.com/galileotrial/1012-condemnation"
+  },
+  {
+   "title": "Galileo affair",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Galileo_affair"
+  }
+ ]
+}
