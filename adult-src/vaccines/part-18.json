@@ -1,0 +1,313 @@
+{
+ "n": 18,
+ "title": "Messenger RNA as a Vaccine Platform: Chemistry, Delivery, Antigen Design and the Trials of 2020",
+ "when": "1990s – 2021",
+ "abstract": "Two messenger RNA vaccines were authorised within a year of the publication of the coronavirus genome, although no product of the kind had been licensed before. This chapter asks how much of that speed was new. It treats the vaccine as the product of three separate lines of work: the chemistry that made synthetic RNA tolerable to cells, the lipid particles that carried it across membranes, and the structural biology that fixed the viral protein in a useful shape. It then examines the trials, with attention to what an efficacy of 95 per cent does and does not mean, and the finance that allowed manufacture before results were known. The final sections consider unequal supply, estimates of deaths averted that differ several-fold, and disputes over credit. The central finding is that the year 2020 was short because the preceding decades had been long, and because governments agreed to bear most of the financial risk.",
+ "sections": [
+  {
+   "heading": "An unstable molecule as a medicine",
+   "blocks": [
+    "Messenger RNA (mRNA) is the working copy of a gene. It is transcribed from DNA in the nucleus, exported to the cytoplasm and read by ribosomes, which assemble the corresponding protein. Cells control their protein output partly by destroying these copies quickly, and RNA-degrading enzymes are abundant inside and outside the body. To a pharmacologist this looks like a poor starting point for a drug. It also has an attraction, since a molecule that gives instructions and then disappears acts for a limited time, stays in the cytoplasm, and has no route by which it would ordinarily alter the genome. An mRNA vaccine supplies the message for one protein of a pathogen. The recipient's cells make the protein for a few days and the immune system responds to it [1].",
+    "The idea is older than is often supposed. In 1989 designed mRNA was carried into cultured cells in a lipid particle. In 1990 RNA made in the laboratory and injected into the muscle of mice was shown to direct production of the encoded proteins, and in 1993 mRNA for a viral antigen, enclosed in liposomes, raised a T cell response in mice. The first human trial, reported in 2001, used a patient's own dendritic cells loaded with mRNA for a tumour antigen, and the first trial against an infectious agent, rabies, began in 2013 [1]. For most of this period oncology rather than infectious disease provided the motive and much of the money. Conventional vaccines for most common infections were cheap and good, whereas for cancer there was little to displace.",
+    "Three obstacles recurred. Synthetic mRNA provoked inflammation, it did not enter cells efficiently, and too little protein was made from it. They can be related by a simple kinetic expression.",
+    {
+     "eq": "P = kₜ × M₀ / λ",
+     "where": "P is the total protein made, kₜ the rate at which each intact mRNA molecule is translated, M₀ the number of molecules that reach the cytoplasm, and λ the rate constant of mRNA decay"
+    },
+    "Progress came from work on every term. Chemical modification of the RNA raised the rate of translation. Better sequences, caps, tails and purification slowed decay and also helped translation. Lipid carriers increased the number of molecules delivered. No one group solved the whole problem, which bears on the later disputes over credit.",
+    "The scale of the quantities is worth noting. If the spike message is taken as about 4,200 nucleotides long, with an average mass of about 330 daltons each, one molecule weighs about 1.4 million daltons. A dose of 30 micrograms then contains roughly 13 million million molecules. A dose small enough to be invisible is thus still a very large number of instructions, and even if only a small percentage of them escape into the cytoplasm, as reviews of the delivery systems suggest [4], many cells receive a usable copy."
+   ]
+  },
+  {
+   "heading": "Modified nucleosides and the innate alarm",
+   "blocks": [
+    "Cells carry receptors that recognise RNA in places or forms that suggest infection. In the 1990s and early 2000s laboratory-made mRNA was known to set them off, and many groups regarded the resulting inflammation as either a nuisance or, for vaccines, a possible advantage. Katalin Karikó, a Hungarian biochemist at the University of Pennsylvania, wanted to use mRNA to supply therapeutic proteins, for which inflammation was plainly harmful. She had begun to propose such work in 1990, had seen repeated applications rejected, and was demoted in 1995 [6]. Her collaboration with the immunologist Drew Weissman joined her expertise in making RNA to his in dendritic cells.",
+    "Their paper of 2005, written with Michael Buckstein and Houping Ni, began from a comparison. Bacterial RNA and mitochondrial RNA strongly activated dendritic cells, whereas total RNA from mammalian cells, in which many nucleosides are chemically modified, did not. They then made RNA containing individual modified nucleosides and tested it. Unmodified RNA stimulated the Toll-like receptors 3, 7 and 8. The presence of modified forms such as 5-methylcytidine or pseudouridine removed the effect, and dendritic cells exposed to the modified RNA produced far fewer inflammatory signals [2]. Pseudouridine is an isomer of uridine in which the base is attached to the sugar through a carbon atom rather than a nitrogen atom. It pairs with adenosine as uridine does, so the coded protein is unchanged.",
+    "A second result proved as important. In 2010 a group including Karikó and Weissman showed why pseudouridine also increased output. Ordinary uridine-containing transcripts activated an enzyme, protein kinase R, that shuts down protein synthesis as a defence against viruses. RNA containing pseudouridine activated it less, and in cells lacking the enzyme the two kinds of RNA were translated equally well [3]. The modification therefore worked largely by not triggering a brake. The vaccines authorised in 2020 used a related nucleoside, N1-methylpseudouridine, in place of uridine throughout [1].",
+    "Whether this chemistry was indispensable has been a matter of argument. The nearest thing to a natural experiment is the vaccine developed by the German firm CureVac, which used unmodified RNA. In a trial with nearly 40,000 participants its efficacy against symptomatic disease was 48 per cent, with 83 cases among 12,851 vaccinated people in the main analysis and 145 among 12,211 given placebo [9]. It would be easy to conclude that modification accounted for the difference between 48 and 95 per cent. The comparison is confounded in at least two ways. The dose was 12 micrograms, against 30 and 100 for the two successful products, and the investigators conceded that it might have been too low. In addition, only 3 per cent of sequenced cases were caused by the original lineage, against which the other vaccines had been tested [9]. The two explanations are connected, because the inflammatory reaction to unmodified RNA is one of the things that limits the dose that people will tolerate. The most that can be said is that modification widened the interval between a dose that is effective and one that is unpleasant."
+   ]
+  },
+  {
+   "heading": "The particle",
+   "blocks": [
+    "A large molecule with a strong negative charge will not pass through a lipid membrane unaided. The carrier that solved this problem, the lipid nanoparticle, came mainly from work on a different kind of RNA. In the 2000s several companies and academic groups were trying to deliver small interfering RNA, which silences genes, to the liver. Permanently positively charged lipids bound the RNA well but were toxic. The advance was a family of ionisable lipids, which carry a positive charge at the acid pH at which the particle is assembled and are nearly neutral at the pH of blood. Successive members of the family were screened, and one known as MC3 became a key component of Onpattro, approved in the United States in 2018 as the first drug based on small interfering RNA [4]. The Vancouver group associated with Pieter Cullis was prominent among those involved, along with several firms that shared staff, licences and lawsuits.",
+    "The particles used in the vaccines of 2020 have four lipid components. The ionisable lipid, a proprietary compound in each case, binds the RNA and later helps to release it. A phospholipid and cholesterol give structure. A lipid attached to polyethylene glycol limits aggregation and controls size. The particle is taken into the cell in an endosome, a membrane-bound compartment that becomes acid. The ionisable lipid regains its positive charge there, interacts with the negatively charged lipids of the endosomal membrane and disrupts it, so that some RNA escapes. Only a small part does so, and this step remains the main inefficiency of the whole system [4].",
+    "Manufacture follows from the chemistry. RNA is copied from a DNA template by an enzyme in a cell-free reaction, purified, and mixed rapidly with lipids dissolved in alcohol, whereupon particles form by themselves within a fraction of a second. The mixing is performed in small devices that do not scale up easily, and Pfizer met demand by running about 100 of them side by side. The time needed for a production batch of its vaccine fell from 110 days to about 60 [1]. No virus or living cell culture is needed for the RNA itself, and a change of antigen requires a new template and little else. This is what the word platform means in practice.",
+    "The same chemistry imposed a cost. The Pfizer-BioNTech product at first required storage between minus 80 and minus 60 degrees Celsius, while Moderna's could be kept in an ordinary medical freezer and for up to 30 days in a refrigerator [1]. The difference reflected formulation and the amount of stability testing completed as much as any deep principle, and the requirements were relaxed as data accumulated [4]. In 2021, however, they decided where the vaccines could be used, and favoured places with hospitals, reliable electricity and money."
+   ]
+  },
+  {
+   "heading": "Fixing the shape of the spike",
+   "blocks": [
+    "The third line of work concerned what the message should encode. Coronaviruses enter cells by means of the spike, a protein that is metastable. It is held in a prefusion form and collapses into a more stable postfusion form as it drives the viral and cellular membranes together. The antibodies that best prevent infection mostly recognise the first form. A protein made outside the virus tends to adopt the second.",
+    "The principle had been learned from respiratory syncytial virus (RSV). Barney Graham, a virologist who had studied it since 1985 and moved to the Vaccine Research Center of the National Institutes of Health (NIH) in 2000, began in 2008 to work with the structural biologist Jason McLellan on its fusion protein. They determined the prefusion structure and found substitutions that held the protein in that form, publishing in 2013. The same approach was then applied to coronaviruses, at a time when the Middle East respiratory syndrome had renewed interest in them. About three years of work on the spike of that virus failed. The group turned to a coronavirus that causes common colds, HKU1, and with Andrew Ward's laboratory at the Scripps Research Institute solved its spike structure in 2016. In 2017 they reported that two prolines placed at the top of the central helix stabilised the prefusion form [5].",
+    "The importance of this result lay in its generality. The change could be transferred between coronavirus spikes by aligning their sequences, so that when the genome of a new member of the family was published on 11 January 2020 [13] the modification could be specified without any new experiment. It was included in all of the COVID-19 vaccines later authorised in the United States [5]. It was not universal. The vaccine from Oxford and AstraZeneca encoded a spike without the two prolines and was nevertheless effective, so that stabilisation is better regarded as an improvement than as a precondition.",
+    "Two observations follow. First, the relevant basic research was paid for largely by governments and concerned diseases that offered little commercial return. Second, preparedness took the form of knowledge about a family of viruses. Nobody had predicted the particular virus, but the features it shared with its relatives had been studied."
+   ]
+  },
+  {
+   "heading": "What the trials measured",
+   "blocks": [
+    "The pivotal trials were event-driven. Volunteers were assigned at random to vaccine or placebo, neither they nor the investigators knowing which, and the analysis was triggered when a stated number of confirmed cases had occurred. Vaccine efficacy is the proportional reduction in risk.",
+    {
+     "eq": "VE = 1 − (cᵥ / nᵥ) / (cₚ / nₚ)",
+     "where": "cᵥ and cₚ are the numbers of cases in the vaccine and placebo groups, and nᵥ and nₚ the numbers of people at risk, or their person-time"
+    },
+    "In the Pfizer-BioNTech trial 43,548 people were randomised. Among those without evidence of earlier infection there were 8 cases in the vaccine group and 162 in the placebo group from seven days after the second dose. The groups were almost equal in size, so the ratio of risks is about 8/162, or 0.049, and the efficacy 95 per cent, with a credible interval from 90.3 to 97.6 [7]. In the Moderna trial, of 30,420 people, the figures were 11 and 185 cases and 94.1 per cent, and all 30 severe cases were in the placebo group [8].",
+    {
+     "table": {
+      "caption": "Table 1. Three phase 3 trials of mRNA vaccines against COVID-19 [7, 8, 9]",
+      "head": [
+       "Feature",
+       "Pfizer-BioNTech",
+       "Moderna",
+       "CureVac"
+      ],
+      "rows": [
+       [
+        "RNA per dose, micrograms",
+        "30",
+        "100",
+        "12"
+       ],
+       [
+        "Uridine replaced by modified nucleoside",
+        "Yes",
+        "Yes",
+        "No"
+       ],
+       [
+        "Interval between doses, days",
+        "21",
+        "28",
+        "28"
+       ],
+       [
+        "Participants randomised",
+        "43,548",
+        "30,420",
+        "39,680"
+       ],
+       [
+        "Cases, vaccine group",
+        "8",
+        "11",
+        "83"
+       ],
+       [
+        "Cases, placebo group",
+        "162",
+        "185",
+        "145"
+       ],
+       [
+        "Efficacy against symptomatic disease, per cent",
+        "95.0",
+        "94.1",
+        "48.2"
+       ],
+       [
+        "Published interval, per cent",
+        "90.3–97.6",
+        "89.3–96.8",
+        "31.0–61.4"
+       ]
+      ]
+     }
+    },
+    "The figure of 95 per cent has been misread in opposite directions. It does not mean that 5 per cent of vaccinated people fell ill. In the Pfizer-BioNTech analysis there were some 36,500 participants, or about 18,260 in each group. The risk over the period of observation was therefore about 0.04 per cent with vaccine and 0.89 per cent with placebo. Some critics accordingly emphasised the absolute reduction of about 0.84 percentage points, which corresponds to one case prevented for each 119 people vaccinated. This number is correct but describes only two months or so of a particular epidemic. Absolute reduction rises with the length of follow-up and the amount of infection in circulation, while the relative measure is more nearly a property of the vaccine and the virus. A public health authority needs both.",
+    "The authors were explicit about what they could not say. About half of the participants had been followed for two months after the second dose. The trial had not yet assessed infection without symptoms, was too small to detect rare adverse events reliably, and could not keep its placebo group for the planned two years once an effective vaccine was available [7]. The last point had lasting consequences. Knowledge of duration and of protection against transmission had to come from observational studies, with all their problems of confounding. A systematic review of such studies, covering the period before the omicron variant, found that average effectiveness against infection fell by about 21 percentage points between one and six months after full vaccination, while effectiveness against severe disease fell by about 10 points and mostly remained above 70 per cent [14]. The initial expectation in some quarters that vaccination would end transmission was not something the trials had tested.",
+    "Common reactions were frequent and usually brief. After the second dose of the Moderna vaccine 79 per cent of recipients reported a systemic reaction, against 37 per cent after placebo, and severe systemic reactions rose from 2.9 per cent after the first dose to 15.8 per cent after the second [8]. The high rate in the placebo group is a reminder of how often tiredness and headache occur without any vaccine."
+   ]
+  },
+  {
+   "heading": "Compressing the calendar",
+   "blocks": [
+    "Vaccine development had usually taken 10 to 15 years. The time from publication of the genome on 11 January to the first authorisation, by the British regulator on 2 December 2020, was 326 days [13]. The interval was not shortened by omitting phases. It was shortened by carrying them out in parallel, and that was a financial decision as much as a scientific one. In ordinary development a company avoids spending on the next stage until the last has succeeded, because most candidates fail. One analysis found that between 2006 and 2015 only 16 per cent of vaccines entering phase 1 went on to succeed in phase 3 [13].",
+    "The logic of the public programmes can be expressed as a problem in probability. If each candidate has a chance p of success, independently of the others, then backing several raises the chance that at least one will work.",
+    {
+     "eq": "P(at least one success) = 1 − (1 − p)ᵏ",
+     "where": "p is the probability that a single candidate succeeds and k the number of candidates supported"
+    },
+    "With p at 0.16 and six candidates, the result is about 65 per cent. At the more pessimistic 10 per cent that the Coalition for Epidemic Preparedness Innovations (CEPI) had in mind for 2020, it is 47 per cent. The candidates were not truly independent, since almost all used the same antigen, so a failure of the spike as a target would have sunk them together. The use of several technologies reduced other shared risks. When losses from the epidemic were measured in thousands of lives a day, paying to build factories for vaccines that might fail was reasonable. It would not have been reasonable for a private firm that bore the cost and received only a fraction of the benefit.",
+    "Regulators also changed their practice. The British and European agencies accepted data in instalments while trials were in progress, in what is called rolling review, so that assessment overlapped with collection [13]. High rates of infection also made the trials quick, because the required number of cases accumulated in weeks. An event-driven trial of the same size in a period of low transmission could have taken years. The speed of 2020 was therefore partly a consequence of the severity of the emergency and may not be repeated in other circumstances.",
+    "The scale of public expenditure has been reconstructed by a group led by Hussain Lalani. The American government had spent at least 337 million dollars on directly relevant research between 1985 and 2019, a figure the authors consider a substantial underestimate. From January 2020 to March 2022 it spent a further 31.6 billion, of which 29.2 billion was for the advance purchase of about 2 billion doses [10]. Identified research before the pandemic thus amounted to about 1 per cent of the total. The average price implied is about 15 dollars a dose, against estimated manufacturing costs of 1 to 3 dollars [10]. How the difference should be divided between a return for risk, a payment for speed and a rent on publicly funded knowledge is a question that the figures cannot settle."
+   ]
+  },
+  {
+   "heading": "Distribution and the count of lives",
+   "blocks": [
+    "By 8 December 2021, one year after the British programme began, 38 per cent of the world's population had received a full course. The average conceals the distribution, which was 69 per cent in high-income countries and under 4 per cent in low-income countries [11]. The COVAX scheme had been intended to provide enough for at least 20 per cent of the people of poorer participating countries in 2021, and 41 of them fell short of it [11]. Advance purchase agreements concluded by rich governments, export restrictions and limited production all worked against it. The poorest countries also had younger populations and in many cases less capacity to deliver vaccines, so that supply was the principal but not the only constraint.",
+    "The best-known estimate of the effect was published by Oliver Watson and colleagues at Imperial College London. They fitted a model of transmission to deaths in 185 countries and territories, excluding China, and then ran it without vaccination. The difference in the first year was 14.4 million deaths if the model was fitted to officially reported COVID-19 deaths, and 19.8 million if it was fitted to excess mortality. Of the latter, 79 per cent came from the direct protection of vaccinated people. Had every country reached the 40 per cent coverage that the World Health Organization had set as a target, a further 599,300 deaths would have been averted [11]. That is only 3 per cent of the world total, but for the low-income countries it would have more than doubled the number of lives saved. An aggregate measure of success can thus coexist with a serious failure of distribution, because the countries that were served last contributed little to the aggregate.",
+    "In 2025 John Ioannidis and co-authors published a much lower figure, 2.5 million deaths averted from the start of vaccination to October 2024, with a range from 1.4 to 4.0 million in sensitivity analyses. That is about one death averted for every 5,400 doses. Some 90 per cent of the benefit was among people aged 60 and over [12]."
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "Two serious estimates that differ by a factor of six or more call for explanation. They do not disagree that the vaccines saved lives on a large scale. They ask different counterfactual questions with different inputs. The Imperial model is dynamic. Without vaccines, infection spreads through the population according to the transmission rates inferred from the data, large waves occur in 2021, and indirect protection is counted. The authors acknowledge that in such a world people and governments might have changed their behaviour, which the model does not represent, and that estimates of excess mortality in countries with poor registration are themselves the products of models [11]. The later study is closer to an accounting exercise. It multiplies populations by assumed infection fatality rates and effectiveness, and its authors describe it as more conservative than earlier work [12]. The result depends strongly on the assumed fatality rates and on how many people are taken to have been infected before they were vaccinated. Expressed as a rate, the higher estimate implies an average of about 54,000 deaths averted a day in 2021, and the lower about 1,800 a day over nearly four years. Even the lower rate would have justified large payments to bring manufacture forward by a month. The policy conclusion about speed is therefore less sensitive to the dispute than the headline figures suggest. A reader should also note that the first method is likely to overstate deaths if people would have protected themselves in the absence of a vaccine, and that the second is likely to understate them if its fatality or effectiveness values are too low. The width of the intervals published with each figure reflects uncertainty within a model, not the larger uncertainty about which model is right.",
+    "The interpretation of age is less disputed. Both approaches imply that the benefit was concentrated in older people. This has supported the view that programmes for the young should have been judged separately, on their own balance of benefit and harm, and it is one reason why national policies on boosters for children and young adults diverged after 2021.",
+    "A second debate concerns credit. The Nobel Prize in Physiology or Medicine for 2023 went to Karikó and Weissman for nucleoside modification [6]. The choice was widely welcomed, but any award limited to three people was bound to simplify a history in which the first expression of injected mRNA, the ionisable lipids, the enzymatic methods for capping and purification and the stabilised spike all came from different laboratories. The prominence of Karikó's career in public accounts also invites two different morals. One is that a determined individual was vindicated. The other, less comfortable, is that the ordinary system of grant review failed for more than a decade to identify a line of work that later proved valuable. It is hard to decide between them, because the proposals that were rejected and rightly forgotten are not available for comparison.",
+    "A third concerns ownership. The University of Pennsylvania had sold the licence to the modified nucleoside patents to a small laboratory supply company, from which BioNTech and Moderna later obtained rights. When the investors who had founded Moderna first approached Karikó, the licence had already gone [6]. The study of public investment identified 34 NIH grants directly related to the four key technologies, and drew the conclusion that the public, having paid for much of the research and assumed much of the risk, had obtained few conditions on price or access in return [10]. Defenders of the arrangement answer that without large private investment in the 2010s, made when no mRNA product had ever been licensed, there would have been no companies capable of using the public knowledge. Both statements can be true.",
+    "Finally there is the question of what was demonstrated. The successes of 2020 established that the platform works for an acute respiratory virus with an accessible surface protein against which natural infection already induces immunity. They did not show that it would work equally well where the difficulty lies in the biology of the target, as with HIV, tuberculosis or malaria. A faster way of making a vaccine shortens the time needed to test an idea. It does not supply the idea."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Messenger RNA (mRNA)",
+   "def": "A single-stranded nucleic acid that carries the coding sequence of a gene to ribosomes, where it directs the synthesis of a protein."
+  },
+  {
+   "term": "Pseudouridine",
+   "def": "A naturally occurring isomer of uridine whose presence in synthetic RNA reduces recognition by innate immune sensors."
+  },
+  {
+   "term": "Toll-like receptor",
+   "def": "One of a family of innate immune receptors that detect molecular features typical of microbes, including certain forms of RNA."
+  },
+  {
+   "term": "Ionisable lipid",
+   "def": "A lipid that is positively charged in acid conditions and nearly neutral at the pH of blood, used to bind RNA and release it from endosomes."
+  },
+  {
+   "term": "Prefusion conformation",
+   "def": "The metastable shape of a viral fusion protein before it drives the merger of viral and cellular membranes."
+  },
+  {
+   "term": "Event-driven trial",
+   "def": "A trial whose main analysis takes place when a predetermined number of outcome events has occurred, rather than after a fixed time."
+  },
+  {
+   "term": "Vaccine efficacy",
+   "def": "The proportional reduction in the risk of a defined outcome among vaccinated participants compared with controls in a trial."
+  },
+  {
+   "term": "Rolling review",
+   "def": "A procedure in which a regulator assesses parts of an application as they become available instead of waiting for the complete dossier."
+  },
+  {
+   "term": "Counterfactual",
+   "def": "A modelled or reasoned account of what would have happened had an intervention not taken place."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why does mRNA containing pseudouridine produce more protein in cells than unmodified mRNA?",
+   "a": "It activates protein kinase R less, so translation is not shut down",
+   "wrong": [
+    "It is copied into DNA and stored in the nucleus",
+    "It encodes a shorter protein that is quicker to make",
+    "It increases the number of ribosomes in the cell"
+   ],
+   "why": "The 2010 study found equal translation of both RNAs in cells lacking protein kinase R, which identifies the enzyme as the main cause of the difference."
+  },
+  {
+   "q": "Why is the comparison between the CureVac vaccine and the other two not a clean test of nucleoside modification?",
+   "a": "The dose was lower and the circulating variants were different",
+   "wrong": [
+    "The CureVac trial had no placebo group",
+    "The CureVac vaccine did not contain mRNA",
+    "The CureVac trial enrolled only a few hundred people"
+   ],
+   "why": "The product used 12 micrograms per dose, and only 3 per cent of its sequenced cases were caused by the original lineage."
+  },
+  {
+   "q": "A trial finds 8 cases among about 18,260 vaccinated people and 162 among a similar number given placebo. Which statement is correct?",
+   "a": "Relative risk fell by about 95 per cent and absolute risk by about 0.84 percentage points",
+   "wrong": [
+    "About 5 per cent of the vaccinated people fell ill",
+    "Absolute risk fell by 95 percentage points",
+    "The vaccine prevented all severe disease for life"
+   ],
+   "why": "The risks are about 0.04 and 0.89 per cent, so the ratio is about 0.05 and the difference about 0.84 points."
+  },
+  {
+   "q": "What chiefly explains the difference between estimates of about 20 million and about 2.5 million deaths averted?",
+   "a": "Different counterfactual assumptions and methods, including fatality rates and how the epidemic would have spread",
+   "wrong": [
+    "One study counted only children",
+    "One study concluded that the vaccines had no effect",
+    "A simple arithmetical error in the earlier study"
+   ],
+   "why": "The first is a dynamic transmission model fitted to mortality, while the second applies assumed fatality and effectiveness values and covers a different period."
+  }
+ ],
+ "discussion": [
+  "Should public funding of basic research carry conditions on the price or supply of products that later depend on it, and how might such conditions affect private investment?",
+  "Placebo groups in the 2020 trials were offered vaccine once efficacy was shown. What was gained and what was lost by that decision?",
+  "If estimates of lives saved differ several-fold, how should they be presented to the public without either false precision or false doubt?"
+ ],
+ "sources": [
+  {
+   "title": "mRNA vaccine",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/MRNA_vaccine"
+  },
+  {
+   "title": "Suppression of RNA recognition by Toll-like receptors: the impact of nucleoside modification and the evolutionary origin of RNA (Karikó et al., 2005; abstract)",
+   "publisher": "Immunity, via PubMed",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16111635/"
+  },
+  {
+   "title": "Incorporation of pseudouridine into mRNA enhances translation by diminishing PKR activation (Anderson et al., 2010; abstract)",
+   "publisher": "Nucleic Acids Research, via PubMed",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20457754/"
+  },
+  {
+   "title": "Lipid nanoparticles for mRNA delivery (Hou et al., 2021)",
+   "publisher": "Nature Reviews Materials, via PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8353930/"
+  },
+  {
+   "title": "Barney S. Graham",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Barney_S._Graham"
+  },
+  {
+   "title": "Katalin Karikó",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Katalin_Karik%C3%B3"
+  },
+  {
+   "title": "Safety and Efficacy of the BNT162b2 mRNA Covid-19 Vaccine (Polack et al., 2020)",
+   "publisher": "New England Journal of Medicine, via PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7745181/"
+  },
+  {
+   "title": "Efficacy and Safety of the mRNA-1273 SARS-CoV-2 Vaccine (Baden et al., 2021)",
+   "publisher": "New England Journal of Medicine, via PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7787219/"
+  },
+  {
+   "title": "Efficacy and safety of the CVnCoV SARS-CoV-2 mRNA vaccine candidate (HERALD trial, 2022)",
+   "publisher": "The Lancet Infectious Diseases, via PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8610426/"
+  },
+  {
+   "title": "US public investment in development of mRNA covid-19 vaccines: retrospective cohort study (Lalani et al., 2023)",
+   "publisher": "BMJ, via PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9975718/"
+  },
+  {
+   "title": "Global impact of the first year of COVID-19 vaccination: a mathematical modelling study (Watson et al., 2022)",
+   "publisher": "The Lancet Infectious Diseases, via PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9225255/"
+  },
+  {
+   "title": "Global Estimates of Lives and Life-Years Saved by COVID-19 Vaccination During 2020-2024 (Ioannidis et al., 2025; abstract)",
+   "publisher": "JAMA Health Forum, via PubMed",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40711778/"
+  },
+  {
+   "title": "History of COVID-19 vaccine development",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_COVID-19_vaccine_development"
+  },
+  {
+   "title": "Duration of effectiveness of vaccines against SARS-CoV-2 infection and COVID-19 disease: systematic review and meta-regression (Feikin et al., 2022)",
+   "publisher": "The Lancet, via PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8863502/"
+  }
+ ]
+}

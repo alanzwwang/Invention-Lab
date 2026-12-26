@@ -1,0 +1,276 @@
+{
+ "n": 13,
+ "title": "Monolithic Integration: Planar Silicon, the Economics of Yield, and the Processor as a Component",
+ "when": "1958 – 1974",
+ "abstract": "This chapter examines how the electronic circuit became a printed object and how, within sixteen years, a complete processor became a catalogue part. It argues that the integrated circuit answered a problem of connection rather than a problem of transistors, and that it required at least four separable contributions: a demonstration that all circuit elements could be made in semiconductor, a flat process protected by oxide, a means of electrical isolation, and metal wiring laid over that oxide. Government buyers in missiles and spaceflight paid high early prices for low weight and reliability. Gordon Moore's 1965 forecast is read in its original form, as a statement about minimum cost per component governed by packaging and yield, and a simple model reproduces its reasoning. The Intel 4004 is then treated as a response to a limited supply of design labour. A final section weighs competing claims to the invention of the chip and of the microprocessor, and shows that both disputes turn on definitions.",
+ "sections": [
+  {
+   "heading": "The interconnection problem",
+   "blocks": [
+    "By the middle of the 1950s the transistor had removed the heat, bulk and short life of the vacuum tube from electronic design, but it had not removed the need to join parts together. The scale of the difficulty had already been visible in the tube era. A Boeing B-29 bomber of 1944 carried between 300 and 1,000 tubes, and ENIAC had more than 17,000. As equipment grew, the cost of failures and lost operating time could exceed the cost of the equipment itself. The transistor cut size and power consumption, and left the connections between components as the weak point [1]. Engineers called the resulting barrier the tyranny of numbers: a design might be sound on paper and still be impossible to assemble in a working state.",
+    "The arithmetic behind the phrase is severe. Suppose that every connection in a machine must be good for the machine to work, that faults occur independently, and that the probability of a faulty joint is p. The probability that a system with N joints contains no fault then falls exponentially with N.",
+    {
+     "eq": "P = (1 − p)ᴺ ≈ e^(−pN)",
+     "where": "P is the probability that no joint is faulty, p the probability that a single joint is faulty, and N the number of joints; the approximation holds when p is small"
+    },
+    "With 100,000 joints and one bad joint in every 100,000, the exponent is 1 and only about 37 per cent of machines would leave the bench without a fault. If workmanship slips to one bad joint in 10,000, the exponent is 10 and the proportion falls to about 5 in 100,000. These are illustrative figures and not measurements, but they show why better soldering offered only a limited escape. Halving the failure rate of joints permits a machine twice as large for the same risk, and no more. The alternative was to reduce the number of joints that had to be made individually.",
+    "Several people saw this before anyone could act on it. Werner Jacobi of Siemens filed a patent in 1949 for an amplifier with five transistors on a common semiconductor substrate. Geoffrey Dummer, a British specialist in component reliability, proposed the integration of whole circuits in a speech in Washington on 7 May 1952, and in 1956 had a prototype attempted, which the Ministry of Defence judged impractical. In the United States Sidney Darlington and Bernard Oliver filed applications in 1952 for several transistors in one crystal, and Harwick Johnson followed in 1953 with a proposal that included resistors and capacitors [1]. The idea of integration was therefore common property among specialists before 1958. What was missing was a set of methods.",
+    "In 1958 Torkel Wallmark of RCA, surveying the field, set out the obstacles in a form that historians still find useful. There was no way to form many different kinds of component in one crystal. There was no way to separate them electrically once they shared a conducting body. There was no satisfactory way to connect them except by attaching gold wires [1]. These are the problems of integration, isolation and connection. The history of the next two years is largely a record of who solved which of them, and it is complicated by the fact that the answers appeared in three different companies."
+   ]
+  },
+  {
+   "heading": "Kilby's demonstration and its limits",
+   "blocks": [
+    "Jack Kilby joined Texas Instruments in Dallas in May 1958. The company was a leading producer of semiconductors, and the inference he drew was partly an economic one. If a firm is good at making semiconductor devices, it should ask how much of a circuit can be made from semiconductor, even where the material is not the best choice for a particular part. A bar of doped germanium or silicon has resistance; a reverse-biased junction has capacitance. Neither makes a component as good as one produced by a specialist manufacturer, but both can be formed in the same piece of material as a transistor. On 28 August 1958 he assembled a trial circuit from separate semiconductor components to test that proposition, and on 12 September he presented an oscillator with one transistor in a single piece of germanium. A two-transistor trigger circuit followed on 19 September [1].",
+    "The company announced the work on 6 March 1959 [1]. Measured against Wallmark's three problems, it was a full answer to the first and a partial answer to the others. The components were separated by grooves etched in the crystal, and they were joined by gold wires attached by hand. This served for a demonstration. It did not remove the labour of connection from manufacture, since each additional component still demanded additional individual bonds. The Computer History Museum describes Robert Noyce's later scheme as a practical way of manufacturing Kilby's circuits precisely because it did away with those flying wires [2].",
+    "The first commercial result shows how far the technology stood from an economic product. In the spring of 1960 Texas Instruments announced its circuit number 502, a multivibrator holding two transistors, four diodes, six resistors and two capacitors, at 450 dollars each, or 300 dollars in quantities above 100. Deliveries began only in the summer of 1961 [1]. The fourteen elements therefore cost about 32 dollars apiece at the single-unit price and about 21 dollars at the quantity price. A customer who cared only about function had no reason to buy it.",
+    "A better argument was made with a complete machine. In October 1961 the company delivered to the United States Air Force a small demonstration computer in which 587 integrated circuits took the place of about 8,500 transistors and other components [1, 3]. That is a ratio of roughly 14 or 15 conventional parts to each circuit. It was too small to change computing, but it stated the case in terms that a weapons designer would understand: fewer parts to mount, fewer external joints to fail, and less weight to carry."
+   ]
+  },
+  {
+   "heading": "The planar process, isolation and printed wiring",
+   "blocks": [
+    "The decisive advance in manufacture came from Fairchild Semiconductor in California, and it began as an improvement to the transistor. Jean Hoerni's planar process formed the junctions of a transistor beneath the surface of a flat silicon wafer and left the thermally grown silicon dioxide in place above them. Hoerni presented the process to Noyce and a patent attorney on 14 January 1959, made a prototype transistor on 12 March and filed for a patent on 1 May [1]. The oxide protected the points where junctions reached the surface, which in earlier transistors had been exposed to contamination. It also had a second property, at first incidental: it was an insulator, and the wafer beneath it was flat.",
+    "The patent attorney, John Ralls, asked what else the process could do [2]. Noyce's notes of 23 January 1959 contain the answer [1]. If the oxide is an insulator, metal can cross it. Openings can be cut where contact with the silicon is wanted, and a film of aluminium can be deposited and patterned so that it runs from one opening to another. His application, filed on 30 July 1959 and granted as US patent 2,981,877 on 25 April 1961, states the aims plainly: better connections to the regions of a device, more compact and more easily made circuit structures, and the inclusion of many devices in one body of material. It claims metal strips lying over an adherent oxide layer and crossing junctions without short-circuiting them [4].",
+    "The importance of this step lies in how the work of connection scales. A wire bond is a separate operation, so its cost and risk rise with the number of bonds. A patterned metal film is formed everywhere at once. A photographic mask that carries ten connections and one that carries ten thousand pass through the same sequence of coating, exposure and etching. The number of joints made individually no longer rises with the number of components inside the circuit, but only with the number of terminals that leave the package. In the terms of the reliability equation, N had been separated from the complexity of the function.",
+    "Isolation remained. Components in one piece of silicon are connected through the silicon itself unless something prevents it. Kurt Lehovec of the Sprague Electric Company had worked out a remedy at the end of 1958 and filed for a patent on 22 April 1959, at his own expense; it was granted on 10 April 1962 [1]. The remedy places p-n junctions between components and biases them in reverse. A reverse-biased junction passes only a very small current, so two regions of the crystal separated by such a junction behave almost as though they were separate pieces. The method costs area and adds capacitance, but it uses nothing beyond the diffusion steps already in use. Fairchild employed it in its monolithic circuits [2].",
+    "Turning these principles into a product took a team led by Jay Last. A first planar prototype of 26 May 1960 still relied on grooves to isolate pairs of transistors. A version with junction isolation followed in August, and on 27 September 1960 the group had an operating planar circuit that was monolithic in the full sense. The Micrologic series was announced in March 1961 [1]. The structure of a modern chip is recognisable in that device: components diffused into a flat surface, junctions or dielectric to separate them, and metal lines above an insulating layer. By then Last and Hoerni had already left the company, an early example of the movement of staff that spread the technique through the region [1]."
+   ]
+  },
+  {
+   "heading": "Military and space demand as a market for reliability",
+   "blocks": [
+    "New components seldom displace old ones on price at the outset, and integrated circuits were no exception. The early devices were slow, replaced only a few parts each and cost many times more than the equivalent discrete circuit [3]. They needed buyers for whom weight, volume, power and reliability were worth money. Aerospace programmes supplied such buyers. Texas Instruments circuits went into orbit in 1963 in NASA's Interplanetary Monitoring Probe [3].",
+    "The Apollo Guidance Computer, designed at the Massachusetts Institute of Technology and built by Raytheon, made the largest civil commitment. The first production version used about 4,100 circuits, each containing one NOR gate with three inputs. The later version, which flew with crews, used about 2,800, most of them holding two such gates [5]. The choice of a single logic element looks wasteful, since other gates have to be composed from NOR gates. It was a deliberate exchange of logical economy for statistical confidence. One part, bought in very large numbers, generates failure data faster than a dozen parts bought in small numbers, and simplifies inspection, stocking and testing. The Minuteman II guidance computer, which mixed several logic types, provided a contrasting case [5].",
+    {
+     "table": {
+      "caption": "Early integrated-circuit programmes and products, as reported by the Computer History Museum and other sources [1, 3, 5, 6]",
+      "head": [
+       "Programme or product",
+       "Date",
+       "Quantity or complexity",
+       "Reported price or note"
+      ],
+      "rows": [
+       [
+        "TI circuit 502",
+        "announced 1960",
+        "14 elements per circuit",
+        "$450 each; $300 in quantity"
+       ],
+       [
+        "TI demonstration computer, US Air Force",
+        "1961",
+        "587 circuits for about 8,500 parts",
+        "built to demonstrate the principle"
+       ],
+       [
+        "Apollo Guidance Computer",
+        "1961-1965",
+        "about 200,000 circuits bought",
+        "$20-30 each"
+       ],
+       [
+        "Minuteman II guidance",
+        "contract 1962",
+        "22 custom circuit types",
+        "largest single user by 1965"
+       ],
+       [
+        "Intel 4004",
+        "1971",
+        "about 2,300 transistors",
+        "$60 at launch"
+       ]
+      ]
+     }
+    },
+    "The Apollo programme bought about 200,000 circuits at 20 to 30 dollars each and was the largest user until 1965, when Minuteman overtook it [3]. The implied expenditure of four to six million dollars was modest beside the cost of the spacecraft, but it was large for a young industry, and it arrived when civilian demand hardly existed. One history puts the fall in unit price over the period at from 1,000 dollars to between 20 and 30 [1]. Gordon Moore wrote in 1965 that Apollo had shown complete circuit functions to be as free from failure as the best individual transistors [7]. A circuit with a dozen or more elements was, in other words, about as dependable as one element had been.",
+    "It would be too simple to conclude that government invented the industry. The planar process and the circuits based on it were developed in private firms, and the fall in price depended on process learning that later served commercial buyers. The better-supported statement is that military and space purchasing covered the period in which the product was reliable but not yet cheap. It paid for volume, documentation and testing, and so shortened the interval before computer and instrument manufacturers could adopt the parts on ordinary commercial terms."
+   ]
+  },
+  {
+   "heading": "What Moore's article actually argued",
+   "blocks": [
+    "Moore, a physical chemist who directed research and development at Fairchild, published \"Cramming more components onto integrated circuits\" in Electronics on 19 April 1965 [7]. The article is often reduced to a statement that chips double in complexity at regular intervals. Its central section, headed \"Costs and curves\", makes a more interesting argument. For a simple circuit most of the cost lies in the package and its handling, so cost per component falls almost in inverse proportion to the number of components inside. As the circuit grows, the chance that some part of it is defective rises, and falling yield pushes the cost per component up again. At any moment there is therefore a least-cost level of complexity. Moore placed it at about 50 components in 1965 and expected about 1,000 in 1970, with cost per component then a tenth of its current level [7].",
+    "The reasoning can be reproduced with a deliberately simple model. Let the cost of a packaged and tested attempt be constant, and let the yield fall exponentially with the number of components, as it does when defects are scattered at random over the silicon. This is the simplest of the standard yield models. More elaborate ones allow defects to cluster, which makes large circuits somewhat less hopeless than the exponential suggests, but they do not change the shape of the argument.",
+    {
+     "eq": "c(n) = K / (n · e^(−n/n₀))",
+     "where": "c is the cost per working component, K the fixed cost of each attempt, n the number of components in the circuit, and n₀ the number at which the yield has fallen to 1/e, about 37 per cent"
+    },
+    "The denominator is greatest when n equals n₀, so that is the cheapest design. Take n₀ as 50 to match Moore's figure for 1965. A circuit with 10 components then costs about 2.2 times the minimum per component, because the package is poorly used. One with 25 costs about 1.2 times the minimum, one with 100 about 1.4 times, and one with 200 about 5 times, because nearly all attempts are thrown away. The curve is shallow near its lowest point and steep beyond it. Now suppose that defects are reduced and dimensions shrink, so that n₀ rises to 1,000. The best design has twenty times as many components, and if K is unchanged each costs one twentieth as much. Moore's own estimate, a fall to one tenth, was more cautious. The model omits the cost of silicon area and of design, but it makes his central point: complexity was rising because larger circuits had become the cheaper way to buy components.",
+    "The numerical forecast was an extrapolation. The internal paper behind the article plotted five points covering 1959 to 1964 [6]. Moore reported growth by a factor of about two each year, saw no reason for the rate to change for at least ten years, and arrived at 65,000 components in 1975 [7]. Ten doublings multiply by 1,024, so the figure corresponds to a starting value of about 64. He then checked it against geometry. With devices already possible on centres two thousandths of an inch apart, 250,000 would fit in a square inch, and 65,000 would need about a quarter of a square inch [7]. No new physics was needed. He also discussed heat, observing that power per unit area need not rise as dimensions shrink [7], because the capacitance that has to be driven falls as the circuit contracts. The chapter's later sections depend on that observation, since it meant that density could be raised without a proportional penalty in cooling.",
+    "In 1975 Moore reviewed the forecast, attributed the progress to finer dimensions, larger chips and what he called \"circuit and device cleverness\", and revised the expected rate to a doubling about every two years [6]. The regularity thus had a changing slope even in its author's hands. Nor is it a law in the scientific sense. It became, in the museum's phrase, a self-fulfilling prophecy [6], since suppliers of equipment, designers and customers each planned on the assumption that the others would keep to the schedule. Its persistence is evidence about coordination in an industry as well as about silicon."
+   ]
+  },
+  {
+   "heading": "From custom logic to a programmable part",
+   "blocks": [
+    "Rising complexity created a commercial difficulty. As chips held more logic, each design became more specialised and its market smaller, while the effort of design grew. Moore had anticipated the problem in 1965 under the heading \"Day of reckoning\". The cost of engineering had either to be spread over many identical items or reduced by more flexible methods of design [7]. Memory was one solution, since every computer needs a great deal of it and all of it is alike. Intel, founded by Noyce and Moore in 1968, began there. Its first commercial metal-oxide-semiconductor product, the 1101 of 1969, was a memory holding 256 bits [9].",
+    "A programmable processor was the other solution, and it reached Intel through a customer. In April 1969 the Japanese calculator company Busicom asked for a set of specialised chips; its original plan is given as seven types. Marcian \"Ted\" Hoff proposed a general-purpose arrangement in which the calculator's behaviour would be held in read-only memory and executed by a small processor. Busicom's management approved a four-chip scheme in October 1969. Stanley Mazor worked with Hoff on the architecture, and Masatoshi Shima of Busicom contributed to the logic and the calculator programs. Federico Faggin, who joined in April 1970, led the design of the silicon [8]. The proposal exchanged many designs with small markets for one design with many markets. The distinctive features of the product became a pattern of bits in memory.",
+    "Fitting a processor on a chip that could be made at reasonable yield depended on the silicon-gate process. Researchers at Bell Laboratories had replaced the aluminium gate of the metal-oxide-semiconductor transistor with polycrystalline silicon in 1967. Because such a gate survives the high temperatures of later steps, it can act as its own mask when the source and drain are formed, so the three align automatically and unwanted overlap is reduced. Faggin and Tom Klein developed the method at Fairchild, which sold the first commercial circuit made with it in 1968. Intel found that it gave three to five times the speed in about half the chip area of the older form [9].",
+    "The 4004 that resulted had 2,300 transistors on a die of about 12 square millimetres with 10-micrometre features, or roughly 190 transistors per square millimetre. It was housed in a package with only 16 pins, and this constraint shaped the machine. Twelve-bit addresses and eight-bit instructions travelled in pieces over a shared four-bit bus, so that one instruction cycle took eight clock periods [8].",
+    {
+     "eq": "t = 8 / f = 8 / 740,000 Hz ≈ 10.8 μs",
+     "where": "t is the time of one instruction cycle and f the maximum clock frequency of the 4004; the reciprocal is about 92,500 cycles per second"
+    },
+    "Since some instructions needed two cycles, the working rate lay between about 46,000 and 92,500 instructions per second [8]. That was adequate for a calculator operated by hand, in which the slowest element is the user. Development did not run smoothly. The first wafers of the processor, at the end of December 1970, did not work because one masking step had been omitted, and usable devices came from a second run in January 1971 [8].",
+    "The rights were a separate matter. The contract gave the design to Busicom. In May 1971 Busicom, which wanted lower prices, released Intel from exclusivity for uses outside calculators, and Intel undertook to repay development costs of 60,000 dollars. The public launch came on 15 November 1971 [8]. The 8-bit 8008 followed in 1972 from another customer's specification, that of Computer Terminals Corporation, whose engineers had defined its instruction set [10].",
+    "The 8080 of 1974 was the first of the Intel line designed from the start with the general market in view. It had a 40-pin package with separate address and data lines, sixteen address bits in place of fourteen, and an initial clock of 2 megahertz. The article consulted gives both about 4,500 and 6,000 for its transistor count, which illustrates that such counts depend on what is included [11]. Two more address bits raised directly accessible memory from 16 to 64 kilobytes. Together with Motorola's 6800 of the same year, it established the microprocessor as a class of component [12]."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: who invented the chip, and who the microprocessor",
+   "blocks": [
+    "The record on the integrated circuit is good enough to date most of the steps, but not every date is agreed. Kilby and his patent give 6 February 1959 as the filing date of his principal application, while Arjun Saxena has argued that the preserved document is a resubmission received on 6 May [1]. The museum's account gives May 1960 for the first working monolithic circuits at Fairchild [2], whereas a more detailed chronology regards the May device as a prototype with grooves and places the first true monolithic circuit in September [1]. Neither is careless. They apply different tests to the same sequence of work.",
+    "The larger disagreement concerns credit. During the 1960s the American press commonly named four inventors: Kilby, Lehovec, Noyce and Hoerni. In 1966 the Ballantine Medal went to Kilby and Noyce, and by the middle of the 1970s a story with two inventors had become standard. Later historians have pressed against it from several sides. Leslie Berlin, Noyce's biographer, stressed that Kilby's wired circuits were unsuited to mass production. Bo Lojek argued for a much larger group of contributors, and Saxena for greater recognition of Lehovec and Hoerni [1]. The award of a share in the 2000 Nobel Prize in Physics to Kilby alone among them reflected in part a biographical accident, because Noyce had died in 1990 [2].",
+    "The courts did not settle the historical question, since they were asked a narrower one. Texas Instruments lost its claim against Sprague over isolation in April 1966, and in the summer of that year agreed with Fairchild on mutual recognition and cross-licensing [1]. The museum notes that the courts eventually ruled for Noyce on the interconnection claims, but after the firms had already settled [2]. Licences then mattered more than priority. In 1989 a Japanese court recognised a Kilby patent, and Texas Instruments earned 520 million dollars in royalties in 1993 [1].",
+    "Claims about the first microprocessor are even more sensitive to wording. Four-Phase Systems designed the AL1 in 1969, an eight-bit slice containing registers and an arithmetic unit; three of them, in a set of nine chips, formed a 24-bit processor. The set of chips made by Garrett AiResearch for the F-14 fighter was complete by 1970 but was not published until the late 1990s, and it divided the work among several chips. Texas Instruments built a prototype eight-bit processor, the TMX 1795, early in 1971, which its intended customer rejected and which was never sold. In September 1971 the same firm announced a single-chip calculator with program and data memory included, now usually classed as a microcontroller [10].",
+    "If the definition requires a processor on one chip, sold separately to any buyer and programmable by that buyer, the 4004 has the best claim. Nick Tredennick, who studied the question as an expert witness, reached that conclusion [8]. If separate sale is not required, Four-Phase and Texas Instruments have arguments; if several chips are allowed, so has Garrett. Patent litigation had its own influence on the evidence. The AL1 was described as a microprocessor chiefly in connection with cases of the 1990s, and a broad patent granted to Gilbert Hyatt in 1990 was substantially cut back in 1996 [10]. Documents gathered for a court answer the questions of a court. The historian's safer conclusion is that a one-chip processor had become feasible by about 1970 and that several groups, faced with similar densities and similar customers, arrived at it independently. What distinguished Intel was the decision, reluctant at first, to sell the result as a general component."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Integrated circuit",
+   "def": "A set of interconnected electronic components manufactured as a single indivisible unit, normally in and on one piece of semiconductor."
+  },
+  {
+   "term": "Planar process",
+   "def": "A method of making semiconductor devices by diffusing impurities through openings in an oxide layer on a flat wafer, leaving the oxide to protect the junctions."
+  },
+  {
+   "term": "Junction isolation",
+   "def": "The electrical separation of components in one crystal by placing reverse-biased p-n junctions between them."
+  },
+  {
+   "term": "Yield",
+   "def": "The fraction of manufactured chips that work, which falls as chip area or defect density rises."
+  },
+  {
+   "term": "Moore's law",
+   "def": "The empirical observation, first published in 1965 and revised in 1975, that the number of components on a least-cost chip doubles at a roughly regular interval."
+  },
+  {
+   "term": "Silicon gate",
+   "def": "A transistor control electrode made of polycrystalline silicon that serves as a mask for its own source and drain regions."
+  },
+  {
+   "term": "Microprocessor",
+   "def": "A processor whose arithmetic, control and register functions are contained in one integrated circuit, or by looser definitions a very small set of them."
+  },
+  {
+   "term": "Cross-licence",
+   "def": "An agreement under which two patent holders permit each other to use their respective inventions."
+  }
+ ],
+ "check": [
+  {
+   "q": "Which feature of Noyce's 1959 proposal allowed the number of connections to rise without a matching rise in assembly labour?",
+   "a": "Patterned metal lines deposited over the insulating oxide",
+   "wrong": [
+    "Gold wires bonded by faster machines",
+    "Etched grooves between components",
+    "The use of germanium in place of silicon"
+   ],
+   "why": "A patterned film forms all of its connections in the same process steps, whereas bonded wires are attached one at a time."
+  },
+  {
+   "q": "In Moore's 1965 article, why does cost per component eventually rise as more components are added to a circuit?",
+   "a": "Because falling yield outweighs the saving in packaging",
+   "wrong": [
+    "Because silicon was becoming scarce",
+    "Because larger circuits need more expensive clocks",
+    "Because heat makes large circuits impossible"
+   ],
+   "why": "Moore set the falling share of package cost against the growing chance of a defect, and the balance gives a least-cost complexity."
+  },
+  {
+   "q": "In the simple yield model, a process has n₀ = 200. How many components should a chip have to minimise the cost per working component?",
+   "a": "200",
+   "wrong": [
+    "100",
+    "400",
+    "20"
+   ],
+   "why": "The product n·e^(−n/n₀) has its maximum at n = n₀, so cost per working component is lowest there."
+  },
+  {
+   "q": "On which definition is the Intel 4004's claim to priority strongest?",
+   "a": "A single-chip processor sold separately as a programmable general component",
+   "wrong": [
+    "Any chip used inside a processor",
+    "Any set of chips forming a flight computer",
+    "Any calculator built on one chip"
+   ],
+   "why": "The AL1, the F-14 chip set and TI's calculator chip precede or accompany it under looser definitions, but none was sold in that form."
+  }
+ ],
+ "discussion": [
+  "If Kilby and Noyce had both failed, how long would the integrated circuit have been delayed, and what evidence from Jacobi, Dummer, Lehovec and Hoerni bears on the answer?",
+  "How far can a forecast be said to be correct if the industry it describes used it as a plan?",
+  "Does a programmable component move the work of design, or reduce it? Consider who wrote the program for the Busicom calculator and who would write it for later customers."
+ ],
+ "sources": [
+  {
+   "title": "Invention of the integrated circuit",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Invention_of_the_integrated_circuit"
+  },
+  {
+   "title": "1959: Practical Monolithic Integrated Circuit Concept Patented",
+   "publisher": "Computer History Museum, The Silicon Engine",
+   "url": "https://www.computerhistory.org/siliconengine/practical-monolithic-integrated-circuit-concept-patented/"
+  },
+  {
+   "title": "1962: Aerospace systems are the first applications for ICs in computers",
+   "publisher": "Computer History Museum, The Silicon Engine",
+   "url": "https://www.computerhistory.org/siliconengine/aerospace-systems-are-first-the-applications-for-ics-in-computers/"
+  },
+  {
+   "title": "US Patent 2,981,877: Semiconductor device-and-lead structure (R. N. Noyce)",
+   "publisher": "US Patent Office, via Google Patents",
+   "url": "https://patents.google.com/patent/US2981877A/en"
+  },
+  {
+   "title": "Apollo Guidance Computer",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Apollo_Guidance_Computer"
+  },
+  {
+   "title": "1965: \"Moore's Law\" Predicts the Future of Integrated Circuits",
+   "publisher": "Computer History Museum, The Silicon Engine",
+   "url": "https://www.computerhistory.org/siliconengine/moores-law-predicts-the-future-of-integrated-circuits/"
+  },
+  {
+   "title": "Cramming More Components onto Integrated Circuits (G. E. Moore, 1965; reprinted 1998)",
+   "publisher": "Proceedings of the IEEE, copy at the University of Texas at Austin",
+   "url": "https://www.cs.utexas.edu/~fussell/courses/cs352h/papers/moore.pdf"
+  },
+  {
+   "title": "Intel 4004",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Intel_4004"
+  },
+  {
+   "title": "1968: Silicon Gate Technology Developed for ICs",
+   "publisher": "Computer History Museum, The Silicon Engine",
+   "url": "https://www.computerhistory.org/siliconengine/silicon-gate-technology-developed-for-ics/"
+  },
+  {
+   "title": "Microprocessor",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Microprocessor"
+  },
+  {
+   "title": "Intel 8080",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Intel_8080"
+  },
+  {
+   "title": "1971: Microprocessor Integrates CPU Function onto a Single Chip",
+   "publisher": "Computer History Museum, The Silicon Engine",
+   "url": "https://www.computerhistory.org/siliconengine/microprocessor-integrates-cpu-function-onto-a-single-chip/"
+  }
+ ]
+}

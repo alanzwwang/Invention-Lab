@@ -1,0 +1,339 @@
+{
+ "n": 11,
+ "title": "Clonal Selection, Immune Memory and the Arithmetic of Population Protection",
+ "when": "1950s – today (science)",
+ "abstract": "Vaccination depends on two facts that were known long before they were understood: a first encounter with a microbe alters the response to the second, and the immunity of some people affects the risk to others. This chapter traces the explanation of both. It begins with the theoretical problem that defeated the template hypothesis of antibody formation and led to the clonal selection theory of 1957, then describes how receptor diversity is generated, how T cells supply control, and how selection in germinal centres improves antibody fit. Simple growth and decay calculations are used to show why a primary response takes about a week, why boosting works and why some antibody persists for decades. The final sections move from the individual to the population, derive the herd immunity threshold, and show how sensitive it is to imperfect vaccines and uneven mixing. The chapter argues that memory is not one property but several, and that much disagreement over the duration of immunity results from confusing them.",
+ "sections": [
+  {
+   "heading": "The problem that antibodies posed",
+   "blocks": [
+    "By the 1930s serologists had established something that seemed to defy economy. An animal could be induced to make antibody not only against microbes but against substances that no animal had ever met. Karl Landsteiner attached small synthetic chemicals to proteins and obtained antibodies that distinguished between very similar versions of them [1]. If a specific antibody could be made against anything a chemist might produce, it was hard to believe that the body kept a ready-made supply of every one. Paul Ehrlich's assumption that receptors exist before the antigen arrives looked extravagant.",
+    "The natural alternative was that the antigen gives the instructions. In its most influential form, published by Linus Pauling in 1940, the template hypothesis held that an unfinished antibody chain folds against the surface of the antigen and takes a complementary shape from it [1]. The attraction of the idea was that it needed only one kind of antibody protein. Diversity would arise on demand, and no store of specificities was required. For chemists it had the further merit of treating immunity as a problem in the folding of large molecules, which was then the most exciting subject in their field.",
+    "The hypothesis accounted for specificity and little else. It did not explain why antibody continues to be produced after the antigen has gone, why a second exposure gives a larger and faster response than the first, or why the body does not ordinarily make antibody against itself. All three facts concern populations of cells over time, whereas a template acts on single molecules at one moment. The final objection came from molecular biology: once it was accepted that the sequence of amino acids determines how a protein folds, there was no way for an antigen to impose a different shape on the same chain [1].",
+    "The template theory should not be dismissed as an obvious mistake. It was the more parsimonious hypothesis on the evidence of its day, was proposed by an outstanding chemist, and was displaced only when the facts that it had set aside were recognised as the central ones. The episode is a useful example of how a question can be framed by the discipline that asks it. Chemists asked how an antibody acquires its shape. Biologists who had worked on infection asked how the body remembers."
+   ]
+  },
+  {
+   "heading": "Selection among cells: Jerne, Talmage and Burnet",
+   "blocks": [
+    "In 1955 Niels Jerne proposed that a large variety of antibodies circulates in the blood before any infection, and that the antigen merely picks out those that fit and carries them to cells which reproduce them [2]. This reversed the direction of information. The mechanism of reproduction was implausible, because it asked a cell to copy a protein, but the logic of selection was sound. In 1957 David Talmage pointed out that the unit of selection could be the cell: if each cell makes one kind of antibody and displays it, contact with the antigen need only cause that cell to multiply [2].",
+    "Frank Macfarlane Burnet, in Melbourne, reached a similar conclusion in the same year and gave the theory its name and its fullest statement [2]. Burnet was a virologist with a strong interest in ecology and evolution, and he thought naturally in terms of populations. He argued that each lymphocyte carries receptors of a single specificity, that binding causes it to proliferate into a clone, that some descendants act at once while others persist, and that cells recognising the body's own constituents are eliminated early in life [2]. Specificity, amplification, memory and tolerance thus became four consequences of one process.",
+    "The parallel with Darwinian evolution is close and was deliberate. Variation arises without reference to need; the environment, here the antigen, determines which variants multiply; and their properties are inherited by their descendants. The timescale is reduced from millennia to days and the competitors are cells within one body. A selection theory pays for this explanatory power with waste, for it requires the body to produce vast numbers of cells that will never be used. That extravagance, which had made Ehrlich's version seem absurd, now had to be accepted as a design principle.",
+    "The theory made a prediction that could be tested, namely that a single cell should produce antibody of a single specificity even when the animal has been immunised with several antigens. In 1958 Gustav Nossal, working with Joshua Lederberg, examined individual cells and found this to be the case, the first direct evidence in the theory's favour [2]. General acceptance took much longer. The distribution of credit has also been argued over. Burnet named and developed the theory, but Talmage published the cellular idea first or at the same time, and the 1960 Nobel Prize that Burnet shared with Peter Medawar recognised work on acquired tolerance and not clonal selection. Jerne received the prize in 1984 [1]."
+   ]
+  },
+  {
+   "heading": "Generating the repertoire",
+   "blocks": [
+    "Clonal selection left open the question that had troubled Landsteiner's generation: where do so many specificities come from, when the genome is far too small to hold a gene for each? The answer, for which Susumu Tonegawa received the 1987 Nobel Prize, is that no complete antibody gene is inherited [3]. The variable portion is encoded in separate groups of segments. During the development of each lymphocyte an enzyme complex cuts the DNA and joins one member of each group, permanently, in that cell and its descendants.",
+    {
+     "eq": "N = 44 × 27 × 6 = 7,128",
+     "where": "N is the number of different V, D and J combinations available to the human heavy chain, given 44 V, 27 D and 6 J segments; light chains are assembled separately and multiply the total"
+    },
+    "Combination alone is not enough. The larger contribution comes from imprecision at the joints, where enzymes remove some nucleotides and add others at random [3]. These changes fall in the part of the binding site that contributes most to recognition. With heavy and light chains combined, and before the full effect of junctional variation, more than 30 trillion combinations are considered possible [3]. This exceeds the number of lymphocytes in the body, so that any individual carries only a sample of the potential repertoire at a given moment. Even identical twins, with the same inherited segments, have different samples.",
+    "A random process of this sort generates dangerous receptors as well as useful ones, and many that do not work at all. T cells, which mature in the thymus, undergo a severe examination. Those that cannot interact with the body's own display molecules fail for lack of a survival signal, and those that react too strongly with the body's own fragments are removed. About 98 per cent of developing T cells die in the thymus and about 2 per cent leave it [5]. Removal is imperfect, and further controls operate outside the thymus. Autoimmune disease can be understood as the residual cost of a system that must generate its receptors without knowing in advance what they will recognise."
+   ]
+  },
+  {
+   "heading": "Control and refinement: T cells and germinal centres",
+   "blocks": [
+    "B cells recognise antigen in its natural form, free or on a surface. T cells recognise only short fragments of protein held in molecules of the major histocompatibility complex on the surface of another cell [5]. The distinction determines what each can do. Antibody made by B cells can intercept a virus or toxin in the fluids of the body but cannot reach a virus inside a cell. Class I molecules, found on nearly all nucleated cells, display fragments of proteins made within the cell, so that a cytotoxic T cell can identify and destroy one that is producing viral material. Class II molecules, found mainly on specialised cells, display material that has been taken up from outside, and are read by helper T cells [5].",
+    "Helper cells control the system. They activate cytotoxic cells and macrophages, and most importantly for vaccines they supply the signals without which B cells rarely produce durable, high-quality antibody [5]. Help is specific: the B cell must take up the antigen, process it and display a fragment recognised by the helper. A pure polysaccharide cannot be displayed in this way. This is why vaccines made from the sugar capsules of bacteria perform poorly in infants, and why attaching the sugar to a protein, which can be displayed, improves them so greatly. The practical consequences are considered in the next chapter.",
+    "B cells that receive help may enter a germinal centre, a temporary structure in a lymph node or the spleen. There the genes encoding the binding site mutate at a rate up to a million times higher than normal, introducing one or two changes in the binding regions at each division [4]. Most changes are harmful or neutral. Cells whose receptors bind better capture more antigen, obtain more help and survive; the remainder die [4]. This is a second round of random variation and selection, and it continues for weeks after the antigen first appears. Its product is a population of cells whose antibodies bind considerably more tightly than those present at the beginning.",
+    "Affinity maturation explains some features of vaccine schedules that otherwise appear arbitrary. Doses separated by months often give better results than the same doses given close together, because the selected cells need time to emerge before being stimulated again. A second dose given too early meets cells still occupied with the first. It also explains why the response depends on the persistence of antigen and not only on its quantity. The intervals used in practice were established by trial and error and measured outcomes, not deduced from theory, but the theory accounts for them reasonably well."
+   ]
+  },
+  {
+   "heading": "Primary and secondary responses as a problem in growth",
+   "blocks": [
+    "The delay in a first response follows directly from clonal selection. If the repertoire is very large, the cells able to recognise any one antigen must be very few, and they have to multiply before they can have an effect. A simplified calculation shows the scale of the problem. Suppose that 100 cells of adequate specificity are recruited, that 10 million are needed for a useful response, and that they divide on average every ten hours.",
+    {
+     "eq": "t = T_d × log₂(N/N₀) = 10 h × log₂(10⁷/10²) ≈ 10 × 16.6 = 166 h ≈ 7 days",
+     "where": "T_d is the doubling time, N₀ the number of responding cells at the start and N the number required; all three values are illustrative round figures"
+    },
+    "If a previous exposure has left 10,000 responding cells in place of 100, the same calculation gives ten doublings and just over four days. The advantage of memory in this model is therefore about three days, which is considerable in a race against a microbe that is also multiplying. Real memory cells have further advantages. They need less stimulation, they are partly stationed in the tissues where infection begins, and memory B cells already carry improved receptors. The number of cells is only the most easily calculated part of the difference.",
+    "The model also shows why the incubation period of a disease matters. When an infection takes ten or more days to cause illness, as measles does, a memory response has time to develop after exposure and before symptoms. When the interval is only one or two days, memory may arrive too late to prevent illness, although it may well limit its severity, and protection against infection requires antibody that is present beforehand. Hib is an example; the American vaccinologist Stanley Plotkin notes that a recall response after exposure is not sufficient and that antibody has to be there already [7]. The distinction between protection from infection, from illness and from severe illness runs through the interpretation of every vaccine trial.",
+    "It follows that vaccines work in more than one way. Some maintain circulating antibody at a level that prevents infection altogether. Others leave behind the capacity for rapid recall. Hepatitis B vaccine shows the second pattern clearly: antibody often falls below the level that can be detected, yet protection persists, because the disease develops slowly enough for memory to respond [7].",
+    "T cells contribute a separate form of memory. After an infection most of the expanded population dies, but long-lived survivors divide among several roles. Central memory cells circulate through the lymph nodes and retain a great capacity to multiply; effector memory cells patrol the blood and tissues; and resident memory cells settle permanently in places such as the skin and the lining of the airways [5]. T cells cannot prevent a virus from entering its first cell. They can shorten the infection and limit its extent, because they recognise internal viral proteins that often change less than the surface structures seen by antibody. A vaccine that has lost much of its power to prevent infection by a new variant may for this reason continue to prevent severe illness."
+   ]
+  },
+  {
+   "heading": "How long memory lasts",
+   "blocks": [
+    "The classic evidence for long memory predates any theory. When measles reached the Faroe Islands in 1846, after an absence since 1781, the Danish physician Peter Panum observed that it attacked people of all ages at a similar rate except those over 65. The old people who had been alive in the earlier epidemic were spared [9]. No re-exposure in the intervening decades could account for it, since the disease had been absent. The natural experiment showed that an immunity acquired in childhood could last for more than six decades without renewal.",
+    "Modern measurements give the phenomenon a rate. Ian Amanna and Mark Slifka followed antibody in 630 serum samples from 45 people for periods of up to 26 years and estimated how quickly each kind declined [6]. The results differ so widely that no single statement about the duration of immunity can be true of all vaccines.",
+    {
+     "table": {
+      "caption": "Estimated half-lives of specific antibody in human blood, with 95 per cent confidence intervals, in years [6]",
+      "head": [
+       "Antigen",
+       "Half-life",
+       "Interval"
+      ],
+      "rows": [
+       [
+        "Tetanus toxoid",
+        "11",
+        "10 to 14"
+       ],
+       [
+        "Diphtheria toxoid",
+        "19",
+        "14 to 33"
+       ],
+       [
+        "Varicella-zoster virus",
+        "50",
+        "30 to 153"
+       ],
+       [
+        "Vaccinia (smallpox vaccine)",
+        "92",
+        "46 to infinity"
+       ],
+       [
+        "Rubella",
+        "114",
+        "48 to infinity"
+       ],
+       [
+        "Measles",
+        "3,014",
+        "104 to infinity"
+       ]
+      ]
+     }
+    },
+    "The value for measles should not be read literally. A half-life of 3,014 years with no upper limit means that no decline could be detected during the study. The informative figure is the lower bound, about a century. The tetanus value is much more precise, and can be used to estimate how long protection lasts from a given starting point.",
+    {
+     "eq": "t = T½ × log₂(C₀/C_p) = 11 years × log₂(1.0/0.1) ≈ 11 × 3.32 ≈ 37 years",
+     "where": "T½ is the antibody half-life, C₀ an assumed starting concentration of 1.0 international unit per millilitre and C_p the level of 0.1 taken as protective"
+    },
+    "A person who begins at 0.3 units would reach the same level in about 17 years. These calculations describe averages. Official schedules allow for the people whose antibody starts low or falls quickly, and national authorities have reached different judgements about the margin that is needed.",
+    "An antibody molecule survives in the blood for only about three weeks, so a level that is stable for decades has to be maintained by continuous production [6]. The cells responsible are plasma cells, most of them in the bone marrow, each secreting 10,000 to 20,000 molecules a second [6]. How they persist is disputed. They may be replaced from memory B cells stimulated by retained or cross-reacting antigen; they may compete for a limited number of places in the marrow; or, as Amanna and Slifka propose, their lifespan may be set at the time they are formed by the strength and pattern of the original signals [6]. The last hypothesis fits the finding that repetitive viral surfaces give longer-lasting antibody than single soluble proteins such as toxoids. If it is correct, durability is decided largely in the first few weeks and could in principle be designed into a vaccine.",
+    "Memory can also be destroyed. Measles virus infects lymphocytes and other immune cells, and the illness is followed by a period, possibly several years, in which responses to other microbes that the person had already met are weakened [9]. This effect, known as immune amnesia, does not appear to follow the vaccine, which reproduces much less efficiently in those cells [9]. It implies that the benefit of preventing measles may exceed the number of measles cases and deaths avoided. How much larger the benefit is remains difficult to estimate, because the populations in which measles is common differ in many other ways from those in which it is rare."
+   ]
+  },
+  {
+   "heading": "Moving targets: influenza and imprinting",
+   "blocks": [
+    "Memory is useful only so long as the target remains recognisable. Measles virus is so stable that the vaccine has not needed to be updated. Median effectiveness is 93 per cent after one dose and 97 per cent after two, and the second dose is intended mainly to reach those who did not respond to the first, not to strengthen those who did [9]. Influenza virus alters the surface proteins that antibodies recognise from year to year, and the vaccine has to be reformulated on the basis of forecasts made months in advance.",
+    "The consequences can be seen in American surveillance data. Estimated effectiveness against medically attended influenza was 60 per cent in the 2010-11 season, with a confidence interval of 53 to 66, but only 19 per cent in 2014-15, with an interval of 10 to 27. In most seasons since 2011 the estimate has been between about 30 and 55 per cent [10]. Part of this variation reflects how closely the vaccine matched the viruses in circulation. Part arises from the method, which compares vaccinated and unvaccinated people among patients seeking care and is an observational design with its own possible biases.",
+    "There is a more subtle difficulty. In 1960 Thomas Francis described how the first influenza virus that a person encounters shapes all later responses, a pattern to which he gave the memorable name original antigenic sin [11]. When a changed virus arrives, memory cells formed against the old one respond first, and may take up the antigen and the help that new, better-fitting cells would have used [11]. Memory can thus work against novelty. The effect, now generally called imprinting, is well documented in antibody measurements. Its importance for actual protection is less certain, and appears to vary with the pathogen, the vaccine and the age of the person [11]. Imprinting may also help: people first exposed in childhood to a virus related to a later pandemic strain can be partly protected against it."
+   ]
+  },
+  {
+   "heading": "From immune persons to protected populations",
+   "blocks": [
+    "An infection transmitted from person to person can be described by its basic reproduction number, R₀, the average number of people infected by one case when everyone is susceptible. If a proportion of contacts are immune, each case produces fewer successors. When the average falls below one, chains of transmission die out. For a population mixing at random, the necessary immune proportion was stated in simple form by C. E. G. Smith in 1970 and Klaus Dietz in 1975 [8]. If the vaccine is not perfectly effective at stopping transmission, a larger share must be vaccinated.",
+    {
+     "eq": "V_c = (1 − 1/R₀)/E",
+     "where": "V_c is the critical proportion to be vaccinated, R₀ the basic reproduction number and E the effectiveness of the vaccine against transmission, from 0 to 1"
+    },
+    {
+     "table": {
+      "caption": "Estimated reproduction numbers before control measures [12], and the coverage implied by the formula above for a vaccine 95 per cent effective against transmission",
+      "head": [
+       "Infection",
+       "R₀",
+       "Immune proportion needed (%)",
+       "Coverage needed if E = 0.95 (%)"
+      ],
+      "rows": [
+       [
+        "Measles",
+        "12 to 18",
+        "92 to 94",
+        "96 to 99"
+       ],
+       [
+        "Pertussis",
+        "12 to 17",
+        "92 to 94",
+        "96 to 99"
+       ],
+       [
+        "Polio",
+        "5 to 7",
+        "80 to 86",
+        "84 to 90"
+       ],
+       [
+        "Smallpox",
+        "3.5 to 6",
+        "71 to 83",
+        "75 to 88"
+       ],
+       [
+        "Seasonal influenza",
+        "about 1.3",
+        "23",
+        "24"
+       ]
+      ]
+     }
+    },
+    "Measles shows how little margin there is. With R₀ equal to 15, 93.3 per cent must be immune. If the effectiveness of two doses against transmission is taken as 97 per cent, about 96 per cent of the population must receive them. If only one dose is given, at 93 per cent, the formula yields slightly more than 100 per cent, which means that even universal coverage would not suffice. This result, derived from a formula of three terms, is the essential case for a two-dose policy. Conversely, some infections with a low reproduction number, such as smallpox, could be eliminated without reaching everyone, and this was one reason that eradication was feasible.",
+    "The indirect effect depends entirely on the influence of a vaccine on transmission. As Paul Fine and his colleagues emphasise, a vaccine that prevented disease while leaving infection and infectiousness unchanged would produce no herd immunity at all [8]. Conjugate vaccines against pneumococcus and Hib turned out to reduce carriage of the bacteria in the nose and throat as well as disease, and in some populations between one third and two thirds of the total fall in disease occurred among people too old to have been vaccinated [8]. This benefit was not the primary object of the trials on which licensing depended. Tetanus, acquired from the environment, offers no such effect however many people are protected.",
+    "Indirect protection has a less welcome aspect. A person who escapes infection because others are immune remains fully susceptible, and may meet the microbe at a later age [8]. For most infections a delay is harmless or helpful, but rubella is an important exception. It is generally mild in children, and its gravest consequences occur when it is contracted in early pregnancy. A programme with low or moderate coverage can slow transmission enough to raise the average age at infection without interrupting it, and Fine and his colleagues cite at least one instance in which congenital rubella increased as a result [8]. A partial programme may therefore do harm that neither full coverage nor no programme would cause. This finding could not have been predicted from the biology of the vaccine alone.",
+    "A related difficulty concerns behaviour. As coverage approaches the critical level, the risk of infection to any one unvaccinated person becomes very small, and so does the apparent private benefit of being vaccinated, although the public benefit depends on continued participation. Economists recognise this as a problem of a public good, and it has been analysed with the mathematics of game theory [8]. Success erodes the visible reason for the effort that produced it."
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "The threshold is the most frequently quoted result in the theory of vaccination and possibly the most misused. It assumes random mixing, uniform susceptibility and immunity that does not wane. Real populations violate all three. Fine, Eames and Heymann give a simple counter-example in which a high-risk group sustains transmission and a low-risk group does not; vaccinating 80 per cent of the first group alone would prevent outbreaks, although it is far less than 80 per cent of the whole [8]. The opposite error is more common in practice. When unvaccinated families live near one another or attend the same schools, outbreaks occur even though national coverage exceeds the calculated threshold. The authors advise programme managers to be wary of target thresholds and to aim for complete coverage, knowing that it will never be achieved [8]. An earlier critique, by John Fox and colleagues in 1971, had made much the same point only a year after the theorem was published [8].",
+    "The history of the idea is also contested, or at least untidy. The phrase was used by the American veterinarian Daniel Salmon in 1894 of the disease resistance of well-fed hogs, and was applied to experimental epidemics in mice in the 1920s [12]. Some authors use it for the proportion who are immune, some for the threshold, and others for the reduction in risk among those who are not immune [8]. Public arguments in which one party means the first and the other the third are unlikely to be productive.",
+    "A second area of debate concerns what should be measured. Regulators and programme managers want a laboratory value that predicts protection. Plotkin's review lists accepted levels for many vaccines, such as 10 milli-international units per millilitre for hepatitis B and 120 for measles, but stresses that most are relative and not absolute. The conventional influenza titre of 1 in 40 corresponds to protection of only 50 to 70 per cent, and no agreed level exists for tuberculosis or mumps [7]. In a Senegalese study of measles, vaccinated children with intermediate antibody levels were usually protected, while unvaccinated children with similar levels were often not, which suggests that T cells made up the difference [7]. Antibody is measured because it can be measured easily. Its decline is not necessarily the decline of protection, and equally its presence is no guarantee.",
+    "These qualifications do not weaken the central account. Clonal selection explains why there is specificity, delay, amplification and recall; germinal centres explain improvement; and long-lived plasma cells explain persistence. What remains uncertain is quantitative: how long, at what level, against which outcome and in whom. Such questions cannot be settled by theory. They are answered product by product, in trials and in surveillance after licensing, and it is to the design, manufacture and testing of vaccines that the next chapter turns."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Clonal selection",
+   "def": "The theory that antigen selects pre-existing lymphocytes with matching receptors and causes them to multiply into clones."
+  },
+  {
+   "term": "V(D)J recombination",
+   "def": "The random joining of inherited gene segments in developing lymphocytes that creates a unique receptor gene in each cell."
+  },
+  {
+   "term": "Major histocompatibility complex",
+   "def": "The group of cell-surface molecules that hold protein fragments for inspection by T cells."
+  },
+  {
+   "term": "Germinal centre",
+   "def": "A temporary structure in lymphoid tissue in which B cells mutate their receptor genes and compete for antigen and T cell help."
+  },
+  {
+   "term": "Affinity maturation",
+   "def": "The increase in the average binding strength of antibodies during a response, produced by mutation and selection of B cells."
+  },
+  {
+   "term": "Plasma cell",
+   "def": "A fully differentiated B cell that secretes large quantities of antibody, in some cases for decades."
+  },
+  {
+   "term": "Correlate of protection",
+   "def": "A measurable immune response that is statistically linked to, and often responsible for, protection against a defined outcome."
+  },
+  {
+   "term": "Basic reproduction number",
+   "def": "The average number of secondary cases produced by one typical case in a wholly susceptible population."
+  },
+  {
+   "term": "Immune imprinting",
+   "def": "The lasting influence of an early exposure to one strain of a pathogen on the response to later, related strains."
+  }
+ ],
+ "check": [
+  {
+   "q": "Which observation could the template hypothesis of antibody formation not readily explain?",
+   "a": "The larger and faster response to a second exposure",
+   "wrong": [
+    "The ability to make antibody against synthetic chemicals",
+    "The existence of antibodies as proteins in the blood",
+    "The close fit between an antibody and its antigen"
+   ],
+   "why": "Templates act on individual molecules and give no reason for lasting change in the system, whereas clonal selection explains recall by the expansion of specific cells."
+  },
+  {
+   "q": "For an infection with R₀ of 5 and a vaccine 80 per cent effective against transmission, what coverage does the simple formula require?",
+   "a": "100 per cent",
+   "wrong": [
+    "64 per cent",
+    "80 per cent",
+    "95 per cent"
+   ],
+   "why": "The immune proportion needed is 1 minus 1/5, or 80 per cent, and dividing by 0.8 gives 100 per cent."
+  },
+  {
+   "q": "How should the estimated measles antibody half-life of 3,014 years be interpreted?",
+   "a": "As a sign that no decline could be detected in the study period",
+   "wrong": [
+    "As proof that measles antibody molecules never break down",
+    "As a printing error for 30 years",
+    "As the time for which vaccination prevents every infection"
+   ],
+   "why": "The confidence interval runs from about a century to infinity, so the data show only that decline was too slow to measure."
+  },
+  {
+   "q": "Why does tetanus vaccination not generate herd immunity?",
+   "a": "The infection is acquired from the environment and does not spread between people",
+   "wrong": [
+    "The antibody produced lasts for only a few weeks",
+    "The reproduction number of tetanus is too high",
+    "The vaccine protects against infection but not against illness"
+   ],
+   "why": "Indirect protection arises from interrupting transmission between people, which does not occur with tetanus."
+  }
+ ],
+ "discussion": [
+  "Was the template hypothesis a reasonable theory in 1940? What evidence should have led its supporters to abandon it, and when?",
+  "If herd immunity thresholds rest on assumptions that no real population satisfies, are published numerical targets still useful to governments?",
+  "Should decisions about additional vaccine doses rest on antibody levels, on observed illness, or on something else? What are the risks of each choice?"
+ ],
+ "sources": [
+  {
+   "title": "Immunology's Coming of Age (S. H. E. Kaufmann, 2019)",
+   "publisher": "Frontiers in Immunology, via PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6456699"
+  },
+  {
+   "title": "Clonal selection",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Clonal_selection"
+  },
+  {
+   "title": "V(D)J recombination",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/V(D)J_recombination"
+  },
+  {
+   "title": "Affinity maturation",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Affinity_maturation"
+  },
+  {
+   "title": "T cell",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/T_cell"
+  },
+  {
+   "title": "Mechanisms that determine plasma cell lifespan and the duration of humoral immunity (I. J. Amanna and M. K. Slifka, 2010)",
+   "publisher": "Immunological Reviews, via PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7165522"
+  },
+  {
+   "title": "Correlates of Protection Induced by Vaccination (S. A. Plotkin, 2010)",
+   "publisher": "Clinical and Vaccine Immunology, via PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2897268"
+  },
+  {
+   "title": "Herd Immunity: A Rough Guide (P. Fine, K. Eames and D. L. Heymann, 2011)",
+   "publisher": "Clinical Infectious Diseases (author-hosted course copy)",
+   "url": "https://andreashandel.github.io/IDEMAcourse/media/fine11cid.pdf"
+  },
+  {
+   "title": "The gift of lasting immunity (B. F. Mandell, 2025)",
+   "publisher": "Cleveland Clinic Journal of Medicine",
+   "url": "https://www.ccjm.org/content/92/5/263"
+  },
+  {
+   "title": "Past seasons' influenza vaccine effectiveness estimates",
+   "publisher": "US Centers for Disease Control and Prevention",
+   "url": "https://www.cdc.gov/flu-vaccines-work/php/effectiveness-studies/past-seasons-estimates.html"
+  },
+  {
+   "title": "Original antigenic sin",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Original_antigenic_sin"
+  },
+  {
+   "title": "Herd immunity",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Herd_immunity"
+  }
+ ]
+}

@@ -1,0 +1,296 @@
+{
+ "n": 17,
+ "title": "Rare Harms, False Alarms and Public Confidence: Vaccine Safety Science since the 1970s",
+ "when": "1970s – today",
+ "abstract": "How can a society detect a harm that strikes one recipient in fifty thousand, and how should it act on the finding? This chapter examines vaccine safety as a problem in statistics, institutions and politics. It shows why clinical trials cannot exclude rare adverse events, and follows three cases in which surveillance found something real: Guillain-Barré syndrome in 1976, intussusception after RotaShield in 1999, and the clotting and cardiac events of 2021. It contrasts them with the claim that measles, mumps and rubella vaccine causes autism, which began with a fraudulent paper and failed every adequate test. The chapter then considers compensation law, compulsion, the measurement of trust and the legacy of research abuse. It argues that numbers alone never settled these episodes. Decisions turned on judgements about acceptable risk, on who bears it, and on how officials expected the public to respond, and those judgements were often left unstated.",
+ "sections": [
+  {
+   "heading": "The arithmetic of rare events",
+   "blocks": [
+    "A vaccine is given to healthy people, usually children, to prevent an illness that most of them would not have caught in the following year. The tolerance for harm is therefore far lower than for a treatment given to the sick, and the harms that matter are correspondingly rare. This creates a statistical difficulty that no amount of care in the conduct of a trial can remove. Before the first modern rotavirus vaccine, RotaShield, was licensed in the United States, 5 cases of intussusception, a folding of the bowel into itself, had been seen among 10,054 vaccinated infants and 1 among 4,633 who received placebo. The difference was not statistically significant, and the package insert said so [3]. Within a year of use the association had been established beyond reasonable doubt.",
+    "The limits can be stated exactly. If an adverse event strikes each recipient independently with a small probability, the chance that a trial will contain at least one case depends only on the product of that probability and the number vaccinated.",
+    {
+     "eq": "P(at least one case) = 1 − (1 − p)ⁿ ≈ 1 − e⁻ⁿᵖ",
+     "where": "p is the risk per recipient and n the number of recipients in the vaccinated group"
+    },
+    "Consider a trial with 20,000 people in the vaccinated group. For a harm that affects 1 in 10,000, np is 2 and the chance of seeing at least one case is about 86 per cent. For a harm that affects 1 in 100,000, np is 0.2 and the chance falls to about 18 per cent. Even when a case appears, it proves little, because most conditions of interest also occur in the absence of vaccination, and one or two cases cannot be told apart from background. The converse calculation gives the well-known rule of three. If no case is seen among n recipients, setting the probability of that outcome at 5 per cent gives an upper 95 per cent confidence limit of about 3/n. A clean result in 20,000 vaccinated people is thus compatible with a true risk as high as 1 in about 6,700.",
+    "The remedy is to make trials larger or to keep watching after licensure. Both have been used. After RotaShield, the manufacturers of its two successors ran trials of about 70,000 and 63,000 infants, sizes chosen largely because of a single rare complication [3]. In the RotaTeq trial there were 6 cases of intussusception in the vaccine group and 5 in the placebo group within 42 days, a relative risk of 1.6 with a 95 per cent confidence interval from 0.4 to 6.4 [4]. The width of that interval is instructive. Even a trial of this size, among the largest ever conducted before licensure, could not by itself distinguish no effect from a severalfold increase. What it could do was exclude an increase of the order of twentyfold, which was what had been reported for RotaShield in the period after the first dose [4]."
+   ]
+  },
+  {
+   "heading": "Signals, denominators and expected counts",
+   "blocks": [
+    "Post-licensure surveillance has two stages that are often confused. The first is signal detection. In a passive system, such as the American Vaccine Adverse Event Reporting System (VAERS) or the British Yellow Card scheme, clinicians, manufacturers and the public send in reports of illness that followed vaccination. Such systems cover a whole country cheaply, but the reports are incomplete, of uneven quality, and include events that would have happened anyway. When American officials calculated rates of heart inflammation after messenger RNA (mRNA) vaccination in 2021, they labelled them crude reporting rates, warned that they rested on passive reports, and noted that confirmed and unconfirmed cases were mixed together [5].",
+    "The second stage is signal evaluation, in which the question becomes comparative: did more cases occur than would have been expected? The basic instrument is the ratio of observed to expected events.",
+    {
+     "eq": "O/E = O / (N × r × t)",
+     "where": "O is the number of cases observed among N vaccinated people in a risk window of length t, and r is the background rate of the condition per person per unit time"
+    },
+    "Each term can mislead. The count of cases rises with publicity, since doctors who have read about a syndrome look for it. The number vaccinated is easier to know for a national programme than for a private market. The background rate varies with age, sex, season and diagnostic habit, and for uncommon conditions it may never have been measured properly. A risk window chosen after looking at the data will flatter the hypothesis that suggested it. For these reasons a signal from passive reports is normally tested with controlled designs. The RotaShield question was settled by a case-control study that compared the vaccination histories of 429 infants in hospital with intussusception and 1,763 matched infants without it [3]. Other designs link computerised vaccination and medical records for entire populations. The Danish registers used in the autism studies described below are the clearest example, since they allowed researchers to follow every eligible child born in the country over more than a decade [8].",
+    "The distinction between the two stages explains a recurrent public misunderstanding. A raw count of reports after vaccination is not a count of injuries caused by vaccination, in the same way that a count of telephone calls to a fire brigade is not a count of fires. It is equally wrong to dismiss such reports as worthless. By 17 June 1999 VAERS had received no more than a dozen reports of intussusception after RotaShield, from a population that had been given something like a million doses or more, and those few reports were enough to start the investigation that ended the vaccine's use [3].",
+    {
+     "table": {
+      "caption": "Table 1. Reported or estimated frequency of selected rare adverse events. Figures differ in method and are not strictly comparable [2, 3, 5, 6]",
+      "head": [
+       "Vaccine and period",
+       "Event",
+       "Basis of estimate",
+       "Frequency"
+      ],
+      "rows": [
+       [
+        "Swine influenza, US, 1976",
+        "Guillain-Barré syndrome",
+        "Excess risk estimated by the CDC",
+        "About 1 per 100,000 recipients"
+       ],
+       [
+        "RotaShield, US, 1998–1999",
+        "Intussusception",
+        "Case-control study",
+        "1 per 4,670 to 9,474 infants; later consensus about 1 per 10,000"
+       ],
+       [
+        "Rotarix",
+        "Intussusception",
+        "Post-licensure estimates",
+        "1 per 51,000 to 68,000 infants"
+       ],
+       [
+        "Oxford-AstraZeneca, UK, to 3 November 2021",
+        "Clotting with low platelets",
+        "425 reports, 24.9 million first doses",
+        "About 17 per million first doses"
+       ],
+       [
+        "mRNA COVID-19, US, to June 2021",
+        "Myocarditis, males 12–29",
+        "Crude VAERS rate within 7 days",
+        "40.6 per million second doses"
+       ],
+       [
+        "mRNA COVID-19, US, to June 2021",
+        "Myocarditis, females 12–29",
+        "Crude VAERS rate within 7 days",
+        "4.2 per million second doses"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "heading": "1976: acting before the evidence",
+   "blocks": [
+    "In early February 1976 the New Jersey health department sent the Centers for Disease Control (CDC) influenza isolates from recruits at Fort Dix. Most were an expected strain, but some proved to be a swine-type H1N1 virus thought to resemble that of 1918. Blood tests suggested that more than 200 recruits had been infected, which implied transmission from person to person. On 10 March the federal advisory committee on immunisation concluded that a pandemic was possible, and the director of the CDC, David Sencer, recommended that the government buy enough vaccine for the whole population. The request came to 137 million dollars [1].",
+    "The programme then met a series of obstacles that had little to do with virology. Commercial insurers told the manufacturers that they would no longer cover liability for the vaccine, the first notice coming in April, and the companies declined to supply it without protection. Congress passed indemnity legislation in August. In October three elderly people died of heart attacks after vaccination at one clinic in Pittsburgh. Investigation found no connection, but the deaths dominated the news [2]. Immunisation began in the autumn, and in ten weeks some 45 million people were immunised, a rate of delivery without precedent in the country [1]. The feared epidemic did not come.",
+    "By mid-December cases of Guillain-Barré syndrome, a condition in which the immune system damages peripheral nerves and causes weakness that is usually but not always reversible, had been reported among recipients in ten states. On 16 December the programme was suspended [2]. Sencer and his colleague Donald Millar later wrote that the moratorium followed from the possibility of an association, however small, at a time when there was no disease to set against it [1]. That is the essential point. The same risk in the midst of a severe pandemic would have been weighed quite differently.",
+    "The size of the effect can be reconstructed from published figures. One summary counted 362 cases in the six weeks after vaccination among about 45 million recipients, which is 8 per million. William Foege of the CDC put the incidence at about four times that in the unvaccinated. If so, roughly 90 of the 362 cases would have been expected without vaccination, and about 270 were in excess, or 6 per million. This is somewhat below the agency's usual figure of one additional case per 100,000, and the gap shows how sensitive such estimates are to the choice of window and comparison group [2]. Some writers have gone further and suggested that heightened reporting accounts for part of the excess, since doctors had been alerted to look for cases in vaccinated people [2]. The usual view is that a real but small risk was found.",
+    "The political judgement was harsher than the epidemiological one. Sencer lost his post early in 1977. His own retrospective account, written with Millar thirty years later, conceded that communication had been poor, that a presidential announcement had made a technical decision look partisan, and that regular briefings should have stated what was not known as plainly as what was. It nevertheless defended the choice, holding that when lives are at stake it is better to err by overreacting than by doing too little [1]."
+   ]
+  },
+  {
+   "heading": "RotaShield and the unstated threshold",
+   "blocks": [
+    "RotaShield was licensed on 31 August 1998. It was aimed at a virus that caused an estimated 55,000 to 70,000 hospital admissions and 20 to 60 deaths a year in the United States, and which was associated worldwide with about 453,000 child deaths a year, most of them in South Asia and sub-Saharan Africa. By the summer of 1999 about 1.5 million doses had been given to some 900,000 infants. On 13 July the CDC recommended a temporary halt, on 15 October the manufacturer withdrew the product, and a week later the advisory committee withdrew its recommendation. The highest risk lay three to seven days after the first dose [3].",
+    "The episode is commonly told as a triumph of surveillance. The historian Jason Schwartz, working from committee transcripts and interviews with former officials, has argued that this account leaves out the most interesting question, which is why the measured risk was judged unacceptable. No threshold was stated in advance or afterwards. The committee spent little time on the benefits forgone or on alternatives, such as restricting the vaccine to certain infants or ages. Officials told Schwartz that confidence in the childhood programme as a whole had weighed heavily with them, coming as the decision did in the same period as the measles vaccine controversy, a dispute about mercury preservatives and hostile congressional hearings. Yet the public justification referred to epidemiology alone [3].",
+    "A rough calculation shows what was at stake. Suppose that the vaccine had been given to a full American birth cohort of about four million, and take the later consensus risk of 1 in 10,000. The result would be about 400 cases of intussusception a year. In the American data, a little over half of the confirmed cases needed surgery and one infant among 98 died [3], so about four deaths might have been expected. Against this, a vaccine that prevented 69 to 91 per cent of severe disease could have averted something like 38,000 to 64,000 admissions and perhaps 14 to 55 deaths. On those figures the balance in the United States favoured the vaccine in aggregate, though the harm would have fallen on infants who might never have been seriously ill, and would have been caused by an act of public policy.",
+    "In a poor country the balance was not close. At a World Health Organization (WHO) meeting in February 2000, some participants noted that as many as 1 child in 250 in their countries died of rotavirus disease. That is 4,000 deaths in a birth cohort of one million. If a vaccine prevented only half of them it would save 2,000 lives, while a risk of 1 in 10,000 would produce 100 cases of intussusception, so that benefit would exceed harm by twenty to one even if every case were fatal. Health ministers nevertheless said that a product rejected in the United States had become politically impossible for them to use [3]. The manufacturer, whose market was American, did not pursue it further. Seven years passed before replacements were licensed. The successor Rotarix was also found to carry a risk of intussusception, about 1 in 51,000 to 68,000, and agencies continued to recommend it on the ground that the benefits were greater [3]. The principle had been available in 1999. What had changed was the size of the risk and the willingness to argue the comparison in public."
+   ]
+  },
+  {
+   "heading": "Pandemic vaccines under observation",
+   "blocks": [
+    "The mass vaccination that began in December 2020 exposed so many people so quickly that very rare effects became visible within weeks. In March 2021 European regulators received reports of thrombosis in unusual places, notably the venous sinuses that drain the brain, combined with a low count of platelets, in recipients of the Oxford-AstraZeneca vaccine. The combination was paradoxical, since platelets are needed for clotting. Laboratories soon found antibodies against platelet factor 4, a protein released by platelets, resembling those seen in an established complication of treatment with the anticoagulant heparin. None of the reported patients had received heparin. The antibodies activate platelets, which both forms clots and consumes the platelets [6].",
+    "In Germany 31 cases of cerebral venous sinus thrombosis were recorded among 2.7 million recipients, or about 1 in 87,000. In the United Kingdom the regulator had counted 425 cases of clotting with low platelets by early November 2021, against 24.9 million first doses, with 73 deaths. That is 17 cases and 3 deaths per million first doses, and a fatality among recognised cases of 17 per cent [6]. Among 294 people in one early series mortality was 22 per cent. Recognition mattered in practice, because some of the usual treatment for clots was thought unsuitable, and a syndrome that has been defined can be looked for.",
+    "National responses diverged even though regulators were reading much the same data. Denmark stopped using the vaccine, Germany and the Netherlands confined it to people aged over 60, the United Kingdom offered alternatives first to adults under 30, and Australia advised another product for those under 50. The Janssen vaccine, which also used an adenovirus vector, was linked to the same syndrome in April 2021, and in May 2022 the American regulator limited its use [6]. These differences need not indicate that anyone was unscientific. The risk of death from COVID-19 rose steeply with age, whereas the clotting syndrome was reported more often in younger adults, so the balance of risks depended on age, on the amount of virus circulating and, above all, on whether another vaccine was in the refrigerator. A country with ample supplies of an alternative gave up little by switching. A country without them faced a different decision, much as in 1999.",
+    "The mRNA vaccines produced a different signal, inflammation of the heart muscle, concentrated in young males within days of the second dose. Crude American rates were 62.8 per million second doses in boys aged 12 to 17 and 50.5 in men aged 18 to 24, compared with 2.4 in men of 30 and over [5]. The advisory committee published an explicit comparison. For each million second doses given to males aged 12 to 29, it expected 39 to 47 cases of myocarditis and, over 120 days, the prevention of 11,000 cases of COVID-19, 560 hospital admissions, 138 admissions to intensive care and 6 deaths [5]. Admissions prevented thus outnumbered cases of myocarditis by between 12 and 14 to one. The document also listed what might alter the result: the level of transmission, new variants, and the unknown longer course of the cases. Whatever view is taken of the conclusion, the form of the argument was an advance on that of 1999, since a critic could change an assumption and see what followed."
+   ]
+  },
+  {
+   "heading": "The autism claim: fraud, refutation and persistence",
+   "blocks": [
+    "On 28 February 1998 The Lancet published a report on 12 children by Andrew Wakefield and colleagues at the Royal Free Hospital in London. It associated bowel disease and developmental disorder with the combined measles, mumps and rubella (MMR) vaccine. A series of 12 selected cases without a comparison group could not have established such a link even if every observation had been accurate, and they were not accurate. The journalist Brian Deer found undeclared conflicts of interest and manipulated evidence. The journal partly retracted the paper in 2004 and fully in February 2010, and in May of that year the General Medical Council found Wakefield guilty of serious professional misconduct and removed him from the medical register. In January 2011 a signed editorial in the BMJ called the article fraudulent. British legal aid had by then paid about 15 million pounds towards the associated litigation, most of it to lawyers and expert witnesses [7].",
+    "The hypothesis was nonetheless tested as if it had been honestly proposed. The most powerful single study followed 657,461 children born in Denmark from 1999 to 2010, of whom 6,517, or just under 1 per cent, were diagnosed with autism. The adjusted hazard ratio comparing vaccinated with unvaccinated children was 0.93, with a 95 per cent confidence interval of 0.85 to 1.02, and no increase was found in children with an autistic sibling, in those with other risk factors, or in particular periods after vaccination [8]. A confidence interval states what has been excluded as well as what has been found. With a baseline of about 1 per cent, an upper limit of 1.02 corresponds to an increase of at most about 2 cases per 10,000 children, and the best estimate is no increase whatever. A meta-analysis in 2014 pooled more than 1.25 million children and reached the same answer [7].",
+    "Critics have pointed out that such studies are observational. Children who are not vaccinated differ from those who are, and early signs of developmental difficulty might lead parents to avoid vaccination, which would bias the comparison. The Danish investigators addressed this by adjusting for known risk factors and by examining families in which a sibling had already been diagnosed, and they acknowledged that individual medical charts had not been reviewed [8]. No single design is free of weakness. The strength of the conclusion comes from agreement among studies with different weaknesses, in different countries, by different teams.",
+    "As one version of the claim failed, others took its place. Attention moved to thiomersal, a preservative containing ethylmercury, then to aluminium salts used to strengthen the immune response, and then to the number of vaccines given. The WHO's Global Advisory Committee on Vaccine Safety examined the matter in 2002, 2004 and 2012, and again in November 2025, when it reviewed 31 primary studies published since 2010 together with a separate body of work on aluminium. It reaffirmed that the evidence shows no causal link [9]. The migration of the claim matters to its analysis. A hypothesis that is replaced each time it is refuted cannot be finally disposed of by any study, which helps to explain why evidence of exceptional quality has not ended the dispute."
+   ]
+  },
+  {
+   "heading": "Compensation and compulsion",
+   "blocks": [
+    "If a community asks individuals to accept a small risk for a shared benefit, it is arguable that the community should bear the cost when the risk materialises. In the United States this argument was adopted under pressure. Lawsuits over the whole-cell pertussis component of the combined diphtheria, tetanus and pertussis vaccine led to large awards in the early 1980s, most manufacturers left the market, and officials feared shortages. The National Childhood Vaccine Injury Act of 1986 created a no-fault scheme, in operation from 1988 and financed by an excise tax of 75 cents on each dose. Claims are decided on the balance of probabilities, and by 2023 the scheme had paid out nearly 4.6 billion dollars [12].",
+    "Those totals are often misread. Between 2006 and 2020 awards were made at a rate of about 1.2 per million doses, and about 60 per cent of compensation came through settlements in which the government did not concede that the vaccine was responsible [12]. The legal standard is deliberately more generous than the scientific one. It was not, however, without limits. More than 5,300 petitions alleged that vaccines had caused autism, and the court heard six test cases on two theories. It rejected all six in rulings of 2009 and 2010 [12].",
+    "Compulsion raises the converse question of what the individual owes to others. Economists describe the protection that a vaccinated person gives to neighbours as a positive externality, and herd immunity as a public good on which people may free-ride [13]. A parent who weighs only private costs and benefits will rationally do less than is best for all, and more so as the disease becomes rare. This provides an argument for intervention, but it does not determine its form. The United States Supreme Court held in 1905, in Jacobson v. Massachusetts, that a state could require vaccination in a smallpox epidemic. All fifty states now require certain vaccines for attendance at public schools, but nearly all allow some non-medical exemption. Australia withdrew certain family benefits from conscientious objectors in 2016. The European Court of Human Rights ruled in 2021 that the Czech childhood mandate did not breach the European Convention [13].",
+    "The evidence on whether mandates work is more qualified than either side tends to allow. School-entry requirements do raise uptake in the United States, but most of the studies are American, and several European countries with no mandate have achieved coverage against whooping cough as high as that in the United States [13]. A legal requirement can overcome inertia and inconvenience. Whether it persuades or hardens those with firm objections is uncertain, and coverage in Australia rose without removing hesitancy [11]."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: what drives confidence?",
+   "blocks": [
+    "Falls in confidence can be large and fast. In Britain a report of 1974 attributed 36 neurological reactions to whooping cough vaccine, and a prominent academic questioned whether its benefits outweighed its risks. After intense coverage in the press and on television, uptake fell from 81 to 31 per cent, and epidemics followed. Uptake passed 90 per cent only after an official reassessment [11]. The MMR episode was shallower but more prolonged. National uptake fell from 92 per cent in 1996 to 84 per cent in 2002, and as low as 61 per cent in parts of London in 2003 [7]. The national change looks modest until it is expressed as the proportion unprotected, which doubled from 8 to 16 per cent. Recorded measles cases rose from 56 in 1998 to 449 in the first five months of 2006 [7].",
+    "One disagreement concerns the cause of such falls. The older explanation is a deficit of knowledge, for which the remedy is information. Trials have given this limited support. Correcting false beliefs does not reliably change behaviour, and in one study of influenza vaccine it reduced misconceptions without increasing uptake. Combined measures, which improve access, remind families and engage clinicians, appear to do better, although the best approach remains uncertain [11]. A second explanation stresses the news media, which in the MMR affair often gave equal time to an anecdote and to a large body of research, producing what critics have called false balance [7]. A third regards hesitancy as a reasonable response by people whom institutions have treated badly.",
+    "The usual example of the third is the study of untreated syphilis at Tuskegee, Alabama. From 1932 to 1972 the United States Public Health Service observed 399 African American men with the disease and 201 without it, never told them their diagnosis, and withheld penicillin after it had become standard treatment [14]. It involved no vaccine, but it is regularly invoked in discussions of vaccine trust. The economists Marcella Alsan and Marianne Wanamaker estimated that its disclosure in 1972 reduced older Black men's use of health care, and lowered their life expectancy at the age of 45 by up to 1.4 years. Others are more cautious. Vanessa Northington Gamble argued that mistrust had much older roots and that Tuskegee had become a convenient symbol. Surveys have found that knowledge of the study does not reliably predict unwillingness to take part in research [14]. The dispute has practical consequences. If mistrust derives from one scandal, an apology may help. If it derives from continuing experience, only a change in that experience will do so.",
+    "A final debate concerns the institutions themselves. In late 2025 the CDC, long one of the bodies that had rejected a link between vaccines and autism, altered its website to say that the statement that vaccines do not cause autism was not evidence-based, on the ground that studies had not ruled out the possibility for vaccines given in infancy. The same page acknowledges that expert reviews had found strong evidence against an association with MMR [10]. The argument runs together two different propositions. Science can never show that a risk is precisely zero, so in that sense no harm is ever excluded. It can show that an effect, if there is one, must be smaller than some stated size, and that is what the studies have done. The WHO committee, reviewing the literature within weeks of the change, concluded once more that no causal link exists [9]. The reversal shows that official reassurance, on which much of the public understanding of vaccine safety has depended, is itself a product of politics as well as evidence.",
+    "These cases support a limited conclusion. Surveillance worked in 1976, 1999 and 2021, in the sense that harms of the order of one in ten thousand to one in a hundred thousand were found within weeks or months. It has not been able to supply agreement on what should follow. Where officials set out their comparison openly, as in the myocarditis analysis, disagreement could at least be about something definite [5]. Where they did not, as Schwartz shows for RotaShield, the reasons had to be recovered by a historian [3]."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Passive surveillance",
+   "def": "A system that collects adverse event reports sent in voluntarily by clinicians, manufacturers or the public, without actively searching for cases or following a defined population."
+  },
+  {
+   "term": "Signal",
+   "def": "Information suggesting a possible new causal association between a product and an event, strong enough to justify investigation but not in itself proof."
+  },
+  {
+   "term": "Background rate",
+   "def": "The frequency with which a condition occurs in a comparable population in the absence of the exposure under study."
+  },
+  {
+   "term": "Attributable risk",
+   "def": "The additional number of cases per recipient that is caused by an exposure, over and above the background rate."
+  },
+  {
+   "term": "Hazard ratio",
+   "def": "The rate at which an event occurs in one group divided by the rate in another over time, with 1 indicating no difference."
+  },
+  {
+   "term": "Intussusception",
+   "def": "An obstruction in which one segment of the intestine slides into the next, treated by enema or surgery."
+  },
+  {
+   "term": "Guillain-Barré syndrome",
+   "def": "An acute immune-mediated disorder of the peripheral nerves that causes weakness and sometimes paralysis, usually with substantial recovery."
+  },
+  {
+   "term": "Positive externality",
+   "def": "A benefit of an activity that falls on people other than those who undertake it and that they do not pay for."
+  },
+  {
+   "term": "No-fault compensation",
+   "def": "A scheme that pays for injury without requiring proof that any party was negligent."
+  }
+ ],
+ "check": [
+  {
+   "q": "A trial vaccinates 20,000 people and sees no case of a certain rare event. What does the rule of three imply?",
+   "a": "The true risk could still be as high as about 1 in 6,700",
+   "wrong": [
+    "The vaccine has been shown not to cause the event",
+    "The true risk is about 1 in 20,000",
+    "The true risk is certainly below 1 in 60,000"
+   ],
+   "why": "The upper 95 per cent confidence limit is about 3/n, and 3/20,000 is about 1 in 6,700."
+  },
+  {
+   "q": "What is Jason Schwartz's main criticism of the usual account of the RotaShield withdrawal?",
+   "a": "That officials did not state what level of risk was unacceptable, or how far concern for public confidence had shaped the decision",
+   "wrong": [
+    "That the link with intussusception was invented by a competitor",
+    "That surveillance failed to detect the problem for a decade",
+    "That the vaccine did not work against severe disease"
+   ],
+   "why": "Schwartz used transcripts and interviews to show that value judgements were made but the public justification cited epidemiology alone."
+  },
+  {
+   "q": "Why did European countries adopt different age limits for the same adenovirus-vector vaccine in 2021?",
+   "a": "The balance of risk varied with age, local transmission and the availability of alternative vaccines",
+   "wrong": [
+    "Each country found a different biological cause of the clotting syndrome",
+    "Only some countries had any reports of clotting",
+    "The vaccine had a different formula in each country"
+   ],
+   "why": "COVID-19 risk rose with age while the syndrome was reported more in younger adults, and switching cost little where alternatives existed."
+  },
+  {
+   "q": "What does a hazard ratio of 0.93 with a 95 per cent interval of 0.85 to 1.02 show about MMR and autism in the Danish cohort?",
+   "a": "No increase was found, and any increase larger than about 2 per cent in relative terms is unlikely",
+   "wrong": [
+    "Vaccination raised the risk of autism by 93 per cent",
+    "The study was too small to say anything",
+    "Exactly 93 per cent of vaccinated children were free of autism"
+   ],
+   "why": "The interval includes 1 and its upper limit is 1.02, so the data are compatible with no effect and not with a sizeable increase."
+  }
+ ],
+ "discussion": [
+  "Should regulators publish in advance the level of risk at which they would withdraw a vaccine, or would a fixed threshold make sensible decisions harder?",
+  "Was it defensible for a safety decision taken for American infants to determine, in effect, whether infants in high-mortality countries could receive the same vaccine?",
+  "If a claim changes form each time it is refuted, how should scientific bodies decide when further research on it is no longer justified?"
+ ],
+ "sources": [
+  {
+   "title": "Reflections on the 1976 Swine Flu Vaccination Program (Sencer and Millar, 2006)",
+   "publisher": "Emerging Infectious Diseases, CDC",
+   "url": "https://wwwnc.cdc.gov/eid/article/12/1/05-1007_article"
+  },
+  {
+   "title": "1976 swine flu outbreak",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/1976_swine_flu_outbreak"
+  },
+  {
+   "title": "The First Rotavirus Vaccine and the Politics of Acceptable Risk (Schwartz, 2012)",
+   "publisher": "The Milbank Quarterly, via PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3460207/"
+  },
+  {
+   "title": "Prevention of Rotavirus Gastroenteritis Among Infants and Children: Recommendations of the ACIP (2006)",
+   "publisher": "Morbidity and Mortality Weekly Report, CDC",
+   "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5512a1.htm"
+  },
+  {
+   "title": "Use of mRNA COVID-19 Vaccine After Reports of Myocarditis Among Vaccine Recipients: Update from the ACIP, June 2021",
+   "publisher": "Morbidity and Mortality Weekly Report, CDC",
+   "url": "https://www.cdc.gov/mmwr/volumes/70/wr/mm7027e2.htm"
+  },
+  {
+   "title": "Embolic and thrombotic events after COVID-19 vaccination",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Embolic_and_thrombotic_events_after_COVID-19_vaccination"
+  },
+  {
+   "title": "MMR vaccine and autism",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/MMR_vaccine_and_autism"
+  },
+  {
+   "title": "Measles, Mumps, Rubella Vaccination and Autism: A Nationwide Cohort Study (Hviid et al., 2019; abstract)",
+   "publisher": "Annals of Internal Medicine, via PubMed",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30831578/"
+  },
+  {
+   "title": "WHO expert group's new analysis reaffirms there is no link between vaccines and autism (11 December 2025)",
+   "publisher": "World Health Organization",
+   "url": "https://www.who.int/news/item/11-12-2025-who-expert-group-s-new-analysis-reaffirms-there-is-no-link-between-vaccines-and-autism"
+  },
+  {
+   "title": "Autism and Vaccines (page as updated in 2026)",
+   "publisher": "Centers for Disease Control and Prevention",
+   "url": "https://www.cdc.gov/vaccine-safety/about/autism.html"
+  },
+  {
+   "title": "Vaccine hesitancy",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vaccine_hesitancy"
+  },
+  {
+   "title": "National Vaccine Injury Compensation Program",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/National_Vaccine_Injury_Compensation_Program"
+  },
+  {
+   "title": "Vaccination policy",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vaccination_policy"
+  },
+  {
+   "title": "Tuskegee Syphilis Study",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tuskegee_Syphilis_Study"
+  }
+ ]
+}

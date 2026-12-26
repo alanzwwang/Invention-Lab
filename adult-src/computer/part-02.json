@@ -1,0 +1,280 @@
+{
+ "n": 2,
+ "title": "Logarithms, Carries and Stepped Drums: The Technical and Commercial Origins of Mechanical Arithmetic",
+ "when": "1614 – 1820s, with consequences to the 1870s",
+ "abstract": "Between 1614 and 1820 European mathematicians and craftsmen developed two distinct ways of making arithmetic cheaper. One changed the mathematics: logarithms turned multiplication into addition, first in printed tables and then as lengths on a slide rule. The other changed the performer: the machines of Wilhelm Schickard, Blaise Pascal, Gottfried Wilhelm Leibniz and Charles-Xavier Thomas de Colmar transferred digit-by-digit addition to wheels. This chapter explains Napier's original definition, the accuracy limits of tables and rules, the mechanical problem of the carry, and the stepped drum. It argues that the two paths complemented each other for more than two centuries, and that the chief obstacles to mechanical calculation were reliable carrying, manufacture and demand. Evidence from sales records shows that the arithmometer, often described as mass-produced, sold only about 1,500 examples by 1878. The chapter ends with disputes about priority, reliability and commercial success, and with the place of Leibniz's binary arithmetic in later computing.",
+ "sections": [
+  {
+   "heading": "The cost of a multiplication",
+   "blocks": [
+    "Long multiplication is expensive in a way that addition is not. Adding two eight-digit numbers requires about eight digit additions and a few carries. Multiplying them requires 64 digit products, which must then be added in eight shifted rows. Division and the extraction of roots are worse. For an astronomer reducing observations, or a surveyor working through triangles, the burden was not only the time spent but the number of places at which a mistake could enter. John Napier, laird of Merchiston near Edinburgh, described the problem in just these terms, complaining that the multiplication, division and root extraction of great numbers produced \"slippery errors\" as well as tedium, and proposing to replace them with addition, subtraction and division by two or three [1].",
+    "There are two ways to reduce such a cost. The first is to transform the problem, so that the same answer is reached through easier operations. The second is to keep the operations and transfer them to a device. In the seventeenth century both routes were opened within ten years of each other. Napier's logarithms were published in 1614 [2]. Schickard described a calculating machine to Johannes Kepler in 1623 [5]. The two approaches are sometimes presented as stages in a single progression from tables to machines, but for the next two and a half centuries tables did far more of the world's calculation, and the machines remained rare.",
+    "The two paths also represent quantities differently. A table or a wheel with ten stopping positions is digital: it deals in separate symbols and, if used correctly, gives a definite number of exact digits. A slide rule is analog: it represents a number by a length, and the precision of the answer depends on how finely the length can be made and read. That distinction, which became important again in the twentieth century, was already fully present by the 1620s."
+   ]
+  },
+  {
+   "heading": "Napier's definition and the construction of the first tables",
+   "blocks": [
+    "Modern textbooks define a logarithm as an exponent. Napier did not, and could not easily have done so, since exponential notation of that kind was not yet established. He defined logarithms by motion. One point travels along an endless line at constant speed. A second starts at the same speed along a line of fixed length, but slows down so that its speed is always proportional to the distance it still has to cover. When the second point has a distance x remaining, the distance y travelled by the first is the logarithm of x [1]. As y grows by equal steps, x shrinks by equal ratios, which is the essential property.",
+    "Napier took the fixed length to be 10,000,000, because he was interested in trigonometry and the best tables of sines then available were calculated to seven places [1]. The consequence is that his logarithm of 10,000,000 is zero, and the logarithms of smaller numbers are positive. In modern notation the relationship is as follows.",
+    {
+     "eq": "NapLog(x) = −10⁷ × ln(x / 10⁷)",
+     "where": "x is a number between 0 and 10⁷ (in practice a sine multiplied by ten million) and ln is the natural logarithm"
+    },
+    "For an angle of 19 degrees, for example, the sine is 0.32556815 and the table gives a logarithm equivalent to 1.12218345, which agrees with the negative natural logarithm of the sine to about the last place printed [2]. The Descriptio of 1614 contained 57 pages of explanation and 90 pages of tables, at intervals of one minute of arc [2]. It was therefore a tool for people who solved triangles, chiefly astronomers and navigators, and not a general table of the logarithms of whole numbers.",
+    "How the numbers had been produced was explained only in the Constructio, published by Napier's son Robert in 1619, two years after his father's death [2]. The method shows a sharp eye for computational cost. Napier built geometric progressions with ratios such as 0.9999999 and 0.99999. Multiplying by such a ratio needs only a shift of the decimal places and a subtraction, so a long sequence of products could be generated without performing a single ordinary multiplication. He trapped the logarithm of 0.9999999 between two close bounds and took the midpoint. From these foundations he prepared a principal table of 69 columns and 21 rows, containing 1,449 values, and obtained the rest by interpolation [2]. One of the auxiliary tables contains an arithmetical slip in its last entry, 9995001.222927 where the correct figure is 9995001.224804 [2]. Even the inventor of the method was exposed to the errors he had hoped to remove."
+   ]
+  },
+  {
+   "heading": "From an ingenious table to a public infrastructure",
+   "blocks": [
+    "Napier's scale was awkward for general use because the logarithm of 1 was not zero, so that every product required a correction. Henry Briggs, a professor at Gresham College in London, travelled to Edinburgh and spent about a month with him on the first of two visits. Briggs proposed a system based on ten in which the logarithm of 1 is zero, and Napier agreed [1]. With that convention, moving the decimal point changes only the whole-number part of the logarithm, and one table serves for numbers of every size.",
+    {
+     "eq": "log₁₀(a × b) = log₁₀ a + log₁₀ b",
+     "where": "a and b are positive numbers; the product is found by adding two tabulated values and looking up the number whose logarithm is the sum"
+    },
+    "Briggs published a first table in 1617. His Arithmetica Logarithmica of 1624 gave the logarithms of the numbers from 1 to 20,000 and from 90,000 to 100,000 to fourteen decimal places. The interval between was left open, and Briggs suggested that a team of calculators might fill it, offering specially designed paper for the purpose [3]. In 1628 Adriaan Vlacq, working in Gouda, issued a table that covered the missing numbers and so completed the range to 100,000 [3]. Here, a century and a half before the better known French tables of the revolutionary period, is a proposal for organised group computing with standard forms.",
+    "The gain for users was large, and it can be estimated. A multiplication of two numbers to seven figures by hand involves 49 digit products and the addition of seven rows. With tables it becomes two consultations, one addition of about seven digits, and one reverse consultation, plus interpolation for the final figures. The interpolation is safe because logarithms change smoothly. Between two entries separated by a step h near the number x, the greatest error made by assuming a straight line is approximately 0.4343 h² / (8 x²). In a table with four-figure arguments, at the worst point, where x = 1,000 and h = 1, this comes to about 0.00000005, far below the rounding error of a five-place or six-place table.",
+    "The gain was bought with a new dependency. Whoever uses a table trusts every person who computed, copied and set it. The slip in Napier's own auxiliary table shows how easily a wrong figure could survive into print [2], and an error in a standard work could be inherited by every later table copied from it. A logarithm table was thus an early piece of shared technical infrastructure. It concentrated labour in one place, spread the benefit widely and spread the mistakes in the same way. The history of computing in the following two centuries, including the work of Charles Babbage, was shaped as much by the second fact as by the first."
+   ]
+  },
+  {
+   "heading": "Logarithms as lengths",
+   "blocks": [
+    "If the logarithm of a number is laid off as a distance, two numbers can be multiplied by joining two distances. Edmund Gunter made a single logarithmic scale in 1620, to be used with a separate instrument for transferring lengths. Around 1622 William Oughtred placed two such scales side by side so that one could slide against the other [4]. His design reached the public mainly through his pupil William Forster's publication of 1632, by which time another former pupil, Richard Delamain, had become his bitter opponent in a dispute over priority [4]. The instrument then developed slowly. The arrangement that became standard, with a sliding cursor and the main work done on two single-decade scales, is due to the French artillery officer Amédée Mannheim in 1859 [4].",
+    "The precision of a slide rule follows from its geometry. On a scale of length L that covers one decade, a reading error of δ in position causes the same proportional error everywhere on the scale.",
+    {
+     "eq": "Δx / x = ln(10) × δ / L ≈ 2.303 δ / L",
+     "where": "Δx / x is the relative error of the reading, δ the error in position and L the length of one decade, in the same units as δ"
+    },
+    "For the common rule with a scale of 25 centimetres and a reading error of 0.1 millimetre, the relative error is 2.303 × 0.1 / 250, or about 0.0009, a little under one part in a thousand. This is why ordinary slide rules are said to give three significant figures [4]. Each additional digit would require a scale ten times longer. Makers wound scales around cylinders or cut them into parallel segments, and Edwin Thacher's rule of 1881 reached four or five figures, but at the cost of portability [4].",
+    "A constant relative error suits engineering well, since the strength of a beam or the flow in a pipe is seldom known to better than one per cent. It does not suit accounting, in which every penny must be exact and sums are mostly additions, an operation the slide rule supports poorly [4]. The user also has to supply the position of the decimal point. This was often praised as a discipline that made engineers estimate their answers, but it was equally a source of blunders. The market for calculation was in this way divided quite early. Those who needed proportion could use a rule, those who needed many figures used tables, and those who needed exact sums still had pen, paper and counters. The machines were aimed first at the third group."
+   ]
+  },
+  {
+   "heading": "Schickard, Pascal and the problem of the carry",
+   "blocks": [
+    "To add mechanically, a machine needs a wheel for each decimal place, a way to advance it by a chosen number of steps, and a way to move the next wheel by one whenever a wheel passes from nine to zero. The third requirement is the difficult one. Adding 1 to 999,999 obliges six wheels to pass through zero and a seventh to advance. If each wheel drives the next directly, the force for the whole chain has to be supplied at one instant through the first.",
+    "Wilhelm Schickard, professor at Tübingen, wrote to Kepler on 20 September 1623 that he had made a machine which calculated \"instantaneously and automatically\" from given numbers and carried tens or hundreds to the left by itself [5]. It combined rotating cylinders bearing Napier's multiplication rods with an adding device of six digits. Subtraction was performed by turning the dials backwards, and a bell warned of overflow [6]. In a letter of 25 February 1624 he reported that the unfinished machine being built for Kepler by Johann Pfister had been destroyed by fire [5]. The design used a single tooth to push the neighbouring wheel through a tenth of a turn and then release it. This is difficult to achieve reliably and works only over a few places, since a longer chain of carries could damage the gears [6].",
+    "Pascal began work in 1642, at the age of eighteen, and presented his machine in 1645 [7]. His solution to the carry, the sautoir, separates the storage of energy from its release. While a wheel moves from zero towards nine it gradually raises a small weighted arm. As it passes to zero the arm is freed, falls, and pushes the next wheel forward by one step. Gravity does the work, and the wheels are never linked directly to each other [7]. The user pays for each carry in small instalments during ordinary turning, and a long cascade can pass along the machine without a corresponding effort at the input. In modern terms each stage regenerates the signal, just as an electronic logic stage restores a weakened voltage and passes it on at full strength.",
+    "The sautoir works in one direction only, so the wheels cannot be reversed for subtraction. Pascal used complements. For a machine with n decimal places, the nines' complement of a number A is what must be added to it to give a row of nines, and the display could be switched to show either the number or its complement [7].",
+    {
+     "eq": "A − B = C(C(A) + B), where C(X) = (10ⁿ − 1) − X",
+     "where": "n is the number of decimal places, A is not smaller than B, and C is the nines' complement"
+    },
+    "The rule can be verified in one line. If M stands for the row of nines, then C(A) + B is M − A + B, and the complement of that is M − (M − A + B), which is A − B. To subtract 2,758 from 6,403 on four wheels, the operator enters 6,403 so that its complement 3,596 stands on the wheels, adds 2,758 to obtain 6,354, and reads the complement of that, 3,645. Each complement is found digit by digit, without any borrowing. The same idea, transferred to base two, is how nearly all modern processors subtract.",
+    "The one-way movement had a further consequence. The machine could not be cleared by winding it back. The operator instead set every wheel to its highest value and added one, so that a carry ran through the whole register and left it at zero [7]. The procedure cleared the machine and tested it at the same time, because a single weak carry would leave a visible fault. Designers of electronic adders still use the longest possible carry chain as a critical test, since it sets the limit on speed.",
+    "Pascal's accounting model also had to follow French money, with 12 deniers to the sol and 20 sols to the livre [7]. Its two lowest wheels therefore had bases of 12 and 20 while the others had ten. Adding 14 livres 17 sols 8 deniers to 5 livres 6 sols 7 deniers gives 15 deniers, or 1 sol 3 deniers; then 24 sols, or 1 livre 4 sols; and a total of 20 livres 4 sols 3 deniers. A clerk had to know the two exchange rules. The machine had them cut into its wheels, which was a genuine advantage over decimal devices and a genuine limitation, since a machine for one currency was useless for another."
+   ]
+  },
+  {
+   "heading": "Leibniz: the stepped drum and the binary alternative",
+   "blocks": [
+    "An adding machine can multiply only by repeated addition, and on Pascal's machine each repetition has to be entered again by hand. Leibniz's contribution was to separate setting a number from adding it. His stepped drum is a cylinder with teeth of increasing length along its side. A small counting wheel slides along the axis and meets between none and nine teeth, depending on its position, so that one complete turn of the drum adds the chosen digit [8]. Once a number has been set, each turn of the crank adds all of it again. Moving the register sideways by one place multiplies the setting by ten.",
+    "The saving is easily calculated. To multiply by 24 requires four turns, a shift and two more turns, instead of twenty-four additions. For a multiplier of n random digits, the average number of turns is 4.5n, so an eight-digit multiplier needs about 36 turns and seven shifts. The operator performs long multiplication while the mechanism forms each partial product by adding. Leibniz showed a wooden model to the Royal Society on 1 February 1673. The surviving machine has an input section of eight digits and a register of sixteen, and is about 67 centimetres long [8]. It never became dependable, because of mechanical difficulties and a fault in the design of its carry mechanism. It was sent to Göttingen for repair in 1775 and forgotten there until 1876 [8].",
+    "Division reverses the procedure. The divisor is subtracted as often as possible in the highest position, the number of turns is noted as a digit of the quotient, and the carriage is moved one place before the process is repeated. Here the operator must watch for the moment at which the remainder becomes too small, and must undo a turn made in excess. Multiplication on the reckoner needs a person only to count turns, but division needs a person to compare quantities and act on the result. The difference looks slight at the desk. It is in fact the difference between a fixed sequence of operations and one that depends on intermediate results, and no calculating machine of this period could handle the second kind without human attention.",
+    "The history of the reckoner therefore separates the value of an idea from the value of an object. As a machine it failed. As a principle the stepped drum served in many kinds of calculating machine for some two hundred years, and into the 1970s in the portable Curta calculator [8].",
+    "Leibniz also studied arithmetic in base two. His first dedicated manuscript is dated 1679, and his well known paper on the subject appeared in 1703 [9]. He was not alone. Pingala's Indian treatise on poetic metre had classified patterns of short and long syllables in a binary manner, Thomas Harriot had examined binary notation in papers he did not publish, and Juan Caramuel y Lobkowitz had printed an account before Leibniz [9]. Leibniz's correspondence with the Jesuit missionary Joachim Bouvet led him to compare binary numerals with the hexagrams of the I Ching, whose arrangement by Shao Yong in the eleventh century resembles a binary count although it was not intended as arithmetic [9].",
+    "Seen from the workshop, binary had an obvious appeal and an obvious drawback. A decimal register for numbers below one million needs six wheels with ten positions each. A binary one needs twenty elements with two positions each. The total number of positions falls from 60 to 40, and an element that is only up or down is easier to make than one with ten accurate stops. But the number of carries is greater, and a clerk would have had to convert every input and output. With brass wheels and human readers, decimal was the sensible choice. The balance changed only when the elements became electrical switches and conversion itself could be done by the machine."
+   ]
+  },
+  {
+   "heading": "The arithmometer and the economics of reliability",
+   "blocks": [
+    "Charles-Xavier Thomas, called Thomas de Colmar, patented his arithmometer in 1820. He was the director of an insurance company, and not a mechanic by profession. The earliest surviving machine was made for him by the clockmaker Devrine in 1822 [10, 11]. The design united Leibniz's drums, a shifting carriage and a workable carry. Regular manufacture began only about 1851, however, after more than two decades in which the machine was largely absent from public view [10, 11]. About 5,500 had been made by the time production ended around 1915, and until about 1890 it had practically no rival in commercial production [11].",
+    "The historian Stephen Johnston has compared the claims made for the machine with the surviving figures. His sources include a report of 1878 that gives approximate sales by period, reproduced in Table 1. They amount to some 1,500 machines in more than half a century, and to no more than about a hundred a year even in the 1870s [10].",
+    {
+     "table": {
+      "caption": "Table 1. Approximate sales of the Thomas arithmometer reported in 1878, with annual averages calculated from them [10]",
+      "head": [
+       "Period",
+       "Machines sold",
+       "Approximate average per year"
+      ],
+      "rows": [
+       [
+        "To 1865",
+        "500",
+        "About 33, if counted from 1850"
+       ],
+       [
+        "1865 to 1870",
+        "300",
+        "60"
+       ],
+       [
+        "1870 to 1875",
+        "400",
+        "80"
+       ],
+       [
+        "1875 to 1878",
+        "300",
+        "100"
+       ],
+       [
+        "Total",
+        "1,500",
+        "About 54 over 1850 to 1878"
+       ]
+      ]
+     }
+    },
+    "Price was a barrier but not an absolute one. An advertisement of 1856 asked 250 francs for a machine with a ten-figure register and 500 for one with sixteen. In 1854 one commentator had estimated that a run of 10,000 could be made for under 100 francs each, against a current price of 300 [10]. The argument was circular in a way familiar to economists. Low cost required large volume, large volume required an established demand, and demand was held back by cost and by doubts about reliability. In England the machines cost roughly 12 to 20 pounds in the 1860s [10].",
+    "The professional group that adopted it first was the actuaries, whose work consists of very long series of similar products. Seventeen British insurance offices had bought machines by 1872. The Prudential used about 24, and its valuation of 1877 covered some 2.5 million policies, employed 300 clerks for six months and required about 4.6 million calculations [10]. Those figures imply around 15,000 calculations for each clerk, or perhaps a hundred per working day, and show how far the machine was a component in a large clerical organisation and not a substitute for it. They also show the cost of trust. The office ran calculations in parallel to detect errors, and in a single month of 1877 twelve of its machines needed repair [10]. A device that sometimes gives a wrong answer without warning has to be checked, and checking consumes much of the labour that the device was bought to save."
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "Three disagreements run through this history. The first concerns priority. In 1957 the Kepler scholar Franz Hammer announced that Schickard's drawings preceded Pascal's work by about twenty years, and Bruno von Freytag-Löringhoff completed a working reconstruction in 1960 [6]. This established the date of the design. It did not establish that a complete machine had worked. The reconstruction required an improved carry, and it is not known whether Schickard had one. Nor were the drawings wholly unknown before 1957, since they had been printed more than once from 1718 onwards [6]. The account by O'Connor and Robertson is more favourable to Schickard, stressing that the replica worked well and suited astronomical calculation [5]. The difference lies mainly in what is meant by \"first\": first described, first built, first shown to work, or first to be followed by others. Pascal most probably knew nothing of Schickard, so neither priority implies influence [6].",
+    "The second concerns numbers and credit. Accounts agree that eight or nine Pascalines survive, but not on how many were made. One gives about 50 prototypes followed by some 20 finished machines [7]. Another counts about 50 machines in all, of which perhaps 10 to 15 were sold [12]. The royal privilege of 1649 gave exclusive rights to Pascal alone, and historians have contrasted his silence about the craftsmen with the practice of Samuel Morland in England, who named his [7]. Leibniz and Thomas likewise depended on instrument makers and clockmakers whose names are less often remembered. The distinction between inventor and maker, which patent systems tend to harden, conceals the fact that precision work by clockmakers was the scarce resource in every one of these projects.",
+    "The third concerns the meaning of commercial success. The arithmometer is regularly called the first mass-produced calculator. Johnston accepts that it was commercially significant but rejects the term \"mass-produced\", doubts the story of steady improvement from 1820, and treats the claim that Thomas had spent 300,000 francs on it as promotional. Widespread acceptance, in his view, cannot be placed much earlier than the late 1870s [10]. He also points to capable machines of the eighteenth century by Hahn and by Müller, which already performed the four operations [10]. The older account relied heavily on exhibition reports and advertisements. The revised account uses sales figures and the letters of customers such as the engineer Henry Brunel, who in 1868 listed the recurring faults of his machine [10]. When the type of evidence changes, the date of the innovation moves by about half a century.",
+    "A broader lesson can be drawn. Seventeenth-century designers had already identified the main elements of a mechanical calculator: digit wheels, stored-energy carry, complement subtraction, variable input and the shifting carriage. What took two hundred years was making them cheap and dependable enough for an office. Over the same period logarithms and slide rules spread quickly, because they could be multiplied by the printing press and by simple engraving. As late as the 1860s, commentators presented the arithmometer as a companion to tables and rules, not as their replacement [10]. None of these tools, moreover, could carry out a sequence of operations without a person to direct each step."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Logarithm",
+   "def": "For a chosen base, the power to which the base must be raised to give a number, so that the logarithm of a product is the sum of the logarithms."
+  },
+  {
+   "term": "Interpolation",
+   "def": "Estimation of a value lying between two entries of a table."
+  },
+  {
+   "term": "Carry",
+   "def": "The transfer of one unit to the next higher place when a digit position exceeds its largest value."
+  },
+  {
+   "term": "Sautoir",
+   "def": "The weighted arm in Pascal's calculator that is raised gradually by one wheel and falls to advance the next."
+  },
+  {
+   "term": "Nines' complement",
+   "def": "The number obtained by subtracting every digit of a decimal number from nine, used to turn subtraction into addition."
+  },
+  {
+   "term": "Stepped drum (Leibniz wheel)",
+   "def": "A cylinder with teeth of graduated length that turns a sliding pinion by zero to nine steps per revolution."
+  },
+  {
+   "term": "Relative error",
+   "def": "The error of a value divided by the value itself."
+  },
+  {
+   "term": "Arithmometer",
+   "def": "The stepped-drum calculating machine patented by Thomas de Colmar in 1820 and regularly manufactured from about 1851."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why did Napier build his tables from ratios such as 0.9999999?",
+   "a": "Each successive product could be formed by a shift and a subtraction, without ordinary multiplication",
+   "wrong": [
+    "Such ratios made the logarithm of 1 equal to zero",
+    "They were the only ratios for which logarithms could be defined",
+    "They removed the need for interpolation in the finished table"
+   ],
+   "why": "Multiplying by one minus a power of ten is only a shift and a subtraction. The logarithm of 1 was not zero in Napier's system, and he did use interpolation."
+  },
+  {
+   "q": "What limits an ordinary 25 cm slide rule to about three significant figures?",
+   "a": "The smallest position error a user can detect corresponds to a fixed relative error of about one part in a thousand",
+   "wrong": [
+    "The logarithms engraved on it were calculated to only three places",
+    "The cursor can be set at only one thousand separate positions",
+    "The error grows steadily from the left end of the scale to the right"
+   ],
+   "why": "On a logarithmic scale a given error in position has the same proportional effect everywhere. With 0.1 mm on a 25 cm decade it is about 0.09 per cent."
+  },
+  {
+   "q": "What was the main mechanical advantage of Pascal's sautoir over a single-tooth carry?",
+   "a": "Each wheel stored energy during normal turning and released it for the carry, so that long cascades needed no extra force",
+   "wrong": [
+    "It allowed the wheels to be turned backwards for subtraction",
+    "It allowed any digit to be added by one full turn of a crank",
+    "It let the machine multiply by shifting its register sideways"
+   ],
+   "why": "The sautoir isolated the wheels from each other. It worked in one direction only, which is why complements were needed; the crank and shift belong to Leibniz's design."
+  },
+  {
+   "q": "What do the reported sales figures suggest about the arithmometer before 1878?",
+   "a": "It sold steadily but on a scale of tens to about a hundred a year, which does not amount to mass production",
+   "wrong": [
+    "It was mass-produced in thousands every year from 1820",
+    "It was sold only to observatories and government offices",
+    "Its sales fell continuously after the Great Exhibition of 1851"
+   ],
+   "why": "The report of 1878 gives about 1,500 machines in all, with an increasing annual rate. Insurance offices were among the most important customers."
+  }
+ ],
+ "discussion": [
+  "Should priority in invention be given to the first design, the first working device or the first dependable product, and does the answer change for Schickard, Pascal and Thomas?",
+  "If a machine needs parallel checking because it occasionally fails without warning, how should an organisation decide whether it is worth using?",
+  "Were logarithm tables a greater step towards automatic computing than the calculating machines of the same period?"
+ ],
+ "sources": [
+  {
+   "title": "John Napier (J. J. O'Connor and E. F. Robertson)",
+   "publisher": "MacTutor, University of St Andrews",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Napier/"
+  },
+  {
+   "title": "Mirifici Logarithmorum Canonis Descriptio",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mirifici_Logarithmorum_Canonis_Descriptio"
+  },
+  {
+   "title": "Henry Briggs (J. J. O'Connor and E. F. Robertson)",
+   "publisher": "MacTutor, University of St Andrews",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Briggs/"
+  },
+  {
+   "title": "Slide rule",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Slide_rule"
+  },
+  {
+   "title": "Wilhelm Schickard (J. J. O'Connor and E. F. Robertson)",
+   "publisher": "MacTutor, University of St Andrews",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Schickard/"
+  },
+  {
+   "title": "Wilhelm Schickard",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wilhelm_Schickard"
+  },
+  {
+   "title": "Pascal's calculator",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pascal%27s_calculator"
+  },
+  {
+   "title": "Stepped reckoner",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Stepped_reckoner"
+  },
+  {
+   "title": "Binary number",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Binary_number"
+  },
+  {
+   "title": "Making the arithmometer count (Stephen Johnston)",
+   "publisher": "Museum of the History of Science, University of Oxford",
+   "url": "http://www.mhs.ox.ac.uk/staff/saj/arithmometer/"
+  },
+  {
+   "title": "Arithmometer",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Arithmometer"
+  },
+  {
+   "title": "Pascaline",
+   "publisher": "History-Computer",
+   "url": "https://history-computer.com/calculators/pascaline/"
+  }
+ ]
+}
