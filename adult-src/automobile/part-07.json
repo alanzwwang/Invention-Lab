@@ -1,0 +1,319 @@
+{
+ "n": 7,
+ "title": "Steam, Electricity and Petrol: A Case Study in Technological Competition, 1880-1915",
+ "when": "about 1880 – 1915",
+ "abstract": "Around 1900 American makers built more steam and electric cars than petrol cars, yet within a few years petrol dominated the private market. This chapter asks whether that outcome followed from the properties of the three systems or from historical circumstance. It first examines what the famous census figures actually measured, and shows that they are weaker evidence of consumer preference than is often supposed. It then compares the systems by energy storage, water consumption, refuelling rate and cost, using worked estimates, and analyses the record cars of 1899 and 1906, the hybrid drives of Ferdinand Porsche and the electric starter of Charles Kettering. The final sections consider the Electric Vehicle Company, electricity supply and the scholarly debate about path dependence. The evidence supports neither a purely technical nor a purely accidental explanation. Petrol had a decisive physical advantage for touring, while the electric car's weakness in towns, where it was well suited to use, depended much more on organisation, infrastructure and timing.",
+ "sections": [
+  {
+   "heading": "What the figures for 1900 measure",
+   "blocks": [
+    "Accounts of early motoring often begin with one set of numbers. The United States census of 1900 found 109 manufacturers, which had produced 1,681 steam vehicles, 1,575 electric vehicles and 936 with internal combustion engines [1]. The total is 4,192, and the shares are 40, 38 and 22 per cent. These percentages have been repeated as the composition of traffic, the preference of buyers and the state of technology at the turn of the century. Strictly speaking they are none of these.",
+    {
+     "table": {
+      "caption": "US motor vehicle output reported in the census of 1900; percentages calculated from the counts [1]",
+      "head": [
+       "Type",
+       "Vehicles",
+       "Share of output"
+      ],
+      "rows": [
+       [
+        "Steam",
+        "1,681",
+        "40.1%"
+       ],
+       [
+        "Electric",
+        "1,575",
+        "37.6%"
+       ],
+       [
+        "Internal combustion",
+        "936",
+        "22.3%"
+       ],
+       [
+        "Total",
+        "4,192",
+        "100%"
+       ]
+      ]
+     }
+    },
+    "First, the census measured output, not vehicles in use. Secondly, the figures cover one country, and one whose industry was young. European production, where petrol cars were already prominent, is excluded. Thirdly, an average conceals who was buying. The historians David Kirsch and Gijs Mom point out that when the electric cabs of a single corporation are removed from the 1899 data, passenger cars with internal combustion engines already outnumbered electric ones [2]. A large part of the apparent electric share therefore represented a fleet investment by one group of financiers rather than thousands of separate choices by private owners.",
+    "The position was also changing quickly. A trade journal reported by 1902 that internal combustion had taken the lead. In 1904 the Olds company alone made more than 5,000 petrol cars, exceeding all American steam and electric cars together [1]. A one-year snapshot taken during such rapid growth cannot establish a stable equilibrium. It does show something important: around 1900 competent manufacturers and experienced investors judged that all three systems had commercial prospects. Any explanation of the outcome has to account for that uncertainty and not treat the victory of petrol as obvious to contemporaries."
+   ]
+  },
+  {
+   "heading": "Electric traction: early strength and its physical limit",
+   "blocks": [
+    "Electric road vehicles followed the improvement of rechargeable batteries and motors. In Paris in April 1881 Gustave Trouvé tested a tricycle driven by a modified Siemens motor. In England Thomas Parker is credited with a car in 1884, although the surviving photographic evidence is of 1895. In Germany Andreas Flocken built a four-wheeled vehicle in 1888, and in the United States William Morrison demonstrated a six-seat wagon at about 23 km/h around 1890 [3]. Each of these has been called a first. The disagreement usually reflects definitions, such as whether a tricycle counts as a car, and the uneven quality of the documentation.",
+    "The electric car was an attractive product in towns. The motor gave strong torque from rest, needed no clutch or gear changing in ordinary use and produced no exhaust. Electric trams had already accustomed city populations to electric transport, and had trained engineers and managers in its operation [1]. A battery of the period, on the other hand, was heavy, expensive and perishable. Kirsch and Mom note that until a better type was introduced in 1902 its short life limited the profitability of cab services [2]. Range was typically 40 to 60 miles on good level roads, with many hours of recharging [1].",
+    "The reason can be found by calculation. At low speed most of the energy is spent on rolling resistance, and the range is the useful energy divided by the resisting force.",
+    {
+     "eq": "R = e · m_b · η / (Crr · m · g)",
+     "where": "R is the range in metres, e the usable specific energy of the battery in J/kg, m_b the battery mass, η the drive efficiency, Crr the rolling resistance coefficient, m the total mass and g = 9.81 m/s²; air resistance and gradients are neglected"
+    },
+    "Assume a car of 1,200 kg including 400 kg of lead-acid batteries, a usable 25 watt-hours per kilogram, a drive efficiency of 70 per cent and a rolling resistance coefficient of 0.02. The battery supplies 10 kWh and the wheels receive 7 kWh, or 25 MJ. The resisting force is 235 N, and the ideal range is about 107 km, or 67 miles. Hills, stops, air resistance and an ageing battery would bring that down to the reported values. The assumptions are illustrative, but no reasonable change turns such a vehicle into a long-distance car.",
+    "Early commercial use reflected this boundary. Walter Bersey's electric cabs entered service in London in 1897, and in New York a fleet that began with 12 cabs grew to as many as 62 by the following year [3]. A cab returned regularly to the same district, was driven by an employee and could be inspected at a depot. These conditions limited the consequences of short range. They did not remove the need to replace plates, repair tyres overloaded by the weight of the cells, and keep enough charged batteries in reserve to cover the busiest hours. An electric cab company was therefore as much an electrical works as a transport business, and its costs depended on how intensively that establishment could be used.",
+    "Adding batteries is only a partial remedy, because the battery must carry itself. If the vehicle without batteries weighs 800 kg, doubling the battery from 400 to 800 kg doubles stored energy but increases total mass from 1,200 to 1,600 kg. The range rises by a factor of 1.5 instead of 2, before allowing for a stronger frame, larger tyres and motors, and the cost of the extra cells. This diminishing return explains the interest in improved chemistry. Thomas Edison announced a nickel-iron battery in 1901, but after a false start in 1903 a satisfactory version reached the market only in 1909 [1]."
+   ]
+  },
+  {
+   "heading": "La Jamais Contente and the limits of a speed record",
+   "blocks": [
+    "The electric car was nevertheless the fastest road vehicle of 1899. During the first months of that year the Belgian engineer Camille Jenatzy and the French driver Gaston de Chasseloup-Laubat exchanged the record on a road at Achères, near Paris. On 4 March Chasseloup-Laubat reached 92.78 km/h in a Jeantaud electric car. Jenatzy replied with a purpose-built machine, La Jamais Contente, which achieved 105.88 km/h. The date is usually given as 29 April, though 1 May also appears [7].",
+    "The car had a torpedo-shaped body of a light alloy, two motors rated at 25 kW, each connected to the rear axle by chain, a 200-volt supply and pneumatic tyres. It weighed 1,450 kg [7]. A speed of 105.88 km/h corresponds to a kilometre in 34.0 seconds. The achievement depended on delivering a large current for a very short time. It said little about range, and a battery suitable for a sprint was not necessarily suitable for daily service.",
+    "The figures also permit an estimate of the value of the streamlining. At 200 V and 124 A for each motor, electrical input was 49.6 kW. Suppose that 80 per cent reached the road. At 29.4 m/s the propelling force would have been 1,350 N. With the driver the mass was about 1,530 kg, and a rolling resistance coefficient of 0.015 would absorb 225 N of that force. The remaining 1,125 N can be attributed to air resistance.",
+    {
+     "eq": "Cd A = 2F / (ρ v²) = 2 × 1,125 / (1.2 × 29.4²) ≈ 2.2 m²",
+     "where": "Cd A is the effective drag area, F the aerodynamic force, ρ = 1.2 kg/m³ the density of air and v the speed; the result is an upper estimate because full motor power is assumed"
+    },
+    "The maximum width and height of the car, 1.56 and 1.40 m, define a rectangle of almost the same area. On these assumptions the car met about as much resistance as a flat obstacle with a drag coefficient of one filling its entire outline. The true value was probably lower, since the motors need not have worked at the stated current throughout, but the result agrees with the visible defects: the driver's upper body projected above the hull, and wheels and undercarriage were exposed to the stream [7]. Streamlining was understood as a shape before it was understood as a flow around the whole vehicle."
+   ]
+  },
+  {
+   "heading": "Steam: power without a gearbox",
+   "blocks": [
+    "Steam offered the most mature technology. An engine that admits steam at zero speed produces torque from rest, so a car could be driven without clutch or gearbox. In the Stanley cars a small double-acting two-cylinder engine was eventually geared straight to the rear axle. The vertical fire-tube boiler was wrapped in layers of piano wire, giving high strength for little weight. A 1912 example had its safety valve set at 650 pounds per square inch, or 4.5 MPa, and the burner was arranged to reduce its output at 500 pounds [8].",
+    "The system stored energy in hot water, and could deliver for a short time much more power than its burner supplied continuously. This property suited record attempts. In January 1906 a special Stanley covered a mile in 28.2 seconds [8]. The mean speed is 1,609 m divided by 28.2 s, or 57.1 m/s, equivalent to 205 km/h. No car of any kind exceeded it until 1911, and as a record for steam cars it lasted until 2009 [8].",
+    "Its difficulties lay in ordinary use. Until 1915 Stanley cars had no condenser, and discharged their steam after one passage through the engine [8]. The water demand can be estimated. Producing high-pressure superheated steam from cold water requires roughly 3 MJ per kilogram. If the engine and transmission convert 8 per cent of this into work at the wheels, each litre of water yields 0.24 MJ. A resisting force of 250 N would then consume it in about one kilometre. A journey of 100 km would need on the order of 100 litres.",
+    "That quantity could be carried or collected on the way, but not without inconvenience. In winter it could freeze. Condensers reduced consumption and introduced another problem: cylinder oil returned with the condensed water and fouled the boiler [8]. Meanwhile the driver had to raise steam before departure and supervise a burner, pumps, water level and pressure. Later steam cars automated these tasks, at considerable expense.",
+    "The burner also reveals an easily missed connection between the rivals. Stanley boilers were heated by vaporised petrol and later by kerosene [8]. Steam cars thus used the same petroleum supply as their internal combustion competitors, and gained nothing from fuel distribution that the others did not also gain. What they lacked was an equally simple way of turning that fuel into motion. The petrol engine burned its charge inside the cylinder and dispensed with the boiler, the feed pump and the water supply. As its flexibility improved through more cylinders and better carburettors, the advantages for which a steam plant had been worth tolerating became smaller, while the burden of the additional equipment remained.",
+    "Commercial strategy increased the handicap. Stanley output peaked at 784 cars in 1908 and declined to 102 in 1924, and total production was under 11,000. In 1924 a Stanley sedan was priced at 3,950 dollars, when a Ford could be had for less than 500 [8]. Economic historians have therefore separated two questions. One is whether the steam car could have been improved. The other is whether firms that rejected large-scale production could have survived even with an improved car [1]. The second is easier to answer."
+   ]
+  },
+  {
+   "heading": "Petrol: energy density, refuelling and noise",
+   "blocks": [
+    "Petrol engines were inferior to electric motors in smoothness, cleanliness and ease of starting. Their strength was the fuel. Petrol contains about 46 MJ per kilogram, against about 0.17 MJ, or 47 watt-hours, for a lead-acid battery of a modern reference type [11]. The raw ratio of around 270 exaggerates the practical difference because the engine wasted most of the heat. With an assumed 10 per cent efficiency from tank to wheel, a kilogram of petrol still supplied 4.6 MJ of useful work. The electric example above gave 0.063 MJ per kilogram of battery. The advantage remains more than seventyfold.",
+    "A 900 kg car carrying 30 litres of petrol, about 22 kg, would on these figures have around 100 MJ of useful energy. Dividing by a rolling force of 177 N gives a theoretical distance of about 580 km. Real cars did not achieve that, but the margin could absorb bad roads, hills and poor maintenance. Fuel mass was small enough to be almost irrelevant to the design, whereas battery mass determined it.",
+    "The rate of replenishment was equally unequal. Pouring 30 litres into a tank in three minutes transfers chemical energy at an average rate of more than 5 MW. Charging a 10 kWh battery in eight hours requires about 1.25 kW before losses. The comparison is not between motors but between supply systems. In 1900 petrol and kerosene already had a nationwide distribution network based on containers, shops and railways, whereas electric supply was largely absent from small towns and the countryside [1]. A traveller could carry a reserve can. There was no equivalent for electricity.",
+    {
+     "table": {
+      "caption": "Illustrative comparison using the assumptions stated in this chapter, with typical prices of the 1910s [1, 3, 11]",
+      "head": [
+       "Quantity",
+       "Electric",
+       "Petrol"
+      ],
+      "rows": [
+       [
+        "Vehicle mass assumed",
+        "1,200 kg",
+        "900 kg"
+       ],
+       [
+        "Mass of energy store",
+        "400 kg of batteries",
+        "22 kg of fuel"
+       ],
+       [
+        "Useful energy at the wheels",
+        "25 MJ",
+        "about 100 MJ"
+       ],
+       [
+        "Ideal range on level road",
+        "about 107 km",
+        "about 580 km"
+       ],
+       [
+        "Replenishment",
+        "8 hours at 1.25 kW",
+        "3 minutes at over 5 MW"
+       ],
+       [
+        "Example price",
+        "1,785-1,900 dollars (Standard Electric)",
+        "600 dollars (Ford Model T, 1912)"
+       ]
+      ]
+     }
+    },
+    "Petrol cars had serious faults, but those faults were of a kind that could be reduced by ordinary engineering. Noise yielded to silencers, vibration to additional cylinders and better balance, unreliable running to improved ignition and carburation. None of these changes needed a scientific breakthrough or the cooperation of another industry. The electric car's principal defect, by contrast, lay in the chemistry of the battery, and its secondary defect, the lack of charging points, lay outside the control of car manufacturers altogether. The distribution of difficulties therefore mattered as much as their severity. Hundreds of small firms could work in parallel on the petrol car, and each successful improvement could be copied by the others.",
+    "Oil discoveries reinforced the advantage. The Lucas well at Spindletop, Texas, came in on 10 January 1901 and flowed at an estimated 100,000 barrels a day for nine days. The field produced 17.4 million barrels in 1902, and contracts were signed at 25 cents a barrel [12]. Its direct effect on motoring should not be overstated. The field declined quickly, and petrol was only one of several products of refining. Its more durable effect was to encourage exploration, new companies and a belief that supply could grow with demand."
+   ]
+  },
+  {
+   "heading": "Two hybrid solutions: Porsche and Kettering",
+   "blocks": [
+    "The competition was not always a choice of one system. From 1900 the Viennese coachbuilder Lohner produced cars designed by Ferdinand Porsche with electric motors built into the wheel hubs. The battery versions show the familiar problem in extreme form. A large touring car with motors in all four wheels carried about 1.8 tonnes of batteries and weighed over four tonnes, and it suffered tyre failures after 34 miles in an endurance trial [9].",
+    "In the Mixte cars a petrol engine drove a generator that supplied the hub motors. The system eliminated the mechanical gearbox and allowed the engine to operate more independently of road speed. It also required energy to be converted from mechanical to electrical form and back again. With assumed efficiencies of 85 per cent for generator and motors, only 0.85 × 0.85, or 72 per cent, would reach the wheels, compared with perhaps 80 to 90 per cent through gears. Sales of Lohner-Porsche vehicles of all types exceeded 300 by 1906 [9], a respectable result for an expensive speciality and a negligible one for a mass market.",
+    "Kettering's starter was the hybrid that succeeded, although it is seldom described in that way. Hand cranking was unpleasant and could injure the operator if the engine kicked back. Electric starters had been tried before. One was fitted in England in 1896 to an Arnold, a car derived from the Benz, and an American patent was granted to Clyde Coleman in 1903 [10]. The difficulty was to combine enough torque with acceptable size and with a supply that would not quickly be exhausted.",
+    "The patent filed in 1911 shows how this was done. A single machine served as motor and generator. For starting, twelve battery cells were connected in series to give about 24 volts; for charging, they were regrouped in parallel sets at about 6 volts. Reduction gearing turned the flywheel. A preliminary low-torque stage rotated the pinion slowly so that its teeth could engage without clashing, after which the full voltage was applied. Interlocks linked to the clutch pedal prevented the car from moving during starting [6].",
+    {
+     "eq": "P = 2π n T = 2π × (100/60) × 60 ≈ 630 W",
+     "where": "P is the cranking power for an assumed torque T of 60 N m at n = 100 revolutions per minute"
+    },
+    "At an overall efficiency of 50 per cent such a start would draw about 1.26 kW, or 52 A at 24 V. Sustained for five seconds it consumes only 6.3 kJ, less than 2 watt-hours. The insight was that a motor may be heavily overloaded for a few seconds without overheating [10]. A battery far too small to propel a car was entirely sufficient to start one, and the engine would recharge it.",
+    "Cadillac ordered the system for its 1912 models. Petrol cars thereby acquired the most conspicuous convenience of the electric car, together with electric lighting, while retaining liquid fuel. The change should not be treated as the sole cause of the electric car's decline. Petrol had led in output for about a decade by then, and Ford did not depend on it, since the Model T was still sold with a hand crank for years afterwards [10]. The starter widened a market whose direction was already established."
+   ]
+  },
+  {
+   "heading": "The Electric Vehicle Company and the service model",
+   "blocks": [
+    "The best-funded early attempt to electrify road transport did not sell cars to individuals. Electric cabs began operating in New York in 1897, and the business became the Electric Vehicle Company. Vehicles were operated or leased from central stations where trained staff maintained them and exchanged their batteries. Heavy batteries that were awkward for a private owner could be managed as a professional service, and vehicles need not wait while they recharged.",
+    "In 1899 a group associated with street railways expanded the scheme. The plan spoke of 12,000 cabs; about 2,000 were made. The press mocked the \"Lead Cab Trust\", batteries proved costly, and the company defaulted in 1907 [1]. Older histories used the affair as proof that investors had selected an inferior technology. Kirsch and Mom, using company archives, interpret it as a reasonable extension of urban transport systems at a time when nobody knew which vehicle would prevail. They argue that its failure marked a victory not only of petrol over electricity but of a product owned by individuals over a service managed centrally [2].",
+    "The idea did not disappear. From 1910 to 1924 a battery exchange service based in Hartford supplied electric trucks. Customers bought the vehicle without a battery and paid a monthly charge plus a rate for use; the service covered more than six million miles [3]. Trucks returned each night to a depot and travelled predictable distances. Under such conditions limited range mattered little and simplicity mattered a good deal. The success of a technology in one form of use and its failure in another is evidence against ranking the systems on a single scale.",
+    "Electricity companies had reasons to support such schemes. Generating plant built to meet the evening peak stood partly idle at other times, when vehicles could be charged [5]. Yet organised promotion came late. The trade body created with the support of Boston's electricity company dates from 1909 [5], by which time petrol cars were being produced in large numbers. The delay illustrates a coordination problem. Utilities waited for vehicles before investing in charging arrangements, vehicle makers needed charging arrangements to attract customers, and neither could secure for itself the whole benefit of moving first. The company that had attempted to integrate all the parts had already discredited the idea among investors [1, 5].",
+    "Private electric cars continued to improve but remained expensive. In 1912 an electric car typically cost almost twice as much as a petrol car, and one make of the period was listed at 1,785 to 1,900 dollars [3]. Manufacturers aimed at affluent urban customers, and advertising directed at women reinforced the impression that the electric was a town carriage for a limited class of user. Economies of scale moved in the opposite direction: the price of Ford's Model T fell from about 850 dollars in 1908 to 600 in 1912 [1]. A buyer who chose the electric car at that date paid roughly three times as much for less range."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: inferior technology or historical lock-in?",
+   "blocks": [
+    "One school, represented by James Flink, holds that petrol won because it was inherently better for the purpose [1]. Its strongest evidence is the energy comparison already made. American buyers wanted to travel beyond the city, and only petrol offered long range, quick refuelling and a low purchase price together. On this view business failures delayed or accelerated events but did not determine them.",
+    "A second school emphasises path dependence. W. Brian Arthur and others argued that where returns increase with adoption, small early events can direct an industry on to one path and make departure progressively more expensive [1]. More petrol cars attracted more fuel dealers, mechanics and research, which made petrol cars more attractive. The mechanism is clearly present in this history. Whether it locked in an inferior result is a separate claim that requires a convincing account of how the alternative would have developed. Critics such as Stephen Margolis reply that entrepreneurs have strong incentives to change systems when the gain exceeds the switching cost [1].",
+    "Kirsch occupies an intermediate position. He stresses business models, expectations and the attitude of electricity companies, and warns against isolating one cause. Announcements of a better battery may even have harmed sales by persuading buyers to wait [1]. This is a historically specific mechanism that would not appear in a comparison of energy density.",
+    "The debate is partly about standards of explanation. An engineer may regard the matter as settled when one system is shown to exceed another by a large factor in a relevant property. A historian will ask who decided that the property was relevant. Touring range was not a natural requirement of a personal vehicle; most horse-drawn journeys had been short, and city residents could use trains for longer ones. The expectation that a car should be able to go anywhere was itself formed by enthusiasts, clubs, races and advertising in the first decade of motoring. Once established, it functioned as an objective test that electric cars were bound to fail.",
+    "Quantitative work has given the infrastructure argument a firmer basis. A study published in 2021 assembled data on more than 36,000 American passenger car models from 1895 to 1942. Its authors conclude that limited access to electricity restricted electric car makers to urban areas, and that grid expansion 15 to 20 years earlier could have tipped the market towards electric cars, especially in cities [4]. This is a counterfactual result produced by a statistical model. It depends on what is held constant, and it does not demonstrate that electric cars would have displaced petrol for touring.",
+    "The data themselves impose caution. The same study reports average ranges of about 90 miles in the 1910s [4], much more than the 40 to 60 miles given for ordinary service in other accounts [1]. Manufacturers' claims, new batteries, low speeds and level roads all raise published figures. Models offered are also different from vehicles sold. A catalogue listing many electric models may describe a market in which few cars of each were built.",
+    "A balanced judgement distinguishes between markets. For journeys between towns, petrol's lead in stored energy was so large that a different result before the First World War is hard to construct. For cabs, deliveries and local private use, the margin was narrower, and decisions about electricity tariffs, garages, battery standards and finance could have produced a longer coexistence. Consumers, however, increasingly wanted one car for all purposes. Once that became the standard, the vehicle that performed adequately everywhere defeated the vehicle that performed well in one place."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Specific energy",
+   "def": "Energy stored per unit of mass, expressed in joules or watt-hours per kilogram."
+  },
+  {
+   "term": "Drag area",
+   "def": "The product of an object's drag coefficient and frontal area, which determines air resistance at a given speed."
+  },
+  {
+   "term": "Series hybrid",
+   "def": "A drive in which a combustion engine turns a generator and only electric motors drive the wheels."
+  },
+  {
+   "term": "Hub motor",
+   "def": "An electric motor built into a wheel and driving it directly."
+  },
+  {
+   "term": "Condenser",
+   "def": "A heat exchanger that turns exhaust steam back into water so that it can be used again."
+  },
+  {
+   "term": "Path dependence",
+   "def": "A process in which earlier events limit or shape later choices, even after the original circumstances have changed."
+  },
+  {
+   "term": "Network effect",
+   "def": "An increase in the value of a product to each user as more people use it or as complementary services expand."
+  },
+  {
+   "term": "Counterfactual",
+   "def": "An analysis of what would probably have happened if a specified condition had been different."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why are the 1900 census shares weak evidence of what private buyers preferred?",
+   "a": "They record one year's output, and one company's cab fleet accounted for a large part of the electric total",
+   "wrong": [
+    "They exclude every steam vehicle",
+    "They count only cars imported from Europe",
+    "They were compiled after 1920 from memory"
+   ],
+   "why": "Kirsch and Mom show that without those cabs petrol passenger cars already outnumbered electric ones."
+  },
+  {
+   "q": "In the worked example, why did doubling battery mass not double the range?",
+   "a": "The additional battery increased the total mass that had to be moved",
+   "wrong": [
+    "The motor stopped working at higher voltage",
+    "Rolling resistance does not depend on mass",
+    "The battery lost all its extra energy as heat"
+   ],
+   "why": "Energy doubled while total mass rose from 1,200 to 1,600 kg, giving 1.5 times the range."
+  },
+  {
+   "q": "What allowed Kettering's starter motor to be small?",
+   "a": "It was geared down and overloaded only for a few seconds",
+   "wrong": [
+    "It ran continuously while the car was moving to help the engine",
+    "It used compressed air instead of electricity",
+    "It turned the wheels and not the engine"
+   ],
+   "why": "A short overload does not overheat the motor, and gearing converts high motor speed into cranking torque."
+  },
+  {
+   "q": "Which interpretation do Kirsch and Mom offer of the Electric Vehicle Company?",
+   "a": "It extended a centrally managed transport service at a time of real technical uncertainty",
+   "wrong": [
+    "It was formed to manufacture petrol cars cheaply",
+    "It proved that electric motors could not drive cabs",
+    "It was a branch of the Ford Motor Company"
+   ],
+   "why": "They see its failure partly as the defeat of a service model by individual ownership."
+  }
+ ],
+ "discussion": [
+  "Which evidence would be needed to show that an industry has been locked in to an inferior technology?",
+  "Could centrally operated electric fleets have survived beside private petrol cars in large cities, and who would have had to cooperate?",
+  "How far does the comparison of energy density settle the historical question, and what does it leave out?"
+ ],
+ "sources": [
+  {
+   "title": "Economic History: early electric vehicles (Econ Focus, fourth quarter 2014)",
+   "publisher": "Federal Reserve Bank of Richmond",
+   "url": "https://www.richmondfed.org/publications/research/econ_focus/2014/q4/economic_history"
+  },
+  {
+   "title": "Visions of Transportation: The EVC and the Transition from Service- to Product-Based Mobility (D. A. Kirsch and G. Mom, 2002)",
+   "publisher": "Business History Review, Cambridge University Press",
+   "url": "https://www.cambridge.org/core/journals/business-history-review/article/visions-of-transportation-the-evc-and-the-transition-from-service-to-productbased-mobility/1B8B1A0EAD59189B24BDE9D9A538C5A0"
+  },
+  {
+   "title": "History of the electric vehicle",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_the_electric_vehicle"
+  },
+  {
+   "title": "The New Deal Came Too Late for Electric Vehicles (report on a 2021 study in Nature Energy)",
+   "publisher": "Scientific American",
+   "url": "https://www.scientificamerican.com/article/the-new-deal-came-too-late-for-electric-vehicles/"
+  },
+  {
+   "title": "Why Electric Cars Didn't Take Off (summary of D. A. Kirsch, Business and Economic History, 1997)",
+   "publisher": "JSTOR Daily",
+   "url": "https://daily.jstor.org/why-electric-cars"
+  },
+  {
+   "title": "US patent 1,150,523, Engine-starting device (C. F. Kettering, filed 1911)",
+   "publisher": "US Patent Office, via Google Patents",
+   "url": "https://patents.google.com/patent/US1150523A/en"
+  },
+  {
+   "title": "La Jamais Contente",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/La_Jamais_Contente"
+  },
+  {
+   "title": "Stanley Motor Carriage Company",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Stanley_Motor_Carriage_Company"
+  },
+  {
+   "title": "Lohner-Porsche",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lohner%E2%80%93Porsche"
+  },
+  {
+   "title": "Starter (engine)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Starter_(engine)"
+  },
+  {
+   "title": "Energy density",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Energy_density"
+  },
+  {
+   "title": "Spindletop",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Spindletop"
+  }
+ ]
+}

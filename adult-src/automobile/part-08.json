@@ -1,0 +1,339 @@
+{
+ "n": 8,
+ "title": "The Reciprocating Internal Combustion Engine: Thermodynamics, Combustion and Mechanical Limits",
+ "when": "science (developed 1876 – today)",
+ "abstract": "Piston engines convert the chemical energy of fuel into shaft work through a rapid sequence of gas exchange, compression, combustion and expansion. This chapter explains what limits that conversion. It begins with the ideal Otto cycle and shows why efficiency depends on expansion ratio, then follows an energy and mass balance through a two-litre engine. Successive sections treat mixture preparation, ignition timing, knock, the forces on moving parts, lubrication and heat rejection. Rudolf Diesel's patent of 1892 is examined as a case in which the published principle differed substantially from the successful machine: he expected peak temperature to be produced by compression alone, whereas his working engine relied on heat released by combustion and needed cooling. The final section assesses disputes about priority and about how much improvement remains possible. The main argument is that engine development has consisted less of increasing one quantity than of moving several linked limits, including knock, temperature, friction and emissions, without violating any of them.",
+ "sections": [
+  {
+   "heading": "The cycle as an energy converter",
+   "blocks": [
+    "A four-stroke engine completes its cycle in two revolutions of the crankshaft. The intake stroke fills the cylinder, compression raises the temperature and pressure of the charge, combustion raises them further, expansion does work on the piston, and the exhaust stroke clears the cylinder. Only one stroke in four delivers net work through expansion. The others consume some of it, and a flywheel or the remaining cylinders must carry the crankshaft through them.",
+    "The function of compression is often described as \"squeezing the mixture so that it burns more strongly\". The thermodynamic reason is more precise. Heat is most useful when it is added to gas that is already hot and compressed, because the gas can then expand through a large ratio and cool while doing work. Heat released into gas that has little expansion remaining leaves mainly through the exhaust. The compression ratio matters because, in a conventional engine, it also fixes the ratio through which the burned gas can expand.",
+    "The ideal Otto cycle isolates this effect. It assumes compression and expansion without friction or heat transfer, and heat addition at constant volume. For a gas with a constant ratio of specific heats, the efficiency depends on two quantities only [1].",
+    {
+     "eq": "η = 1 − 1 / r^(γ−1)",
+     "where": "η is the ideal thermal efficiency, r the compression ratio and γ the ratio of the specific heats of the gas at constant pressure and constant volume"
+    },
+    {
+     "table": {
+      "caption": "Ideal Otto efficiency calculated from the equation above for two values of γ [1]",
+      "head": [
+       "Compression ratio",
+       "γ = 1.4 (cold air)",
+       "γ = 1.3 (hot mixture)"
+      ],
+      "rows": [
+       [
+        "4",
+        "42.6%",
+        "34.0%"
+       ],
+       [
+        "5",
+        "47.5%",
+        "38.3%"
+       ],
+       [
+        "8",
+        "56.5%",
+        "46.4%"
+       ],
+       [
+        "10",
+        "60.2%",
+        "49.9%"
+       ],
+       [
+        "12",
+        "63.0%",
+        "52.5%"
+       ],
+       [
+        "14",
+        "65.2%",
+        "54.7%"
+       ]
+      ]
+     }
+    },
+    "Two lessons follow. Returns diminish as the ratio grows: moving from 4 to 8 adds about 14 percentage points in the first column, while moving from 10 to 14 adds only 5. The properties of the working gas matter as well. Air at room temperature has a value of γ near 1.4, but hot gases containing fuel vapour, carbon dioxide and water have lower values. A calculation using cold air therefore flatters the engine. Lean mixtures have some advantage because their properties remain closer to those of air.",
+    "Actual engines fall below even the second column. Combustion takes time, heat escapes to the walls, some gas leaks past the rings, the exhaust valve opens before expansion is complete, and friction absorbs work. Road engines commonly convert between 20 and 40 per cent of fuel energy to shaft work at their best operating point, while average use is less favourable [12]. The ideal equation is a guide to direction, not a prediction."
+   ]
+  },
+  {
+   "heading": "Following air, fuel and energy through an engine",
+   "blocks": [
+    "An engine is limited primarily by the air it can breathe. Liquid fuel occupies little volume and can be supplied easily; oxygen must be drawn in with nearly four times its volume of nitrogen. Complete combustion of petrol requires about 14.7 kg of air per kilogram of fuel, which is called the stoichiometric ratio [12]. Maximum torque therefore depends on how much air is retained in the cylinder per cycle and how effectively its oxygen is used.",
+    "Consider a two-litre four-stroke engine at 3,000 revolutions per minute with the throttle fully open. It completes 25 cycles each second and sweeps 50 litres of intake volume in that time. If the cylinders fill completely with air of density 1.2 kg/m³, air flow is 0.060 kg/s. At the stoichiometric ratio, fuel flow is 0.060 / 14.7, or 4.1 grams a second. With a heating value of 43 MJ/kg this fuel releases about 175 kW.",
+    {
+     "eq": "P = η · (ρ · V · n / 2) · H / AFR ≈ 0.35 × 0.060 × 43,000 / 14.7 ≈ 61 kW",
+     "where": "ρ is intake air density, V swept volume, n revolutions per second, H the heating value of the fuel in kJ/kg, AFR the air-fuel mass ratio and η the brake efficiency, taken here as 0.35"
+    },
+    "The remaining 114 kW, nearly two units of heat for each unit of work, must leave the engine. As a rough rule about half of the rejected energy goes with the exhaust and half through the cooling system [12]. The division varies with speed and load, but the example demonstrates why the radiator, exhaust valves and lubricating oil are not accessories. They belong to the primary energy path.",
+    "The same equation classifies the methods of raising power. A designer can enlarge V, increase n, raise the density of intake air with a supercharger or turbocharger, or improve η. Each has a price. Larger swept volume adds mass and friction. Higher speed increases inertia loads. Denser air raises temperature and pressure and makes knock more likely. Improving efficiency is attractive because it gives more work from the same fuel and rejects less heat, but it depends on many small losses rather than a single adjustment.",
+    "Everyday driving normally requires only a fraction of maximum power. A spark-ignition engine is usually controlled by restricting its air supply, so at light load the piston must draw gas from a manifold held below atmospheric pressure. If intake pressure is 60 kPa below that of the exhaust, the net loss is equivalent to roughly 60 kPa of mean pressure. When the engine is producing only 200 kPa of useful mean pressure, that is a heavy tax. The same loss would be negligible at an output of 1,000 kPa. Smaller turbocharged engines, variable valve timing and hybrid drives are all, in part, ways of avoiding operation in this unfavourable region."
+   ]
+  },
+  {
+   "heading": "Preparing the mixture",
+   "blocks": [
+    "Petrol does not burn as a liquid. It must evaporate and mix with air. Early surface carburettors passed air over a volume of fuel. Because the most volatile components left first, the composition of the remaining liquid changed during a journey, and the supply was sensitive to temperature and movement.",
+    "Maybach's jet carburettor changed the principle. Air accelerates through a constriction, its pressure falls, and the pressure difference draws fuel through a calibrated jet. The first designs with this arrangement date from 1892-93 [6]. Fuel flow now responded to air flow. The response was not exactly proportional, since air and liquid behave differently as speed, temperature and density vary, and because fuel has inertia and adheres to manifold walls. The elaborate carburettors of later decades were essentially systems for correcting these deviations during starting, idling, acceleration and full load.",
+    "The mixture that gives greatest power is slightly rich, because excess fuel helps to use all the available oxygen and cools the charge by evaporation. Best economy at part load is obtained with a somewhat lean mixture, up to the point at which combustion becomes slow or irregular. Before emissions laws, an engine could be adjusted to favour one or other objective in different conditions. The three-way catalytic converter introduced a third requirement: the exhaust had to remain close to stoichiometric composition so that oxidation and reduction reactions could proceed together.",
+    "That tolerance was hard to maintain with passages, floats and springs. Electronic injection measures or calculates air flow, opens an injector for a determined time and uses an exhaust oxygen sensor to correct the result. Carburettors remained the principal system on American cars until the late 1980s and lost their place in Europe in the same period and the early 1990s, assisted by catalyst rules [6]. Their disappearance is thus not explained by age alone. They were adequate for the old objective and unsuitable for the new one.",
+    "Injecting petrol directly into the cylinder adds a further possibility. Fuel evaporating inside the chamber removes heat from the air, lowers the temperature at the end of compression and reduces the tendency to knock. It also leaves less time for mixing, and local rich zones can produce particles. A change that solves one problem by moving evaporation into the cylinder creates another by shortening the time available for it."
+   ]
+  },
+  {
+   "heading": "Ignition and the timing of combustion",
+   "blocks": [
+    "The burning of the charge is not normally an explosion. A small flame begins near the spark plug and spreads through the chamber. Its speed is increased greatly by turbulence, which wrinkles the flame and enlarges its area. This is why combustion can keep approximate pace with engine speed: faster piston motion generates more vigorous turbulence. The burn nevertheless occupies a significant interval.",
+    {
+     "eq": "Δθ = 6 · N · Δt",
+     "where": "Δθ is crank rotation in degrees, N engine speed in revolutions per minute and Δt time in seconds"
+    },
+    "If combustion takes 2 milliseconds at 3,000 revolutions per minute, the crankshaft turns 36 degrees during it. A spark at top dead centre would cause much of the heat to be released when the piston was already descending. A spark that is too early raises pressure while the piston is still ascending, so the engine works against its own combustion and the risk of knock increases. The best timing places peak pressure shortly after top dead centre, and it varies with speed, load, mixture and temperature.",
+    "Hot-tube ignition offered no independent control of this moment. Battery and coil systems did, but early batteries, contacts and insulation were troublesome. Low-tension magnetos generated their own current and produced a spark by separating contacts within the cylinder, which demanded moving parts exposed to combustion. Bosch fitted a developed magneto to a vehicle engine in 1897 [7].",
+    "In 1902 Gottlob Honold's high-voltage magneto, developed at Bosch, delivered enough voltage to jump a fixed gap at a spark plug [7]. The important change was the removal of the mechanical contact from the combustion chamber. Timing could be altered outside the cylinder, and higher engine speeds became practicable. The spark plug itself was not a wholly new idea. Bosch's achievement was the reliable combination of generator, insulation and plug, supported by manufacture in quantity.",
+    "A plug must also survive thermally. If its insulator tip stays too cool, carbon deposits form a conductive path and the voltage leaks away. If it becomes too hot, it can ignite the charge before the spark. The heat range of a plug, determined mainly by the length of the path from tip to metal shell, is selected to keep it between these conditions. This apparently simple component therefore has electrical, chemical and thermal limits, all of which must be satisfied at idle and at full power."
+   ]
+  },
+  {
+   "heading": "Knock: the chemical limit on compression",
+   "blocks": [
+    "Raising the compression ratio improves the ideal cycle, but it also heats the unburned mixture. As the flame advances, burned gas expands and compresses the remaining charge ahead of it. If the last part reaches a sufficient temperature for long enough, it ignites by itself almost simultaneously. The abrupt release of heat creates pressure waves, heard as a metallic knock [8]. Severe knock disrupts the layer of relatively cool gas next to the walls, increases heat transfer and can melt or perforate a piston.",
+    "Knock and pre-ignition are distinct. Pre-ignition begins before the spark at a hot surface or deposit. Knock normally occurs after the spark, in mixture not yet reached by the flame. Either may lead to the other. The distinction has practical importance because retarding the spark usually suppresses knock, whereas it cannot control a charge that ignites before the spark has occurred [8].",
+    "The octane scale describes resistance to this process in a standard engine. Iso-octane is assigned 100 and normal heptane zero. A fuel rated 95 matches the knocking behaviour of a mixture containing 95 per cent iso-octane, though it need not contain that amount of the compound. The research method runs the test engine at 600 revolutions per minute, and the motor method at 900 with a heated mixture and different timing. Modern petrol usually scores 8 to 12 points lower in the second test [9].",
+    "An octane number is not a measure of energy. A fuel of higher rating gives no necessary benefit in an engine that cannot exploit it. The gain comes when the engine can use a greater compression ratio, more boost or earlier ignition. Fuel and engine must be developed together. A refinery that improves petrol confers little advantage on old engines, while a designer cannot sell high-compression engines unless the better fuel is widely available.",
+    "Reducing knock does not depend only on chemistry. Compact chambers shorten the flame path, turbulence speeds combustion, cooled exhaust valves remove a source of heat, and intercooling lowers the temperature of compressed intake air. Sensors now detect the characteristic vibration, typically several kilohertz, and retard the spark in the affected cylinder [8]. This feedback permits operation close to the limit, where older engines needed a permanent safety margin for poor fuel, hot weather and manufacturing variation."
+   ]
+  },
+  {
+   "heading": "Forces, balance and lubrication",
+   "blocks": [
+    "The connecting rod turns reciprocating movement into rotation at the cost of large alternating forces. The acceleration of the piston is greatest at top dead centre and can be approximated by a simple expression.",
+    {
+     "eq": "a = R ω² (1 + R / L)",
+     "where": "a is piston acceleration at top dead centre, R crank radius (half the stroke), ω angular speed in rad/s and L connecting-rod length"
+    },
+    "For a stroke of 86 mm, R is 0.043 m. At 3,000 revolutions per minute ω is 314 rad/s. With R/L equal to 0.3 the acceleration is about 5,500 m/s², or 560 times gravity. A piston assembly with an effective mass of 0.5 kg needs a force of 2.8 kN. At 6,000 revolutions per minute the force is four times as great, 11 kN, comparable to the weight of a small car. The square of speed explains why light pistons, short strokes and strong connecting-rod bolts are essential in fast-running engines.",
+    "The term R/L also causes vibration. Because the rod is inclined for most of the revolution, the piston does not move in a pure sine wave. In an ordinary four-cylinder in-line engine two pistons rise as two fall, so the primary forces cancel. The smaller secondary forces, which vary at twice crankshaft speed, all act together and remain. Larger four-cylinder engines may use two counter-rotating shafts turning at twice engine speed to oppose them. An in-line six cancels both primary and secondary forces through its arrangement [10].",
+    "Smoothness of torque is a separate matter. In a single-cylinder four-stroke engine power strokes occur every 720 degrees of crank rotation. With four equally spaced cylinders they occur every 180 degrees, and with six every 120. Additional cylinders therefore reduce the interval between impulses as well as altering mechanical balance. They also add surface area, valves, bearings and friction. The optimum number is a compromise and not simply the largest that can be accommodated.",
+    "Bearings survive because rotation draws oil into a converging gap and generates enough pressure to separate the surfaces. The relation described by the Stribeck curve distinguishes boundary lubrication, in which surface peaks touch, from mixed and full hydrodynamic lubrication. The governing group is viscosity multiplied by speed and divided by load [11]. At starting, speed is low and contact is likely. At high speed the surfaces separate, but shearing the oil film consumes more power.",
+    "This explains the choice of modern low-viscosity oils. Thinner oil reduces viscous loss when a bearing runs on a full film, but it moves the operating point towards mixed lubrication at high load or low speed. Better surface finish, bearing materials and additives make the lower viscosity acceptable. Piston rings cannot remain in the hydrodynamic condition throughout a stroke, because the piston stops at each end. Wear is therefore concentrated near those reversal points even in a well-designed engine."
+   ]
+  },
+  {
+   "heading": "Gas exchange and heat rejection",
+   "blocks": [
+    "Two processes that produce no work directly, filling the cylinder and cooling it, set much of the upper limit on output. The intake stroke lasts half a revolution, which is 10 milliseconds at 3,000 revolutions per minute and 5 at 6,000. In that interval a valve has to open, admit the charge and close without striking its seat too violently. Designers therefore open the intake valve before the stroke begins and close it after the stroke has ended, using the momentum of the moving gas to continue filling. The best timing at high speed is poor at low speed, when part of the charge is pushed back into the manifold. Variable valve timing exists because one fixed compromise cannot suit both conditions.",
+    "Valve area is equally important. Gas velocity through the opening rises with piston speed, and pressure is lost as the flow approaches its limiting rate. Two intake valves and two exhaust valves use the circular roof of a cylinder better than one of each, and individually they are lighter, which reduces the force needed from their springs. A central spark plug then becomes convenient, shortening the flame path. A layout often advertised as a route to more power is therefore also relevant to combustion and knock.",
+    "Heat rejection begins at the wall. Burning gas may be more than 2,000 °C, but it is in contact with metal only through a thin, cooler boundary layer, and contact is brief. The metal can remain several hundred degrees above the coolant on its inner face without melting. Because aluminium alloys lose strength well below their melting point, the piston crown, the bridge between exhaust valves and the area around the plug require special attention. The exhaust valve passes much of its heat to its seat while closed, so poor contact at the seat can destroy it.",
+    "The required coolant flow can be estimated from the two-litre example. If half of the 114 kW of rejected heat, or 57 kW, enters a coolant with a specific heat of about 3.6 kJ/(kg K), and its temperature is allowed to rise by 8 K in the engine, the flow must be 57 / (3.6 × 8), or approximately 2 kg/s [12]. A small temperature rise keeps the cylinders at similar temperatures but calls for a larger flow. A thermostat restricts circulation through the radiator until the engine is warm, because an engine that is too cold wastes fuel, condenses water into its oil and wears rapidly.",
+    "Cooling is thus a loss that cannot simply be abolished. Attempts to insulate combustion chambers keep more energy in the gas, but much of the gain leaves through the exhaust unless expansion can recover it, and hotter walls heat the incoming charge and promote knock. A turbocharger recovers part of the exhaust energy in another way, by driving a compressor that raises the density of the intake air. The energy balance again shows that one component cannot be improved in isolation."
+   ]
+  },
+  {
+   "heading": "Diesel: from an abstract cycle to a working engine",
+   "blocks": [
+    "Rudolf Diesel's German patent 67207 criticised existing engines because combustion, once begun, was left to itself. It proposed to compress pure air so highly that the greatest pressure and temperature of the cycle would be reached before any fuel burned. Fuel would then be introduced gradually while the air expanded, so that the heat released was converted to work without a significant rise in temperature. The document gave examples: 64 atmospheres for a combustion temperature of 700 °C and 90 atmospheres for 800 °C [4].",
+    "The numbers can be checked with the relation for adiabatic compression of air. Starting at 20 °C, or 293 K, a final temperature of 700 °C, or 973 K, requires a pressure ratio of (973/293) raised to the power 3.5, which is about 67. For 800 °C the result is about 94. The patent's values are consistent with ordinary thermodynamics. Diesel's difficulty was not an elementary error in calculation.",
+    "The difficulty was that a cycle with little temperature rise during combustion produces only a small excess of expansion work over compression work. Its indicator diagram is very narrow. Friction in a machine built for such pressures could consume the entire output. The patent also promised that artificial cooling of the cylinder would be unnecessary [4]. By the middle of 1893 Diesel had recognised that the original approach would not work and had moved towards combustion at approximately constant pressure, with a substantial temperature increase [5]. Practical diesel engines are water-cooled or air-cooled like others.",
+    {
+     "table": {
+      "caption": "Development tests of Diesel's engine at Augsburg [5]",
+      "head": [
+       "Date",
+       "Result",
+       "Fuel consumption",
+       "Effective efficiency"
+      ],
+      "rows": [
+       [
+        "10 August 1893",
+        "First ignition in the first prototype",
+        "Not measured",
+        "None"
+       ],
+       [
+        "17 February 1894",
+        "Second prototype runs unaided for about a minute",
+        "Not measured",
+        "None reported"
+       ],
+       [
+        "26 June 1895",
+        "Second prototype under test",
+        "519 g/kWh",
+        "16.6%"
+       ],
+       [
+        "17 February 1897",
+        "Third prototype, tested by Moritz Schröter, 13.1 kW",
+        "324 g/kWh",
+        "26.2%"
+       ]
+      ]
+     }
+    },
+    "The figures are mutually consistent. One kilowatt-hour is 3.6 MJ. At an efficiency of 26.2 per cent it requires 13.7 MJ of fuel energy, and dividing by 0.324 kg gives a heating value of 42.4 MJ/kg, reasonable for a petroleum fuel. The 1895 result implies nearly the same value, 41.8. The improvement over two years was therefore a real reduction in consumption and not an artefact of a different fuel basis.",
+    "Compression ignition removes the knock limit in its usual form because fuel is absent during compression. Ratios of about 15 to 23 are common [5]. At equal compression ratio the ideal Otto cycle is more efficient, but the diesel can use a higher ratio in practice [2]. It also controls power mainly by the quantity of fuel, without throttling the air, and so avoids most of the pumping loss at light load. The largest slow marine engines reach efficiencies of up to about 55 per cent [5].",
+    "The disadvantages arise from the same process. High pressure requires a stronger and heavier structure. Fuel must be injected, atomised and mixed in a very short time. Some regions burn rich and form soot, while hot regions near the stoichiometric ratio form nitrogen oxides. Measures that reduce one pollutant may increase the other. The simple statement that diesels are more efficient is correct for many applications, but it omits the equipment and energy needed to meet strict emissions standards."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: priority, principle and the remaining margin",
+   "blocks": [
+    "Diesel's priority was contested in his lifetime and still is. Herbert Akroyd Stuart patented an oil engine in 1890, and engines built by Hornsby were sold in 1892. They injected fuel under pressure into air, and once warm they ran without an external flame. Their compression was low, however, and ignition depended on an uncooled hot bulb attached to the cylinder [3]. Supporters of Akroyd Stuart emphasise fuel injection and automatic ignition. Supporters of Diesel emphasise ignition by the temperature of highly compressed air and the gain in efficiency.",
+    "The disagreement cannot be resolved by asking who invented \"the\" compression-ignition engine unless the essential feature is defined. It is complicated by the gap between Diesel's first patent and his successful engine. If credit belongs to the published principle, critics can say that the machine departed from it. If it belongs to the demonstrated engine, the contribution of the Augsburg works, its craftsmen and its management becomes more important. Both ways of assigning credit are defensible, and they do not give the same answer.",
+    "Similar caution applies to components. Maybach's jet carburettor was preceded by other devices for forming a mixture, and Donát Bánki and János Csonka patented a carburettor for stationary engines in 1893 [6]. Histories written in different countries have therefore named different inventors. A reasonable description distinguishes the first proposal, the first working example and the design from which later practice descended.",
+    "A present-day engineering debate concerns how much improvement remains. Published peak values above 50 per cent for some petrol racing engines, and about 45 per cent for good heavy vehicle diesels, are far above the average of road cars [12]. They show what is possible at favourable operating points with costly equipment. They do not show that an ordinary car can reach the same figure during short journeys. Hybrid systems narrow the difference because the electric machine allows the engine to be switched off or operated near its best load.",
+    "There is also no single \"theoretical maximum\" that applies to every piston engine. The Carnot limit depends on the highest and lowest temperatures of an ideal reversible engine and is far from actual combustion. The Otto equation depends on compression ratio and assumed gas properties. More detailed models include burning rate and heat loss. Claims that an engine is close to its theoretical limit have meaning only when the model is named.",
+    "The central feature of the engine's history is therefore coordinated change. Higher compression required better fuel and chamber design. Higher speed required lighter parts, more reliable ignition and better bearings. Lower emissions required precise mixture control and exhaust treatment. Few of these improvements could deliver their full value alone. The reciprocating engine lasted because its many limits could be moved step by step, by separate industries, for more than a century."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Compression ratio",
+   "def": "The largest cylinder volume divided by the smallest, measured at the two ends of the piston stroke."
+  },
+  {
+   "term": "Stoichiometric mixture",
+   "def": "A mixture containing exactly the oxygen required for complete combustion of its fuel."
+  },
+  {
+   "term": "Knock",
+   "def": "Rapid self-ignition of unburned mixture ahead of the normal flame, accompanied by pressure waves."
+  },
+  {
+   "term": "Octane number",
+   "def": "A comparison of a fuel's knock resistance with that of standard mixtures of iso-octane and normal heptane."
+  },
+  {
+   "term": "Pumping loss",
+   "def": "Work spent in drawing charge into the cylinders and expelling exhaust, especially against a partly closed throttle."
+  },
+  {
+   "term": "Secondary imbalance",
+   "def": "A vibration at twice crankshaft speed caused by the non-sinusoidal motion of pistons connected by finite-length rods."
+  },
+  {
+   "term": "Hydrodynamic lubrication",
+   "def": "A condition in which moving surfaces are completely separated by oil pressure generated by their motion."
+  },
+  {
+   "term": "Compression ignition",
+   "def": "Ignition of injected fuel by air made hot through compression, without a timed spark."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why does the ideal Otto efficiency increase with compression ratio?",
+   "a": "The gas expands through a larger ratio after heat is added, converting more of the heat to work",
+   "wrong": [
+    "More fuel can always be placed in the cylinder",
+    "Combustion takes longer at higher pressure",
+    "The ratio of specific heats rises without limit"
+   ],
+   "why": "In a conventional engine the compression ratio also fixes the expansion ratio of the burned gas."
+  },
+  {
+   "q": "At 3,000 revolutions per minute, how far does the crankshaft turn during 2 milliseconds?",
+   "a": "36 degrees",
+   "wrong": [
+    "6 degrees",
+    "18 degrees",
+    "180 degrees"
+   ],
+   "why": "Rotation in degrees equals 6 × speed × time: 6 × 3,000 × 0.002 = 36."
+  },
+  {
+   "q": "What did Diesel's patent expect to produce the highest temperature in the cycle?",
+   "a": "Mechanical compression of the air before combustion",
+   "wrong": [
+    "A high-voltage spark",
+    "A burner outside the cylinder",
+    "Sudden combustion at constant volume"
+   ],
+   "why": "The patent proposed adding fuel gradually so that combustion caused little further temperature rise."
+  },
+  {
+   "q": "Which vibration remains in an ordinary in-line four-cylinder engine?",
+   "a": "Secondary vibration at twice crankshaft speed",
+   "wrong": [
+    "Primary vibration at half crankshaft speed",
+    "No inertial vibration of any kind",
+    "Vibration only when the engine is cold"
+   ],
+   "why": "Primary reciprocating forces cancel, but the smaller second-order forces of the four pistons add together."
+  }
+ ],
+ "discussion": [
+  "Should an inventor receive credit for a principle that had to be substantially altered before it worked?",
+  "Which losses in a petrol engine can hybrid operation reduce, and which does it leave unchanged?",
+  "How should engine efficiency be reported so that laboratory peaks, average driving and emissions requirements can be compared fairly?"
+ ],
+ "sources": [
+  {
+   "title": "The Internal Combustion Engine (Otto Cycle), Unified Engineering thermodynamics notes",
+   "publisher": "Massachusetts Institute of Technology",
+   "url": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node26.html"
+  },
+  {
+   "title": "Diesel Cycle, Unified Engineering thermodynamics notes",
+   "publisher": "Massachusetts Institute of Technology",
+   "url": "https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node27.html"
+  },
+  {
+   "title": "Herbert Akroyd Stuart",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Herbert_Akroyd_Stuart"
+  },
+  {
+   "title": "German patent DE 67207 (Rudolf Diesel, 1892), working process for combustion engines",
+   "publisher": "Kaiserliches Patentamt, via Google Patents",
+   "url": "https://patents.google.com/patent/DE67207C/de"
+  },
+  {
+   "title": "Diesel engine",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Diesel_engine"
+  },
+  {
+   "title": "Carburetor",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Carburetor"
+  },
+  {
+   "title": "1886-1905: From first workshop to factory",
+   "publisher": "Bosch",
+   "url": "https://www.bosch.co.uk/stories/1886-1905-from-first-workshop-to-factory/"
+  },
+  {
+   "title": "Engine knocking",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Engine_knocking"
+  },
+  {
+   "title": "Octane rating",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Octane_rating"
+  },
+  {
+   "title": "Engine balance",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Engine_balance"
+  },
+  {
+   "title": "Stribeck curve",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Stribeck_curve"
+  },
+  {
+   "title": "Engine efficiency",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Engine_efficiency"
+  }
+ ]
+}

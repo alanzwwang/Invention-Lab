@@ -77,6 +77,8 @@ Reported by the writers. Nothing here has been confirmed yet.
 - photography 17: "Mumler found not guilty"; he was discharged at a preliminary hearing.
 - photography 19: J-SH04 "CMOS sensor"; Wikipedia's camera phone page says CCD.
 - automobile 11 (and outline, keyFacts): black "dried fastest" is not supported by Ford's archives; "728 minutes" but Ford's 12 h 28 min is 748; turnover "32 percent in 1913" looks monthly, the annual rate was 370 percent.
+- automobile 05: Benz's memoirs (1925, ghostwritten, on Zeno.org) say the sons proposed the trip, Eugen steered at departure, the brake blocks already had leather and were re-faced on the way, and mention no pharmacy stop.
+- automobile 07: the 40/38/22 split is one year's US output, not cars in use (Kirsch and Mom); Kettering's was not the first electric starter (Arnold, 1896; Coleman patent, 1903).
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -218,3 +220,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - automobile 09: whose brakes the 1921 Duesenberg used (presented as a dispute). 09, 10 and 12 list 14 sources.
 - automobile 10: Curved Dash yearly output varies by source.
 - automobile 11-12: Raff-Summers and Olney read as abstracts only; some linking statements in 12 are uncited.
+- automobile 05: 5 August date; 12 h 57 min trip time (one source).
+- automobile 05-08: worked-example inputs are assumed, only mostly labelled: label the rest.
+- automobile 06: Jellinek order, 500,000 or 550,000 marks.
+- automobile 07: 2021 Nature Energy study cited through Scientific American.
