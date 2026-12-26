@@ -18,14 +18,24 @@
   "name": "Invention Lab",
   "emoji": "🔧",
   "accent": "#ffb84d",
-  "version": "V.1.3.0",
-  "previous": "V.1.2.0",
+  "version": "V.6.8.2",
+  "previous": "V.1.3.0",
   "date": "24 December 2026",
-  "lead": "Inventor, the Lab has been upgraded!",
+  "lead": "Inventor, the Lab now has a grown-up side!",
   "changes": [
-    "NEW!!! This What's New pop-up: every update now tells you what changed"
+    "NEW!!! Adult Mode: a whole Advanced Edition of the 14 Deep Dive stories. Use the switch at the top right",
+    "275 brand-new, harder chapters with more than 1 million words",
+    "Tables, equations and a list of sources in the chapters",
+    "A catalogue and an assessment to test yourself",
+    "Family mode is still here: switch back any time"
   ],
   "earlier": [
+    {
+      "version": "V.1.3.0",
+      "items": [
+        "This What's New pop-up"
+      ]
+    },
     {
       "version": "V.1.2.0",
       "items": [
@@ -40,7 +50,8 @@
     "140 inventions, from the wheel to the smartphone",
     "14 giant Deep Dive stories with 20 chapters each: more than 1.1 million words",
     "836 pictures, and a list of sources for every chapter",
-    "Switch between Kid, Explorer and Expert to change how hard the reading is"
+    "Switch between Kid, Explorer and Expert to change how hard the reading is",
+    "Adult Mode has its own plain, serious design"
   ],
   "funTitle": "What's inside",
   "tip": "Stay on an invention for 5 minutes to stamp it into your Inventor's Notebook. Can you collect all 140?",
