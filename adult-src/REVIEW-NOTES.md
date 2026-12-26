@@ -64,6 +64,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - telephone 14: TAT-1 had 35 telephone circuits plus one shared circuit, not 36; Telstar passes lasted about 10-40 minutes, not just 18-20.
 - photography 11: 27 m of film called "roughly" a tennis court, which is 23.8 m.
 - photography 12: Melies's Lumiere demonstration dated 27 December 1895; Who's Who of Victorian Cinema says 28 December.
+- photography 03: the 2007 Louvre ion-beam paper describes an acid-corroded tin heliograph, probably not the Le Gras plate; the Ransom Center now gives 1827, 16.7 x 20.3 cm and "several days" (family: 1826-27, 16.2 x 20.2 cm); Bauer's plates were sold in 1841, according to Gernsheim.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -183,3 +184,6 @@ Reported by the writers. Nothing here has been confirmed yet.
 - photography 09: the 1912 "171 per cent" profit is read as mark-up on cost; 1914 prices come from a Canadian catalogue; the $5 million Goodwin settlement was not in the 1914 New York Times report.
 - photography 10: Le Prince's frame rates and the origin of 35 mm are disputed.
 - photography 11: shutter and Geneva figures are the writer's calculations: recompute.
+- photography 01-04: most short quotations come from page summaries: check them.
+- photography 02-04: worked examples use labelled assumed inputs (silver deposit, Table 2, annuity).
+- photography 04: daguerreotype subscription terms, US output and Petzval's lens gain (15 or 22 times) conflict; the text says so.

@@ -1,0 +1,334 @@
+{
+ "n": 1,
+ "title": "The Camera Obscura as Optical Theory, Astronomical Instrument and Drawing Aid",
+ "when": "about 400s BCE – 1600s",
+ "abstract": "Why did it take about two thousand years to explain an effect that anyone with a shutter and a wall could see? This chapter treats the camera obscura as a problem in optics before treating it as an ancestor of the photographic camera. It sets out the geometry of image formation through an aperture of finite size, the diffraction limit that makes one hole size better than all others, and the severe shortage of light that kept the lensless device from being a practical drawing tool. It then follows the theory from the Mohist Canons and the Aristotelian Problems through Ibn al-Haytham to Johannes Kepler, whose measurements at Graz in July 1600 resolved a discrepancy in Tycho Brahe's lunar diameters. The lens, the diaphragm and the portable box are considered as answers to stated defects. A final section weighs disputed claims about priority and about painters, above all Vermeer.",
+ "sections": [
+  {
+   "heading": "The geometry of an image without a lens",
+   "blocks": [
+    "A camera obscura is an enclosed dark space with one small opening. Its action follows from a single assumption, that light travels in straight lines through a uniform medium. Each point of an illuminated scene scatters light in many directions, and the opening admits only the narrow cone of rays aimed at it. On the far wall, therefore, each patch receives light from one small region of the scene and from almost nowhere else. Because all the admitted rays pass through nearly the same place, the arrangement on the wall is the arrangement of the scene rotated through half a turn: high becomes low and left becomes right. Nothing in the opening forms the image. The opening merely excludes the overlapping light that would otherwise wash it out [3].",
+    "The scale of the image follows from similar triangles. An object of height H at distance s in front of the hole gives an image of height h on a screen at distance f behind it, in the ratio of the two distances. A lensless image has no single plane of focus, so f can take any value: move the screen back and the picture grows in proportion while the light is spread over an area that grows as the square.",
+    {
+     "eq": "h / H = f / s",
+     "where": "h is the image height, H the object height, f the distance from hole to screen, s the distance from object to hole"
+    },
+    "The Sun is the most useful test object, because it is bright, round and effectively at infinity. Its mean angular diameter is about 32 minutes of arc, or 0.53 degrees, so its ideal image has a diameter of about 1/108 of the distance from hole to screen [1]. A screen one metre from the hole carries a solar image a little over 9 mm wide, and a screen 17 m away carries one of about 16 cm, a size that has been obtained in teaching experiments with a hole only 7 mm across [7].",
+    "Real holes are not points, and the history of the theory turns on this fact. Suppose the source is a single distant point. The light passing through the hole then draws on the screen a bright patch with the shape and size of the hole itself. An extended source can be treated as a very large number of such points, each producing its own patch at its own place. The image is thus the ideal picture of the source with the shape of the aperture smeared over every point of it. In modern mathematical language it is a convolution of the two shapes. When the screen is close, the ideal image is small compared with the hole and the patch looks like the hole. When the screen is far away, the ideal image dominates and the patch looks like the source [1].",
+    "A worked case shows where the change occurs. Take a square gap 5 mm wide in a woven screen, lit by the Sun. The solar image equals the gap in size when f/108 = 5 mm, that is when f = 540 mm. On a surface 10 cm behind the screen the ideal solar image is less than 1 mm wide, and the bright spot is almost a perfect square. On ground 3 m below, the solar image is about 28 mm wide, the corners contributed by the gap are rounded away, and the spot appears circular. During a partial eclipse the same spot becomes a crescent. A complete explanation therefore has to account for two shapes at once, that of the opening and that of the source, and has to say how their relative weight depends on distance. Most early accounts dealt with only one of the two."
+   ]
+  },
+  {
+   "heading": "Sharpness and brightness: the limits of a hole",
+   "blocks": [
+    "Geometrical reasoning suggests that a smaller hole always gives a sharper picture. It fails when the hole becomes so small that the wave nature of light matters. Light passing through a narrow aperture spreads, and the spread increases as the aperture shrinks. The hole of best definition is a compromise between geometrical blur, which grows with the diameter, and diffraction, which grows as the diameter falls. This limit was unknown to every author discussed later in this chapter, because it depends on the wave theory of the nineteenth century.",
+    "Lord Rayleigh gave the classic treatment in 1891. He credited Joseph Petzval with first considering the best size of aperture for a pinhole camera, in a paper of 1857. Petzval had simply added the two sources of blur, the width of the hole and the width of the diffraction patch, and found the radius for which the sum was least. Rayleigh thought the addition of the two terms inadmissible as physics, and remarked that it was nevertheless \"very remarkable\" that it gave the same relation as his own argument from differences of phase [2].",
+    {
+     "eq": "D = 2r + fλ / r;  minimum when 2r² = fλ, so that 2r = √(2fλ)",
+     "where": "D is the approximate width of the blurred image of a point, r the radius of the hole, f the distance from hole to screen, λ the wavelength of light (Petzval's sum as reported by Rayleigh)"
+    },
+    "Rayleigh's more careful calculations of the light distribution support a somewhat larger hole, and a later working form of his rule sets the diameter at 1.9 √(fλ) [7]. The difference between the two rules is modest. For a room 3 m deep and green light of wavelength 550 nm, the product fλ is 1.65 mm². Petzval's rule gives a diameter of 1.8 mm and the later form gives 2.4 mm. Since either figure is a compromise, small departures from it cost little definition.",
+    "Brightness is a more serious limitation. The illumination on the screen depends on the ratio of f to the diameter of the hole, the quantity photographers call the f-number, N. For a distant surface of diffuse reflectance ρ under illumination E₀, and neglecting losses, the screen receives approximately E = ρE₀/(4N²). Table 1 applies this to a scene of 30 per cent reflectance in full sunlight of 100,000 lux, viewed in a room 3 m deep. The assumptions are generous, yet the result is poor. At the sharpest aperture the wall receives less than three thousandths of a lux, far below the light of a full Moon. A hole 10 mm wide brings the figure up to the order of bright moonlight, but every point of the scene is then smeared into a disc a centimetre across.",
+    {
+     "table": {
+      "caption": "Table 1. Calculated performance of a simple hole in a room 3 m deep, for light of 550 nm. Blur uses the Petzval sum given by Rayleigh [2]; illumination uses the formula and assumptions in the text.",
+      "head": [
+       "Hole diameter (mm)",
+       "Geometrical term 2r (mm)",
+       "Diffraction term fλ/r (mm)",
+       "Sum D (mm)",
+       "f-number",
+       "Screen illumination (lux)"
+      ],
+      "rows": [
+       [
+        "0.5",
+        "0.5",
+        "6.6",
+        "7.1",
+        "6,000",
+        "0.0002"
+       ],
+       [
+        "1.8",
+        "1.8",
+        "1.8",
+        "3.6",
+        "1,667",
+        "0.003"
+       ],
+       [
+        "5",
+        "5.0",
+        "0.7",
+        "5.7",
+        "600",
+        "0.02"
+       ],
+       [
+        "10",
+        "10.0",
+        "0.3",
+        "10.3",
+        "300",
+        "0.08"
+       ],
+       [
+        "25",
+        "25.0",
+        "0.1",
+        "25.1",
+        "120",
+        "0.5"
+       ]
+      ]
+     }
+    },
+    "The table explains the pattern of early use. The Sun is so much brighter than any landscape that its image is conspicuous even through a small hole. Terrestrial scenes, by contrast, can be made out only by an observer who has sat in darkness long enough to adapt, and then either faintly or without detail. Before the introduction of lenses the camera obscura was accordingly an instrument for watching the Sun and an argument about the nature of light. It was not yet a useful means of making pictures. Rayleigh drew out the same trade-off from the other side. A hole one fifth of an inch wide, about the size of the pupil of the eye, would give a solar image as well defined as direct vision if the screen stood more than 66 feet away, whereas an aperture of four inches would need a distance of five miles [2]."
+   ]
+  },
+  {
+   "heading": "Two early problems: the Mohist image and the Aristotelian aperture",
+   "blocks": [
+    "The earliest surviving statements come from China and Greece, and they ask different questions. The Chinese text belongs to the later Mohists, successors of the philosopher Mozi. Their Canons and Explanations form part of Books 40 to 45 of the collection known as the Mozi, and were compiled, on the usual modern dating, between the late fourth and the middle of the third century BCE [5]. To describe the pinhole passage as the work of Mozi himself, who lived in the fifth century, is therefore a convention and probably an inaccurate one. The Canons are terse propositions paired with short explanations, covering subjects that include geometry, mechanics and optics as well as argument and ethics [5].",
+    "The optical passage describes an inverted image and accounts for it by the crossing of rays at the opening: light from the lower part of a figure goes to the upper part of the image, and light from the upper part to the lower. The place of the image is given a name translated as \"collecting-point\" or \"treasure house\". The eighteenth-century scholar Bi Yuan proposed that the term was a copyist's error for \"screen\" [3]. The uncertainty is typical. These writings were difficult to read even in antiquity, and parts of the related chapters survive in badly damaged form [5]. What is clear is that the passage gives a mechanism and does not simply record a curiosity.",
+    "The Greek text is the fifteenth book of the Problems, a compilation transmitted under Aristotle's name but containing the work of followers. It asks why sunlight passing through quadrilateral gaps, such as those in wickerwork, makes circular figures and not rectangular ones [1, 3]. This is the finite-aperture problem in its sharpest form. An investigator who held firmly that light travels in straight lines had every reason to expect a square patch from a square hole. The circular patch seemed to be evidence against rectilinear propagation. The Problems offers no satisfactory solution, but it passed the difficulty on to every later reader of the Aristotelian corpus, and it remained in dispute for well over a thousand years.",
+    "The Chinese discussion continued independently. Around 840 Duan Chengshi reported an inverted image of a pagoda and attributed the inversion to the nearness of the sea. In his Dream Pool Essays of 1088 the polymath Shen Kuo dismissed that explanation as nonsense. He held that inversion was the normal result of passing through a small opening, and compared the crossing to the motion of an oar about its rowlock and to the focal point of a burning mirror [3]. The comparison is instructive because it unites two devices, the pinhole and the concave mirror, under a single geometrical idea, that of a point through which all the rays pass. It did not address the size of the opening, and no evidence is offered in the sources used here that Shen's account influenced work in the Islamic world or in Europe."
+   ]
+  },
+  {
+   "heading": "Ibn al-Haytham and the medieval perspectivists",
+   "blocks": [
+    "Abu Ali al-Hasan ibn al-Haytham, born at Basra about 965 and active for most of his life in Cairo, transformed the subject in two separate works. The better known is the Book of Optics, usually dated to between 1011 and 1021. It argued that vision occurs when light and colour from every point of an object enter the eye, against the older theory that the eye sends rays outward [4]. If light goes out from every point in every direction, however, each part of the eye must receive light from every part of the object, and it is not obvious why vision is not a complete confusion. The dark room was a natural place to investigate this. Experiments with candles set before an opening showed that light from separate sources crossed in the aperture without mixing, and that each followed its own straight path [3].",
+    "The second work, On the Shape of the Eclipse, dealt with the finite aperture directly. Ibn al-Haytham asked why the partially eclipsed Sun casts a crescent image when the hole is very small and a round one when the hole is large. He varied the conditions, including the size and shape of the opening and the distance of the screen, and analysed the image as a superposition of contributions from the parts of the source and the parts of the aperture [3, 4]. This is in essence the correct approach. The treatise had little effect in Latin Europe for a simple reason: it was not translated. It remained available only in Arabic, and Western scholars came to know it in the twentieth century [1].",
+    "The Book of Optics, on the other hand, was put into Latin around 1200 and became the foundation of the European study known as perspectiva [3, 4]. Roger Bacon, John Pecham and Witelo, all writing in the second half of the thirteenth century, drew heavily on it. They knew that eclipses could be watched safely by projection, and they took up the Aristotelian question of the round spot, but without the eclipse treatise they had only a partial analysis at hand. Bacon and Pecham gave explanations that are now judged wrong, in which light tended of itself to assume a circular form as it advanced [3]. Others resorted to secondary rays or to the weakening of light toward the edge of a beam. Such hypotheses can look arbitrary today. They were attempts to save the observations without giving up the point aperture, which many authors treated as the only case that needed an exact theory [1].",
+    "Astronomers meanwhile put the device to work. In 1292 Guillaume de Saint-Cloud proposed using projected images to find the eccentricity of the Sun's apparent orbit, which reveals itself as a change in the Sun's angular size through the year. In the fourteenth century Levi ben Gerson, working in Provence, used projected images to measure angular diameters and to investigate the same quantity [3]. The effect they sought is small. The Sun's diameter varies between about 1,888 seconds of arc in early July and 1,952 in early January, a range of about 3 per cent [7]. On a screen 4 m from the hole, the whole annual change is a little over 1 mm. A systematic error arising from the width of the hole could easily exceed the effect being measured, so that the philosophical puzzle of the wicker screen had become a practical source of error in astronomy."
+   ]
+  },
+  {
+   "heading": "Graz, 10 July 1600: Kepler and the shrinking Moon",
+   "blocks": [
+    "The error became acute at the end of the sixteenth century. Gemma Frisius had observed the solar eclipse of 24 January 1544 in a darkened room at Louvain and published in 1545 the first printed picture of such an arrangement [3]. The technique spread among astronomers, usually on the assumption that a sufficiently small hole could be treated as a point. Tycho Brahe, the most exacting observer of the age, noticed that solar diameters measured in this way came out too large. He corrected them by subtracting the diameter of the aperture. The rule worked, although he offered no theory for it [1].",
+    "The Moon presented a stranger problem. During a solar eclipse its diameter can be found from the curved edge of the dark area it cuts from the Sun's image. After the eclipse of 7 March 1598 Tycho reported to Michael Maestlin that the Moon seemed \"as if it were constricted by about 1/5th\" compared with its size when full. His calculations called for 34 and three quarter minutes of arc, but the projected image indicated no more than 28. He took the effect to be real, and concluded that the Moon could never entirely cover the Sun, a conclusion that would have excluded total eclipses. He also supplied other astronomers with reduced lunar values [1]. An imperfection in the theory of a hole had thus entered the theory of the heavens.",
+    "Johannes Kepler, then 28 and a teacher at Graz, prepared for the partial eclipse of 10 July 1600 by building an instrument with an axis nearly 4 m long, carrying a disc with a round aperture at one end and a screen at the other. His notebook survives and has been analysed in detail. In his units the distance was 10,370, the image of the Sun 105½ and the aperture 16½. With one rod of 10,370 units taken as about 3,793 mm, the image was about 39 mm wide and the hole about 6 mm [1].",
+    {
+     "eq": "θ = 2 arctan[(hₛ - d) / 2f] = 2 arctan[(105.5 - 16.5) / (2 × 10,370)] ≈ 0.492° ≈ 29′30″",
+     "where": "θ is the Sun's angular diameter, hₛ the measured image diameter, d the aperture diameter, f the distance to the screen, all lengths in Kepler's units"
+    },
+    "The July Sun is in fact about 31′28″ across [7], so the measurement was some 2 minutes too small. Its importance lies elsewhere. From the same image Kepler obtained a lunar diameter of about 27′36″, which agreed with Tycho's puzzling result. While checking his figures shortly afterwards he saw the cause. The aperture extends the bright image of the Sun outward by the radius of the hole along its entire boundary, including the concave boundary where the Moon has cut into it. The bright area therefore gains a full aperture diameter in width, and the dark area loses the same amount. The correction for the Sun is a subtraction, while the correction for the Moon has to be an addition. Tycho had either omitted the second correction or applied it with the wrong sign [1].",
+    "Kepler then wrote out a general theory in a series of theorems, 17 on the principles and a further 14 applying them to the eclipse. Its essential step was to regard the luminous body as an infinite collection of points, each of which projects the shape of the aperture. The old question about wickerwork was answered as a special case, and so were the blunted horns of the projected crescent. The theory was published in 1604 in the second chapter of Ad Vitellionem Paralipomena, a book presented as a supplement to Witelo [1]. The same work, and the principles of the camera that it set out, supplied Kepler with a model for explaining vision [6].",
+    {
+     "table": {
+      "caption": "Table 2. Measured and corrected lunar and solar diameters in the episode of 1598 to 1600, as given in the published analysis of the notebooks [1]",
+      "head": [
+       "Quantity",
+       "Value",
+       "Comment"
+      ],
+      "rows": [
+       [
+        "Tycho, Moon expected in 1598",
+        "34¾′",
+        "From his own calculations"
+       ],
+       [
+        "Tycho, Moon from projected eclipse",
+        "28′",
+        "Smaller by about one fifth"
+       ],
+       [
+        "Kepler, Sun corrected for aperture, 1600",
+        "29′30″",
+        "Aperture subtracted from image"
+       ],
+       [
+        "Kepler, Moon uncorrected",
+        "27′36″",
+        "Reproduces Tycho's anomaly"
+       ],
+       [
+        "Kepler, Moon with aperture added",
+        "38′10″",
+        "Right direction, too large"
+       ],
+       [
+        "Kepler, Moon from adopted Moon to Sun ratio",
+        "34′25″",
+        "Close to Tycho's expected value"
+       ]
+      ]
+     }
+    },
+    "The third and fifth rows deserve notice. The first application of the correct theory did not produce a correct number. Kepler reached a plausible value only by using a ratio between Moon and Sun that he had adopted for the purpose, and he recorded that his instrument had been disturbed. The modern account of the episode stresses that the theory grew from a mixture of measurement, false starts and sudden insight [1]. The strength of the solution lay in its geometry, which explained many observations at once, and not in the agreement of one eclipse measurement."
+   ]
+  },
+  {
+   "heading": "Lens, diaphragm, mirror and box",
+   "blocks": [
+    "While astronomers worked on accuracy, other writers attacked the lack of light. In De subtilitate of 1550 Gerolamo Cardano described a disc of glass placed in the opening, which is generally understood to have been a biconvex lens, and recommended it for watching what happened in the street in sunshine [3]. A lens gathers light over its full width and brings it together at the image. On the assumptions of Table 1, a lens 5 cm across in the same 3 m room works at f/60 and delivers about 2 lux, roughly 800 times the illumination given by the sharpest simple hole. That is still dim, but sufficient to trace by. In exchange the lens reintroduced something the pinhole does not have, a definite plane of focus, so that near and distant objects could no longer be equally sharp.",
+    "Daniele Barbaro, writing on perspective in the late 1560s, recommended a biconvex lens and also advised covering its outer part, leaving a clear circle in the centre [3]. This is a diaphragm. Restricting the lens to its central zone narrows the cone of light converging on each image point, which increases the depth over which objects appear acceptably sharp, and it excludes the marginal rays that a simple spherical lens brings to a different focus. The price is once again light. Every later photographic exposure involves the choice that Barbaro described.",
+    "Giambattista della Porta did more than any other writer to make the device known. The first edition of his Magia Naturalis, in 1558, described a dark chamber without a lens. The enlarged edition of 1589 added a convex \"lenticular crystal\" and gave directions for theatrical displays performed outside in sunlight for spectators seated in the dark. It also compared the arrangement to the eye [3]. His claim on historians' attention rests on circulation and not on originality, since each component had been described earlier. The setting is significant all the same. The camera obscura entered general European culture as natural magic, an effect that was wonderful because its cause was concealed.",
+    "Inversion was a separate inconvenience. Giambattista Benedetti proposed in 1585 that a mirror at 45 degrees would turn the image upright [3]. Portability came by stages. Friedrich Risner had suggested a light hut that could be carried on poles, and about 1620 the English diplomat Henry Wotton saw Kepler at Linz using a small black tent with a lens set in an opening about an inch and a half across. Kepler turned it by degrees and drew the landscape section by section [3, 12].",
+    "The reduction of the room to a box took place in the second half of the seventeenth century. Robert Boyle described a portable darkened room in 1669. Johann Christoph Sturm illustrated in 1676 a box with a 45 degree mirror throwing the picture upward on to oiled paper, and Johann Zahn published hand-held reflex designs in 1685 [3, 12]. The body that would later receive the first photographic plates was in this sense complete about 150 years before there was any plate to put in it. The box, the lens, the diaphragm, the focusing movement and the reflex mirror had each been introduced for the benefit of an observer or a draughtsman, and none had been designed with chemical recording in mind."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: priority, painters and the limits of proof",
+   "blocks": [
+    "Three disputes run through the literature. The first concerns priority. Popular accounts name Mozi, Aristotle, Ibn al-Haytham or Leonardo da Vinci as the inventor of the camera obscura, and none of these attributions survives examination. The effect occurs wherever a gap admits light to a shaded place, and it was no doubt noticed many times. What can be dated is a particular kind of statement. The Mohists explained inversion, the author of the Problems posed the aperture question, Ibn al-Haytham experimented on it, Frisius printed an illustration and Cardano described a lens. Leonardo wrote unusually clear accounts about 1500 and drew some 270 related diagrams, but his notes were not published until 1797 [3]. An editorial note to his notebooks makes the point that he did not invent the device, and credits him with a different novelty, its use to explain the structure of the eye [11].",
+    "The second dispute concerns continuity. David Lindberg argued that Kepler's optics grew out of the medieval tradition and retained many of its assumptions. Stephen Straker and Alistair Crombie saw in it something new, a mechanical treatment of light and of the eye [6]. The history of pinhole images gives some support to each side. Kepler addressed a problem posed in an ancient text and debated by Pecham and Witelo, and he presented the result as a supplement to a medieval book. Yet he resolved it under pressure from instrumental measurement, for the sake of numerical astronomy. A comparable caution applies to Ibn al-Haytham. A. I. Sabra found in him a distinct concept of experiment, while G. J. Toomer warned in 1964 that claims about his modernity could not be judged until more of his writing had been translated, and that he should not be studied in isolation [4].",
+    "The third dispute is about pictures. That some artists used the camera obscura is certain. In 1622 Constantijn Huygens brought a portable instrument by Cornelis Drebbel from London to the Netherlands and praised its beauty, and in the following century Joshua Reynolds owned a folding example disguised as a book [3]. The case of Johannes Vermeer is much harder, since no document connects him with one. The inventory of his house taken shortly after his death in 1675 lists neither a camera obscura nor a lens, although Antonie van Leeuwenhoek, who made lenses, acted as executor of the estate. The arguments therefore rest on the pictures, in particular on pearly highlights that resemble the halation of a simple lens and on a perspective in which near objects loom large [9].",
+    "Philip Steadman put forward a more quantitative case. Working backward from the perspective, and using maps, tiles and instruments of known size to fix the scale, he concluded that at least a dozen interiors show the same room [8]. For six pictures he found that the canvas has the size that an image projected on to the rear wall of that room would have had [9]. The coincidence of sizes is the strongest part of the argument, because it is a prediction that could have failed. Its force nevertheless depends on the assumptions built into the reconstruction, including the premise that the painter recorded furniture and floors exactly and did not adjust them for the sake of the composition. One reviewer who found the evidence compelling still allowed that the central thesis \"may even be dead wrong\" [8]. The brightness figures given earlier suggest a practical objection as well. An indoor scene lit by a window is many times darker than a street in sunlight, so that a projected image of it would be fainter in the same proportion, and any reconstruction has to specify a lens wide enough to compensate.",
+    "A broader thesis, advanced by the artist David Hockney and the physicist Charles Falco from 1999 onward, attributes the rise of naturalism in European painting from about 1430 to projected images, in the earliest cases by concave mirrors. It has met strong resistance. David Stork found that the pictures lack the distortions such optics should cause, and that painters working by eye could match the accuracy at issue. Sara Schechner questioned the quality of Renaissance glass, and others pointed to the absence of written evidence. Historians have been more receptive to optical aids for the period after about 1550 [10]. The disagreement is partly about standards of proof. A painting that is consistent with projection does not demonstrate it, and the silence of the documents cannot disprove a workshop practice that its users may have preferred to keep to themselves.",
+    "One conclusion is common ground. Whatever the instrument contributed to art, its picture lasted only as long as the light did, and any permanent record had to pass through a human hand. By 1700 the optical half of photography was well understood and commercially available. The other half, a surface that would alter under light and then cease to alter, belonged to chemistry, and the optical writers discussed here give no sign of having looked for it. The box camera obscuras later used by Niépce, Daguerre and Talbot were adaptations of a familiar article [3]."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Camera obscura",
+   "def": "A darkened room, tent or box in which light admitted through a small opening or lens forms an inverted image of the scene outside."
+  },
+  {
+   "term": "Rectilinear propagation",
+   "def": "The principle that light travels in straight lines through a uniform medium."
+  },
+  {
+   "term": "Finite-aperture problem",
+   "def": "The question of how the shape and size of an opening combine with the shape of the light source to determine the projected image."
+  },
+  {
+   "term": "Convolution",
+   "def": "An operation that spreads one shape over every point of another and adds the results, as an aperture does to the ideal image of a source."
+  },
+  {
+   "term": "Diffraction",
+   "def": "The spreading of light waves when they pass through an aperture or around an edge, which limits the sharpness of an image."
+  },
+  {
+   "term": "f-number",
+   "def": "The ratio of the distance between aperture and image to the diameter of the aperture, which governs the illumination of the image."
+  },
+  {
+   "term": "Diaphragm",
+   "def": "A stop with a central opening that restricts the working width of a lens."
+  },
+  {
+   "term": "Perspectiva",
+   "def": "The medieval Latin science of light and vision, built largely on the translated Optics of Ibn al-Haytham."
+  },
+  {
+   "term": "Intromission theory",
+   "def": "The view that sight results from something entering the eye from the object and not from rays emitted by the eye."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why did the Moon seem too small in pinhole projections of a solar eclipse?",
+   "a": "The aperture widened the bright solar image, which encroached on the dark area",
+   "wrong": [
+    "The Moon was farther away than usual during every eclipse",
+    "The Moon's atmosphere bent sunlight around its edge",
+    "Diffraction in the hole reduced the size of every object"
+   ],
+   "why": "Each point of the Sun projects a patch the size of the hole, so the bright region grows by one aperture diameter and the dark region shrinks by the same amount."
+  },
+  {
+   "q": "For a hole 3 m from the screen and light of 550 nm, what diameter does the rule 2r = √(2fλ) give?",
+   "a": "About 1.8 mm",
+   "wrong": [
+    "About 0.18 mm",
+    "About 5.5 mm",
+    "About 18 mm"
+   ],
+   "why": "2fλ = 2 × 3 m × 5.5 × 10⁻⁷ m = 3.3 × 10⁻⁶ m², and its square root is about 1.8 × 10⁻³ m."
+  },
+  {
+   "q": "Why did Ibn al-Haytham's analysis of eclipse images have little influence on Pecham and Witelo?",
+   "a": "The treatise containing it was not translated into Latin",
+   "wrong": [
+    "They rejected the idea that light travels in straight lines",
+    "It was written after their deaths",
+    "It dealt only with concave mirrors"
+   ],
+   "why": "The Book of Optics was available in Latin from around 1200, but On the Shape of the Eclipse remained in Arabic."
+  },
+  {
+   "q": "What is the main weakness in the case that Vermeer used a camera obscura?",
+   "a": "No document connects him with one, so the argument rests on analysis of the paintings",
+   "wrong": [
+    "The device was unknown in the Netherlands until the eighteenth century",
+    "Lenses had not yet been combined with the camera obscura",
+    "His interiors contain no objects of known size"
+   ],
+   "why": "Huygens had brought an instrument to the Netherlands in 1622, but Vermeer's inventory and other records mention neither a camera nor a lens."
+  }
+ ],
+ "discussion": [
+  "Tycho's subtraction rule gave better solar diameters before anyone could justify it. What should an observer do with a correction that works but has no theory behind it?",
+  "How strong would the geometrical evidence from Vermeer's paintings have to be to outweigh the silence of the documents, and how should a probability of coincidence be calculated in such a case?",
+  "Is it useful to call the camera obscura a forerunner of photography, or does that description hide what its users in 1600 thought it was for?"
+ ],
+ "sources": [
+  {
+   "title": "Kepler's Moon Puzzle: A Historical Context for Pinhole Imaging (T. Quick and J. Grebe-Ellis, accepted manuscript, 2024)",
+   "publisher": "American Journal of Physics / University of Wuppertal",
+   "url": "https://physikdidaktik.uni-wuppertal.de/fileadmin/physik/didaktik/Mitarbeiter/AJP24-AR-00521.pdf"
+  },
+  {
+   "title": "On Pin-hole Photography (Lord Rayleigh, 1891)",
+   "publisher": "Philosophical Magazine, via Zenodo",
+   "url": "https://zenodo.org/record/1786469"
+  },
+  {
+   "title": "Camera obscura",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Camera_obscura"
+  },
+  {
+   "title": "Ibn al-Haytham",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ibn_al-Haytham"
+  },
+  {
+   "title": "Mohist Canons",
+   "publisher": "Stanford Encyclopedia of Philosophy",
+   "url": "https://plato.stanford.edu/entries/mohist-canons/"
+  },
+  {
+   "title": "Johannes Kepler",
+   "publisher": "Stanford Encyclopedia of Philosophy",
+   "url": "https://plato.stanford.edu/entries/kepler/"
+  },
+  {
+   "title": "Introduction to Pinhole Astronomy (C. Sigismondi)",
+   "publisher": "arXiv",
+   "url": "https://arxiv.org/pdf/1107.0820"
+  },
+  {
+   "title": "Vermeer's Camera: reviews and summary of the argument (Philip Steadman)",
+   "publisher": "vermeerscamera.co.uk",
+   "url": "http://www.vermeerscamera.co.uk/reviews.htm"
+  },
+  {
+   "title": "Johannes Vermeer",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Johannes_Vermeer"
+  },
+  {
+   "title": "Hockney–Falco thesis",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hockney%E2%80%93Falco_thesis"
+  },
+  {
+   "title": "The Notebooks of Leonardo da Vinci, item 70 (ed. J. P. Richter)",
+   "publisher": "fromoldbooks.org",
+   "url": "https://www.fromoldbooks.org/Richter-NotebooksOfLeonardo/section-2/item-70.html"
+  },
+  {
+   "title": "Watching the World in a Dark Room: The Early Modern Camera Obscura (Julie Park)",
+   "publisher": "The Public Domain Review",
+   "url": "https://publicdomainreview.org/essay/the-early-modern-camera-obscura/"
+  }
+ ]
+}
