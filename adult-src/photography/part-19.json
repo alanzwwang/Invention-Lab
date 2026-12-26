@@ -1,0 +1,306 @@
+{
+ "n": 19,
+ "title": "From Silver to Silicon: The Engineering and Economics of the Digital Image",
+ "when": "1957 – 2012",
+ "abstract": "Digital photography replaced film within about a decade, but the components on which it depended had taken more than forty years to assemble. This chapter asks why the interval was so long and why the leading film company did not survive the change in its old form. It follows the image through sampling, charge collection, readout, colour reconstruction and compression, and shows by calculation what each stage demanded. The argument is that no single invention created the digital camera. The charge-coupled device, the active-pixel sensor, the colour filter mosaic, the discrete cosine transform and cheap storage were developed for different purposes and became a consumer product only when all were adequate together. The same modularity then destroyed the margins on which Kodak's film business had rested. Two disputes are examined: the 2009 Nobel Prize for the charge-coupled device, and the claim that Kodak failed because it ignored a technology that it had itself invented.",
+ "sections": [
+  {
+   "heading": "Sampling a picture: the scan of 1957",
+   "blocks": [
+    "A photograph on paper is continuous to the eye. To store it in a computer requires two decisions: how finely to divide it in space, and how many levels of brightness to distinguish. Russell Kirsch and his colleagues at the National Bureau of Standards in Washington faced both in 1957, when they built a rotating drum scanner and connected it to SEAC, one of the few programmable computers in the United States. The first picture that they scanned was a portrait of Kirsch's three-month-old son Walden, and it was recorded as a square of 176 by 176 elements [1].",
+    "The size of the array was a budget. It contains 30,976 elements, and if each is stored as a single binary digit, black or white, the picture already fills 30,976 bits. Every additional doubling of the number of brightness levels adds the same amount again, and doubling the resolution in each direction multiplies the total by four. This arithmetic, trivial today, governed the development of digital imaging for the next forty years, because memory and transmission were expensive long after light could be measured electronically.",
+    "Spatial sampling has a stricter limit than storage. Detail finer than a certain spacing is not simply lost but is misrecorded as false, coarser pattern, a fault called aliasing.",
+    {
+     "eq": "f_max = 1 / (2 p)",
+     "where": "f_max is the finest detail that can be recorded correctly, in line pairs per millimetre, and p the distance between sample centres in millimetres"
+    },
+    "A sensor with samples 0.004 mm apart can therefore record at most 125 line pairs per millimetre. Film grain is scattered at random and does not produce regular false patterns, but a sensor's grid does. This is one respect in which the digital image was not simply an improved film image, and it is why many later cameras deliberately blurred the light slightly before it reached the sensor [6].",
+    "The purpose of the experiment was also different from photography. Kirsch's scanner digitised a picture that already existed. The Bureau's own account connects the work with what followed in satellite imaging and medical scanning as much as with cameras [1]. The idea that an image might be treated as data to be measured and searched thus came before any practical means of capturing one directly."
+   ]
+  },
+  {
+   "heading": "Moving charge: the CCD and its arithmetic",
+   "blocks": [
+    "The device that first made direct capture practical was conceived as a memory. In 1969 Willard Boyle and George Smith at Bell Laboratories were asked to consider an alternative to magnetic bubble memory, and proposed storing packets of electric charge beneath a row of electrodes on silicon and passing them from one electrode to the next [3]. A first experimental device was demonstrated in 1970 by Gil Amelio, Michael Tompsett and Smith [2].",
+    "Silicon converts light to charge without assistance: a photon of visible light can free an electron in the crystal. A charge-coupled device, or CCD, exposed to an image therefore accumulates at each position a number of electrons proportional to the light received. The packets are then transferred in step to an output amplifier and measured in turn. By 1974 Fairchild was offering an array of 100 by 100 elements [2].",
+    "The weakness of the principle is that every packet must survive every transfer.",
+    {
+     "eq": "Q_out / Q_in = εⁿ",
+     "where": "Q is the charge in a packet, ε the fraction transferred successfully at each step and n the number of steps"
+    },
+    "In a 100 by 100 array, the packet farthest from the amplifier moves about 200 places. If 99.9 percent of the charge moves each time, 0.999²⁰⁰, or 82 percent, arrives. In an array of 1,000 by 1,000, with about 2,000 steps, the same quality of transfer delivers only 14 percent, and the missing charge is smeared over the positions behind. At 99.999 percent the figure is 98 percent. Scaling up a CCD was therefore a problem of purity and of transfer, not merely of making a larger chip. An important improvement was to move the channel for the charge slightly below the surface of the silicon, away from defects at its boundary, at the cost of some capacity [2].",
+    "A camera imposes a further requirement. While the packets are travelling, light continues to fall and adds charge in the wrong places, so that bright objects leave streaks. Tompsett's answer, known as frame transfer, was to move the whole exposed image quickly into a second, covered array of equal size and to read it from there without haste [3]. Fairchild's interline design of 1973 placed covered columns between the light-sensitive ones, which made the move still quicker but gave up about half of the area, a loss later reduced by minute lenses that direct light away from the covered parts [2]. Neither arrangement was implied by the original memory proposal. They belong to the long period of engineering in which a principle became a camera, and it was video that paid for it: Sony sold a CCD video camera from 1983 [2], years before a digital still camera of comparable quality could be afforded by the public.",
+    "The reward was sensitivity. The best scientific CCDs detect about 90 percent of the photons that fall on them at favourable wavelengths, against about 2 percent for an astronomical photographic plate [2]. The figures do not transfer directly to consumer cameras, where part of the area is taken up by circuits and colour filters absorb much of the light. They explain why astronomers accepted the new detector while photographers still found it far too coarse."
+   ]
+  },
+  {
+   "heading": "Noise, capacity and the size of a pixel",
+   "blocks": [
+    "Light arrives as separate photons at random intervals, so that even a perfect detector shows variation from one element to the next. If the average count is N, the typical variation is the square root of N. The ratio of signal to noise is thus also the square root of N, and the only cure for this noise is more light.",
+    "Capacity sets the upper limit. A typical CCD element holds about 100,000 electrons [2]. At that level the best possible ratio of signal to noise is √100,000, or 316. In a shadow that yields 100 electrons it is 10, and the variation is visible as grain. The lower limit comes from the electronics, which add an uncertainty of a few electrons to each reading.",
+    {
+     "eq": "DR = log₂(N_max / σ)",
+     "where": "DR is the dynamic range in stops, N_max the maximum number of electrons an element can hold and σ the read noise in electrons"
+    },
+    "With a capacity of 100,000 and a read noise of 10, the range is log₂ 10,000, or 13.3 stops. To record it without waste the converter must distinguish at least 10,000 steps, which requires 14 binary digits, since 13 would give only 8,192. An ordinary eight-bit file has 256. The gap is closed by unequal spacing of the levels, which are placed closely in the shadows, where the eye notices small differences, and widely in the highlights.",
+    "These relations explain a persistent confusion in the marketing of cameras. Dividing a sensor of fixed area into more elements records finer detail, provided that the lens can supply it, but each element then collects fewer photons and appears noisier when examined singly. If the picture is viewed at the same final size, neighbouring elements are in effect averaged and much of the loss is recovered. The total light gathered by the sensor matters more than the number of parts into which it is divided. The advantage of a large camera over a small one is primarily an advantage in area."
+   ]
+  },
+  {
+   "heading": "The active-pixel sensor and the return of an older idea",
+   "blocks": [
+    "The alternative to moving charge across the chip is to measure it where it was collected. Peter Noble described sensors with an amplifier at each element between 1966 and 1968, before the CCD existed. Early devices of this family were noisy, because the many amplifiers were not alike, and the CCD, which sends every packet through the same one, gave a cleaner image. An Olympus team under Tsutomu Nakamura made an active-pixel sensor in 1985 and gave the type its name [5].",
+    "The version that eventually dominated is associated with Eric Fossum, a CCD specialist whom NASA's Jet Propulsion Laboratory had engaged in 1990 and who came to believe that cameras could be made smaller and lighter by another route. His group used the ordinary manufacturing process for integrated circuits known as CMOS. Charge was moved only once, within the element, and the output was measured both before and after the transfer, so that the fixed error of each amplifier could be subtracted. Power consumption fell, since it was no longer necessary to drive the whole array at high voltage, and timing and conversion circuits could be placed on the same chip [4].",
+    "Fossum and colleagues licensed the patents from the California Institute of Technology in 1995 and founded Photobit, which was bought by Micron in 2001 [4]. The first applications, including web cameras and a capsule that photographs the digestive tract, needed small size and low power more than image quality. This is a familiar route for a new technology: it entered markets for which the established one was unsuitable and improved until it could compete in the others. CMOS sensors passed CCDs in sales by 2007 [5], and by 2013 more than a billion were being made each year [4].",
+    "The design has costs of its own. Most sensors of this type expose and read their rows one after another and not all at the same instant. A fast-moving object, or a camera swung during the exposure, is then recorded at a slightly different time in each row and appears slanted or bent, a distortion that CCDs generally avoid [5]. The effect recalls the focal-plane shutters of early press cameras, which distorted racing cars for the same reason. Faster readout has reduced it without removing it entirely. The older device has kept a place in astronomy and some medical imaging, but its share of sales fell steadily, and CMOS accounted for 74 percent of the market by 2012 [5].",
+    "The usual question, whether Fossum or Noble or the Japanese laboratories invented the active-pixel sensor, does not have one answer. Noble has priority for the amplifier in each element, Olympus for an early working device and for the name, and the NASA group for the combination of low-noise readout with a standard process that made general adoption possible. An essential component, the pinned photodiode, which allows charge to be transferred completely, had been invented in 1980 by Nobukazu Teranishi and colleagues at NEC for use in CCDs [2, 5]. The new sensor was thus partly built from a refinement of its rival."
+   ]
+  },
+  {
+   "heading": "Colour and compression: designing for the eye",
+   "blocks": [
+    "Silicon counts photons but does not record their colour. Three sensors behind a prism give full colour at high cost. Bryce Bayer of Kodak proposed instead a mosaic of filters over a single sensor, described in a patent issued on 20 July 1976. Half of the elements receive green light, a quarter red and a quarter blue. His patent calls the green elements luminance-sensitive and the others chrominance-sensitive, because the eye's judgement of fine detail depends mainly on light in the middle of the spectrum [6].",
+    "The saving is paid for in inference. In a camera with 12 million elements, a finished image with three values for each position contains 36 million numbers, of which 12 million were measured. The other two-thirds are calculated from neighbouring elements. Where the scene varies smoothly the estimate is excellent. Where detail approaches the spacing of the grid it can fail, giving coloured fringes and false patterns [6]. Every such photograph is therefore a reconstruction guided by assumptions about what scenes are usually like, a point that has consequences for later arguments about computational photography.",
+    "The JPEG standard applies the same reasoning to storage. A committee formed in 1986 published it in 1992. Its mathematical basis, the discrete cosine transform, was proposed by Nasir Ahmed in 1972 and published with T. Natarajan and K. R. Rao in 1974. An image is first separated into brightness and colour, and colour is commonly kept at half the resolution in each direction. Brightness and colour are then divided into blocks of 8 by 8 values, and each block is rewritten as a sum of patterns from smooth to fine [7].",
+    {
+     "eq": "B = round(G / Q)",
+     "where": "G is the strength of one pattern in a block, Q the divisor assigned to that pattern and B the whole number that is stored"
+    },
+    "Up to this point the transform has discarded almost nothing. The loss occurs in the division and rounding. In a commonly quoted example a coefficient of −415.38 is divided by 16, which gives −25.96, and is stored as −26. On decoding it becomes −416, an error of 0.6 that nobody will see. Fine patterns are weaker and are given larger divisors, so that most round to zero, and long runs of zeros can be stored very compactly. Reduction to about one-tenth of the original size is usual with little visible change [7].",
+    "The divisors are not fixed by the standard for every purpose, so the user can choose how much to lose. For one test photograph, a medium setting reduced the file by about 15 to 1, a poor one by 46 to 1, and the lowest by 144 to 1 [7]. As the loss grows, each block tends towards a single tone or a simple gradient and the grid of 8 by 8 becomes visible. Because rounding is repeated whenever a picture is altered and saved again, errors can also accumulate through successive editions. The common statement that digital pictures are copied without loss is therefore correct for the copying of a file and incorrect for its repeated editing and compression.",
+    "The effect on use was decisive. An image of 1.3 million positions with three bytes each occupies 3.9 million bytes. Over a telephone line carrying 9,600 bits a second, it would take about 54 minutes to send. Reduced to a tenth, it takes less than six. The standard also shows the risks of common technology. Between 2002 and 2004 the firm Forgent collected about 105 million dollars from some 30 licensees by claiming that an older patent covered JPEG, before the claims were found invalid in 2006 [7]. A format succeeds because everyone uses it, and for the same reason it is an attractive target."
+   ]
+  },
+  {
+   "heading": "Prototypes, products and claims to be first",
+   "blocks": [
+    "The table shows how the parts came together and why the question of the first digital camera needs a qualification each time it is asked.",
+    {
+     "table": {
+      "caption": "Selected electronic and digital cameras to 1991 [8, 9, 12]",
+      "head": [
+       "Year",
+       "Device",
+       "Image elements",
+       "Storage",
+       "Status"
+      ],
+      "rows": [
+       [
+        "1975",
+        "Cromemco Cyclops",
+        "32 × 32",
+        "Connected computer",
+        "Sold; design published for hobbyists"
+       ],
+       [
+        "1975",
+        "Kodak prototype (Sasson)",
+        "100 × 100",
+        "Digital cassette tape",
+        "Laboratory prototype, not shown publicly until 2000"
+       ],
+       [
+        "1981",
+        "Sony Mavica",
+        "about 280,000",
+        "Analogue video on magnetic disk",
+        "Demonstrated"
+       ],
+       [
+        "1988",
+        "Fujifilm DS-1P",
+        "Not given in the source",
+        "Semiconductor memory card, 2 MB",
+        "Demonstrated"
+       ],
+       [
+        "1989",
+        "Fujifilm DS-X",
+        "Not given in the source",
+        "Semiconductor memory card",
+        "Sold; first fully digital camera on sale"
+       ],
+       [
+        "1991",
+        "Kodak DCS 100",
+        "1.3 million",
+        "Separate digital unit",
+        "Sold to professionals"
+       ]
+      ]
+     }
+    },
+    "Steven Sasson's machine of 1975 is rightly well known, but its importance lies in its completeness. It was portable, ran on batteries, and carried its own storage, so that it could take a picture away from any computer. It weighed about 3.6 kg and needed about 23 seconds to record one monochrome image on tape [8], or some 435 elements a second. Sasson and his supervisor Gareth Lloyd solved the mismatch between a fast sensor and a slow recorder by reading the image quickly into electronic memory and writing it out at leisure. That arrangement was patented and is still used in principle. An earlier patent from the Massachusetts Institute of Technology had used similar buffering with a television tube [8].",
+    "The Mavica illustrates a different confusion. It had no film, but its signal was analogue video and not numbers [9]. Copies lost quality as videotapes did, and the picture could not be processed by a computer without conversion. Fujifilm's DS-1P of 1988 stored digital data on a removable memory card and so anticipated the arrangement of later consumer cameras [9].",
+    "Even the last entries in the table need care. The Cyclops of 1975 was sold and produced digital data, but it was an accessory of a computer, with an array of only 1,024 elements. The DS-X of 1989 is called the first fully digital camera to be sold because it was complete in itself [9]. The Kodak DCS 100 was built around a professional film camera, and its market consisted of people such as news photographers, for whom the time saved in processing and transport was worth more than the loss of detail.",
+    "Each claim to priority is therefore true of a definition: first image scanned, first solid-state camera sold, first portable digital prototype, first digital camera on general sale. The list is useful not for ranking inventors but for showing which component was the obstacle at each date. In 1975 it was the sensor, with one-hundredth of a million elements. In 1991 a sensor of 1.3 million elements existed, but price, storage and power still restricted it to professions in which speed had a high value. Sales figures show the delay and the speed that followed it. Sales of film cameras reached their peak, about 37 million a year, as late as 1997, some 22 years after Sasson's prototype. By 2010 digital cameras were selling at about 121 million a year, and within five years that market too had shrunk to a fraction of its size [9]. The consumer market opened only when personal computers, colour printers and the internet gave ordinary users something to do with a file."
+   ]
+  },
+  {
+   "heading": "Digital projection: who pays for a common benefit?",
+   "blocks": [
+    "Cinema shows that a technology can be adequate and economical and still wait for a contract. Digital projection was demonstrated to paying audiences in June 1999. In 2002 the major American studios formed a joint body, Digital Cinema Initiatives, which published a specification in July 2005. It set resolutions of 2,048 by 1,080 and 4,096 by 2,160, colour at 12 bits for each component, and a maximum data rate for pictures of 250 million bits a second [10].",
+    "The amount of compression follows. At the lower resolution an uncompressed picture stream has 2,048 × 1,080 × 36 × 24 bits a second, or 1.91 billion, so that the maximum rate corresponds to a reduction of about 7.6 to 1. A film of two hours at the maximum rate occupies 225 billion bytes, which can be carried on one hard drive.",
+    "The saving went to the distributor. A film print cost about 1,500 dollars, so that a release on 4,000 screens needed about 6 million dollars in prints, against perhaps 200,000 for digital copies. The cost fell on the exhibitor. Conversion averaged about 100,000 dollars a screen, and digital equipment cost two to three times as much as a film projector and its accessories [10]. An exhibitor who had perfectly serviceable film machines gained little by replacing them.",
+    "The solution was the virtual print fee, by which distributors paid the theatre, or a firm that financed its equipment, a sum for each film delivered digitally [10]. At a saving of around 1,500 dollars a print, some 67 films would cover a conversion of 100,000 dollars, if the whole saving were passed on. The change then came quickly. There were 31 digital screens in the world at the end of 2000, 16,339 at the end of 2009 and 36,242 a year later, and by the end of 2017 about 98 percent of all screens had converted [10].",
+    "One cost moved in the opposite direction. A study for the Academy of Motion Picture Arts and Sciences in 2007 found that storing a high-resolution digital master for the long term cost some eleven or twelve times as much as storing a film master, since data have to be copied repeatedly to new equipment while film needs mainly a cold vault [10]. Film disappeared from projection rooms before anyone had a digital medium that could be trusted for a century."
+   ]
+  },
+  {
+   "heading": "Kodak: evidence and debate",
+   "blocks": [
+    "Kodak filed for bankruptcy protection on 19 January 2012 [12]. The popular explanation is that it invented the digital camera, concealed it to protect film, and was punished for short sight. The documents fit this poorly. An internal report by Larry Matteson in 1979 predicted a complete change to digital by 2010. Kodak made image sensors, supplied professional cameras, manufactured one for Apple, and in 2005 led the American market in digital camera sales [12].",
+    "Willy Shih, who ran the consumer digital division from 1997 to 2003, has offered the most detailed defence. He argues that managers were closely aware of the threat, and that the difficulty was structural. Colour film was coated in as many as 24 layers on a base 60 inches wide moving at 300 feet a minute, in the dark. Few companies in the world could do it, and profits reflected this. A digital camera could be put together by any competent engineer from purchased parts. Kodak's skills were in chemistry and coating, while the new product depended on semiconductors, a general technology whose scale was set by other industries [11].",
+    "He adds an argument about decline. In a business with high fixed costs, unit cost rises as volume falls, because the cost of one unit is the fixed cost of the plant divided by the number of units made, plus the variable cost of each. Suppose, as an illustration, that fixed cost comes to 2 dollars a unit at full volume and variable cost to 1 dollar. When volume falls to a quarter, fixed cost rises to 8 dollars a unit, and the total from 3 dollars to 9. Raising the price or reducing the range of films drives more customers to the alternative. Film also has a limited shelf life, so that long production runs could not simply be stored. Shih recalls one type of film whose sales for a year fell below a single production batch [11].",
+    "His account should be read as testimony by a participant with a reputation at stake, and it does not remove every criticism. He concedes that managers failed to see what digital imaging would do to photographic printing, that conflict over positions was damaging, and that the later investment in inkjet printers failed. He also notes that Fujifilm turned its knowledge of chemistry to other products [11]. Critics may reply that a firm which foresaw the change in 1979 had time to do likewise. Kodak did attempt diversification on a large scale, buying Sterling Drug for 5.1 billion dollars in 1988, but the purchase was overpriced and had been sold off by 1994 [12].",
+    "The timing of the losses also qualifies the simple story. In 1997, before digital cameras had a large share, revenue fell from 15.97 to 14.36 billion dollars, amid a price war with Fujifilm [12]. Film sales began their lasting fall in 2001. Between 2004 and 2007 the company closed 13 film plants and 130 processing laboratories and dismissed about 50,000 people. Its share of digital camera sales had dropped to 7 percent by 2010 [12], and the separate camera was itself being displaced by the telephone. A success in digital cameras would have given Kodak a strong place in a market with a short life.",
+    "The sharpest dispute about credit concerns the sensor. In 2009 Boyle and Smith shared the Nobel Prize in Physics for \"the invention of an imaging semiconductor circuit\". Tompsett, who had led later work at Bell Laboratories and held the patent on the CCD imager, objected to the word imaging, since the original proposal was for a memory. Smith answered that the application to imaging had been obvious in 1969 and was recorded in his notebooks, and that Tompsett deserved credit for good engineering but not for the concept. Carlo Sequin, who joined the group soon after its start, suggested that the answer depends on what is being celebrated: the principle of transferring charge belongs to Boyle and Smith, and the practical imager to Tompsett and perhaps Amelio [3].",
+    "The two debates have the same form. In each, a complex result is attributed to a single moment, whether an hour at a blackboard or a decision to hide a prototype. In each, the records show a long sequence of adaptations made by people with different aims. The digital image is better described as a system that became practical when its slowest component caught up, and Kodak as a company whose advantage lay in a component that the system no longer needed."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Aliasing",
+   "def": "The false appearance of coarse patterns when detail is finer than the sampling grid can record."
+  },
+  {
+   "term": "Charge-coupled device (CCD)",
+   "def": "A semiconductor device that stores packets of charge and transfers them step by step to a common output amplifier."
+  },
+  {
+   "term": "Active-pixel sensor",
+   "def": "An image sensor in which each element contains its own amplifier, usually made by the CMOS process."
+  },
+  {
+   "term": "Dynamic range",
+   "def": "The ratio between the largest and smallest signals that a detector can record, often stated in stops."
+  },
+  {
+   "term": "Bayer mosaic",
+   "def": "A pattern of colour filters over a sensor, half green, a quarter red and a quarter blue, from which full colour is calculated."
+  },
+  {
+   "term": "Discrete cosine transform",
+   "def": "A method of rewriting a block of values as a sum of cosine patterns of increasing fineness."
+  },
+  {
+   "term": "Quantisation",
+   "def": "The replacement of a measured value by the nearest member of a limited set of values."
+  },
+  {
+   "term": "Virtual print fee",
+   "def": "A payment from a film distributor towards a theatre's digital equipment for each film delivered without a physical print."
+  }
+ ],
+ "check": [
+  {
+   "q": "If 99.9 percent of the charge survives each step, about how much arrives after 2,000 transfers in a CCD?",
+   "a": "About 14 percent",
+   "wrong": [
+    "About 99.9 percent",
+    "About 82 percent",
+    "About 50 percent"
+   ],
+   "why": "The surviving fraction is 0.999 raised to the power 2,000, which is about 0.135."
+  },
+  {
+   "q": "In a sensor with a Bayer mosaic, what share of the colour values in the finished image is calculated and not measured?",
+   "a": "Two-thirds",
+   "wrong": [
+    "One-quarter",
+    "One-half",
+    "None"
+   ],
+   "why": "Each position needs three values, but only one is measured there; the other two are estimated from neighbours."
+  },
+  {
+   "q": "At which stage does JPEG compression deliberately discard most detail?",
+   "a": "When coefficients are divided and rounded to whole numbers",
+   "wrong": [
+    "When the image is divided into blocks",
+    "When the cosine transform is applied",
+    "When runs of zeros are stored compactly"
+   ],
+   "why": "The transform itself is almost reversible, but rounding cannot be undone."
+  },
+  {
+   "q": "According to Willy Shih, why was it hard for Kodak to earn film-like profits from digital cameras?",
+   "a": "The cameras could be assembled from parts that any competitor could buy",
+   "wrong": [
+    "Kodak's managers did not know that digital cameras existed",
+    "The law prevented film companies from making cameras",
+    "Digital cameras required more chemical coatings than film"
+   ],
+   "why": "Modular components removed the barriers to entry that had protected film manufacture."
+  }
+ ],
+ "discussion": [
+  "Should a prize for an invention go to those who stated the principle, those who made the first useful device, or both? Apply your answer to the CCD.",
+  "Was there any strategy by which Kodak could have kept both its size and its position in imaging after 2000?",
+  "If two-thirds of the colour values in an ordinary digital photograph are estimates, what does it mean to call the photograph a record?"
+ ],
+ "sources": [
+  {
+   "title": "Fiftieth Anniversary of First Digital Image Marked",
+   "publisher": "National Institute of Standards and Technology",
+   "url": "https://www.nist.gov/news-events/news/2007/05/fiftieth-anniversary-first-digital-image-marked"
+  },
+  {
+   "title": "Charge-coupled device",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Charge-coupled_device"
+  },
+  {
+   "title": "The Nobel Prize and Its Discontents",
+   "publisher": "IEEE Spectrum",
+   "url": "https://spectrum.ieee.org/the-nobel-prize-and-its-discontents"
+  },
+  {
+   "title": "CMOS Sensors Enable Phone Cameras, HD Video (Spinoff 2017)",
+   "publisher": "NASA",
+   "url": "https://spinoff.nasa.gov/Spinoff2017/cg_1.html"
+  },
+  {
+   "title": "Active-pixel sensor",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Active-pixel_sensor"
+  },
+  {
+   "title": "Bayer filter",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bayer_filter"
+  },
+  {
+   "title": "JPEG",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/JPEG"
+  },
+  {
+   "title": "Steven Sasson",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Steven_Sasson"
+  },
+  {
+   "title": "Digital camera",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Digital_camera"
+  },
+  {
+   "title": "Digital cinema",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Digital_cinema"
+  },
+  {
+   "title": "The Real Lessons From Kodak's Decline, by Willy Shih (Summer 2016)",
+   "publisher": "MIT Sloan Management Review",
+   "url": "https://sloanreview.mit.edu/article/the-real-lessons-from-kodaks-decline/"
+  },
+  {
+   "title": "Kodak",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kodak"
+  }
+ ]
+}

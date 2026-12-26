@@ -69,6 +69,14 @@ Reported by the writers. Nothing here has been confirmed yet.
 - automobile 02: the preserved fardier was finished in June 1771; the 4 km/h, 12-15 minute trial was the smaller machine's.
 - automobile 03: leaves out Reithmann's 1884 court win.
 - automobile 04: the museum car is a later rebuild; 954 cc may not be original.
+- photography 07: Brady paid $25,000 in 1875 (National Archives: $27,840 in 1874-75); Fenton left the Crimea on 22 June (Library of Congress: 26 June).
+- photography 08: "newer and faster plates" for 1878 is misleading; Muybridge said he used wet collodion.
+- photography 13: the ultraviolet explanation of the tartan ribbon was challenged experimentally in 2023.
+- photography 14: "about 100 to about 800" sound theatres (1928-29) looks wrong; Crafton's table gives 4,046, then 8,000.
+- photography 15: Hurd's cel patent was filed in December 1914 but granted 15 June 1915.
+- photography 17: "Mumler found not guilty"; he was discharged at a preliminary hearing.
+- photography 19: J-SH04 "CMOS sensor"; Wikipedia's camera phone page says CCD.
+- automobile 11 (and outline, keyFacts): black "dried fastest" is not supported by Ford's archives; "728 minutes" but Ford's 12 h 28 min is 748; turnover "32 percent in 1913" looks monthly, the annual rate was 370 percent.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -195,3 +203,18 @@ Reported by the writers. Nothing here has been confirmed yet.
 - automobile 02: trials of Cugnot's big machine conflict; copper boiler pressure is an estimate.
 - automobile 03: Reithmann account rests on German Wikipedia; Hippomobile fuel and distance conflict.
 - automobile 04: original bore and stroke, and which car ran on 3 July 1886, rest on Wikipedia; patent claims read in OCR.
+- photography 05: calotype licence numbers and fees.
+- photography 06: minimum latent-image size (2 or 3-4 atoms).
+- photography 07: Archer's 1851 publication month; 300-400 million US cartes estimate; Black's Boston balloon date is not in the cited source: fix the citation.
+- photography 08: Animal Locomotion funding ($30,000 or nearly $40,000); Occident trial (1872 or 1873).
+- photography 13: Autochrome grain size (5-10 or 10-15 um); colour-film shares are secondary estimates.
+- photography 14: Crafton's name for the theatre table is from memory: confirm it.
+- photography 15: Snow White labour table is the writer's estimate; short-cartoon cost assumes eight minutes.
+- photography 16: 14 sources (12 wanted); diffusion, capacitor and wing-stroke figures are illustrative.
+- photography 17-20: outline topics left out: 17 Bayard, paparazzi, CCTV counts, film pollution; 18 camcorders, Tron, Young Sherlock Holmes; 20 iPhone, YouTube, Instagram, Tangerine, Hubble, LED walls.
+- photography 18: Maltby read only as a blog extract; Gomery's "one million sets by 1950" conflicts with 7.3 million sold that year (discussed).
+- photography 19: camera sales peak and the 1,100% archive-cost figure are Wikipedia only.
+- photography 20: J-SH04 2000 or 2001; Content Credentials faults are Wikipedia only; some worked examples use assumed values.
+- automobile 09: whose brakes the 1921 Duesenberg used (presented as a dispute). 09, 10 and 12 list 14 sources.
+- automobile 10: Curved Dash yearly output varies by source.
+- automobile 11-12: Raff-Summers and Olney read as abstracts only; some linking statements in 12 are uncited.

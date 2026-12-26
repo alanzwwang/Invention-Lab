@@ -1,0 +1,283 @@
+{
+ "n": 6,
+ "title": "Optics, Exposure and the Latent Image: The Physics and Chemistry of Silver Photography",
+ "when": "Principles, with evidence from 1839 to the 1930s",
+ "abstract": "A photograph is the end of a chain of physical and chemical operations, each of which can be measured. This chapter follows the chain from scene to print. It compares the pinhole with the lens and shows why the first is limited to roughly f/190; derives focusing movement and blur for a portrait lens of the 1840s; defines exposure and the f-number; and examines how Joseph Petzval's calculated lens of 1840 multiplied the available light about 22 times. It then turns to the recording material: the freeing of electrons in silver halide crystals, the minimum silver cluster that makes a crystal developable, and development as amplification by a factor of more than a thousand million. Finally it uses the original measurements of Ferdinand Hurter and Vero Driffield, published in 1890, to explain density, the characteristic curve and plate speed, and reviews disputes about whether development can alter tone, whether one number can describe sensitivity, and how many silver atoms are needed.",
+ "sections": [
+  {
+   "heading": "The pinhole limit",
+   "blocks": [
+    "The simplest camera has no lens. Light from each point of the scene passes through a small hole and falls on the opposite wall as a patch that is practically as wide as the hole itself, so reducing the hole sharpens the image and dims it. The improvement does not continue indefinitely. Light is a wave, and a sufficiently small aperture spreads it by diffraction, so that beyond a certain point a smaller hole makes a larger patch [3]. For a given distance between hole and wall there is therefore a best diameter, at which geometrical blur and diffraction are comparable.",
+    {
+     "eq": "d ≈ 1.56 √(f λ)",
+     "where": "d is the pinhole diameter that gives the sharpest image, f the distance from pinhole to image plane and λ the wavelength of light, all in the same unit"
+    },
+    "Petzval published a method of calculating the optimum in 1857, with a constant of about 1.41. Lord Rayleigh applied wave theory in 1891 and arrived at 2, and a treatment by Matt Young in 1971 gives the 1.56 used here [3]. The differences reflect different definitions of sharpness, not experimental error. For a camera 50 millimetres deep and green light of 550 nanometres, the formula gives √(50 × 0.00055) = 0.166 millimetres, multiplied by 1.56 to give 0.26 millimetres. The ratio of depth to diameter is about 193.",
+    "That ratio is the f-number, and it fixes the cost of doing without glass. Illumination at the image falls as the square of the f-number, so an optimum pinhole at f/193 passes (193 / 3.6)² or about 2,900 times less light per unit area than a lens working at f/3.6. A scene that the lens could record in one second would need some 48 minutes through the pinhole, even before allowing for the loss of efficiency that silver materials show in long exposures. With the materials of 1839 the pinhole was ruled out by arithmetic. It also remains inferior in detail: a patch of 0.26 millimetres is visible to the unaided eye in a small picture.",
+    "The pinhole has two real advantages, which clarify what the lens sacrifices. It has no focal plane, so near and distant objects are equally sharp or equally blurred, and it introduces none of the distortions caused by curved glass [3]. A lens replaces a uniform mediocrity with excellent sharpness at one distance, and the history of photographic optics is largely an account of extending that excellence over a useful depth, field and range of colours."
+   ]
+  },
+  {
+   "heading": "Focusing and blur: a portrait lens worked through",
+   "blocks": [
+    "A converging lens bends all the light that reaches it from one object point so that it meets again at one image point. For a thin lens, and for rays near its axis, the positions of the two points are linked by a relation that any introductory text derives from the refraction at its two surfaces [1].",
+    {
+     "eq": "1/f = 1/dₒ + 1/dᵢ",
+     "where": "f is the focal length, dₒ the distance from object to lens and dᵢ the distance from lens to image; the magnification is dᵢ/dₒ in size, with the image inverted"
+    },
+    "The original Petzval portrait lens had a focal length of 160 millimetres [5], and it serves as a convenient example although it was a thick compound system for which the thin-lens formula is only an approximation. A distant landscape focuses 160 millimetres behind the lens. A sitter 2 metres away focuses at 1 / (1/160 - 1/2000) = 174 millimetres. The camera must therefore allow the lens and plate to separate by a further 14 millimetres, which explains the sliding boxes and rack-and-pinion mounts of early cameras. The magnification is 174 / 2000, or 0.087, so that a head 240 millimetres high becomes an image 21 millimetres high.",
+    "The same geometry gives the penalty for error. The light converging on an image point forms a cone whose base is the lens aperture. At f/3.6 the aperture of this lens is 160 / 3.6 = 44 millimetres. If the plate is displaced by 1 millimetre from the true focus, the cone meets it in a disc of diameter 44 / 174 = 0.26 millimetres, comparable with the patch from the pinhole. Reduce the aperture to f/17 and the diameter of the lens opening falls to 9.4 millimetres, so the blur is only 0.05 millimetres.",
+    "Translated back into the studio, these figures define depth of field. If a disc of 0.2 millimetres is accepted as sharp, the plate may be out of position by 0.78 millimetres in either direction at f/3.6. A small movement of the object shifts the image by that movement multiplied by the square of the magnification, here 0.0076, so the acceptable range is about 10 centimetres in front of the sitter's eyes and 10 behind. At f/17 it is about 1 metre in total. A fast lens bought its short exposures by restricting sharpness to a slice of the head, and a sitter who swayed could spoil the picture without producing any visible streak of movement.",
+    "A second source of error was colour. The refractive index of glass is greater for blue light than for red, so a single lens has a shorter focal length for blue. Combining a strong positive lens of low-dispersion crown glass with a weaker negative lens of high-dispersion flint glass brings two chosen colours to a common focus [2]. For the eye alone, one would choose the colours that contribute most to brightness. Photographic materials of the period responded to blue, violet and ultraviolet, only weakly to green and hardly at all to the rest of the spectrum [12]. A photographer who focused by eye on a ground glass was thus setting the lens for one part of the spectrum while the plate recorded another. Lens makers had to correct for both the visible and the chemically active rays before a picture that looked sharp on the screen would also be sharp on the plate."
+   ]
+  },
+  {
+   "heading": "Exposure and the calculated lens",
+   "blocks": [
+    "The quantity to which the plate responds is exposure in a technical sense: the illuminance on its surface multiplied by time. For a distant subject and a lens without losses, the illuminance depends on the brightness of the subject and the f-number, and on nothing else [4].",
+    {
+     "eq": "H = (π L / 4N²) × t",
+     "where": "H is the exposure in lux seconds, L the luminance of the subject in candelas per square metre, N the f-number (focal length divided by the diameter of the entrance pupil) and t the exposure time in seconds"
+    },
+    "Two features of the relation deserve notice. The focal length has disappeared: a large camera and a small one at the same f-number give the same illuminance, because the greater quantity of light collected by the larger lens is spread over a proportionally larger image [4]. And N enters as a square, which is why the standard aperture scale advances by factors of √2 (2, 2.8, 4, 5.6, 8 and so on), each step halving the light. Shutter settings are arranged in similar factors of two, so an adjustment of one control can be offset by an opposite adjustment of the other [4, 10].",
+    "Real lenses fall short of the formula. Each uncoated boundary between glass and air reflects about 4 per cent of the light, so that a design with six such surfaces transmits at most 0.96⁶, or 78 per cent [4]. The reflected light also does positive harm, because some of it returns to the plate as a veil that lowers contrast. Before the introduction of coatings, designers had a strong incentive to cement elements together and to keep the number of separate components small.",
+    "The importance of the f-number was demonstrated in Vienna in 1840. Joseph Petzval, a professor of mathematics, designed for the Voigtländer firm a portrait lens of two separated doublets with a maximum aperture of f/3.6. It is reported to have gathered 22 times as much light as the lens of Daguerre's 1839 camera [5]. The figure can be checked: a ratio of 22 implies that the earlier lens worked at 3.6 × √22, or about f/17, which is consistent with a simple landscape lens stopped down to suppress its aberrations. An exposure of one minute at f/17 would become one of 2.7 seconds at f/3.6 on the same plate.",
+    "The method was as significant as the result. The lens is described as the first photographic objective to be calculated in advance from optical laws instead of being developed by trial grinding, and Petzval was lent eight artillery gunners and three corporals, men practised in computation, to carry out the work [5]. The design also shows what calculation could not then abolish. The two groups compensated for each other's spherical aberration, coma and astigmatism, but the image lay on a curved surface and darkened toward the edges, so that the usable field was only about 30 degrees [5]. That was acceptable for a head placed centrally on a plate and unsuitable for architecture. Lens design from this point was explicitly a matter of distributing residual errors according to purpose."
+   ]
+  },
+  {
+   "heading": "From photon to latent image",
+   "blocks": [
+    "Silver chloride, bromide and iodide are crystalline solids composed of silver ions and halide ions. When a crystal absorbs a photon of sufficient energy, an electron is released from a halide ion and can move through the lattice. In the mechanism proposed by Ronald Gurney and Nevill Mott in 1938, the electron is caught at a shallow trap, such as a defect or a trace of silver sulphide, and there attracts a mobile silver ion, which it reduces to a neutral atom. Repetition at the same site builds a speck of metal [8]. The positive hole left by the departed electron was given little attention in the original account, but later work, beginning with J. W. Mitchell in 1957, showed that it matters: unless the hole is trapped or removed, it recombines with the electron and the photon is wasted [8].",
+    "The energy requirement accounts for the colour response described above. Silver chloride and bromide absorb in the blue, violet and ultraviolet, and a photon of green or red light has too little energy to release an electron, however many such photons arrive. Increasing the intensity of red light does not compensate, and for this reason a darkroom can be lit by a red lamp. In 1873 Hermann Vogel discovered that certain dyes added to the emulsion absorb light of longer wavelength and pass on the effect to the crystal, which made it possible to extend sensitivity successively to green, yellow, orange and red [12].",
+    "A single silver atom on a crystal is unstable and may lose its electron again. The speck becomes effective only when it reaches a minimum size, usually put at about four atoms; Tadaaki Tani, reviewing the subject for Physics Today in 1989, gave three or four [8, 9]. Because not every absorbed photon contributes, a grain typically needs to absorb a few dozen [10]. The crystal thus behaves as a threshold device. Below the threshold it is indistinguishable from an unexposed grain; above it, the whole grain is developable. Continuous tone in a photograph is a statistical effect, created by the proportion of grains that have crossed the threshold in each small area.",
+    "The same reasoning explains the conflict between speed and fineness. A large crystal presents a larger target and intercepts more photons in a given time, yet needs no more silver atoms than a small one to become developable, so coarse-grained materials are faster [11]. The price is statistical. If a patch of negative contains on average 100 developable grains, chance variation between neighbouring patches is about √100 or 10 grains, a fluctuation of 10 per cent, which the eye sees as mottle in an area that should be uniform. If the same silver is divided into 10,000 finer grains, the fluctuation falls to about 100 grains, or 1 per cent, but each grain now catches far less light and the exposure must be increased. Emulsion makers could move along this compromise by adjusting crystal size; escaping it required better use of the photons already absorbed, through chemical sensitisation that reduced losses by recombination [8].",
+    "The threshold also explains why the simple exposure formula eventually fails. In very weak light a grain may gain an atom and lose it again before the next arrives, so a long exposure to dim light has less effect than a short exposure to bright light of the same product. William Abney reported departures from the simple law in 1893, and the astronomer Karl Schwarzschild studied them systematically in 1899 while photographing stars, proposing that effect depends on intensity multiplied by time raised to the power 0.86 [10]. At the opposite extreme, intense flashes create many small specks on each grain in place of one of adequate size, and efficiency falls again [8]. Reciprocity between intensity and time is an approximation that holds in the middle of the range.",
+    "The rule can be put to work. If the exponent 0.86 applied exactly, reducing the light by a factor of 100 would require the time to be increased by 100^(1/0.86), or about 212 times, more than twice the reciprocal value. The constant proved to be of limited usefulness, because the exponent varies with the material and even with the exposure range [10], but the direction and scale of the effect are correctly indicated."
+   ]
+  },
+  {
+   "heading": "Development as chemical amplification",
+   "blocks": [
+    "A developer is a reducing agent weak enough to leave unexposed crystals alone for some minutes and strong enough to reduce crystals that carry a latent-image speck. The speck acts as a catalyst: electrons from the developer pass through it to silver ions, and the entire crystal is converted to metal. The selectivity is a matter of rate, not of absolute distinction. Left long enough, every crystal would be reduced and the image lost in general blackening, or fog [11].",
+    "The gain can be estimated from the dimensions of a grain. A cube of silver bromide 1 micrometre on a side has a volume of 10⁻¹² cubic centimetres. With a density of about 6.5 grams per cubic centimetre and a molar mass of 188 grams per mole, it contains about 2 × 10¹⁰ silver ions. If four atoms suffice to trigger its reduction, each atom of the latent image leads to about 5 × 10⁹ atoms of developed silver. That agrees with published statements that the amplification exceeds a thousand million [8, 9]. It is this step, not any improvement in lenses, that separates processes needing hours in the camera from those needing seconds.",
+    "Hurter and Driffield had reached the same conclusion by an energy argument four decades before Gurney and Mott. They exposed a plate for 10 seconds to a standard candle at 1 metre and obtained, after development, 26.5 milligrams of silver on 100 square centimetres. Decomposing that quantity of silver bromide would need about 5.6 calories. The whole energy of combustion of the candle reaching that area in the time was only 0.16 calories, or 2.9 per cent of the requirement, and only a small part of it was light of a kind that affects silver bromide. The developer, they concluded, must supply practically all the energy [6].",
+    "They added a chemical test. If light split the bromide, bromine should be lost during exposure and the developed plate should yield more silver than bromide found in solution. A heavily exposed plate was developed, and the bromide that had passed into the developer was measured as its silver equivalent: 197.7 milligrams, against 194.4 milligrams of silver on the plate. The near equality showed that no measurable quantity of bromine had escaped before development, and they inferred that the latent image was, as nearly as they could determine, still silver bromide in composition [6]. By later standards the inference went too far, since a few atoms in 20 thousand million lie far below the limit of any gravimetric method. As a bound on how little light has to do, the experiment was sound.",
+    "Development is also a process of transport. The reducing agent must diffuse into swollen gelatine, and the bromide released by the reaction must diffuse out. Bromide in solution restrains further reduction, which is why makers of developers add a small quantity deliberately to suppress fog, and why used solutions work more slowly [11]. A typical developer combines a reducing agent such as metol or hydroquinone, an alkali that makes the agent active, and sulphite that protects it from oxidation by air [11]. Temperature, time, agitation and the state of the solution all influence the outcome. Any attempt to measure the effect of light therefore has to hold development constant, and Hurter and Driffield's practice of processing an unexposed strip of the same plate alongside each test, so that fog could be subtracted, was an essential control [6].",
+    "Development leaves undeveloped halide in the layer, where it would darken in ordinary light, and a fixing bath removes it. The finished image consists of finely divided metallic silver, which appears black because it is in small irregular particles and not a polished surface [11]. The layer is therefore a negative record: more light, more silver, less transmission."
+   ]
+  },
+  {
+   "heading": "Hurter, Driffield and the measurement of tone",
+   "blocks": [
+    "Until the 1880s, plate speed and tonal quality were matters of opinion. Ferdinand Hurter, a Swiss chemist trained at Heidelberg, and Vero Charles Driffield, an engineer, worked at an alkali plant in Widnes in Lancashire, and investigated photography in their spare time. After more than ten years of work they published their principal paper in the Journal of the Society of Chemical Industry in May 1890 [6]. Its opening distinction is well known: the production of a perfect picture is an art, that of a technically perfect negative a science. The choice of an industrial chemical journal was deliberate, since dry plates had become a manufactured chemical product and the industry lacked a reliable test of quality.",
+    "Their basic step was to define a quantity proportional to the amount of silver. Opacity is the ratio of the light falling on the negative to the light passing through it. Two identical layers of silver do not double the opacity but square it, so opacity is a poor measure of quantity. Its logarithm is additive and therefore a good one, and this they called density [6]. In modern usage, with common logarithms, a density of 1 transmits a tenth of the light and a density of 2 a hundredth.",
+    {
+     "eq": "D = γ (log₁₀ H - log₁₀ i)",
+     "where": "D is the density above fog, H the exposure, γ the slope of the straight part of the curve, which grows with development, and i the inertia, the exposure at which the extended straight line meets zero density"
+    },
+    "Plotting density against the logarithm of exposure produced a characteristic curve with a curved foot (under-exposure), a central part that is nearly straight (correct representation), a shoulder (over-exposure) and finally a region in which additional light reduces density [6]. In the straight part, equal ratios of light in the scene become equal differences of density. The reciprocal of the inertia provides a measure of speed. They set the speed number at 34 divided by the inertia, and measured three grades of Ilford plate at 17, 24 and 60 [6].",
+    {
+     "table": {
+      "caption": "Hurter and Driffield's published measurements for a Manchester slow plate, with a straight-line prediction calculated for this chapter from the second and fourth points of a series doubling in exposure [6]",
+      "head": [
+       "Exposure (candle-metre-seconds)",
+       "Measured density",
+       "Increase over previous step",
+       "Density predicted by D = 1.11 (log H - 0.77)"
+      ],
+      "rows": [
+       [
+        "10",
+        "0.300",
+        "-",
+        "0.26"
+       ],
+       [
+        "20",
+        "0.590",
+        "0.290",
+        "0.59 (fitted)"
+       ],
+       [
+        "40",
+        "0.910",
+        "0.320",
+        "0.92"
+       ],
+       [
+        "80",
+        "1.260",
+        "0.350",
+        "1.26 (fitted)"
+       ]
+      ]
+     }
+    },
+    "The table can be used to reproduce their result. Between exposures of 20 and 80 the logarithm rises by 0.602 while density rises by 0.670, so the slope is 1.11. The line meets zero density where log H = 1.903 - 1.260 / 1.113 = 0.771, an exposure of 5.9 candle-metre-seconds, which is the inertia they reported. A second test on the same make of plate, over a wider range, gave 6.1 [6]. Agreement within 4 per cent between separate tests was a new order of reproducibility for photography, although the lowest measured point, lying slightly above the line, already shows the beginning of the foot.",
+    "The analysis also explains printing. If a negative is developed to a slope γ₁ and printed on paper of slope γ₂, a ratio of brightness in the scene is raised to the power γ₁ × γ₂ in the print. Two reversals restore the direction of the tones, and proportional reproduction requires the product to be 1. Hurter and Driffield noted that ordinary silver chloride paper called in practice for a negative developed more strongly than theory suggested, to a slope approaching 2 [6]. Tonal truth was thus a property of the pair of materials, not of the negative alone."
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "Three arguments illustrate how unsettled the subject remained. The first concerned the darkroom. Many photographers believed that skilful development could rescue a wrongly exposed plate by adjusting the shadows and highlights independently. Hurter and Driffield maintained that development could only increase or decrease the density of the image as a whole, and that the ratios between densities were fixed by exposure [6]. This conflicted with professional self-regard as well as with practice, and disputes over the measurements followed at once: Captain Abney questioned the accuracy of their grease-spot photometer in the same journal in July 1890, and they answered him there [6].",
+    "The authors later narrowed the claim. In 1898 they conceded that if every possible variation in the composition of the developer were allowed, density ratios could not be called constant. They retained the principle for a well-balanced developer that does not attack unexposed bromide, and attributed deviations to diffusion and to the behaviour of gelatine [6]. The question was not simply whether practitioners or scientists were right. An idealised law had been offered as a universal one, and the exceptions included some techniques that photographers actually used.",
+    "The second argument was over speed. If density ratios are constant, the lines for different development times meet at a single inertia, and one number describes the plate. In 1931 Raymond Davis and Gerald Neeland of the United States Bureau of Standards reported that in some twenty years of testing their laboratory had rarely met an emulsion that behaved in this way; many modern materials had no straight portion of useful length. They thought that changes in manufacture probably explained the discrepancy with the results of 1890, and judged it unsatisfactory to express the sensitivity of an emulsion by any single value [7]. Commercial practice adopted single numbers nevertheless, because users need a setting more than a curve. Any such number embodies a convention about development and about which part of the curve matters.",
+    "The third concerns the latent image. Textbook statements differ on the critical size: some accounts describe two photons producing a stable pair of silver atoms, while others require a cluster of at least four for development [8, 11]. The two are partly reconcilable. A pair of atoms may survive long enough to be enlarged by later photons, and is then a stable sub-image, without being able to start development at a normal rate. The threshold also depends on the activity and duration of the developer and on chemical sensitisation: specks of gold reduce the number of silver atoms needed [8]. \"The\" size of the latent image is therefore not a constant of nature but a property of a defined combination of crystal and developer.",
+    "The practical point is that photography worked for a century before its central step was understood. Daguerre and Talbot had used development from about 1840, reliable measurement came in 1890, and a physical mechanism in 1938. Improvement by trial was effective because the results could be judged by eye, but it was slow, and it could not tell an experimenter which component of the chain was limiting. The quantitative approach made it possible to assign separate numbers to lens, exposure, emulsion and development, and to improve each deliberately [6, 7, 8]."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "f-number",
+   "def": "The focal length of a lens divided by the diameter of its entrance pupil; illuminance at the image varies inversely as its square."
+  },
+  {
+   "term": "Exposure",
+   "def": "The product of the illuminance on a sensitive surface and the time for which it acts, measured in lux seconds."
+  },
+  {
+   "term": "Depth of field",
+   "def": "The range of object distances within which the blur in the image stays below an accepted limit."
+  },
+  {
+   "term": "Chromatic aberration",
+   "def": "The failure of a lens to focus different wavelengths at the same distance because its refractive index varies with wavelength."
+  },
+  {
+   "term": "Latent image",
+   "def": "The minute clusters of silver atoms, produced by light, that make exposed silver halide crystals developable."
+  },
+  {
+   "term": "Density",
+   "def": "The logarithm of opacity, approximately proportional to the mass of silver per unit area in a negative."
+  },
+  {
+   "term": "Characteristic curve",
+   "def": "A graph of density against the logarithm of exposure for a given material and development."
+  },
+  {
+   "term": "Gamma",
+   "def": "The slope of the straight portion of the characteristic curve, a measure of contrast that increases with development."
+  },
+  {
+   "term": "Inertia",
+   "def": "In Hurter and Driffield's system, the exposure at which the extended straight portion of the characteristic curve meets zero density."
+  },
+  {
+   "term": "Reciprocity failure",
+   "def": "The departure from the rule that equal products of intensity and time produce equal photographic effects."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why is a pinhole camera 50 mm deep restricted to about f/190 if it is to be as sharp as possible?",
+   "a": "A larger hole blurs geometrically and a smaller one blurs by diffraction",
+   "wrong": [
+    "Holes of other sizes reflect too much light back to the scene",
+    "The focal length of a pinhole changes with its diameter",
+    "Smaller holes admit only ultraviolet light"
+   ],
+   "why": "The best diameter, about 0.26 mm at this depth, balances geometrical blur against the spreading of light waves."
+  },
+  {
+   "q": "Petzval's f/3.6 lens gathered about 22 times as much light as Daguerre's lens. What does this imply about the earlier lens?",
+   "a": "It worked at about f/17",
+   "wrong": [
+    "It worked at about f/79",
+    "It worked at about f/8",
+    "It had a focal length 22 times as long"
+   ],
+   "why": "Illuminance varies as the inverse square of the f-number, so the f-numbers differ by the square root of 22, about 4.7."
+  },
+  {
+   "q": "What did Hurter and Driffield's candle calculation show?",
+   "a": "Light could supply only a small part of the energy needed to form the silver, so the developer must provide the rest",
+   "wrong": [
+    "Candles emit no light that affects silver bromide",
+    "All the bromine is driven out of the plate during exposure",
+    "The latent image consists of silver sulphide"
+   ],
+   "why": "Even the total combustion energy reaching the plate was about 2.9 per cent of what decomposition of the bromide would need."
+  },
+  {
+   "q": "Why did the Bureau of Standards researchers object in 1931 to a single speed number?",
+   "a": "The measured sensitivity of most emulsions changed with development and with the method of defining it",
+   "wrong": [
+    "Exposure could not be measured without a standard candle",
+    "Hurter and Driffield had falsified their readings",
+    "Modern emulsions no longer needed development"
+   ],
+   "why": "They rarely found the common meeting point of straight lines that the 1890 system assumed, and recommended a curve instead."
+  }
+ ],
+ "discussion": [
+  "Photography advanced for a century without an accepted theory of the latent image. What does this suggest about the relation between scientific explanation and technical progress?",
+  "Is a film-speed number a measurement of a physical property, or an agreement between manufacturers and users?",
+  "Were photographers who resisted Hurter and Driffield defending genuine practical knowledge, professional status, or both?"
+ ],
+ "sources": [
+  {
+   "title": "University Physics Volume 3, section 2.4: Thin Lenses",
+   "publisher": "OpenStax, Rice University",
+   "url": "https://openstax.org/books/university-physics-volume-3/pages/2-4-thin-lenses"
+  },
+  {
+   "title": "Chromatic Aberration",
+   "publisher": "HyperPhysics, Georgia State University",
+   "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/geoopt/aber2.html"
+  },
+  {
+   "title": "Pinhole camera",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pinhole_camera"
+  },
+  {
+   "title": "F-number",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/F-number"
+  },
+  {
+   "title": "Petzval lens",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Petzval_lens"
+  },
+  {
+   "title": "The Photographic Researches of Ferdinand Hurter and Vero C. Driffield (memorial volume with reprinted papers, 1920), full text",
+   "publisher": "Royal Photographic Society, via Internet Archive",
+   "url": "https://archive.org/stream/memorialvolumeco00hurtiala/memorialvolumeco00hurtiala_djvu.txt"
+  },
+  {
+   "title": "An Experimental Study of Several Methods of Representing Photographic Sensitivity (Davis and Neeland, 1931)",
+   "publisher": "Bureau of Standards Journal of Research, NIST",
+   "url": "https://nvlpubs.nist.gov/nistpubs/jres/7/jresv7n3p495_A2b.pdf"
+  },
+  {
+   "title": "Latent image",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Latent_image"
+  },
+  {
+   "title": "Physics of the Photographic Latent Image (Tani, 1989)",
+   "publisher": "Physics Today",
+   "url": "https://physicstoday.aip.org/features/physics-of-the-photographic-latent-image"
+  },
+  {
+   "title": "Reciprocity (photography)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Reciprocity_(photography)"
+  },
+  {
+   "title": "Photographic developer",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Photographic_developer"
+  },
+  {
+   "title": "Hermann Wilhelm Vogel",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hermann_Wilhelm_Vogel"
+  }
+ ]
+}

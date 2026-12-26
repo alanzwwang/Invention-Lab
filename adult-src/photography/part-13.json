@@ -1,0 +1,340 @@
+{
+ "n": 13,
+ "title": "Three Numbers from a Spectrum: Colour Reproduction from Maxwell to Eastmancolor",
+ "when": "1861 – 1950s",
+ "abstract": "Colour photography rests on a fact about the observer, not about light: a normal human eye reduces any spectrum to three quantities, so a picture need only reproduce those three. James Clerk Maxwell stated the consequence in 1855, yet a colour process that ordinary cameras and projectors could use did not arrive until the 1930s, and colour did not become the normal condition of cinema until the late 1960s. This chapter asks why the interval was so long. It follows the principle through Maxwell's demonstration of 1861, the Autochrome plate, Kinemacolor, Technicolor and the multilayer films of 1935 to 1950, and argues that the obstacles were emulsion sensitivity, wasted light, registration and cost, in roughly that order. Worked examples estimate the light demanded by the three-strip camera and the price of release prints. The later sections examine the antitrust judgment of 1950, the stability of dyes, and current doubts about whether the photograph of 1861 separated colours at all.",
+ "sections": [
+  {
+   "heading": "The observer as the basis of the method",
+   "blocks": [
+    "A surface seen in daylight sends the eye a continuous distribution of power over wavelength. Complete reproduction of that distribution, wavelength by wavelength, would be a formidable task. Gabriel Lippmann achieved something close to it in 1891 by recording the interference pattern of the light itself in a very fine emulsion, without pigments or dyes, and received the Nobel Prize in Physics for the work in 1908, but his pictures were difficult to make and hard to reproduce [3]. Every process that succeeded commercially took a different course. It exploited the fact that the human eye discards nearly all the spectral information it receives.",
+    "Daylight vision depends on three classes of cone receptor, whose sensitivities peak at different wavelengths and overlap broadly. Each class responds to the total light it absorbs, weighted by its own sensitivity, and passes on no record of which wavelengths contributed. The signal from one class can be written as an integral.",
+    {
+     "eq": "L = ∫ E(λ) · R(λ) · l(λ) dλ",
+     "where": "E(λ) is the spectral power of the illuminant, R(λ) the reflectance of the surface and l(λ) the sensitivity of the long-wavelength cones; two similar integrals give M and S"
+    },
+    "Three integrals cannot determine a whole function. Many different spectra must therefore give the same three values, and an observer cannot tell them apart. Such pairs are called metamers. A monochromatic yellow at 570 nanometres, for example, can be matched by a suitable mixture of green light at 535 nanometres and red light at 700 nanometres, though the two stimuli have no wavelength in common [2]. A colour photograph is in this sense a systematic exercise in metamerism. It does not return the light of the scene. It offers a substitute that the visual system treats as equivalent.",
+    "The algebra of such matches was set out by Hermann Grassmann in 1853: matches can be added together and scaled, so that colour mixing behaves approximately as a linear system [2]. Measurement followed much later. In the 1920s William David Wright, with ten observers, and John Guild, with seven, had subjects match spectral colours by adjusting three primary lights. Their combined data became the standard observer adopted by the International Commission on Illumination in 1931, expressed in terms of primaries at 700, 546.1 and 435.8 nanometres [2].",
+    "Those experiments also exposed a limit. For many spectral colours no mixture of the three primaries was sufficient, and a match could be obtained only by adding some of the red primary to the test light, which is equivalent to a negative quantity of red in the mixture [2]. The reason is physiological. The cone sensitivities overlap, so no real light stimulates the middle class alone, and any set of three real primaries encloses only part of the range of visible colours. It follows that a three-colour process cannot be perfect even in principle. The practical question is which colours it sacrifices, and designers have generally chosen to protect skin, foliage and sky at the expense of saturated blue-greens."
+   ]
+  },
+  {
+   "heading": "The ribbon of 1861 and the evidence of the plates",
+   "blocks": [
+    "Maxwell proposed the three-colour method in a paper on colour vision in 1855: photograph a scene through red, green and blue filters, then superimpose the three records by projection through the same filters [3]. The demonstration came on 17 May 1861 in a lecture in London. The photographer was Thomas Sutton, and the subject was a bow of tartan ribbon [1]. Three glass positives were thrown on the screen together by separate lanterns.",
+    "Sutton published his working details within weeks, and they are more revealing than the surviving images. His filters were flat glass baths of coloured solution, about three-quarters of an inch thick. The table gives his exposures. A fourth plate, taken through lemon-coloured glass, is lost [1].",
+    {
+     "table": {
+      "caption": "Sutton's exposures for the ribbon, as reported in June 1861, with ratios calculated from them [1]",
+      "head": [
+       "Filter",
+       "Colouring agent",
+       "Exposure",
+       "Ratio to blue"
+      ],
+      "rows": [
+       [
+        "Blue",
+        "Ammoniacal copper sulphate solution",
+        "About 6 seconds",
+        "1"
+       ],
+       [
+        "Yellow (plate lost)",
+        "Lemon-coloured glass",
+        "About 2 minutes",
+        "About 20"
+       ],
+       [
+        "Red",
+        "Iron sulphocyanide solution",
+        "About 8 minutes",
+        "About 80"
+       ],
+       [
+        "Green",
+        "Copper chloride solution, diluted",
+        "About 12 minutes",
+        "About 120"
+       ]
+      ]
+     }
+    },
+    "The ratios measure the central difficulty. Wet collodion responded to ultraviolet, violet and blue light, and was almost indifferent to the rest of the spectrum. An exposure factor of 120 is close to seven successive doublings, and twelve minutes was near the limit set by the drying of the plate [1]. By this reasoning the red-filtered plate ought to have been blank. Yet it carried an image. Maxwell himself regarded the result as imperfect and looked forward to photographic materials more sensitive to what he called \"the less refrangible rays\", meaning the red end of the spectrum [1].",
+    "A century later the Kodak scientist Ralph Evans offered an explanation in Scientific American. Some red dyes reflect ultraviolet strongly. He measured a red cloth whose ultraviolet reflectance reached about 20 per cent at 380 nanometres, and reported that a red filter of the type used by Sutton passed about 10 per cent of the incident ultraviolet. On this account the red plate recorded invisible light that happened to come from the red parts of the ribbon [1]. The explanation has been repeated in most histories since. It implies that the demonstration succeeded by coincidence, but that it did separate the colours in some fashion. Recent experimental work, considered in the final section, disputes even that."
+   ]
+  },
+  {
+   "heading": "Sensitisers and the Autochrome plate",
+   "blocks": [
+    "The principle was complete long before the materials. In France Louis Ducos du Hauron patented a comprehensive scheme in 1868 that anticipated many later processes, both additive and subtractive [3]. What he lacked was an emulsion that could see. The decisive advance was accidental in character and chemical in kind: in 1873 Hermann Wilhelm Vogel found that certain dyes added to an emulsion made it respond to colours it had previously ignored [3]. The dye absorbs a photon that silver bromide cannot use and transfers the energy or an electron to the crystal. Successive generations of sensitising dyes extended the range first to green, which gave orthochromatic plates, and then to red, which gave panchromatic ones.",
+    "With such an emulsion, three separate exposures could be compressed into one. The Lumière brothers patented the Autochrome in 1903 and began manufacture in Lyon in 1907 [4]. Potato starch was graded to grains of about 10 to 15 micrometres according to one museum account, though smaller figures are also quoted. The grains were dyed in three batches, mixed, and spread as a single layer on varnished glass. Carbon black filled the interstices, and a roller applying a pressure given as five tons per square centimetre flattened the grains. A panchromatic emulsion was then coated on top [4].",
+    "The published density of about four million grains per square inch can be checked against the grain size [4]. One square inch is 645 square millimetres, so there were about 6,200 grains in each square millimetre, and the average area available to each was about 161 square micrometres. A circle of that area has a diameter of a little over 14 micrometres, which agrees with the larger range of quoted sizes. A plate of 9 by 12 centimetres would have held some 67 million grains. Because the mosaic was random, chance clusters of one colour were common, and they give the image its visible texture.",
+    "The plate was exposed through the glass, so that light passed through the grains before it reached the emulsion. Reversal processing turned the image into a positive in exact register with its own filters. The user therefore needed no special camera and no alignment. The costs were paid in light and money. Exposures were about thirty times longer than for monochrome plates, or nearly five doublings: at least a second for a landscape in summer sun at midday, and ten seconds or more under cloud. In Britain in 1910 a box of four quarter-plates cost three shillings, while a dozen monochrome plates cost two [4]. That is ninepence a plate against twopence, a ratio of four and a half.",
+    "Within those limits the system was an industrial success. The factory was making 6,000 plates a day by 1913, and the banker Albert Kahn's documentary project accumulated 72,000 of them [4]. Yet the design contained an inescapable penalty. The filters remained in the picture for ever. Even the clearest white in an Autochrome was seen through a mosaic of coloured grains and soot, which transmitted only a small fraction of the light falling on it. That was tolerable in a hand-held viewer. It was a severe handicap on a cinema screen."
+   ]
+  },
+  {
+   "heading": "Colour in succession: Kinemacolor",
+   "blocks": [
+    "Film-makers had meanwhile supplied colour by hand. Pathé introduced mechanised stencilling in 1905, using stencils cut with a pantograph for up to six colours and a machine that ran at about 60 feet a minute; by 1910 more than 400 women worked as stencillers at its Vincennes factory [6]. This was applied colour, chosen by the colourist. A photographic record of the colours in the scene, which contemporaries called natural colour, was a different undertaking.",
+    "Edward Raymond Turner had worked on a three-colour film system with finance from the producer Charles Urban, and died in 1903 without a workable result. George Albert Smith took over the problem and simplified it. His process, devised in 1906 and named Kinemacolor, used two filters, red and green, on a rotating wheel. Alternate frames of an ordinary black-and-white film were exposed through each filter, and the projector carried a similar wheel [5]. The film itself contained no colour whatever.",
+    "The rate had to be doubled to about 32 frames a second in order that each colour should recur often enough to fuse [5]. Since 35-millimetre film carries 16 frames to the foot, the projector consumed two feet a second, or 120 feet a minute, twice the quantity needed for monochrome at the usual rate. The two records were also separated in time by a thirty-second part of a second. A hand moving across the picture at 1.5 metres a second travels nearly 5 centimetres in that interval, so the red and green images could not coincide, and moving edges acquired coloured fringes. No improvement in workmanship could remove the defect, because it belonged to the method.",
+    "The second difficulty was light. In any system that shows its colours in turn, or through a mosaic, each point of the screen receives only what the filters pass, averaged over the cycle.",
+    {
+     "eq": "T = (T₁ + T₂ + ... + Tₙ) / n",
+     "where": "T is the effective transmission for white light and T₁ to Tₙ are the fractions of white light passed by each of the n filters"
+    },
+    "Two ideal filters that divided the visible spectrum equally between them would each pass one half, and the screen would receive one half of the available light. Three would leave one third. Real dyes do worse. The cost of additive colour thus appears on the screen before any question of quality arises, and the filters absorbed so much light in photography as well that studios had to be built in the open air [5].",
+    "The process was nevertheless a business. Kinemacolor was first shown to the public at the Palace Theatre in London on 26 February 1909, and appeared at more than 250 venues in the United Kingdom between 1909 and 1918 [5]. Its patent was challenged by William Friese-Greene, who promoted a rival two-colour system. The original decision favoured Kinemacolor, the Court of Appeal reversed it in March 1914, and the House of Lords confirmed the revocation in April 1915. The loss of exclusivity destroyed the value of the licences on which the enterprise depended [5]."
+   ]
+  },
+  {
+   "heading": "Subtractive synthesis and Technicolor's apprenticeship",
+   "blocks": [
+    "The alternative was to put the colour in the film and to let clear film stand for white. A cyan dye absorbs red light, a magenta dye absorbs green and a yellow dye absorbs blue. Superimposed in one transparent layer, they control the three primaries independently, at least in the ideal case.",
+    {
+     "eq": "D(λ) = c₁·ε₁(λ) + c₂·ε₂(λ) + c₃·ε₃(λ), with T(λ) = 10^(−D(λ))",
+     "where": "D is optical density, T transmission, c₁ to c₃ the local amounts of cyan, magenta and yellow dye, and ε₁ to ε₃ their absorption per unit amount at each wavelength"
+    },
+    "Where all three amounts are zero the transmission is close to one, and the full output of the projector reaches the screen. No filters, extra frames or special lenses are required, so a print can be shown in any theatre. The difficulty moves from the exhibitor to the manufacturer, who must lay down three dye images of controlled density in accurate register along thousands of feet of film. Real dyes also have unwanted absorptions. Magenta dyes, for instance, commonly absorb some blue as well as green, so the terms in the equation interfere with one another and must be compensated.",
+    "Technicolor, founded in Boston in 1914 and incorporated in 1915, learned the lesson expensively. Its first process was additive. It exposed red and green records together through a beam splitter, which cured the time fringes of Kinemacolor, but the projector needed an additional optical system that an operator had to keep in adjustment. One feature, The Gulf Between, was toured from September 1917, and the method was then abandoned [7].",
+    "The second process, of 1922, printed the two records on separate thin films, toned them in complementary colours and cemented them back to back. Herbert Kalmus, the head of the company, later gave a frank account of its economics. Prints of The Toll of the Sea cost about 27 cents a foot to make and were priced at 20 cents, so that the company lost 7 cents on each foot. In use the thick double prints bulged under the heat of the lamp, and since \"the cupping could occur in either direction, more or less at random\", the picture jumped out of focus. Prints had to be sent back to Boston for flattening [9].",
+    "The third process, from 1928, replaced the cemented sandwich by imbibition, or dye transfer, in which gelatin relief images carried dye to a single receiving film [7]. It answered the mechanical problem, and it coincided with a rush of musical films. Kalmus recalled that the payroll reached about 250,000 dollars a month in 1930, and that by the middle of 1931 it had fallen to about 70,000, while the staff shrank from 1,200 to 230 [9]. The usual explanation is that the novelty of two-colour pictures wore off as the Depression reduced audiences. Two colours could render faces and costume agreeably, but not a convincing blue sky together with a natural green field."
+   ]
+  },
+  {
+   "heading": "The three-strip system as engineering",
+   "blocks": [
+    "The answer was a camera completed in 1932 by Joseph Arthur Ball and Burton Wescott, and built to Technicolor's specifications by the Mitchell Camera Corporation [7]. Light from a single lens entered a cube formed by two prisms with a partly reflecting film between them. About one third passed through a green filter to the first negative. The remaining two thirds went through a magenta filter to a pair of films running face to face. The front film was insensitive to red and recorded blue. A red-orange coating on its surface removed the blue that remained, so that the panchromatic film behind it recorded red alone [7]. All three exposures were simultaneous and were taken from one viewpoint, which eliminated both temporal and spatial fringes.",
+    "The penalties were bulk and light. The camera weighed 200 pounds and cost more than 10,000 dollars to make, and only 29 were built between 1933 and 1950 [8]. It required a soundproof casing for dialogue scenes. The effective speed of the system is usually given as about ASA 5 [7]. The standard relation for incident light shows what this meant.",
+    {
+     "eq": "E = C · N² / (S · t)",
+     "where": "E is the illuminance in lux, C a meter constant of about 250, N the lens aperture number, S the arithmetic film speed and t the exposure time in seconds"
+    },
+    "Take an aperture of f/2 and a camera at 24 frames a second whose shutter is open for half of each cycle, so that t is 1/48 second. Then E = 250 × 4 × 48 / 5, or 9,600 lux, about 890 foot-candles, over the whole of the area to be photographed. A modern film or sensor rated at 500 would need about 96 lux. The calculation is approximate, since the ASA scale did not exist in 1932 and Technicolor used its own exposure system, but the order of magnitude explains the reports of sets heated above 38 degrees Celsius by banks of carbon arcs [7]. It also explains the staging. Depth of field was shallow, and evenly lit interiors were a technical convenience before they were a style.",
+    "Printing was equally elaborate. Each negative was printed to a matrix, a film whose gelatin was hardened in proportion to exposure and washed to a relief. The matrices absorbed cyan, magenta and yellow dye respectively and were pressed in turn against a receiving film, held in register by pins. In early years the receiving film already carried a faint black-and-white image, printed to about half strength, which masked small errors of register; it was discontinued in 1944 [7]. Because the dyes were chosen by the manufacturer and not formed by chemical reaction inside the film, they could be selected for hue and permanence. That freedom is the main reason why surviving dye-transfer prints have kept their colour so well."
+   ]
+  },
+  {
+   "heading": "Prices, contracts and the judgment of 1950",
+   "blocks": [
+    "Technicolor sold a service, not a product. Studios could not buy the cameras. They hired them with technicians and a colour supervisor, commonly Natalie Kalmus, who reviewed sets and costumes [7]. The arrangement protected quality in a process with many ways to fail, and it also gave one firm control over every stage of colour production.",
+    "Adoption began where the obstacles were smallest. Drawings do not move under hot lamps and can be photographed slowly, and Walt Disney's Flowers and Trees of 1932 was the first film released in the process; Disney obtained exclusive use for animation into 1935 [7]. On 18 May 1933 Technicolor signed a contract for eight pictures with a new company, Pioneer Pictures [9]. Pioneer produced the short film La Cucaracha in 1934, for about 65,000 dollars, or some four times the cost of an ordinary two-reel film, and then Becky Sharp in 1935, the first feature photographed entirely in three-strip Technicolor [7].",
+    "Print prices fell throughout. Kalmus gave a base price of 8¾ cents a foot, reduced to 7 cents in 1931 and to 5½ cents in 1932 [9]. An eighty-minute film at 90 feet a minute is 7,200 feet long. One print therefore cost 630 dollars at the earlier price and 396 dollars at the later. For a release of 200 prints the bill fell from 126,000 dollars to 79,200. The saving of nearly 47,000 dollars was large enough to alter a producer's decision, since the added expense of negative, lighting and time had also to be recovered.",
+    "Capacity remained scarce. Even in 1952 the company could supply cameras for only fifteen productions at a time [11]. The United States had by then brought a civil action under the Sherman and Clayton Acts, filed on 18 August 1947 against Technicolor and Eastman Kodak. Its targets included a series of agreements between the two companies, the first dated 25 June 1934 [10]. Under that understanding, later known as the Monopack Agreement, Kodak did not sell its multilayer colour film in widths greater than 16 millimetres for professional motion pictures except through Technicolor [6].",
+    "The case ended in a consent judgment entered on 28 February 1950, without trial and without any admission by the defendants. Technicolor was ordered to license one list of patents without royalty and another at a reasonable royalty, to furnish plans of the three-strip camera to its licensees at a nominal charge, and to keep two cameras available for hire by any producer. The agreements with Kodak were terminated, and the company was forbidden to make the supply of one service conditional on the purchase of another [10]. The remedy opened a technology that was about to become obsolete. Its most consequential clause was the one that ended the restriction on film that needed no special camera."
+   ]
+  },
+  {
+   "heading": "Colour inside the emulsion",
+   "blocks": [
+    "The multilayer film stacked three emulsions on one base, with the blue-sensitive layer uppermost, a yellow filter beneath it, and layers for green and red below. Register was automatic, and any camera could be used. The remaining problem was to form a different dye in each layer. Rudolf Fischer had described the chemistry before the First World War. A developing agent is oxidised as it reduces exposed silver halide, and the oxidised molecules combine with a second compound, called a coupler, to form a dye in proportion to the silver developed. In practice the couplers and sensitising dyes wandered from layer to layer [12].",
+    "Leopold Mannes and Leopold Godowsky, professional musicians with scientific training, avoided the problem by leaving the couplers out. They were introduced to C. E. Kenneth Mees, Kodak's director of research, in 1922, and joined his laboratory in 1930, by which time Kodak chemists had found sensitising dyes that stayed in place [12]. In Kodachrome the couplers were supplied in the developing baths, one layer at a time. The film was announced in April 1935 as 16-millimetre motion-picture stock and followed in September 1936 for still cameras. Its processing was so exacting that exposed rolls had to be returned to Kodak, and the price included development [12]. The invention was as much a system of centralised processing as a film.",
+    "Agfa solved the same problem from the other direction. In Agfacolor Neu, introduced in 1936, the coupler molecules were made unable to diffuse and were placed in the emulsion layers from the start, so that a single colour developer formed all three dyes at once [3]. Kodak achieved a comparable result by a different route, and Kodacolor negative film followed in 1942 [3]. A negative that could be printed many times was the essential step for amateur prints and for cinema alike.",
+    "Eastman Kodak introduced its colour negative and print films for 35-millimetre motion pictures in 1950 [6]. The negative carried an orange mask, whose function is to cancel the unwanted absorptions described above: the coupler is itself faintly coloured and loses that colour where dye is formed, so that the error becomes uniform and can be filtered out in printing. The new stock ran in an ordinary camera, and studios could process it in their own laboratories. The first commercial feature to use it was the documentary Royal Journey of December 1951, and the last American feature made with a three-strip camera was photographed in 1954 [6, 7]. Technicolor continued as a printer, making matrices from Eastman negatives until its American dye-transfer plant closed in 1975 [7].",
+    "The new films were cheaper and less durable. Dyes formed by coupling had been chosen for their chemistry as well as their stability, and early Eastmancolor prints could turn purplish red within years as the blues and greens disappeared. Kodak marketed slower-fading stocks from the mid-1970s, but the surest protection, a set of black-and-white separation negatives, was more than most archives could afford [11]."
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "The first dispute concerns the foundation story. In 2023 Susanne Klein and Paul Elter published experiments intended to test the ultraviolet explanation of the 1861 ribbon. They measured the transmission of ultraviolet through lenses, including a portrait lens of about 1858, and estimated that with the filters and plates described by Sutton a red record would have required an exposure of between about 23 minutes and many days, far beyond the working life of a wet plate. They also observed that highlights in the blue plate reappear, weaker, in the red one, which should not occur if the colours had been separated, and showed that three plates differing only in overall density can yield a plausible coloured picture. They propose that the ribbon should be described as the first attempt at three-colour separation, not as the first colour photograph [1].",
+    "Their case has limits that a careful reader should note. The tests used modern plates and mostly modern lenses, and the range from minutes to weeks is itself a sign of how uncertain the reconstruction must be. The disagreement concerns what the plates recorded, not whether the principle was correct. It does, however, illustrate a general hazard. The claim that this was the first colour photograph was revived by Frederic Ives in 1896, when he was promoting his own three-colour viewer [1]. Priority claims are often made by later parties with an interest in them.",
+    "A second debate asks why colour took so long to prevail after it became technically adequate. A purely technical account predicts rapid adoption after 1950, and for a time that is what occurred. Published counts differ in detail, partly because authors define a Hollywood release differently, but they agree in outline.",
+    {
+     "table": {
+      "caption": "Estimates of the share of colour in feature production, from two secondary sources [6, 11]",
+      "head": [
+       "Date",
+       "Share in colour",
+       "Scope and source"
+      ],
+      "rows": [
+       [
+        "1947",
+        "12 per cent",
+        "United States [6]"
+       ],
+       [
+        "1950",
+        "About 15 per cent",
+        "Hollywood output [11]"
+       ],
+       [
+        "1954",
+        "Over 50 per cent",
+        "United States [6]"
+       ],
+       [
+        "1955",
+        "About 50 per cent",
+        "Hollywood output [11]"
+       ],
+       [
+        "1955 to 1958",
+        "Falling",
+        "Hollywood output [11]"
+       ],
+       [
+        "Mid-1970s",
+        "About 90 per cent",
+        "Live-action features worldwide [6]"
+       ]
+      ]
+     }
+    },
+    "The reversal after 1955 is the instructive part. The historian Gorham Kindem attributed it to demand. Falling attendance encouraged economy, and studios had begun to expect substantial income from the sale of films to television, which was then almost entirely black and white, so that colour added cost without adding value in the second market [11]. When television itself changed to colour in the 1960s the calculation reversed, and monochrome became the liability. A worldwide tipping point has been placed in 1967 [6]. On this reading the decisive event in the triumph of colour cinema took place outside the cinema.",
+    "A third question is whether Technicolor held colour back. The government's complaint implied that it did, and the camera shortage is a matter of record. Against this, one modern survey doubts that the company restricted capacity in order to keep prices high, and points instead to wartime shortages, strikes after the war, and a reasonable expectation that multilayer film would soon make expensive cameras worthless [11]. The consent judgment does not settle the matter, because it was entered without findings of fact [10]. The two positions are compatible to a degree. A firm may decline to expand for sound commercial reasons and still benefit from agreements that prevent others from doing so.",
+    "The larger pattern is clearer than any of these particulars. The theory of three-colour reproduction was essentially complete in 1861. Panchromatic emulsions made it feasible, subtractive prints made it practicable in ordinary theatres, and couplers fixed in the emulsion made it cheap. Each step moved complexity away from the user and towards the chemical factory, and each increased dependence on a few firms that could manage it."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Metamers",
+   "def": "Two stimuli with different spectral compositions that produce the same colour sensation in a given observer because they give equal responses in all three cone classes."
+  },
+  {
+   "term": "Additive synthesis",
+   "def": "Formation of colours by combining lights, usually red, green and blue, on a dark field."
+  },
+  {
+   "term": "Subtractive synthesis",
+   "def": "Formation of colours by removing parts of white light with superimposed cyan, magenta and yellow absorbers."
+  },
+  {
+   "term": "Panchromatic emulsion",
+   "def": "A silver halide emulsion treated with sensitising dyes so that it responds to the whole visible spectrum, including red."
+  },
+  {
+   "term": "Imbibition (dye transfer)",
+   "def": "A printing method in which gelatin relief matrices absorb dye and transfer it in register to a single receiving film."
+  },
+  {
+   "term": "Bipack",
+   "def": "Two films run through a camera in contact so that the front film records one part of the spectrum and the rear film records light passing through it."
+  },
+  {
+   "term": "Monopack (integral tripack)",
+   "def": "A single film base carrying several superimposed emulsion layers, each sensitive to a different part of the spectrum."
+  },
+  {
+   "term": "Dye coupler",
+   "def": "A compound that reacts with oxidised developing agent to form an image dye in proportion to the silver being developed."
+  },
+  {
+   "term": "Consent judgment",
+   "def": "A court order agreed between the parties that settles a case without trial or admission of liability."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why can three suitably chosen lights reproduce the appearance of most colours?",
+   "a": "Because the eye reduces every spectrum to the responses of three cone classes, so physically different spectra can look identical",
+   "wrong": [
+    "Because white light consists of exactly three wavelengths",
+    "Because every coloured surface reflects only red, green or blue light",
+    "Because photographic emulsions can record only three wavelengths"
+   ],
+   "why": "Trichromacy is a property of the observer. Stimuli that give the same three cone responses are metamers and cannot be distinguished."
+  },
+  {
+   "q": "What defect of Kinemacolor followed directly from recording its colours in alternate frames?",
+   "a": "Coloured fringes on moving objects, since the two records were made at different moments",
+   "wrong": [
+    "Rapid fading of the dyes in the print",
+    "Cupping of cemented prints in the projector",
+    "Wandering of couplers between emulsion layers"
+   ],
+   "why": "At 32 frames a second successive records are 1/32 second apart, so a moving edge occupies different positions in the red and green images. The film itself contained no dyes."
+  },
+  {
+   "q": "How did Agfacolor Neu differ from the original Kodachrome?",
+   "a": "Its couplers were anchored in the emulsion layers, so one colour developer formed all three dyes",
+   "wrong": [
+    "It used three separate negatives exposed through a prism",
+    "It relied on a random mosaic of dyed starch grains",
+    "It needed a projector fitted with rotating filters"
+   ],
+   "why": "Kodachrome received its couplers from successive developing baths. Agfa made couplers that could not diffuse and coated them in the film."
+  },
+  {
+   "q": "According to Kindem's interpretation, why did the share of Hollywood films made in colour fall after 1955?",
+   "a": "Attendance was falling and expected sales to black-and-white television gave colour no added value",
+   "wrong": [
+    "Technicolor withdrew its cameras from all American studios",
+    "Kodak stopped manufacturing colour negative film",
+    "The courts prohibited studios from processing colour film themselves"
+   ],
+   "why": "The explanation concerns demand and revenue, not technical failure. The trend reversed when television itself adopted colour."
+  }
+ ],
+ "discussion": [
+  "If the plates of 1861 did not in fact separate colours, how much of the demonstration's historical importance survives?",
+  "Was Technicolor's insistence on supplying cameras, technicians, consultants and printing together a reasonable protection of quality or an abuse of market power, and what evidence would decide the question?",
+  "Archives must choose which fading colour films to preserve. What principles should govern the choice when separation negatives for every title are unaffordable?"
+ ],
+ "sources": [
+  {
+   "title": "The Tartan Ribbon or Further Experiments of Maxwell's Disappointment/Sutton's Accident, by S. Klein and P. Elter (2023)",
+   "publisher": "Heritage (MDPI), open-access journal",
+   "url": "https://www.mdpi.com/2571-9408/6/2/54"
+  },
+  {
+   "title": "CIE 1931 color space",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/CIE_1931_color_space"
+  },
+  {
+   "title": "Color photography",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Color_photography"
+  },
+  {
+   "title": "Autochromes: The Dawn of Colour Photography",
+   "publisher": "National Science and Media Museum, Bradford",
+   "url": "https://blog.scienceandmediamuseum.org.uk/autochromes-the-dawn-of-colour-photography/"
+  },
+  {
+   "title": "Kinemacolor",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kinemacolor"
+  },
+  {
+   "title": "Color motion picture film",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Color_motion_picture_film"
+  },
+  {
+   "title": "Technicolor",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Technicolor"
+  },
+  {
+   "title": "Three Strip Camera",
+   "publisher": "George Eastman Museum, Technicolor online research archive",
+   "url": "https://www.eastman.org/technicolor/technology/three-strip-camera"
+  },
+  {
+   "title": "Technicolor Adventures in Cinemaland, by Herbert T. Kalmus",
+   "publisher": "American WideScreen Museum (reprint of a paper from the Journal of the Society of Motion Picture Engineers, 1938)",
+   "url": "http://www.widescreenmuseum.com/oldcolor/kalmus.htm"
+  },
+  {
+   "title": "United States v. Technicolor, Inc., et al.: Final Judgment, 28 February 1950",
+   "publisher": "United States Department of Justice, Antitrust Division",
+   "url": "https://www.justice.gov/atr/page/file/1145166/dl"
+  },
+  {
+   "title": "Technology and Spectacle",
+   "publisher": "Encyclopedia.com (reference essay on 1950s American cinema)",
+   "url": "https://encyclopedia.com/arts/culture-magazines/technology-and-spectacle"
+  },
+  {
+   "title": "Kodachrome",
+   "publisher": "Timeline of Historical Film Colors (Barbara Flueckiger)",
+   "url": "https://filmcolors.org/timeline-entry/1277/"
+  }
+ ]
+}

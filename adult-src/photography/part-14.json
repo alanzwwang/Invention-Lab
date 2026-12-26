@@ -1,0 +1,283 @@
+{
+ "n": 14,
+ "title": "Synchronised Sound: Recording Physics, Patent Licences and the Conversion of an Industry",
+ "when": "1890s – 1931",
+ "abstract": "Attempts to join recorded sound to moving pictures began in the 1890s and failed for three decades. Between 1926 and 1931 the American film industry then converted almost completely. This chapter asks what had changed. It treats synchronisation, loudness and fidelity as separate engineering problems, shows that electronic amplification and speed control solved them, and uses simple calculations to explain why a sound disc was 16 inches wide and why sound film ran at 90 feet a minute. It then turns to organisation. The conversion was managed through a small number of patent licences held by subsidiaries of telephone and electrical companies, and its timing was governed by bargaining between those companies and the studios as much as by any single film. The later sections present figures for theatre installation, examine the costs to musicians and to international exchange, and assess the long argument over whether the arrival of sound was a revolution or a managed evolution.",
+ "sections": [
+  {
+   "heading": "Three separate problems",
+   "blocks": [
+    "The ambition to combine the phonograph with moving pictures is as old as the moving pictures themselves. At Thomas Edison's laboratory in New Jersey, William Kennedy Laurie Dickson made a test in 1894 or 1895 in which he played a violin before a recording horn while two men danced. The surviving strip lasts about 17 seconds. The cylinder that carried its sound was found broken, repaired in 1998 and matched to the picture only in the years that followed [11]. The Kinetophone for which the test was probably made did not lock the two machines together. It played suitable music while pictures were shown [11].",
+    "Public exhibition of projected films with recorded sound took place in Paris in 1900, at the Exposition Universelle [4]. Many systems followed in Europe and America. Their repeated failure is best understood as the result of three independent difficulties: synchronisation of the two records, loudness sufficient for a large auditorium, and fidelity good enough to make speech intelligible and music agreeable [4]. A solution to one was of little value without the others.",
+    "Synchronisation is demanding because the ear and eye together detect small errors. At 24 pictures a second a displacement of one frame is 42 milliseconds, and a loss of half a dozen frames, a quarter of a second, is obvious to anyone who watches a speaker's lips. Loudness was limited more fundamentally. In an acoustic phonograph the energy that reaches the listener is supplied by the moving groove through the needle and diaphragm. There is no means of adding power in proportion to the signal. A horn improves the efficiency of radiation but does not create energy.",
+    "The vacuum tube removed that restriction. Lee de Forest's Audion of 1906 was a crude device, but Western Electric, the manufacturing arm of the American telephone system, acquired rights to it in 1913 and developed it for long-distance telephony [4]. An amplifier uses a weak signal to control a stronger source, so the energy delivered to the theatre comes from the electricity supply. Once amplification existed, the microphone no longer had to be sensitive in the ordinary sense. Edward Wente's condenser transmitter was notably insensitive: a very stiff diaphragm, moving by a millionth of an inch, produced about a fifth of a volt. Its stiffness raised the mechanical resonance and gave an even response over a wide range of frequencies, and amplification supplied the rest [1].",
+    "This pattern recurs throughout the subject. Techniques that made talking pictures possible were created for telephones, radio and public address. The film industry adopted them. It did not commission them, and its executives were for the most part sceptical when they were first demonstrated."
+   ]
+  },
+  {
+   "heading": "The geometry of the sound disc",
+   "blocks": [
+    "Western Electric's engineers investigated both discs and photographic records. By 1923 they had chosen to promote the disc [6]. The reason was not that it was technically superior. A later account by Edward Kellogg, an engineer of the rival General Electric and RCA group, records that the photographic system was already close to matching it, but the disc belonged to an older art with fewer uncertainties [1]. A supplier hoping to persuade conservative customers preferred the technology that it could guarantee.",
+    "The resulting system, marketed by Warner Bros. as Vitaphone, used discs 16 inches in diameter turning at 33⅓ revolutions a minute, with one side lasting about 11 minutes. That was the duration of a 1,000-foot reel at 24 frames a second [3]. The numbers were not arbitrary. They follow from three constraints: the spacing of the grooves, the lowest groove speed at which high frequencies could be reproduced, and the required playing time. If the grooves have a uniform pitch, the playing time and the inner radius are related as follows.",
+    {
+     "eq": "t = (R − r) / (p · N) and v = 2π · r · N",
+     "where": "t is the playing time, R and r the outer and inner recorded radii, p the groove pitch, N the rotation speed and v the groove speed at the inner radius, where it is lowest"
+    },
+    "Eliminating N gives t = 2πr(R − r) / (p·v). For a given disc, pitch and minimum speed this is greatest when r is half of R, which was the design rule the engineers used [1]. The reported values were a pitch of 0.010 inch and a minimum speed of 70 feet a minute, or 840 inches a minute [1]. Taking an outer groove radius of 7.75 inches, the maximum time is π × 7.75² / (2 × 0.010 × 840), which is 11.2 minutes. The rotation speed that achieves it is 840 / (π × 7.75), or 34.5 revolutions a minute. The adopted figure of 33⅓ is close to this optimum and could be obtained conveniently by gearing.",
+    "The calculation shows why the familiar speed of 78 revolutions a minute was abandoned. The groove would have been used up in less than half the time. It also shows that every reel required a large, heavy and brittle object that had to reach the theatre with the correct print. The first discs were of shellac, played with cheap steel needles that were discarded after a single side, and wear became audible after about twenty playings. The label carried boxes for the projectionist to mark [3].",
+    "Projector and turntable were geared to a common drive, so they could not drift apart once started correctly [1]. The weakness lay in repairs. When damaged film was cut out, the remainder of the reel ran ahead of the disc unless an equal length of blank film was inserted. Editing was an even greater obstacle. A wax master cannot be cut and rejoined, so Warner had to construct a system of linked phonographs in order to assemble a finished record from several others [3]. The method was serviceable for a singer performing one number in front of a fixed camera. It was poorly suited to drama built from many short shots."
+   ]
+  },
+  {
+   "heading": "Sound recorded by light",
+   "blocks": [
+    "The alternative was to photograph the sound beside the picture. Eugène Lauste received a patent for sound on film in 1907, and the German group known as Tri-Ergon, Josef Engl, Hans Vogt and Joseph Massolle, patented a system in 1919 and showed it publicly in Berlin on 17 September 1922. De Forest gave the first commercial screening of his Phonofilm in New York on 15 April 1923 [4]. De Forest depended heavily on the work of Theodore Case, whose laboratory at Auburn, New York, had developed sensitive photocells and a gas-discharge tube, the Aeo light, whose brightness followed an applied signal [1, 6]. After the two men separated, Case joined the producer William Fox in July 1926 to form the Fox-Case company, whose system was called Movietone [6].",
+    "Two forms of record were developed. In a variable-density track the exposure changes along the film while the track keeps a constant width, so that sound appears as a series of grey bars. In a variable-area track the film is either clear or black, and the width of the clear part changes. The theatre equipment is indifferent to the distinction. A narrow line of light is focused on the moving film, and a photocell responds to the total light transmitted. This fact made compatibility possible once the makers agreed in 1928 on common dimensions, under which a scanning beam 0.084 inch long served both a density track 0.100 inch wide and an area track limited to 0.071 inch [2].",
+    "Western Electric's light valve, proposed by Wente in January 1923, shows the precision involved. Two metal ribbons lay in a strong magnetic field with a gap of 0.002 inch between them. Signal currents passed through them in opposite directions and moved them apart or together, so that full modulation required each ribbon to move only 0.001 inch. The gap was projected on the film at half size [1]. By 1928 the overall response was substantially flat to about 5,000 hertz, comparable with that of the discs of the day [1].",
+    "The limit at high frequencies is set by geometry. The wavelength recorded on the film is the film speed divided by the frequency, and a scanning line of finite height averages over part of each wave.",
+    {
+     "eq": "λ = v / f and A = sin(πw/λ) / (πw/λ)",
+     "where": "λ is the recorded wavelength, v the film speed, f the frequency, w the height of the scanning line and A the output relative to an infinitely narrow line"
+    },
+    "Sound film runs at 90 feet a minute, or 18 inches a second. A tone of 5,000 hertz therefore occupies 0.0036 inch, about 91 micrometres. With a scanning line 0.001 inch high the output falls to 0.88 of its ideal value, a loss of about 1.1 decibels. At 10,000 hertz the wave is only 0.0018 inch long and the loss is about 5 decibels. At the older nominal speed of 60 feet a minute the loss at 5,000 hertz would have been about 2.6 decibels. Grain, imperfect focus and printing added to these figures. Dust and scratches contributed noise, which was most evident in quiet passages, and from about 1930 engineers reduced it by automatically darkening or narrowing the track whenever the signal was weak [2]."
+   ]
+  },
+  {
+   "heading": "Constant speed and the quiet stage",
+   "blocks": [
+    "Silent cameras had operated at a nominal 16 frames a second, or 60 feet a minute, but practice was loose. Projectionists commonly ran films faster, which shortened the programme and reduced flicker, and a figure of 85 feet a minute had been recommended for projection. Sound permitted no such latitude, since a change of speed is a change of pitch. Western Electric selected 90 feet a minute, or 24 frames a second, for both its disc and its film systems, and this became the standard [1]. The choice is often described as the slowest speed that gave acceptable sound. The contemporary evidence suggests a mixture of motives: existing projection practice, reduced flicker, and better response at high frequencies.",
+    "Average speed was the easier half of the problem. Small periodic variations, called wow when slow and flutter when fast, were more destructive. Kellogg considered them the clearest sign to a listener that the sound was recorded [2]. Film driven by a toothed sprocket receives a small jerk from each tooth. With four perforations to a frame and 24 frames a second, these arrive 96 times a second, a frequency well within the audible range [2]. The remedy was to drive a heavy flywheel through damped springs so that rapid disturbances were absorbed, much as a suspension isolates a vehicle from the road.",
+    "In a projector the picture must stop 24 times a second while the sound must never stop. The two operations therefore occur at different places. In Case's design the sound head was put below the projector, with the sound displaced from its picture by 20 frames, and that spacing was adopted as a standard [1]. It corresponds to five sixths of a second. The displacement is invisible to the audience but troublesome to an editor, because a cut made through a combined print at the right picture falls at the wrong place in the sound. Picture and sound came to be recorded on separate films, edited in parallel and combined only in the final print.",
+    "Studios were rebuilt around the microphone. Stages were given double concrete walls and floors with absorbing material between, and the inner structure rested on cushioned mounts to exclude vibration. Hissing arc lamps were replaced by incandescent lamps, and cameras were enclosed in heavy padded shells, called blimps [2]. Reverberation imposed a further limit. As a microphone is moved away from an actor the direct sound weakens while the reflected sound in the room remains nearly constant, and speech becomes unclear. Highly absorbent stages allowed the microphone to be moved further off, and the directional ribbon microphone described by Harry Olson in 1931 could be placed some 70 per cent further from the source than a non-directional one for the same proportion of reflected sound [2].",
+    "The stiffness of many early talking films, with performers grouped closely and shots held for a long time, was therefore a response to measurable conditions. It was also temporary. Microphone booms and wheeled camera platforms were in use almost from the beginning of commercial production and improved steadily [2]."
+   ]
+  },
+  {
+   "heading": "The licence as an instrument of control",
+   "blocks": [
+    "The equipment was offered on terms familiar in the telephone business. Warner Bros. contracted with Western Electric in April 1926, and formed the Vitaphone Corporation to exploit the system [1, 4]. The agreement gave Vitaphone the exclusive power to license other producers [5]. On 5 August 1926 it presented a programme of musical short films followed by Don Juan, a feature with a recorded score but no recorded dialogue [4].",
+    "Exclusivity proved a handicap to both parties. Larger studios were unwilling to become customers of a smaller competitor. In February 1927 five of them, including Paramount's parent company, Loew's and Universal, agreed to act together, to wait for a year, and to choose a common system [5]. Western Electric's new subsidiary, Electrical Research Products Incorporated, known as ERPI, pressed Warner to give up its position, and a revised contract in May 1927 allowed ERPI to deal directly with the industry [5].",
+    "The rival was RCA, which with General Electric and Westinghouse controlled an alternative set of patents and a variable-area system named Photophone. A cross-licensing agreement of 1926 between RCA and the telephone company meant that neither could easily exclude the other [5]. When Paramount and the other large producers signed with ERPI on 11 May 1928, RCA lacked a major customer. It responded by creating one. The company known as Radio-Keith-Orpheum, or RKO, combining production, distribution and a theatre circuit, was formed in the autumn of that year [5].",
+    "The ERPI contract charged producers 500 dollars for each ten minutes of finished film, with a minimum of 50,000 dollars a year [5]. An eighty-minute feature therefore owed 4,000 dollars, and the minimum was equivalent to twelve or thirteen such features. For a major studio this was modest. For an independent company making four or five inexpensive films it could be decisive, and the uniform schedule thus favoured size without mentioning it.",
+    "ERPI also attempted to control what its theatre equipment could play. During 1928 it questioned whether films recorded by competitors would give satisfactory results, while RCA altered its own track to the Western Electric dimensions and demonstrated that they did. By the end of December ERPI had accepted that producers might supply theatres using other equipment, provided that it did not infringe its patents [5]. The concession mattered. If films had been playable only on the machines of their makers, exhibitors would have delayed purchase, and the conversion might have taken much longer. Litigation continued for years. ERPI settled a dispute with Warner in June 1934 for 4 million dollars in cash and 2.1 million in credits, and faced claims in other actions that together sought 175 million [5]."
+   ]
+  },
+  {
+   "heading": "Measuring the conversion",
+   "blocks": [
+    "The most reliable index of the change is the number of theatres equipped, since a sound film had little value without them. The figures below were compiled from contemporary trade sources by the film historian Donald Crafton.",
+    {
+     "table": {
+      "caption": "Theatres equipped for sound in the United States at 31 December, by supplier [5]",
+      "head": [
+       "Year",
+       "ERPI",
+       "Other suppliers",
+       "Total"
+      ],
+      "rows": [
+       [
+        "1926",
+        "12",
+        "Not available",
+        "12"
+       ],
+       [
+        "1927",
+        "157",
+        "Not available",
+        "157"
+       ],
+       [
+        "1928",
+        "1,046",
+        "3,000 (estimate)",
+        "4,046"
+       ],
+       [
+        "1929",
+        "3,157",
+        "4,843",
+        "8,000"
+       ],
+       [
+        "1930",
+        "4,922",
+        "8,284",
+        "13,206"
+       ],
+       [
+        "1931",
+        "5,537",
+        "8,343",
+        "13,880"
+       ]
+      ]
+     }
+    },
+    "Several conclusions follow. When The Jazz Singer opened in October 1927, very few theatres could present it with sound. The steepest growth came in 1928, 1929 and 1930, after the large studios had signed their contracts, and it was nearly complete by the end of 1930. ERPI did not dominate the market for long. Smaller manufacturers supplied more than half the installations in every later year. By the spring of 1931 about 62 per cent of the country's 21,739 theatres had been converted [5]. The rest were mainly small houses, many of which closed. Some reference works give far lower figures for 1928 and 1929, which shows how carefully the origin of such statistics has to be checked.",
+    "Prices fell as competition increased. A Vitaphone installation was set at 12,000 dollars in February 1927, and the equipment could be reclaimed by Western Electric after five years. In 1928 the standard price became 5,500 dollars for either a disc or an optical system and 7,000 for both. In 1929 RCA offered a small-theatre installation for 2,995 dollars [5]. The speed of installation also changed. Wiring one theatre had taken up to six weeks in 1927, and ERPI later reached a rate of about one theatre a day [5].",
+    "For the producers the immediate results were very favourable. Warner's annual profit rose from about 2 million dollars in the fiscal year 1927 to 1928 to about 14 million in the following year [4]. Paramount's profit for 1929 was about 78 per cent above that for 1928 [7]. The film business as a whole spent 22.5 per cent more on its operations in 1929 than in the previous year, according to the industry's trade association [7]. Expansion was financed by borrowing and by the issue of shares on a rising market. When attendance declined during 1930 and 1931, those obligations remained. Fox earned a profit of 10 million dollars in 1930 and lost more than 4 million in 1931 [7].",
+    "The disc did not survive the period. By the middle of 1931 Warner itself recorded on film and transferred the finished sound to discs only for theatres that still needed them. Discs were supplied on a diminishing scale until 1937 [3]. The technology that opened the market was displaced by one that was easier to edit, to duplicate and to transport."
+   ]
+  },
+  {
+   "heading": "Performers, musicians and languages",
+   "blocks": [
+    "The Jazz Singer, which opened in New York on 6 October 1927, was predominantly a silent film with a recorded score. It contained several songs by Al Jolson and barely two minutes of synchronised speech. It cost 422,000 dollars and earned about 2.6 million in rentals throughout the world [10]. Its presentation remained precarious, since the 89-minute film occupied fifteen reels and fifteen discs that had to be changed without error [10]. Jolson performs part of the film in blackface, a convention of the minstrel stage in which white entertainers caricatured Black Americans. Scholars have treated this as central to the film and not incidental to it. They differ on its meaning, some reading it as a means by which a Jewish performer claimed a place in white American society [10]. The technical landmark and the racist convention belong to the same object.",
+    "The first feature with dialogue throughout, Lights of New York, was released by Warner in July 1928. It cost 23,000 dollars and grossed more than 1.2 million [4]. Such ratios, and not critical opinion, persuaded the industry.",
+    "The burden fell most heavily on people who had no part in the decision. The orchestras, organists and pianists who accompanied silent films were made redundant as theatres were wired. The American Federation of Musicians mounted a newspaper campaign against mechanical music, and about 22,000 theatre musicians were reported to have lost their work in the United States [4]. In Japan the benshi, who narrated films and spoke for the characters, resisted with some success. More than four fifths of Japanese films were still silent in 1933, and more than a third as late as 1938 [4].",
+    "The effect on actors has been exaggerated. Some careers did collapse, and accents and voices were among the reasons. However, one statistical study of actresses found that the five-year survival rate for those active in 1922 was only about 10 per cent higher than for those active after 1927 [4]. Careers in silent films had been short as well. The actress Louise Brooks maintained that producers used the change as a pretext to reduce salaries [4]. Deaf spectators, for whom silent films with printed titles had been an accessible form of entertainment, were excluded from the new one, a loss that contemporaries seldom discussed [4].",
+    "Language divided a market that had been nearly universal. A silent film was exported by translating its titles. At first studios made complete versions of the same story in several languages, but the practice had largely ended by the middle of 1931, when dubbing and subtitles replaced it [4]. In Europe the Tobis-Klangfilm group, which held the Tri-Ergon rights, used its patents to obstruct American equipment until an agreement in June 1930 provided for cross-licensing and divided the world into territories for the sale of apparatus [4]. The global standard of the sound film was thus also a cartel arrangement."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: revolution or managed change",
+   "blocks": [
+    "Popular accounts present the arrival of sound as a sudden revolution set off by one film and pursued by a studio on the edge of ruin. Early historians encouraged that view. Lewis Jacobs called Vitaphone \"a desperate effort to ward off bankruptcy\" [9]. In the 1970s the economic historian Douglas Gomery examined the company's finances and argued that its debts reflected deliberate expansion, financed by bankers who approved the strategy [9]. He described the change in three stages, invention, innovation and diffusion, and concluded that it was \"a gradual evolution, not a rapid revolution or panic\" [8].",
+    "Crafton accepts much of this but doubts that the process was so orderly. In his interpretation the studios often acted late and improvised their responses, and the uncertainty of the participants is itself an important fact. He also argues that the language of revolution was partly a product of advertising by RCA and others who had an interest in presenting sound as a decisive break [8]. On The Jazz Singer he is sceptical of legend. The film did well in large cities, but its reputation as an unprecedented success was inflated, and many smaller theatres showed it in a silent version [10]. The chronology supports him to this extent: the contracts of May 1928 were the point at which the largest companies committed themselves.",
+    "A second dispute concerns style. Critics around 1930, and some later historians, held that the talking picture destroyed a mature visual art by eliminating editing and camera movement. Silent film had indeed reached great refinement by the late 1920s. Against this, David Bordwell, Janet Staiger and Kristin Thompson assembled evidence that the main conventions of Hollywood storytelling, including its patterns of cutting and framing, changed surprisingly little. The French critic André Bazin had earlier asked whether the technical revolution was an aesthetic one, and answered that on the whole it was not [9]. The disagreement is partly about sampling. Those who describe rigidity cite films of 1928 and 1929, while those who describe continuity compare the middle of the 1920s with the middle of the 1930s.",
+    "A third question concerns credit. No single inventor of the sound film can be named. Lauste, the Tri-Ergon partners, de Forest, Case and his assistant Earl Sponable, Wente, and the engineers of General Electric all contributed elements that were combined in the final systems. Kellogg, who took part in the work, ended by giving the greater credit to writers, directors, actors and audiences, observing that the engineers' equipment was at least \"not so bad as to make the talkies impossible\" [2]. The remark is modest, but it contains an argument. A technology had to reach a threshold of adequacy, and after that its success depended on what people made with it.",
+    "The strongest general conclusion is that invention was not the scarce resource. Workable principles for sound on film existed before 1910. What the years from 1926 to 1931 supplied was amplification from the telephone industry, capital from a rising stock market, a licensing structure that made standards enforceable, and a set of large companies able to move together. When any of those was missing, as in France, where more than half the theatres were still silent late in 1932 [4], the same inventions spread slowly."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Sound-on-disc",
+   "def": "A system in which the sound for each reel of film is carried on a separate record driven in step with the projector."
+  },
+  {
+   "term": "Variable-density track",
+   "def": "A photographic sound record of constant width in which the signal is represented by changes in the darkness of the film."
+  },
+  {
+   "term": "Variable-area track",
+   "def": "A photographic sound record in which the signal is represented by changes in the width of a clear area against black."
+  },
+  {
+   "term": "Light valve",
+   "def": "A modulator in which signal currents move metal ribbons in a magnetic field and so vary the light passing between them to the film."
+  },
+  {
+   "term": "Flutter",
+   "def": "Rapid periodic variation in the speed of a recording medium, heard as roughness or wavering of pitch."
+  },
+  {
+   "term": "Scanning loss",
+   "def": "The reduction in high-frequency output that occurs when the reading beam is not narrow compared with the recorded wavelength."
+  },
+  {
+   "term": "Cross-licence",
+   "def": "An agreement by which two patent holders permit each other to use their respective inventions."
+  },
+  {
+   "term": "Benshi",
+   "def": "A Japanese performer who narrated silent films in the theatre and spoke for the characters."
+  }
+ ],
+ "check": [
+  {
+   "q": "What did electronic amplification contribute that no acoustic phonograph could provide?",
+   "a": "Power drawn from an external supply and controlled by the weak signal",
+   "wrong": [
+    "Exact mechanical linkage between projector and turntable",
+    "A photographic record printed beside the picture",
+    "A permanent record that could be cut and rejoined"
+   ],
+   "why": "An acoustic machine can radiate only the energy taken from the groove. An amplifier uses the signal to govern a separate and much larger source of power."
+  },
+  {
+   "q": "Why was the optical sound record displaced from its picture by about 20 frames?",
+   "a": "The picture must stop at the gate for each frame, while the sound must pass its reader in smooth continuous motion",
+   "wrong": [
+    "Sound travels more slowly than light across the theatre and needs a head start of nearly a second",
+    "The displacement prevented rival projectors from playing the film",
+    "The emulsion beside the picture needed longer to develop"
+   ],
+   "why": "Intermittent and continuous motion cannot occur at the same place in the projector, so the sound head was placed at a distance and the record offset by the same amount."
+  },
+  {
+   "q": "According to the installation figures, when did most American theatres that converted to sound do so?",
+   "a": "Between 1928 and 1930, after the major studios had begun to commit themselves",
+   "wrong": [
+    "In 1926, immediately after Don Juan",
+    "In the last three months of 1927, because of The Jazz Singer",
+    "After 1931, when discs were abandoned"
+   ],
+   "why": "The total rose from 157 at the end of 1927 to 13,206 at the end of 1930 and grew little afterwards."
+  },
+  {
+   "q": "What did Douglas Gomery argue about Warner Bros.?",
+   "a": "Its debts in the mid-1920s reflected planned expansion and not a desperate attempt to avoid bankruptcy",
+   "wrong": [
+    "It invented the light valve and licensed it to the telephone company",
+    "It opposed sound until every other studio had converted",
+    "It adopted sound only because the musicians' union demanded it"
+   ],
+   "why": "Gomery's study of the company's finances replaced the older story of a gamble by a failing firm with one of a deliberate investment strategy."
+  }
+ ],
+ "discussion": [
+  "The ERPI contract applied the same rates to every producer. In what sense was it neutral, and in what sense did it shape the structure of the industry?",
+  "If sound had been adopted ten years later, after the Depression had begun, which features of the industry might have developed differently?",
+  "Should histories of technical 'firsts' treat the racist conventions of a work such as The Jazz Singer as part of the technical story or as a separate subject?"
+ ],
+ "sources": [
+  {
+   "title": "History of Sound Motion Pictures, First Installment, by Edward W. Kellogg (1955)",
+   "publisher": "Journal of the SMPTE, reproduced by the Audio Engineering Society Historical Committee",
+   "url": "https://aes.org/wp-content/uploads/2025/01/kellogg-history1.pdf"
+  },
+  {
+   "title": "History of Sound Motion Pictures, Second Installment, by Edward W. Kellogg (1955)",
+   "publisher": "Journal of the SMPTE, reproduced by the Audio Engineering Society Historical Committee",
+   "url": "https://aes.org/wp-content/uploads/2025/01/kellogg-history2.pdf"
+  },
+  {
+   "title": "Vitaphone",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vitaphone"
+  },
+  {
+   "title": "Sound film",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sound_film"
+  },
+  {
+   "title": "Battle of the Giants: ERPI and RCA Consolidate Sound",
+   "publisher": "Encyclopedia.com (History of the American Cinema)",
+   "url": "https://encyclopedia.com/arts/culture-magazines/battle-giants-erpi-and-rca-consolidate-sound"
+  },
+  {
+   "title": "Electric Affinities",
+   "publisher": "Encyclopedia.com (History of the American Cinema)",
+   "url": "https://www.encyclopedia.com/arts/culture-magazines/electric-affinities"
+  },
+  {
+   "title": "Boom to Bust",
+   "publisher": "Encyclopedia.com (History of the American Cinema)",
+   "url": "https://www.encyclopedia.com/arts/culture-magazines/boom-bust"
+  },
+  {
+   "title": "Introduction: The Uncertainty of Sound",
+   "publisher": "Encyclopedia.com (History of the American Cinema)",
+   "url": "https://encyclopedia.com/arts/culture-magazines/introduction-uncertainty-sound"
+  },
+  {
+   "title": "Film History: An Introduction, Chapter 9, Notes and Queries",
+   "publisher": "McGraw-Hill Higher Education",
+   "url": "https://highered.mheducation.com/sites/0073386138/student_view0/chapter9/notes_and_queries.html"
+  },
+  {
+   "title": "The Jazz Singer",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/The_Jazz_Singer"
+  },
+  {
+   "title": "Dickson Experimental Sound Film",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dickson_Experimental_Sound_Film"
+  }
+ ]
+}

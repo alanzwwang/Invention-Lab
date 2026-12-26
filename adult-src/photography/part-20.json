@@ -1,0 +1,292 @@
+{
+ "n": 20,
+ "title": "Computed Images: Networked Cameras, Statistical Reconstruction and the Question of Provenance",
+ "when": "1997 – today and the future",
+ "abstract": "Since the late 1990s the camera has become a component of a networked computer, and the photograph has become the output of a calculation that begins with light and may add a good deal to it. This chapter asks what remains constant in that change and what does not. It first explains why small cameras are limited by the number of photons they collect, then shows how bursts of exposures, estimated depth and learned models extend those limits. The Event Horizon Telescope's image of the black hole in M87 and the colour images of the Webb telescope are used as contrasting cases, in which reconstruction is unavoidable but its assumptions are published and tested. Generative models, by contrast, produce images without any exposure. Experiments show that people cannot reliably tell the results from photographs. The final sections assess signed provenance records as a response, set out their limits, and distinguish established developments from possible ones.",
+ "sections": [
+  {
+   "heading": "The camera joins the network",
+   "blocks": [
+    "The event usually chosen as the beginning of mobile photography took place on 11 June 1997, when the software developer Philippe Kahn, waiting in a hospital maternity ward, connected a digital camera, a laptop computer and a mobile telephone and sent pictures to more than 2,000 people [1]. No part of the apparatus was new. The novelty was that the interval between taking a picture and distributing it had been reduced to a few minutes, without a laboratory, a publisher or a visit to a computer.",
+    "Commercial devices followed by several routes, and claims to priority again depend on definition. Kyocera's VP-210, sold in Japan from May 1999, carried a front camera of 110,000 elements intended for video calls and is described as the first commercial camera phone. Samsung's SCH-V200, sold in South Korea from June 2000, had 350,000 elements but could not send its pictures over the telephone network: they had to be moved to a computer. Sharp's J-SH04, sold by J-Phone in Japan from about November 2000, joined the two functions and became the first with a mass market [1].",
+    "The difference between the last two is instructive. By the ordinary measure of image quality the Samsung was the better camera. The Sharp was the better system, because it allowed the picture to be sent at once. More than half of J-Phone's subscribers had camera phones within two years. In 2003 camera phones outsold separate digital cameras across the world, and by 2010 more than a billion were in existence [1].",
+    "The remaining obstacles lay outside the camera. Sending pictures required networks able to carry them, agreements between operators, and common formats, so that a picture taken on one maker's telephone could be opened on another's. Adoption was accordingly uneven. Japan and South Korea led the growth in sales in 2003, while the first large commercial deployment in North America came in 2004 [1], although the inventors of several of the components had worked there. As with earlier photographic systems, the pace was set by the surrounding service and not by the instrument.",
+    "Economically, the camera had changed from a product into a feature. A separate camera has to justify its price and the trouble of carrying it. A camera within a telephone shares the battery, screen, processor, memory and radio that have already been paid for, and is always present. This explains why it displaced better instruments. It also explains the direction of later research. Since the telephone had little room for a larger lens or sensor but a powerful and rapidly improving processor, improvement had to come mainly from calculation."
+   ]
+  },
+  {
+   "heading": "Limits set by a small aperture",
+   "blocks": [
+    "Several consequences of small size cannot be removed by better manufacture. The first is the supply of light. For the same scene, exposure time and lens ratio, the light collected is proportional to the area of the sensor. A telephone sensor of 5.6 by 4.2 mm has an area of 23.5 square millimetres, while the traditional 36 by 24 mm frame has 864, or 37 times as much. In photographic terms the disadvantage is about 5.2 stops.",
+    "Because photons arrive at random, the ratio of signal to noise in a well-lit area is proportional to the square root of the light collected. A factor of 37 in light therefore becomes a factor of about 6 in the quality of the measurement. In dim places the electronics add an uncertainty of their own at every reading, and the penalty grows. Engineers at Google put the point at which a telephone's single exposure begins to struggle at about 30 lux, a level found in a dimly lit room [2].",
+    "Diffraction adds a third constraint, which acts on detail. Even a perfect lens spreads a point of light into a small disc with a diameter of about 2.44 times the wavelength multiplied by the f-number. For green light of 0.55 micrometres at f/1.8 the disc is 2.4 micrometres across. Elements much smaller than this record the same disc in more pieces and gain little further detail. On a sensor 5.6 mm wide there is room for about 2,300 such discs side by side, while a frame 36 mm wide at the same f-number has room for about 15,000. A large number of elements in a small sensor may still be useful for the calculations described below, but it cannot be read as a statement of the detail recorded.",
+    "The second consequence concerns depth. A photograph made with a wide aperture shows its subject sharply against a blurred background. For a distant background, the diameter of the blur, measured on the scale of the subject, is approximately the diameter of the aperture itself.",
+    {
+     "eq": "b = A × (z₂ − z₁) / z₂",
+     "where": "b is the diameter of the blur measured in the plane of the subject, A the diameter of the aperture, z₁ the distance of the subject and z₂ that of the background"
+    },
+    "A 50 mm lens at f/2 has an aperture 25 mm across [4]. With the subject at 1 m and the background at 3 m, a point of light spreads over 25 × 2 / 3, or about 17 mm, on the scale of the subject, enough to dissolve detail behind a face. A telephone lens with an aperture of 2.4 mm gives 1.6 mm, and the background remains recognisable. The picture has the same exposure as the other and a different appearance.",
+    "These limits are often presented as defects to be overcome. The second is partly an advantage: great depth of field means that most telephone pictures are in focus. Whether a blurred background is more truthful or more beautiful is a convention, inherited from a period in which large apertures were needed in order to obtain enough light at all."
+   ]
+  },
+  {
+   "heading": "Many exposures as one measurement",
+   "blocks": [
+    "The principal remedy for the shortage of light is to combine a rapid series of exposures. If the camera and scene were perfectly still, one long exposure would be best. In the hand it would be blurred, so the software takes many short ones, aligns them, and averages. Google's Night Sight, introduced in 2018, uses up to 15 frames when the telephone is held and 6 when it is on a support, with single exposures as long as a third of a second or a full second respectively. It measures movement before the exposure and shortens the frames if the subject is moving. It was designed for light between 3 and 0.3 lux [2].",
+    "Division into frames has a price, since the electronic uncertainty is added once in every frame.",
+    {
+     "eq": "SNR = S / √(S + n σ²)",
+     "where": "SNR is the signal-to-noise ratio, S the total number of electrons collected from one part of the scene, n the number of frames and σ the read noise of each frame in electrons"
+    },
+    "Consider a deep shadow that yields 30 electrons in all, with a read noise of 2 electrons. A single long exposure gives 30 / √34, or 5.1. Fifteen short ones give 30 / √90, or 3.2. A single one of the short frames, which collects only 2 electrons, gives 2 / √6, or 0.8, and is almost unusable. The burst is thus a large improvement on the single short frame and still inferior to the long exposure that the unsteady hand does not permit.",
+    "When read noise dominates entirely, the comparison is harsher. If one long exposure is replaced by frames that are each a twelfth as long, 12 × 12, or 144, of them are needed to equal it in the shadows. Google's engineers gave this figure in explaining why they later mixed three long frames with twelve short ones in night mode, taking bright areas from the short frames and shadows from the long [3]. The software selects a sharp short frame as the reference and rejects those parts of the others that do not agree with it because something has moved.",
+    "The same technique deals with scenes of high contrast. A window behind a person may be hundreds of times brighter than the face. If the exposure is set for the face, the window exceeds the capacity of the sensor and its detail is lost beyond recovery. The software therefore underexposes every frame in order to protect the bright parts and relies on averaging to raise the dark ones out of the noise. In its original form the method merged between about 2 and 15 such frames according to conditions, and in the later one five short frames taken before the shutter is pressed are joined by a single long one taken after it [3]. The frames recorded before the button is pressed come from a store that the camera fills continuously while it is in use, so that the photograph begins, strictly speaking, before the decision to take it.",
+    "The epistemic status of such a picture is rather good. Every part of it derives from light that came from the scene within a few seconds. What the method gives up is the idea of a single instant. If a face moves during the burst, the finished picture may combine moments that did not coincide, although each was recorded. Photographers have long accepted an equivalent uncertainty in long exposures. The difference is that a blur shows openly that time has passed, while an aligned composite conceals it."
+   ]
+  },
+  {
+   "heading": "Inference and appearance: depth, colour and learned models",
+   "blocks": [
+    "Other operations add information that the exposure did not contain. The artificial background blur known as portrait mode is a clear example. The version described by Google in 2017 for a telephone with a single rear lens used two sources of evidence. The sensor's elements were divided in two so that each half looked through a different side of the lens, giving two views less than one millimetre apart, from which distance could be estimated for objects nearer than about a metre. Separately, a neural network, trained on nearly a million pictures of people, marked which parts of the image belonged to a person [4].",
+    "The first of these is measurement, though a delicate one. The second is recognition: the network marks a region as foreground because it resembles the people in its training pictures. The makers noted that it could fail with an unfamiliar combination, such as a person with a crocodile [4]. The blur is then calculated from the resulting map. The finished picture imitates the optics of a lens that was not present, and where the map is wrong, for instance around hair, it shows a scene that no lens would have given.",
+    "Colour is treated in a similar way. In very low light, conventional methods of finding a neutral white fail, and Night Sight used a model trained on photographs corrected by hand to propose a balance that people judged natural [2]. The result represents what a viewer would expect and not what the light was. This is reasonable, because human vision also discounts the colour of illumination, but it means that a preference has been built into the record.",
+    "A further issue is who makes the choices. In film photography the characteristics of the emulsion were chosen by the manufacturer, but the photographer selected the film, and a laboratory's decisions could be changed by asking for another print. In a telephone the processing is applied before the user sees anything, may change with a software update, and is described, if at all, in occasional publications such as those cited here. Many telephones can save the less processed data, but the default governs the great majority of pictures. Decisions about skin, sky and contrast made by a small number of companies thus shape the common visual record of a period in a way that has no close precedent, though the calibration of colour film offers an instructive partial one.",
+    "It is useful to place these operations on a scale. At one end are corrections based on known properties of the instrument, such as subtracting a fixed electronic offset. Next comes statistical combination of several measurements. Beyond that are estimates that depend on general assumptions, such as smoothness, and beyond these are details supplied because they were common in a collection of other pictures. No sharp boundary divides the scale. A useful question to ask at any point is whether a different scene could have produced the same output. When the answer is that the software would have drawn the same texture whatever was in front of the camera, the picture has ceased to be evidence of that texture."
+   ]
+  },
+  {
+   "heading": "Reconstruction in public: the black hole in M87",
+   "blocks": [
+    "Astronomy provides a case in which reconstruction cannot be avoided and has been argued in public. The Event Horizon Telescope collaboration announced on 10 April 2019 an image of the surroundings of the black hole at the centre of the galaxy M87, about 55 million light-years away and some 6.5 billion times as massive as the Sun [7]. The angular size of the object determines the size of instrument required.",
+    {
+     "eq": "θ ≈ λ / B",
+     "where": "θ is the finest angle resolved in radians, λ the wavelength and B the greatest distance between telescopes"
+    },
+    "At a wavelength of 1.3 mm and a separation of about 10,700 km, comparable with the diameter of the Earth, θ is 1.2 × 10⁻¹⁰ radians, or 25 millionths of a second of arc. General relativity predicts that light passing near a non-rotating black hole forms a ring with a diameter of about 10.4 G M / (c² D), where G is the gravitational constant, M the mass, c the speed of light and D the distance. For the values above this is about 40 microarcseconds. The instrument could therefore resolve the ring, but only just. The published diameter is 42 ± 3 microarcseconds, with a contrast of about ten to one between ring and centre [5].",
+    "Eight telescopes were combined, each recording about 350 terabytes a day [7]. At 100 million bits a second, one telescope's record for a single day would take 324 days to transmit, and so the disks were transported physically. The combination does not give a picture. Each pair of telescopes measures one component of the image's spatial pattern at a time, and eight telescopes form only 28 pairs, some of them nearly identical because two sites had two telescopes each. The rotation of the Earth supplies further samples, but most of the information that a complete aperture would collect is missing. Infinitely many images agree with the data, and a rule is needed to choose among them.",
+    "The collaboration's procedure was designed to reveal the influence of that rule. Four teams worked without communicating, using both the older CLEAN method and newer methods that seek the most plausible image consistent with the data. In a second stage the software was tested on artificial data generated from known pictures, in order to find settings that recovered the truth reliably. The diameter and the brighter southern side of the ring persisted across methods and across four nights of observation [6].",
+    "The comparison with theory also had consequences beyond the picture. Because the predicted diameter depends on the ratio of mass to distance, the measured ring yields a mass, given as 6.5 billion Suns with an uncertainty of about 0.7 billion [5]. The image is therefore better regarded as a visible summary of a measurement than as a view. The orange colour in which it is shown represents the intensity of radio waves that no eye could detect.",
+    "The result was nevertheless challenged. In 2022 Makoto Miyoshi, Yoshiaki Kato and Junichiro Makino published a different reconstruction from the public data. They reported a core with a jet and argued that the ring could be an artefact of a narrow field of view and of gaps in the sampling, since a similar ring appeared when the procedure was applied to a simulated point source [8]. The collaboration's interpretation remains the generally accepted one and is supported by the agreement between the ring's size and the predicted value. What matters here is that the dispute could take place. The data, the assumptions and the tests had been published, so that others could repeat the calculation and disagree with it on stated grounds."
+   ]
+  },
+  {
+   "heading": "Colour that no eye has seen",
+   "blocks": [
+    "The images from the James Webb Space Telescope raise a separate question, since they are often criticised as artificially coloured. The telescope observes infrared light, which has no colour for human beings. Its cameras record brightness through one filter at a time, and the near-infrared camera has 29 filters. A finished picture generally combines four or five exposures through different filters. The faintest values are raised by a mathematical function so that dim structures and bright ones are visible together, and visible colours are then assigned in order of wavelength, the shortest to blue and the longest to red [9].",
+    "The table compares this practice with others discussed in the chapter. The relevant distinction is not between images that have been processed and images that have not, because every image in the table has been processed. It is between assumptions that are stated and assumptions that the viewer has no means of discovering.",
+    {
+     "table": {
+      "caption": "Processing in five kinds of image and the source of what is seen [2, 4, 6, 9, 10]",
+      "head": [
+       "Image",
+       "What is measured",
+       "What is supplied by assumption or model",
+       "Can the viewer check?"
+      ],
+      "rows": [
+       [
+        "Burst exposure at night",
+        "Light in 6 to 15 frames",
+        "Alignment; colour balance learned from corrected photographs",
+        "Method published; individual result seldom explained"
+       ],
+       [
+        "Artificial background blur",
+        "One picture and slight parallax",
+        "Outline of the person; shape of the blur",
+        "Errors sometimes visible at edges"
+       ],
+       [
+        "Webb composite",
+        "Brightness in each of several infrared filters",
+        "Choice of visible colours; brightness curve",
+        "Filters and data available"
+       ],
+       [
+        "Event Horizon Telescope image",
+        "A sparse set of spatial components",
+        "Rule for choosing one image among many",
+        "Data, methods and tests published"
+       ],
+       [
+        "Generated picture",
+        "Nothing from the scene",
+        "The entire content, from training pictures and a text prompt",
+        "No, unless the origin is declared"
+       ]
+      ]
+     }
+    },
+    "Assigning colours by order of wavelength preserves a physical relation: regions that appear redder do emit relatively more of the longer wavelengths. Specialists also adjust balance, contrast and cropping for the sake of composition [9], and these choices influence the feelings of the viewer without altering the measurements. A map offers a fair comparison. No one supposes that the sea is a uniform pale blue, and a map is not dishonest, because its conventions are known. The remaining difficulty lies in circulation, since a picture travels faster than its caption."
+   ]
+  },
+  {
+   "heading": "Images without exposure",
+   "blocks": [
+    "Generative models complete the scale described above. The most widely used type, the diffusion model, was introduced in 2015 and greatly improved in 2020 [10]. During training, random noise is added to existing pictures by degrees until nothing else remains.",
+    {
+     "eq": "xₜ = √a × x₀ + √(1 − a) × ε",
+     "where": "x₀ is the original image, xₜ the image after t steps, ε random noise and a the fraction of the original variance that remains, falling from 1 towards 0 as t increases"
+    },
+    "A network learns to estimate the noise present at each stage. To make a new picture the process is run in the opposite direction, starting with pure noise and removing a little at every step. A description in words is converted to numbers that direct the removal, and many systems work on a compressed form of the picture to save computation [10]. The product is not a collage of stored photographs. It is a sample from an estimated distribution of what pictures are like.",
+    "Such an image may look exactly like a photograph and has no causal connection with the scene that it seems to show. It can therefore be excellent as illustration and has no value as evidence. The difficulty is that viewers cannot be relied upon to notice. In a study published in 2022 by Sophie Nightingale and Hany Farid, 315 people judged whether faces were real or synthetic and were right 48.2 percent of the time, no better than guessing. A group of 219 who had been taught what to look for and were told the answer after each trial reached 59 percent, and did not improve in the course of the session. A third group rated the synthetic faces slightly more trustworthy than the real ones, 4.82 against 4.48 on a scale of seven [11].",
+    "These results have limits. The faces were made by an earlier type of generator and had been selected to exclude obvious faults, and the observers were ordinary participants, not examiners with tools [11]. Neither limit gives much comfort, because later generators are generally better, and people who spread false pictures also select the best. The authors recommended that developers consider whether a system's risks exceed its benefits before releasing it, and that synthetic pictures carry robust watermarks [11].",
+    "The harm is not confined to pictures that are believed. Once it is widely known that any scene can be fabricated, a person shown in an authentic photograph can plausibly deny it. Commentators call this the liar's dividend, and it has been pointed out that even systems meant to certify pictures can serve it, since a genuine record can be stripped from a file before the file is denounced [12]. The evidential value of photography is thus reduced even where no fabrication has taken place."
+   ]
+  },
+  {
+   "heading": "Provenance, open disputes and possible futures",
+   "blocks": [
+    "If inspection of the image is insufficient, the alternative is a record of its history. The most developed system, known as Content Credentials, attaches to a file a list of statements about how it was made and changed. The list is bound to the content by a hash, a short number calculated from the file that changes if the file changes, and is signed with a digital certificate. Each later edit with cooperating software adds an entry and does not erase the previous one. Several camera makers have introduced models that sign pictures at the moment of capture [12].",
+    "The guarantee is narrower than its publicity sometimes suggests. A valid signature shows that a certain key signed a certain file. It does not show that the scene was unstaged, and a photograph of a screen showing a false picture can be signed like any other. The records are also easily lost. In a test of eight online platforms in 2025, none preserved the credentials of a video. The absence of a record therefore proves nothing, since most honest pictures lack one. In 2025 a fault in one Nikon model was found to allow a valid signature on an image containing unauthentic material, and the company suspended the service and revoked the certificates [12].",
+    "Critics raise political objections as well. Certificates depend on approved authorities and may cost money, so that established organisations could be trusted by default while independent witnesses are doubted. Records that identify a device or its owner may endanger a source in a repressive country [12]. Supporters reply that the use of the system is voluntary and that some reliable signal is better than none. Underlying the technical dispute is an old one about whether trust should be placed in the object, in the person who presents it, or in an institution that vouches for both.",
+    "Scholars also disagree about what to call the results. One position holds that a photograph is defined by its causal origin in light, so that a merged burst qualifies, a synthetic blur qualifies in part, and a generated scene does not qualify at all. A second holds that photography has always been a set of social practices, that film was itself designed to produce pleasing colour, and that the boundary has moved before. The positions are less opposed than they appear. The first describes what makes an image useful as evidence, while the second describes how images are used, and most uses are not evidential.",
+    "Statements about the future should be read as possibilities. It is likely, on present trends, that more of each picture will be estimated and less of it directly measured, and that signed records will become common in journalism and law before they are common among the public. It is possible that capture of three-dimensional scenes will replace the choice of a single viewpoint for some purposes. It is uncertain whether detection software can keep pace with generation, because any reliable detector can be used to train a better generator. Film may well persist as a deliberate choice, as other superseded materials have, for its appearance and for the physical original that it leaves behind.",
+    "What has not changed can be stated briefly. A camera still forms an image by admitting light through an opening, as a darkened room did more than two thousand years ago, and a sensitive surface still limits what can be recorded. For most of the history of photography those two facts were enough to connect a picture with the world. They are now only the beginning of a chain of calculation, and the connection has to be shown as well as assumed. The history of the medium suggests that this is less a new burden than an old one that had been forgotten."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Computational photography",
+   "def": "The use of digital calculation, often on several exposures, to produce an image that the optics alone could not record."
+  },
+  {
+   "term": "Read noise",
+   "def": "The uncertainty added by the electronics each time an image element is measured."
+  },
+  {
+   "term": "Parallax",
+   "def": "The change in the apparent position of an object when it is viewed from two different points."
+  },
+  {
+   "term": "Interferometry",
+   "def": "The combination of signals from separate telescopes to obtain the angular resolution of a much larger instrument."
+  },
+  {
+   "term": "Microarcsecond",
+   "def": "One millionth of a second of arc, a second being 1/3,600 of a degree."
+  },
+  {
+   "term": "Diffusion model",
+   "def": "A generative model that learns to remove random noise step by step and so can produce new images from noise."
+  },
+  {
+   "term": "Provenance record",
+   "def": "A documented account, here signed digitally, of how a file was made and altered."
+  },
+  {
+   "term": "Liar's dividend",
+   "def": "The advantage gained by a person who can dismiss authentic evidence as fabricated because fabrication is known to be easy."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why is a burst of 15 short frames slightly worse than one long exposure with the same total light?",
+   "a": "Read noise is added once for every frame",
+   "wrong": [
+    "Photons cannot be counted in short exposures",
+    "Short frames always lose colour",
+    "The lens becomes smaller for each frame"
+   ],
+   "why": "The term n σ² in the noise grows with the number of frames, while the signal is the same."
+  },
+  {
+   "q": "Why was a rule for choosing among images needed in the Event Horizon Telescope work?",
+   "a": "The telescopes sampled only part of the information, so many images agreed with the data",
+   "wrong": [
+    "The data had been lost during transport",
+    "Radio waves cannot be measured from the ground",
+    "Each telescope produced a complete but different picture"
+   ],
+   "why": "Eight telescopes give few pairs, leaving most spatial components unmeasured."
+  },
+  {
+   "q": "How accurately did untrained participants distinguish synthetic from real faces in the 2022 study?",
+   "a": "About 48 percent, no better than chance",
+   "wrong": [
+    "About 59 percent",
+    "About 75 percent",
+    "About 95 percent"
+   ],
+   "why": "The first group averaged 48.2 percent; the 59 percent figure belongs to the group given training and feedback."
+  },
+  {
+   "q": "What does a valid Content Credentials signature establish?",
+   "a": "That a particular key signed this file and that it has not changed outside the recorded process",
+   "wrong": [
+    "That the scene was not staged",
+    "That the caption is true",
+    "That the photographer owned the camera"
+   ],
+   "why": "The signature concerns the file and its recorded history, not the truth of what it shows."
+  }
+ ],
+ "discussion": [
+  "At what point on the scale from sensor correction to learned detail should a news organisation refuse a picture, and how could it know that the point had been passed?",
+  "Does the public dispute over the M87 image weaken or strengthen the case for trusting such images?",
+  "Would general adoption of signed provenance records protect independent witnesses or put them at a disadvantage?"
+ ],
+ "sources": [
+  {
+   "title": "Camera phone",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Camera_phone"
+  },
+  {
+   "title": "Night Sight: Seeing in the Dark on Pixel Phones",
+   "publisher": "Google Research",
+   "url": "https://research.google/blog/night-sight-seeing-in-the-dark-on-pixel-phones/"
+  },
+  {
+   "title": "HDR+ with Bracketing on Pixel Phones",
+   "publisher": "Google Research",
+   "url": "https://research.google/blog/hdr-with-bracketing-on-pixel-phones/"
+  },
+  {
+   "title": "Portrait mode on the Pixel 2 and Pixel 2 XL smartphones",
+   "publisher": "Google Research",
+   "url": "https://research.google/blog/portrait-mode-on-the-pixel-2-and-pixel-2-xl-smartphones/"
+  },
+  {
+   "title": "First M87 Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole (2019)",
+   "publisher": "Astrophysical Journal Letters, arXiv",
+   "url": "https://arxiv.org/abs/1906.11238"
+  },
+  {
+   "title": "First M87 Event Horizon Telescope Results. IV. Imaging the Central Supermassive Black Hole (2019)",
+   "publisher": "Astrophysical Journal Letters, arXiv",
+   "url": "https://arxiv.org/abs/1906.11241"
+  },
+  {
+   "title": "Astronomers Capture First Image of a Black Hole (eso1907)",
+   "publisher": "European Southern Observatory",
+   "url": "https://www.eso.org/public/news/eso1907/"
+  },
+  {
+   "title": "The jet and resolved features of the central supermassive black hole of M 87 observed with EHT, by Makoto Miyoshi and others (2022)",
+   "publisher": "Astrophysical Journal, arXiv",
+   "url": "https://arxiv.org/abs/2205.04623"
+  },
+  {
+   "title": "How Are Webb's Full-Color Images Made?",
+   "publisher": "NASA",
+   "url": "https://science.nasa.gov/mission/webb/science-overview/science-explainers/how-are-webbs-full-color-images-made/"
+  },
+  {
+   "title": "Diffusion model",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Diffusion_model"
+  },
+  {
+   "title": "AI-synthesized faces are indistinguishable from real faces and more trustworthy, by Sophie J. Nightingale and Hany Farid (2022)",
+   "publisher": "Proceedings of the National Academy of Sciences, PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8872790/"
+  },
+  {
+   "title": "Content Credentials",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Content_Credentials"
+  }
+ ]
+}
