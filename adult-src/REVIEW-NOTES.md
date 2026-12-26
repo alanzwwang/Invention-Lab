@@ -30,6 +30,10 @@ Reported by the writers. Nothing here has been confirmed yet.
 - steam-engine 07: "quarter of the coal" holds against common Newcomen engines, about half against Smeaton's best (see also chapter 20).
 - steam-engine 08: says Boulton and Watt took Jonathan Hornblower to court; the defendant was his brother Jabez, with Maberly (National Archives). "Roughly 496 engines" exceeds modern counts (449 or 479).
 - railways 04: a horse pulling "perhaps a couple of tons" on the tramroad; Wikipedia's Merthyr Tramroad gives one horse about five trams of at least 2 tons each. Leaves out the earlier run of 13 February 1804.
+- railways 05: Puffing Billy's price, 200 or 40 pounds.
+- railways 06: Robert Stephenson & Co partners leave out Michael Longridge; Locomotion called original (a 2023 study doubts any 1825 component survives); only one 1828 explosion killed its driver; cast-iron rails covered about a third of the line, not 4 miles.
+- railways 07: the 1831 account blames Sans Pareil's stop on its pump and melted plug, not a cracked cylinder; overweight by about 560-616 lb, not 300.
+- railways 08: Booth dates Rocket's Chat Moss crossing 1 January 1830, not 28 December 1829.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -87,3 +91,8 @@ Reported by the writers. Nothing here has been confirmed yet.
 - railways 02: horse-load, waggon-weight and slope figures are a labelled model; Merstham line falling towards Croydon is inferred.
 - railways 03: Cugnot's pension, vehicle weight and crash date differ by source; Selgin and Turner read as abstract only.
 - railways 04: Penydarren's 40 psi rests on 1858 recollections; engine home the same evening or next day (text says next day); other inputs are stated assumptions.
+- railways 05: name of Middleton's first engine; Wylam wheel dates.
+- railways 06: opening-day passenger numbers.
+- railways 07: Rocket's heating surface (118-138 sq ft).
+- railways 08: line cost (637,000 or 820,000 pounds); 3d transshipment cost is illustrative.
+- railways 05-08: fuel values in worked examples are assumed; Wikipedia pages read as summaries.
