@@ -1,0 +1,332 @@
+{
+ "n": 9,
+ "title": "Speech as Current: Electroacoustic Conversion and the Carbon Transmitter",
+ "when": "The science (1876 – 1880s inventions)",
+ "abstract": "A telephone needs two conversions, from sound to current and from current back to sound, and the early instruments performed them with very unequal success. This chapter asks why Bell's electromagnetic instrument remained a good receiver for a century but failed within two years as a transmitter, and why the remedy was a loose electrical contact made of carbon. The argument is that the decisive change was from generating a current to controlling one. A magneto transmitter can deliver no more power than the voice supplies; a variable resistance fed by a battery can deliver far more. Worked examples show the size of the effect, the role of the induction coil, and the price paid in distortion and noise. The history of the device, from the patents of Berliner and Edison through Hughes's experiments to White's sealed cell of 1892, is treated as cumulative design. The question of priority is examined last, because the courts, the engineers and the historians were not asking the same thing.",
+ "sections": [
+  {
+   "heading": "What has to be transmitted",
+   "blocks": [
+    "The problem of telephony can be stated in one sentence: two diaphragms must be connected in such a way that the second repeats the movements of the first. An American engineering manual written about 1910, the Cyclopedia of Telephony and Telegraphy, put the matter in those terms and then admitted at once that the art fell short at every stage. Many of the harmonics of the voice were lost, new ones were added by the apparatus, and much of the original volume never reappeared [1]. That candour is a useful starting point. The telephone succeeded commercially without ever being a faithful instrument, and its technical history is largely a history of deciding which infidelities could be tolerated.",
+    "Speech is a difficult signal. The vocal cords produce a tone with a fundamental frequency of roughly 90 to 155 hertz in a typical adult man and 165 to 255 hertz in a typical adult woman, accompanied by a long series of harmonics at whole-number multiples of that frequency [7]. The mouth and tongue strengthen some of these and weaken others, and it is this changing pattern, together with short bursts of noise for the consonants, that distinguishes one speech sound from another. A listener recognises a voice from its timbre, the property that separates two sounds of the same pitch and loudness, and timbre depends on the harmonics [1].",
+    "Two consequences follow. First, an apparatus that only switches a current on and off cannot carry speech properly, because a sequence of makes and breaks records when the pressure crosses some threshold and not how large it is. The current must follow the pressure continuously, which is what Bell meant by an undulatory current. Secondly, not every component is equally necessary. The band later standardised for telephone channels runs from about 300 to 3,400 hertz, and it excludes the fundamental of nearly every speaking voice [7]. For a speaker whose fundamental is 120 hertz, the components at 120 and 240 hertz are discarded, while those from the third harmonic at 360 hertz to the twenty-eighth at 3,360 hertz are kept. The ear reconstructs the missing pitch from the spacing of the 26 that remain, so the voice still sounds like a low voice.",
+    "This tolerance of the ear is the hidden condition of the whole enterprise. A device with a narrow and uneven response could still convey words. What it could not do without was power, since the receiver had to be driven hard enough to be heard above the noise of the line and the room. The early history of the transmitter is therefore mainly a search for power, and only secondarily for quality."
+   ]
+  },
+  {
+   "heading": "The electromagnetic receiver and its hidden bias",
+   "blocks": [
+    "Bell's commercial instrument of 1877 was the same at both ends of the line. A thin iron diaphragm stood close to the pole of a permanent magnet, and a coil of fine wire surrounded the pole. When the diaphragm moved, it altered the magnetic flux through the coil and induced an electromotive force; when a current arrived from the far end, it altered the pull of the magnet on the diaphragm. The device is reversible, and in the first arrangement one instrument served to speak into and to listen to [1].",
+    "As a receiver it was close to ideal. Its authors called it one of the most sensitive electrical detecting devices known, and noted that it had needed only slight improvement since its invention [1]. Part of the reason lies in the permanent magnet, whose function is easily misunderstood. It is not there merely to supply extra force. The pull of a magnet on a piece of iron across a small gap depends on the square of the flux density, not on the flux density itself [10].",
+    {
+     "eq": "F = B² A / (2 μ₀)",
+     "where": "F is the pull in newtons, B the flux density in the gap in teslas, A the area of the pole face in square metres, and μ₀ = 4π × 10⁻⁷ N/A² the permeability of free space"
+    },
+    "If the speech current alone produced the flux, the pull would be the same for positive and negative currents. A pure tone of 500 hertz would tug the diaphragm twice in each cycle and be heard as 1,000 hertz. Now let the permanent magnet provide a steady flux density B₀, and let the speech current add a small alternating part b. The square becomes B₀² + 2B₀b + b². The first term is a constant pull that merely bends the diaphragm slightly. The second is proportional to the signal and reproduces it. The third is the unwanted square, now very small by comparison.",
+    "A numerical case shows the scale. Suppose the alternating flux has a peak value of 2 per cent of the steady flux. In units of B₀², the useful term 2B₀b has an amplitude of 2 × 0.02 = 0.04. The square term b² is 0.0004 at its peak, and half of that, 0.0002, appears as a component at twice the frequency. The distortion is therefore 0.0002 / 0.04, or 0.5 per cent. The same small signal without a bias would have produced only the component of amplitude 0.0002. The steady magnet has thus made the receiver about 200 times as responsive in terms of force, and at the same time has made it nearly linear. The figures are illustrative, but the principle is general: a strong constant field turns a square-law device into a proportional one.",
+    "The magnetism did not have to be permanent. A battery in series with the line could supply a steady current and hence a steady flux, and Bell's original apparatus had worked in that way. In about 1909 several manufacturers returned to the idea, using the direct current already present on the line to magnetise the receiver and dispensing with the magnet altogether [1].",
+    "The mechanical design mattered as much as the magnetism. In the standard single-pole receiver the magnet was fixed to the hard-rubber case at the end farthest from the diaphragm. Rubber and steel expand at different rates, so the tiny gap changed with temperature, and a knock could alter it as well. The later bipolar form presented both poles of a horseshoe-shaped magnet to the diaphragm, which shortened the magnetic path through air, and it was clamped to the case close to the working gap [1]. These are unglamorous changes, but they converted a delicate instrument into one that could be hung on a hook by the public many times a day."
+   ]
+  },
+  {
+   "heading": "Why the same instrument failed as a transmitter",
+   "blocks": [
+    "The reversibility of the magneto telephone suggested that a good receiver should make a good transmitter. It did not. In the words of the same manual the device had become a \"most successful receiver and a most unsuccessful transmitter\" [1]. The authors thought the cause not finally established, but the energy account goes a long way towards explaining it. In a magneto circuit the speaker is the only source of energy. Everything else in the chain merely translates it from one form to another, and every translation loses some [1].",
+    "The amount available can be estimated. The intensity of a travelling sound wave is the square of its pressure divided by the characteristic impedance of air, which is about 410 pascal-seconds per metre at room temperature [8].",
+    {
+     "eq": "P = p² S / z₀",
+     "where": "P is the sound power in watts falling on a diaphragm of area S in square metres, p the root-mean-square sound pressure in pascals, and z₀ ≈ 410 Pa·s/m the characteristic impedance of air"
+    },
+    "Take a pressure of 1 pascal, which corresponds to 94 decibels and represents a firm voice close to the mouthpiece, and a diaphragm 5 centimetres across. The area is π × 0.025² = 0.00196 square metres. The power arriving is 1 × 0.00196 / 410, or about 4.8 microwatts. That is an upper limit of a simple kind, since a real diaphragm reflects part of the sound, the coil converts only a fraction of the motion into electrical power, and the line then dissipates most of what is sent into it. A magneto transmitter must begin with a few millionths of a watt and can only lose from there.",
+    "Contemporaries grasped this without being able to measure it well. Reliable instruments for telephone currents were a novelty even about 1910, and the lack of them was named as a principal cause of the difficulty of solving telephone problems [1]. What users noticed was simply that the instrument was faint. Once Western Union decided to enter the business in competition with the Bell interests, the weakness of the transmitter became the obvious point of attack. J. E. Kingsbury, whose history of 1915 remains one of the fullest accounts by an engineer of the period, observes that the very simplicity of the magneto telephone, which needed no battery, was a temptation to go on trying to improve it by inductive means [2].",
+    "The alternative had been stated in Bell's own patent. His specification describes undulations produced by varying the resistance of a circuit, with a conducting wire vibrating in mercury or another liquid as the example. He later testified that the passages on variable resistance were added at the very last moment before the document went to be engrossed, which would explain why no drawing shows the method. Elisha Gray's caveat of the same day described a rod moving in a liquid as well. A liquid transmitter was exhibited at Philadelphia in 1876 [2]. It established the principle, but a cup of acidulated water that evaporates, decomposes under the current and must be kept level was not a consumer product."
+   ]
+  },
+  {
+   "heading": "Controlling a current instead of making one",
+   "blocks": [
+    "The distinction that matters is between producing and controlling. The magneto transmitter is a small alternating-current generator. The variable-resistance transmitter is a rheostat, that is, an adjustable resistor, which regulates a direct current supplied by a battery [1]. The voice need do no more than move the control. The power in the outgoing signal comes from the chemical energy of the cell, and it can exceed the power in the sound that governs it. In modern terms the carbon transmitter is an amplifier. This was demonstrated in practice when a microphone, a battery and an earphone were placed in one circuit and the earphone was held near the microphone: the arrangement howled, which is possible only if the power gain around the loop is greater than one [3].",
+    "A rough estimate for a small signal can be made as follows. If a steady current I flows through a transmitter of average resistance R, and the voice changes the resistance by an amount r at its peak, the device behaves as a source of alternating voltage with peak value I r and internal resistance R. The greatest power it can deliver to a matched load is then:",
+    {
+     "eq": "P = (I r)² / (8 R)",
+     "where": "P is the available signal power in watts, I the direct current in amperes, r the peak change of resistance in ohms, and R the mean resistance of the transmitter in ohms"
+    },
+    "Assume a current of 50 milliamperes, a mean resistance of 50 ohms and a peak variation of 10 ohms. These are round values chosen for illustration, not measurements of a particular instrument. The peak voltage is 0.05 × 10 = 0.5 volt and the available power is 0.25 / 400 = 0.000625 watt, or 625 microwatts. Against the 4.8 microwatts of sound falling on the diaphragm in the earlier example, this is a gain of about 130 times, or 21 decibels. The price is paid by the battery, which supplies 0.05² × 50 = 0.125 watt continuously as heat in the transmitter alone, some 200 times the useful output.",
+    "The gain is not free of distortion. If the voltage is fixed and the resistance varies by a fraction x of its mean value, the current varies as 1/(1 + x sin ωt), which contains harmonics. To first approximation the second harmonic is x/2 of the fundamental, so a swing of 20 per cent in the resistance of the whole circuit produces about 10 per cent of second-harmonic distortion. For music this would be intolerable. For speech, in a band already cut to a few kilohertz, it was acceptable. Carbon transmitters also responded more strongly to loud sounds near at hand than to weak sounds at a distance, which favoured the speaker over the noise of the room [3]. A defect in one application was a merit in the other."
+   ]
+  },
+  {
+   "heading": "The induction coil",
+   "blocks": [
+    "Placing the transmitter directly in the line wasted much of its effect. The engineering manual gives a clear example, reproduced in the table. A granular transmitter may vary between 5 and 50 ohms. If it is in series with a line, a receiver and a battery that together have 1,000 ohms, the total changes only between 1,005 and 1,050 ohms. If it is placed instead in a local circuit with a fixed resistance of 5 ohms, the total changes between 10 and 55 ohms [1].",
+    {
+     "table": {
+      "caption": "Effect of circuit resistance on the current swing for a transmitter varying between 5 and 50 ohms. Resistances from [1]; currents calculated for an assumed 2-volt battery in both cases",
+      "head": [
+       "Quantity",
+       "Transmitter in the line",
+       "Transmitter in a local circuit"
+      ],
+      "rows": [
+       [
+        "Fixed resistance (ohms)",
+        "1,000",
+        "5"
+       ],
+       [
+        "Total resistance, least and greatest (ohms)",
+        "1,005 to 1,050",
+        "10 to 55"
+       ],
+       [
+        "Ratio of greatest to least current",
+        "1.045",
+        "5.5"
+       ],
+       [
+        "Current, greatest and least (milliamperes)",
+        "1.99 to 1.90",
+        "200 to 36"
+       ],
+       [
+        "Current swing (milliamperes)",
+        "0.085",
+        "164"
+       ]
+      ]
+     }
+    },
+    "The relative change is about 4.5 per cent in the first case and 450 per cent in the second, a hundredfold difference, and the absolute swing of current at equal voltage differs by a factor of nearly 2,000. The local circuit cannot be connected to the line directly without losing the advantage. The solution was a transformer, known in telephone work as an induction coil: two windings on an iron core, of which the primary carries the transmitter current and the secondary, with many more turns, is connected to the line. Only changes in the primary current induce anything in the secondary, so the steady battery current stays at home and an alternating voice current goes out [1].",
+    "The step-up in voltage served a second purpose. For a given power, a higher voltage means a smaller current, and the loss in a resistive line falls as the square of the current. Doubling the sending voltage cuts that loss to a quarter [1]. The principle is the one that later governed electric power transmission, applied here to milliwatts.",
+    "Kingsbury credits Edison with originality in applying the coil to the speaking telephone, while noting that a Dr Wright had used one with a Reis transmitter, for musical sounds, as reported in a book of 1866 [2]. Edison's patent specification of March 1878 shows how closely the coil and the transmitter were connected in his thinking. The carbon previously used with a diaphragm, he explains, had a resistance too great for the primary circuit of an induction coil. The new button of compressed lampblack was wanted precisely because its resistance was low [5]. Emile Berliner also held an early patent for the use of induction coils with the telephone, filed in October 1877 and issued in January 1878 [11]. The coil outlived every form of transmitter with which it was first associated.",
+    "It also brought a nuisance. In the standard common-battery set, in which the current came from the exchange, the speaker's own voice was reproduced strongly in the speaker's receiver. This was called side tone. The engineers' objection was not only that it annoyed people. A subscriber who hears a loud voice in the receiver assumes that they are shouting and speaks more softly, sometimes too softly to be heard at the other end [1]. The telephone circuit had to be designed around the behaviour of the talker as well as the properties of the wire."
+   ]
+  },
+  {
+   "heading": "From button to granules: the engineering of a loose contact",
+   "blocks": [
+    "Several forms of loose contact were tried in quick succession. Berliner deposited a caveat on 14 April 1877 and applied for a patent on 4 June for a transmitter in which a diaphragm rested against an electrode; in the trial instruments these were an iron plate and a steel ball. By Kingsbury's account the idea came from a chief operator in the Washington fire-alarm telegraph office, who told Berliner that a Morse key had to be pressed firmly to send a good current [2]. Edison, who had agreed on 22 March 1877 to assign his telegraph-line inventions to Western Union, filed an application on 27 April describing a diaphragm in contact with a disk of plumbago, or graphite [2, 4]. After trials with silk fibre coated in graphite he arrived in early 1878 at a solid button of lampblack, moulded under heavy pressure from soot made by burning light hydrocarbons, of which only the blackest portions were selected [2, 5].",
+    "The button was powerful and fragile. The instructions issued with it warned that a slight jar would put it out of adjustment and that it must be carried with great care [2]. The Bell company's answer came from Francis Blake, who had studied published accounts of Hughes's work and in 1878 designed a transmitter with a single contact between platinum and hard carbon, each mounted on its own spring so that the pair could follow the diaphragm together [2]. It was not as loud as Edison's but it was clearer and more robust. For years it was fitted to almost every telephone in the United States. Its limit was thermal. One contact point can carry only a small current before it overheats, and beyond that point it hums or squeals [1]. A single cell was the most it would bear, which made it excellent for a city and useless for long lines [2].",
+    "The way out was to provide many contacts in parallel. Transmitters with several carbon rods carried more current but rattled when spoken to loudly, and their mass blurred the articulation [1]. The lasting solution had been proposed in 1878 by the Reverend Henry Hunnings, a Yorkshire clergyman, who filled the space between a metal diaphragm and a brass disk with loose carbon powder about a sixteenth of an inch deep [2]. Thousands of small contacts shared the current, and none had appreciable inertia.",
+    "Hunnings's version suffered from packing: the grains settled into a compact mass and stopped responding. The causes were identified one by one. Moisture made the grains cohere, grains of mixed sizes nested together, and the settling of the mass could wedge the electrodes apart [1]. Anthony C. White of the Bell company dealt with these in a design patented on 1 November 1892. A heavy brass cup held the rear electrode rigidly, which gave the instrument its name, the solid back. A flexible mica washer sealed the cell while allowing the front electrode to move. The electrodes were made smaller than the cup, so that a ring of grains lay outside the direct path of the current and stayed cool, leaving room for the heated grains to expand into [2].",
+    "The materials were controlled to match. The granules were made from selected anthracite, roasted, crushed and screened to remove dust and leave a uniform size; the carbon electrodes were ground flat, polished and freed from chemical residues [1]. A report of 1895 cited by Kingsbury gives a sieve of 60 meshes to the inch [2]. What had begun as a laboratory curiosity had become a precision component in mass production. The same manual describes its successors from four other manufacturers, all of them variations on the sealed granular cell [1]. The type remained in general telephone use until the 1980s [3].",
+    {
+     "table": {
+      "caption": "Principal carbon and loose-contact transmitters, 1877 to 1892 [1, 2, 5]",
+      "head": [
+       "Transmitter",
+       "Date",
+       "Variable element",
+       "Main strength",
+       "Main weakness"
+      ],
+      "rows": [
+       [
+        "Berliner",
+        "Caveat 14 April 1877",
+        "Iron plate against a steel ball",
+        "First claim for a contact transmitter",
+        "Not a commercial instrument as filed"
+       ],
+       [
+        "Edison button",
+        "Application 7 March 1878",
+        "Solid button of compressed lampblack",
+        "Loud",
+        "Delicate, hard to adjust"
+       ],
+       [
+        "Blake",
+        "1878",
+        "Single contact, platinum on hard carbon",
+        "Clear and reliable",
+        "One cell only; overheats"
+       ],
+       [
+        "Hunnings",
+        "British patent 16 September 1878",
+        "Loose carbon powder",
+        "Large current, many contacts",
+        "Packing"
+       ],
+       [
+        "White solid back",
+        "Patent 1 November 1892",
+        "Screened granules in a sealed cell",
+        "Power, uniformity, long service",
+        "Must be spoken into directly"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "heading": "Evidence and debate: how it worked, and who invented it",
+   "blocks": [
+    "Two disputes ran through this history. The first was scientific. Edison believed that carbon itself became a better conductor under pressure, in the mass. David Edward Hughes, whose paper was communicated to the Royal Society on 8 May 1878, held that the effect occurred at the surfaces where conductors touched. He had made a working sound detector from three ordinary nails, one lying across the other two, and showed that the material mattered less than the lightness and the number of the contacts [2]. A reviewer of the time concluded that Edison's instrument was in reality a disguised form of Hughes's microphone [2]. The later evidence favoured Hughes: solid carbon was not found to lose resistance when compressed. Yet the manual still listed four rival theories, among them a change in contact area, a film of gas on the surface and minute arcs between grains, and remarked that a satisfactory theory was needed because none explained why carbon was so much better than other conductors [1]. A device used by millions of people was, on its makers' own admission, not fully understood.",
+    "The scientific question became a quarrel. Edison accused Hughes and William Preece, a British telegraph engineer who had helped Hughes with the paper, of piracy. Sir William Thomson, later Lord Kelvin, intervened with a public letter saying that Edison had been hurried into an injustice and ought to retract [2]. Kingsbury was more lenient. He pointed out that Edison's British provisional specification of 1877 already used the phrase \"intimacy of contact\", and that an incomplete report of Hughes's work had reached him [2].",
+    "The second dispute concerned property, and here the authorities contradict one another. Berliner's application was bought by the Bell company in 1878 but did not issue as a patent until 17 November 1891, more than fourteen years after filing. Since a patent then ran for seventeen years from the date of issue, the delay promised to extend control of the battery transmitter long beyond the expiry of Bell's own patents. The United States government sued in 1893 to cancel it. The trial court agreed, the appeal court reversed, and in May 1897 the Supreme Court held that the government could not annul a patent merely because the Patent Office might have judged wrongly, and that no corruption had been shown [6].",
+    "That judgment has often been misread. Herbert Casson's popular history of 1910 states that the Supreme Court had ruled Berliner, and not Edison, to be the original inventor of the transmitter [9]. The court decided nothing of the kind; it ruled on whether the government was entitled to bring the challenge. In 1901, in separate litigation, a federal appeal court declared Berliner's patent void and wrote that Edison had preceded Berliner in the transmission of speech [3, 11]. Kingsbury, writing in 1915 with the documents of both sides, nevertheless awarded Berliner priority for the contact transmitter, on the ground that his filing came before Edison's and nearly a year before Hughes's paper [2].",
+    "These verdicts are less inconsistent than they appear, because they answer different questions. Berliner has the earliest filed claim to a loose-contact telephone transmitter. Edison produced the first powerful carbon transmitter in commercial use and joined it to the induction coil. Hughes gave the best early account of the physical principle, named the microphone after an earlier usage of Charles Wheatstone's, and left it unpatented. Hunnings introduced granules, and White made them reliable. Reference works that credit Hughes with the invention, on the strength of demonstrations said to precede 1878, rest on a different kind of evidence from a patent file and should be read with that in mind [3]. No single name can carry the whole device. A priority contest is badly suited to an object that reached its final form through five or six distinct contributions in fifteen years."
+   ]
+  },
+  {
+   "heading": "Consequences",
+   "blocks": [
+    "The transmitter had effects out of proportion to its size. In the short term it was a weapon. The Edison instrument gave Western Union an audible advantage in the contest of 1878, and the arrival of the Blake transmitter restored the balance [2, 9]. The agents of the Bell company had been demanding \"a transmitter as good as Edison's\", in Casson's phrase, and the purchase of rights in both Berliner's and Blake's designs shows how quickly a young firm learned to acquire technology it had not invented [9].",
+    "In the longer term it set the range of the network. The engineering manual attributes to granular carbon a principal share in the spread of the industry, because it so greatly increased the distance over which speech could be carried [1]. It also determined where the batteries stood. A local battery at each telephone meant zinc cells that decayed even when idle and had to be replaced by a travelling workman. Supplying all transmitters from one large battery at the exchange removed that expense [1], and with it came the powered line that made simple signalling and, later, dialling possible.",
+    "The amplifying property was used directly as well. A receiver coupled mechanically to a carbon transmitter could take a faint signal and send on a stronger one. Herbert Shreeve of the Bell company had such a repeater working by 1904, and carbon amplifiers survived in hearing aids into the 1930s and beyond, although vacuum tubes gave higher gain with better quality [3]. The device that began as a mouthpiece was thus also a practical speech amplifier before the vacuum tube.",
+    "Even the etiquette of the telephone has a technical side. In a letter of 15 August 1877 to T. B. A. David, the head of a telegraph company in Pittsburgh, Edison proposed that no call bell would be needed because the word \"hello\" could be heard ten to twenty feet away [12]. The proposal assumed a line permanently open between two parties and a transmitter strong enough to attract attention across a room. The bell was retained and the word survived. Bell's preferred \"ahoy\" did not [12].",
+    "The lesson most often drawn from the carbon transmitter is that a crude component can dominate an industry if its faults lie where users do not notice them. It was noisy, narrow in frequency range and inherently distorting. It was also cheap, loud and tolerant of abuse, and it provided gain at the point where the signal was weakest, before the line had done its damage. Its commercial value also explains what followed. A device that decided which company could be heard was bound to become an object of litigation, and the ownership of the talking circuit, of which the transmitter was one part, was about to be tested in one of the longest patent campaigns of the nineteenth century."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Transducer",
+   "def": "A device that converts a signal from one form of energy to another, such as sound pressure to electric current."
+  },
+  {
+   "term": "Magneto transmitter",
+   "def": "A transmitter in which a moving iron diaphragm induces a voltage in a coil, so that all the signal energy comes from the speaker's voice."
+  },
+  {
+   "term": "Variable-resistance transmitter",
+   "def": "A transmitter in which sound changes the resistance of a circuit and so modulates a current supplied by a battery."
+  },
+  {
+   "term": "Loose contact",
+   "def": "A light touch between conductors whose electrical resistance changes strongly with small changes of pressure."
+  },
+  {
+   "term": "Induction coil",
+   "def": "A small transformer that separates the local battery circuit of a telephone from the line and raises the voltage of the speech signal."
+  },
+  {
+   "term": "Magnetic bias",
+   "def": "A steady magnetic field added to a signal field so that the resulting force varies in proportion to the signal."
+  },
+  {
+   "term": "Packing",
+   "def": "The settling of carbon granules into a compact mass that no longer responds to sound."
+  },
+  {
+   "term": "Side tone",
+   "def": "The reproduction of a speaker's own voice in the receiver of the telephone they are using."
+  },
+  {
+   "term": "Second-harmonic distortion",
+   "def": "The appearance in the output of a component at twice the frequency of the input, caused by a non-proportional response."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why can a carbon transmitter deliver more signal power than the sound that operates it?",
+   "a": "The voice only controls a current whose energy comes from a battery",
+   "wrong": [
+    "Carbon stores sound energy and releases it later",
+    "The diaphragm resonates and multiplies the acoustic power",
+    "The induction coil creates additional energy"
+   ],
+   "why": "The transmitter acts as a rheostat. The battery supplies the power, and the voice varies the flow. A transformer changes voltage and current but adds no energy."
+  },
+  {
+   "q": "What is the main function of the permanent magnet in a Bell receiver?",
+   "a": "To provide a steady flux that makes the pull on the diaphragm vary in proportion to the signal",
+   "wrong": [
+    "To prevent the speech current from flowing back to the exchange",
+    "To store energy for ringing the bell",
+    "To cancel the resistance of the coil"
+   ],
+   "why": "Magnetic pull depends on the square of the flux density. A strong steady flux makes the product term dominate, so the response is nearly linear and much larger."
+  },
+  {
+   "q": "With a transmitter varying between 5 and 50 ohms, why was a local circuit with an induction coil preferred to direct connection in a 1,000-ohm line?",
+   "a": "The same change in resistance is a far larger fraction of a small total resistance",
+   "wrong": [
+    "The line could not carry direct current",
+    "A local circuit removes the need for a battery",
+    "The coil lowers the frequency of the voice"
+   ],
+   "why": "In the line the total resistance varies by about 4.5 per cent; in a 5-ohm local circuit it varies by about 450 per cent."
+  },
+  {
+   "q": "What did the US Supreme Court decide in 1897 about the Berliner patent?",
+   "a": "That the government could not cancel it merely because the Patent Office might have erred",
+   "wrong": [
+    "That Berliner was the original inventor of the transmitter",
+    "That Edison had preceded Berliner in transmitting speech",
+    "That Hughes's publication had made it void"
+   ],
+   "why": "The case turned on the government's right to challenge an issued patent. The statement that Edison came first belongs to a separate appeal court judgment of 1901."
+  }
+ ],
+ "discussion": [
+  "Hughes gave the better explanation and Edison the more useful early instrument. Should credit for an invention follow understanding or performance?",
+  "The telephone band discards the fundamental frequency of most voices. What other technologies depend on knowing what human perception will not miss, and who decides what is acceptable?",
+  "Berliner's application waited more than fourteen years before it was granted. How should a patent system treat delays that benefit the applicant, whoever caused them?"
+ ],
+ "sources": [
+  {
+   "title": "Cyclopedia of Telephony and Telegraphy, Vol. 1 (1919 edition)",
+   "publisher": "American School of Correspondence, via Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/15617"
+  },
+  {
+   "title": "J. E. Kingsbury, The Telephone and Telephone Exchanges: Their Invention and Development (1915)",
+   "publisher": "Longmans, Green, via Internet Archive",
+   "url": "https://archive.org/details/telephonetelepho00kingrich"
+  },
+  {
+   "title": "Carbon microphone",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Carbon_microphone"
+  },
+  {
+   "title": "US Patent 474,230, Speaking Telegraph (T. A. Edison, filed 27 April 1877)",
+   "publisher": "Google Patents",
+   "url": "https://patents.google.com/patent/US474230"
+  },
+  {
+   "title": "US Patent 203,016, Improvement in Speaking Telephones (T. A. Edison, 30 April 1878)",
+   "publisher": "Google Patents",
+   "url": "https://patents.google.com/patent/US203016"
+  },
+  {
+   "title": "United States v. American Bell Telephone Co.",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/United_States_v._American_Bell_Telephone_Co."
+  },
+  {
+   "title": "Voice frequency",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Voice_frequency"
+  },
+  {
+   "title": "Sound intensity",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sound_intensity"
+  },
+  {
+   "title": "Herbert N. Casson, The History of the Telephone (1910)",
+   "publisher": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/819"
+  },
+  {
+   "title": "Electromagnet",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Electromagnet"
+  },
+  {
+   "title": "Emile Berliner",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Emile_Berliner"
+  },
+  {
+   "title": "Hello",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hello"
+  }
+ ]
+}

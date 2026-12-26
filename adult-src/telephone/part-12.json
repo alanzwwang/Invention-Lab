@@ -1,0 +1,366 @@
+{
+ "n": 12,
+ "title": "Automatic Switching: From the Stepping Switch to Tone Signalling",
+ "when": "1889 – 1960s",
+ "abstract": "Automatic switching transferred the work of connecting a call from an operator to a machine, and from the machine's owner partly to the caller. This chapter follows that transfer from the first patents of 1879 and Almon Strowger's application of 1889 to the introduction of tone dialling in 1963. It explains the stepping switch, the signalling code of the rotary dial, and the later idea of common control, in which a shared device stores the number before any connection is made. It then asks why the Bell System, which had seen working automatic exchanges by the 1890s, waited until 1919 to adopt them and needed almost sixty more years to finish. Recent economic research supplies much of the answer. Two further problems receive attention: the design of a numbering plan for a continent, and the choice of audible frequencies that a human voice would seldom imitate. The final sections weigh the evidence on what happened to the operators.",
+ "sections": [
+  {
+   "heading": "Before and after Strowger",
+   "blocks": [
+    "The wish to remove the operator is almost as old as the exchange. On 10 September 1879, less than two years after the opening at New Haven, the brothers M. D. and T. A. Connolly of Philadelphia and Thomas McTighe of Pittsburgh applied for a patent on an exchange whose operation would be \"completely automatic, rapid, and reliable\". It was granted in December as number 222,458 [2]. Their apparatus was adapted from the dial telegraph, in which a pointer at the receiving end was advanced one step for each electrical impulse. Several others proposed variations. None was suited to a large number of subscribers, and none entered general use [2].",
+    "The first system to be developed on a commercial scale began with Almon Brown Strowger, an undertaker of Kansas City. He applied on 12 March 1889 and received patent 447,918 on 10 March 1891 [2]. The usual story of his motive is that a rival undertaker's wife was a telephone operator and diverted his calls to her husband. It should be treated as a legend. The versions differ, they rest on newspaper articles printed from 1913 onwards, after his death, and a former manager of the local telephone company offered a duller cause, a metal sign that short-circuited his line when the wind blew [3]. What can be said is that he believed calls were being lost and blamed the operators.",
+    "Judged as engineering, the design in the patent was in one respect a step backwards. Connolly and McTighe had used a single line wire. Strowger required five, one for speech and four for the keys by which the caller controlled the distant switch [2]. To call number 315 the user pressed the first key three times, the second once and the third five times. The value of the patent lay in the switch itself. An arm on a shaft moved in two directions, along the axis of a cylinder and around it, so that a compact device could reach many contacts.",
+    "A company was formed in 1891, and on 3 November 1892 it opened an automatic exchange at La Porte, Indiana, with about 75 subscribers [3]. This was the first commercial exchange of the Strowger type. It was not quite the only automatic one. The official record of the Chicago exhibition of 1893 states that the American Bell company had also equipped a number of small towns with automatic exchanges, with as many as 45 subscribers [2]. Kingsbury, an industry insider who had no reason to favour an outsider, nevertheless concluded that it was Strowger and his associates who first tried to develop such a system for use on a large scale [2].",
+    "Much of that development was the work of others, among them Alexander Keith, whom Kingsbury names beside Strowger [2]. Strowger sold his patents to his associates in 1896 for 1,800 dollars, and his shares two years later for 10,000 [3]. He died in 1902. In 1916 the rights are reported to have been sold for 2.5 million dollars [3]. As with the telephone itself, the name attached to a system conceals a group of contributors and a long period of adjustment."
+   ]
+  },
+  {
+   "heading": "How a call finds its way step by step",
+   "blocks": [
+    "In its mature form the Strowger switch had ten rows of ten contacts. A magnet lifted the arm one row for each impulse of the first digit it received. The arm was then turned one contact for each impulse of the second. Two digits therefore selected one of a hundred lines. The digit zero was sent as ten impulses, because a digit with none could not be detected.",
+    "Larger exchanges were built by placing switches in sequence. In a selector, only the vertical movement is controlled by the caller. The switch then rotates by itself over the ten contacts of the chosen row until it finds a free path to the next stage. Each such stage uses one digit and multiplies the number of lines that can be reached by ten.",
+    {
+     "eq": "N = 100 × 10ˢ,  d = s + 2",
+     "where": "N is the greatest number of lines, s the number of selector stages before the final switch, and d the number of digits dialled; s = 2 gives 10,000 lines and four digits"
+    },
+    "This property was more important than any single mechanism. A design in which every subscriber's apparatus had to reach every other line directly would grow, like the multiple switchboard, with the square of the network. Building the path in stages avoids this. Selectors could also be shared. A subscriber uses a line for only a small part of the day, so there is no need to give each one a costly selector. A simple device called a line finder searched for the line that had just been lifted and attached it to an idle selector, at a cost of only a few relays for each line [3]. The number of selectors could then be calculated from the traffic, on the principles discussed in the previous chapter.",
+    "The method has a clear logic and a clear weakness. The digits are used as they arrive. The first impulse train moves the first switch, and in the pause that follows the switch must find its path before the next train begins. No part of the system ever holds the entire number. Consequently the digits must correspond directly to the physical arrangement of the exchange, and a call that meets a blocked path halfway cannot go back and try another. In a town with one exchange this hardly matters. In a city with many exchanges, joined by trunks of different sizes and lengths, it is a severe restriction."
+   ]
+  },
+  {
+   "heading": "The dial as a code",
+   "blocks": [
+    "The first subscribers had to tap keys the correct number of times and could easily lose count. A patent of 1896 described a rotating finger plate. The user pulled it round to a stop and released it, and a spring returned it to rest while it sent the right number of impulses [3]. Kingsbury observed that this was easier for the subscriber, since the order of movements followed naturally from the number [2]. Later instruments signalled by interrupting the current in the ordinary pair of wires, so that the additional conductors disappeared.",
+    "The dial is thus a device for converting a decimal digit into a train of interruptions, usually at ten a second. Its speed depends on the number called.",
+    {
+     "eq": "T = P / r + (d − 1) g",
+     "where": "T is the signalling time, P the total number of impulses (a zero counts as ten), r the rate of impulses per second, d the number of digits and g the pause between trains; the time taken to wind the dial forward is not separated out"
+    },
+    "A worked case shows the scale. The code 312 contains 3 + 1 + 2 = 6 impulses, and the code 907 contains 9 + 10 + 7 = 26. At ten impulses a second the trains last 0.6 and 2.6 seconds. If all digits are equally common, the average is 5.5 impulses, so a seven-digit number contains on average 38.5 and a ten-digit number 55. The trains alone then occupy 3.9 and 5.5 seconds. With a pause of 0.7 seconds between digits, which is assumed here for illustration, the totals become 8.1 and 11.8 seconds. For all this time equipment at the exchange is engaged and earns nothing.",
+    "In large cities subscribers also had to learn which exchange to call. New York would have needed seven figures for each number, which was thought too many for the public to remember. In 1917 William Blauvelt of the American Telephone and Telegraph Company arranged letters beside the figures on the dial, so that the opening letters of an exchange name could be used as digits [11]. The name was already known from manual service, and it could now be dialled. Historians of the company regard this simple code as one of the innovations that made automatic service practical in a metropolis [1]."
+   ]
+  },
+  {
+   "heading": "Common control: a machine that remembers the number",
+   "blocks": [
+    "Bell engineers preferred a different principle for the largest cities. Their panel system, first used in part at Newark, New Jersey, in 1915, separated receiving the number from making the connection [4]. The dialled digits were stored in a device called a sender. This translated the exchange code into instructions for the switches, directed them to the right positions, checked their movement and then released itself to serve another call. A small number of senders could therefore handle a large volume of traffic [4].",
+    "The switches themselves were quite unlike Strowger's. Tall frames held banks of 500 terminals, and vertical rods driven by motors carried brushes up the face of the bank. As a rod passed each terminal it returned a pulse to the sender, which counted them and stopped it at the required position [4]. In the stepping system the caller's dial drives the switch and the switch must keep up. Here the control apparatus asks the switch where it is.",
+    "At Newark operators still received the number by voice and entered it on keys. The change was in this sense semi-automatic. The Omaha exchanges completed in December 1921 were the first panel offices in which the subscriber dialled and machinery did the rest [4]. Because the code was translated and not used directly, engineers could alter the routes between exchanges without changing anyone's telephone number, and equipment could detect some of its own faults. The price was complexity, which only large offices could justify. Bell companies continued to install stepping switches in smaller places.",
+    "The arrangement in which shared control equipment sets up a call through a separate network of switches came to be called common control. It was carried further in the crossbar systems of the late 1930s and after, in which a call was completed by closing contacts in a grid. A toll crossbar installation at Philadelphia in 1943 could switch long-distance calls in and out of a metropolitan area and became a model for national service [6]. The later computer-controlled exchange has the same general structure. It would be wrong to call a panel sender a computer. But it stored data, translated a symbol into an action by reference to a table, and supervised the result, and engineers of 1952 were already describing such systems as endowed with \"a high degree of intelligence\" [6]."
+   ]
+  },
+  {
+   "heading": "Why adoption took so long",
+   "blocks": [
+    "If automatic exchanges worked in 1892, why did the Bell System open its first dial service, at Norfolk, Virginia, only in November 1919 [1]? The older answer is that a monopoly had no reason to hurry. Independent companies adopted the Strowger system from the 1890s, partly for its appeal as an attack on Bell, and promised to abolish the operator [2]. Bell engineers studied these installations in 1904 and remained unconvinced [1]. In 1910 John Carty, the company's chief engineer, told an international conference in Paris that automatic working was not suited to American requirements. He argued that the so-called automatic system obliged the subscriber to perform manual work, while a modern manual board already did much automatically [2].",
+    "James Feigenbaum and Daniel Gross have re-examined the question with company archives and a data set of local conversions taken from more than 26,000 newspaper pages [1]. Their account rests on scale and organisation. In a small exchange an operator is cheap and flexible. As a city grows, the number of possible connections rises with the square of the number of subscribers, calls pass through more hands, and operators must learn more exchange names and reach further. If manual cost contains a term of this sort and machinery replaces it with a large fixed cost, there is a critical size.",
+    {
+     "eq": "(a − a′) N² / 2 > k,  so  N* = √[2k / (a − a′)]",
+     "where": "a and a′ are the variable costs per possible connection with manual and automatic switching, k is the additional fixed cost of automation, N the number of subscribers and N* the size above which automation pays"
+    },
+    "The formula is a simplification of theirs, but it yields testable predictions. If the fixed cost falls to a quarter, the critical size falls by half. Large cities should convert first. They did. By 1940 mechanical service had reached 98 per cent of the 50 largest cities, 79 per cent of those ranked 51 to 100, 31 per cent of those ranked 101 to 500, and 7 per cent of the smaller ones in the study [1].",
+    {
+     "table": {
+      "caption": "The spread of dial service in the Bell System and in American cities [1]",
+      "head": [
+       "Measure",
+       "Value"
+      ],
+      "rows": [
+       [
+        "First Bell dial exchange",
+        "Norfolk, Virginia, 1919"
+       ],
+       [
+        "Share of Bell telephones on dial, 1930",
+        "32%"
+       ],
+       [
+        "Share of Bell telephones on dial, 1940",
+        "60%"
+       ],
+       [
+        "Fifty largest cities with some mechanical service, 1940",
+        "98%"
+       ],
+       [
+        "Cities ranked 51 to 100, 1940",
+        "79%"
+       ],
+       [
+        "Cities ranked 101 to 500, 1940",
+        "31%"
+       ],
+       [
+        "Last manual Bell exchange converted",
+        "Catalina Island, California, 1978"
+       ]
+      ]
+     }
+    },
+    "Company documents of the late 1910s gave three pressures: a sharp rise in operators' wages, difficulty in recruiting enough of them, and the complexity of manual service in large networks [1]. Labour conflict seems to have contributed too, since cities with unionised operators were about 10 per cent more likely to have been mechanised by 1940. The separate effect of strikes was of similar size but statistically weaker [1]. Against these stood the cost of changing an integrated system. Exchange buildings, accounts, directories, telephone numbers, wiring plans and the habits of millions of customers had all been designed around the operator. Each conversion took two or three years to prepare and a few minutes at midnight to perform [1].",
+    "The public did not uniformly welcome it. When dial instruments were installed in the offices of United States senators in 1930, the Senate passed a resolution demanding the return of manual telephones, and the financier J. P. Morgan had earlier refused to use the new system at all [1]. The objection has some logic. Automatic switching did not merely replace an operator with a machine. It transferred to the customer, without payment, the work of looking up a number and sending it correctly."
+   ]
+  },
+  {
+   "heading": "A number for every telephone on a continent",
+   "blocks": [
+    "Local dialling left long-distance service in the hands of operators. In the 1920s each city had designed its numbers for itself, and by 1952 directories contained numbers of three, four, five, six and seven characters [5]. Operators who dialled across several cities had to use a different code for each route. A nationwide system required what engineers called a destination code: one number for each telephone, valid from every starting point, whatever path the call might take [6].",
+    "The American Telephone and Telegraph Company published its plan in 1947. It divided the United States and Canada into 86 numbering areas [11]. Each received a three-digit code, and each of the 500 or so exchanges that an area might contain received another, followed by four digits for the subscriber. W. H. Nunn's paper of 1952 explains the reasoning [5]. Automatic equipment had to tell an area code from an exchange code at once. Since letters were printed only against the digits 2 to 9, no exchange code had a 0 or a 1 in either of its first two places. A 0 or 1 in the second place was therefore free to mark an area code.",
+    "The number of codes can be reconstructed. The first digit could be any of eight, 2 to 9. The second could be either of two and the third any of ten, which gives 8 × 2 × 10 = 160. Eight combinations ending in 11, such as 411, were kept for services, leaving 152. This is the number Nunn gives, and about 90 were assigned when he wrote [5]. A state or province with a single area received a middle 0. Those divided into several received a middle 1, so that an operator could see at a glance whether further information was needed [5].",
+    "It is often said that the densest regions were deliberately given the codes that were quickest to dial, such as 212 for New York, with five impulses. The pattern is real, and the saving would have been worth having. But Nunn's account of the design does not mention it. He emphasises instead the avoidance of confusion and the drawing of boundaries so that heavy traffic did not cross them. A cautious statement is that the assignment is consistent with an attempt to reduce dialling time, and that the main engineering paper gives other reasons for the form of the codes.",
+    "Customers first used the system in a trial at Englewood, New Jersey, which opened on 10 November 1951 with a call from the mayor to his counterpart at Alameda, California [11]. Its subscribers could reach about eleven million telephones in ten metropolitan areas. Those involved reported that over 95 per cent of the calls that could be dialled were dialled, with few wrong numbers [6]. Switching was only half the problem. An operator had also recorded the details for the bill. Direct dialling depended on machines that did this automatically, first by printing tickets, in California in 1944, and then by punching holes in tape, near Philadelphia in 1948 [6].",
+    "The plan was so successful that it exhausted itself. Exchange names were gradually given up from 1958 in favour of figures alone, which increased the supply of codes [11]. In 1995 the rule of the middle digit was abandoned and new area codes could take any form [11]. The rule had lasted nearly half a century as a compromise between the memory of people and the limitations of relays."
+   ]
+  },
+  {
+   "heading": "Signalling by voice frequencies",
+   "blocks": [
+    "Interruptions of a direct current travel only as far as the wire is continuous. They cannot pass through amplifiers or multiplexed long-distance channels without conversion, and they are slow. Tones within the range of speech go wherever speech can go. Operators and exchanges were using them between cities before customers did. The difficulty with giving them to the public was that the line also carries voices, and a voice may by accident produce the very tone that means a digit.",
+    "L. Schenker of Bell Laboratories described the solution in 1960 [7]. Each button would send two tones at once, one from a low group and one from a high group. A receiver would accept a signal only if it found exactly one of each, at similar strength, and little else. Speech was unlikely to pass this test, but sustained vowels were a danger, because a vowel consists of a fundamental tone and a series of exact multiples. The frequencies were accordingly chosen so that few pairs stood in the simple whole-number ratios that harmonics produce. Neighbouring tones in a group were set in the fixed ratio of 21 to 19 [7].",
+    {
+     "eq": "fₙ₊₁ = (21/19) fₙ ≈ 1.105 fₙ",
+     "where": "fₙ and fₙ₊₁ are adjacent frequencies in the same group; from 697 Hz the steps give 770, 851 and 941 Hz, against adopted values of 770, 852 and 941 Hz"
+    },
+    "The spacing was a compromise. Schenker assumed that a cheap oscillator in the telephone would be accurate to 1.5 per cent and the filters in the receiver to 0.5, so each tone needed a window of 2 per cent on either side, with an additional allowance for shifts introduced by long-distance equipment. Steps of about 10 per cent satisfied this with something to spare, and allowed eight tones to fit inside the band that every connection would transmit [7].",
+    {
+     "table": {
+      "caption": "Tone pairs of the push-button telephone, in hertz [12]",
+      "head": [
+       "Low tone",
+       "With 1209",
+       "With 1336",
+       "With 1477"
+      ],
+      "rows": [
+       [
+        "697",
+        "1",
+        "2",
+        "3"
+       ],
+       [
+        "770",
+        "4",
+        "5",
+        "6"
+       ],
+       [
+        "852",
+        "7",
+        "8",
+        "9"
+       ],
+       [
+        "941",
+        "*",
+        "0",
+        "#"
+       ]
+      ]
+     }
+    },
+    "The high group in the 1960 paper began at 1,094 Hz. The system as adopted moved up by one step and used 1,209, 1,336 and 1,477 Hz, with 1,633 Hz reserved for a fourth column of keys that ordinary telephones did not have [7, 12]. For the digit 5 the tones are 770 and 1,336 Hz, and their ratio of about 1.735 lies well away from 5:3, the nearest of the simple ratios that Schenker set out to avoid. A listener hears an unmusical chord, which is the intended result.",
+    "The arrangement of the buttons was also studied. R. L. Deininger reported tests of a series of layouts with groups of employees [8]. In one comparison of the five most promising, which included one shaped like a dial, there was no significant difference in speed or errors. The pattern of three rows of three with the zero below was chosen partly because it offered engineering advantages. With its buttons at two spacings, people took about 5.5 seconds to enter a number and made errors in 1.7 to 2.5 per cent of attempts [8]. The differences between individuals were much larger, from an average of less than three seconds for some people to more than twelve for others [8]. The familiar keypad is therefore a satisfactory choice among several, and not the unique result of an optimisation.",
+    "Commercial service began on 18 November 1963 [12]. The rotary dial remained in use for decades, because exchanges continued to accept its impulses. The longer-term importance of the tones lay in a feature that Schenker had stressed. They could be sent from end to end over an established call, to a machine as well as to an exchange [7]. The telephone had become, in a small way, a terminal for entering data."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: what became of the operators",
+   "blocks": [
+    "The effect on employment was debated while it was happening. In a bulletin of 1933 the Women's Bureau of the United States Department of Labor examined two cities in detail [9]. In one, a New England city of about 200,000 people, the whole system was converted at midnight on 14 July 1930.",
+    {
+     "table": {
+      "caption": "Operators employed in a New England city before and after conversion to dial [9]",
+      "head": [
+       "Date or outcome",
+       "Number"
+      ],
+      "rows": [
+       [
+        "Employed, January 1930",
+        "547"
+       ],
+       [
+        "Employed, June 1930",
+        "534"
+       ],
+       [
+        "Employed, January 1931",
+        "249"
+       ],
+       [
+        "Of the June staff: retained",
+        "260"
+       ],
+       [
+        "Transferred to other cities",
+        "131"
+       ],
+       [
+        "Resigned",
+        "27"
+       ],
+       [
+        "Laid off",
+        "116"
+       ]
+      ]
+     }
+    },
+    "Employment fell by 54 per cent in a year, calculated from the first and third rows. The company had prepared the change by hiring temporary staff and by not replacing those who left, and nearly all of those dismissed were temporary or occasional workers. The study can be read in two ways. The company avoided large dismissals of permanent employees with some care. It could do so because turnover was so high, and the loss appeared mainly as jobs that young women in later years would not be offered. The same bulletin noted that dial service was planned for fewer than 500 of some 6,000 exchanges, so its authors were describing the beginning of a process and not its end [9].",
+    "Feigenbaum and Gross followed that effect with census records. After a conversion the number of young women employed as operators in a city fell by between 50 and 80 per cent. Yet the overall employment of young women in the city did not decline, because office work and restaurant work grew enough to absorb the later cohorts [10]. The outcome was less favourable for those already in the job. Operators whose exchanges were converted were less likely to be working ten years later, and those who were had more often moved to lower-paid occupations [10]. The two findings are compatible. A labour market may adjust well while the particular people displaced in it do not.",
+    "Nor did the occupation quickly disappear. Dialling of local calls encouraged the use of the telephone, and long-distance calls, enquiries and assistance still required people. The Bell companies employed 131,000 operators in 1941 and 244,000 in 1952, at the very time when automatic long-distance switching was being introduced [6]. Company authors cited these figures to show that machinery did not destroy employment. The comparison is accurate, but it does not show how many operators would have been needed for the same traffic by manual methods. Company planners had expected mechanical switching to reduce the requirement by 70 to 80 per cent [1].",
+    "Historians also disagree about motive. One interpretation presents automation as a technical necessity, since manual exchanges in the largest cities were approaching a limit. Another treats it as a decision about control, taken in years of strikes and rising wages. The archival evidence contains both, sometimes in the same document. The statistical evidence gives greater weight to the size and complexity of markets, and a smaller but visible role to organised labour [1]. Motives inside a large firm may in any case have differed between the engineers who recommended a system, the financial officers who paid for it and the local managers who had to staff the switchboards. The dispute is a useful warning against single causes. A technology that had been available for a generation was adopted when costs, labour conditions, network size and organisational knowledge came into line, and then in one city at a time.",
+    "By the early 1960s a person in most American cities could reach another across the continent by turning a dial or pressing buttons. The switching problem of 1878 had been solved on a new scale. The result depended on a condition that this chapter has taken for granted: that a voice, having been switched on to a line several thousand kilometres long, would still be a voice when it reached the other end."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Step-by-step switch",
+   "def": "A switch moved directly by the impulses of the dialled digits, one step for each impulse."
+  },
+  {
+   "term": "Selector",
+   "def": "A switch that uses one digit to choose a group of paths and then searches for a free one."
+  },
+  {
+   "term": "Line finder",
+   "def": "A device that locates a calling line and connects it to shared switching equipment."
+  },
+  {
+   "term": "Common control",
+   "def": "A design in which shared equipment stores and interprets the number, sets up the connection and is then released."
+  },
+  {
+   "term": "Sender",
+   "def": "The part of a panel or similar system that stores the dialled digits and directs the switches."
+  },
+  {
+   "term": "Cutover",
+   "def": "The moment at which subscribers' lines are transferred from an old exchange to a new one."
+  },
+  {
+   "term": "Numbering plan",
+   "def": "The rules by which every telephone in a network is given a unique number."
+  },
+  {
+   "term": "Dual-tone multi-frequency (DTMF)",
+   "def": "Signalling in which each key sends one tone from a low group and one from a high group."
+  },
+  {
+   "term": "Talk-off",
+   "def": "The false operation of signalling equipment by speech or other sound on the line."
+  }
+ ],
+ "check": [
+  {
+   "q": "What is the main difference between a step-by-step exchange and one with common control?",
+   "a": "In the first the digits move the switches as they arrive; in the second they are stored before the connection is set up",
+   "wrong": [
+    "The first serves only business users and the second only homes",
+    "The first uses tones and the second uses impulses",
+    "The first needs operators for every call and the second does not"
+   ],
+   "why": "Storing the number lets shared equipment translate it and choose a route, so numbers need not match the physical layout."
+  },
+  {
+   "q": "Under the 1947 rules, how is the figure of 152 possible area codes obtained?",
+   "a": "8 × 2 × 10 = 160, less the eight codes ending in 11",
+   "wrong": [
+    "10 × 10 × 2 = 200, less 48 reserved for Canada",
+    "8 × 19, one set for each time zone",
+    "86 areas in use plus 66 kept for overseas"
+   ],
+   "why": "The first digit runs from 2 to 9, the second is 0 or 1, and the third is any digit. The codes of the form 211 to 911 were not used for areas."
+  },
+  {
+   "q": "Why were the push-button frequencies chosen to avoid simple whole-number ratios?",
+   "a": "Vowel sounds contain exact multiples of a fundamental tone and might otherwise be mistaken for digits",
+   "wrong": [
+    "Simple ratios are absorbed by copper wire",
+    "Listeners found simple ratios unpleasant",
+    "The dial had already used those ratios"
+   ],
+   "why": "Schenker's design reduced the chance that speech would imitate a valid pair and operate the receiver falsely."
+  },
+  {
+   "q": "What did Feigenbaum and Gross find about young women's employment after exchanges were converted to dial?",
+   "a": "Operator jobs fell sharply, but overall employment of later young women did not, while displaced operators often did worse",
+   "wrong": [
+    "All groups of women lost work permanently",
+    "Displaced operators moved mostly into better-paid jobs",
+    "The number of operators in converted cities was unchanged"
+   ],
+   "why": "Growth in other occupations absorbed new entrants, but existing operators were less likely to be working ten years later or were in lower-paid jobs."
+  }
+ ],
+ "discussion": [
+  "Automatic telephones transferred work from paid staff to customers. How should such unpaid work be counted when the benefits of automation are measured?",
+  "If later cohorts are no worse off but the people displaced are, has a change been managed well? What would a fair policy have required?",
+  "The numbering plan shaped daily habits for half a century. What present technical standards may prove as lasting, and who takes part in setting them?"
+ ],
+ "sources": [
+  {
+   "title": "J. Feigenbaum and D. P. Gross, Organizational Frictions and Increasing Returns to Automation: Lessons from AT&T in the Twentieth Century",
+   "publisher": "National Bureau of Economic Research conference paper (2022)",
+   "url": "https://conference.nber.org/conf_papers/f173264/f173264.pdf"
+  },
+  {
+   "title": "J. E. Kingsbury, The Telephone and Telephone Exchanges: Their Invention and Development (1915)",
+   "publisher": "Longmans, Green, via Internet Archive",
+   "url": "https://archive.org/details/telephonetelepho00kingrich"
+  },
+  {
+   "title": "Strowger switch",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Strowger_switch"
+  },
+  {
+   "title": "Panel switch",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Panel_switch"
+  },
+  {
+   "title": "W. H. Nunn, Nationwide Numbering Plan",
+   "publisher": "Bell System Technical Journal 31 (1952), via Internet Archive",
+   "url": "https://archive.org/details/bstj31-5-851"
+  },
+  {
+   "title": "A. B. Clark and H. S. Osborne, Automatic Switching for Nationwide Telephone Service",
+   "publisher": "Bell System Technical Journal 31 (1952), via Internet Archive",
+   "url": "https://archive.org/details/bstj31-5-823"
+  },
+  {
+   "title": "L. Schenker, Pushbutton Calling with a Two-Group Voice-Frequency Code",
+   "publisher": "Bell System Technical Journal 39 (1960), via Internet Archive",
+   "url": "https://archive.org/details/bstj39-1-235"
+  },
+  {
+   "title": "R. L. Deininger, Human Factors Engineering Studies of the Design and Use of Pushbutton Telephone Sets",
+   "publisher": "Bell System Technical Journal 39 (1960), via Internet Archive",
+   "url": "https://archive.org/details/bstj39-4-995"
+  },
+  {
+   "title": "The Change from Manual to Dial Operation in the Telephone Industry, Women's Bureau Bulletin 110 (1933)",
+   "publisher": "US Department of Labor, via FRASER, Federal Reserve Bank of St. Louis",
+   "url": "https://fraser.stlouisfed.org/title/change-manual-dial-operation-telephone-industry-6601/fulltext"
+  },
+  {
+   "title": "J. Feigenbaum and D. P. Gross, Automation and the Future of Young Workers: Evidence from Telephone Operation in the Early 20th Century",
+   "publisher": "National Bureau of Economic Research conference paper (2021)",
+   "url": "https://conference.nber.org/conf_papers/f152892.pdf"
+  },
+  {
+   "title": "North American Numbering Plan",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/North_American_Numbering_Plan"
+  },
+  {
+   "title": "Dual-tone multi-frequency signaling",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dual-tone_multi-frequency_signaling"
+  }
+ ]
+}

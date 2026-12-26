@@ -53,6 +53,9 @@ Reported by the writers. Nothing here has been confirmed yet.
 - electricity 11: household electron drift is about 0.02-0.5 mm/s, not 1 mm/s; "up to 2,500 hours" before Phoebus is disputed.
 - electricity 12: Pearl Street's district was about one-sixth of a square mile (Howell and Schroeder), not one; Edison's biographers date Appleton 15 August, not 30 September.
 - telephone 17: says each of a city's two carriers started with 666 channels; that was the total for both, about 333 each (832 later, 416 each).
+- telephone 10: Western Union's 20% was of instrument royalties, not all "telephone rental income"; the 1888 dissenters gave no view beyond Drawbaugh.
+- telephone 11: Kingsbury (1915) says New Haven's first board had no cords and lasted about two months; dates Lexington's common battery to December 1893, not 1894; describes Friedrichsberg (1877) as a telephone link, with Berlin's exchange opening in 1881.
+- telephone 12: Bell's first dial service was Norfolk, Virginia, November 1919; Omaha (1921) was the first full panel office.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -152,3 +155,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - telephone 18: MoU signatory counts conflict (flagged); SMS, M-Pesa and GSM totals rest on Wikipedia; Japan's 2001 3G launch is not in the cited sources.
 - telephone 19: Skype and Iridium figures rest on Wikipedia; 2026 items will date; path loss and Doppler are the writer's calculations: recompute.
 - telephone 20: cable capacities rest on Wikipedia; 33% annual growth assumes 64 kbit/s per channel; the 1990s date for near-limit codes is uncited.
+- telephone 09: power example uses illustrative inputs.
+- telephone 10: Garland's share, the Wilber details and the wording of the 1901 Berliner ruling rest on Wikipedia.
+- telephone 11: Erlang's career dates have no citation; three operators per section is an assumption.
+- telephone 12: 0.7 s dialling pause is an assumption; Strowger's sale prices rest on Wikipedia.

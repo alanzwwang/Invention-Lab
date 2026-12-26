@@ -1,0 +1,423 @@
+{
+ "n": 11,
+ "title": "The Manual Exchange: Switching, Traffic and the Labour of Operators",
+ "when": "1878 – 1920s",
+ "abstract": "A telephone network without switching would need a separate wire for every pair of users. This chapter examines how the central exchange removed that burden from the wires and placed it on a building, a switchboard and a workforce. It traces the development of the manual board from the improvised apparatus of 1878 to the multiple switchboard and the common battery, and introduces the traffic theory that explains why a large group of circuits is more efficient than a small one. It then turns to the operators, whose work was timed and standardised to an unusual degree. Two official inquiries, one Canadian and one American, supply figures for calls per hour, pay, hours of duty and the reasons for refusing applicants. The chapter closes with the American operators who served in France in 1918, the shared lines and pay stations that widened access, and the debate over how the occupation should be judged. The exchange emerges as a machine composed partly of people.",
+ "sections": [
+  {
+   "heading": "The arithmetic of connection",
+   "blocks": [
+    "The first telephones were sold or leased in pairs, for use on a private line between two fixed points. The arrangement works for a factory and its office. It fails as soon as many people wish to be able to reach many others, because the number of possible pairs rises much faster than the number of people.",
+    {
+     "eq": "L = n(n − 1) / 2",
+     "where": "L is the number of separate lines needed to join every pair of n telephones directly; n = 21 gives 210 lines, n = 1,000 gives 499,500"
+    },
+    "If each telephone is joined instead to one central point, n telephones need only n lines. For a thousand subscribers the saving is a factor of about 500, and it grows in proportion to the size of the network. The connections have not disappeared. They have been moved into a single room, where they can be made for a few minutes, by joining two short conductors, and then released. This is the whole principle of the exchange. A modern study of the Bell System points out that 45,000 subscribers have more than a billion possible pairings, so the task of making any one of them on demand is formidable even when the outdoor wires are few [7].",
+    "The idea was older than the telephone. In 1851 Francois Dumont described a telegraph system in which subscribers in a city would be connected through a central station, and telegraph companies later ran district services that joined the premises of customers to a central office for calling messengers or raising alarms [1]. The people who built the first telephone exchanges often came from that background and used its fittings. What they had to invent was the operating method for a service in which the customer, not a trained telegraphist, was at the end of the line, and expected to speak to any other customer at once.",
+    "The vocabulary that followed is still useful. A textbook written about 1910 distinguishes subscriber lines, which run from the exchange to individual users, from trunk lines, which join one switchboard or office to another, and toll lines, which join different towns [3]. The distinction matters because the first kind is dedicated to one customer and idle for most of the day, whereas the second is shared by all and can be kept busy. Much of the economics of telephony lies in the difference between the two."
+   ]
+  },
+  {
+   "heading": "New Haven and the first boards",
+   "blocks": [
+    "On 28 January 1878 the District Telephone Company of New Haven, Connecticut, opened a service to the public in a rented shopfront. Its founder, George Coy, had seen Bell lecture in the city in the previous year and had obtained a franchise. There were 21 subscribers, paying 1.50 dollars a month [2]. This is usually called the first commercial telephone exchange, and the qualification is important. Telephones had already been connected through central points on an experimental or private basis, including a Boston burglar-alarm business in 1877, and the claim for New Haven is that it offered a regular exchange service for a fee to the public.",
+    "The board was assembled from what could be bought locally, including carriage bolts, and handles from the lids of teapots [2]. It bore little resemblance to the familiar image of an operator with a cord in each hand. John Kingsbury, who collected the testimony of the pioneers for his history of 1915, records that it had no cords at all. Connections were made by turning lever switches, and calls were announced by drop indicators, small shutters released by an electromagnet. It was in use for only about two months before it was replaced by a board with dials [1]. A similar dial board opened at Meriden, in the same state, on 1 February. It served eight subscribers and could keep four of them in conversation at a time [1].",
+    "A printed list of 50 subscribers was issued at New Haven on 21 February 1878, which is commonly described as the first telephone directory [2]. It gave names and no numbers. While a town had a few dozen telephones the operator was expected to know them all, and callers asked for people. Numbers became necessary when the memory of one person was no longer enough, and when temporary staff who did not know the town had to take over the board.",
+    "These early boards shared a serious defect. An operator had no signal that a conversation had finished, and had to listen in on the line from time to time to find out. A board used at Chicago from August 1878 was, in Kingsbury's account, the first with an indicator that fell when the subscriber rang off [1]. The detail seems small, but it bears on both efficiency and privacy. A line that is wrongly thought to be busy is out of service, and an operator who must listen cannot help hearing. Signals that report the state of the line to the operator, without requiring attention to the conversation, were a main object of switchboard design for the next twenty years."
+   ]
+  },
+  {
+   "heading": "The multiple switchboard and the common battery",
+   "blocks": [
+    "A call on a developed manual board passed through a fixed sequence. A signal showed that a line required attention. The operator inserted the plug of an answering cord in the jack, or socket, of that line, moved a key to connect a telephone set worn on the head, and asked for the number. The matching calling cord was then tested against the jack of the line wanted, and inserted if the line was free. The key was moved to send ringing current. When both parties had finished, signals associated with the cords showed that the connection could be taken down [3]. Each plug carried two or three separate contacts, so that a single movement completed the speaking circuit and operated the signals [3].",
+    "One operator could manage this for a limited number of lines. In the 1880s the usual load was about 25 lines and seldom more than 50 [1]. When a town had several hundred subscribers there had to be several operators, and the person who answered a call might find that the line wanted ended on a board at the other side of the room. The first solutions used messengers, shouted instructions, or transfer lines between boards, with two operators involved in every such call. All were slow and prone to error.",
+    "The better answer is credited to Leroy Firman of Chicago, who devised it early in 1879 and received a patent on 17 January 1882 [1]. Every line was given a jack on every section of the switchboard. An operator still answered only the calls of an assigned group, but could complete them to any subscriber within arm's reach. This created a new problem, since a line that looked idle at one section might be in use at another. Firman's first scheme had an attendant hang targets on a separate dummy board to show which lines were engaged. Charles Scribner soon replaced this with an electrical test, in which touching the plug to the jack of a busy line produced a click in the operator's receiver [1]. Kingsbury considered the multiple board the most powerful influence on the development of the telephone after the instrument itself [1].",
+    "It had a cost that grew faster than the network. If the number of lines doubles, the number of operators roughly doubles, and so does the number of sections. Each section must carry a jack for every line. The number of jacks therefore rises roughly as the square of the number of lines.",
+    {
+     "eq": "J ≈ N × N / (a × p) = N² / (a p)",
+     "where": "J is the number of multiple jacks, N the number of lines, a the lines answered by each operator and p the operators at each section; with a = 100 and p = 3, N = 2,000 gives about 13,300 jacks and N = 8,000 about 213,000"
+    },
+    "The figures assume a hundred lines per operator, which is close to the 80 to 110 found at the main Toronto exchange in 1907 [5], and three operators at a section, which is an assumption for illustration. Four times as many subscribers require sixteen times as many jacks. There is also a physical limit, because every jack must lie within reach of a seated or standing person. Large cities were therefore divided into several exchanges, joined by trunks. An A operator answered the caller and passed the request to a B operator at the distant office, who completed it [3]. Growth thus brought not only more calls but more complicated ones, and historians of the Bell System regard this as the main technical pressure towards mechanical switching [7].",
+    "The second major change concerned power. In the original magneto system each subscriber had local batteries for the transmitter and a hand-cranked generator for signalling. In a common-battery exchange both were replaced by one large battery at the central office. Lifting the receiver closed the circuit and lit a lamp in front of the operator, and hanging up gave the signal to disconnect [3]. Hammond Hayes patented such a system in 1892. It was put into service at Lexington, Massachusetts, in December 1893, according to a report made to a company committee in 1895 [1]. Subscribers' sets became cheaper and needed fewer visits, and the operators received clear signals without any deliberate action by the caller."
+   ]
+  },
+  {
+   "heading": "How many circuits? The beginnings of traffic theory",
+   "blocks": [
+    "Trunks and operators are shared, so an exchange must decide how many to provide. If it supplies enough for the greatest conceivable demand, most will stand idle. If it supplies only enough for the average, callers will often be refused, because calls arrive irregularly. The question is statistical, and the first satisfactory answers came from Agner Krarup Erlang, a mathematician who joined the Copenhagen Telephone Company in 1908 and published his formulas for loss and waiting in 1917.",
+    "The unit now named after him expresses traffic as the average number of calls in progress. Sixty calls in an hour, each lasting two minutes, amount to two erlangs [12]. Suppose that calls arrive at random, and that a caller who finds every circuit engaged gives up. The proportion of calls lost is then given by what is called the Erlang B formula [12].",
+    {
+     "eq": "B(0) = 1;  B(m) = E·B(m − 1) / (m + E·B(m − 1))",
+     "where": "E is the offered traffic in erlangs, m the number of circuits, and B(m) the probability that a call finds all m engaged; the formula is applied step by step from m = 1 upwards"
+    },
+    "Take two erlangs offered to a small group of trunks. With one circuit the loss is 2/(1 + 2), or 0.667. With two it is 1.333/(2 + 1.333), or 0.400. Continuing, three circuits give 0.211, four 0.095, five 0.037, six 0.012 and seven 0.003. To keep the loss below one call in a hundred, seven circuits must be provided to carry an average of two conversations. Each is occupied for only 28 per cent of the busy hour. The same calculation for larger groups gives a very different result.",
+    {
+     "table": {
+      "caption": "Circuits needed to keep losses below 1 per cent, calculated from the Erlang B formula [12]",
+      "head": [
+       "Offered traffic (erlangs)",
+       "Circuits needed",
+       "Calls lost",
+       "Average use of each circuit"
+      ],
+      "rows": [
+       [
+        "2",
+        "7",
+        "0.3%",
+        "28%"
+       ],
+       [
+        "5",
+        "11",
+        "0.8%",
+        "45%"
+       ],
+       [
+        "10",
+        "18",
+        "0.7%",
+        "55%"
+       ],
+       [
+        "20",
+        "30",
+        "0.8%",
+        "66%"
+       ],
+       [
+        "40",
+        "53",
+        "0.8%",
+        "75%"
+       ],
+       [
+        "80",
+        "96",
+        "0.9%",
+        "83%"
+       ]
+      ]
+     }
+    },
+    "Large groups are more efficient because random peaks in one part of the demand tend to coincide with troughs in another. This is a real economy of scale, and it partly offset the growing cost of the switchboards. The same reasoning applies to operators. A pool of a hundred can be kept busier than ten pools of ten while giving the same speed of answer. It follows that an efficient large exchange leaves its workers with less rest between calls. What an engineer calls high occupancy is, from the chair at the switchboard, the absence of a pause.",
+    "Companies did not need the theory to discover this. American exchanges regularly made peg counts, tallies of the calls handled at each position in each hour, and used them to draw a curve of traffic through the day and to arrange shifts so that the number of operators followed it [4]. Demand had a sharp peak in the morning and a second in the afternoon. The practice of splitting an operator's day into two parts, with several unpaid hours between, was a direct result of the shape of that curve [4]."
+   ]
+  },
+  {
+   "heading": "From boys to women",
+   "blocks": [
+    "Many of the first operators were teenage boys, whom the telegraph business had long employed as messengers. They acquired a reputation for rudeness and pranks. On 1 September 1878 Emma Nutt began work for the telephone dispatch company in Boston and is generally recognised as the first woman to be a telephone operator [8]. Within a generation the job was regarded as naturally female. By 1910 almost all operators in the United States were women [6].",
+    "The usual explanation, that customers preferred a woman's voice and manner, is true so far as it goes but incomplete. Women were paid between a half and a quarter of a man's wage [8]. They could be recruited in large numbers from schools, at an age when few other respectable occupations were open to them. Managers also gave operational reasons. At a conference of switchboard engineers in 1887 one reported that women had been substituted for men or boys at night in five of his exchanges, with excellent results, because the offices handled fire alarms and the women were \"wider awake, more attentive\" [1]. The main difficulty was getting them home at that hour.",
+    "By 1920 telephone operators made up about 2 per cent of all women at work in the United States, and about 4 per cent of the nearly three million young, white, American-born women who were employed [6]. For that group it was one of the most common first jobs. Some companies ran schools. A Chicago company reported in 1887 that its school had received about 350 applicants in two years, of whom about 85 were found competent [1].",
+    "Selection was strict and by no means only a matter of skill. A federal investigation, published in 1910, printed the record of one large city in which 2,229 of 6,152 applicants, or 36 per cent, had been refused.",
+    {
+     "table": {
+      "caption": "Selected reasons for refusing applicants in one large American city, before 1910 [4]",
+      "head": [
+       "Reason recorded",
+       "Number"
+      ],
+      "rows": [
+       [
+        "Too small",
+        "544"
+       ],
+       [
+        "Education",
+        "519"
+       ],
+       [
+        "Too young",
+        "436"
+       ],
+       [
+        "Appearance",
+        "169"
+       ],
+       [
+        "Sight",
+        "151"
+       ],
+       [
+        "Accent",
+        "90"
+       ],
+       [
+        "Voice",
+        "82"
+       ],
+       [
+        "Too old",
+        "53"
+       ],
+       [
+        "Jewish, refused to work holidays",
+        "11"
+       ],
+       [
+        "Coloured (the report's term)",
+        "7"
+       ],
+       [
+        "All reasons, including those not listed",
+        "2,229"
+       ]
+      ]
+     }
+    },
+    "The most frequent reason was physical. A woman under five feet tall could not reach the top rows of a multiple switchboard, so the geometry of the equipment decided who could be hired [4]. Other entries record social judgements about speech and appearance. The small number of Black applicants listed should not be taken as a sign that exclusion was rare. It more probably shows that few applied where they knew they would be refused. The historian Venus Green has shown that the Bell companies admitted Black women to the switchboards in large numbers only decades later, when new equipment was already removing the jobs [11]."
+   ]
+  },
+  {
+   "heading": "The measured working day",
+   "blocks": [
+    "Few occupations of the time were measured so closely. A lamp recorded that a customer was waiting, a supervisor walked behind the chairs, and an observer could listen on any position without being noticed. The evidence of what this meant in practice comes mainly from two inquiries.",
+    "The first followed a strike at Toronto. In 1903 the Bell Telephone Company of Canada had changed its operators there from an eight-hour day to five hours of continuous duty. In January 1907 it announced a return to eight, at monthly wages that were higher but amounted to less for each hour worked [5]. The operators stopped work on 31 January. The company brought in more than a hundred from other cities. The strike lasted about three and a half days, and ended when the government appointed a Royal Commission under the Deputy Minister of Labour, William Lyon Mackenzie King, later Prime Minister [5].",
+    "The company's own records for a single day show what the short, intense shift had required [5].",
+    {
+     "table": {
+      "caption": "Average calls answered per operator in each hour, 10 December 1906 [5]",
+      "head": [
+       "Hour",
+       "Montreal (long day)",
+       "Toronto (five-hour shift)"
+      ],
+      "rows": [
+       [
+        "8 to 9",
+        "86",
+        "112"
+       ],
+       [
+        "9 to 10",
+        "160",
+        "223"
+       ],
+       [
+        "10 to 11",
+        "198",
+        "252"
+       ],
+       [
+        "11 to 12",
+        "178",
+        "231"
+       ],
+       [
+        "12 to 1",
+        "170",
+        "206"
+       ],
+       [
+        "1 to 2",
+        "152",
+        "202"
+       ],
+       [
+        "2 to 3",
+        "164",
+        "231"
+       ],
+       [
+        "3 to 4",
+        "181",
+        "223"
+       ],
+       [
+        "4 to 5",
+        "174",
+        "246"
+       ],
+       [
+        "5 to 6",
+        "146",
+        "253"
+       ],
+       [
+        "Ten hours",
+        "1,609",
+        "2,179"
+       ]
+      ]
+     }
+    },
+    "The Toronto total is 35 per cent higher. At the busiest hour, 253 calls, an operator had an average of 3,600/253, or 14.2 seconds, for each. At the peak in Montreal, 198 calls, the figure was 18.2 seconds. An engineer from the American parent company calculated that operating cost 1.21 dollars per thousand calls in Toronto and 1.87 in Montreal. He also found that the service was worse. The average time to answer was longer, and more callers waited over ten seconds [5]. The commission drew the conclusion that the breaking point of the operator had proved to be a breaking point in the service as well.",
+    "Twenty-six physicians gave opinions on health, and many operators described their own experience. The commission condemned five hours of unbroken work as likely to be \"absolutely detrimental to the health of the operators\". It thought that even the compromise reached during the hearings, seven hours with breaks, was too long, and recommended six [5]. It also heard of electric shocks received on long-distance lines. Its recommendations were not law. The commission is best read as an early instance of a state examining the pace of work, and not only its length and pay.",
+    "The American report of 1910 used similar methods on a larger scale. Company experts told its investigators that 225 calls an hour, one every 16 seconds, was the \"breaking point of efficiency\", beyond which service suffered. The report listed exchanges in which the average for all operators passed that level, sometimes for several hours [4]. The average wage of 16,258 Bell operators was 30.91 dollars a month. It ranged from 18.21 in one group of small towns to 36.96 in New York [4]. The average length of service was about three years [4], and a Toronto manager gave the same figure. Asked whether operators were worn out by the time they had earned a rise, he replied: \"Not worn out, ready to get married\" [5]. Doctors who had appeared before the commission were less confident."
+   ]
+  },
+  {
+   "heading": "Collective action and war service",
+   "blocks": [
+    "High turnover, strict supervision and youth might be expected to prevent organisation, and for a time they did. By the second decade of the century this was changing. A local union of operators was formed in Boston in 1912, and there were more than 160 such branches in the country by 1921 [7]. In April 1919 operators led by Julia O'Connor struck against New England Telephone, at a time when the wires were under government control. After five days the Postmaster General agreed to negotiation, and the operators gained higher pay and recognition of their right to bargain [8]. A second strike in 1923 failed [8].",
+    "The United States Army had meanwhile discovered how much skill the work contained. In France in 1917 soldiers without experience handled the boards badly, and few spoke French. On 8 November General John Pershing asked for women who were already trained and fluent in both languages. More than 7,000 applied and about 450 were accepted for training [9]. The first group, under Grace Banker, crossed in March 1918, and more than 220 served overseas in the Signal Corps, some of them at headquarters close to the front during the autumn offensives. The number of calls handled had tripled by July [9].",
+    "The women wore uniforms, were subject to military discipline and had taken an oath. When they came home the Army told them that they had been civilian employees under contract, and that they were not entitled to discharge papers, bonuses or medical care as veterans. At least 24 bills to correct this were introduced in Congress over fifty years. Recognition came by an Act of November 1977, when only a small number were still alive [9]. The case is a clear example of how a formal classification can outweigh the actual conditions of service. It also contradicts the view, convenient to employers, that the work could be done by anybody after a short lesson."
+   ]
+  },
+  {
+   "heading": "Shared lines and public telephones",
+   "blocks": [
+    "An individual line was beyond the means of many households, and a line to a farm might need miles of wire for a few calls a day. Kingsbury observes that managers were troubled from the start by the fact that a line stood idle for much longer than it was in use, and party lines were the obvious response [1]. Several subscribers were joined to one circuit. Speech was easy to arrange, but signalling was not. In the simplest system every bell on the line rang for every call, and a code of long and short rings showed whose it was. More complicated systems used currents of different polarity or frequency so that only the wanted bell would respond [3].",
+    "Nothing in the simple system prevented others from listening, and a long conversation excluded everyone else. Engineers designed lock-out devices to secure privacy, but the additional apparatus reduced the saving that was the reason for sharing [3]. The non-selective party line remained mainly a rural arrangement, suited to districts where a line for each household would have been prohibitively expensive [3]. Its users treated it as a common resource governed by custom, in contrast to the private service that the companies advertised in cities.",
+    "The other route to wider access was payment by the call. Attended public stations, where a clerk took the fee, existed by 1880. In 1889 a coin-operated telephone based on the ideas of William Gray was installed in a bank at Hartford, Connecticut. The caller paid at the end, when the operator asked for the money, and a patent of 1891 describes a device that sounded a signal for each coin so that the operator could hear the payment [10]. A telephone that demanded the coin before the call appeared in Chicago in 1898 [10]. In both forms the machine depended on the operator, who served as cashier as well as switch."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: what kind of work was it?",
+   "blocks": [
+    "The operator's job has been described in opposite terms. Company publicity presented it as clean, respectable and a form of public service. The inquiries of 1907 and 1910 presented it as exhausting. Each source has its limits. The Toronto commission was called because of a dispute and naturally heard from those with grievances, although it also examined managers and used the company's own counts. Medical witnesses spoke of nervous strain in the language of their day, partly on the assumption that women's health mattered chiefly for future motherhood, and they had no controlled comparison with other trades [5]. The figures for calls per hour are more secure than the diagnoses built upon them.",
+    "A second question is whether the work was skilled. Employers had an interest in saying that it could be learned in weeks, and high turnover fitted that belief, with as many as 40 per cent leaving in a year [6]. The Chicago school's low pass rate and the Army's experience in France point the other way. Much depends on definition. Operators had little formal training, but they exercised rapid judgement, memory and tact under time pressure. Classifying such abilities as natural to women, and not as skills, helped to justify the wage.",
+    "A third concerns causation. It is tempting to say that the telephone gave women new independence, or that it confined them to a new kind of subordination. The economic evidence supports a more limited statement. It created a very large number of entry-level jobs for young women of a particular background at a time when few alternatives existed, and by the 1920s operators made up about half the employees of the country's largest employer [6]. What individuals did with that opportunity varied. Most left within a few years. Some became supervisors, trade union leaders or private exchange operators in business firms.",
+    "The manual exchange also shows how a technical system can hide its labour. To the customer, the telephone was an instrument that produced a connection when one asked. In reality every call required several human decisions, made in about fifteen seconds, by a person whom the customer never saw. The companies understood the cost of this very well. By 1917 Bell engineers had concluded, on grounds of wages, scarcity of staff and the growing complexity of city traffic, that machines should take over the task [7]. The means of doing so had been patented more than a quarter of a century earlier, by somebody outside the industry."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Exchange (central office)",
+   "def": "The place where subscribers' lines end and can be connected to one another on demand."
+  },
+  {
+   "term": "Trunk",
+   "def": "A shared circuit between two switchboards or exchanges, used by many subscribers in turn."
+  },
+  {
+   "term": "Drop indicator",
+   "def": "A small shutter released by an electromagnet to show the operator which line is calling."
+  },
+  {
+   "term": "Multiple switchboard",
+   "def": "A board on which every line has a jack at every section, so that any operator can complete a call to any subscriber."
+  },
+  {
+   "term": "Busy test",
+   "def": "A check, usually a click heard when a plug touches a jack, that shows whether a line is already in use elsewhere."
+  },
+  {
+   "term": "Common battery",
+   "def": "A system in which one battery at the exchange supplies current for speaking and signalling to all subscribers."
+  },
+  {
+   "term": "Erlang",
+   "def": "A unit of telephone traffic equal to one circuit in continuous use, or an average of one call in progress."
+  },
+  {
+   "term": "Peg count",
+   "def": "A tally of the calls handled at each switchboard position in each hour."
+  },
+  {
+   "term": "Party line",
+   "def": "A line shared by two or more subscribers."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why did the number of jacks on a multiple switchboard rise roughly as the square of the number of lines?",
+   "a": "Every line needed a jack on every section, and the number of sections grew with the number of lines",
+   "wrong": [
+    "Every pair of subscribers needed a permanent cord between them",
+    "Each subscriber was given a new number on each call",
+    "Trunks to other towns had to be duplicated for each operator"
+   ],
+   "why": "Both factors, the jacks on each section and the number of sections, grow in proportion to the lines, so their product grows as the square."
+  },
+  {
+   "q": "With losses held below 1 per cent, why is each circuit busier in a large group than in a small one?",
+   "a": "Random peaks and troughs in demand partly cancel when more traffic is pooled",
+   "wrong": [
+    "Calls on large groups are always shorter",
+    "Callers in large cities are more willing to wait",
+    "Large groups use a stronger battery"
+   ],
+   "why": "The Erlang B formula shows average use rising from 28 per cent for 7 circuits to 83 per cent for 96 at a similar rate of loss."
+  },
+  {
+   "q": "What did the comparison of Toronto and Montreal in 1906 show?",
+   "a": "Toronto operators handled about 35 per cent more calls per hour, at lower cost but with poorer service",
+   "wrong": [
+    "Montreal operators worked faster and answered sooner",
+    "The two cities had equal loads but different wages",
+    "Toronto's shorter shift reduced the calls handled per hour"
+   ],
+   "why": "The company's own counts gave 2,179 calls against 1,609 over ten hours, and its consultant found slower answers in Toronto."
+  },
+  {
+   "q": "On what ground did the US Army refuse veterans' status to its telephone operators after the First World War?",
+   "a": "It classed them as civilians employed under contract",
+   "wrong": [
+    "They had served only inside the United States",
+    "They had refused to take an oath",
+    "They had been employed by the French army"
+   ],
+   "why": "They had taken an oath, worn uniform and served in France, but were treated as contract employees until an Act of November 1977."
+  }
+ ],
+ "discussion": [
+  "When a system makes a worker's pace fully measurable, who should decide what counts as a reasonable load, and on what evidence?",
+  "Is the ability to stay calm and courteous under time pressure a skill that ought to be paid for, or a quality that may be expected of any employee?",
+  "A shared line lowers the price of access but reduces privacy. Which present-day communication services offer a similar exchange, and are the terms clear to their users?"
+ ],
+ "sources": [
+  {
+   "title": "J. E. Kingsbury, The Telephone and Telephone Exchanges: Their Invention and Development (1915)",
+   "publisher": "Longmans, Green, via Internet Archive",
+   "url": "https://archive.org/details/telephonetelepho00kingrich"
+  },
+  {
+   "title": "The First Commercial Telephone Exchange",
+   "publisher": "Connecticut History, CT Humanities",
+   "url": "https://connecticuthistory.org/the-first-commercial-telephone-exchange-today-in-history/"
+  },
+  {
+   "title": "Cyclopedia of Telephony and Telegraphy, Vol. 1 (1919 edition)",
+   "publisher": "American School of Correspondence, via Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/15617"
+  },
+  {
+   "title": "Investigation of Telephone Companies (US Bureau of Labor, Senate document, 1910)",
+   "publisher": "Government Printing Office, via Internet Archive",
+   "url": "https://archive.org/details/cu31924002355257"
+  },
+  {
+   "title": "Report of the Royal Commission on a Dispute Respecting Hours of Employment between the Bell Telephone Company of Canada and Operators at Toronto (1907)",
+   "publisher": "Department of Labour, Canada, via Internet Archive",
+   "url": "https://archive.org/details/reportofroyalcom00canarich"
+  },
+  {
+   "title": "J. Feigenbaum and D. P. Gross, Automation and the Future of Young Workers: Evidence from Telephone Operation in the Early 20th Century",
+   "publisher": "National Bureau of Economic Research conference paper (2021)",
+   "url": "https://conference.nber.org/conf_papers/f152892.pdf"
+  },
+  {
+   "title": "J. Feigenbaum and D. P. Gross, Organizational Frictions and Increasing Returns to Automation: Lessons from AT&T in the Twentieth Century",
+   "publisher": "National Bureau of Economic Research conference paper (2022)",
+   "url": "https://conference.nber.org/conf_papers/f173264/f173264.pdf"
+  },
+  {
+   "title": "Switchboard operator",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Switchboard_operator"
+  },
+  {
+   "title": "Hello Girls",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hello_Girls"
+  },
+  {
+   "title": "Payphone",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Payphone"
+  },
+  {
+   "title": "Hold the Line (on the history of telephone operators)",
+   "publisher": "JSTOR Daily",
+   "url": "https://daily.jstor.org/hold-the-line/"
+  },
+  {
+   "title": "Erlang (unit)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Erlang_(unit)"
+  }
+ ]
+}
