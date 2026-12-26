@@ -13,6 +13,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - telescope 01: says Tycho was about five times as accurate as Wilhelm of Hesse; arXiv 2103.03034 finds Kassel about twice as accurate once a 6 arcminute offset is removed. Also treats 1 arcminute as a hard limit; Tycho's best instruments averaged about 35 arcseconds.
 - telescope 03 (and its outline): calls 2 October 1608 the oldest telescope record; a Zeeland letter of 25 September 1608 is earlier.
 - telescope 11: Yerkes floor-collapse story not confirmed by the writer.
+- printing-press 12: sack of Mainz dated to the night of 28 October 1462; the Gutenberg Museum gives 29 October.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -40,3 +41,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - telescope 10: Nelson's exact words.
 - telescope 11: secondary-spectrum figure is uncited; Amalthea 1892 or 1893.
 - telescope 12: uncited: Huggins's 1868 Sirius shift, Maury's luminosity criterion, Slipher's fast camera. Sources differ on whether Payne removed or qualified her hydrogen conclusion. Becker read only as a chapter summary.
+- printing-press 09: sources disagree on the carbon content of Gutenberg's ink.
+- printing-press 10: paper/vellum copy counts vary; De Vinne's 40 where the total needs 140 (inferred, same as chapter 08).
+- printing-press 11: composing rates are labelled assumptions.
+- printing-press 12: Sweynheym and Pannartz 11,475 or 12,475 volumes; town counts and total copies vary; Dondi's 18 ducats = 1,240 soldi does not match her own rate (2,232).

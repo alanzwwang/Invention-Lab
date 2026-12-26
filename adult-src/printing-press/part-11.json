@@ -1,0 +1,373 @@
+{
+  "n": 11,
+  "title": "The Economics and Organisation of the Hand-Press Printing House",
+  "when": "about 1455 – 1800",
+  "abstract": "The wooden hand press remained the standard means of making books for about three and a half centuries. This chapter asks how a printing house built around it actually worked: how text became lines, lines became formes, and formes became sheets, and how these unequal processes were kept in step. It draws on Joseph Moxon's manual of 1683-84, on business archives and on the physical evidence of books, and it develops simple models of imposition, press output and unit cost. The models show that composition dominated the labour cost of short runs, that one press needed several compositors to feed it, and that beyond a moderate edition size longer runs brought diminishing savings. The final sections examine workplace custom and the debate opened by D. F. McKenzie, whose study of the Cambridge accounts showed that real production was concurrent, irregular and far less tidy than bibliographers had supposed.",
+  "sections": [
+    {
+      "heading": "Three Kinds of Evidence",
+      "blocks": [
+        "Knowledge of the early printing house rests on three bodies of evidence, each with a characteristic bias. The first is the technical manual. Joseph Moxon's Mechanick Exercises, published in 1683-84, was the first manual for printers in English [4]. It describes tools and gestures in extraordinary detail. Yet it is a book of precept, written by a man with strong opinions and particular interests. David McKitterick has noted that it is far from comprehensive, obsessive on some subjects and nearly silent on others, and that Moxon has had to serve as commentator on shops that worked a century before his time [4].",
+        "The second is the business archive. The records of Cambridge University Press for 1696 to 1712 include minutes, annual balances and detailed weekly records, and are described as unequalled for any British printing house before the nineteenth century [4]. In Antwerp the accounts of Christophe Plantin's firm record a far larger enterprise. Archives show what was paid for and when, but they survive mainly for exceptional institutions, and most small shops left nothing.",
+        "The third is the printed book. Type wears, breaks and reappears; spelling habits change from page to page; copies of one edition differ. From such signs bibliographers reconstruct the sequence of work. The method can reach shops that left no papers, but it depends on assumptions about how printers behaved. Much of the modern history of the subject has consisted of testing those assumptions against the other two kinds of evidence.",
+        "These sources agree on the main sequence. Copy was marked up and measured, set in type, made into pages, arranged in a forme, proofed, corrected, printed on one side of the paper, printed on the other, and dried, while the type was cleaned and distributed for use again. The interest lies in the relations between the stages. They took different amounts of time, needed different skills and used up different kinds of capital, and a profitable shop was one that kept them from waiting for each other."
+      ]
+    },
+    {
+      "heading": "Composition: Case, Stick and Forme",
+      "blocks": [
+        "Moxon's compositor worked at a pair of cases, each about 33 inches long and 16 and a half inches wide. The upper case was divided into 98 equal boxes. The lower case was divided into boxes of four sizes, and the largest were placed nearest to the hand, because English copy ran more on some letters than on others [1]. This was a piece of deliberate ergonomic design. Modern counts of English text give e about 12.7 per cent of letters, t 9.1, a 8.2, o 7.5, i 7.0 and n 6.7 [12]. These six account for 51 per cent, so that more than half of all reaches for a letter could be directed to a small central area.",
+        "The same frequencies governed the purchase of type. A fount had to be cast in proportion to use, and the proportions changed with the language and the subject. In 10,000 letters of average English there are about 1,270 of e but only 7 or 8 of z [12]. A text full of proper names could exhaust the capitals while thousands of other sorts lay idle. Moxon records the usual expedient, which was to insert another letter of the same thickness upside down as a conspicuous placeholder until the right sort became available [2]. Type was therefore not a homogeneous stock. The effective size of a fount was set by whichever letter ran out first.",
+        "Composition proceeded by memory and touch. The compositor read as many words as he could hold in mind, commonly five or six, then picked the letters one by one into a stick held in the left hand, with a space after each word. When the line was nearly full he justified it, that is, he altered the spaces until it filled the measure firmly. Moxon allowed up to three spaces between words, condemned wider gaps, which workmen called pigeon-holes, and was equally critical of lines set so tightly that only a thin space parted the words [2]. Justification was a mechanical necessity before it was a matter of taste. A loose line would let letters drop from the forme when it was lifted, and one that was too tight would keep its neighbours from being held.",
+        "When a forme had been printed and rinsed, the type went back to the case. Moxon describes the compositor lifting several lines at once on a thin strip of wood, reading a few words, and dropping each letter into its box as the hand passed over it [2]. Distribution was much quicker than composition, but it was not idle time: it was the process that turned finished work into raw material for the next page. Its errors were delayed. A letter dropped into the wrong box reappeared as a misprint in some later line, possibly in another book, which is why a carelessly distributed case was a cost to everyone who used it afterwards.",
+        "Pages were tied, placed on a flat stone, surrounded with wooden spacing material and wedged in an iron frame. Errors were then corrected in the metal. The compositor lifted a faulty letter with a pointed bodkin and inserted the right one. If the two were equally wide the line was undisturbed. If they differed he had to change a space, and if a word had been omitted he might have to move material from line to line, a process called overrunning [2]. De Vinne's commentary points out that proofs were not taken before the type had been imposed, so that all correction had to be done at the stone [2]. The cost of an error thus rose with the amount of type it displaced, and it gave authors good reason to deliver clean copy.",
+        "Reading was separate work. In Moxon's scheme the corrector sat in a small room next to the composing room while an assistant read the copy aloud. He followed the proof, marking wrong letters, omissions, repetitions, transpositions and faulty punctuation with signs in the margin [2]. Moxon wanted this person to command a dozen languages. De Vinne doubted that any permanent employee had half those accomplishments, and thought that the chief value of learned correctors lay in preparing the copy and comparing earlier editions before setting began [2]. The distinction is still useful. Catching the compositor's mistakes and establishing a good text are different tasks, and a shop could be diligent in the first while neglecting the second."
+      ]
+    },
+    {
+      "heading": "Imposition and the Arithmetic of the Sheet",
+      "blocks": [
+        "Printers worked in sheets, not pages. If a sheet is folded f times, each fold being at right angles to the last, it yields 2 to the power f leaves and twice as many pages. The pages for the two sides of the sheet are arranged in two formes, called outer and inner.",
+        {
+          "eq": "L = 2ᶠ;  n = 2L;  S = P / n;  a + b = n + 1",
+          "where": "L is the number of leaves per sheet, f the number of right-angle folds, n the pages per sheet, S the sheets per copy, P the pages in the book, and a and b two pages that stand side by side in the forme"
+        },
+        "The last expression is a rule Moxon gives for remembering the layouts. Pages that stand next to one another in a forme always consist of an even and an odd number, and together they make one more than the number of pages in the sheet. In a folio, page 1 stands beside page 4, making 5; in a duodecimo, 1 stands beside 24 and 2 beside 23, making 25 [2]. A compositor who knew the positions of the first half of the pages could thus derive the rest.",
+        {
+          "table": {
+            "caption": "Common formats of the hand-press period. Page sizes varied with the size of the paper, which was not standardised between countries [2, 3, 11]",
+            "head": [
+              "Format",
+              "Leaves per sheet",
+              "Pages per sheet",
+              "Pages in the outer forme",
+              "Sheets for a 320-page book"
+            ],
+            "rows": [
+              [
+                "Folio",
+                "2",
+                "4",
+                "1, 4",
+                "80"
+              ],
+              [
+                "Quarto",
+                "4",
+                "8",
+                "1, 4, 5, 8",
+                "40"
+              ],
+              [
+                "Octavo",
+                "8",
+                "16",
+                "1, 4, 5, 8, 9, 12, 13, 16",
+                "20"
+              ],
+              [
+                "Duodecimo",
+                "12",
+                "24",
+                "12 of the 24 pages",
+                "13⅓"
+              ]
+            ]
+          }
+        },
+        "Format affected cost in ways that are easily missed. If the type size and margins are unchanged, folding the sheet more often does not save paper, because the same area of text needs the same area of sheet. Savings arise when a small format is combined with small type and narrow margins. What a small format does change is the pattern of work. An octavo forme contains eight pages, so that a compositor who works through the text in its natural order cannot complete the outer forme until page 16 has been set, and can finish the inner forme only one page sooner. Meanwhile most of the type for both formes stands idle.",
+        "The alternative was to estimate in advance how much copy each page would contain, a calculation known as casting off, and then to set the pages in the order in which the formes needed them. Moxon explains the procedure: set one typical line, see how much of the copy it consumes, and step through the manuscript with a pair of compasses to count the lines it will produce [2]. For printed copy the result was reliable. For an uneven manuscript it was not. In the Shakespeare First Folio, made up of quires of three sheets, text had to be cast off, and mistakes left some pages crowded and others stretched [6]. Casting off released type earlier and let two compositors work on one quire, at the price of visible irregularity. It is a typical early modern trade-off between working capital and quality of finish."
+      ]
+    },
+    {
+      "heading": "Presswork: Cycle Time and Human Effort",
+      "blocks": [
+        "A press was worked by two people. One spread ink on two leather-covered balls and beat the forme; the other handled the paper, ran the bed under the platen and pulled the bar. Paper was wetted beforehand by drawing quires through a trough of water, faster for weak paper and slower for strong [2]. The puller laid a sheet on the hinged tympan, folded the frisket over it to protect the margins, turned both down on the type, wound the carriage in, pulled, wound it further, pulled again, and ran it out. Moxon explains that the two hands were always engaged in different tasks, with each motion beginning when the last was only half completed [2].",
+        "Two pulls were needed because the platen was much smaller than the sheet. Moxon's platen measured about 14 by 9 inches and his iron chase about 22 by 18 [1]. The force that one arm could exert through a wooden frame would not print the whole area at once. The second pull therefore reflects a structural limit of the machine, and removing it was one of the chief advantages of the later iron presses.",
+        "The accepted unit of output was the token, which De Vinne explains as half a ream, or 240 sheets printed on one side, and which counted as an hour's work for two men [2]. For one man working alone the hourly standard was half as much [2]. The corresponding cycle is easily found.",
+        {
+          "eq": "t = 3600 / r;  H = 2 · N · S / r",
+          "where": "t is seconds per impression, r impressions per hour, H press-hours for an edition, N the number of copies, S the sheets per copy, and the factor 2 allows for the two sides of the sheet"
+        },
+        "With r = 240, each sheet took 15 seconds, including inking, laying, two pulls and removal, a figure that agrees with the modern description by the Library of Congress [3]. An edition of 1,000 copies of a 20-sheet octavo required 2 × 1,000 × 20 / 240 = 167 press-hours, or about 14 days of 12 hours. De Vinne calls the token a high standard and says that the working day was never less than 12 hours [2]. Estimates of actual daily output around 1600 range from 1,500 to 3,600 impressions [10]. The spread is wide because the upper figure assumes a very long day at full speed. An hourly norm was a basis for payment and bargaining. It should not be multiplied by the hours of a year to give real production.",
+        "Waste had to be planned too. According to Moxon the warehouse-keeper counted out paper in tokens of ten quires, but when the quires held only 24 sheets he added an eleventh quire to every second token. The surplus covered proofs, trial sheets for alignment, torn paper and spoiled impressions [2]. One extra quire in each twenty amounts to 5 per cent. On an edition of 1,000 copies of a 20-sheet book, which needed 20,000 sheets, that is about 1,000 sheets, or two full reams of 500. The better sheets rescued from the damaged outer quires of each ream were to be used near the middle of a book, where they would attract least notice [2]. After printing, the sheets were hung in overlapping groups on racks to dry, then laid out in heaps by signature and gathered into copies. These operations left few traces in the finished book, but they took space, labour and time, and a sheet spoiled on its second side wasted the work already done on its first.",
+        "Partners exchanged roles after an agreed number of tokens, often three, so that each did an equal share of pulling and beating [2]. The arrangement distributed fatigue and also protected quality, since tired inking shows at once. Workers called pressmen horses because of the labour they performed, and compositors galley slaves, with a pun on the tray that held their type [2]."
+      ]
+    },
+    {
+      "heading": "Balancing the Shop: Edition Size and Unit Cost",
+      "blocks": [
+        "The central managerial problem follows from the difference between fixed and variable work. Composition is done once for each edition, whatever its size. Presswork and paper increase with every copy. A simple model of one octavo sheet makes the consequences visible. Assume 16 pages of 35 lines with 45 characters a line, or 25,200 characters. Assume that a compositor sets 1,200 characters an hour and that distribution and correction add half as much time again. These rates are illustrative and not taken from a particular archive. Composition then takes 21 hours and the complete work of the case 31.5 hours.",
+        "Presswork for N copies takes 2N / 240 hours, during which two people are employed. For 1,000 copies that is 8.3 press-hours. The ratio of case time to press time is 31.5 / 8.3, or about 3.8. One press printing editions of 1,000 could therefore absorb the work of nearly four compositors. For editions of 250 the number rises to about 15, and for 4,000 it falls below one. There was no correct ratio of cases to presses. It depended on the usual length of the run, and a shop that accepted a different kind of work found itself out of balance.",
+        {
+          "eq": "h(N) = F / N + v = 31.5 / N + 1 / 60",
+          "where": "h is labour in person-hours per copy of one sheet, F the fixed case work, v the presswork per copy (two people for 2/240 hour), N the number of copies"
+        },
+        {
+          "table": {
+            "caption": "Modelled labour per copy of one octavo sheet at different edition sizes, calculated here from the assumptions stated in the text and the standard of 240 impressions an hour [2]",
+            "head": [
+              "Copies",
+              "Case work per copy (hours)",
+              "Presswork per copy (hours)",
+              "Total (hours)",
+              "Share of case work"
+            ],
+            "rows": [
+              [
+                "250",
+                "0.126",
+                "0.017",
+                "0.143",
+                "88%"
+              ],
+              [
+                "500",
+                "0.063",
+                "0.017",
+                "0.080",
+                "79%"
+              ],
+              [
+                "1,000",
+                "0.032",
+                "0.017",
+                "0.048",
+                "65%"
+              ],
+              [
+                "2,000",
+                "0.016",
+                "0.017",
+                "0.032",
+                "49%"
+              ],
+              [
+                "4,000",
+                "0.008",
+                "0.017",
+                "0.025",
+                "32%"
+              ]
+            ]
+          }
+        },
+        "Doubling the run from 250 to 500 cuts labour per copy by 44 per cent. Doubling it again from 2,000 to 4,000 cuts it by only 24 per cent, while the number of books to be sold rises by 2,000. Paper, omitted from the table, strengthens the point: it was a cost per copy that did not fall with quantity and had to be bought before the sheets could be printed. After the first thousand or so, the small gain in labour had to be set against capital locked in unsold stock and the danger of being left with it. This is one reason why ordinary editions were moderate. The First Folio is estimated at about 750 copies, a figure described as typical for its time [7].",
+        "Type imposed another limit. If a sheet of 25,200 characters had to stand until it was printed, corrected and distributed, a shop with 100,000 usable sorts could keep fewer than four such sheets in metal. It could not wait for a book to be completely set before printing began. Books were printed sheet by sheet, and the type of the first sheets was used again in the later ones. As a result the text could not easily be revised as a whole in proof, and a second edition usually required the entire labour of composition again."
+      ]
+    },
+    {
+      "heading": "Custom, Discipline and Pay",
+      "blocks": [
+        "Early printing houses combined wage labour with the habits of a guild. Moxon reports that English workmen called their printing house a chapel and its oldest freeman the father of the chapel. The members made rules and enforced them by fines known as solaces: for swearing, fighting, drunkenness, leaving a candle alight at night, or letting a composing stick fall for another to pick up. Disputes were settled by majority vote, on the maxim that the chapel cannot err [2]. New workers paid an entrance fee, and marriages and births were marked by small payments to the common fund.",
+        "It would be a mistake to treat this only as colourful custom. Many of the rules protected shared capital. Dropped type, neglected balls and unattended candles cost money, and the workers themselves policed them. Others regulated the hazard that one trade would delay another. Moxon records that in some houses a compositor or pressman who failed in his allotted task, and so kept his partner idle, had to pay for the time lost [2]. Where output depends on the coordination of unequal processes, idle time is the main waste, and the chapel had a rule for it.",
+        "Coercion was real as well. A man who refused to pay could be held down and beaten with a paper-board, and Moxon repeats a tradition that one had died of such treatment some fifty years earlier [2]. The chapel was an instrument of solidarity against the master in some matters and of control over fellow workers in others.",
+        "Pay followed output. Moxon says that journeymen contracted for what they undertook to earn on each working day, giving examples from two to four shillings, and that they were paid at that rate for church holidays [2]. A man who claimed on Saturday for work not yet finished had it deducted from his next bill; the unearned sum was called horse-flesh [2]. The system rewarded speed, encouraged irregular rhythms and left much of the risk of slack trade with the worker. Correctors might be learned men, but learning did not guarantee income. De Vinne states that Plantin paid his principal correctors less than his compositors [2].",
+        "Scale varied greatly. The Library of Congress describes an average shop of about half a dozen people within a range from two to around a hundred [3]. At the upper end, Plantin had more than 20 presses and 73 workmen in 1575, besides specialists working at home, and his five-language Bible of 1568-1572 employed 13 presses and 53 men. It brought little profit, and he had to mortgage the business to pay for it [8]. Women appear in the records most clearly as owners. Charlotte Guillard, twice widowed, directed a Paris house with five or six presses and an estimated 25 to 30 employees, and about 200 editions are credited to her [9]. Widows' firms were important partly because the household was the legal form of the business, and the equipment, credit and connections continued when the husband died."
+      ]
+    },
+    {
+      "heading": "Printers of the Mind: The Debate about Evidence",
+      "blocks": [
+        "In the middle of the twentieth century analytical bibliography aimed at scientific exactness. Its great achievement was Charlton Hinman's study of the First Folio, published in 1963. By following damaged types and other signs through many copies he reconstructed the order of printing, forme by forme, and separated the work of several compositors [5]. Later scholars generally distinguish five, known by letters. The shares assigned to them are shown below.",
+        {
+          "table": {
+            "caption": "Pages of the Shakespeare First Folio attributed to each compositor. Percentages are calculated here from the total of 866 pages [6]",
+            "head": [
+              "Compositor",
+              "Pages",
+              "Share"
+            ],
+            "rows": [
+              [
+                "A",
+                "194",
+                "22%"
+              ],
+              [
+                "B",
+                "445",
+                "51%"
+              ],
+              [
+                "C",
+                "120",
+                "14%"
+              ],
+              [
+                "D",
+                "35½",
+                "4%"
+              ],
+              [
+                "E",
+                "71½",
+                "8%"
+              ]
+            ]
+          }
+        },
+        "The attributions matter to editors. If compositor B tended to alter his copy in certain ways, an editor may correct for B's habits when deciding what Shakespeare wrote. The Folio also shows correction in progress. About 134 of its roughly 900 pages were altered during printing, with some 500 changes, most of them trivial. As corrected and uncorrected sheets were bound together indiscriminately, copies differ [6]. No single copy represents the edition perfectly.",
+        "D. F. McKenzie challenged the foundations of this approach. His analysis of the Cambridge accounts, published in 1966, showed that several books normally passed through a printing house at once and that the work on each could be shared, often haphazardly, among several people. This was true even of a small press that frequently had two presses or fewer at work [4]. In a long article of 1969 he argued that many supposed proofs were conjectures resting on imaginary norms for output, edition size and the relation of case to press. The workers they described were printers of the mind. He asked for a \"new and rigorous scepticism\" [4].",
+        "An example shows the force of the argument. Roughly 900 folio pages make 225 sheets. For 750 copies the presswork is 2 × 750 × 225 = 337,500 impressions, or about 1,406 hours at the standard rate, equal to some 117 days of 12 hours for one press. Yet the Folio seems to have been in production from February 1622 to November 1623 [6], perhaps 500 working days. The work would have occupied one press for less than a quarter of that period. The shop must have been doing other things, as Hinman himself had recognised [5]. A theory that treats the book as a continuous job, with one team feeding one press, will misread every gap.",
+        "The two sides are now usually seen as complementary. Archival evidence from the Bowyer firm in London and from Neuchâtel in Switzerland supported McKenzie's picture of irregular, concurrent work, while later research on the Folio confirmed most of Hinman's conclusions about that book [5]. What did not survive was the assumption that evidence from one book could reveal the rules of a whole industry. McKenzie's wider lesson was economic as well as bibliographical: shops kept their output fairly regular overall because the jobs overlapped, although each worker's own output rose and fell [5]."
+      ]
+    },
+    {
+      "heading": "Why the Machine Changed So Little",
+      "blocks": [
+        "The press did change during these centuries. Moxon distinguished an old-fashioned model, still general in England, from a new one used throughout the Low Countries, which he credited to Willem Janszoon Blaeu of Amsterdam. Blaeu had trained as a joiner and had made instruments for Tycho Brahe before setting up a printing house with nine presses named after the Muses [1]. Moxon was exasperated that English shops had not adopted the design, and he published its dimensions in the hope that they would. The episode shows that better equipment could be available and well known without being taken up.",
+        "Several explanations are possible, and they reinforce one another. The first is technical. While frames were made of wood and one or two people supplied the power, larger platens and higher pressures were out of reach, so improvement was confined to smoother motion. The second is economic. The model above implies that at runs of a few hundred copies most labour lay in composition. Doubling the speed of the press would have reduced total labour at 500 copies by only about 10 per cent, since presswork was 21 per cent of the whole. A faster machine was a remedy for a problem that most shops did not have. Demand for very long runs against a deadline, above all in newspapers, changed that calculation at the end of the period.",
+        "The third is institutional. A wooden press could be built and repaired by local joiners and smiths, and its adjustment was taught by apprenticeship. Workers trained on it could move between towns and countries and be useful on the first day. That compatibility of machine, skill and custom was itself a form of capital, and it is one reason for doubting accounts that describe the long life of the hand press as mere conservatism.",
+        "Stability of equipment did not mean stability of output or organisation. Between the fifteenth and the eighteenth centuries printing houses became larger, divided their labour more finely, and separated typefounding, inkmaking and bookselling into distinct trades. Productivity gains came from formats, planning, specialised suppliers and the overlapping of jobs. The history of the hand-press period is therefore a useful corrective to the idea that progress in manufacturing is always to be found in the machine. For most of these years it lay in the arrangement of work around a machine that everyone already understood."
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "Forme",
+      "def": "The type pages for one side of a sheet, locked together in a metal frame ready for printing."
+    },
+    {
+      "term": "Token",
+      "def": "A unit of presswork of about 240 or 250 sheets printed on one side, reckoned as an hour's work for two people."
+    },
+    {
+      "term": "Imposition",
+      "def": "The arrangement of pages in a forme so that they fall in the right order when the printed sheet is folded."
+    },
+    {
+      "term": "Casting off",
+      "def": "Estimating how much printed space a manuscript will fill, so that pages can be planned or set out of order."
+    },
+    {
+      "term": "Justification",
+      "def": "The adjustment of spaces so that a line of type exactly and firmly fills its measure."
+    },
+    {
+      "term": "Tympan and frisket",
+      "def": "The hinged frames of a hand press that respectively carry the sheet and mask its margins from ink."
+    },
+    {
+      "term": "Chapel",
+      "def": "The organised body of workers in a printing house, with its own rules and funds, headed by its oldest freeman."
+    },
+    {
+      "term": "Concurrent production",
+      "def": "The practice of having several books in progress at once, with workers and presses moving between them."
+    },
+    {
+      "term": "Stop-press correction",
+      "def": "A change made to the type after printing of the sheet has begun, leaving corrected and uncorrected copies in the same edition."
+    }
+  ],
+  "check": [
+    {
+      "q": "In the model of one octavo sheet, why does labour per copy fall more slowly beyond about 2,000 copies?",
+      "a": "Composition is already spread thinly, and presswork per copy does not fall",
+      "wrong": [
+        "Paper becomes cheaper than labour",
+        "Compositors must set the text again for each token",
+        "The press works more slowly as the type wears"
+      ],
+      "why": "Only the fixed case work is diluted by a longer run. Each extra copy still needs the same two impressions."
+    },
+    {
+      "q": "In a quarto sheet of eight pages, which page stands next to page 3 according to Moxon's rule?",
+      "a": "Page 6",
+      "wrong": [
+        "Page 4",
+        "Page 7",
+        "Page 2"
+      ],
+      "why": "Neighbouring pages add up to one more than the number of pages in the sheet, and 3 + 6 = 9."
+    },
+    {
+      "q": "What did McKenzie's work on the Cambridge records mainly demonstrate?",
+      "a": "Several books were normally in production together, with work shared irregularly",
+      "wrong": [
+        "Each compositor always worked with one press",
+        "Moxon had invented his account of the press",
+        "Printing houses kept no written records"
+      ],
+      "why": "The accounts showed concurrent production even in a small press, which undermined reconstructions based on a single book."
+    },
+    {
+      "q": "Why did the hand press described by Moxon need two pulls for each forme?",
+      "a": "Its platen covered only about half the area of the type",
+      "wrong": [
+        "The first pull inked the type",
+        "The second pull printed the other side",
+        "The rule was imposed by the chapel"
+      ],
+      "why": "A larger platen would have needed more force than one person could apply through a wooden frame."
+    }
+  ],
+  "discussion": [
+    "Which historical questions can be answered from printed books alone, and which require archives?",
+    "Were the fines and customs of the chapel mainly a defence of workers, a form of labour discipline, or both?",
+    "How might the balance between composition and presswork have affected what kinds of text printers were willing to publish?"
+  ],
+  "sources": [
+    {
+      "title": "Moxon's Mechanick Exercises, Volume 1 (1683-84; annotated edition by T. L. De Vinne, 1896)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/72217"
+    },
+    {
+      "title": "Moxon's Mechanick Exercises, Volume 2 (1683-84; annotated edition by T. L. De Vinne, 1896)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/78991"
+    },
+    {
+      "title": "Before Control-P: The Printing Process, by Patrick Hastings",
+      "publisher": "Library of Congress (Bibliomania blog)",
+      "url": "https://blogs.loc.gov/bibliomania/2025/01/24/before-control-p-the-printing-process/"
+    },
+    {
+      "title": "Donald Francis McKenzie, 1931-1999, by David McKitterick",
+      "publisher": "Proceedings of the British Academy",
+      "url": "https://www.thebritishacademy.ac.uk/documents/362/115p297.pdf"
+    },
+    {
+      "title": "The Heresies of Bibliography, by Robert Darnton",
+      "publisher": "The New York Review of Books",
+      "url": "https://www.nybooks.com/articles/2003/05/29/the-heresies-of-bibliography/"
+    },
+    {
+      "title": "First Folio",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/First_Folio"
+    },
+    {
+      "title": "First Folio",
+      "publisher": "Folger Shakespeare Library",
+      "url": "https://www.folger.edu/explore/shakespeare-in-print/first-folio/"
+    },
+    {
+      "title": "Christophe Plantin",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Christophe_Plantin"
+    },
+    {
+      "title": "Charlotte Guillard",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Charlotte_Guillard"
+    },
+    {
+      "title": "Printing press",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Printing_press"
+    },
+    {
+      "title": "Book size",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Book_size"
+    },
+    {
+      "title": "Letter frequency",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Letter_frequency"
+    }
+  ]
+}

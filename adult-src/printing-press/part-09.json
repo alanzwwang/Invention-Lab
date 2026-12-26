@@ -1,0 +1,345 @@
+{
+  "n": 9,
+  "title": "Precision and Replication: The Technical System of Mainz Typography",
+  "when": "about 1440 – 1455",
+  "abstract": "What exactly was new in the printing that appeared at Mainz in the early 1450s? This chapter treats it as a manufacturing system: a chain of copying operations that carried a letterform from steel to copper to cast alloy to paper, with dimensions controlled at each stage. It follows punch, matrix, adjustable mould, alloy, varnish ink and screw press, and uses later technical sources, chiefly Joseph Moxon's manual of 1683-84 and the fifteenth-century accounts of the Ripoli press, to put numbers on them. Worked estimates show why body width mattered as much as height, why casting was quicker than punchcutting could ever be, and how a hand-pulled bar could load a platen with more than a tonne. The final sections weigh the evidence that the earliest Mainz type was not made in the classic way, and set the achievement beside Korean bronze type.",
+  "sections": [
+    {
+      "heading": "The Problem Stated as a Specification",
+      "blocks": [
+        "A page of movable type is a temporary assembly of thousands of separate parts that must behave, for the length of a print run, as one flat plate. That statement contains nearly all of the engineering difficulty. The parts have to share one height, so that a flat platen reaches every printing face with similar pressure. They have to share one body depth, so that lines stack without drifting. Their widths must differ from letter to letter but be constant for each letter. And they must be cheap enough to exist in tens of thousands and durable enough to be cleaned, sorted and used again.",
+        "The scale can be estimated from the largest early product, the 42-line Bible. It called for roughly 290 distinct characters, counting capitals, small letters, punctuation, ligatures and abbreviations, and modern estimates suggest that about six pages, some 15,600 characters, stood in type at any one time [6]. That is about 2,600 characters a page. With two columns of 42 lines, or 84 lines a page, the average line holds about 31 pieces, spaces included or not according to how the estimate was made. The often repeated figure of up to 100,000 sorts for the whole Bible project [5] therefore corresponds to about 38 pages of type, enough to keep several pages in composition, on the press and awaiting distribution at once.",
+        "The tolerance on height can be illustrated from a later manual. Joseph Moxon, whose Mechanick Exercises on printing appeared in 1683-84, told master printers to check that brass rules were exactly as high as the type. If they were a little too high, he warned, they would hold the platen off the letters beside them, which would then not print at all; if too low, the rules themselves would not print [1]. The same logic applies to every sort. Dampened paper and soft packing behind it forgive small errors, but they cannot forgive a random scatter.",
+        "Width errors are less visible in a single letter and more dangerous in a line, because they add. If a line contains n sorts and every body is too wide by the same small amount δ, the line grows by n times δ. If the errors are random, with standard deviation σ and no bias, the expected spread grows only with the square root of n.",
+        {
+          "eq": "systematic error = n · δ;  random error = σ · √n",
+          "where": "n is the number of sorts in the line, δ a constant error in body width, σ the standard deviation of independent random errors in body width"
+        },
+        "Take n = 31 and an error of 0.05 mm, about half the thickness of a sheet of ordinary office paper. A systematic error lengthens the line by 1.55 mm, while a random one spreads it by about 0.28 mm. A line 1.55 mm too long cannot be locked up beside its neighbours, and a line that is too short lets its letters fall out or be pulled out by the sticky ink. What the system needed was therefore not merely precision in the abstract but repeatability from the same tool, which is what a permanent mould provides and hand-shaping does not. The compositor corrects the remaining error with spaces, but only if the letters themselves behave predictably."
+      ]
+    },
+    {
+      "heading": "Punch and Matrix: Copying Downward in Hardness",
+      "blocks": [
+        "The classic European method moves a form through a series of materials, each softer or more fusible than the one before. A letter is cut in relief on the end of a steel bar, the steel is hardened, and the punch is driven into copper, leaving a sunken impression. Molten alloy cast against that impression reproduces the relief. The image is reversed at each transfer: the punch is wrong-reading, the matrix right-reading, the type wrong-reading, and the printed letter right-reading again. Hardness decides the order. Steel can deform copper without being deformed, and copper stays solid at temperatures at which lead alloys flow.",
+        "Punchcutting was the slowest stage. The outer contour of a letter can be filed, but the enclosed spaces are difficult to reach, so cutters often sank them first with a counterpunch, itself a small hardened steel tool. One counterpunch could serve several letters, which saved labour and also gave a face visual consistency, since the bowls of related letters would match. Progress was checked by blackening the punch in a flame and pressing it on paper to give a smoke proof [12]. Nineteenth-century testimony for very small type put the rate of an experienced cutter at about one punch a day, although some cutters claimed faster work [12]. If that rate is applied to the 290 characters of the Bible type, it implies nearly a full working year for one cutter, before allowing for spoiled punches. The figure is only an analogy, because textura at the size of the Bible type presents different problems from a minute roman, but it explains why the character set was a capital investment made in advance of any income.",
+        "Driving the punch, usually called sinking or striking, was not a single blow. Moxon describes repeated cautious hammering, with the copper lying on a steel stake, and asks the coppersmith for the softest copper available so that punches would be less likely to break or batter. He understood work hardening in practical terms: a few blows hardened the copper just beneath the face, so he preferred a deep bar with plenty of soft metal below, and on occasion rested a thin one on lead [1]. He gave the usual depth of strike as the thickness of a thick space, admitted that deeper would be better, and said that printers seldom got it because founders feared for their punches [1].",
+        "A struck matrix is not yet a usable one. Displaced copper bulges at the sides, the surface around the letter is dragged down, and the impression may be deeper on one side than another. Moxon lists three corrections under the name of justifying: bringing the letter to an exact and even depth below the surface, setting its foot on the common line, and squaring the two sides to the intended width [1]. Each was tested by casting trial letters and comparing them in a small gauge. This step is where accuracy actually enters the system. The punch determines what the letter looks like; the justified matrix and the mould determine where it stands. A fault left in the copper is repeated in every sort cast from it, which is the reverse side of the economy of replication.",
+        "The economic logic follows directly. Cutting is expensive and done once, striking is cheap and can be repeated from the same punch, and casting is cheaper still and can be repeated from the same matrix for as long as the copper lasts. Any quantity of type requires the same number of punches. The cost per sort therefore falls steeply with quantity, and a second casting to replace worn type costs little more than the metal, the fuel and the caster's wages."
+      ]
+    },
+    {
+      "heading": "The Adjustable Mould and the Rate of Casting",
+      "blocks": [
+        "The mould solves the problem of giving each letter its own width while holding height and body constant. It consists of two interlocking halves, faced in metal and cased in wood to protect the hand, that slide against each other. The channel between them is closed at one end by the matrix. Sliding the halves changes one dimension of the channel, the width of the letter. The other two, body depth and height to paper, are fixed by the construction of the mould. A single mould can thus cast every character of a given body size, from the narrowest to the widest, by exchanging matrices and resetting the stops that Moxon calls registers [1].",
+        "Theodore Low De Vinne, a printer who wrote one of the first technically informed histories of the subject, argued that this tool, rather than the press or the types, was the origin of the art, and that whoever made \"the first adjustable type-mould\" was the inventor of typography [2]. The claim has been influential, though it assumes that such a mould existed from the beginning, a point to which the chapter returns.",
+        "Moxon's account of casting shows how physical the process was. The caster held the closed mould in the left hand, ladled in metal with the right, and in the same instant threw the mould forward with a sharp shake so that the alloy ran into the face of the matrix before it set. He then opened the mould, tossed out the letter with its waste stub attached, and began again. Small sizes and thin letters needed a harder shake and hotter metal, and if a dot on a small i would not form, the caster added a little tin to make the alloy more fluid [1]. The output he reports is about 4,000 letters a day [1]. In a ten-hour day that is one cast every nine seconds.",
+        {
+          "eq": "t = N / (r · c)",
+          "where": "t is casting time in working days, N the number of sorts required, r the output of one caster per day, c the number of casters"
+        },
+        "For N = 100,000 and r = 4,000 the time is 25 caster-days, or about four weeks of six working days for one person and two weeks for two. Even if Mainz casters managed only a quarter of Moxon's rate, the stock would have taken 100 caster-days. Casting was labour, but it was not the bottleneck that punchcutting and composition were. This estimate leaves out dressing: Moxon notes that boys usually broke off the stubs and rubbed the sides of each letter on a stone, and that letters that overhung their bodies had to be scraped by hand [1].",
+        "The mould also explains some features of surviving evidence. No fifteenth-century type of the first decades was known to De Vinne, but he drew attention to a page printed at Cologne by Conrad Winters in 1476, on which a loose sort had been pulled out by the ink balls and crushed flat into the paper. The impression shows a piece a little less than an inch tall, with sloping shoulders and a round mark on its side, but without the nick that later founders cast into the body to tell the compositor which way up it was [2]. It is an accidental engineering drawing: within about two decades of the Bible, German type already had the proportions that remained normal for centuries."
+      ]
+    },
+    {
+      "heading": "Type Metal: Fluidity, Hardness and Solidification",
+      "blocks": [
+        "Pure lead melts at 327 °C and is cheap, but it is soft and shrinks as it solidifies, so that a pure lead letter would be blurred at the edges and quickly crushed. Tin makes the melt more fluid and the solid tougher. Antimony hardens the alloy and reduces its shrinkage [3]. Antimony is one of the few elements that expand on freezing [9]. It is often said that type metal itself expands into the matrix, and some reference works describe it in that way [9]; others say more cautiously that the additions reduce contraction [3]. The cautious statement is safer, because the behaviour depends on composition, and commercial type alloys have varied widely.",
+        "The second function of alloying is to lower the melting point. Lead and antimony form a eutectic, the composition with the lowest freezing point, at about 12 per cent antimony, which solidifies sharply at 252 °C. With 4 per cent tin and 12 per cent antimony the three-part eutectic freezes at about 240 °C [3]. A eutectic passes directly from liquid to solid. Alloys away from that point pass through a mushy interval in which crystals float in liquid. That interval can be tolerated in hand casting and matters greatly in machines, where crystals block nozzles. Richer alloys are harder but must be cast hotter, as the table shows.",
+        {
+          "table": {
+            "caption": "Modern type alloys: composition by weight, temperatures and hardness. Lead makes up the balance. These are twentieth-century trade figures, not analyses of Gutenberg's metal [3]",
+            "head": [
+              "Alloy",
+              "Tin %",
+              "Antimony %",
+              "Fully liquid at °C",
+              "Solid at °C",
+              "Brinell hardness"
+            ],
+            "rows": [
+              [
+                "Monotype no. 1, routine work",
+                "6",
+                "15",
+                "261",
+                "240",
+                "23"
+              ],
+              [
+                "Monotype no. 2, machine and hand setting",
+                "10",
+                "16",
+                "273",
+                "240",
+                "27"
+              ],
+              [
+                "Monotype no. 3, routine machine setting",
+                "9",
+                "19",
+                "286",
+                "240",
+                "28.5"
+              ],
+              [
+                "Monotype no. 4, catalogues",
+                "13",
+                "17",
+                "283",
+                "240",
+                "29.5"
+              ],
+              [
+                "Monotype no. 5, display and heavy duty",
+                "12",
+                "24",
+                "330",
+                "240",
+                "33"
+              ]
+            ]
+          }
+        },
+        "What did fifteenth-century founders use? No recipe survives from Gutenberg, whose alloy is traditionally described as lead, tin and antimony [5]. The best early documentary evidence comes from Florence, where the cost book of the Ripoli press, covering 1474 to 1483, lists the prices of steel, copper, brass, tin, lead and iron wire, together with a substance entered only as \"metal\", which De Vinne tentatively read as antimony [2]. He marked the identification with a question mark, and it should keep one. The list is still valuable, because it is the shopping list of a foundry that used steel for punches, copper or brass for matrices and lead and tin for type.",
+        {
+          "table": {
+            "caption": "Prices of foundry materials per Tuscan pound in the Ripoli cost book, 1474-83. The last column is calculated here from the prices, taking 1 lira = 20 soldi = 240 denari [2]",
+            "head": [
+              "Material",
+              "Price",
+              "Price relative to lead"
+            ],
+            "rows": [
+              [
+                "Steel",
+                "2 lire 8 soldi",
+                "20.6"
+              ],
+              [
+                "Brass",
+                "12 soldi",
+                "5.1"
+              ],
+              [
+                "\"Metal\" (antimony?)",
+                "11 soldi",
+                "4.7"
+              ],
+              [
+                "Tin",
+                "8 soldi",
+                "3.4"
+              ],
+              [
+                "Iron wire",
+                "8 soldi",
+                "3.4"
+              ],
+              [
+                "Copper",
+                "6 soldi 8 denari",
+                "2.9"
+              ],
+              [
+                "Lead",
+                "2 soldi 4 denari",
+                "1.0"
+              ]
+            ]
+          }
+        },
+        "The ratios show why lead remained the base. An alloy of 84 parts lead, 12 parts of the doubtful metal and 4 parts tin would have cost about 3.6 soldi a pound at these prices, roughly half as much again as lead alone. A foundry had to pay for hardness, and it recovered the money by remelting worn type. Practice was not uniform even two centuries later. Moxon called the founder's metal \"Lead hardned with Iron\", and described melting antimony with an equal weight of stub nails, then adding about 25 pounds of lead for every three pounds of iron [1]. Crude antimony was a sulphide ore, and heating it with iron was a standard way of freeing the metal [3], so the nails mainly removed sulphur while the antimony did most of the hardening. Workers thus used an effective process under a mistaken explanation. They were less mistaken about its dangers: Moxon mentions the poisonous fumes, and an open furnace built so that the wind would carry them away [1]."
+      ]
+    },
+    {
+      "heading": "Ink as a Varnish",
+      "blocks": [
+        "Writing ink and the ink used on woodblocks are thin water-based fluids. They suit absorbent surfaces such as quill, parchment and wood. On a smooth, non-absorbent metal face they gather into drops and run into the hollows. The Mainz solution was to make ink from drying oil, which clings to metal in a tacky film and then hardens on the paper. Kristian Jensen of the British Library has remarked that it was not really an ink at all: \"it's a varnish\" [6].",
+        "The nearest detailed recipe is later and Dutch. Moxon reports that Holland's inkmakers boiled old linseed oil until a cooled drop would draw out stiffly between finger and thumb like strong turpentine, sometimes with half a pound to a pound of rosin to the gallon, and ground the black pigment in afterwards [1]. Heating thickens the oil, and exposure to air then hardens the printed film. The choice of viscosity is a compromise. If the varnish is too thin it spreads around the letter and leaves an oily halo; if it is too stiff it tears the paper surface and pulls loose sorts from the forme, as seems to have happened to Winters. The Ripoli accounts name linseed oil first among their ink materials, followed by turpentine, two kinds of pitch, rosin, varnishes and vermilion, and also galls and vitriol, which belong to ordinary writing ink [2].",
+        "Oil itself was not a Mainz discovery. De Vinne supposed that knowledge of boiled linseed oil came from German painters, citing an Italian manuscript of 1437 on their methods [2]. The transfer from painting to printing was still a real step, since a painter wants a film that can be brushed and a printer wants one that can be dabbed on in a thin coat, will split cleanly between metal and paper, and will not dry on the type during a day's work.",
+        "Physical analysis has given this ink an unusual history of its own. In the early 1980s Richard Schwab, Thomas Cahill and colleagues at Davis directed a proton beam at leaves of the 42-line Bible and read the X-rays that the atoms gave off. They found a black rich in copper and lead [10]. A conservators' newsletter that summarised a lecture by Cahill reported about 1,000 analyses, a copper-to-lead ratio that changed with successive batches of ink, and an estimate of 6 to 15 batches over some three years [11]. The ratio has been used to reconstruct the order in which sheets were printed.",
+        "Two cautions apply. The newsletter says that the black contained almost no carbon [11], while other accounts call carbon the main or base pigment, accompanied by metals [6, 10]. Proton-induced X-rays are poor at detecting light elements such as carbon in a paper background, so a metal-rich spectrum does not by itself show that carbon is absent. Secondly, critics have questioned whether the ratios are sufficient proof of a particular number of simultaneous production units, and whether later exposure may have altered them [10]. The measurements are sound evidence of metals in the ink; the workshop history built upon them is an inference."
+      ]
+    },
+    {
+      "heading": "The Screw Press as a Force Multiplier",
+      "blocks": [
+        "Screw presses had been known in Europe since Roman times and served for wine, oil and, from the late Middle Ages, the pressing of paper [8]. Printing changed the duty. A wine press delivers a slow squeeze for hours. A printing press must deliver a brief, even load, release it, and do so again within seconds, without letting the platen turn as the screw turns. No press from Gutenberg's shop survives, and no early description does either, so any reconstruction of his machine is conjectural. The dimensions in Moxon's manual, from a mature wooden press of the seventeenth century, can at least show what the principle could achieve.",
+        "Moxon's spindle advances two and a half inches in a full turn. In use it makes only about a quarter turn at each pull, so the toe descends five eighths of an inch [1]. The iron bar is about 32.5 inches long and the threaded cylinder two and a quarter inches in diameter [1]. For a frictionless screw, the work done by the hand in one revolution equals the work done by the toe, which gives the ideal mechanical advantage.",
+        {
+          "eq": "F / P = (2π · L / p) · η;  η = tan λ / tan(λ + φ);  tan λ = p / (π · d)",
+          "where": "F is the force on the platen, P the pull on the bar at radius L, p the advance per turn, d the mean thread diameter, λ the lead angle, φ the friction angle (tan φ = coefficient of friction), η the efficiency of the screw"
+        },
+        "With L = 32.5 inches and p = 2.5 inches the ideal advantage is about 82. The lead angle is about 19.5 degrees. If the coefficient of friction for greased metal threads is assumed to be 0.15, the friction angle is 8.5 degrees, the efficiency about 0.66, and the net advantage about 54. A steady pull of 300 newtons, roughly the weight of a 30 kilogram load, would then produce about 16,000 newtons at the platen, the weight of some 1.6 tonnes. Moxon's platen measured about 14 by 9 inches, or 813 square centimetres [1], so the mean pressure is about 200 kilopascals, twice atmospheric pressure. The true pressure on the raised type is higher because the letters cover only part of that area, and the true force is lower because friction at the toe and the guides has been ignored. These are estimates of scale, not measurements.",
+        "The steep thread has a second consequence. A screw locks under load only when its lead angle is smaller than its friction angle. Here it is more than twice as large, so when the pressman relaxes, the compressed wood, paper and packing drive the screw back and the bar returns largely of its own accord. Moxon in fact explains the pitch by elasticity: he adds up the yielding of eleven joints and layers, from the timber mortises to the paper and blankets, and finds that it equals the five eighths of an inch through which the toe descends [1]. The wooden press was less a rigid machine than a calibrated spring. A fine thread would have multiplied force more, but it would have needed several turns and would have stayed jammed.",
+        "Below the screw, a sleeve known as the hose kept the platen from rotating [1], and a movable bed allowed the forme to be drawn out for inking. Whether Gutenberg's own press had such a bed is not documented, although it is often credited to him [8]. What can be said is that the Bible pages required repeated impressions from formes of folio size with even colour, and that some arrangement for quick access to the type must have been present."
+      ]
+    },
+    {
+      "heading": "What Did Gutenberg Invent? The Evidence and the Dispute",
+      "blocks": [
+        "The account given so far describes a system that is documented from the 1470s onward and in full only by Moxon. How far back may it be projected? De Vinne thought all the way. He gathered statements by early printers, such as Peter Schoeffer's claim of 1466 that his book was cast at Mainz and Husner's references in the 1470s to letters made or begun in brass, and he argued that small bodies, sharp edges and even lining could not have come from sand moulds. He concluded that type had always been made by one method [2]. His reasoning was that of an experienced printer, but it rested on the general look of the pages and not on measurement.",
+        "Measurement came in 2001, when the physicist Blaise Agüera y Arcas and the Princeton librarian Paul Needham compared digital images of repeated letters in a papal bull printed in Mainz. If one punch had made one matrix and one matrix all the sorts of a letter, the shapes should agree apart from inking, damage and wear. Instead they found variations, even in a character as simple as the hyphen, that they judged irreconcilable with a single matrix, and traces of substructure that suggested letters built up from smaller strokes. They proposed that the first founders pressed simple shapes into a soft material, perhaps sand, which had to be broken to release each casting. On this view the permanent copper matrix arrived about twenty years later [5].",
+        "A second study approached the Bible itself. Aureli Alabert and Luz Rangel took a single page, the opening of Matthew, on the reasoning that sorts standing in one forme must all be different pieces of metal. They measured the outlines of 10 examples of the letter i and 21 of the letter a, and used cluster analysis with a statistical test for outliers. The letters fell into at least three groups for i and four for a, and the authors concluded that several matrices of each letter were in use together [4]. This is a more limited claim than that of Agüera y Arcas and Needham. Several matrices could have been struck from one punch and justified differently, or struck from several punches, without abandoning the permanent matrix. The sample was also small, taken from microfilm, and confined to one page, as the authors themselves acknowledged when they called for more data [4].",
+        "Why does the disagreement persist? First, the evidence is indirect: no punch, matrix, mould or sort from the Mainz shop survives, and inference must run backwards from ink on paper through every source of distortion. Secondly, the hypotheses overlap. Many matrices, reworked matrices, filed sorts and temporary moulds all predict variation, and they differ mainly in how it should be distributed. Thirdly, the question carries symbolic weight, since the punch-matrix-mould system had long been treated as the definition of Gutenberg's invention. Some scholars have accepted the newer view in whole or part, some have reinterpreted the images, and others reject it [5]. A reasonable position is that the Mainz shop unquestionably produced metal type in large quantities by casting, and that the precise form of its matrices is unresolved."
+      ]
+    },
+    {
+      "heading": "Comparison and Credit",
+      "blocks": [
+        "Casting metal type was not new in the world. Korean founders had done it for generations. A fifteenth-century Korean scholar, Seong Hyeon, described letters cut in beech wood, pressed into a tray of fine sand to form hollows, and reproduced by pouring molten bronze between two such trays. The castings were then scraped and filed [7]. The pattern survived but the mould did not, so every casting campaign included the labour of moulding afresh. This is also why the sand hypothesis is interesting: if it is right, the earliest Mainz practice was closer to the Korean one than the traditional contrast allows, although no text shows that any Asian type was known in Europe before 1450 [7].",
+        "The difference that eventually mattered was thermal and economic. Bronze must be poured at a heat that a copper matrix could not withstand for long, whereas a lead alloy that freezes near 240 °C leaves copper unharmed and allows a permanent mould [3, 7]. Writing systems added their own pressure. An alphabet needs large numbers of a few hundred characters, which rewards rapid repeat casting from one matrix. A Chinese-character fount needs smaller numbers of many thousands, which does not. Neither solution was the inferior version of the other; they were responses to different demands.",
+        "The Mainz achievement is best described as integration. Goldsmiths and coiners could already cut and sink steel, painters boiled oil, and farmers and papermakers pulled screws. What the shop did in the 1440s and early 1450s was to make these operations meet at common tolerances: an alloy fluid enough for the matrix and hard enough for the press, an ink tacky enough for the alloy, a paper strong enough for the ink, a pressure high enough for the paper, and a stock of interchangeable sorts that could be set, used and dispersed. Failure of any one element would have ruined the rest, which may be why the development took so long and absorbed so much borrowed money. It is also why the search for a single decisive component, whether mould, matrix or press, gives an incomplete answer. The system could still be improved piece by piece once it existed, and the evidence of the 1470s suggests that it was."
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "Sort",
+      "def": "A single piece of cast metal type carrying one character in relief and in reverse on its end."
+    },
+    {
+      "term": "Matrix",
+      "def": "A block, normally of copper, bearing the sunken impression of a letter against which type is cast."
+    },
+    {
+      "term": "Justification of a matrix",
+      "def": "The filing and squaring of a struck matrix so that its letter has the correct depth, alignment and width."
+    },
+    {
+      "term": "Counterpunch",
+      "def": "A hardened steel tool used to sink the enclosed or hollow parts of a letter into the end of a punch."
+    },
+    {
+      "term": "Eutectic",
+      "def": "The composition of an alloy system that freezes at the lowest temperature and does so at a single point, not over a range."
+    },
+    {
+      "term": "Height to paper",
+      "def": "The distance from the foot of a sort to its printing face, which must be the same for all type used together."
+    },
+    {
+      "term": "Lead angle",
+      "def": "The slope of a screw thread, given by the advance per turn divided by the circumference of the thread."
+    },
+    {
+      "term": "Ligature",
+      "def": "Two or more joined letters cast as one sort."
+    },
+    {
+      "term": "PIXE",
+      "def": "Particle-induced X-ray emission, a method that identifies elements from the X-rays they give off when struck by a proton beam."
+    }
+  ],
+  "check": [
+    {
+      "q": "In the classic hand mould, which dimension of the cast sort could be changed by sliding the two halves?",
+      "a": "The width of the letter",
+      "wrong": [
+        "The height to paper",
+        "The depth of the body",
+        "The depth of the strike in the matrix"
+      ],
+      "why": "Body depth and height to paper are fixed by the mould's construction, so only the width changes when a different matrix is fitted."
+    },
+    {
+      "q": "Why does the bar of the press described by Moxon spring back after a pull?",
+      "a": "The thread's lead angle is larger than its friction angle, so the screw does not lock",
+      "wrong": [
+        "The thread is so fine that it locks at each quarter turn",
+        "The platen is heavier than the pressman's pull",
+        "The spindle is turned back by a counterweight"
+      ],
+      "why": "A screw locks only when friction exceeds the slope of the thread. With a lead angle near 19.5 degrees the compressed parts can drive it back."
+    },
+    {
+      "q": "What did Alabert and Rangel conclude from letters on one page of the 42-line Bible?",
+      "a": "Several different matrices were in use for the same letter",
+      "wrong": [
+        "All examples of a letter came from one matrix",
+        "The type was carved individually from wood",
+        "The page was printed from a Korean fount"
+      ],
+      "why": "Their cluster analysis separated the letters i and a into several groups of distinct shape, which they attributed to different matrices."
+    },
+    {
+      "q": "Which reading of the Ripoli cost book is the most careful?",
+      "a": "It shows a foundry buying steel, copper, tin and lead, with antimony a plausible but uncertain identification",
+      "wrong": [
+        "It gives Gutenberg's own recipe for type metal",
+        "It proves that no fifteenth-century founder used antimony",
+        "It shows that steel was the cheapest foundry material"
+      ],
+      "why": "The book is Florentine and dates from 1474-83, and De Vinne himself put a question mark after antimony."
+    }
+  ],
+  "discussion": [
+    "If the permanent copper matrix was introduced only in the 1470s, what, if anything, of the traditional claim for Gutenberg would need to be withdrawn?",
+    "How far is it legitimate to reconstruct a fifteenth-century workshop from a manual written more than two centuries later?",
+    "Is an invention that consists of integrating known techniques harder to attribute to one person than a single new device?"
+  ],
+  "sources": [
+    {
+      "title": "Moxon's Mechanick Exercises, Volume 1: The Doctrine of Handy-works Applied to the Art of Printing (1683-84; annotated edition by T. L. De Vinne, 1896)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/72217"
+    },
+    {
+      "title": "The Invention of Printing, by Theodore Low De Vinne",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/51034"
+    },
+    {
+      "title": "Type metal",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_metal"
+    },
+    {
+      "title": "Classifying the typefaces of the Gutenberg 42-line bible, by Aureli Alabert and Luz Ma. Rangel",
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/pdf/1002.0140"
+    },
+    {
+      "title": "Johannes Gutenberg",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Johannes_Gutenberg"
+    },
+    {
+      "title": "Gutenberg Bible",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gutenberg_Bible"
+    },
+    {
+      "title": "Movable type",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Movable_type"
+    },
+    {
+      "title": "Printing press",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Printing_press"
+    },
+    {
+      "title": "Antimony",
+      "publisher": "HyperPhysics, Georgia State University",
+      "url": "https://hyperphysics.gsu.edu/hbase/pertab/Sb.html"
+    },
+    {
+      "title": "Gutenberg's Inks",
+      "publisher": "University of British Columbia Wiki",
+      "url": "https://wiki.ubc.ca/LIBR548F_Gutenberg%27s_Inks"
+    },
+    {
+      "title": "WAAC Newsletter, volume 6, number 1: report on Thomas Cahill's analyses of early printing inks",
+      "publisher": "Western Association for Art Conservation / Conservation OnLine",
+      "url": "https://cool.culturalheritage.org/waac/wn/wn06/wn06-1/wn06-109.html"
+    },
+    {
+      "title": "Punchcutting",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Punchcutting"
+    }
+  ]
+}
