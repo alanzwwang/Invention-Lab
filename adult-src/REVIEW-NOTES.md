@@ -89,6 +89,8 @@ Reported by the writers. Nothing here has been confirmed yet.
 - airplane 01: calls al-Maqqari the main Ibn Firnas source; an earlier al-Muqtabis account exists. A 2.5 km glide from a 33 m tower implies a glide ratio near 76.
 - airplane 02: Channel crossing "about two and a half hours"; Jeffries gives 2 h 47 min.
 - airplane 04: Stringfellow's 30-yard factory flight; his son says the room was about 22 yards long (about 40 yards came later, at Cremorne).
+- airplane 10: "$2,500 for every mile per hour" leaves out that only full miles counted.
+- airplane 11: says French courts largely rejected the Wrights' claims; Wikipedia's articles disagree with each other.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -248,3 +250,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - airplane 02: volume of Charles's August balloon; Jeffries's ballast (30 or 80 lb).
 - airplane 03: Cayley's glide angle (18 or 8 degrees, by edition); 1853 glider's 900 ft.
 - airplane 04: Henson's engine (50 or 25-30 hp); box kite date (1893 or 1885); Ariel power and Langley No. 5 lift/drag use stated assumed efficiencies.
+- airplane 09: Bloor's argument comes from a review, not the book.
+- airplane 10: 5 October 1905 flight 39:23 or about 38:03 (both given); Flyer III power about 20 hp or 35.
+- airplane 11: Airboat totals (1,205 passengers, 172 flights) don't fit 1-2 seat aircraft (the text says so).
+- airplane 12: Wright propeller efficiency 66% or about 82%; turning trouble, spiral stability and disorientation are uncited textbook reasoning.

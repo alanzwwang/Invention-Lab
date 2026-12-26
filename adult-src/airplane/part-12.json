@@ -1,0 +1,360 @@
+{
+  "n": 12,
+  "title": "Control, Thrust and Structure: The Engineering of the Propeller-Driven Aeroplane",
+  "when": "Science explainer",
+  "abstract": "An aeroplane is a compromise between systems that place conflicting demands on one another. This chapter examines four of them: control about three axes, conversion of engine power into thrust, the piston engine itself, and the structure that carries the wing. It begins with the coupling between roll and yaw that makes a rudder necessary, and with the mechanics of the banked turn. It then explains why propeller efficiency depends on moving much air slowly, why blade angle had to become variable, and why tip speed sets a limit. The growth of engine output from about 12 to over 2,000 horsepower is analysed in terms of displacement, pressure, speed and weight. Finally, published drag data are used to explain why the biplane persisted for so long and then disappeared within a decade. The argument is that no single invention transformed performance. Refinements became valuable in combination, and each made the next worth adopting.",
+  "sections": [
+    {
+      "heading": "Three axes and the coupling between them",
+      "blocks": [
+        "The motion of a rigid aircraft can be resolved into three translations and three rotations. The rotations, about axes through the centre of gravity, are pitch, roll and yaw. In the conventional arrangement they are governed by elevator, ailerons and rudder, each a movable surface placed far from the centre of gravity so that a modest force has a large turning effect. What the pilot commands is therefore a moment, and not directly a position. An elevator deflection produces an angular acceleration in pitch, which is opposed by the damping and stability of the airframe until a new angle of attack is established.",
+        "The convention by which these surfaces are worked is almost as old as practical aircraft. Robert Esnault-Pelterie introduced the essential scheme, and Louis Blériot adopted it in 1908 and confirmed it on his Type XI of 1909: a stick for pitch and roll, and a bar or pedals for yaw [7]. Its success came from correspondence between the movement of the hand and the movement of the aircraft. The alternatives of the period, which included shoulder yokes, hip cradles and separate levers, demanded learned associations that could fail under stress.",
+        "The axes are not independent, and this is the most important practical fact about them. Lowering an aileron raises the lift of that wing, but it also raises its drag. In addition, as the aircraft rolls, the rising wing meets air from above and the descending wing meets air from below, so that the lift vectors tilt backward on the rising side and forward on the descending side. Both effects swing the nose away from the intended turn. For wings of aspect ratio above about 6, the tilting of the lift vectors caused by the rolling motion itself, rather than the drag of the ailerons, is the dominant term [5].",
+        "This adverse yaw had been met by the Wrights with a movable rudder, and later designers added palliatives. In a differential linkage the upward aileron moves further than the downward one. In the type devised by Leslie Frise at Bristol, the nose of the upgoing aileron projects below the wing and adds drag on the inner side [4, 5]. Because the disturbance varies with the lift coefficient, no fixed mechanical ratio can cancel it at all speeds [5]. It is largest when the aircraft is flying slowly, at high lift, which is when a pilot can least afford a skid.",
+        "The coupling also works in the other direction. An aircraft that is yawed presents its two wings to the air unequally and will usually roll. The designer must choose a balance between the fin, which tends to keep the nose into the wind, and the upward slant of the wings, which tends to level them. A strong fin with little slant gives an aircraft that slowly tightens into a spiral if left alone. A weak fin with much slant gives one that wallows from side to side. Because these requirements conflict, a slightly unstable spiral has usually been accepted as the lesser evil."
+      ]
+    },
+    {
+      "heading": "From wing warping to ailerons",
+      "blocks": [
+        "Ailerons were described before there was any aircraft to use them. The British scientist Matthew Piers Watt Boulton included them in a paper of 1864 and a patent of 1868, both of which were forgotten until the devices were in general use. Esnault-Pelterie fitted a form of aileron to a glider in 1904, partly because he thought that twisting a wing imposed dangerous stresses on it. Photographs that he published in 1905 were widely copied. The Aerial Experiment Association and Blériot used wingtip surfaces in 1908, and Henry Farman's biplane of 1909 had ailerons hinged directly to the wing in the manner that became standard [4].",
+        "The transition was rapid. Most biplanes had ailerons by 1911, and they were almost universal on monoplanes by about 1915 [4]. The reason was structural. Warping requires a wing that is flexible in torsion, while high speed requires one that is stiff. As speeds rose the two demands became incompatible, whereas a hinged surface leaves the main structure free to be as rigid as its materials allow.",
+        "Ailerons then brought problems of their own. The force needed to move a surface against the airstream increases with the square of speed and roughly with the cube of the aircraft's linear size. Designers first placed part of the surface ahead of the hinge, so that the air helped to move it. The horn balances of the Fokker triplane of 1917 are an example. On the large Gotha bomber of the same period, the ailerons were worked by a wheel that apparently needed several turns, and NASA's historian of aircraft design, Laurence Loftin, judged that flying it \"must have seemed something like a wrestling match\" [1]. Servo tabs, and later hydraulic power, broke the connection between the pilot's strength and the size of the aircraft. They also removed natural feel, which had to be replaced by springs and weights so that the pilot would not overstress the machine without realising it [7]."
+      ]
+    },
+    {
+      "heading": "The mechanics of a turn, and why instruments were needed",
+      "blocks": [
+        "An aircraft follows a curved path only if a horizontal force acts on it toward the centre of the curve. The rudder supplies almost none. The force comes from the wing, whose lift is inclined by banking. In a level, coordinated turn the vertical component of lift balances weight, and the horizontal component provides the acceleration.",
+        {
+          "eq": "R = V² / (g tan θ),   n = 1 / cos θ,   ω = g tan θ / V",
+          "where": "R is the radius of the turn, V the true airspeed, θ the angle of bank, g = 9.81 m/s², n the load factor and ω the rate of turn in radians per second"
+        },
+        "Neither mass nor type of aircraft appears in these relations. A light aeroplane at 50 m/s in a 30-degree bank turns with a radius of 2,500 / (9.81 × 0.577), or about 440 m, and changes heading by 6.5 degrees each second. An airliner at 250 m/s and 25 degrees of bank needs a radius of about 13.7 km, and turns at only about one degree per second. Speed is expensive in space, since the radius grows with its square.",
+        "The same analysis explains a serious problem of early aviation. In a coordinated turn the resultant of weight and inertia acts straight down through the floor of the aircraft. A plumb line, a glass of water and the balance organs of the pilot all report that the aircraft is level. Without a view of the horizon a pilot may be unable to detect a gradually established bank. The nose drops as the lift, now inclined, no longer supports the weight. The pilot sees the speed rising and pulls back on the stick, but this only tightens the turn. Flight in cloud without gyroscopic instruments was therefore dangerous for any pilot, however skilled.",
+        "The remedy was a reference independent of apparent gravity. A spinning gyroscope tends to keep the direction of its axis in space, and instruments based on it can show turn, attitude and heading. Combined with pressure instruments they form a complete set. Airspeed is found by comparing the pressure of the oncoming air in a forward-facing tube with the static pressure, and height by the expansion of sealed capsules as the static pressure falls. In 1929 Jimmy Doolittle took off, flew and landed by instruments alone. In 1937 the Royal Air Force adopted a standard panel of six: airspeed indicator, altimeter, artificial horizon, directional gyro, vertical speed indicator, and turn and bank indicator [8].",
+        "Each of these has characteristic errors. The gyroscopic heading indicator drifts and must be reset against the magnetic compass, which is itself misleading during turns and changes of speed. The altimeter shows height only if it has been set to the local pressure [8]. The practical skill of instrument flying is thus a form of cross-examination, in which the pilot compares witnesses that are unlikely to fail in the same way at the same time."
+      ]
+    },
+    {
+      "heading": "Propellers: efficiency, pitch and the problem of the tip",
+      "blocks": [
+        "The Wrights found that no usable theory of the propeller existed. Marine engineers had only empirical rules. The brothers reasoned that a propeller is simply a wing travelling in a spiral course, and after months of argument they calculated their blades from their own wind-tunnel data. They put the useful work of their first pair at 66 per cent of the power expended, about one-third better than those of Hiram Maxim or Samuel Langley [3]. Modern estimates for the Wright blades are higher, at around 82 per cent, compared with about 90 per cent for a good current propeller on a light aircraft [9]. The difference reflects what is counted, and possibly later blade shapes, so the figures should not be treated as measurements of the same quantity.",
+        "The limit on efficiency can be derived without any reference to blades. If the propeller is treated as a disc that adds momentum to the air passing through it, the thrust equals the mass flow multiplied by the increase in velocity, and the air passes through the disc at the mean of its initial and final speeds [12].",
+        {
+          "eq": "T = ½ ρ A (Vₑ² − V₀²),   η = 2 / (1 + Vₑ / V₀)",
+          "where": "T is thrust, ρ the air density, A the area of the disc, V₀ the flight speed, Vₑ the final speed of the slipstream, and η the ideal efficiency, before any losses from blade drag or rotation"
+        },
+        "Suppose that an aircraft needs 2,000 N of thrust at 50 m/s at sea level. With a propeller 2 m in diameter, A is 3.14 m² and Vₑ works out at 59.5 m/s, so the ideal efficiency is 0.91. With a propeller 1 m in diameter the slipstream must reach 81.6 m/s, and the ideal efficiency falls to 0.76. It is better to accelerate a large mass of air a little than a small mass a great deal. The Wrights had grasped this point. One of their reasons for using two propellers was to act on a greater quantity of air; another was that rotation in opposite directions neutralised gyroscopic effects [3].",
+        "The angle at which a blade section meets the air depends on both rotation and forward motion. Blades are twisted because the tip moves faster than the root. More seriously, a fixed blade can have the correct angle at only one ratio of forward to rotational speed. A propeller coarse enough for high speed is partly stalled at the start of the take-off, as happened with the fixed propeller of the seaplane that won the Schneider Trophy in 1931 [9]. The slower and less ambitious the aircraft, the less this mattered. For a machine that took off at 60 miles per hour and flew at 90 a compromise was tolerable, but for one that flew at 300 it was not.",
+        "Solutions were proposed early. Wallace Turnbull in Canada worked on variable pitch from the time of the First World War, and his electric mechanism was tested in flight in 1927. H. S. Hele-Shaw and T. E. Beacham patented a hydraulic system in Britain in 1924. Frank Caldwell's hydraulic propeller at Hamilton Standard won the Collier Trophy for 1933. In the constant-speed form a governor adjusts the blade angle automatically so that the engine keeps the speed selected by the pilot. The same mechanism made it possible to turn the blades of a failed engine edge-on to the air, or feather them, which greatly reduced drag and helped twin-engined aircraft to continue on one engine [10].",
+        "One limit could not be removed. The tip moves along a helix whose speed is the square root of the sum of the squares of rotational and forward speed. A 3 m propeller turning at 1,500 revolutions per minute has a rotational tip speed of 236 m/s. At a flight speed of 180 m/s (about 650 km/h) the helical speed is 297 m/s, close to the speed of sound in the cold air at 30,000 feet, which is about 303 m/s. Losses from compressibility were first encountered on propellers during the 1930s. New blade sections and plan shapes postponed them, but by the end of the war it was clear that the propeller would set the ultimate limit to the speed of aircraft that used it [1]."
+      ]
+    },
+    {
+      "heading": "The piston engine: how output rose from 12 to 2,000 horsepower",
+      "blocks": [
+        "The output of a four-stroke engine is the product of three quantities: the volume swept by its pistons, the average pressure acting on them during the cycle, and the number of cycles in a given time.",
+        {
+          "eq": "P = p V_d N / 2",
+          "where": "P is power in watts, p the mean effective pressure in pascals, V_d the total swept volume in m³, and N the crankshaft speed in revolutions per second; the factor 2 appears because each cylinder fires on alternate revolutions"
+        },
+        "The Wright engine of 1903 had four cylinders of 4-inch bore and stroke, or 201 cubic inches. Leonard Hobbs, an engine designer who studied it closely, gives a range of 8.25 to 16 horsepower at 670 to 1,200 revolutions per minute, with a mean effective pressure of 49 to 53 pounds per square inch. The formula reproduces his upper figure: 53 pounds per square inch, 201 cubic inches and 1,200 revolutions per minute give 16 horsepower. The power actually used on the first flights was calculated by Orville Wright at 12.05 [2]. The engine was not exceptional even in its own time. Its importance was that it was sufficient.",
+        {
+          "table": {
+            "caption": "Selected aircraft piston engines, 1903 to the 1940s [2, 11]. Ratios are calculated, using mid-range values for the Wright engines",
+            "head": [
+              "Engine",
+              "Displacement (cu in)",
+              "Power (hp)",
+              "Weight (lb)",
+              "hp per cu in",
+              "hp per lb"
+            ],
+            "rows": [
+              [
+                "Wright, first flights, 1903",
+                "201",
+                "8.25-16",
+                "140-180",
+                "0.06",
+                "0.08"
+              ],
+              [
+                "Wright, 1904-05",
+                "214",
+                "15-21",
+                "160-170",
+                "0.08",
+                "0.11"
+              ],
+              [
+                "Wright vertical four, 1908-11",
+                "240",
+                "28-42",
+                "160-180",
+                "0.15",
+                "0.21"
+              ],
+              [
+                "Wright six, 1911-15",
+                "406",
+                "50-75",
+                "265-300",
+                "0.15",
+                "0.22"
+              ],
+              [
+                "Pratt & Whitney R-2800, 2,100 hp model",
+                "2,804",
+                "2,100",
+                "2,705",
+                "0.75",
+                "0.78"
+              ]
+            ]
+          }
+        },
+        "Between the first and last rows, displacement grew by a factor of 14 and power by roughly 170. Size therefore explains only a small part of the increase. The output from each unit of volume rose about twelvefold, through higher pressure and higher speed. Power for each unit of weight rose about tenfold. The heavier engine was the lighter one in the sense that matters.",
+        "Each of the factors met an obstacle. Raising the pressure leads to detonation, or knock, in which the last part of the charge explodes instead of burning. The Wrights knew of the phenomenon without understanding it, and Hobbs notes that they lowered the compression ratio of their last series, probably because they had gone too high [2]. Progress depended on fuel chemistry as much as on mechanical design. Raising the pressure also raises the heat to be removed. The Double Wasp had thin, closely spaced cooling fins machined from the solid metal of its cylinder heads, because cast fins could not provide enough surface. Superchargers kept up the density of the charge as the outside air thinned with height, and injection of water and methanol permitted short periods of even higher output. More than 125,000 of these engines were built between 1939 and 1960 [11].",
+        "The arrangement of the cylinders was a separate decision, made mainly on the ground of cooling. The rotary engines of the First World War, whose cylinders revolved with the propeller, were light and easily cooled, but their primitive controls and gyroscopic effects told against them, and they disappeared soon after 1918 [1]. The choice then lay between liquid-cooled engines with cylinders in line and air-cooled radials. The former had a small frontal area but needed radiators that were vulnerable in combat. The latter were simpler and broad. The controversy was never settled in general. Both types powered first-class aircraft in 1945, which suggests that installation mattered at least as much as the choice of principle."
+      ]
+    },
+    {
+      "heading": "Drag, power and the cube law",
+      "blocks": [
+        "Early designers tended to look to the engine for more speed. The following relation shows why that was an expensive policy. At maximum speed the greater part of the drag does not depend on lift, and can be represented by a single quantity, the drag area f, which is roughly the area of a flat plate that would have the same drag as the whole aircraft [1].",
+        {
+          "eq": "V_max ≈ (2 η P / (ρ f))^(1/3)",
+          "where": "V_max is maximum speed, η propeller efficiency, P engine power, ρ air density and f the drag area. Drag due to lift is neglected"
+        },
+        "Because speed varies with the cube root, doubling the power raises it by only 26 per cent, and doubling the speed takes eight times the power. The same gain can be had, however, by reducing the drag area, which costs no fuel. Loftin's comparison of two fighters of the First World War illustrates both routes. The Fokker E-III monoplane had 100 horsepower and a drag area of 12.61 square feet, and the SPAD XIII biplane of 1917 had 220 horsepower and 8.33 square feet [1]. The ratio of the two values of P/f is 3.33, and its cube root is 1.49. Multiplying the Fokker's 87 miles per hour by this factor predicts 130; the wartime maximum in Loftin's survey was 134.",
+        "The rule holds over a much longer interval. The P-51D of 1944, a larger and far heavier machine than the Fokker, had a drag area of only 3.57 square feet and an engine of 1,490 horsepower [1]. Its ratio of power to drag area was about 53 times that of the E-III, which implies a speed 3.75 times as great, or some 326 miles per hour, in air of equal density. At 25,000 feet the air has about 45 per cent of its sea-level density. If the supercharger could fully maintain the power, the predicted speed would rise by a further 31 per cent to about 425 miles per hour. The published figure is 437 [1]. A calculation that ignores drag due to lift, changes in propeller efficiency and compressibility should not be expected to come so close, and part of the agreement is luck. It nevertheless shows that two quantities, power and drag area, account for most of the progress between 1915 and 1944, and that height is a third means to speed only for an engine that can breathe there.",
+        "The example also corrects a common assumption. The slower and less efficient aircraft was the monoplane. It was braced by numerous external wires, and its coefficient of zero-lift drag, 0.0771, was more than twice that of the best aircraft of the war. Counting wings is not a reliable guide to efficiency. What matters is the total surface exposed to the air and the number of parts that disturb it.",
+        "The cube law also explains the timing of improvements. Loftin points out that a retractable undercarriage would have done little for an aircraft such as the DH-4, on which the wheels were a small part of a very large total. On the Lockheed Vega, which had an internally braced wing and a smooth fuselage, a cowling of the type developed by the National Advisory Committee for Aeronautics raised the maximum speed from 165 to 190 miles per hour. The undercarriage was then a conspicuous remaining item. When it was retracted, on the related Orion of 1931, the drag coefficient fell from 0.0278 to 0.0210 [1]. Each refinement increased the value of the next."
+      ]
+    },
+    {
+      "heading": "Biplane, monoplane and the cantilever wing",
+      "blocks": [
+        "A wing is a beam that must resist bending. For a given load the bending moment at the root is proportional to span, so that a long single wing built from wood and fabric with a thin section tends to be either weak or heavy. Two shorter wings joined by struts and crossed wires form a deep truss, in which the loads are carried mainly as tension and compression. This gives great stiffness for little weight. The arrangement was thoroughly rational for aircraft with little power that flew slowly on a large area of wing.",
+        "The cost was aerodynamic. The low pressure above the lower wing and the high pressure below the upper one interfere, and an unstaggered biplane develops a lift coefficient some 10 to 15 per cent lower than a monoplane with the same section and aspect ratio [6]. Struts and wires add drag that serves no lifting purpose. In the early period these costs were accepted because the alternative was thought to be unsafe. Several armies restricted monoplanes after structural failures before the war, and a belief in the weakness of the type persisted, although Loftin describes that reputation as perhaps undeserved [1, 6].",
+        "The escape from the dilemma was a thick wing. A deep section can contain spars strong enough to need no external bracing. Hugo Junkers in Germany was an early advocate of all-metal aircraft, and the cantilever wing of his D-I fighter of 1918 had a depth at the root of about 17 per cent of its chord. Fokker's wartime designs used thick cantilever wings of wood. Many contemporaries believed that a thick section must have high drag, and the Fokker triplane, with a zero-lift coefficient of only 0.0323, showed this to be mistaken [1].",
+        "The new structures failed in new ways. In the summer of 1918 several Fokker D-VIII monoplanes lost their wings in flight. According to Fokker's own account, the authorities had required him to strengthen the rear spar, following rules designed for braced wings. The change moved the axis about which the wing twisted toward the rear. Above a certain speed the air load then twisted the wing to a greater angle, which increased the load, which twisted it further, until it broke. Restoring the original spar cured the trouble [1]. Adding material had made the wing less safe. The case is an early and clear example of aeroelastic divergence, and of a regulation that was sound for one type of structure and harmful when applied to another.",
+        {
+          "table": {
+            "caption": "Aerodynamic cleanness of selected aircraft, 1915-1944, from Loftin [1]. The zero-lift drag coefficient is based on wing area",
+            "head": [
+              "Aircraft",
+              "Configuration",
+              "Zero-lift drag coefficient",
+              "Maximum lift-drag ratio"
+            ],
+            "rows": [
+              [
+                "Fokker E-III (1915)",
+                "wire-braced monoplane",
+                "0.0771",
+                "6.4"
+              ],
+              [
+                "Fokker Dr.-I (1917)",
+                "cantilever triplane",
+                "0.0323",
+                "8.0"
+              ],
+              [
+                "Junkers D-I (1918)",
+                "corrugated metal cantilever monoplane",
+                "0.0612",
+                "7.0"
+              ],
+              [
+                "DH-4 (1917)",
+                "braced biplane",
+                "0.0496",
+                "7.7"
+              ],
+              [
+                "Spirit of St. Louis (1927)",
+                "strut-braced monoplane",
+                "0.0379",
+                "10.1"
+              ],
+              [
+                "Lockheed Orion (1931)",
+                "cantilever, retractable undercarriage",
+                "0.0210",
+                "not quoted here"
+              ],
+              [
+                "North American P-51D (1944)",
+                "cantilever, all metal",
+                "0.0163",
+                "14.6"
+              ]
+            ]
+          }
+        },
+        "The final form came together in the early 1930s. Loftin lists six features combined in the Boeing 247 of 1933: cantilever wings, retractable undercarriage, efficiently cowled light radial engines, controllable-pitch propellers, a geared supercharger, and an all-metal structure in which the skin carries part of the load. The Douglas DC-2 added flaps and a higher wing loading [1]. None of the six was new. Junkers had built in metal during the war, and the retractable undercarriage had been tried on a racing aircraft in 1920. The novelty lay in the combination."
+      ]
+    },
+    {
+      "heading": "Evidence and debate: revolution, delay and the limits of the data",
+      "blocks": [
+        "Historians have disagreed over how to describe this change. Loftin's own chapter title for the years from 1926 to 1939 is \"Design Revolution\" [1]. Others prefer to see a slow accumulation of research, much of it financed by governments, that became visible only when it was complete. The evidence supports both. The components were developed over about fifteen years, but the period in which a new transport or fighter changed from fabric-covered biplane to metal monoplane was in many countries less than ten.",
+        "A sharper question is whether the biplane survived too long. With the knowledge that Junkers and Fokker were building cantilever monoplanes by 1918, it is tempting to blame conservatism, and official prejudice did exist. The data suggest caution. The Junkers D-I of 1918 had a high drag coefficient, partly because its corrugated skin increased the exposed surface by 20 to 40 per cent, and its lift-drag ratio was lower than that of contemporary biplanes such as the Sopwith Dolphin, for which Loftin gives 9.2 [1]. A designer who chose a biplane in 1918 or 1922 was making a defensible decision. The monoplane's advantage depended on engine power, on aluminium alloy sheet, on knowledge of torsion and flutter, and on airfields that could accept higher landing speeds.",
+        "The evidence itself has limits. Loftin's coefficients were derived from published maximum speeds, and for the Junkers D-I the sources give anything from 115 to 149 miles per hour [1]. Since the inferred drag varies with the inverse cube of speed, a range of that width corresponds to a factor of about 2.2 in drag. The broad trend in the table is secure, but small differences between individual aircraft of the First World War are not.",
+        "Similar care is needed with claims about invention. It is accurate to say that Boulton patented the aileron, but his patent did not lead to the ailerons that were used. The controllable-pitch propeller has claimants in Canada, Britain, France and the United States, and the disagreement arises from whether one counts the idea, the patent, the first flight or the first product that airlines bought. In each case the earliest date is the least informative about consequences.",
+        "One general conclusion can be drawn. The parts of an aeroplane are linked in such a way that the value of an improvement depends on the state of everything else. Variable pitch was of little use to a slow aircraft, retraction was of little use to a dirty one, and flaps were of little use to one that was lightly loaded. This explains why sound ideas were repeatedly neglected and then adopted almost at once. It also explains why the propeller-driven aeroplane, having been brought close to perfection by about 1945, could not be improved much further without replacing the propeller."
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "Adverse yaw",
+      "def": "The tendency of an aircraft's nose to swing away from the direction of a commanded roll."
+    },
+    {
+      "term": "Differential ailerons",
+      "def": "Ailerons linked so that the upgoing surface moves through a larger angle than the downgoing one, in order to reduce adverse yaw."
+    },
+    {
+      "term": "Mean effective pressure",
+      "def": "The constant pressure on the pistons that would produce the same work per cycle as the actual varying pressure."
+    },
+    {
+      "term": "Constant-speed propeller",
+      "def": "A propeller whose blade angle is adjusted by a governor so that the engine holds a selected rotational speed."
+    },
+    {
+      "term": "Drag area",
+      "def": "The product of zero-lift drag coefficient and wing area, a measure of the total parasitic drag of an aircraft."
+    },
+    {
+      "term": "Cantilever wing",
+      "def": "A wing supported entirely by its internal structure, without external struts or wires."
+    },
+    {
+      "term": "Stressed skin",
+      "def": "An outer covering that carries a substantial share of the structural loads."
+    },
+    {
+      "term": "Aeroelastic divergence",
+      "def": "Failure of a wing when air loads twist it faster with increasing speed than its stiffness can resist."
+    },
+    {
+      "term": "Detonation (knock)",
+      "def": "Spontaneous explosion of the unburned part of the charge in an engine cylinder, which limits usable pressure."
+    }
+  ],
+  "check": [
+    {
+      "q": "Why can a pilot in cloud fail to notice a steadily banked turn?",
+      "a": "In a coordinated turn the apparent weight acts straight down through the aircraft's floor",
+      "wrong": [
+        "The magnetic compass reads correctly only in turns",
+        "Lift becomes zero in a banked turn",
+        "The airspeed indicator does not work in cloud"
+      ],
+      "why": "The balance organs respond to the resultant of gravity and inertia, which stays aligned with the aircraft's vertical axis, so an independent gyroscopic reference is needed."
+    },
+    {
+      "q": "According to momentum theory, why is a larger propeller more efficient at a given thrust and flight speed?",
+      "a": "It gives a smaller increase in velocity to a larger mass of air",
+      "wrong": [
+        "It always turns faster at the tip",
+        "It removes the need for blade twist",
+        "It raises the pressure of the air ahead of the disc"
+      ],
+      "why": "Ideal efficiency is 2 / (1 + Vₑ/V₀), so the closer the slipstream speed is to the flight speed, the less energy is left behind."
+    },
+    {
+      "q": "By about how much does maximum speed rise if engine power is doubled and drag area is unchanged?",
+      "a": "26 per cent",
+      "wrong": [
+        "100 per cent",
+        "50 per cent",
+        "41 per cent"
+      ],
+      "why": "Power needed varies with the cube of speed, so speed varies with the cube root of power, and the cube root of 2 is 1.26."
+    },
+    {
+      "q": "What does the case of the Fokker D-VIII wing illustrate?",
+      "a": "Strengthening one member can make a structure less safe by changing how it twists",
+      "wrong": [
+        "Wood is always weaker than metal in a wing",
+        "Cantilever wings cannot be made strong enough for fighters",
+        "Biplane bracing prevents every type of structural failure"
+      ],
+      "why": "The stronger rear spar moved the twisting axis rearward and led to divergence. Returning to the original spar solved the problem."
+    }
+  ],
+  "discussion": [
+    "If the value of each improvement depends on all the others, how should credit for the modern aeroplane be divided?",
+    "Was the long life of the biplane mainly the result of conservatism, or of sound engineering judgement given the engines and materials available?",
+    "Powered controls removed natural feedback to the pilot and replaced it with an artificial version. What should govern the design of such substitutes?"
+  ],
+  "sources": [
+    {
+      "title": "Laurence K. Loftin Jr., Quest for Performance: The Evolution of Modern Aircraft (NASA SP-468, 1985)",
+      "publisher": "NASA Technical Reports Server",
+      "url": "https://ntrs.nasa.gov/citations/19850023776"
+    },
+    {
+      "title": "Leonard S. Hobbs, The Wright Brothers' Engines and Their Design (Smithsonian Annals of Flight, 1971)",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/38739"
+    },
+    {
+      "title": "Orville and Wilbur Wright, The Early History of the Airplane",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/25420"
+    },
+    {
+      "title": "Aileron",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Aileron"
+    },
+    {
+      "title": "Adverse yaw",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Adverse_yaw"
+    },
+    {
+      "title": "Biplane",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Biplane"
+    },
+    {
+      "title": "Aircraft flight control system",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Aircraft_flight_control_system"
+    },
+    {
+      "title": "Flight instruments",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Flight_instruments"
+    },
+    {
+      "title": "Propeller (aeronautics)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Propeller_(aeronautics)"
+    },
+    {
+      "title": "Variable-pitch propeller (aeronautics)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Variable-pitch_propeller_(aeronautics)"
+    },
+    {
+      "title": "Pratt & Whitney R-2800 Double Wasp",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pratt_%26_Whitney_R-2800_Double_Wasp"
+    },
+    {
+      "title": "Propeller Thrust",
+      "publisher": "NASA Glenn Research Center",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/propeller-thrust/"
+    }
+  ]
+}

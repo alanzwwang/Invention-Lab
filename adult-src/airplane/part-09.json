@@ -1,0 +1,185 @@
+{
+  "n": 9,
+  "title": "The Theory of the Lifting Wing: Circulation, Induced Drag and Stall",
+  "when": "Science explainer",
+  "abstract": "How does a wing support an aircraft, and why has so well-calculated a phenomenon remained so hard to put into words? This chapter separates three things that popular accounts run together: the conservation laws that any explanation must obey, the mathematical models that predict lift, and the causal stories told about them. It shows that pressure and momentum accounts are two ways of keeping the same books, and that the equal-transit-time argument fails numerically as well as logically. It then follows circulation theory from Lanchester, Kutta and Joukowski to Prandtl's finite wing, whose central result is that lift must be paid for with induced drag. Worked figures for a large airliner give the scale of the air movement involved. Later sections treat stall as a failure of the boundary layer, the 2009 loss of Air France Flight 447, and high-lift devices as an answer to the square law. The last section examines the disagreements that remain.",
+  "sections": [
+    {
+      "heading": "Force, coefficient and the limits of dimensional reasoning",
+      "blocks": [
+        "Lift is defined by direction and not by purpose. It is the component of the total aerodynamic force that acts perpendicular to the oncoming flow, while drag is the component parallel to it [1]. The definition has consequences that the everyday sense of the word hides. In a banked turn lift is inclined to the vertical, in a steady climb it is slightly smaller than the weight, and on an aircraft's fin a force of exactly the same physical kind acts sideways. Only in straight, level, unaccelerated flight does lift simply equal weight.",
+        "There are only two mechanisms by which a fluid can push on a solid surface: pressure, which acts at right angles to the surface, and friction, which acts along it. Every correct account of lift is therefore an account of how the pressure on the wing comes to be distributed as it is. If the local pressures are summed over the whole surface, the result is the aerodynamic force; if the changes in the velocity of the surrounding air are summed instead, the result is the same force, seen as a reaction [1].",
+        "Engineers normally avoid the detail by packing it into one number. The lift coefficient relates the force to the dynamic pressure of the stream and to the area of the wing. It is found by experiment or computation, and it contains everything that is complicated: section shape, angle of attack, planform, viscosity and compressibility.",
+        {
+          "eq": "L = ½ ρ V² S C_L",
+          "where": "L is lift in newtons, ρ the air density in kg/m³, V the true airspeed in m/s, S the wing area in m², and C_L the dimensionless lift coefficient. The group ½ρV² is the dynamic pressure, written q"
+        },
+        "The equation is a definition of C_L and explains nothing by itself, but it organises experience very effectively. At a fixed coefficient, lift varies with the square of speed, so that twice the speed gives four times the lift. In steady flight the relation is more usefully read backwards. Since lift is fixed by the weight, the coefficient that the wing must supply falls as the square of speed. An aircraft that slows from 240 to 120 knots at constant weight and height needs four times the lift coefficient, and the pilot obtains it by raising the angle of attack, by extending flaps, or by both.",
+        "The coefficient does have a ceiling. A plain, single-element section generally reaches a maximum below about 1.5, whereas a section with slotted flaps and leading-edge devices can exceed 3.0 [4]. Most of the practical character of an aircraft, including its approach speed, the runway it needs and its margin in a turn, follows from the relation between that ceiling and the wing loading, which is the weight carried by each square metre of wing.",
+        "A second caution concerns transfer. A coefficient measured on a small model in a slow tunnel applies to a full-size wing only if the relative importance of viscosity and compressibility is about the same in both cases. The first is measured by the Reynolds number, the second by the Mach number. The lift equation looks like a law with one adjustable constant, but C_L is really a function of several variables, and much of the history of experimental aerodynamics is a history of learning which of them could safely be ignored."
+      ]
+    },
+    {
+      "heading": "Pressure and momentum as two sets of accounts",
+      "blocks": [
+        "Popular discussion divides into a party that credits Bernoulli, and speaks of low pressure above the wing, and a party that credits Newton, and speaks of air thrown downward. NASA's educational pages point out that neither man tried to explain the lift of a wing, and that both labels describe true statements about the same flow. The relation linking pressure to speed expresses conservation of energy; the statement about turning expresses conservation of momentum; and a real flow has to satisfy both together with conservation of mass [1].",
+        "The connection between them can be made precise by looking at curved flow. A parcel of air can follow a curved path only if a net force acts on it toward the centre of curvature. In a flow without friction, the only available force is a difference of pressure across the parcel. Euler obtained the corresponding relation in the 1750s [4].",
+        {
+          "eq": "dp/dR = ρ V² / R",
+          "where": "p is pressure, R the local radius of curvature of the streamline measured outward from its centre, ρ the density and V the local speed. Straight streamlines (R → ∞) have no pressure difference across them"
+        },
+        "Above a lifting wing the streamlines bend downward, following the upper surface. Pressure must therefore rise with distance from the wing, and because far away it equals the undisturbed atmospheric value, it must be lower than atmospheric at the surface. Below the wing, the same argument gives a pressure above atmospheric. The order of magnitude is easy to check: for air of density 1.225 kg/m³ moving at 80 m/s round a path of 5 m radius, the gradient is 1.225 × 80² / 5, or about 1,570 pascals for each metre. A sheet of curving air a few metres deep is enough to account for a difference of several thousand pascals.",
+        "This reasoning also explains a feature that simple Newtonian pictures miss. A wing is not a plate struck by bullets of air on its lower side. NASA lists the idea that only the lower surface matters, sometimes called the skipping-stone theory, among the standard errors, because both surfaces turn the flow [1]. Pressure transmits the influence of the wing to air that never touches it, so the turned region is deep, extending above and below for a distance comparable with the span.",
+        "The momentum account contains a subtlety of its own. Teachers often say that lift equals the downward momentum given to the air each second. Whether that is literally true depends on where the imaginary boundary is drawn. For a tall, narrow control volume around the wing, the momentum passing through the sides accounts for all of the lift. For a wide, flat one, the pressure on the top and bottom faces accounts for all of it. For a circular or square boundary each contributes half [4]. The total never changes, only the split, and a dispute over whether lift is \"really\" momentum or pressure is partly a dispute over an arbitrary line.",
+        "The accounts must also close at the ground. In steady level flight, the weight of the aircraft is finally carried by a very slight excess of pressure spread over a wide area of the Earth's surface, and the net force on the atmosphere as a whole is zero [4]. An aircraft in flight is thus weighed by the planet much as it was when parked, although the load is spread too thinly to notice."
+      ]
+    },
+    {
+      "heading": "Why the equal-transit argument fails",
+      "blocks": [
+        "One explanation is simply wrong, and its popularity makes it worth careful refutation. It says that air divided at the leading edge must reunite at the trailing edge; that the upper surface is longer; that the upper stream must therefore go faster; and that the faster stream has lower pressure. The last step is sound. The first is an invention: no physical law obliges two neighbouring parcels to meet again [1, 3].",
+        "Experiment disposes of it directly. Holger Babinsky of the University of Cambridge filmed pulses of smoke passing a wing section in a wind tunnel, and the pulses above the wing reach the trailing edge ahead of those below. He reported that when he offers audiences the faulty account, about 95 per cent say they have heard it before, and only a handful know that it is mistaken. His preferred summary is that \"it's the curvature that creates lift, not the distance\" [3]. A sail makes the point without any instruments, since its two sides have the same length and it nevertheless produces a strong side force [3, 4].",
+        "The arithmetic is just as decisive. Suppose that the upper surface of a section is 2 per cent longer than the lower, and that the lower stream moves at the speed of the free flow. The equal-time rule then makes the upper stream 2 per cent faster. By Bernoulli's relation, the difference of pressure is (1.02² − 1) = 0.04 of the dynamic pressure, so the lift coefficient would be about 0.04. An ordinary wing in cruise operates at around 0.5, more than ten times as much. To reach 0.6 by this route, the upper surface would have to be about 26 per cent longer than the lower, since 1.26² ≈ 1.6. No normal wing has such a shape.",
+        "The false theory survives because its ingredients are familiar and its conclusion is partly right. The air above the wing does move faster, and the pressure there is lower. What fails is the reason offered for the speed. A related argument, that the upper surface pinches the flow like half of a Venturi tube, fares little better: it does not say why the pinching should be greater above than below, and it breaks down for flat plates, symmetrical sections and inverted flight [1, 4]."
+      ]
+    },
+    {
+      "heading": "Circulation: from Lanchester and Kutta to a predictive theory",
+      "blocks": [
+        "The first successful quantitative theory of lift described the flow as a sum of two simpler ones: a uniform stream, and a circulating flow around the wing that adds to the stream above and subtracts from it below. Circulation, denoted Γ, is the line integral of velocity around a closed loop that encloses the section. It does not mean that any parcel of air actually travels in circles round the wing. It is a measure of the excess of speed on one side over the other.",
+        {
+          "eq": "L′ = ρ V Γ",
+          "where": "L′ is the lift per metre of span in N/m, ρ the density of the undisturbed air, V its speed relative to the wing, and Γ the circulation in m²/s"
+        },
+        "This relation is known as the Kutta-Joukowski theorem. On its own it cannot predict anything, because a frictionless flow can satisfy the equations with any value of Γ, including zero [4]. The missing piece is the Kutta condition. Of all the mathematically possible flows, the one observed at moderate angles is that in which air leaves the sharp trailing edge smoothly, without whipping round it. Imposing this condition fixes the circulation. For a thin flat plate the result is remarkably simple [5].",
+        {
+          "eq": "C_L = 2π sin α ≈ 2π α",
+          "where": "α is the angle of attack in radians. The slope 2π per radian is about 0.11 per degree. A cambered section adds a constant, so that lift is zero at a small negative angle"
+        },
+        "The theory had several origins. Frederick Lanchester, an English engineer, had the essential ideas in the 1890s, but presented them in qualitative form and in difficult prose. Martin Kutta in Germany assumed a circulatory flow in 1902 and obtained good predictions of lift. Nikolai Joukowski in Russia extended the method in about 1910 to a family of realistic wing sections [6]. Ludwig Prandtl, in the survey he wrote for the American National Advisory Committee for Aeronautics (NACA), published in 1923, stated that the picture of streamlines Lanchester had reached by physical reasoning was, independently, calculated exactly by Kutta [5].",
+        "There was a serious theoretical objection. In a fluid with no viscosity, the circulation round a loop of fluid cannot change. A wing starting from rest has none, so it is fair to ask how it could ever acquire any. Prandtl's answer combined ideal flow with a small dose of reality. At the first instant the air does rush round the trailing edge; a vortex forms there, grows and is left behind; and the wing retains an equal and opposite circulation. The process stops when the flow leaves the edge smoothly, which happens within a short distance of travel [5]. Circulation on the wing plus circulation in this starting vortex remains zero, and the theorem is respected.",
+        "Göttingen also tested the theory quantitatively. In 1914 Albert Betz calculated the pressures over a Joukowski section, then measured them on a hollow sheet-metal model that spanned the tunnel from wall to wall. Prandtl judged the agreement very satisfactory in the useful range of angles. The measured circulation was always slightly smaller than the calculated value, as friction would lead one to expect [5]. Modern comparisons show the same pattern: methods that neglect viscosity may miss the total lift by 10 to 20 per cent below the stall, and they grossly overestimate it above [4]."
+      ]
+    },
+    {
+      "heading": "The finite wing and the price of lift",
+      "blocks": [
+        "A section spanning a tunnel is a two-dimensional idealisation. In a real wing, the pressure difference must vanish at the tips. Because circulation cannot simply end in the fluid, it is turned downstream as a sheet of trailing vorticity that soon rolls up into two strong vortices. Lanchester recognised this horseshoe-shaped system in his 1907 book [4], and Prandtl's group made it calculable by replacing the wing with a single loaded line, whose trailing vortices induce a downward velocity along the span [5].",
+        "That downward velocity, or downwash, has two effects. It reduces the angle at which each section meets the local stream, so that a finite wing needs a larger geometric angle for a given lift. It also tilts the local lift vector slightly backward. The rearward component is a drag that would exist even in a fluid with no friction at all. Prandtl's circle named it induced drag, by analogy with the induction of electric currents, to separate it from the profile drag that depends on section shape and skin friction [5].",
+        {
+          "eq": "C_Di = C_L² / (π e AR),   AR = b² / S",
+          "where": "C_Di is the coefficient of induced drag, b the span, AR the aspect ratio, and e an efficiency factor equal to 1 for an elliptical distribution of lift and smaller for other distributions on a plain wing"
+        },
+        "NASA quotes an efficiency factor of about 0.7 for a rectangular wing [10]. Prandtl's own account is more generous, stating that at usual aspect ratios the theoretical drag of a square-ended wing is at most 5 per cent above the elliptical minimum [5]. The two figures can be reconciled if the lower one is taken as an empirical allowance for whatever theory leaves out, but the difference is a reminder that e is used in more than one sense. The formula was at once useful in the laboratory. Because profile drag was found to be nearly independent of aspect ratio, results measured on a model of aspect ratio 5 could be converted to other proportions. Tests on wings from 7 to 1 down to square bore this out, except at aspect ratios of 1 and 2, where the idea of a lifting line can no longer be expected to hold [5].",
+        "A worked case shows the magnitudes. Take a large four-engined airliner of 397 tonnes, with a span of 64.4 m and a wing area of 525 m², cruising at 253 m/s (910 km/h) in air of density 0.38 kg/m³. These values are close to those of a fully loaded Boeing 747-400 at about 35,000 feet, and the resulting wing loading of 756 kg/m² is the published one [11]. Its weight is 3.89 million newtons. The dynamic pressure is ½ × 0.38 × 253², or about 12,200 Pa, so the lift coefficient is 0.61. With an aspect ratio of 7.9 and e = 1, the induced drag comes to about 96,000 N.",
+        "The same numbers describe the motion of the air. For elliptical loading, the wing behaves as if it gave a stream of circular cross-section, with a diameter equal to the span, a final downward velocity equal to twice the downwash at the wing. The stream here carries 0.38 × (π × 64.4² / 4) × 253, or about 313,000 kg of air each second. Dividing the weight by this mass flow gives a final downward velocity of about 12.4 m/s, and hence 6.2 m/s at the wing itself, a deflection of only 1.4 degrees. The energy left in the wake is supplied at a rate of about 24 megawatts. A wing works by moving a very great mass of air rather gently.",
+        "At low speed the balance worsens. If the same aircraft flies at 80 m/s at sea level, where the dynamic pressure is 3,920 Pa, its induced drag triples to nearly 300,000 N, because at fixed lift this drag varies inversely with dynamic pressure. Friction behaves in the opposite way. Total drag is therefore least at an intermediate speed, and great span is most valuable to aircraft that fly slowly, climb steeply or stay aloft for long periods. Span is not free, however. It increases bending loads, structural weight and the space needed at an airport, which is why designers have also turned to winglets, studied extensively by Richard Whitcomb at NASA Langley [10]."
+      ]
+    },
+    {
+      "heading": "Stall as a failure of the boundary layer",
+      "blocks": [
+        "Ideal-fluid theory predicts that lift goes on growing far beyond the angles at which real wings fail. The discrepancy lies in the boundary layer, the thin sheet of air next to the surface in which friction is never negligible, however small the viscosity [5]. Air in this layer has lost some of its momentum. Over the forward part of the upper surface it is helped along by falling pressure. Over the rear part, the pressure rises again toward the trailing edge, and the tired layer has to climb the gradient. If the climb is too steep, the air nearest the skin stops and reverses, and the outer flow detaches. Lift falls, drag rises sharply, and the centre of pressure moves.",
+        "This event is the stall. It has no direct connection with the engine. For most subsonic sections it occurs at an angle of attack somewhere between 8 and 20 degrees, with about 15 degrees the usual textbook figure, and the exact value depends on the section, the planform and the Reynolds number [8]. The controlling variable is always angle, not speed. The familiar stalling speed is only the speed at which, for a stated weight, configuration and load factor, the required angle reaches the critical one.",
+        "The distinction matters in manoeuvres. A turn at bank angle φ without loss of height needs lift equal to the weight divided by cos φ. The ratio of lift to weight is the load factor n, and the stalling speed rises as its square root [8]. At 30 degrees of bank n is 1.15 and the stalling speed increases by 7 per cent; at 45 degrees the figures are 1.41 and 19 per cent; at 60 degrees they are 2.0 and 41 per cent. An aircraft that stalls at 100 km/h in level flight will stall at 141 km/h in a level turn at 60 degrees of bank, and it may do so with its nose close to the horizon.",
+        "Designers try to govern where separation starts. Swept and strongly tapered wings tend to stall first at the tips, where the ailerons are, and on a swept wing the loss of lift behind the centre of gravity pitches the nose further up. Twisting the wing so that its tips meet the air at a smaller angle, fitting fences or vortex generators, and placing a sharp strip on the inboard leading edge are all ways of making the root stall first. Aircraft with a high tailplane and rear-mounted engines carry a further risk, the deep stall, in which the wake of the stalled wing blankets the tail and robs the elevator of effect. A BAC One-Eleven was lost with its crew in this way during tests in October 1963. The remedies adopted include stick shakers, which warn the pilot, and stick pushers, which lower the nose [8].",
+        "Air France Flight 447 shows that knowledge of the mechanism is not the same as recognition of the event. On 1 June 2009, an Airbus A330 crossing the South Atlantic lost reliable airspeed readings, probably because ice crystals had obstructed its pitot tubes. The autopilot disconnected, and the flight controls reverted to a mode without stall protection. Sustained nose-up commands took the aircraft from 35,000 to about 38,000 feet, where it stalled. The angle of attack reached 40 degrees, and did not again drop below 35 degrees. The aircraft was descending at almost 11,000 feet per minute when it struck the sea, with the loss of all 228 people aboard [9].",
+        "One detail bears directly on theory and design. The stall warning was programmed to fall silent when measured airspeed became so low that the angle-of-attack data were considered invalid. At extreme angles, therefore, lowering the nose could restart the alarm, and raising it could stop it. The French investigating bureau found that the crew had not recognised the stall, and recommended that regulators consider requiring a direct display of angle of attack [9]. Pilots had for decades been taught to think of stall in terms of speed, the variable they were shown, though the wing responds to one that they were not."
+      ]
+    },
+    {
+      "heading": "High-lift devices and the square law",
+      "blocks": [
+        "Fast cruise and slow landing make opposing demands. An economical cruise favours a small, highly loaded wing working near its best lift coefficient. A short runway favours a large one. The conflict grows with speed, and it is visible in the wing loadings that successive generations of aircraft have accepted. The table converts published loadings into the pressure that the wing must sustain and into the level-flight stalling speed that would follow at sea level if the maximum lift coefficient were 1.5, roughly the upper limit for a plain section.",
+        {
+          "table": {
+            "caption": "Wing loading at maximum weight [11], with derived mean pressure difference and notional stalling speed at sea level for C_L = 1.5 (author's calculation, density 1.225 kg/m³)",
+            "head": ["Aircraft", "Wing loading (kg/m²)", "Mean pressure difference (kPa)", "Notional stall speed (km/h)"],
+            "rows": [
+              ["Schleicher ASW 22 glider", "50.9", "0.50", "84"],
+              ["Piper Warrior light aircraft", "69.7", "0.68", "98"],
+              ["Supermarine Spitfire", "135", "1.32", "137"],
+              ["Fokker F27 turboprop airliner", "282", "2.77", "198"],
+              ["Boeing 737-900ER", "683", "6.70", "307"],
+              ["Boeing 747-400", "756", "7.42", "323"],
+              ["Airbus A321XLR", "825", "8.09", "338"]
+            ]
+          }
+        },
+        "Two conclusions follow. The first is how small the pressures are. Even the most heavily loaded airliner in the table is supported by a mean difference of about 8 per cent of sea-level atmospheric pressure. The second is that a jet with a plain wing would be impractical. An aircraft must keep a margin above its stalling speed, and a 747 that could not fly below 323 km/h at full weight would need to touch down or lift off at speeds that tyres, brakes and runways could hardly accept.",
+        "The answer is a wing with variable geometry. Trailing-edge flaps increase camber, and some types also increase area. The simplest hinged versions were tried in Britain in 1913 and 1914, and the first aircraft to fly with flaps, a modified Sopwith Baby by Fairey, followed in 1916. Harlan Fowler's design of 1924, which slides rearward before it turns down, was tested at NACA by Fred Weick in 1932 and entered production on the Lockheed Super Electra in 1937 [2]. The delay is instructive. A flap adds weight, cost and complication, and is worth little on a biplane that already lands slowly. It became valuable only when clean monoplanes with high wing loadings made slow flight difficult.",
+        "Slots and slats attack the other end of the wing. A slat is a small aerofoil ahead of the leading edge, separated from it by a gap. It allows the wing to reach a larger angle of attack before separation. Gustav Lachmann in Germany developed the idea in 1918, and Handley Page in Britain patented a version independently in 1919. On the Boeing 747-400 the complete system of flaps and leading-edge devices raises wing area by 21 per cent and lift by 90 per cent [12].",
+        "The effect on speed can be estimated from the lift equation. If maximum lift rises by a factor of 1.9 at the same speed, the stalling speed falls by the square root of 1.9, or 1.38. The notional 323 km/h of the table becomes about 234 km/h. Because the energy that must be absorbed on landing, or supplied on take-off, varies with the square of speed, it falls by the full factor of 1.9. The runway length needed for a given acceleration falls in the same proportion.",
+        "The same reasoning explains the sensitivity of large aircraft to temperature and altitude. If air density falls by 20 per cent, the true airspeed needed for a given lift rises by the square root of 1/0.8, or about 12 per cent, and the length of the ground run rises by about 25 per cent even if thrust is unchanged. In practice thrust falls too. A take-off setting for the flaps is therefore a compromise. More flap reduces the speed needed to leave the ground, but it adds drag and so reduces the rate of climb afterwards. Landing settings are larger, because then the extra drag is welcome [2]."
+      ]
+    },
+    {
+      "heading": "Evidence and debate: what counts as an explanation",
+      "blocks": [
+        "Two disagreements deserve attention, one historical and one still alive. The historical question is why Britain, home of Lanchester, was slow to accept the circulation theory that German researchers were exploiting before and during the First World War. The sociologist David Bloor devoted a long study to it, The Enigma of the Aerofoil (2011). According to Fred Starr's review, Bloor traces the resistance to mathematicians trained at Cambridge who advised on aeronautics, and to the influence of Lord Rayleigh's earlier work on the impact of a stream upon a plate. Acceptance came late, and owed much to Hermann Glauert [6].",
+        "It would be easy to tell this as a story of prejudice against an outsider, but the objections had substance. The theory assumed a fluid without viscosity, and in such a fluid circulation could not arise. To the critics, a correct theory had to begin from the full equations for a viscous fluid, now called the Navier-Stokes equations. That programme was right in principle, and it produced few useful results until electronic computers were available [6]. The German group accepted a model that was known to be false in a strict sense because it predicted pressures and drags that agreed with the tunnel. The episode is thus also a disagreement about method: whether engineering science should wait for foundations, or proceed with approximations whose errors are understood.",
+        "Prandtl himself showed little doubt by the early 1920s. His report for NACA declared: \"That a circulatory motion is essential for the production of lift of an aerofoil is definitely established\" [5]. Yet even this statement needs care. Circulation is a property of the velocity field, not an independent agent that pushes on the wing. To say that circulation causes lift is to choose one convenient description of a flow whose pressure, speed and curvature are all determined together.",
+        "That is the core of the present debate. In 2003 John Anderson, curator of aerodynamics at the National Air and Space Museum, told the New York Times that there was no simple one-line answer to what keeps aircraft aloft. A 2020 article by Ed Regis in Scientific American found the experts still divided at the level of non-technical explanation, though not over the equations. Doug McLean, a former Boeing engineer, argues that downward turning, higher speed above, low pressure above and high pressure below support one another in a relation of mutual cause and effect. Mark Drela of the Massachusetts Institute of Technology starts from the tendency of the air to leave a void above the wing if it did not follow the surface. Babinsky agrees with much of this, but objects that it does not explain why the flow sometimes separates [7].",
+        "A further quarrel concerns the so-called Coanda effect, the tendency of a jet to cling to a curved surface. Some writers use it to explain why air follows the top of a wing. Critics reply that attached flow is simply what happens when the boundary layer does not separate, and that giving it a name adds no understanding [4]. The classroom trick of blowing over a strip of paper is open to a similar objection, since the pressure in the jet need not be lower than that of the still air merely because the jet moves faster; the curvature of the jet is what matters [7].",
+        "It would be a mistake to conclude that science does not know how wings work. Computations based on averaged viscous equations usually predict lift to within a few per cent [4], and airliners are designed on the strength of them. The disagreement concerns how a set of coupled equations, in which every quantity depends on every other, should be translated into a sequence of causes in ordinary language. Some of the dissatisfaction may come from asking for a first cause where there is only a consistent whole.",
+        "For the historian the useful conclusion is that prediction, understanding and practice advanced at different rates. Builders obtained reliable coefficients by measurement before any theory could supply them. Theory then gave something that measurement alone had not: a reason for the importance of span, a minimum below which induced drag could not fall, and a way of transferring results from one wing to another. The popular explanation of lift, meanwhile, settled on an argument that neither group had ever needed."
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Angle of attack", "def": "The angle between a reference line in the wing section, usually the chord, and the direction of the oncoming air." },
+    { "term": "Circulation", "def": "The line integral of flow velocity around a closed loop enclosing a wing section, proportional to the lift per unit of span." },
+    { "term": "Kutta condition", "def": "The requirement that flow leave a sharp trailing edge smoothly, which selects the one physically realistic value of circulation in ideal-fluid theory." },
+    { "term": "Induced drag", "def": "The drag that arises on a finite wing because its trailing vortices tilt the lift vector backward, present even without friction." },
+    { "term": "Aspect ratio", "def": "The square of a wing's span divided by its area, a measure of its slenderness." },
+    { "term": "Boundary layer", "def": "The thin region of fluid next to a surface in which viscous forces are comparable with inertial ones." },
+    { "term": "Stall", "def": "The loss of lift and rise in drag that follow large-scale separation of the flow when the critical angle of attack is exceeded." },
+    { "term": "Load factor", "def": "The ratio of an aircraft's lift to its weight, equal to 1 in steady level flight." },
+    { "term": "Wing loading", "def": "The weight or mass of an aircraft divided by its wing area." }
+  ],
+  "check": [
+    {
+      "q": "What does the Kutta condition add to the ideal-fluid theory of lift?",
+      "a": "It fixes the amount of circulation by requiring smooth flow off the trailing edge",
+      "wrong": ["It makes the streams above and below the wing take equal times", "It introduces compressibility at speeds near that of sound", "It sets the angle at which the boundary layer separates"],
+      "why": "Without the condition, a frictionless flow is mathematically possible with any circulation, so lift is undetermined. Requiring smooth departure from the sharp edge picks out one value."
+    },
+    {
+      "q": "At constant weight and height, what happens to induced drag if an aircraft's speed is halved?",
+      "a": "It increases about fourfold",
+      "wrong": ["It falls to about a quarter", "It stays the same", "It falls to about half"],
+      "why": "At fixed lift and span, induced drag is inversely proportional to dynamic pressure, which varies with the square of speed."
+    },
+    {
+      "q": "A light aircraft stalls at 100 km/h in level flight. At about what speed does it stall in a level turn at 60 degrees of bank?",
+      "a": "141 km/h",
+      "wrong": ["100 km/h", "119 km/h", "200 km/h"],
+      "why": "The load factor at 60 degrees is 2, and stalling speed rises with its square root, 1.41."
+    },
+    {
+      "q": "Why did British mathematicians object to circulation theory, according to the account of Bloor's work given here?",
+      "a": "It assumed a fluid without viscosity, in which circulation could not begin",
+      "wrong": ["It predicted no induced drag for finite wings", "It had been contradicted by every wind-tunnel test", "It relied on the equal-transit-time assumption"],
+      "why": "The objection was one of principle: in an ideal fluid circulation cannot arise from rest. Prandtl answered it with the starting vortex shed from the trailing edge."
+    }
+  ],
+  "discussion": [
+    "If a set of equations predicts lift accurately, what further is gained by an explanation in terms of causes, and who needs it?",
+    "Were the British critics of circulation theory wrong to insist on a theory founded on viscous flow, or only wrong about how soon it would be useful?",
+    "What does the loss of Air France Flight 447 suggest about which physical variables pilots should be shown, and which they should be trained to infer?"
+  ],
+  "sources": [
+    { "title": "Bernoulli and Newton", "publisher": "NASA Glenn Research Center", "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/bernoulli-and-newton/" },
+    { "title": "Flap (aeronautics)", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Flap_(aeronautics)" },
+    { "title": "How wings really work", "publisher": "University of Cambridge", "url": "https://www.cam.ac.uk/research/news/how-wings-really-work" },
+    { "title": "Lift (force)", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Lift_(force)" },
+    { "title": "L. Prandtl, Applications of Modern Hydrodynamics to Aeronautics (NACA Report 116, 1923)", "publisher": "NASA Technical Reports Server", "url": "https://ntrs.nasa.gov/citations/19930091180" },
+    { "title": "Fred Starr, review of David Bloor, The Enigma of the Aerofoil (2011)", "publisher": "Fred Starr", "url": "https://fredstarr.com/wp-content/uploads/The-Enigma-of-the-Aerofoil-2-Word-2003-version-converted.pdf" },
+    { "title": "Ed Regis, No One Can Explain Why Planes Stay in the Air (2020)", "publisher": "Scientific American", "url": "https://www.scientificamerican.com/article/no-one-can-explain-why-planes-stay-in-the-air/" },
+    { "title": "Stall (fluid dynamics)", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Stall_(fluid_dynamics)" },
+    { "title": "Air France Flight 447", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Air_France_Flight_447" },
+    { "title": "Induced Drag Coefficient", "publisher": "NASA Glenn Research Center", "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/" },
+    { "title": "Wing loading", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Wing_loading" },
+    { "title": "High-lift device", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/High-lift_device" }
+  ]
+}
