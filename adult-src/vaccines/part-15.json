@@ -1,0 +1,319 @@
+{
+ "n": 15,
+ "title": "The Eradication of Smallpox: Epidemiology, Organisation and Political Economy",
+ "when": "1958 – 1980",
+ "abstract": "Smallpox is the only human disease to have been eradicated. This chapter asks why the attempt succeeded when others failed, and what the success does and does not prove. It argues that favourable biology made eradication possible without making it likely. The programme was adopted in 1958 without money, relaunched in 1966 by a margin of two votes, and initially supplied with vaccine that was mostly substandard. Simple models show how general vaccination and the containment of outbreaks worked together, and why neither alone was enough in the last strongholds. The Indian campaign of 1973-1975 is examined through recent historical work that emphasises local adaptation, official dissent and coercion. Later sections treat the final cases, the Birmingham laboratory death, the dispute over retained stocks and the economics. The return on the investment exceeded one hundred to one, yet the leaders of the campaign doubted that it could be repeated.",
+ "sections": [
+  {
+   "heading": "Eradication as a policy",
+   "blocks": [
+    "To eradicate a disease is to reduce its incidence throughout the world to zero permanently, so that control measures can stop. The aim differs in kind from control. A control programme earns its return year by year, and a country that performs well benefits whatever its neighbours do. Eradication yields its characteristic benefit only at the end, and only if every country succeeds. An attempt that falls slightly short has bought an expensive episode of control. Of seven global eradication programmes counted by Donald Henderson, who directed the smallpox campaign, only one had succeeded when he reviewed the record in 2012 [1].",
+    "The earlier failures shaped the reception of the smallpox proposal. Campaigns against hookworm, yellow fever and yaws had been abandoned, and the great effort against malaria, on which more than 2.5 billion dollars was spent between 1957 and 1975, was absorbing at least a fifth of the funds of the World Health Organization (WHO) during the 1960s [1]. Many specialists in public health concluded that single-disease programmes were a mistake, and that money should go to permanent basic services. WHO's own director-general, Brock Chisholm, had proposed smallpox eradication in 1953 and had met resistance [4, 7].",
+    "The Soviet Union returned to WHO in the 1950s after a period of absence, and in 1958 its delegate Viktor Zhdanov put the proposal again, at the World Health Assembly in Minneapolis. It was adopted by acclamation, and the programme dates formally from 1959 [1, 6]. Agreement cost nothing, and almost nothing followed. Between 1959 and 1966 only eight countries gave money, to a total of 27,345 dollars [2]. The economist Scott Barrett cites the figure as a textbook case of free riding, in which each government prefers that others should pay for a benefit that all will share [2]. Some progress occurred even so. The number of countries with endemic smallpox fell from about 59 to 31 by the time the programme was relaunched [2], mainly through national efforts.",
+    "In 1966 the Assembly debated for three days whether to place smallpox in the regular budget, at about 2.4 million dollars a year. The motion needed 58 votes and received 60 [1]. Barrett describes this as the narrowest margin for a budget in the organisation's history [2]. The date usually given for the beginning of the intensified programme, 1967, thus marks a decision that nearly failed, made by governments many of which doubted that the goal could be reached.",
+    "Superpower politics helped and hindered. The two rivals had backed different diseases: the United States had favoured malaria, and the Soviet Union smallpox, where it could point to its own success and offer vaccine. American delegates publicly supported the 1966 budget while some officials privately sought to halve it. In the same period President Lyndon Johnson approved the West African campaign, partly in order to have something to announce for the United Nations' year of international cooperation and to compete for influence in newly independent states [7]. WHO's director-general, who thought that the global programme would probably fail, insisted that an American should lead it, so that the United States would share the blame [7]. Henderson's appointment was therefore no simple mark of confidence. Cooperation between the two powers did follow, in vaccine supply and in the field, but it grew out of rivalry and calculation and was not the spontaneous truce that commemorative accounts sometimes describe."
+   ]
+  },
+  {
+   "heading": "Why smallpox was a feasible target",
+   "blocks": [
+    "Several features of the disease favoured eradication. Humans were the only host. There was no carrier state, and infection without symptoms was not a practical problem. The rash was distinctive, so that a villager shown a photograph could report a case. A single dose of vaccine gave strong protection, and the scar showed who had been vaccinated [1]. Henderson stressed that no other disease then under discussion had all these properties [1]. In poliomyelitis, by contrast, most infections are silent.",
+    "The second advantage was that smallpox, for all its severity, was only moderately contagious. The basic reproduction number, R₀, is the average number of people infected by one case in a population with no immunity. In the simplest model, transmission stops when the immune share of the population exceeds a threshold that depends on R₀ alone.",
+    {
+     "eq": "p > 1 − 1/R₀",
+     "where": "p is the fraction of the population that must be immune to stop sustained transmission, and R₀ the basic reproduction number, assuming that people mix evenly"
+    },
+    {
+     "table": {
+      "caption": "Table 1. Commonly cited reproduction numbers and the immunity thresholds that follow from them [14]",
+      "head": [
+       "Disease",
+       "R₀",
+       "Share that must be immune, per cent"
+      ],
+      "rows": [
+       [
+        "Smallpox",
+        "3.5-6.0",
+        "71-83"
+       ],
+       [
+        "Poliomyelitis",
+        "5-7",
+        "80-86"
+       ],
+       [
+        "Rubella",
+        "6-7",
+        "83-86"
+       ],
+       [
+        "Mumps",
+        "10-12",
+        "90-92"
+       ],
+       [
+        "Measles",
+        "12-18",
+        "92-94"
+       ]
+      ]
+     }
+    },
+    "The early strategy aimed at vaccinating the great majority of every population, and the table shows that this was not foolish. If R₀ is 5, sustained spread should cease above 80 per cent immunity. The difficulty lay in the assumption that people mix evenly. Vaccinators reached the accessible first, and often revaccinated them, while those missed were concentrated in particular families, castes, districts and migrant groups. National coverage could look sufficient while chains of infection persisted among the unreached. In dense populations with high birth rates, new susceptible children were also added faster than campaigns could find them.",
+    "A better model multiplies two effects.",
+    {
+     "eq": "R = R₀ (1 − p)(1 − q)",
+     "where": "R is the average number of new infections per case in practice, p the immune fraction, and q the fraction of remaining transmission prevented by finding cases and protecting their contacts"
+    },
+    "Take R₀ as 5 and immunity as 60 per cent. Without case finding R is 2, and the outbreak grows. If isolation and vaccination of contacts prevent more than half of the remaining transmission, R falls below 1 and the chain dies out. Raise immunity to 70 per cent, and R is 1.5, so that preventing just over a third is enough. The figures are illustrative, but the structure explains why the two methods were complements. General vaccination slowed the epidemic enough for the search teams to catch up with it, and the teams dealt with the pockets that general vaccination had missed.",
+    "The value of q depended on the natural history of the disease as much as on the energy of the teams. A person infected with smallpox did not pass it on during the incubation period, and usually became noticeably ill before becoming highly infectious. Transmission generally required close contact. Vaccination given within a few days of exposure could still prevent the illness or make it milder. Together these features left an interval in which investigators could reach most of those exposed before the next generation of cases appeared. The same method applied to an infection that spreads before symptoms, or that causes none in most people, would always arrive late. That is why containment around known cases has been far less effective against measles or poliomyelitis, and why q should be thought of as a property of the disease and the programme together."
+   ]
+  },
+  {
+   "heading": "Vaccine, needle and quality control",
+   "blocks": [
+    "Henderson considered the heat-stable vaccine more important even than the strategy of surveillance [1]. Liquid vaccine lost its potency quickly in warm conditions. A freeze-dried preparation developed by Leslie Collier in London in the 1950s could withstand 37 degrees Celsius for more than a month [1]. This removed the need for refrigeration at the end of the supply line, in places where there was no electricity to supply it.",
+    "A good process is not the same as a good product. When the programme arranged independent testing of the vaccine intended for use in 1967, around 80 per cent or more was found to be seriously substandard [1]. The remedy was administrative: reference laboratories, a production manual, visiting consultants, and freeze-drying equipment supplied through UNICEF. By 1973 all vaccine in use met the standard [1]. The Soviet Union was the largest donor, eventually supplying more than a billion doses [7]. The point deserves more notice than it usually receives, because earlier campaigns had probably been vaccinating many people with inert material, and had drawn pessimistic conclusions from the results.",
+    "Delivery was simplified as well. The bifurcated needle was devised in 1965 by Benjamin Rubin at the Wyeth laboratories from the eye of a sewing-machine needle [8]. It held one droplet of vaccine between two short prongs, used about a quarter of the usual quantity, and cost about five dollars per thousand [1, 8]. Vaccinators could be trained in about fifteen minutes, averaged 500 vaccinations a day, and achieved a successful reaction in more than 95 per cent of cases [1]. A vial that had served 25 people served 100 [7].",
+    "The rival technology shows what the needle replaced. The jet injector, a foot-powered gun costing about 600 dollars, could vaccinate up to 1,000 people an hour when a crowd was assembled. It was used heavily in West Africa, but dust and heat disabled it, and in some areas most of the machines were out of service within a year [7]. The machine was efficient per hour and the needle was efficient per person found. As the disease retreated into scattered places, the second kind of efficiency became the one that counted.",
+    "Cheap tools also altered who could do the work. When the vaccine itself cost one or two cents a dose, against 1.75 dollars for the measles vaccine then being introduced [7], and the instrument could be mastered in a quarter of an hour, vaccination no longer required a doctor or a clinic. It could be entrusted to temporary staff recruited in the district where the outbreak had occurred. The WHO budget of about 2.4 million dollars a year amounted to roughly 50,000 dollars for each affected country, and national governments met about two thirds of the total cost [7]. Such sums could not have paid for a programme that depended on imported specialists. Simplification was therefore a condition of the budget as well as a convenience in the field."
+   ]
+  },
+  {
+   "heading": "From coverage to surveillance",
+   "blocks": [
+    "The programme of 1967 had two components from the start: systematic vaccination, and a system of weekly case reports with teams sent to contain each outbreak [1]. Greater emphasis on the second grew from experience in West and Central Africa, where the United States financed a campaign against smallpox and measles in about twenty countries at a cost of 35 million dollars [1, 7]. In December 1966 William Foege, short of vaccine in eastern Nigeria, had his team trace the contacts of active cases and vaccinate them first. The region was cleared within about five months, with fewer than a tenth of its people vaccinated in the process [7]. The team left soon afterwards, as the country moved towards civil war.",
+    "This episode is often presented as the discovery that made eradication possible, and some caution is needed. Isolation of patients combined with vaccination of contacts had precedents in nineteenth-century Britain. The population of eastern Nigeria also included many people already immune through earlier vaccination or infection, so that the small number vaccinated in the final months was not the total number protected. And there were countries that succeeded otherwise. Kenya, Uganda, Tanzania and Malawi eliminated smallpox by vaccination before surveillance and containment had been set up there [1]. What Foege's team showed was that a shortage of vaccine need not be fatal if information was good.",
+    "Information was the scarce resource everywhere. Routine reports passed upward through several offices, each with reasons to delay or reduce them. The programme's answer was to stop waiting for reports and to look. In Indonesia, schoolchildren aged eight to twelve were shown a picture card and asked whether they had seen anyone with such a rash, and they proved to be reliable informants [1]. Markets, religious gatherings and schools served as listening posts in thinly settled country [1]. Rewards for reporting were raised as cases grew rarer, in India from 10 rupees to 100 and then to 1,000 [7]. A rising price for information is a rational response to rising scarcity. It also gave the authorities a test of success, since a large reward that nobody claimed was itself a form of evidence."
+   ]
+  },
+  {
+   "heading": "India, 1973-1975",
+   "blocks": [
+    "By 1973 only India, Pakistan, Bangladesh, Nepal and Ethiopia remained endemic [1]. India was the decisive case. It had been vaccinating on a great scale, with roughly 100 million vaccinations a year in the 1960s, and still recorded tens of thousands of cases annually [7]. Table 2 shows how little the reported total had changed in a generation, and how abruptly it then changed.",
+    {
+     "table": {
+      "caption": "Table 2. Smallpox cases reported in India in selected years [3]",
+      "head": [
+       "Year",
+       "Reported cases"
+      ],
+      "rows": [
+       [
+        "1950",
+        "157,487"
+       ],
+       [
+        "1958",
+        "168,216"
+       ],
+       [
+        "1974",
+        "188,003"
+       ],
+       [
+        "1975",
+        "1,436"
+       ],
+       [
+        "1976",
+        "0"
+       ]
+      ]
+     }
+    },
+    "The series should not be read as a record of incidence. Reporting improved greatly after 1973, so the total for 1974 reflects better detection as well as a severe epidemic, and earlier totals were probably too low by a large factor [7, 9]. The deaths recorded in 1974, about 31,000 [9], amount to 16 per cent of the reported cases, lower than the fatality usually associated with the severe form of the disease. Previous vaccination, the detection of mild cases and incomplete recording of deaths could all have contributed.",
+    "The new method was an active search. About 130,000 health workers were assembled at intervals to visit houses, with the aim of covering 90 per cent of dwellings every two months [1]. The first searches produced alarming news. In one week of May 1974 some 11,000 cases were found in Bihar [7, 9], and the month's national total was 48,833 [9]. Critics took the numbers as evidence that the policy had failed. In reality the disease had become visible. A cluster traced to the steel city of Jamshedpur led the Tata company to commit staff and vehicles [7, 9], and Sweden contributed substantial funds [3, 9]. The last indigenous case was reported on 17 May 1975, and India was certified free of the disease in April 1977 [3].",
+    "Who should have the credit? Early accounts, many by participants from abroad, centred on international epidemiologists and on the logic of surveillance. Sanjoy Bhattacharya, working from unpublished official correspondence, describes a programme whose managers were divided at every level. India came close to withdrawing in 1967. Senior administrators in Delhi and in WHO's own regional office doubted that eradication was attainable, and as late as 1974 a senior Indian official was warning that containment would create a backlog of unvaccinated people [3, 4]. In his account the turning point was organisational. Teams recruited people from local communities on short contracts, listened to them, and adapted procedures district by district [3, 4]. The strategy worked when it ceased to be a standard plan.",
+    "The same evidence complicates the idea of popular resistance. Officials frequently reported that villagers had refused vaccination, but Bhattacharya found that refusal rates were often exaggerated to excuse targets that had not been met. Some vaccinators had worked only within a few miles of their base, missed those at greatest risk and under-reported cases [3]. Genuine hostility existed as well, among particular religious communities and in several northern states [3, 4]. Distinguishing the two matters. A programme that attributes its gaps to ignorance or superstition will respond with persuasion or force, whereas one that recognises poor access and poor supervision will change its own routines. The success of 1974 and 1975 owed much to the second response, although it did not exclude the first.",
+    "Compulsion was also part of the story. Paul Greenough documented episodes in 1973 to 1975 in which American epidemiologists working for WHO in South Asia intimidated local officials and used coercion in containment. He judged these methods effective in the short term, but argued that they left resentment among health workers and the public, and may have damaged later vaccination campaigns [5]. Police cordons were placed around some villages, and at Jamshedpur nobody could leave the city without being vaccinated [3, 7]. Accounts that omit such facts are incomplete. So are accounts that treat them as typical, since the same historical work shows that negotiation was far more common than force."
+   ]
+  },
+  {
+   "heading": "The last chains of transmission",
+   "blocks": [
+    "The severe form of the disease, variola major, ended in Bangladesh, where Rahima Banu, aged three, became the last known person to catch it naturally, in late 1975 [6]. The milder form, variola minor, persisted in the Horn of Africa. Civil war impeded work in Ethiopia, and in Somalia officials delayed reporting cases until there were epidemics [1]. In March 1977 surveillance found more than 3,000 cases in the south of the country, and by June some 3,000 Somali health workers and 23 international advisers were at work. The Ogaden War, which began in July, then restricted movement across the desert [10].",
+    "On 12 October 1977 two children with smallpox were found in a nomadic group and were taken to an isolation camp near the port of Merca. Ali Maow Maalin, a hospital cook aged about twenty-three, travelled briefly with them. He fell ill on 22 October and was treated for malaria before a colleague reported him on the 30th. Health workers identified 161 contacts, of whom 41 had never been vaccinated, kept them all under observation for six weeks, and vaccinated 54,777 people in the area within two weeks [10]. That is about 340 vaccinations for every known contact, a measure of how little risk the programme was willing to accept at the end. No further case arose, and Maalin recovered [10].",
+    "The episode shows how close to failure a successful programme can come. The last patient was a health-service employee who had never been successfully vaccinated, whose illness was misdiagnosed, and whose contacts were scattered over a wide area. Containment nonetheless held, because a reporting system, a reward and a team in readiness were all in place.",
+    "Proving absence required a different logic. No number of negative reports can demonstrate that a disease is extinct, but the probability of missing it falls as the search is extended. The programme had required two years of active surveillance after the last known case in each region. An independent Global Commission of scientists from 19 nations certified eradication in December 1979, and the World Health Assembly declared it on 8 May 1980 [13, 6].",
+    "The credibility of the certificate also had a practical side. Governments would stop routine vaccination, and lower the immunity of their populations year by year, only if they believed the announcement. An error would have exposed a growing number of susceptible people to a disease that health workers were ceasing to recognise. For that reason a reward of 1,000 dollars was offered worldwide for the report of a genuine case, and none was found [7]. Certification by independent scientists, separate from the managers whose success was being judged, followed the same principle that had led the organisers of the polio vaccine trial to seek an outside evaluator. No country has since resumed routine smallpox vaccination of its population [2]."
+   ]
+  },
+  {
+   "heading": "Birmingham, 1978, and the remaining stocks",
+   "blocks": [
+    "The last death came from a laboratory. Janet Parker, a photographer at the University of Birmingham Medical School, fell ill on 11 August 1978 and died on 11 September. Her mother was infected and survived. The head of the smallpox laboratory in the same building, Henry Bedson, died on 6 September, before the investigation was complete [11]. More than 500 people were vaccinated, and there was no wider spread [11].",
+    "A government inquiry chaired by Reginald Shooter identified the strain as one handled in the laboratory in late July. It criticised safety practices there and thought it most likely that the virus had travelled through a service duct. When the university was prosecuted in 1979, expert witnesses attacked the duct theory with calculations that made such transport seem close to impossible, and the university was acquitted [11]. It is generally agreed that the virus came from the laboratory. How it reached Parker is not known [11]. The practical response did not wait for an answer. Rules for work with dangerous organisms were tightened in Britain, and laboratories elsewhere destroyed their stocks or gave them up. By 1984 only two authorised collections remained, in Atlanta and in what is now the VECTOR institute in Koltsovo, Russia [6, 12].",
+    "Whether to destroy these as well has been argued for four decades. WHO bodies first recommended destruction in 1986, and successive deadlines in 1993, 1999 and 2002 passed. Since 2002 retention has been allowed for approved research under international oversight, with regular inspection of both sites [12, 13]. Supporters of destruction, among them Henderson, held that any risk of escape is unnecessary, and a review appointed by WHO in 2010 found no essential public health purpose in keeping the virus. Supporters of retention pointed to the development of antiviral drugs, vaccines and diagnostic tests, and to the possibility that undeclared material exists elsewhere [12]. That possibility is not fanciful. Forgotten vials were discovered at a government site in Maryland in 2014 [12], and the Soviet Union is reported to have pursued a secret programme with the virus after eradication [2]. The dispute has therefore become one about verification. Destroying declared stocks would prove little about undeclared ones, but keeping them weakens the argument that nobody should possess the virus."
+   ]
+  },
+  {
+   "heading": "Costs, benefits and the lessons drawn",
+   "blocks": [
+    "The economics of the campaign are unusually clear because its principal benefit to rich countries was the ending of an expense. They no longer needed to vaccinate their populations or inspect travellers. Barrett's figures, in dollars of the 1970s, put that saving at about 350 million a year, against a contribution to the international effort of about 98 million in total. Developing countries spent about 200 million and gained about 1,070 million a year, chiefly through deaths avoided [2]. If annual benefits continue indefinitely, they can be capitalised and set against the cost.",
+    {
+     "eq": "B/C = (b / r) / C",
+     "where": "b is the annual benefit, r the annual discount rate, C the total cost; b/r is the present value of a benefit received every year without end"
+    },
+    "At a discount rate of 3 per cent, the industrial countries' ratio is (350/0.03)/98, or about 119 to 1. For developing countries the calculation gives about 178 to 1, and for the world, with benefits of 1,420 million a year and costs of 298 million, about 159 to 1 [2]. On these numbers the entire campaign repaid its cost in about eleven weeks. The result depends on the discount rate: at 6 per cent the ratios would be halved. It also depends on the value assigned to lives in poor countries, a choice that economists make in different ways. No plausible change would overturn the conclusion.",
+    "The striking feature is the contrast between that return and the difficulty of raising the money. Barrett points out that the United States alone was spending about 150 million dollars a year on protection against smallpox, more than the whole international cost, and would have gained by paying for everything itself [2]. A project with a benefit-cost ratio above 100 passed by two votes. High returns to humanity as a whole do not organise themselves into budgets.",
+    "What the achievement proves has been disputed by the people responsible for it. One reading is that eradication should be attempted again, and the global polio initiative of 1988 was launched in that spirit. Henderson himself disagreed. In 1980 he and the virologist Frank Fenner told an international meeting that no other disease was then a suitable candidate, and he later described the decision on polio as emotional [1]. He regarded the lasting legacy as the demonstration that modest resources, clear targets and regular reporting could improve health in poor countries, a lesson carried into the Expanded Programme on Immunization of 1974 [1].",
+    "Historians have added a second correction. If local adaptation was the reason for success in India, then the smallpox model cannot be exported as a set of techniques, because its essential feature was the willingness to depart from them. Bhattacharya and Rajib Dasgupta made that criticism of the polio campaign in India in 2009 [4]. The evidence of smallpox thus supports two propositions that are sometimes set against each other. A disease with favourable biology can be ended by organised human effort, and the organisation has to be built again in each place where the work is done."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Eradication",
+   "def": "The permanent reduction of a disease to zero cases worldwide, so that control measures can end."
+  },
+  {
+   "term": "Endemic",
+   "def": "Continuously present in a population without needing to be reintroduced from outside."
+  },
+  {
+   "term": "Basic reproduction number (R₀)",
+   "def": "The average number of people infected by one case in a population where nobody is immune."
+  },
+  {
+   "term": "Surveillance and containment",
+   "def": "The strategy of finding every case quickly, isolating it, and vaccinating contacts and people nearby."
+  },
+  {
+   "term": "Variola major and variola minor",
+   "def": "The severe and the milder forms of smallpox, caused by related strains of the variola virus."
+  },
+  {
+   "term": "Free riding",
+   "def": "Enjoying a shared benefit while leaving others to pay for it."
+  },
+  {
+   "term": "Freeze-drying",
+   "def": "Removing water from a frozen product under vacuum, which allows a vaccine to survive without refrigeration."
+  },
+  {
+   "term": "Discount rate",
+   "def": "The yearly percentage used to convert future costs and benefits into present values."
+  }
+ ],
+ "check": [
+  {
+   "q": "What did independent testing reveal about the vaccine intended for use in 1967?",
+   "a": "Around 80 per cent or more was seriously substandard",
+   "wrong": [
+    "Nearly all of it was already of high quality",
+    "It protected against the mild form of smallpox only",
+    "It could be used only with jet injectors"
+   ],
+   "why": "Henderson regarded the correction of vaccine quality as fundamental; by 1973 all vaccine in use met the required standard."
+  },
+  {
+   "q": "In the model R = R₀(1 − p)(1 − q), with R₀ = 5 and 60 per cent of people immune, how much of the remaining transmission must containment prevent?",
+   "a": "More than half",
+   "wrong": [
+    "More than 80 per cent",
+    "About one tenth",
+    "None, because the immunity threshold has been passed"
+   ],
+   "why": "With 60 per cent immune, R is 5 × 0.4 = 2, so more than half of the remaining transmission must be stopped to bring R below 1."
+  },
+  {
+   "q": "How does Bhattacharya's work change the older account of eradication in India?",
+   "a": "It emphasises local workers, internal disagreement and adaptation to each district",
+   "wrong": [
+    "It shows that no international staff worked in India",
+    "It proves that smallpox had already disappeared by 1967",
+    "It argues that mass vaccination alone ended the disease"
+   ],
+   "why": "Unpublished correspondence shows a divided administration and a campaign that succeeded by adjusting its methods to local conditions."
+  },
+  {
+   "q": "What is known about how Janet Parker was infected in 1978?",
+   "a": "The virus came from the laboratory in her building, but its route is not established",
+   "wrong": [
+    "She was infected while travelling in Somalia",
+    "The court proved that it travelled through a duct",
+    "The virus came from an unrelated outbreak in the city"
+   ],
+   "why": "The official inquiry favoured a service duct, but experts disputed this at the trial and the university was acquitted."
+  }
+ ],
+ "discussion": [
+  "Can coercion in the final stage of an eradication campaign be justified by benefits to later generations, and who should have the authority to decide?",
+  "Should the two remaining collections of variola virus be destroyed, given that destruction cannot show that no other samples exist?",
+  "Is the success of smallpox eradication an argument for other single-disease campaigns, or for investment in general health services?"
+ ],
+ "sources": [
+  {
+   "title": "Lessons from the eradication of smallpox: an interview with D. A. Henderson (Henderson and Klepac, 2013)",
+   "publisher": "Philosophical Transactions of the Royal Society B, via PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3720050"
+  },
+  {
+   "title": "Economic considerations for the eradication endgame (Barrett, 2013)",
+   "publisher": "Philosophical Transactions of the Royal Society B, via PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3720047"
+  },
+  {
+   "title": "Uncertain Advances: A Review of the Final Phases of the Smallpox Eradication Program in India, 1960-1980 (Bhattacharya, 2004)",
+   "publisher": "American Journal of Public Health, via PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1448554/"
+  },
+  {
+   "title": "A Tale of Two Global Health Programs: Smallpox Eradication's Lessons for the Antipolio Campaign in India (Bhattacharya and Dasgupta, 2009)",
+   "publisher": "American Journal of Public Health, via PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2696658/"
+  },
+  {
+   "title": "Intimidation, coercion and resistance in the final stages of the South Asian Smallpox Eradication Campaign, 1973-1975 (Greenough, 1995)",
+   "publisher": "Social Science and Medicine, abstract on PubMed",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/7502097/"
+  },
+  {
+   "title": "History of Smallpox",
+   "publisher": "Centers for Disease Control and Prevention",
+   "url": "https://www.cdc.gov/smallpox/about/history.html"
+  },
+  {
+   "title": "How the world wiped out smallpox",
+   "publisher": "Works in Progress",
+   "url": "https://worksinprogress.co/issue/how-the-world-wiped-out-smallpox/"
+  },
+  {
+   "title": "Bifurcated needle",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bifurcated_needle"
+  },
+  {
+   "title": "1974 smallpox epidemic in India",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/1974_smallpox_epidemic_in_India"
+  },
+  {
+   "title": "Ali Maow Maalin",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ali_Maow_Maalin"
+  },
+  {
+   "title": "1978 smallpox outbreak in the United Kingdom",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/1978_smallpox_outbreak_in_the_United_Kingdom"
+  },
+  {
+   "title": "Smallpox virus retention debate",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Smallpox_virus_retention_debate"
+  },
+  {
+   "title": "Smallpox",
+   "publisher": "World Health Organization",
+   "url": "https://www.who.int/health-topics/smallpox"
+  },
+  {
+   "title": "Basic reproduction number",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Basic_reproduction_number"
+  }
+ ]
+}

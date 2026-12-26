@@ -1,0 +1,278 @@
+{
+ "n": 3,
+ "title": "Organised Calculation: Human Computers, the Division of Mental Labour and Coded Control before 1900",
+ "when": "1750s – 1900s",
+ "abstract": "Before the twentieth century a computer was a person. This chapter examines how large calculations were divided, supervised and checked, using four cases: the prediction of the return of Halley's comet in 1758, the British Nautical Almanac, the French Cadastre tables of the 1790s, and the classification of stellar spectra at Harvard College Observatory. A fifth case, the Jacquard mechanism, concerns the storage of instructions in material form. The chapter explains why the method of differences allowed skilled analysis to be separated from unskilled addition, how duplicate calculation and differencing exposed errors, and what each check could not detect. It also reconsiders a famous story. Archival work by Denis Roegel indicates that Gaspard de Prony's workforce was probably no more than about 25 people at any one time, and that the image of a room full of unemployed hairdressers rests on slight evidence. The conclusion is that organised human calculation supplied later computing with concepts of procedure, verification and labour cost, although not with a simple line of descent.",
+ "sections": [
+  {
+   "heading": "Computing as an occupation",
+   "blocks": [
+    "The English word \"computer\" is recorded from 1613 in the sense of a person who computes [1]. The occupation behind the word was already established. John Napier, who died in 1617, referred to learned men who might have \"plenty of pupils and computers\" to help construct a better table of logarithms, and astronomers of the Renaissance often employed assistants to work out the positions of planets [1]. For the next three centuries the term covered many conditions of work, from the mathematician who took on a prediction as a scientific challenge to the household paid by the piece and the salaried office worker following a printed form.",
+    "Two features of numerical work made it unusual among skilled occupations. The product was a public good in the economist's sense. Once a table had been calculated and printed, any number of people could use it without wearing it out, so it was reasonable to spend a great deal on a single careful calculation. The quality of the product, on the other hand, was invisible. A wrong digit looks exactly like a right one. Buyers could seldom judge a table by examining it, and the organisers of calculation therefore had to build reliability into the process of production.",
+    "This makes the history of human computers a history of organisation as much as of mathematics. Three questions recur. How can a large problem be divided into parts that different people can do independently? How little does each person need to understand? How can errors be found at a cost lower than that of doing everything again? The cases below gave different answers. Each combined a mathematical method with a labour market, and neither can be understood without the other."
+   ]
+  },
+  {
+   "heading": "A shared calculation: the comet of 1758",
+   "blocks": [
+    "Edmond Halley had concluded that the comets of 1531, 1607 and 1682 were one object, and that it would return about 1758 [2]. The intervals between its appearances were not equal, and the likely cause was the attraction of the large planets. To improve on Halley's estimate it was necessary to work out how Jupiter and Saturn had altered the motion of the comet during its preceding revolutions. No formula gives the answer directly. The disturbing force depends on the changing distances of the planets from the comet, so its effect must be accumulated in small steps along the orbit.",
+    "The work began in June 1757. Alexis Clairaut supplied the plan of calculation, and the astronomer Jérôme Lalande and Nicole-Reine Lepaute carried out much of the arithmetic, determining the distances of Jupiter and Saturn from the comet for each successive degree over a period of 150 years [3]. Lalande later wrote that \"during six months we calculated from morning to night\", and that he could not have finished without Lepaute [3]. On 14 November 1758 Clairaut announced the expected date of the closest approach to the Sun, or perihelion, as about the middle of the following April [3].",
+    "The procedure is recognisable as numerical integration. In a simplified form, the change in a quantity such as the comet's period is found by adding many small contributions.",
+    {
+     "eq": "ΔP ≈ Σ f(θᵢ) × Δθ",
+     "where": "ΔP is the accumulated change in the quantity concerned, f(θᵢ) the rate of change caused by a planet when the comet is at angle θᵢ of its orbit, and Δθ the size of each step"
+    },
+    "Two kinds of error follow. The first comes from the finite step and from terms left out of the theory. The second comes from slips and rounding, and grows with the number of steps. Reducing the step makes the first smaller and the second larger, and it increases the cost of the work in direct proportion. Every later user of numerical methods, human or electronic, has faced the same balance.",
+    "The comet was seen on 25 December 1758 by Johann Georg Palitzsch, a farmer and amateur astronomer, and passed perihelion on 13 March 1759. The team had calculated a delay of 618 days due to Jupiter and Saturn, and the predicted date, usually given as 13 April, was about a month late [2]. An error of 31 days in a revolution of about 76 years, or some 27,800 days, is roughly 0.1 per cent. It is more demanding, and more informative, to compare it with the 618 days that the calculation had been designed to find. On that measure the error was about five per cent. The masses of Jupiter and Saturn were imperfectly known, and planets not yet discovered could not be included at all.",
+    "The affair is also a well documented case of selective credit. When Clairaut published his theory of comets in 1760 he named others who had assisted but not Lepaute. The omission contributed to a break with Lalande, who acknowledged her contribution in his own work [3]. Lepaute went on to calculate for the Connaissance des temps, the French astronomical almanac, and she alone computed the positions of the Sun, Moon and planets in one volume of the Ephémérides [3]. She is better known than most computers of the period largely because a colleague chose to write about her."
+   ]
+  },
+  {
+   "heading": "The Nautical Almanac: distributed work and paired checking",
+   "blocks": [
+    "Nevil Maskelyne became Astronomer Royal in 1765 and organised the calculation of the British Nautical Almanac, which was intended especially for finding longitude at sea [4]. The method of lunar distances treats the sky as a clock. The Moon moves eastward against the stars by about 360 degrees in 27.3 days, or 0.55 degrees an hour. A navigator who measures the angle between the Moon and a star, and corrects the observation, can compare it with a table predicting the time at Greenwich at which that angle would occur. The difference between Greenwich time and local time gives the longitude, at 15 degrees for each hour.",
+    "The figures show why accuracy mattered. An error of one minute of arc in the predicted distance corresponds to about 1.8 minutes of time, since the Moon covers only about 33 minutes of arc in an hour. During 1.8 minutes the Earth turns through about 0.45 degrees. At the equator this is about 27 nautical miles. The method therefore magnifies a small error in the table by a factor of nearly thirty, before any error of observation is added. The almanac was calculated up to ten years in advance [4], so a mistake could not easily be noticed by comparison with the sky before the book was in use.",
+    "Maskelyne did not assemble his computers in one place. The work was done by scattered individuals working at home, about 35 in all between the 1780s and 1815 [1]. His method of control was to have the same calculation done twice by different people and to pass both results to a third, the comparer. A description of the comparer's duties, preserved among the papers of the Board of Longitude, tells him to compare the results of \"the two anti-computers\" by means of differences and by calculations from the tables, so as to discover which of them was in error, and to require the faulty place to be revised [5]. The curious term \"anti-computer\" expresses the principle well. The two workers were meant to be independent opponents whose agreement would have evidential value.",
+    "How strong is such a check? Suppose that each computer makes an error in one entry out of a hundred, that the errors are independent, and that a wrong digit is equally likely to be any of the nine wrong digits. The probability that both make the same mistake in the same entry is 0.01 × 0.01 / 9, or about one in 90,000. Double calculation thus reduces undetected random errors by a factor of nearly a thousand at about twice the cost, plus that of the comparer. The assumption of independence carries the whole argument. If the two computers copy from each other, use the same faulty table or follow the same mistaken instruction, their agreement proves nothing. This is why the comparer needed a second kind of test, based on the smoothness of the numbers themselves.",
+    "The domestic organisation of the work also shaped who could do it. John Edwards, a clergyman of Ludlow, was paid for computing from 1773, although his wife Mary did most of it. After his death in 1784 she continued under her own name, and it was her only source of income. She was one of very few women paid directly by the Board. When Maskelyne died in 1811 his successor John Pond gave her less work, and the Board instructed him to continue supplying it [6]. Her daughter Eliza worked as a computer until 1832, when calculation was brought together in a London office under Civil Service rules that left no place for women [6]. The office pattern spread. From 1835 the Astronomer Royal George Airy hired computers, some as young as fifteen, to work at Greenwich, and his methods remained the standard there for about eighty years [1]. Centralisation is commonly described as an improvement in efficiency. In this instance it also removed people who had shown for half a century that they could do the work."
+   ]
+  },
+  {
+   "heading": "Differences: turning analysis into addition",
+   "blocks": [
+    "The mathematical tool that made a more radical division of labour possible was the method of finite differences. Take the values of a function at equal intervals and subtract each from the next. Repeat the operation on the results. For a polynomial of degree n, the n-th differences are constant. The process can then be reversed, so that once the starting value of each order of difference is known, the whole table can be extended by addition alone.",
+    {
+     "eq": "Δf(x) = f(x + h) − f(x);  Δ²f(x) = Δf(x + h) − Δf(x);  and so on",
+     "where": "h is the interval between successive entries in the table and Δ, Δ², … are the first, second and higher differences"
+    },
+    "Logarithms are not polynomials, but over a short range they behave almost as if they were. The common logarithm of 10,000 is 4, and the difference to the next entry is 0.0000434273. The second difference is about −0.0000000043, and the third is smaller than a millionth of a millionth. A specialist can calculate a few exact values, called pivots, and the starting differences at each. An assistant who knows nothing of logarithms can then fill the space between two pivots by repeated addition and subtraction. In the French tables described below the pivots for the logarithms of numbers were 200 entries apart, and higher differences were carried to extra decimal places so that accumulated rounding would remain within the chosen limit [7].",
+    "The arrangement contains its own test. When the assistant arrives at the next pivot, the number obtained by two hundred additions should agree with the number calculated independently. Any mistake on the way will usually show. Its position can also be found, because a single wrong value leaves a characteristic trace. Suppose that in a table of cubes 125 is misprinted as 135. The correct third differences are all 6. The faulty table gives 6, 16, −24, 36, −4, which depart from 6 by 0, +10, −30, +30 and −10. These are the error multiplied by the binomial numbers 1, 3, 3, 1 with alternating signs. The disturbance grows with each order of differences and points to the entry responsible.",
+    "The extra decimal places were chosen by a calculation of the largest possible error. In the logarithms of numbers the results were carried to 14 places, the first differences to 16, the second to 18, and so on. An initial error of one unit in the last place of the first difference is added 200 times by the end of an interval. One in the second difference enters 200 × 199 / 2 = 19,900 times. If all such errors pointed in the same direction, their sum would still be only about one unit in the thirteenth place [7]. The guard digits therefore had to increase with the order of the difference, because higher differences are summed more often. To state a tolerance first and then derive the working precision from it is standard practice in numerical analysis today. The computers in the third section did not need to know that it had been done.",
+    "Differencing complements duplicate work. Duplicate calculation finds random slips but misses shared ones. Differencing needs only one copy and finds isolated errors however they arose, including errors by the printer. It does not notice a smooth error, such as a wrong starting value that shifts all later entries by a gradually changing amount. A careful office used both."
+   ]
+  },
+  {
+   "heading": "The tables of the French Cadastre",
+   "blocks": [
+    "In the early 1790s the revolutionary administration of France planned a national survey for the assessment of land tax, and with it new decimal units, including a right angle divided into a hundred parts. New trigonometric tables were required. Gaspard de Prony, the engineer placed in charge, decided to produce them on a scale that would surpass all earlier work. A report of July 1794 planned sines calculated to 25 decimal places and printed to 22, logarithms of sines and tangents to twelve places, and the logarithms of all numbers from 1 to 200,000 to twelve places [7].",
+    "Prony's organisation, which he connected with Adam Smith's account of pin making, had three sections. According to the description given by Charles Babbage in 1832, the first consisted of five or six leading mathematicians who chose the formulae. The second had seven or eight people of considerable mathematical knowledge, who converted the formulae into numbers and checked the results. The third had between sixty and eighty members, who received the starting figures and used only addition and subtraction [8]. Babbage reported that nine-tenths of this third class knew no arithmetic beyond these two operations, and added that \"these persons were usually found more correct in their calculations\" than those with a fuller knowledge of the subject [8].",
+    "The economic argument is that skill should be used only where it is needed. If a task requires different levels of ability at different stages, an undivided workshop must pay the highest rate for all of it. Divided work lets the organiser buy exactly the quantity of each skill required, a point now known as the Babbage principle. The surviving salary lists show the scale of the differences. In the autumn of 1794 Prony received 6,000 livres a year, members of the second salary class between 4,500 and 5,000, and those in the seventh 1,400 [7].",
+    "The output can be estimated from the archive. One of the computers, Louis Saget the younger, asked for a rise in September 1795, claiming to calculate 200 logarithms a day and to be among the best. He was earning 2,600 francs, and Prony granted 3,000 [7]. Since each logarithm requires several additions, this agrees with a modern estimate of 900 to 1,000 additions or subtractions in a day [7]. Roegel assumes a more typical rate of 100 correct results a day and about 400,000 values, all calculated twice. That makes 800,000 / 100 = 8,000 working days, or 16 people working for 500 days [7].",
+    "The archive also shows how the verification worked in practice. Rough calculations were made on separate sheets and copied on to forms, so the bound volumes do not preserve the actual work. Where a calculation had drifted away from the next pivot, the faulty part was sometimes covered with a new slip on which the values had been worked backwards from the later pivot until they met the good ones. About twenty different hands can be distinguished, with differing forms of numerals that could themselves cause errors in copying, and the number of digits carried was not always consistent [7]. The system was not a perfect machine made of people. It was an office in which mistakes were expected, found and repaired, with traces of improvisation that the published descriptions did not mention.",
+    "The calculations were largely complete by 1796 and were preserved in two independent manuscript sets. They were not published in full. The government had contracted with the printer Firmin Didot for 500 copies, but payments fell into disorder during the inflation of the period, and decimal division of the angle lost official support. An attempt in 1819 to finance publication jointly with Britain foundered on cost, on changes of government and on the unfamiliar division of the circle. The trigonometric part alone was estimated at 144,000 francs, with 97,800 more for the logarithms of numbers [7]. The project succeeded as an organisation of labour and failed as a publication, and its influence came through the descriptions of it, chiefly Babbage's."
+   ]
+  },
+  {
+   "heading": "Coded control: the Jacquard mechanism",
+   "blocks": [
+    "Weaving a figured silk poses a problem of control. For every passage of the weft, a particular selection of warp threads has to be raised, and the selection changes from row to row. Joseph-Marie Jacquard's mechanism of 1804 made the selection with punched cards. The cards were laced into a chain, with one card for each row of the design. Needles pressed against a card either entered a hole or were pushed back, and so determined which hooks, and hence which threads, would be lifted [9]. A head with 400 hooks and four threads tied to each hook could control a fabric 1,600 threads wide [9].",
+    "In modern terms such a card holds 400 binary choices. The portrait of Jacquard woven in silk in 1839 used 24,000 cards [10]. If a mechanism of 400 hooks is assumed for illustration, the chain would contain 9.6 million choices, or about 1.2 million bytes. The comparison is only one of quantity. The chain is a sequence of fixed patterns. It includes no arithmetic, and nothing that happens in the cloth can alter which card comes next.",
+    "The invention was cumulative. Basile Bouchon had used a perforated paper band in 1725, Jean-Baptiste Falcon separate cards in 1728, and Jacques Vaucanson an automatic arrangement in the 1740s [9]. In 1805 the loom was declared public property. Jacquard received a pension of 3,000 francs and a royalty of 50 francs on each loom bought and used between 1805 and 1811 [10]. The often repeated statement that 11,000 looms were at work in France by 1812 has been challenged. Few were sold at first because the card mechanism gave trouble, and sales rose only after 1815, when Jean Antoine Breton had improved it [10].",
+    "The significance for computing lies in the separation of three things: the machine, the pattern, and the person who prepared the pattern. The skill of selecting threads was exercised once, by the designer and the card cutter, and was then replayed at will. This is the same economy as that of a printed table, applied to action and not to numbers. It carried a social cost that was understood at the time, and silk workers opposed the machine for fear of losing employment [10]."
+   ]
+  },
+  {
+   "heading": "Classification as computation: Harvard College Observatory",
+   "blocks": [
+    "By the later nineteenth century photography had changed the character of astronomical labour. The scarce resource was no longer observing time but the examination of plates. Edward Pickering, director of the Harvard College Observatory from 1877 to 1919, employed more than eighty women for the purpose, commonly at 25 to 50 cents an hour, above the pay of factory work and below that of clerical work [11]. Pickering's use of women was partly a decision about cost, because lower wages allowed a larger staff for the same budget [11].",
+    "Table 1 sets the Harvard catalogues beside the other projects. The Draper Catalogue of 1890, on which Williamina Fleming did most of the classification, contained 10,351 stars. The Henry Draper Catalogue, published between 1918 and 1924, had 225,300, classified chiefly by Annie Jump Cannon and her assistants between 1911 and 1915 at a rate of about 5,000 a month [12]. At that rate the main catalogue represents some 45 months of classification, which agrees with the recorded dates.",
+    {
+     "table": {
+      "caption": "Table 1. Four organised calculations compared, with figures as reported in the sources [1, 2, 3, 4, 5, 7, 11, 12]",
+      "head": [
+       "Project",
+       "Main period of work",
+       "People",
+       "Scale",
+       "Principal check"
+      ],
+      "rows": [
+       [
+        "Return of Halley's comet",
+        "June 1757 to November 1758",
+        "3 named",
+        "Planetary distances at each degree over 150 years",
+        "Comparison with the sky; error about 31 days"
+       ],
+       [
+        "Nautical Almanac under Maskelyne",
+        "From 1765 to 1811",
+        "About 35 computers, with comparers",
+        "Annual volumes, up to ten years ahead",
+        "Two computers and a comparer"
+       ],
+       [
+        "Tables of the Cadastre",
+        "1793 to 1796",
+        "Reported as 60 to 80; probably 25 or fewer at one time",
+        "About 400,000 values, each calculated twice",
+        "Pivots and two independent sets"
+       ],
+       [
+        "Henry Draper Catalogue",
+        "Classified 1911 to 1915",
+        "Cannon and assistants",
+        "225,300 stars",
+        "Uniform judgement by one principal classifier"
+       ]
+      ]
+     }
+    },
+    "The work was not arithmetic in the narrow sense. Classifying a spectrum means assigning a complex image to one of a limited number of categories by consistent criteria, a task that resisted mechanisation far longer than addition did. Cannon is reported to have classified as many as 300 stars an hour [11]. Her ordering of spectral classes was adopted by the International Astronomical Union in 1922 and remains the basis of the sequence O, B, A, F, G, K, M [11].",
+    "The division between routine and discovery was in practice weak. Fleming is credited with finding more than 300 stars and over 50 nebulae, Antonia Maury helped revise the system of classification, and Henrietta Leavitt found that the brightness of Cepheid variables depends on their period, which gave astronomy one of its most important measures of distance [11]. In Prony's scheme the lowest section was valued because it needed no understanding. At Harvard the people hired as cheap labour made original contributions precisely because they understood what they were looking at."
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "The most instructive dispute concerns the size and character of Prony's workforce. Prony himself wrote in 1801 of about sixty or eighty computers, and in 1832 of between 150 and 200 [7]. Many later authors repeated these figures and wrote of an enormous establishment. Denis Roegel compared them with staff lists, salary records and the names written in the manuscripts. A summary from late 1795 lists 18 computers and verifiers in the relevant section. He concludes that there were probably never more than 20 or 25 computers at work on the tables at one time, and he notes that Lalande, writing in 1795, gave the number as 15 [7].",
+    "The hairdressers are a related problem. The story that the third section was staffed by wig dressers who had lost their aristocratic customers goes back to Charles Dupin, a friend of Prony, in 1824. Prony does not seem to have mentioned it in his own writings. Roegel accepts that a few may have been former hairdressers, \"perhaps there were only two or three of them\", and regrets that later writers treated the whole workforce as belonging to that trade [7]. The anecdote survived because it illustrates so neatly the claim that calculation had been reduced to unskilled labour. Saget's letter, with its pride in speed and its demand for better pay, suggests something closer to a skilled occupation.",
+    "Contemporaries also disagreed about quality. In the 1870s the Scottish table maker Edward Sang argued that the computers had probably exchanged and corrected each other's sheets, which would have destroyed the independence of the two sets, and he complained of a \"laxity of discipline\". He had not seen the manuscripts. Roegel, who examined them in detail, found many local irregularities and at least one place where someone seems to have concealed an error, but judged that Sang's criticism was exaggerated and that the general agreement of the two sets reflects effective verification [7].",
+    "A wider question is whether these projects should be seen as ancestors of the computer. There is a documented link from Prony to Babbage, who saw that work requiring only addition by rule could be given to a machine [8]. In other cases the link is one of analogy. It is easy to describe Prony's first section as algorithm designers, his second as programmers and his third as processors, but the terms are ours. The same caution applies to the Jacquard card, which stored a pattern but could not respond to it. What can be said with confidence is that the organisers of human calculation had to make procedures explicit enough to be followed by strangers, and had to assume that some of their results would be wrong. Both requirements were inherited, in full, by those who later built machines."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Human computer",
+   "def": "A person employed or engaged to carry out calculations according to a prescribed method."
+  },
+  {
+   "term": "Perturbation",
+   "def": "A small change in the orbit of a body caused by the attraction of bodies other than the one it mainly orbits."
+  },
+  {
+   "term": "Numerical integration",
+   "def": "The calculation of an accumulated quantity by adding many small contributions instead of using an exact formula."
+  },
+  {
+   "term": "Finite differences",
+   "def": "The successive subtractions of neighbouring entries in a table, whose pattern allows the table to be extended or checked by simple arithmetic."
+  },
+  {
+   "term": "Pivot",
+   "def": "In table making, an accurately calculated entry from which neighbouring entries are produced by differences."
+  },
+  {
+   "term": "Comparer",
+   "def": "The person who checked two independent calculations of the Nautical Almanac against each other and located errors."
+  },
+  {
+   "term": "Babbage principle",
+   "def": "The observation that dividing work by level of skill lets an employer pay for expensive skill only where it is required."
+  },
+  {
+   "term": "Spectral classification",
+   "def": "The assignment of stars to types according to the pattern of lines in their spectra."
+  }
+ ],
+ "check": [
+  {
+   "q": "Two independent computers agree on a wrong value. Which cause is the double-calculation system least able to detect?",
+   "a": "An error in the instructions or source table that both of them used",
+   "wrong": [
+    "A digit miscopied by one computer",
+    "A carry forgotten by one computer",
+    "A line omitted by one computer"
+   ],
+   "why": "Duplicate work detects errors that are independent. A shared cause leads both workers to the same wrong answer."
+  },
+  {
+   "q": "What pattern does a single wrong entry produce in the third differences of a table of cubes?",
+   "a": "The error multiplied by 1, −3, 3 and −1 in neighbouring positions",
+   "wrong": [
+    "A constant shift of all later third differences",
+    "One wrong third difference and no other change",
+    "Third differences that increase steadily from the error onwards"
+   ],
+   "why": "Repeated subtraction spreads the error according to the binomial coefficients with alternating signs, which reveals its position."
+  },
+  {
+   "q": "According to Roegel's study of staff lists, how large was the group of computers working on the Cadastre tables at any one time?",
+   "a": "Probably no more than 20 to 25",
+   "wrong": [
+    "Between 60 and 80, as Prony wrote in 1801",
+    "Between 150 and 200, as Prony wrote in 1832",
+    "Exactly three, one for each section of the organisation"
+   ],
+   "why": "Salary records and names in the manuscripts support a much smaller group than Prony's published statements, which later writers repeated."
+  },
+  {
+   "q": "Why did an error of one minute of arc in a lunar table produce a large error in longitude?",
+   "a": "The Moon moves slowly against the stars, so a small error in angle corresponds to a considerable error in time",
+   "wrong": [
+    "The Moon is much nearer to the Earth than the stars are",
+    "Longitude is measured in hours and cannot be converted exactly to degrees",
+    "The tables were calculated for the equator and not for higher latitudes"
+   ],
+   "why": "At about 33 minutes of arc an hour, one minute of arc means nearly two minutes of time, during which the Earth turns by about 0.45 degrees."
+  }
+ ],
+ "discussion": [
+  "Prony's scheme valued workers who did not need to understand the calculation, while Harvard benefited from workers who did. What features of the two tasks explain the difference?",
+  "Why do colourful details such as the story of the hairdressers survive in histories of technology even when their documentary basis is slight?",
+  "Was the centralisation of the Nautical Almanac in 1832 a technical improvement, a social exclusion or both, and what evidence would be needed to decide?"
+ ],
+ "sources": [
+  {
+   "title": "Computer (occupation)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Computer_(occupation)"
+  },
+  {
+   "title": "Halley's Comet",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Halley%27s_Comet"
+  },
+  {
+   "title": "Nicole-Reine Lepaute (J. J. O'Connor and E. F. Robertson)",
+   "publisher": "MacTutor, University of St Andrews",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Lepaute/"
+  },
+  {
+   "title": "Manufacturing the Nautical Almanac (chapter summary, The Board of Longitude)",
+   "publisher": "Cambridge University Press",
+   "url": "https://www.cambridge.org/core/books/board-of-longitude/manufacturing-the-nautical-almanac/DD42A84ECB83A13698E945D2EA7E6069"
+  },
+  {
+   "title": "Checking for mistakes: business of the comparer (transcription from RGO 4/324)",
+   "publisher": "Royal Museums Greenwich",
+   "url": "https://www.rmg.co.uk/sites/default/files/import/media/pdf/Checking_for_mistakes.pdf"
+  },
+  {
+   "title": "Mary Edwards (human computer)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mary_Edwards_(human_computer)"
+  },
+  {
+   "title": "The great logarithmic and trigonometric tables of the French Cadastre: a preliminary investigation (Denis Roegel)",
+   "publisher": "LOCOMAT project, LORIA, Nancy",
+   "url": "https://locomat.loria.fr/cadastre/analysis.pdf"
+  },
+  {
+   "title": "On the Economy of Machinery and Manufactures (Charles Babbage, 1832)",
+   "publisher": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/cache/epub/4238/pg4238-images.html"
+  },
+  {
+   "title": "Jacquard machine",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jacquard_machine"
+  },
+  {
+   "title": "Joseph Marie Jacquard",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Joseph_Marie_Jacquard"
+  },
+  {
+   "title": "Harvard Computers",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Harvard_Computers"
+  },
+  {
+   "title": "Henry Draper Catalogue",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Henry_Draper_Catalogue"
+  }
+ ]
+}

@@ -1,0 +1,336 @@
+{
+ "n": 12,
+ "title": "Vaccine Platforms, Manufacture, Clinical Trials and the Cold Chain",
+ "when": "1900s – today (science)",
+ "abstract": "A vaccine is at once an immunological idea, a manufactured biological product, a body of statistical evidence and a perishable commodity. This chapter considers how these four aspects constrain one another. It compares the main platforms, from live attenuated viruses to conjugates and recombinant proteins, and shows that each solves one problem by accepting another. It then examines adjuvants and other ingredients, the fixed costs and long lead times of biological manufacture, and the sequence of clinical trials that precedes licensing. Worked examples show why the precision of an efficacy estimate depends on the number of cases and not on the number of volunteers, and why rare harms cannot be excluded before a vaccine is in general use; the withdrawal of the first rotavirus vaccine in 1999 is the principal case. The last sections follow the product through the cold chain, where accidental freezing has proved as serious a problem as heat, and review disagreements about placebo controls and the cost of development.",
+ "sections": [
+  {
+   "heading": "Platforms as compromises",
+   "blocks": [
+    "Vaccines are usually classified by what they contain. A more useful question is what each type asks of the recipient's immune system and of the manufacturer. A live attenuated vaccine contains an organism that can still multiply but has lost most of its capacity to cause disease. Because it multiplies, a small dose becomes a large stimulus, and because viral proteins are made inside cells, T cells are engaged as well as antibody. One injected dose usually produces immunity [1]. The measles, mumps, rubella, varicella and yellow fever vaccines are of this kind.",
+    "The same property is the source of the limitations. A living organism can be neutralised by antibody already present, including antibody that an infant has received from its mother, so the timing of the first dose is a compromise between protecting early and being effective [1]. A strain harmless to most people may cause severe infection in someone whose immunity is seriously impaired [1]. Live organisms may also change. The oral polio vaccine could in rare instances revert to a form able to cause paralysis, which is a principal reason why some countries that had eliminated the disease replaced it with an inactivated vaccine. Finally, living material is fragile, and is easily damaged by heat and light [1].",
+    "Inactivated vaccines reverse these terms. The organism is killed, usually by a chemical agent, and cannot multiply in anyone, whatever the state of their immunity. It is little affected by circulating antibody [1]. The cost is a weaker and narrower stimulus. Several doses are generally needed, the response is mainly antibody and not cellular immunity, and levels decline with time so that further doses may be required [1]. Inactivation is also a manufacturing step that must be complete in every batch, a requirement whose importance was to be demonstrated painfully by the polio programme of 1955.",
+    "Toxoids and purified subunits carry the reduction further by presenting only the component against which immunity is wanted. This limits unwanted reactions and makes the product easier to define chemically. It also removes most of the microbial features by which the innate immune system recognises danger, with the result that a purer vaccine is often a less effective one unless something is added. Much of modern vaccine design consists of removing material for the sake of safety and definition, and then restoring in controlled form the stimulus that was lost.",
+    {
+     "table": {
+      "caption": "Principal vaccine platforms compared [1, 2, 3]",
+      "head": [
+       "Platform",
+       "Example",
+       "Main advantage",
+       "Main limitation"
+      ],
+      "rows": [
+       [
+        "Live attenuated",
+        "Measles, varicella",
+        "Strong response, often from one dose",
+        "Unsuitable in severe immune deficiency; heat-sensitive"
+       ],
+       [
+        "Whole inactivated",
+        "Hepatitis A, rabies",
+        "Cannot replicate",
+        "Several doses; mainly antibody"
+       ],
+       [
+        "Toxoid",
+        "Diphtheria, tetanus",
+        "Targets the cause of illness directly",
+        "Does not itself eliminate the bacterium"
+       ],
+       [
+        "Polysaccharide",
+        "Early Hib vaccine",
+        "Chemically defined",
+        "Poor response in young children"
+       ],
+       [
+        "Conjugate",
+        "Hib, pneumococcal",
+        "Durable response in infants",
+        "Complex manufacture"
+       ],
+       [
+        "Recombinant protein",
+        "Hepatitis B, HPV",
+        "No pathogen used in production",
+        "Usually needs an adjuvant"
+       ]
+      ]
+     }
+    },
+    "Two newer platforms, viral vectors and messenger RNA, supply genetic instructions from which the recipient's own cells make the antigen for a limited period. They combine some features of live and subunit vaccines, since protein is produced within cells although no infectious organism is present. Their development is examined in chapter 18."
+   ]
+  },
+  {
+   "heading": "Two solutions in molecular design: conjugates and recombinant proteins",
+   "blocks": [
+    "Haemophilus influenzae type b, or Hib, shows how a detailed knowledge of immunity could be turned into a product. The bacterium is surrounded by a capsule of polysaccharide, and antibody to the capsule protects. A vaccine made of the purified sugar was marketed in the United States in 1985. It gave poor results in young children, the group in greatest danger of Hib meningitis, and was withdrawn in 1988 [2]. The reason lay in the way that antibody is controlled. A polysaccharide stimulates B cells without the assistance of helper T cells, because T cells recognise fragments of protein, and responses made without this help are weak in the first two years of life and leave little memory [1].",
+    "John Robbins and Rachel Schneerson at the National Institutes of Health, and Porter Anderson and David Smith in Boston, attached the polysaccharide by a covalent bond to a protein carrier [2]. A B cell that recognises the sugar takes in the whole assembly, displays fragments of the carrier, and so obtains help from T cells that recognise the protein. The principle had been known to experimental immunologists since the work on small synthetic molecules carried out by Karl Landsteiner's generation. What was new was its use to correct a specific deficiency in infants. The first conjugate was licensed in 1987 [2].",
+    "The results were exceptional. Invasive Hib disease in American children fell from between 40 and 100 cases per 100,000 to fewer than one [2]. At 70 per 100,000, the middle of the earlier range, a fall to one represents a reduction of 98.6 per cent. Vaccinated children were also less likely to carry the bacterium in the nose and throat, and disease declined among children too young to have been vaccinated [2]. The technique was then extended to pneumococcal and meningococcal bacteria.",
+    "Hepatitis B posed the opposite difficulty. The protective antigen was known, but the virus could not be grown in the laboratory in useful quantity. Baruch Blumberg's discovery of the surface antigen in the blood of infected people suggested an unusual source. The first American vaccine, licensed in 1981 and developed at Merck under Maurice Hilleman, consisted of surface protein purified from the plasma of carriers and treated with pepsin, urea and formaldehyde to inactivate any virus that might be present [3]. It was effective, but supply depended on donors, and confidence in any product of pooled blood was weakened by the emergence of AIDS in the same years.",
+    "Recombinant DNA offered another route. The gene for the surface protein was inserted into baker's yeast, and the protein was extracted from the yeast and combined with an aluminium adjuvant. The work drew on academic groups in San Francisco and Seattle and on the new firm Chiron as well as Merck. Approval on 23 July 1986 made it the first vaccine for human use produced by recombinant DNA methods [3]. The change affected more than safety. A vaccine whose raw material is a microorganism in a fermenter can be scaled up like an industrial chemical, whereas one whose raw material is human plasma cannot."
+   ]
+  },
+  {
+   "heading": "Adjuvants and the other contents of the vial",
+   "blocks": [
+    "Adjuvants came into use before they were understood. Early producers noticed that some batches of vaccine were more effective than others and that very thorough cleaning of vessels could reduce potency, a sign that contaminants were assisting the response [4]. Alexander Glenny and his colleagues reported in 1926 that diphtheria toxoid precipitated with alum gave better immunity than toxoid alone, and aluminium salts have remained the commonest adjuvants in human vaccines [4].",
+    "The traditional explanation was that aluminium holds the antigen at the injection site and releases it slowly. Experiments in which the deposit was surgically removed soon after injection, with little change in the antibody response, have thrown doubt on this account [4]. Alternatives include direct effects on dendritic cells, the release of inflammatory mediators, and a response to DNA from cells damaged by the injected material [4]. That there should still be several explanations for an ingredient in use for a century is a reminder that a product may be thoroughly characterised in terms of its effects and safety while its mechanism remains open.",
+    "Newer adjuvants were designed with innate receptors in mind. Oil-in-water emulsions such as MF59 are used in some influenza vaccines. The system called AS01 combines two immune stimulants in lipid particles and is used against shingles and malaria, and a short synthetic DNA sequence is used in one hepatitis B vaccine [4]. They make it possible to obtain good responses in older adults or with weak antigens. They also have to be assessed separately with each antigen. Pandemrix, an influenza vaccine containing the adjuvant AS03 and used in Europe in 2009, was associated with an increase in narcolepsy in children [4]. Whether the adjuvant, the viral component or infection with the pandemic virus itself was mainly responsible has been investigated at length without complete agreement.",
+    "The remaining ingredients serve practical purposes. Stabilisers, among them sugars, amino acids and gelatin, protect proteins or living organisms during drying and storage. Buffers control acidity. Preservatives are needed mainly in vials from which several doses are drawn, since each entry of a needle is an opportunity for contamination; a vaccine supplied in single-dose containers can usually do without them. Traces of substances used in production, such as egg protein, antibiotics or inactivating agents, may remain and are limited by specification. The choice between single and multiple doses in a container illustrates how such matters interact. Large vials cost less per dose and occupy less refrigerated space, but require preservative and lead to waste when few people attend a clinic."
+   ]
+  },
+  {
+   "heading": "Biological manufacture",
+   "blocks": [
+    "Producing a chemical drug consists largely of controlling known reactions. Producing a vaccine means managing living systems whose behaviour varies. Influenza vaccine shows the range of methods now in use. Most is still made in fertile hens' eggs, a technique more than 70 years old, in which virus is injected into the egg, allowed to multiply for several days, harvested, inactivated and purified [5]. A process using cultured mammalian cells was approved in the United States in 2012. In a third, approved in 2013, the gene for the main surface protein is carried by an insect virus into cultured cells, which make the protein without any influenza virus or eggs [5]. The older method persists because the plants exist, the costs are known and regulators have long experience of it. Its weaknesses are the need to arrange egg supplies far in advance and the tendency of some viruses to acquire mutations that suit growth in eggs but alter the antigen.",
+    "Purification, formulation, filling and testing take longer than growth. According to a review by Stanley Plotkin and colleagues, a production lot may require several months for influenza and up to three years for a complex combination vaccine, while the finished product has a shelf life of only one to three years [6]. The number of quality-assurance staff may be about half that of production workers [6]. In the United States manufacturers submit samples and test results for each lot to the Food and Drug Administration [7]. Final testing cannot by itself guarantee quality, because only a small sample is destroyed in testing and the rest is presumed to resemble it. For this reason regulation covers the process and the premises as well as the product, and a change of site or equipment may require new evidence.",
+    "The economic consequences are severe. Plotkin's group puts the cost of a production facility at between 50 and 500 million dollars for each antigen [6]. Most of the expense is incurred before the first dose is sold and does not fall if fewer are made. The average cost of a dose therefore depends strongly on volume.",
+    {
+     "eq": "c = F/(L × Q) + v",
+     "where": "c is average cost per dose, F the cost of the facility, L its working life in years, Q the number of doses made each year and v the cost of materials and labour per dose; interest is ignored for simplicity"
+    },
+    "Take a facility costing 200 million dollars and used for 20 years, which is 10 million a year before interest. At 5 million doses a year the building alone adds 2.00 dollars to each dose. At 50 million it adds 0.20. This arithmetic explains several features of the industry: the small number of producers, the importance of large and predictable orders from governments and international agencies, the reluctance to maintain idle capacity for epidemics, and the shortages that follow when a single plant fails. It also shows why the expiry of a patent does not lower prices as reliably as it does for simple drugs [6]. A competitor must build a factory and demonstrate its own process, not merely copy a molecule.",
+    "Growing demand from lower-income countries has revived interest in regional production. The attraction is security of supply, and the obstacle is scale. A plant built for one national market may never reach the volume at which its costs become competitive, and it needs a regulator able to oversee it. Plotkin and his colleagues note that many earlier attempts at local production failed, and that few African states then had regulatory authorities recognised by the World Health Organization as functional for the purpose [6]. Whether higher prices are a reasonable payment for independence is a political judgement. It is similar to the judgement that states make about food or energy, and it cannot be resolved by comparing unit costs alone."
+   ]
+  },
+  {
+   "heading": "Phased trials and the measurement of efficacy",
+   "blocks": [
+    "Testing in human volunteers proceeds through conventional phases. The American public health authorities describe Phase 1 as involving 20 to 100 people and concerned chiefly with safety, Phase 2 as involving several hundred who resemble the intended recipients, and Phase 3 as involving thousands and designed to determine whether the vaccine works [7]. Many recent Phase 3 trials have been far larger. The phases are stages of commitment as well as of knowledge. Each provides the justification for exposing more people and spending more money.",
+    "In the decisive trial participants are assigned at random to vaccine or control, and as far as possible neither they nor those who assess them know which they received. Randomisation protects against the self-selection that troubled Karl Pearson in 1904. Blinding protects against differences in behaviour and diagnosis after assignment. The main result is a comparison of attack rates.",
+    {
+     "eq": "VE = 1 − (a/n₁)/(b/n₀)",
+     "where": "VE is vaccine efficacy, a and b are the cases in the vaccine and control groups, and n₁ and n₀ the numbers in those groups"
+    },
+    "Suppose that 20,000 people receive a vaccine and 20,000 a placebo, and that 80 and 200 cases occur. Efficacy is 60 per cent, with an approximate 95 per cent confidence interval of 48 to 69. Suppose next that the same 40,000 volunteers are followed when the disease is ten times less common, and 8 and 20 cases occur. Efficacy is again 60 per cent, but the interval now runs from 9 to 82. The enrolment is identical and the information is very different. What determines precision is the number of cases. Sponsors therefore choose places where the infection is common, and many trials are planned to continue until a specified number of cases has accumulated, not for a specified time.",
+    "Efficacy also has no meaning apart from a defined endpoint. In its principal trials the rotavirus vaccine known as RV5 had an efficacy of 74 per cent against rotavirus gastroenteritis of any severity and 98 per cent against severe disease through the first full season [10]. Both statements are true of one product in the same study. A headline that gives a single figure without the outcome, the period and the population omits most of what is needed to interpret it. Effectiveness, the reduction observed in ordinary use, may differ again, because recipients, circulating strains, storage and adherence to the schedule are no longer controlled."
+   ]
+  },
+  {
+   "heading": "Rare harms: the case of RotaShield",
+   "blocks": [
+    "Before vaccination, rotavirus caused between 55,000 and 70,000 hospital admissions and 20 to 60 deaths a year among American children, and as many as 500,000 deaths a year worldwide [10]. RotaShield, the first licensed vaccine against it, was introduced in the United States in 1998. Within about a year reports to the surveillance system led to investigation of a link with intussusception, a form of bowel obstruction, and the vaccine was withdrawn. The risk was concentrated in the two weeks after the first dose and was estimated at about one case in 10,000 recipients [10].",
+    "The question naturally arises why the trials had not revealed it. Probability supplies much of the answer.",
+    {
+     "eq": "P = 1 − (1 − p)ⁿ",
+     "where": "P is the probability of observing at least one case, p the risk per recipient and n the number of recipients"
+    },
+    "With a risk of 1 in 10,000 and 3,000 vaccinated participants, the chance of seeing even one case is 26 per cent. With 30,000 it is 95 per cent. A single case would in any event prove little, since intussusception also occurs in infants who have not been vaccinated, and an excess has to be distinguished from this background. A useful approximation, sometimes called the rule of three, states that when no event has been seen in n people the true risk could still be as high as about 3/n. Absence of a harm from a trial with 3,000 recipients is thus compatible with a rate of one in a thousand.",
+    "The next generation of rotavirus vaccines was tested accordingly. The trials of each enrolled more than 60,000 infants and showed no increase in intussusception [10]. After licensing, still larger surveillance found a small excess, estimated in the United States at between one in 20,000 and one in 100,000 vaccinated infants [10]. The trials had not been defective. If about half the infants in such a trial receive the vaccine, a risk of 1 in 50,000 would be expected to cause fewer than one additional case.",
+    "The decision to continue using the later vaccines rested on comparison. In a yearly birth cohort of four million, the estimated risk corresponds to between 40 and 200 additional cases of a treatable condition if all are vaccinated, against some 45,000 hospital admissions prevented each year [10]. The calculation would have favoured RotaShield as well in countries where rotavirus killed many children. Its withdrawal in the United States nevertheless ended its prospects elsewhere, because governments were reluctant to accept a product abandoned in its country of origin. Several years passed before replacements were available. Whether that was the right outcome remains one of the most discussed questions in vaccine policy.",
+    "The episode is often cited as proof that surveillance works, and it does show this. Reports came in, epidemiological studies tested the suspicion, and policy changed within about a year. American monitoring now combines a system open to reports from anyone, which is sensitive but cannot establish cause, with linked medical records that permit comparison of vaccinated and unvaccinated periods or people [7]. Neither is sufficient alone. The first generates hypotheses and the second tests them."
+   ]
+  },
+  {
+   "heading": "The cold chain",
+   "blocks": [
+    "Nearly all vaccines are intended to be kept between 2 and 8 degrees Celsius from factory to patient [12]. Loss of potency through heat is a chemical process and proceeds faster as temperature rises. The relation is commonly described by the Arrhenius equation, which is also the basis of the vaccine vial monitor.",
+    {
+     "eq": "k₂/k₁ = exp[(E/R) × (1/T₁ − 1/T₂)]",
+     "where": "k₁ and k₂ are reaction rates at absolute temperatures T₁ and T₂, E is the activation energy and R the gas constant, 8.314 joules per mole per kelvin"
+    },
+    "With an illustrative activation energy of 100 kilojoules per mole, change proceeds about 87 times faster at 37 degrees than at 5. An indicator that reaches its limit after 14 days at 37 degrees would then last for more than three years in a properly run refrigerator, and about 67 days at 25 degrees. The monitor is a heat-sensitive square printed inside a circle on the label. It darkens irreversibly, and when it matches the circle the vial must be discarded. Several grades are made to match vaccines of different stability, reaching the end point at 37 degrees in 2 days for oral polio vaccine, 7, 14, or 30 days for hepatitis B [9]. The device was first used in 1996, and more than 6.6 billion had been used by 2017 [9]. Its importance is as much administrative as chemical. It records the history of the individual vial and allows a health worker to act on evidence and not on the assumption that a break in refrigeration has ruined everything.",
+    "The monitor does not detect freezing, which was long the neglected half of the problem. Vaccines containing aluminium salts are damaged when they freeze, and thawing does not restore them. A systematic review by Dipika Matthias and colleagues in 2007 collected 35 studies and found freezing temperatures in 14 to 35 per cent of refrigerators or shipments, on average, depending on the setting. In the six studies that followed vaccine through the whole of distribution, 75 to 100 per cent of shipments had been exposed at least once [12].",
+    "The two findings are compatible, as a short calculation shows. If a consignment passes through four stages, each with an independent 25 per cent chance of exposure, the probability of at least one exposure is 1 minus 0.75 to the fourth power, or 68 per cent. Modest failure at each stage accumulates into frequent failure of the system. The review also found no significant difference between richer and poorer countries once the rigour of monitoring was considered; studies that measured temperature continuously found more freezing everywhere [12]. A principal cause was the well-meant use of ice packs taken directly from the freezer. Decades of training had emphasised protection from heat, and the effort to prevent one kind of damage had increased the other.",
+    "Several remedies were inexpensive. The review recommended cool water packs in place of frozen ones, refrigerators designed so that they cannot freeze their contents, continuous temperature recording, and greater use of the heat stability that some vaccines already possess, with monitors to show when the limit had been reached [12]. The last proposal amounts to a change in outlook, from protecting every vaccine by one rule to managing each product according to its measured properties."
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "The use of placebos when an effective vaccine already exists is the most persistent ethical dispute in the field. If participants could be given a proven vaccine, withholding it appears to use them as instruments. If the proven vaccine is unavailable or unaffordable where the trial takes place, however, or has not been shown to work there, a comparison with placebo may answer the question that matters to that population. An expert panel convened by the World Health Organization concluded in 2014 that such trials are clearly unacceptable when a highly effective and safe vaccine is accessible in the local public health system and the risk of going without it cannot be mitigated, but may be justified in defined circumstances, including the development of an affordable local product [11]. One of its examples is an Indian rotavirus vaccine that was tested against placebo with active monitoring and early treatment of illness [11].",
+    "Critics reply that lack of access is itself the product of political and commercial decisions, and that research should not take advantage of a deprivation that it could help to end. The panel recognised that existing ethical guidelines conflict, and that some allow only minimal additional risk while its own recommendation accepts more [11]. The disagreement is not one that better statistics can settle, because it concerns what sponsors owe to participants and communities.",
+    "The cost and duration of development are also disputed. A study by Esther Pronker and colleagues of projects between 1998 and 2009 estimated an average of 10.71 years from preclinical work to registration and a probability of about 6 per cent that a preclinical candidate would reach the market [8].",
+    {
+     "table": {
+      "caption": "Average duration of vaccine development stages, projects of 1998 to 2009, in years [8]",
+      "head": [
+       "Stage",
+       "All vaccines",
+       "Pandemic influenza"
+      ],
+      "rows": [
+       [
+        "Preclinical",
+        "1.50",
+        "1.57"
+       ],
+       [
+        "Phase 1",
+        "2.48",
+        "1.90"
+       ],
+       [
+        "Phase 2",
+        "2.86",
+        "1.50"
+       ],
+       [
+        "Phase 3",
+        "2.64",
+        "2.26"
+       ],
+       [
+        "Registration",
+        "1.24",
+        "1.32"
+       ]
+      ]
+     }
+    },
+    "These figures are averages from a commercial database. The authors acknowledge that abandoned projects and early laboratory work are under-reported, and that the variation between projects is large [8]. Estimates of cost are less certain still, since they depend on confidential accounts, on how the expense of failures is shared among successes, and on whether publicly funded research is counted. The table does, however, show one important fact. Much of the total consists of stages carried out in sequence, partly because each is a financial risk that investors prefer to take only when the previous one has succeeded. When governments bear that risk, stages can overlap without being omitted, a possibility that would be tested in 2020.",
+    "The four aspects considered here are usually the responsibility of different professions, and failures tend to occur where one hands over to another. A strong antigen may be too fragile to distribute, a well-made product may be given too late in childhood, and a statistically impressive trial may measure an outcome that matters little to patients. The history of polio vaccination, to which the next chapters turn, tested all of these connections at once and in public. It provided the largest field trial that had yet been attempted, and soon afterwards a manufacturing failure that changed the regulation of vaccines permanently."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Attenuation",
+   "def": "The weakening of a living organism so that it still provokes immunity but rarely causes disease."
+  },
+  {
+   "term": "Conjugate vaccine",
+   "def": "A vaccine in which a bacterial polysaccharide is chemically bonded to a protein so that T cells can assist the antibody response."
+  },
+  {
+   "term": "Recombinant vaccine",
+   "def": "A vaccine whose antigen is produced by cells carrying an inserted gene from the pathogen."
+  },
+  {
+   "term": "Lot",
+   "def": "A quantity of vaccine produced in one manufacturing cycle and tested and released as a unit."
+  },
+  {
+   "term": "Endpoint",
+   "def": "The outcome defined in advance by which the result of a trial is judged, such as severe disease confirmed by a laboratory test."
+  },
+  {
+   "term": "Vaccine effectiveness",
+   "def": "The reduction in disease associated with a vaccine under ordinary conditions of use, as distinct from efficacy in a controlled trial."
+  },
+  {
+   "term": "Intussusception",
+   "def": "A form of bowel obstruction in which one segment of intestine slides into the next."
+  },
+  {
+   "term": "Cold chain",
+   "def": "The sequence of storage and transport arrangements that keeps vaccine within its specified temperature range from manufacture to use."
+  },
+  {
+   "term": "Vaccine vial monitor",
+   "def": "A label containing a heat-sensitive material that darkens with cumulative exposure to heat and shows when a vial must be discarded."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why did joining the Hib polysaccharide to a protein improve the response of infants?",
+   "a": "B cells that take up the conjugate can display protein fragments and obtain help from T cells",
+   "wrong": [
+    "The protein kills the bacterium directly in the bloodstream",
+    "The polysaccharide becomes able to multiply in the body",
+    "The protein prevents maternal antibody from entering the infant"
+   ],
+   "why": "T cells recognise protein fragments and not sugars, so the carrier recruits the T cell help needed for strong, lasting antibody in infants."
+  },
+  {
+   "q": "Two trials enrol the same number of volunteers and both estimate 60 per cent efficacy. Why may one be far more precise?",
+   "a": "It recorded more cases of the disease",
+   "wrong": [
+    "It took place over a shorter period",
+    "It used a more expensive vaccine",
+    "It had fewer cases in the control group"
+   ],
+   "why": "The width of the confidence interval depends mainly on the number of cases, not on the number of people enrolled."
+  },
+  {
+   "q": "A harm occurs in 1 of every 10,000 recipients. What is the approximate chance that a trial with 3,000 recipients will include at least one case?",
+   "a": "26 per cent",
+   "wrong": [
+    "3 per cent",
+    "74 per cent",
+    "95 per cent"
+   ],
+   "why": "The probability is 1 minus 0.9999 to the power 3,000, which is about 0.26."
+  },
+  {
+   "q": "What was a principal finding of the 2007 review of freezing in the cold chain?",
+   "a": "Studies that followed shipments through all of distribution found that 75 to 100 per cent had been exposed",
+   "wrong": [
+    "Freezing occurred only in low-income countries",
+    "Freezing improved the stability of vaccines with aluminium adjuvants",
+    "Vaccine vial monitors had eliminated accidental freezing"
+   ],
+   "why": "Exposure accumulated across stages and occurred in richer and poorer countries alike, partly through the use of ice packs taken straight from the freezer."
+  }
+ ],
+ "discussion": [
+  "RotaShield was withdrawn in a country where few children died of rotavirus. How should regulators in one country weigh the consequences of their decisions for others?",
+  "Is it ever acceptable to compare a new vaccine with placebo when an effective vaccine exists elsewhere but is not locally affordable?",
+  "Should governments pay for vaccine manufacturing capacity that stands idle between epidemics? Who should own and operate it?"
+ ],
+ "sources": [
+  {
+   "title": "Principles of Vaccination (Pink Book, Chapter 1)",
+   "publisher": "US Centers for Disease Control and Prevention",
+   "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-1-principles-of-vaccination.html"
+  },
+  {
+   "title": "Hib vaccine",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hib_vaccine"
+  },
+  {
+   "title": "Hepatitis B vaccine",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hepatitis_B_vaccine"
+  },
+  {
+   "title": "Immunologic adjuvant",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Immunologic_adjuvant"
+  },
+  {
+   "title": "How influenza (flu) vaccines are made",
+   "publisher": "US Centers for Disease Control and Prevention",
+   "url": "https://www.cdc.gov/flu/vaccine-process/index.html"
+  },
+  {
+   "title": "The complexity and cost of vaccine manufacturing: an overview (S. Plotkin et al., 2017)",
+   "publisher": "Vaccine, via PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5518734"
+  },
+  {
+   "title": "How vaccines are developed and approved for use",
+   "publisher": "US Centers for Disease Control and Prevention",
+   "url": "https://www.cdc.gov/vaccines/basics/how-developed-approved.html"
+  },
+  {
+   "title": "Risk in Vaccine Research and Development Quantified (E. S. Pronker et al., 2013)",
+   "publisher": "PLoS ONE, via PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3603987"
+  },
+  {
+   "title": "Vaccine vial monitor",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vaccine_vial_monitor"
+  },
+  {
+   "title": "Rotavirus (Pink Book, Chapter 19)",
+   "publisher": "US Centers for Disease Control and Prevention",
+   "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-19-rotavirus.html"
+  },
+  {
+   "title": "Placebo use in vaccine trials: Recommendations of a WHO expert panel (A. Rid et al., 2014)",
+   "publisher": "Vaccine, via PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4157320"
+  },
+  {
+   "title": "Freezing temperatures in the vaccine cold chain: A systematic literature review (D. M. Matthias et al., 2007)",
+   "publisher": "Vaccine, hosted by the US National Institute of Standards and Technology",
+   "url": "https://www.nist.gov/document/freezingreviewarticle-vaccinepdf"
+  }
+ ]
+}

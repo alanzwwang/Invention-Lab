@@ -1,0 +1,361 @@
+{
+ "n": 14,
+ "title": "Digital Abstraction and Its Costs: Logic Levels, CMOS, Pipelines, the Memory Hierarchy and Lithography",
+ "when": "How it works",
+ "abstract": "This chapter explains a processor as a stack of abstractions, each of which hides physical detail from the level above at a measurable cost. The digital abstraction converts noisy voltages into reliable symbols by requiring every gate to deliver a cleaner signal than it accepts, which demands gain. Complementary transistors implement that rule with little idle current, but charging their capacitance limits clock rate through heat. Finite words make arithmetic fast and make most real numbers unrepresentable. Pipelines and caches allow a machine to behave approximately as if its memory were quick and its instructions instantaneous, and both rely on regularities in programs. Worked examples cover carry delay, two's complement, switching power, average memory access time, lithographic resolution and yield. The chapter then compares half a century of transistor counts with the names given to manufacturing processes. The final section considers disputes about instruction sets, the meaning of process names, and what replaced the steady increase in clock speed after the middle of the 2000s.",
+ "sections": [
+  {
+   "heading": "Why logic has two levels: the static discipline",
+   "blocks": [
+    "A wire inside a computer carries a voltage, and a voltage can take any value in a range. The simplest way of using it would be to let the voltage stand in proportion to the quantity represented. Analogue computers did this. The drawback appears as soon as processing blocks are connected in series. When every value in the range is a legitimate signal, a slightly wrong value cannot be recognised as wrong, so each block passes on its own errors together with those it received, and accuracy falls as the system grows [1].",
+    "The sources of disturbance cannot be removed. Supply voltage drops along resistive wires, neighbouring wires couple through their capacitance, changing currents induce voltages in inductance, manufactured devices differ from one another, and thermal agitation is always present [1]. A digital system therefore makes a contract about ranges. Voltages below one limit are to be read as 0, those above another as 1, and the interval between is a forbidden zone in which no promise is made about interpretation.",
+    "The essential refinement is that outputs are held to a stricter standard than inputs. A gate must drive its output below a level called V_OL for a 0 or above V_OH for a 1, but must accept as a 0 anything below V_IL and as a 1 anything above V_IH, where the input limits are more lenient. The two gaps, V_IL minus V_OL and V_OH minus V_IH, are the noise margins. In one worked specification the output limits are 0.5 and 3.5 volts and the input limits 1 and 3 volts, so that a disturbance of up to 0.5 volts between one gate and the next does no harm [1]. A device that turns valid inputs into valid outputs in this sense, within a stated time, obeys the static discipline.",
+    "This contract has a physical consequence. If the output range is tighter than the input range, the curve relating output to input voltage must at some point be steeper than one to one. A logic gate therefore needs gain, and no combination of resistors, capacitors and inductors alone will serve; a nonlinear amplifying device is required [1]. This is why tubes and transistors could form the basis of large digital machines while passive networks could not. The amplifier renews the signal at each step, and errors smaller than the margin are erased instead of accumulated.",
+    "The number of levels is a design choice. To represent N bits on one wire requires 2ᴺ distinguishable voltages [1], so each added bit roughly halves the spacing between levels and with it the margin. Two levels waste some of the capacity of the wire and buy the greatest tolerance. Where wires or storage cells are expensive and extra circuitry for reading them can be afforded, as in dense flash memory, engineers do use four or more levels. In logic, where signals are regenerated at billions of points, they do not. Binary is an engineering optimum under these conditions and not a necessity of computation."
+   ]
+  },
+  {
+   "heading": "Complementary transistors and the price of switching",
+   "blocks": [
+    "Almost all current logic uses complementary metal-oxide-semiconductor circuits, abbreviated CMOS. The field-effect transistor in such a circuit acts as a switch between two terminals called source and drain, controlled by the voltage on a third called the gate. An n-type device conducts when its gate voltage is high, and a p-type device when it is low. No steady current flows into the gate [2]. A logic gate is made from two networks: p-type transistors that can connect the output to the supply, and n-type transistors that can connect it to ground. They are arranged so that for each combination of inputs exactly one network conducts.",
+    "The inverter has one transistor of each type. A NAND gate with two inputs has four. Its two n-type devices are in series, so the output is pulled to ground only when both inputs are high, and its two p-type devices are in parallel, so that either low input is enough to pull the output up. A NOR gate exchanges the arrangement. Because each network uses the type of transistor that conducts well to its own supply rail, a single stage always inverts, and an AND function is normally a NAND followed by an inverter [2]. The output reaches the supply voltage or ground almost exactly, which gives CMOS the wide noise margins required by the previous section.",
+    "In the steady state there is no path from supply to ground, and an idle gate consumes only leakage current. Energy is spent when the state changes, because each output has to charge the capacitance of its wire and of the gates it drives, and then discharge it. A complete cycle dissipates energy equal to capacitance times the square of the supply voltage [2].",
+    {
+     "eq": "P = N · C · V² · f",
+     "where": "P is the switching power, N the number of gate outputs that cycle, C the average capacitance of each, V the supply voltage and f the number of complete cycles per second"
+    },
+    "Take 100 million gates switching at one gigahertz, each driving 10⁻¹⁵ farads at one volt. The product is 10⁸ × 10⁻¹⁵ × 1 × 10⁹, or 100 watts [2]. In a real design only a fraction of gates change in any cycle, but a modern chip has many more than 100 million of them, and the example conveys the scale. It also shows why voltage was the most valuable variable. Reducing the supply from 1.0 to 0.8 volts cuts switching power to 64 per cent of its previous value without any loss of logic.",
+    "In 1974 Robert Dennard and colleagues described how this could be exploited. If a transistor's dimensions and voltages are all reduced by 30 per cent, its area is roughly halved, its delay falls by 30 per cent, so frequency can rise by about 40 per cent, and its power falls by about half. Power per unit area then stays the same [3]. For three decades each generation of chips could be both denser and faster at a similar heat output. The arrangement failed between about 2005 and 2007. The threshold voltage at which a transistor turns on could not be lowered further without a sharp increase in leakage, so the supply voltage could not continue to fall in step with dimensions. Clock frequencies, which had risen for thirty years, levelled off [3]."
+   ]
+  },
+  {
+   "heading": "Addition as a problem in time",
+   "blocks": [
+    "Arithmetic is built from logic, and addition is the instructive case. A full adder accepts two digits and an incoming carry. Its sum output is 1 when an odd number of the three inputs are 1, and its carry output is 1 when at least two of them are. The usual arrangement takes two exclusive-OR gates, two AND gates and one OR gate [4]. Connecting one such unit for each bit position gives a ripple-carry adder, which is correct, small and slow. In the worst case a carry created in the lowest position must pass through all the others. With a delay of one unit for each gate, an adder of n bits takes 2n + 1 units, which is 65 for 32 bits [4] and 129 for 64 bits.",
+    "The remedy is to compute carries without waiting for them. For each position define a generate signal g, true when both digits are 1, and a propagate signal p, true when at least one of them is. The carries can then be written directly in terms of the inputs.",
+    {
+     "eq": "c₂ = g₁ + p₁·g₀ + p₁·p₀·c₀",
+     "where": "c₂ is the carry into position 2, c₀ the carry into the adder, g and p the generate and propagate signals of the numbered positions; + denotes OR and · denotes AND"
+    },
+    "In words, a carry arrives at position 2 if position 1 generated it, or if position 0 generated it and position 1 passed it on, or if it entered at the beginning and both passed it on. Arnold Weinberger and J. L. Smith described an adder of this kind in 1958 [4]. Written out fully for a long word, the expressions demand gates with impractically many inputs, so real designs combine positions into groups, and groups into larger groups, in a tree. Delay then grows with the logarithm of the word length and not in proportion to it. The improvement is paid for in area, wiring and power. The same exchange, more transistors for less time, recurs throughout processor design.",
+    "Negative numbers need no separate machinery if they are suitably encoded. In two's complement the highest bit of an N-bit word has the weight −2ᴺ⁻¹ and the others keep their usual positive weights, so eight bits cover the range from −128 to 127. The negative of a number is found by inverting all its bits and adding 1 [5]. The pattern for 3 is 00000011, so −3 is 11111101. Adding 5, or 00000101, produces 00000010 with a carry out of the top that is discarded, and 00000010 is 2. Subtraction therefore uses the adder already present, with a row of inverters and an initial carry of 1. The representation was chosen because the hardware for it is cheap, and it is a clear instance of an encoding that does part of the work of a machine.",
+    "Delay also explains why processors have clocks. The outputs of a block of logic are meaningless while carries and other signals are still settling. A synchronous design places storage elements at the boundaries of each block and lets them accept new values only at a common tick, set far enough after the last for the slowest path to have finished. The longest chain of gates between two storage elements therefore fixes the highest safe clock rate, and shortening that one chain is worth more than speeding up all the rest."
+   ]
+  },
+  {
+   "heading": "Finite words: what a machine number can and cannot say",
+   "blocks": [
+    "A word of N bits distinguishes 2ᴺ cases, whatever they are taken to mean. The 94 printing characters of ASCII would need about 6.55 bits each if their information content alone were counted, and a code with symbols of equal length must round this up to 7 [5]. Codes of fixed length waste a little capacity and gain direct access, because the position of the thousandth symbol can be calculated without reading the previous 999. Images and sound are treated in the same way, by measuring at regular points in space or time and rounding each measurement to one of a fixed set of levels. In each case the machine holds only bits, and their interpretation belongs to an agreement among programs.",
+    "Real numbers present a harder problem, since there are infinitely many between any two limits. The usual solution is floating point, the binary equivalent of scientific notation. The double-precision format of the standard IEEE 754 divides 64 bits into one for sign, 11 for exponent and 52 for the fraction, with a further leading bit that is implied, giving 53 significant bits. The standard requires each basic operation to give the result that would be obtained by computing exactly and then rounding once. With rounding to nearest, the relative error of one operation is at most 2⁻⁵³, or about 1.1 × 10⁻¹⁶ [6].",
+    "This is extremely small, but it is not zero, and it has visible effects. One tenth has no finite expansion in binary, just as one third has none in decimal, so the stored value is a near neighbour [6]. When 0.1 and 0.2 are added in double precision the result differs from the stored value for 0.3 in the last place, and a program that tests them for equality will find them unequal. Integers are represented exactly only as far as 2⁵³, which is 9,007,199,254,740,992; above that, some are skipped.",
+    "A more serious danger is cancellation. When two nearly equal numbers that already carry rounding errors are subtracted, the leading digits vanish and the errors remain. David Goldberg's widely used survey recommends computing x² − y² as (x − y)(x + y) for this reason, since the subtraction then acts on the original values and not on rounded squares [6]. The two expressions are identical in algebra and different in a machine. Hardware is involved as well. Without an extra guard digit in the adder, a single subtraction can lose all its accuracy, and IBM added one to the double-precision arithmetic of System/360 in 1968 [6]. The reliability of numerical results is therefore a property of format, circuits and algorithm together.",
+    "Codes can also be designed to survive damage. The distance between two words of equal length is the number of positions in which they differ. If every pair of valid words is at least two positions apart, any single altered bit produces an invalid word and is detected; a single added parity bit achieves this. If the distance is at least three, a single error can be corrected as well, because the damaged word is still nearer to the original than to any other. In general, detecting E errors needs a distance of E + 1, and correcting them needs 2E + 1 [5]. The static discipline removes small disturbances at each gate, and coding deals with the rarer events in which a stored or transmitted bit is changed completely. The two methods are complementary: one restores levels, the other restores meaning."
+   ]
+  },
+  {
+   "heading": "From instruction cycle to pipeline",
+   "blocks": [
+    "A processor of the simplest kind takes one instruction at a time from memory at the address held in its program counter, reads the registers named in it, performs an operation, refers to memory if necessary and writes a result. If all of this happens in one clock period, that period must be long enough for the slowest instruction, usually a load from memory, and all the others waste time [7]. The performance of any design can be separated into three factors.",
+    {
+     "eq": "T = I × CPI × t",
+     "where": "T is the time to run a program, I the number of instructions executed, CPI the average number of clock cycles per instruction and t the clock period"
+    },
+    "Clock rate alone is only one of the three. Pipelining attacks the third factor without, ideally, harming the second. The work is divided into stages, conventionally five: fetching the instruction, reading registers, computing, access to memory and writing the result. Storage elements separate the stages, and five instructions are in progress at once, each at a different stage. No single instruction finishes sooner, but one can finish in each cycle [7].",
+    "Suppose that a machine without a pipeline needs 5 nanoseconds per instruction. A program of one thousand million instructions takes 5 seconds. Dividing the work into five stages would ideally give a period of 1 nanosecond, but stages are never perfectly equal and the storage elements add delay, so take 1.2. If interruptions to the flow raise the average to 1.3 cycles per instruction, the time is 10⁹ × 1.3 × 1.2 × 10⁻⁹, or 1.56 seconds. The gain is a factor of about 3.2 and not 5. These figures are illustrative, but the pattern is general.",
+    "The interruptions have two main causes. A data hazard arises when an instruction needs a value that an earlier one has not yet written back. The machine can wait, or it can route the value straight from the later stage to where it is needed, a technique called bypassing. Even with full bypassing, a value being loaded from memory may arrive too late, and one cycle is lost. A control hazard arises from branches, because the next address is not known when the next fetch must begin. Waiting at each branch in a loop of three instructions raises the average from 1 cycle to 4/3 [7].",
+    "It is better to guess. The processor predicts the branch, continues along the predicted path, and discards the partial results if it was wrong. Predictors in processors of about 2008 were right roughly 95 to 99 per cent of the time [7]. Prediction works because programs are repetitive: a loop that has run a hundred times will probably run once more. Longer pipelines permit faster clocks, but they lose more work on each wrong guess, so depth has an optimum. At three gigahertz one period is a third of a nanosecond, in which light travels 10 centimetres in a vacuum and a signal on a chip travels far less. The limits of a processor are thus partly limits of distance."
+   ]
+  },
+  {
+   "heading": "The memory hierarchy and the principle of locality",
+   "blocks": [
+    "No single technology provides memory that is large, fast and cheap. Static memory holds each bit in six transistors that actively maintain it, and responds within a few nanoseconds. Dynamic memory holds each bit as charge on a capacitor reached through one transistor. It takes about one twentieth of the area for each bit, but it is slower, and because the charge leaks it must be refreshed about every 10 milliseconds. Flash memory of the kind used in solid-state drives needs around 10 microseconds for a read, and a disk about 10 milliseconds to position its head [8].",
+    {
+     "table": {
+      "caption": "Approximate characteristics of storage technologies, from teaching material of the Massachusetts Institute of Technology [8]",
+      "head": [
+       "Technology",
+       "Typical delay",
+       "Relative to a register",
+       "Main limitation"
+      ],
+      "rows": [
+       [
+        "Processor registers",
+        "about 20 ps",
+        "1",
+        "a few thousand bits at most"
+       ],
+       [
+        "Static memory (cache)",
+        "up to a few ns",
+        "about 100",
+        "six transistors for each bit"
+       ],
+       [
+        "NAND flash",
+        "about 10 μs",
+        "about 500,000",
+        "slow writes; limited number of writes"
+       ],
+       [
+        "Magnetic disk",
+        "about 10 ms",
+        "about 500,000,000",
+        "moving parts"
+       ]
+      ]
+     }
+    },
+    "A cache is a small fast memory that keeps copies of recently used parts of a larger slow one. Its usefulness depends on an empirical property of programs known as locality. An address used now is likely to be used again soon, and its neighbours are likely to be used too, because instructions are mostly executed in sequence, loops repeat, and data are arranged in arrays and records [8]. If programs referred to addresses at random, caches would do almost nothing.",
+    {
+     "eq": "AMAT = t_hit + m × t_miss",
+     "where": "AMAT is the average memory access time, t_hit the time to search the cache, m the fraction of accesses that miss and t_miss the additional time to reach main memory"
+    },
+    "With a cache that takes 4 cycles and a further 100 to reach main memory, a miss rate of 1 per cent gives 4 + 1, or 5 cycles. A long simulation of standard benchmark programs found that 97.5 per cent of accesses were hits in a typical first-level cache [8], and this gives 4 + 2.5, or 6.5 cycles. The change from 99 to 97.5 per cent sounds negligible and lengthens the average by 30 per cent. Small differences in miss rate matter because the penalty is so large, which is the reason for second and third levels of cache between the first and main memory.",
+    "The hierarchy is invisible to the correctness of a program and highly visible in its speed. Two procedures that carry out the same number of additions on a large table can differ severalfold in running time if one moves along rows that are adjacent in memory and the other jumps from row to row. The abstraction of a uniform memory is therefore only partly true, and writers of demanding software have to know what it conceals."
+   ]
+  },
+  {
+   "heading": "Fabrication: resolution, dust and yield",
+   "blocks": [
+    "A finished processor is a stack of patterned layers. More than 300 process steps are needed for a modern chip, with eleven or more levels of metal wiring above the transistors [9]. The pattern of each critical layer is set by lithography, in which light passing through or reflected from a mask exposes a sensitive film on the wafer. Diffraction limits the fineness of the image.",
+    {
+     "eq": "R = k₁ · λ / NA",
+     "where": "R is the smallest printable half-spacing of lines, λ the wavelength, NA the numerical aperture of the optics and k₁ a process factor that cannot fall below 0.25 for a single exposure"
+    },
+    "Extreme ultraviolet machines use a wavelength of 13.5 nanometres. With a numerical aperture of 0.33 and a k₁ of 0.32 the equation gives 0.32 × 13.5 / 0.33, about 13 nanometres. Raising the aperture to 0.55 at the same k₁ gives about 8. The previous generation, with a wavelength of 193 nanometres and water between lens and wafer, reached about 38 in one exposure [10]. Finer patterns were made with it by dividing one layer among several exposures, at the cost of additional steps and alignment errors.",
+    "The short wavelength is difficult to use. The light is produced by striking droplets of molten tin with a powerful laser at about 50,000 pulses a second. Practically all materials absorb it, so the optics must be mirrors in a vacuum, and a mirror coated with alternating layers of molybdenum and silicon absorbs about 30 per cent of what reaches it [10]. After ten such reflections only 0.7¹⁰, or about 3 per cent, would remain. A machine costs around 180 million dollars and consumes electrical power on the order of a megawatt, and production in volume began only in 2019 [10].",
+    "Cleanliness is governed by the same dimensions. A particle about one fifth the size of a feature can be fatal to a circuit [9]. If fatal defects are scattered at random with an average density D, the probability that a chip of area A has none is e^(−AD). With one defect for each ten square centimetres, a chip of one square centimetre has a yield of about 90 per cent, while one of eight square centimetres has about 45. Large chips are thus disproportionately expensive. This explains two common practices: including spare circuits that can replace faulty ones, and assembling large processors from several smaller pieces of silicon. Real defects tend to cluster, and other statistical models allow for that [9]."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: names, instruction sets and the end of easy scaling",
+   "blocks": [
+    "Published figures for transistor counts allow the claims of the industry to be examined. They need care, since counts are supplied by manufacturers and differ in what they include. The Intel 4004, for example, is listed at 2,250 or at 2,300 devices.",
+    {
+     "table": {
+      "caption": "Transistor count and density of selected processors [11]",
+      "head": [
+       "Processor",
+       "Year",
+       "Process name",
+       "Transistors",
+       "Area (mm²)",
+       "Transistors per mm²"
+      ],
+      "rows": [
+       [
+        "Intel 4004",
+        "1971",
+        "10,000 nm",
+        "2,250",
+        "12",
+        "188"
+       ],
+       [
+        "Intel 8086",
+        "1978",
+        "3,000 nm",
+        "29,000",
+        "33",
+        "880"
+       ],
+       [
+        "Intel 80386",
+        "1985",
+        "1,500 nm",
+        "275,000",
+        "104",
+        "2,640"
+       ],
+       [
+        "Pentium",
+        "1993",
+        "800 nm",
+        "3,100,000",
+        "294",
+        "10,500"
+       ],
+       [
+        "Pentium 4 (Willamette)",
+        "2000",
+        "180 nm",
+        "42,000,000",
+        "217",
+        "194,000"
+       ],
+       [
+        "Core i7 (four cores)",
+        "2008",
+        "45 nm",
+        "731,000,000",
+        "263",
+        "2,779,000"
+       ],
+       [
+        "Apple M1",
+        "2020",
+        "5 nm",
+        "16,000,000,000",
+        "119",
+        "134,500,000"
+       ]
+      ]
+     }
+    },
+    "Between the first and last rows the count rises by a factor of about 7 million, or nearly 23 doublings in 49 years, which is one every two years and two months. Density rises by a factor of about 715,000. If all dimensions had shrunk uniformly, that would correspond to a linear reduction of about 850 times, the square root of 715,000. The process names imply 2,000 times. The comparison is rough, because different chips contain different proportions of memory and logic, but the discrepancy is real. Names described a minimum dimension until the 1990s, and they are now marketing terms without a standard relation to any length on the chip [9]. Engineers disagree about what should replace them; measured density is more informative, but no single density describes both logic and memory.",
+    "A second dispute concerned the instruction set. Projects at IBM from 1975 and at Berkeley and Stanford from about 1980 argued that complicated instructions, interpreted by internal microcode, cost more than they returned, since compilers seldom used them. The Berkeley RISC-I chip of 1982 had 44,420 transistors and 32 instructions, and its designers reported that it outperformed other single-chip processors. For comparison, about a third of the 68,000 transistors in Motorola's 68000 were devoted to microcode [12]. Defenders of existing families answered that compatibility with installed software was worth more than elegance, and that complex instructions could be translated into simple ones inside the chip.",
+    "Both positions proved partly right. By about 2000 the fastest processors of the two schools were hard to distinguish internally [12]. Simple instruction sets came to dominate telephones and embedded devices, and the older family retained most personal computers and servers for decades. Whether the instruction set itself has much effect on efficiency today, or whether the skill of the implementation, the manufacturing process and the business model explain the outcomes, is still argued. Clean experiments are rare, because no two commercial designs differ in only one respect.",
+    "The third question is what follows the breakdown of Dennard's scaling. When clock rates stalled, manufacturers placed several processors on each chip. This keeps power under control but transfers the burden to programmers, whose work must be divided into parts that can run together. Since not all transistors can be active at full speed within the limit on heat, designers also speak of dark silicon, areas that must remain idle at any given moment [3]. One response is to fill the area with specialised units that perform a narrow task with far less energy. The general-purpose processor described in this chapter thus increasingly acts as coordinator of other machines on the same piece of silicon. How far this can continue before the cost of design and manufacture exceeds the benefit is a question of economics as much as physics."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Static discipline",
+   "def": "The rule that a digital device given valid input voltages must produce valid output voltages within a specified time."
+  },
+  {
+   "term": "Noise margin",
+   "def": "The voltage difference between the limit guaranteed at an output and the more lenient limit accepted at an input."
+  },
+  {
+   "term": "CMOS",
+   "def": "A circuit style in which complementary p-type and n-type transistor networks connect each output either to the supply or to ground, so that little current flows when nothing changes."
+  },
+  {
+   "term": "Two's complement",
+   "def": "A representation of signed integers in which the highest bit carries a negative weight, allowing one adder to handle addition and subtraction."
+  },
+  {
+   "term": "Floating point",
+   "def": "A number format storing a sign, a fixed number of significant bits and an exponent, giving wide range with limited precision."
+  },
+  {
+   "term": "Pipeline hazard",
+   "def": "A dependence between overlapping instructions that prevents the next one from proceeding in the following clock cycle."
+  },
+  {
+   "term": "Locality",
+   "def": "The tendency of programs to reuse recently used addresses and to use addresses near them."
+  },
+  {
+   "term": "Dennard scaling",
+   "def": "The rule that shrinking a transistor's dimensions and voltages in the same proportion leaves power per unit area constant."
+  },
+  {
+   "term": "Numerical aperture",
+   "def": "A measure of the range of angles over which an optical system collects or delivers light, which helps to set its resolution."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why must a logic gate have gain greater than one somewhere in its operating range?",
+   "a": "Because it must deliver output levels stricter than the input levels it accepts",
+   "wrong": [
+    "Because it must increase the clock rate at each stage",
+    "Because current has to flow into its input at all times",
+    "Because two voltage levels carry more information than ten"
+   ],
+   "why": "Positive noise margins require a wide range of input voltages to be compressed into tighter output ranges, which forces a steep region in the transfer curve."
+  },
+  {
+   "q": "A chip's supply voltage is cut from 1.0 V to 0.8 V with frequency and capacitance unchanged. What happens to its switching power?",
+   "a": "It falls to 64 per cent",
+   "wrong": [
+    "It falls to 80 per cent",
+    "It falls to 20 per cent",
+    "It does not change"
+   ],
+   "why": "Switching power is proportional to the square of the voltage, and 0.8 squared is 0.64."
+  },
+  {
+   "q": "A cache lookup takes 4 cycles, a miss costs 100 more, and 98 per cent of accesses hit. What is the average access time?",
+   "a": "6 cycles",
+   "wrong": [
+    "4.02 cycles",
+    "5 cycles",
+    "24 cycles"
+   ],
+   "why": "The average is 4 + 0.02 × 100, which is 6 cycles."
+  },
+  {
+   "q": "What does a process name such as 5 nm now denote?",
+   "a": "A generation of manufacturing technology, without a standard link to any dimension",
+   "wrong": [
+    "The length of every transistor gate",
+    "The spacing between adjacent metal lines",
+    "The wavelength of the light used"
+   ],
+   "why": "Names once followed a minimum feature but are now marketing labels, and actual spacings are considerably larger."
+  }
+ ],
+ "discussion": [
+  "Which abstraction in this chapter hides the most from the programmer, and when does ignoring what it hides become expensive?",
+  "Should process generations be named by measured density, by performance, or by nothing at all? Who would gain or lose under each scheme?",
+  "Prediction and caching both exploit regularities in programs. What kinds of computation lack such regularity, and how might hardware for them differ?"
+ ],
+ "sources": [
+  {
+   "title": "The Digital Abstraction (Computation Structures lecture notes)",
+   "publisher": "Massachusetts Institute of Technology, 6.004",
+   "url": "https://computationstructures.org/lectures/digital/digital.html"
+  },
+  {
+   "title": "CMOS (Computation Structures course notes)",
+   "publisher": "Massachusetts Institute of Technology, 6.004",
+   "url": "https://computationstructures.org/notes/cmos/notes.html"
+  },
+  {
+   "title": "Dennard scaling",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dennard_scaling"
+  },
+  {
+   "title": "Adder (electronics)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Adder_(electronics)"
+  },
+  {
+   "title": "Basics of Information (Computation Structures lecture notes)",
+   "publisher": "Massachusetts Institute of Technology, 6.004",
+   "url": "https://computationstructures.org/lectures/info/info.html"
+  },
+  {
+   "title": "What Every Computer Scientist Should Know About Floating-Point Arithmetic (D. Goldberg, 1991)",
+   "publisher": "ACM Computing Surveys, reprinted by Oracle",
+   "url": "https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html"
+  },
+  {
+   "title": "Pipelining the Beta (Computation Structures lecture notes)",
+   "publisher": "Massachusetts Institute of Technology, 6.004",
+   "url": "https://computationstructures.org/lectures/pbeta/pbeta.html"
+  },
+  {
+   "title": "Caches and the Memory Hierarchy (Computation Structures lecture notes)",
+   "publisher": "Massachusetts Institute of Technology, 6.004",
+   "url": "https://computationstructures.org/lectures/caches/caches.html"
+  },
+  {
+   "title": "Semiconductor device fabrication",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Semiconductor_device_fabrication"
+  },
+  {
+   "title": "Extreme ultraviolet lithography",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Extreme_ultraviolet_lithography"
+  },
+  {
+   "title": "Transistor count",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Transistor_count"
+  },
+  {
+   "title": "Reduced instruction set computer",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Reduced_instruction_set_computer"
+  }
+ ]
+}

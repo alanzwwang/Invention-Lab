@@ -105,6 +105,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - vaccines 02: Herbert says Sudan's cloth-tying custom was not true inoculation.
 - vaccines 03: Newgate prisoners apparently already had pardons conditional on transportation.
 - vaccines 04: Bernoulli did not present his 1760 paper himself; others read it in Paris.
+- vaccines 09: says the Lister Institute concluded Mulkowal contamination most likely happened after the vaccine left Haffkine's laboratory; Hawgood says it called the stage impossible to determine. Pertussis trial "1934-1937, more than 5,800 children"; Shapiro-Shapin gives 1,592 for 1934-35 (possibly a later total).
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -301,3 +302,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - vaccines 02: Onesimus's origin; Chinese mortality figures.
 - vaccines 03: Boston totals conflict (5,759/5,889 cases; 247-282 inoculated); Newgate article read as abstract only.
 - vaccines 04: Sutton's figures are commercial claims; the Shippen letter's date (6 January or 6 February); Watson's trial location (Foundling Hospital) is from memory: confirm.
+- vaccines 09: Lubeck figures (72 or 73 deaths; 250 or 251 infants); BCG transfers (230 or 239).
+- vaccines 10: Metchnikoff's thorns (rose or citrus); neutrophil lifespan (5-135 hours).
+- vaccines 11: Fine et al. is cited from a course-hosted copy; cell-growth numbers are illustrative.
+- vaccines 12: no listed source for RotaShield's withdrawal ending its prospects abroad, AIDS weakening confidence in plasma vaccine, or oral polio vaccine being replaced over reversion.
