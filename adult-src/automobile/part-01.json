@@ -1,0 +1,364 @@
+{
+ "n": 1,
+ "title": "Land Transport Before the Engine: Resistance, Road Finance and the Problem of Stored Energy",
+ "when": "about 3500 BCE – 1700s",
+ "abstract": "Before a road vehicle could propel itself, three separate problems had to be solved: how to reduce the resistance of a load on land, how to pay for a surface that kept the resistance low, and how to carry a compact source of power. This chapter studies the first two as real historical achievements and the third as a failure that can be explained by calculation. It reviews the evidence for early wheels, the scale and uncertainty of the Roman road network, and the economics of the English turnpike trusts, whose roads supported a steep fall in journey times after 1750. It then tests three celebrated self-moving vehicles, by Leonardo da Vinci, Simon Stevin and Ferdinand Verbiest, against simple physics. The result is that the horse was displaced late because it was a good prime mover, and that the experiments with springs, wind and steam jets failed for reasons of energy storage, controllability and power, not of imagination.",
+ "sections": [
+  {
+   "heading": "The wheel and its bearing",
+   "blocks": [
+    "The earliest signs of wheeled transport are spread over a wide region and a short period. Pictographs of wagons on clay tablets from the Eanna district of Uruk, in southern Mesopotamia, are placed at about 3500 to 3350 BCE. A Funnelbeaker pot from Bronocice in southern Poland, which carries a drawing of a vehicle, has been dated between 3631 and 3380 BCE. Wheel tracks in northern Germany belong to about 3400 BCE. The oldest surviving wooden wheel, from the Ljubljana Marshes in Slovenia, has a two-standard-deviation range of 3340 to 3030 BCE, and its axle one of 3360 to 3045 BCE [1]. These ranges overlap, and none of the objects is likely to be the first of its kind. The order of the finds is therefore not the order of invention.",
+    "The potter's wheel does not settle the matter. An example from the Cucuteni-Trypillia culture of western Ukraine is assigned to the middle of the fifth millennium BCE, well before any secure sign of a vehicle [1]. A turntable, however, carries a small load on a vertical pivot. A cart needs a horizontal bearing that supports hundreds of kilograms while it turns, and that is a harder problem in carpentry and in friction.",
+    "The mechanics show why the bearing mattered. A sledge resists motion over its whole contact with the ground. In a cart the sliding is moved to the small surface between axle and bearing, where it can be lubricated and where it acts at a short radius. For a plain bearing the required push is reduced in proportion to the ratio of the two radii.",
+    {
+     "eq": "F ≈ μ N (r / R)",
+     "where": "F is the horizontal push needed to overcome bearing friction, μ the coefficient of sliding friction in the bearing, N the load, r the radius of the axle at the bearing and R the radius of the wheel; deformation of the ground is left out"
+    },
+    "Suppose that μ is 0.3, a round value for poorly greased wood, and that the wheel is ten times the diameter of its axle. A load of 1,000 newtons then needs 30 newtons to overcome bearing friction, against about 300 if it were dragged on a surface with the same coefficient. The study by Alacoque, Bulliet and James makes the same point: an axle one-tenth of the wheel's diameter cuts the push to about one-tenth of that for a grooved roller sliding in its socket [2]. The gain is bounded by strength, because a thin axle breaks. The design of an early wheelset was thus a compromise between friction and bending stress, made without theory by people who knew their timber.",
+    "Two arrangements were possible. In one the wheels are fixed to the axle, and the whole assembly turns beneath the cart. In the other each wheel turns on a stationary axle. The Slovenian find belongs to the first type: wheel and axle rotated together [1]. A rigid wheelset is simple, but in a curve the outer wheel must travel further than the inner, so that one of them has to skid. Independent wheels remove the conflict and relieve the joint between wheel and axle of torsion; the same study places them about five centuries after the wheelset [2]. The problem returned in the motor age. A driven axle must both transmit torque and allow its two wheels to turn at different speeds, which is the purpose of the differential.",
+    "Solid wheels were heavy. The earliest known spoked wheels come from the Sintashta culture of the steppe and date from about 2000 BCE, and iron rims were a contribution of Celtic chariot builders in the first millennium BCE [1]. Spokes put material where the load needs it, and the iron tyre protects the rim against wear. With those two changes the wooden road wheel had reached a form that lasted, with refinements, until the wire wheel and the pneumatic tyre of the nineteenth century."
+   ]
+  },
+  {
+   "heading": "Resistance on the road and the power of a horse",
+   "blocks": [
+    "On soft or uneven ground, bearing friction is a minor item. Most of the effort goes into deforming the surface and lifting the wheel over obstacles. Engineers combine these effects in a coefficient of rolling resistance, the ratio of the pull to the weight. Values given for a nineteenth-century stagecoach on a dirt road run from 0.0385 to 0.073, the higher end for soft snow. A modern car tyre on concrete is usually given as 0.010 to 0.015, and a railway passenger car as about 0.002 [3].",
+    "The available power is also known approximately. James Watt and Matthew Boulton fixed the horsepower at 33,000 foot-pounds per minute, now 746 watts, after earlier writers had proposed values from about 22,900 to 44,000. Stevenson and Wassersug concluded in 1993 that roughly one horsepower per animal is indeed sustainable, although a horse can deliver nearly 15 horsepower for a few seconds [12]. The unit was less inflated than is sometimes claimed.",
+    {
+     "eq": "P = m g (C + s) v",
+     "where": "P is the power needed, m the total moving mass, g = 9.81 m/s², C the coefficient of rolling resistance, s the slope as a fraction and v the speed; air resistance is neglected because the speeds are low"
+    },
+    {
+     "table": {
+      "caption": "Speed at which one horse working at 746 W could move a gross mass of one tonne, calculated from the equation above with resistance values from [3]; the figures over 10 km/h show available power, not a pace a draught horse could hold",
+      "head": [
+       "Surface",
+       "Coefficient",
+       "Pull on the level, N",
+       "Speed on the level, km/h",
+       "Speed up 1 in 20, km/h"
+      ],
+      "rows": [
+       [
+        "Stagecoach road, worst case",
+        "0.073",
+        "716",
+        "3.8",
+        "2.2"
+       ],
+       [
+        "Stagecoach road, best case",
+        "0.0385",
+        "378",
+        "7.1",
+        "3.1"
+       ],
+       [
+        "Tyres on concrete, upper value",
+        "0.015",
+        "147",
+        "18.3",
+        "4.2"
+       ],
+       [
+        "Railway passenger car",
+        "0.002",
+        "20",
+        "137",
+        "5.3"
+       ]
+      ]
+     }
+    },
+    "The table explains several features of pre-industrial transport. First, the state of the surface was worth nearly a factor of two in speed or load on level ground. Second, a hill removed most of the benefit of a good surface. On a rise of 1 in 20 the best earth road and the concrete differ by about a third, although on the level they differ by a factor of more than two and a half. This is why road engineers of the coaching age gave so much attention to gradient. Experiments by John MacNeill, reported to Parliament in 1834, agree with the model: the effective work of horses fell by about half when the slope rose from 1 to 5 per cent [6]. With a coefficient of 0.0385 the equation gives a reduction of 45 per cent.",
+    "Third, the requirements for a mechanical substitute can be stated. A coach of two tonnes on a middling road, with a coefficient of 0.05, needs a pull of 981 newtons on the level. To keep up 12 kilometres an hour it needs about 3.3 kilowatts at the wheels, or some four and a half horsepower. On a rise of 1 in 20 the figure doubles. An engine that could deliver this steadily, together with its fuel and water, had to be light enough not to consume its own output. No such engine existed before the end of the eighteenth century.",
+    "The horse had other merits that are easily overlooked. It could multiply its output for a short time to start a load or climb a bank, where a simple engine could not. It steered itself round holes, fed on material that was grown locally, and could be replaced at an inn in a few minutes. Its weakness was endurance. The relay system converted that weakness into a question of organisation and capital: a fast service was one that owned, or hired, enough animals at the right intervals."
+   ]
+  },
+  {
+   "heading": "Roman roads: how much, how good and how certain",
+   "blocks": [
+    "The Roman network was the largest investment in road surface made in the ancient Mediterranean. Its usual description, more than 400,000 kilometres of road of which over 80,500 were paved with stone, is repeated in many reference works [5]. The most detailed modern dataset, called Itiner-e and published in 2025, reaches a different total by a different route. It maps 299,171 kilometres in 14,769 sections, and classes 103,478 kilometres as main roads and 195,693 as secondary. An earlier digital compilation, based on the Barrington Atlas, held 188,555 kilometres [4].",
+    "The increase should not be read as a discovery of 110,000 kilometres of unknown road. Part of it comes from wider coverage, notably in Iberia, Greece and North Africa. Another part comes from drawing roads as they follow the terrain instead of as straight links, which lengthens the same route [4]. The older round total cannot be tested in the same way because it is not tied to mapped lines. The two figures measure different things and should not be averaged.",
+    "The authors are also unusually direct about uncertainty. Only 2.7 per cent of the length, or about 8,200 kilometres, is located with certainty under their definition, which requires accuracy within 50 metres in mountains and 200 in plains. Almost 90 per cent is conjectured, in the sense that the road is identified but its line is known less precisely, and 7.4 per cent is hypothetical. Nor can the dataset show growth over time, since most sections have no known date. Its firmest early point is the Via Appia from Rome to Capua, of 312 BCE [4].",
+    "Quality is a second issue. The textbook section shows a trench filled with a foundation of flat stones, a coarse concrete, a fine concrete and a top course of fitted paving, with the surface raised in the centre to shed water. The evidence for it includes literary accounts of pavements in general, and an account of the repair of the Via Domitiana by the poet Statius, as well as surviving remains [5]. It is safer to treat the four-layer section as an ideal. Engineers used what the district offered, and measured widths range from about 1.1 metres to more than 7 [5]. A road dressed with gravel was ordinary, not defective.",
+    "The law set minimum widths. The Twelve Tables, of about 450 BCE, required 8 Roman feet, or 2.37 metres, on the straight and double that in bends [5]. The doubling is technically revealing. A long vehicle, or one with a crude front axle, sweeps a broader path in a curve, and the rule seems to allow for it.",
+    "What the roads delivered is best measured in days. Carts are thought to have covered 40 to 50 kilometres and walkers 20 to 25. Relays could carry a letter about 80 kilometres. The carriage called the raeda was restricted to 1,000 Roman pounds, or about 328 kilograms [5]. The limit suggests that the authorities understood a principle later rediscovered in England, that the wear of a road depends on the loads placed on it, and that it may be cheaper to restrict the vehicle than to rebuild the surface. The network was therefore strong in speed of command and weak in bulk transport. It served soldiers, officials and valuable goods, and it did not make long-distance carriage of grain by land attractive where water was available.",
+    "Maintenance was the vulnerable point. Building was a responsibility of the state, but upkeep was usually left to the provinces, and it was paid for by a mixture of taxes, private gifts and the money of officials [5]. A road surface is not a permanent asset. It is a flow of repairs. When the institutions that ordered the repairs failed, the network lost its quality long before it lost its lines on the map."
+   ]
+  },
+  {
+   "heading": "The turnpike trust as a financial device",
+   "blocks": [
+    "England reached the same problem from the opposite side. It had institutions for maintenance, but they suited local traffic. Under legislation of 1555 each parish had to keep up the roads inside its boundary, using up to six days of unpaid labour a year from its inhabitants together with their teams and materials [7]. A parish on a main road carried traffic between distant cities at its own expense and gained little from it. In modern terms, the benefits were external to the body that paid.",
+    "The turnpike trust corrected this mismatch. Created by an individual Act of Parliament, a trust was a body of local trustees with authority over a named length of road. It could levy tolls within a statutory maximum and borrow against them by issuing mortgage debt [6]. The user paid, and future users paid for present works. Over 300 trusts covering 10,000 miles were formed in the 1750s and 1760s alone. By the 1830s about 1,000 trusts managed 20,000 miles, or 17 per cent of the road network of England and Wales [6]. Other compilations give a higher mileage, so the figure depends on the source and on whether branches are counted.",
+    "Dan Bogart's work has turned the effect of the trusts from an assertion into a measured quantity. Trusts generally spent between ten and twenty times as much as the parishes they replaced, and drove a fourfold increase in total road spending between 1730 and 1800 [6]. Where proposals for a trust failed in Parliament, there is no sign that the parish would have raised its own spending to the same level [7]. That comparison is important, because it answers the objection that trusts merely displaced money that would have been spent in any case.",
+    "The arrangement had critics. Adam Smith held that abuses by trustees made tolls about twice what was needed for proper upkeep. Trustees could not legally take profits, but they could benefit by lending to the trust or by selling it land and materials. The record of the Acts suggests that tolls became less burdensome with time. The average maximum for a four-horse wagon was 0.98 shillings in Acts of 1730 to 1744 and 1.8 shillings in those of 1800 and 1801, a fall of about 20 per cent once general inflation is allowed for [6].",
+    {
+     "table": {
+      "caption": "English road transport prices and speeds; speeds are journey miles per hour, including all stops, and constant prices are those of 1700 [7]",
+      "head": [
+       "Period",
+       "Coach speed, mph",
+       "Coach fare, shillings per mile",
+       "Road freight, shillings per ton-mile",
+       "Road freight, constant prices"
+      ],
+      "rows": [
+       [
+        "about 1700",
+        "1.96",
+        "0.18",
+        "1.20",
+        "1.20"
+       ],
+       [
+        "about 1750-60",
+        "2.61",
+        "0.23",
+        "1.24",
+        "1.17"
+       ],
+       [
+        "about 1800",
+        "6.2 [6]",
+        "0.40",
+        "1.46",
+        "0.70"
+       ],
+       [
+        "about 1820",
+        "7.96",
+        "not given",
+        "not given",
+        "not given"
+       ]
+      ]
+     }
+    },
+    "The speeds deserve attention, because popular accounts often quote 5 miles an hour for the early coaches. That is a rate while moving. The figure in the table divides the distance by the whole time from departure to arrival, including nights at inns, and is under half as great. In 1700 the summer average was 2.26 miles an hour and the winter average only 1.48 [7]. Much of the later gain came from eliminating the stops. The so-called fly-machines changed teams repeatedly and travelled through, and by 1770 they made up about a fifth of passenger services leaving London [6].",
+    "The savings were large to the user and modest to the nation. A journey from London to Manchester took about 90 hours in 1700, 60 in 1760 and 24 in 1787 [6]. Bogart estimated the total social saving from all improvements in road transport at 2.19 million pounds in 1800 and 5.32 million in 1820, about 1.0 and 1.7 per cent of national income [6]. Road haulage also remained dear. At 1.2 shillings a ton-mile, moving a ton for 100 miles in 1700 cost 6 pounds. On a naturally navigable river, at 0.12 shillings [7], it cost 12 shillings. The self-propelled vehicle would eventually enter a market in which speed for passengers commanded a price and bulk freight had already gone to the water."
+   ]
+  },
+  {
+   "heading": "Stored elasticity: Leonardo's cart",
+   "blocks": [
+    "Folio 812 recto of Leonardo da Vinci's Codex Atlanticus shows two versions of a self-propelled cart, which the Museo Galileo in Florence assigns to the years 1478 to 1485. In the museum's account a bent leaf spring drives a train of gears as it straightens. The vehicle was meant to astonish guests at court festivities or audiences in a theatre, and could travel only a few metres [8]. There is no evidence that Leonardo built it. What survives is a drawing, and every working model embodies modern decisions about parts that the drawing leaves unclear.",
+    "Those decisions differ. The widely repeated description on which popular accounts rest speaks of two symmetrical springs in drum-like casings, a balance wheel to even out the falling force, and a control mechanism that made the cart follow a path set in advance [9]. The Florentine reconstruction instead uses the leaf spring as the motor, and takes the rear steering wheel with its lever as a sign that a driver was intended [8]. A pre-programmed automaton and a steered carriage are not the same invention. Readers should be cautious about calling the drawing the first robot or the first car, since the two titles depend on incompatible readings of the same sheet.",
+    "Whichever reading is preferred, the limits can be calculated. The elastic energy in a stressed metal depends on the square of the stress.",
+    {
+     "eq": "u = k σ² / (2 E ρ)",
+     "where": "u is the stored energy per kilogram, σ the greatest working stress, E Young's modulus, ρ the density and k a factor for uneven stress, equal to 1/3 for a rectangular strip bent uniformly"
+    },
+    "Take a stress of 800 megapascals, which is generous for steel of the fifteenth century, with a modulus of 200 gigapascals and a density of 7,850 kilograms per cubic metre. The result is about 68 joules per kilogram. A cart with a total mass of 50 kilograms, including 10 kilograms of spring, would store 680 joules. With a resistance coefficient of 0.03, typical of a wooden toy on a floor that is not quite smooth, the pull needed is 14.7 newtons, and the energy would last for 46 metres if nothing were lost. Half may easily have disappeared in wooden gears. These inputs are assumptions, but the conclusion is robust: the cart belongs in a hall, and larger dimensions do not help, because the load grows in the same proportion as the spring.",
+    "For comparison, moving a mass of one tonne for one kilometre against a coefficient of 0.05 takes 490 kilojoules. At 68 joules per kilogram that is more than 7 tonnes of spring. Two kilograms of coal, burned at the very low overall efficiency of 1 per cent and releasing about 25 megajoules per kilogram, would do the same work. The spring was a device for releasing human work quickly, not a fuel. The need for a store of energy of high density, which now governs the design of electric cars, was already the decisive obstacle."
+   ]
+  },
+  {
+   "heading": "Borrowed power: Stevin's sailing chariot",
+   "blocks": [
+    "Wind avoids the problem of storage by taking energy from outside. Simon Stevin, engineer and adviser to Maurice of Orange, is credited with a wagon under sail that ran along the shore between Scheveningen and Petten in about 1600. The Encyclopaedia Britannica of 1911 reports that Stevin, the prince and twenty-six others were on board, that wind alone drove it, and that it outran horses. A model survived at Scheveningen until 1802 [10]. The claim is plausible, as a rough calculation shows, but it depends strongly on conditions.",
+    "Assume 28 passengers and a vehicle with a total mass of 3 tonnes, and a sail of 20 square metres with a drag coefficient of 1.2, running directly before the wind. The driving force depends on the difference between wind speed and vehicle speed, and the final speed is reached when that force equals the resistance.",
+    {
+     "eq": "½ ρ C_D A (w − v)² = C m g",
+     "where": "ρ is the density of air, 1.2 kg/m³, C_D the drag coefficient of the sail, A its area, w the wind speed, v the speed of the vehicle, C the rolling coefficient and m the total mass"
+    },
+    {
+     "table": {
+      "caption": "Calculated steady speed of a 3-tonne sailing wagon running before the wind with 20 m² of sail, in km/h; the mass, sail area and coefficients are illustrative assumptions, not recorded data, for the vehicle described in [10]",
+      "head": [
+       "Wind speed",
+       "Firm sand, C = 0.015",
+       "Softer sand, C = 0.03"
+      ],
+      "rows": [
+       [
+        "7 m/s",
+        "5",
+        "does not move"
+       ],
+       [
+        "10 m/s",
+        "16",
+        "8"
+       ],
+       [
+        "15 m/s",
+        "34",
+        "26"
+       ]
+      ]
+     }
+    },
+    "In a strong wind on hard sand the wagon could overtake a trotting horse and stay ahead for longer than a horse can gallop. In a moderate wind, or on sand twice as soft, it might not start. A sail can also work across the wind, where the apparent wind does not fall away with speed, so the best performance may have been higher. But the vehicle was confined to a wide, level, unobstructed surface with a suitable wind. It could not be depended on for a return journey.",
+    "The chariot is best understood within the culture of a princely court and of practical mathematics. Stevin held responsibility for the waterstaet, the administration of water works, and later served as quartermaster-general [10]. He had professional experience of sails, loads and the movement of armies. The demonstration showed that a heavy road vehicle could be driven and steered at speed without animals. It also showed that motive power which cannot be commanded has little commercial value on land, where roads fix the direction of travel and sailing vessels' freedom to choose a course is absent."
+   ]
+  },
+  {
+   "heading": "Heat into motion: Verbiest's steam cart",
+   "blocks": [
+    "Ferdinand Verbiest, a Flemish Jesuit, was installed as director of the imperial observatory in Beijing in 1669 after a public contest in astronomy. In Astronomia Europaea, completed in 1681 and printed in Germany in 1687, he described a small steam carriage made for the entertainment of the Kangxi Emperor, usually assigned to about 1672. It was some 65 centimetres long and could not carry a driver. Steam from a closed vessel over burning coal passed through a pipe and struck an open bladed wheel, which drove the road wheels, and one charge of coal is said to have kept it in motion for more than an hour [11].",
+    "In modern language this is an impulse turbine: the pressure of the steam is turned into speed in a jet, and the wheel takes momentum from the jet. The principle is sound, and large turbines use it. The difficulty for a small, slow wheel lies in matching its speed to that of the steam. For flat paddles in an open jet the ideal fraction of the jet's energy that is transferred is given by a simple expression.",
+    {
+     "eq": "η = 2 x (1 − x), where x = U / V",
+     "where": "η is the fraction of the jet's kinetic energy given to the wheel, U the speed of the paddles and V the speed of the jet"
+    },
+    "The maximum, one half, occurs when the paddles move at half the speed of the steam. Suppose that the jet travels at 300 metres a second, a moderate value for low-pressure steam, and that the wheel has a radius of 5 centimetres. The best paddle speed is 150 metres a second, which corresponds to more than 28,000 revolutions a minute. At a more realistic 3,000 revolutions the paddles move at 15.7 metres a second, and the transfer falls to about 10 per cent. At 300 revolutions it is about 1 per cent. To these losses must be added the heat that never reached the water. A device like this can overcome the friction of a toy on a polished floor, but scaling it up with the materials of the time would have produced a boiler of great weight and a trickle of work.",
+    "The turbine therefore was not a missed opportunity that lay ready for road use. The reciprocating engine, in which steam pushes slowly against a piston, suited the speeds and tolerances that eighteenth-century workshops could manage. Practical turbines had to wait for high-speed bearings, strong steels and precise gearing. Verbiest's cart is a legitimate early instance of heat moving a wheeled vehicle, and at the same time a branch of design from which the first full-size steam carriages did not descend.",
+    "A reconstruction made in 2021 by students at the Technische Hochschule Ingolstadt ran for several metres with coal heating, but it was fitted with a safety valve and other modern provisions [11]. It proves that the description can be made to work. It does not prove that the machine of the 1670s existed exactly as described, since no original drawing survives and no other source confirms it [11]."
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "Four disagreements run through this chapter, and each turns on a different kind of evidence. The first concerns the origin of the wheel. Some historians hold that wheeled vehicles spread from the Near East into Europe about the middle of the fourth millennium BCE [1]. Alacoque and colleagues support Richard Bulliet's rival proposal, that copper miners in the Carpathians developed the wheelset from rollers from about 3900 BCE. Their argument rests on more than 150 clay models of four-wheeled wagons from the Boleráz culture and on a computer method that, when asked to minimise the pushing force, evolves a roller into an axle with two wheels. They concede that there is no direct evidence for rollers in the region and no consensus on where the wheel was invented [2]. An optimisation can show that a path was mechanically favourable. It cannot show that it was taken.",
+    "The second debate concerns the causes of faster and cheaper road transport. Jackman, Albert and Pawson gave the main credit to turnpikes. Dorian Gerhold challenged them, attributing a 33 per cent reduction in costs to better horses and larger firms and 31 per cent to better roads. Bogart used more than 5,000 regulated land carriage rates for 130 pairs of cities to separate the effects. He found that charges were stable before a trust arrived and that trusts lowered them by an average of 20 per cent, about half of the total decline [6]. The two positions are closer than their rhetoric suggests. Both leave a large share to breeding, scale and management, which means that the horse-drawn system itself was still improving when its mechanical rivals appeared.",
+    "The third concerns the state of roads before the trusts. The older picture was one of general impassability. Gerhold's evidence that wagons and coaches already linked London with most provincial cities of the south and Midlands in the later seventeenth century has corrected it, although packhorses remained common in the north and west [7]. Travellers' complaints are a biased sample, because a tolerable journey was seldom recorded.",
+    "The fourth is about priority. Leonardo's sheet, Stevin's wagon and Verbiest's toy are regularly placed at the head of histories of the automobile. The sources are of unequal strength: a drawing without a commentary, reports of a public demonstration repeated by later writers, and a single text by the designer. Even if all three are accepted at full value, they form a series only in hindsight, since nothing in the evidence reviewed here shows that one maker learned from another. What they share is a problem. Each found a means of propulsion and none found a means of carrying adequate energy under the control of a driver. That is the specification which the steam carriage of the 1760s was the first to address at full scale, and the measure by which its own shortcomings should be judged."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Rolling resistance coefficient",
+   "def": "The ratio of the force needed to keep a wheeled vehicle moving on a level surface to the vehicle's weight."
+  },
+  {
+   "term": "Wheelset",
+   "def": "An assembly in which the wheels are fixed to the axle, so that all of it turns together."
+  },
+  {
+   "term": "Turnpike trust",
+   "def": "A body created by Act of Parliament to maintain a named length of road by levying tolls and borrowing against them."
+  },
+  {
+   "term": "Journey speed",
+   "def": "Distance divided by the total time from departure to arrival, including all stops."
+  },
+  {
+   "term": "Land carriage rate",
+   "def": "The maximum price for moving goods by road between two places, set by English county magistrates under legislation of the 1690s."
+  },
+  {
+   "term": "Specific energy",
+   "def": "The amount of energy that a store such as a spring, a battery or a fuel holds per unit of mass."
+  },
+  {
+   "term": "Impulse turbine",
+   "def": "A turbine in which a jet of fluid at high speed gives up momentum to moving blades."
+  },
+  {
+   "term": "Social saving",
+   "def": "An estimate of the resources that an economy saves by using an improved technique instead of the next best alternative."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why does the Itiner-e dataset contain far more kilometres of Roman road than the earlier digital compilation?",
+   "a": "It covers more regions and traces roads along the real terrain",
+   "wrong": [
+    "It includes roads built after 400 CE",
+    "It counts each paved lane separately",
+    "Excavation has confirmed most of its routes"
+   ],
+   "why": "The authors attribute the increase to wider coverage and finer spatial detail; only about 2.7 per cent of the length is located with certainty."
+  },
+  {
+   "q": "A hill of 1 in 20 reduces the advantage of a smooth road mainly because",
+   "a": "the slope adds the same large term to the resistance on every surface",
+   "wrong": [
+    "horses refuse to pull on smooth surfaces",
+    "bearing friction rises with the gradient",
+    "air resistance becomes dominant"
+   ],
+   "why": "The slope term, 0.05, is larger than most of the rolling coefficients, so differences between surfaces matter less."
+  },
+  {
+   "q": "What did Bogart's study of land carriage rates conclude about turnpike trusts?",
+   "a": "They lowered freight charges by about 20 per cent, around half of the total decline",
+   "wrong": [
+    "They raised freight charges because of the tolls",
+    "They had no measurable effect",
+    "They explain the whole of the decline"
+   ],
+   "why": "Charges were stable before trusts were adopted and fell after them, but other improvements account for the rest."
+  },
+  {
+   "q": "Why would enlarging a spring-driven cart not have given it a longer range?",
+   "a": "Load and stored energy grow in the same proportion",
+   "wrong": [
+    "Large springs store no energy",
+    "Gears cannot be made in large sizes",
+    "Rolling resistance vanishes at small scale"
+   ],
+   "why": "Energy per kilogram is fixed by the material and its stress, so a bigger spring must move a proportionally bigger vehicle."
+  }
+ ],
+ "discussion": [
+  "If the horse was so well suited to road transport, what kind of user would have been the first to gain from replacing it, and at what price?",
+  "How should historians describe an invention known only from its designer's own text, as with Verbiest's cart?",
+  "Turnpikes charged users directly for road wear. What are the strengths and weaknesses of that principle for modern road finance?"
+ ],
+ "sources": [
+  {
+   "title": "Wheel",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wheel"
+  },
+  {
+   "title": "Reconstructing the invention of the wheel using computational structural analysis and design (Alacoque, Bulliet and James, 2024)",
+   "publisher": "Royal Society Open Science, PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11529624/"
+  },
+  {
+   "title": "Rolling resistance",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rolling_resistance"
+  },
+  {
+   "title": "Itiner-e: A high-resolution dataset of roads of the Roman Empire (2025)",
+   "publisher": "Scientific Data, PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12592351/"
+  },
+  {
+   "title": "Roman roads",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Roman_roads"
+  },
+  {
+   "title": "Turnpike trusts and the transportation revolution in 18th century England (Dan Bogart, 2005)",
+   "publisher": "Explorations in Economic History, copy at gwern.net",
+   "url": "https://gwern.net/doc/economics/2005-bogart.pdf"
+  },
+  {
+   "title": "The Transport Revolution in Industrializing Britain: A Survey (Dan Bogart, 2013)",
+   "publisher": "University of California, Irvine",
+   "url": "https://sites.socsci.uci.edu/%7Edbogart/transport_revolution_surveyjan2013.pdf"
+  },
+  {
+   "title": "Leonardo da Vinci's self-propelled cart",
+   "publisher": "Museo Galileo, Florence",
+   "url": "https://mostre.museogalileo.it/motus/en/il-carro-automotore-en"
+  },
+  {
+   "title": "Leonardo's self-propelled cart",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Leonardo%27s_self-propelled_cart"
+  },
+  {
+   "title": "Stevinus, Simon",
+   "publisher": "Encyclopaedia Britannica, 11th edition (1911), Wikisource",
+   "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Stevinus,_Simon"
+  },
+  {
+   "title": "Ferdinand Verbiest",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ferdinand_Verbiest"
+  },
+  {
+   "title": "Horsepower",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Horsepower"
+  }
+ ]
+}

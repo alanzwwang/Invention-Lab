@@ -1,0 +1,294 @@
+{
+ "n": 3,
+ "title": "The Compression Engine, 1860-1885: Thermodynamics, Markets and the Contested Otto Patent",
+ "when": "1860 – 1885",
+ "abstract": "Between 1860 and 1885 the internal combustion engine changed from a costly novelty into an industrial product, and then into a possible engine for vehicles. This chapter follows that change through measurements made at the time. Tests by Tresca, Slaby, Thurston and Dugald Clerk allow the engines of Lenoir, Otto and Langen, and Otto to be compared on fuel use, size and speed. They show that the four-stroke engine of 1876 was only modestly more economical than the atmospheric engine it replaced; its real advantages were compactness, smoothness and freedom to grow. Compression supplied the gain, although Otto himself believed that a layered charge did so. The chapter then examines the evidence of Beau de Rochas and Christian Reithmann in the patent disputes of the 1880s, the separate step from slow stationary engines to fast light ones, and the revised date of Siegfried Marcus's surviving car.",
+ "sections": [
+  {
+   "heading": "Why burn the fuel inside",
+   "blocks": [
+    "A steam engine heats a working fluid through a metal wall. The wall limits the rate at which heat can be supplied, the fluid must be carried or fed, and the vessel holding it is heavy. An internal combustion engine makes the products of burning serve as the working fluid. The heat is released in the cylinder itself, in a fraction of a second and at a temperature that no boiler plate could survive. The advantage in principle is large. So is the difficulty, because the cylinder has to be cooled to protect its metal and lubricant, and a great part of the heat then passes into the cooling water. Tests of the early 1880s put this loss at about half of all the heat supplied [1].",
+    "The gas engine also depended on infrastructure. By 1860 the larger European cities had works that distilled coal and mains that delivered the gas for lighting. An engine connected to the main needed no fuel store, no stoker and no boiler. It could be started when there was work and stopped when there was none. For a small workshop this mattered more than thermal efficiency, since the smallest steam engines were wasteful and required attendance out of proportion to their power. The market for which gas engines were first designed was thus stationary, urban and small in scale.",
+    "Two consequences follow for the history of the automobile. First, the engine was developed to commercial maturity by customers who had no interest in vehicles. Second, the features that suited them, such as a permanent connection to a gas pipe, a massive frame and slow running, were precisely those that a vehicle could not accept. The conversion of the gas engine into a vehicle engine was a separate invention with its own problems."
+   ]
+  },
+  {
+   "heading": "Lenoir's engine under test",
+   "blocks": [
+    "Étienne Lenoir's engine was patented in 1860. It resembled a horizontal double-acting steam engine. The piston drew in gas and air at atmospheric pressure during the first part of its stroke. The inlet closed, an electric spark from an induction coil ignited the mixture, and the rise in pressure drove the piston for the rest of the stroke. The same events occurred on the other side of the piston during the return [8]. Smoothness was good and the machine could be built by any maker of steam engines.",
+    "Early publicity was reckless. One horsepower was said to need 3 cubic metres of gas in twelve hours. In service the consumption proved to be close to 3 cubic metres per effective horsepower in every hour, or about twelve times as much [1]. The Paris engineer Henri Tresca measured a half-horsepower engine at 95 cubic feet, or 2.7 cubic metres, for each indicated horsepower-hour. He calculated that about 4 per cent of the heat was converted into work [1]. The widely quoted efficiency of 4 per cent therefore has a definite origin. It is an indicated figure for one small engine, and the useful output at the shaft was lower still.",
+    "The reasons are visible in the cycle. Ignition occurred late in the stroke, so that little expansion remained. The charge was at low density, which made the pressure after ignition modest. The hot gas was exposed to a large area of cooled wall for the amount of work done. Dugald Clerk, analysing an indicator diagram from another Lenoir engine running at 50 revolutions a minute, found that the ideal efficiency of the best card was 17.5 per cent, but that only about a third of the heat of the gas was effective in raising temperature. The actual indicated efficiency was about 5.8 per cent [1].",
+    "Even so the engine sold. Clerk put the number at work in and around Paris by 1865 at 300 to 400, mostly from a half to three horsepower, and noted that the Reading Iron Works built 100 for Britain, one of which pumped water at Petworth House for twenty years [1]. Another count gives 143 in Paris and fewer than 500 altogether [8]. The difference probably reflects what was being counted, and neither figure indicates mass adoption. They do show that customers would pay for convenience even when the fuel bill was high.",
+    "The vehicle test of 1863 brought out what the market for stationary engines concealed. Lenoir fitted an engine of about 1.5 horsepower to a three-wheeled carriage and drove from Paris to Joinville-le-Pont. Reports do not agree on the distance or duration, or even on whether the fuel was gas or a liquid hydrocarbon. One gives 11 kilometres each way in an hour and a half, another 18 kilometres in three hours [8]. All imply an average of roughly 6 to 7 kilometres an hour.",
+    "If the fuel was town gas, storage alone would have made the idea impractical. At 3 cubic metres per effective horsepower-hour, an engine of 1.5 horsepower running for three hours needs 13.5 cubic metres of gas, which at atmospheric pressure is the volume of a small room. Tresca's figures imply a heating value of about 25 megajoules per cubic metre. The same energy is contained in about 10 litres of petrol. The fuel for a road vehicle had to be liquid, or the efficiency had to improve by an order of magnitude. In the event both changes were made."
+   ]
+  },
+  {
+   "heading": "Compression as a principle",
+   "blocks": [
+    "The idea of compressing the charge before ignition was older than Lenoir. William Barnett described it in an English patent of 1838. Two of his designs compressed the mixture in a separate receiver and the third compressed it in the working cylinder, and the pressure in the receiver was about 25 pounds per square inch above the atmosphere [1]. What was missing was a statement of why compression should matter and a simple way to carry it out.",
+    "Alphonse Beau de Rochas provided the first in a pamphlet of 1862. He laid down four conditions for economical use of the heat. The cylinder should have the greatest volume for the smallest cooling surface, expansion should be as rapid as possible and as great as possible, and the pressure at the start of expansion should be as high as possible. He then derived the sequence of operations: suction during a whole outward stroke, compression during the return, ignition at the dead point with expansion in the third stroke, and expulsion of the burned gas in the fourth. He proposed compression to a quarter of the original volume, at which he expected the charge to ignite by its own heat [1].",
+    "The argument was qualitative but correct, and it can be expressed in the later language of the ideal cycle.",
+    {
+     "eq": "η = 1 − (1 / r)^(γ − 1)",
+     "where": "η is the ideal thermal efficiency of a cycle with heat added at constant volume, r the ratio of the volume before compression to the volume after it, and γ the ratio of specific heats, 1.4 for cold air"
+    },
+    "For r equal to 3 the formula gives 0.36, and for 5 it gives 0.48, the values printed in the Encyclopaedia Britannica of 1911 [2]. Two properties deserve notice. The efficiency does not depend on the amount of fuel, and it rises quickly at low ratios and more slowly at high ones. An engine without compression has no assigned ratio of this kind and must rely upon cutting off its intake early in the stroke. Compression thus made it possible to combine a dense charge with a long expansion in a cylinder of moderate size.",
+    "The formula also has to be read with care. It treats the working fluid as cold air and ignores heat loss, incomplete combustion and the time that burning takes. The Britannica's author suggested multiplying the ideal value by about 0.7 to estimate what a good gas engine of moderate size could show in the cylinder by 1911 [2]. By that rule a ratio of 3 promises about 25 per cent and a ratio of 5 about 34. The early Otto engines fell well below even this reduced standard, which indicates how much was left to be gained from cooler intake, shorter flame paths and less exposed surface, without any change in the principle.",
+    "The cost was mechanical. In a four-stroke engine only one stroke in four does work, so the flywheel must carry the shaft through the other three, and for a given mean pressure and speed the cylinder yields half as many impulses as a two-stroke and a quarter as many as a double-acting steam engine. To many engineers this seemed an absurd waste. The four-stroke engine appears natural only in retrospect."
+   ]
+  },
+  {
+   "heading": "The atmospheric engine and the firm that made it",
+   "blocks": [
+    "Nicolaus August Otto, a travelling salesman without technical training, began experimenting after hearing of Lenoir's engine, first with his brother and then with the mechanic Michael Zons in Cologne. They tried a four-stroke arrangement with compression in the early 1860s but could not control it [4]. Otto then turned to a different principle. In March 1864 he formed a partnership with Eugen Langen, who came from a family of sugar manufacturers and had engineering training. Langen contributed 10,000 talers and Otto 2,500 [5], so that most of the financial risk was Langen's.",
+    "Their engine was exhibited in Paris in 1867. The explosion threw a heavy piston freely up a tall vertical cylinder. The gas cooled below the piston, and atmospheric pressure, assisted by the weight of the piston, did work on the shaft during descent through a rack and a one-way clutch. Clerk judged it identical in principle to an earlier Italian engine by Barsanti and Matteucci, but better engineered [1]. The free piston made the expansion both fast and long, so that two of Beau de Rochas's conditions were met without any compression.",
+    "Tresca's trial in 1867 gave 44 cubic feet of gas per effective horsepower-hour, less than half of the consumption of Lenoir's engine [1]. The machine won a gold medal and dominated the market for about ten years. The firm made 634 engines in 1875. It had been reorganised in 1872 as the joint-stock company Gasmotoren-Fabrik Deutz with a capital of 300,000 talers, and paid dividends of 11 to 23 per cent in the five years that followed [5]. In the same year it engaged Gottlieb Daimler as technical director, and Wilhelm Maybach became chief designer in January 1873 [5].",
+    "Few engines have combined such economy with such awkward dimensions. The ignition frequency was low, about 28 to 30 a minute. The 2-horsepower example tested by Clerk had a cylinder 12.5 inches in bore and a stroke of up to 40.5 inches, with a piston of 116 pounds moving at up to 32 feet a second [1]. The recoil had to be absorbed by the building, and a larger version would have been taller, heavier and louder. The market nevertheless accepted these defects, which says something about the alternatives open to a small employer. A design that is excellent at one size and cannot be enlarged has a limited future, and by the middle of the 1870s the company needed a successor.",
+    "The company was also learning to manage an international technology. Crossley Brothers of Manchester took a licence for the atmospheric engine in 1869 and for the four-stroke engine in 1876, and subsidiaries or licensees worked in Vienna, Paris, Liège, Copenhagen and Philadelphia [5]. Licensing brought in revenue without the cost of shipping heavy castings, and it spread knowledge of tests and improvements between firms. It also created a group of manufacturers whose income depended on the validity of one patent, so that the legal conflict of the 1880s was bound to be bitter.",
+    "Applications recorded in the firm's history show whom it served. Of some 2,650 engines classified by use, 1,396 drove printing works, 353 lifts and cranes, 307 pumps, 254 machine shops and 211 woodworking [5]. The printer, who needed a few horsepower at irregular hours in a town building, was the typical customer. The first industrial internal combustion engine was thus a tool of the small urban trades and not of heavy industry or transport."
+   ]
+  },
+  {
+   "heading": "The engine of 1876 in numbers",
+   "blocks": [
+    "Otto returned to compression in 1875 and worked with the engineer Franz Rings. A new engine ran early in 1876, and the German patent, number 532, was granted in August 1877 [4]. The first production type gave about 3 horsepower at 180 revolutions a minute [7]. Commercially it was a triumph. By the time Clerk wrote in 1886, about 15,000 had been sold with a combined effective power of at least 90,000 horsepower, or an average of six for each engine [1]. By 1889 the firm and its foreign subsidiaries and licensees had made nearly 30,000 engines of all kinds [5].",
+    {
+     "table": {
+      "caption": "Gas consumption in tests, in cubic feet per horsepower-hour; indicated power is measured in the cylinder and effective power at the shaft; the heating value of the gas varied from place to place [1]",
+      "head": [
+       "Engine and test",
+       "Per indicated horsepower-hour",
+       "Per effective horsepower-hour"
+      ],
+      "rows": [
+       [
+        "Lenoir, 1/2 hp, Tresca",
+        "95",
+        "about 106 (3 m³, service figure)"
+       ],
+       [
+        "Hugon, 2 hp, Tresca",
+        "85",
+        "not given"
+       ],
+       [
+        "Otto and Langen, 1/2 hp, Tresca, 1867",
+        "not given",
+        "44"
+       ],
+       [
+        "Otto and Langen, 2 hp, Clerk",
+        "24.6",
+        "36"
+       ],
+       [
+        "Otto four-stroke, 4 hp, Slaby, 1881",
+        "28.3",
+        "32.4"
+       ],
+       [
+        "Otto four-stroke, 6 hp, Thurston",
+        "24.5",
+        "29.1"
+       ],
+       [
+        "Otto four-stroke, 8 hp, Glasgow, 1880",
+        "22",
+        "not given"
+       ]
+      ]
+     }
+    },
+    "The table contradicts a common simplification. In indicated terms the atmospheric engine was already as economical as the early four-stroke engine. In effective terms the improvement was between 10 and 20 per cent, and part of that came from the larger size of the engines tested. The great fall in fuel consumption had occurred in 1867. What the new engine offered was a similar fuel bill in a machine that was low, comparatively quiet and capable of being built for higher power.",
+    "Slaby's data from Deutz permit a check. The engine had a bore of 171.9 millimetres, a stroke of 340 and a swept volume of 7,888 cubic centimetres. Its compression space was about 0.6 of that volume, which makes the compression ratio 1.6 / 0.6, or about 2.7. The ideal efficiency is then 0.33. Slaby found 16 per cent of the heat as indicated work, 51 per cent lost to the cylinder walls and 31 per cent carried out in the exhaust [1]. About half of the ideal efficiency was obtained, mostly because of the losses to the walls.",
+    "The output at the shaft was 4.4 horsepower, or 3.28 kilowatts, at 156.7 revolutions a minute. The mean effective pressure follows.",
+    {
+     "eq": "p = 2 P / (V n) = 2 × 3,280 W / (0.00789 m³ × 2.61 s⁻¹) ≈ 319,000 Pa",
+     "where": "p is the mean effective pressure at the shaft, P the power, V the swept volume and n the number of revolutions per second; the factor 2 appears because a four-stroke engine fires once in two revolutions"
+    },
+    "The loss to the walls also explains why size mattered so much. The heat released in a cylinder grows with its volume, but the heat lost grows roughly with its surface. If every dimension is doubled, the volume rises by a factor of eight and the surface by four, so that the loss for each unit of gas burned is about halved, other things being equal. In the table the engine of 8 horsepower uses 22 cubic feet where the engine of 4 horsepower uses 28.3. Differences in gas quality and in adjustment contribute, but the direction is what the geometry predicts. The effect has an awkward implication for vehicles. A light engine must be small, and a small cylinder is at a thermal disadvantage. Running it faster reduces the time available for heat to escape, and so recovers part of the loss.",
+    "The mean pressure in the Deutz engine is about 3.2 bar. The result is important for what came afterwards, because it separates two ways of increasing the power of an engine of given size: raising the pressure and raising the speed. With low-grade materials and slow flame, pressure could not rise very far. Speed had hardly been explored."
+   ]
+  },
+  {
+   "heading": "What Otto thought he had invented",
+   "blocks": [
+    "Otto's specification does not present compression as the central discovery. The American patent of August 1877 describes a charge in which the combustible mixture is dense near the point of ignition and more dispersed towards the piston. According to the text, \"the flame will be communicated gradually from one combustible particle to another\", and a layer of air next to the piston acts as \"a cushion or buffer\" [3]. The object was to prevent a shock and to reduce the heat lost by a violent explosion. The four-stroke sequence appears among the claims, but as one part of the method.",
+    "Clerk disputed the theory at length. He reported the evidence brought by its defenders: indicator diagrams in which the pressure during expansion fell more slowly than it should, an experiment with ignition from the piston end, and a glass model filled with smoke. He concluded that the economy came mainly from compression, which raised the ideal efficiency and reduced the cooling surface for a given charge, and that Otto's belief in a slow explosion was mistaken [1].",
+    "The dispute has a legal side that is easily overlooked. Beau de Rochas had already published the four-stroke sequence. If the engine's merit lay in the sequence and in compression, the patent was vulnerable. If it lay in stratification, the patent described something new. The company therefore had every reason to defend the theory of the layered charge, and its rivals had every reason to attack it. The scientific question was argued before courts by experts on both sides, a situation which tends to harden opinions.",
+    "Later practice supported Clerk on the principal issue. Engines with well-mixed charges proved economical, and compression pressures rose from about 30 pounds per square inch in 1876 to above 100 by 1911, while indicated efficiency increased from 16 per cent to about 35 [2]. Layered charges did not disappear from engineering. They returned in the twentieth century for other reasons, chiefly to burn lean mixtures. That does not rescue Otto's explanation of why his own engine worked."
+   ]
+  },
+  {
+   "heading": "Patent law and prior invention",
+   "blocks": [
+    "The most revealing challenge came from Munich. Christian Reithmann, a watchmaker, had patented a gas engine in 1860 and in 1873 altered a later machine so that it compressed its charge and worked in four strokes. Competitors of Deutz, among them Ernst Körting, were looking for just such a precedent. An article of 1883 brought the claim to public notice, and Deutz sued Reithmann for infringement. In December 1884 the first court accepted that he had built a four-stroke engine in 1873, and Deutz lost [6].",
+    "What followed illustrates the difference between a legal finding and a historical one. Deutz made an agreement by which Reithmann handed over his engine and received 25,000 marks. He was pressed to alter his testimony. At the second hearing, in November 1885, he said that he could no longer recall when he had reached the four-stroke design, and lost [6]. The account on which this summary rests is sympathetic to Reithmann, and Deutz's own archivist presented him as an amateur. But the payment and the change of evidence mean that the second judgment cannot be used as neutral proof that his engine did not exist.",
+    "The French publication was harder to neutralise, because it did not depend on a witness. In January 1886 the decisive parts of the German patent were declared void [4, 7]. The effect was immediate. Makers in Germany could offer four-stroke engines without licence, and among those who benefited were Gottlieb Daimler and Karl Benz [7]. In Britain, where the position of Crossley Brothers as licensee was stronger, the patents survived [7]. The same technical history therefore produced different legal results in different countries.",
+    "The usual verdict, that Beau de Rochas had the idea and Otto made it work, is reasonable but incomplete. It omits Barnett's compression, Reithmann's machine, the contribution of Rings and other Deutz engineers, and the commercial organisation built by Langen. It also omits the point that Otto had tried compression in the early 1860s, before he could have been expected to know the French pamphlet. A more exact statement is that the four-stroke cycle was conceived several times, was first published clearly in France, and was first made into a durable product at Deutz."
+   ]
+  },
+  {
+   "heading": "From workshop engine to vehicle engine",
+   "blocks": [
+    "Contemporary stationary engines generally ran at 120 to 180 revolutions a minute [9]. Their speed was limited by ignition. Otto's engine lit its charge by a flame carried in a slide valve, a mechanism that had to open, transfer the flame and close within a small part of a revolution. At several hundred revolutions a minute it could not keep up. Faster running required a different way to ignite the charge, better control of the mixture and lighter moving parts.",
+    "Daimler believed that such an engine would open a market in boats, carriages and small machinery. The Deutz board was occupied with a profitable stationary business. Personal animosity between Daimler and Otto made agreement harder. Daimler left in 1882, received 112,000 marks in shares as compensation for patents, and set up a workshop with Maybach at Cannstatt [9]. By 1885 they had an upright engine of 264 cubic centimetres that gave half a horsepower at about 700 revolutions a minute and weighed about 50 kilograms. A heated tube, kept hot by a burner, fired the mixture without any moving flame valve [9].",
+    "The numbers explain the achievement. The small engine had a mean effective pressure of about 2.4 bar, lower than the 3.2 bar of Slaby's Deutz engine. But it developed 1.4 kilowatts for each litre of swept volume against 0.42. The whole gain, a factor of more than three, came from speed. Because the size and weight of an engine are governed largely by its swept volume, this was the change that made a self-propelled vehicle feasible. Compression had made the engine efficient. Speed made it light.",
+    "Liquid fuel was the other requirement. Petroleum spirit had to be vaporised and mixed with air in fairly constant proportions, a problem addressed by surface and spray carburettors of several designers. Electric ignition by low-voltage magneto, on which Otto himself worked in 1884, helped to free the engine from the gas main [4]. By about 1885 all the elements existed: compression, higher speed, vaporised fuel and ignition without a gas flame. They had not yet been combined in a satisfactory road vehicle, and each of the men who first did so chose a different combination."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: Siegfried Marcus",
+   "blocks": [
+    "Siegfried Marcus, a mechanic and inventor in Vienna who held 131 patents in 16 countries, drove a simple handcart with a petrol engine in about 1870, and later dismantled it [10]. His other vehicle, a four-wheeled car, survives in the Technisches Museum in Vienna. For most of the twentieth century it was dated to 1875, which would place it ten years before Benz.",
+    "That date has been abandoned by most specialists. It goes back to Ludwig Czischek-Christen, who prepared material for the Paris exhibition of 1900. When patent lawyers asked him for proof, his inquiries led to the makers, Märky, Bromovsky and Schulz of Adamsthal in Moravia, who placed the work in 1888. Hans Seper published the evidence in 1968, and later studies by Grössing, Bürbaumer and Hardenberg support him [10, 11]. The car has a single-cylinder four-stroke engine of about 1.5 litres and 0.75 horsepower and reached only 5 to 8 kilometres an hour [11]. The American Society of Mechanical Engineers, which listed the car as a landmark, still describes it as built about 1875 while noting that the date is under investigation [12]. A reader can therefore find reputable institutions on both sides, although the documentary evidence is not evenly balanced.",
+    "The question has been burdened by politics. In July 1940 the German propaganda ministry instructed the editors of encyclopedias to name Daimler and Benz, not Marcus, as creators of the modern automobile, and his monument in Vienna had been removed after the annexation of 1938 [10]. Marcus was of Jewish origin, and the intention was to erase him. After 1945 restoring the early date looked like an act of justice. The historian has to hold two statements together. The suppression was real and shameful, and it proves nothing about the year in which the car was built. The later date does not diminish his independent work on carburation and ignition, which is documented by patents.",
+    "Three other points remain open. The number of Lenoir engines and the details of his road trial rest on discordant reports. The relative weight of Beau de Rochas's pamphlet and other precedents in the decision of 1886 is described differently by different authors. And historians disagree on emphasis: a history of ideas gives priority to the pamphlet of 1862, a history of industry to the factory at Deutz, and a history of the automobile to the small fast engine of the 1880s. These are answers to separate questions. The measured record suggests that no single step was sufficient, and that the decisive quantity for road transport, power per unit of weight, was the last to be improved."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Indicated horsepower",
+   "def": "Power calculated from the measured pressure in the cylinder, before friction in the engine is subtracted."
+  },
+  {
+   "term": "Effective (brake) horsepower",
+   "def": "Power actually delivered at the engine shaft."
+  },
+  {
+   "term": "Compression ratio",
+   "def": "The volume of the charge before compression divided by its volume after compression."
+  },
+  {
+   "term": "Four-stroke cycle",
+   "def": "An engine cycle completed in four piston strokes: intake, compression, expansion and exhaust."
+  },
+  {
+   "term": "Atmospheric engine",
+   "def": "An engine in which the pressure of the outside air does the work after the gas inside the cylinder has cooled."
+  },
+  {
+   "term": "Stratified charge",
+   "def": "A charge that is deliberately richer in fuel near the point of ignition than elsewhere in the cylinder."
+  },
+  {
+   "term": "Town gas",
+   "def": "Fuel gas made by heating coal and distributed through pipes, originally for lighting."
+  },
+  {
+   "term": "Prior art",
+   "def": "Everything publicly known before a patent application, against which the novelty of the invention is judged."
+  }
+ ],
+ "check": [
+  {
+   "q": "What do the tests of the time show about the four-stroke engine of 1876 and the atmospheric engine?",
+   "a": "Fuel use was only modestly lower, but the new engine was compact and could be made larger",
+   "wrong": [
+    "The new engine used a tenth of the fuel",
+    "The atmospheric engine was compact but weak at low speed",
+    "Both used more gas than Lenoir's engine"
+   ],
+   "why": "The great fall in gas consumption came with the atmospheric engine of 1867; the four-stroke engine's main benefits were size, quietness and power."
+  },
+  {
+   "q": "A Deutz engine had a clearance space equal to 0.6 of the swept volume. What was its compression ratio?",
+   "a": "About 2.7",
+   "wrong": [
+    "About 0.6",
+    "About 6",
+    "About 1.6"
+   ],
+   "why": "The ratio is total volume over clearance volume, (1 + 0.6) / 0.6."
+  },
+  {
+   "q": "How did Daimler and Maybach's engine of 1885 obtain more power per litre than the Deutz engine?",
+   "a": "By running several times faster",
+   "wrong": [
+    "By using a much higher mean pressure",
+    "By using a double-acting piston",
+    "By running without compression"
+   ],
+   "why": "Its mean effective pressure was actually lower, but its speed of about 700 revolutions a minute was more than four times as high."
+  },
+  {
+   "q": "Why must the court decision against Reithmann in 1885 be treated with caution?",
+   "a": "He had received money from Deutz and changed his testimony",
+   "wrong": [
+    "No court record was kept",
+    "He had never built any engine",
+    "The judges were employed by Deutz"
+   ],
+   "why": "The first court had accepted his claim in 1884; the second judgment followed a settlement and pressure on the witness."
+  }
+ ],
+ "discussion": [
+  "Should a patent fall because an obscure pamphlet had described the idea, even if nobody had made it work?",
+  "How can historians correct a mistaken priority claim without repeating an injustice done to the person concerned?",
+  "Would the light vehicle engine have appeared sooner if gas engines had not been so profitable as stationary machines?"
+ ],
+ "sources": [
+  {
+   "title": "The Gas and Oil Engine (Dugald Clerk, first published 1886)",
+   "publisher": "Internet Archive",
+   "url": "https://archive.org/stream/gasoilengine00clerrich/gasoilengine00clerrich_djvu.txt"
+  },
+  {
+   "title": "Gas Engine",
+   "publisher": "Encyclopaedia Britannica, 11th edition (1911), Wikisource",
+   "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Gas_Engine"
+  },
+  {
+   "title": "US Patent 194,047: Improvement in Gas-Motor Engines (N. A. Otto, 1877)",
+   "publisher": "Google Patents",
+   "url": "https://patents.google.com/patent/US194047A/en"
+  },
+  {
+   "title": "Nicolaus August Otto and the Four-Stroke Engine",
+   "publisher": "Technik Museum Sinsheim Speyer",
+   "url": "https://stories.technik-museum.de/en/four-stroke-engine"
+  },
+  {
+   "title": "Deutz AG",
+   "publisher": "German Wikipedia",
+   "url": "https://de.wikipedia.org/wiki/Deutz_AG"
+  },
+  {
+   "title": "Christian Reithmann",
+   "publisher": "German Wikipedia",
+   "url": "https://de.wikipedia.org/wiki/Christian_Reithmann"
+  },
+  {
+   "title": "Ottomotor",
+   "publisher": "German Wikipedia",
+   "url": "https://de.wikipedia.org/wiki/Ottomotor"
+  },
+  {
+   "title": "Étienne Lenoir",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/%C3%89tienne_Lenoir"
+  },
+  {
+   "title": "Gottlieb Daimler",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gottlieb_Daimler"
+  },
+  {
+   "title": "Siegfried Marcus",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siegfried_Marcus"
+  },
+  {
+   "title": "Siegfried Marcus",
+   "publisher": "German Wikipedia",
+   "url": "https://de.wikipedia.org/wiki/Siegfried_Marcus"
+  },
+  {
+   "title": "Siegfried Marcus Car, Engineering Landmark 203",
+   "publisher": "American Society of Mechanical Engineers",
+   "url": "https://www.asme.org/about-asme/engineering-history/landmarks/203-siegfried-marcus-car"
+  }
+ ]
+}

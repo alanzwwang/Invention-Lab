@@ -65,6 +65,10 @@ Reported by the writers. Nothing here has been confirmed yet.
 - photography 11: 27 m of film called "roughly" a tennis court, which is 23.8 m.
 - photography 12: Melies's Lumiere demonstration dated 27 December 1895; Who's Who of Victorian Cinema says 28 December.
 - photography 03: the 2007 Louvre ion-beam paper describes an acid-corroded tin heliograph, probably not the Le Gras plate; the Ransom Center now gives 1827, 16.7 x 20.3 cm and "several days" (family: 1826-27, 16.2 x 20.2 cm); Bauer's plates were sold in 1841, according to Gernsheim.
+- automobile 01: 5 mph for early coaches is moving speed (journey speed about 2-2.6 mph); Museo Galileo describes a leaf spring and a driver for Leonardo's cart, and dates Verbiest's to 1678.
+- automobile 02: the preserved fardier was finished in June 1771; the 4 km/h, 12-15 minute trial was the smaller machine's.
+- automobile 03: leaves out Reithmann's 1884 court win.
+- automobile 04: the museum car is a later rebuild; 954 cc may not be original.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -187,3 +191,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - photography 01-04: most short quotations come from page summaries: check them.
 - photography 02-04: worked examples use labelled assumed inputs (silver deposit, Table 2, annuity).
 - photography 04: daguerreotype subscription terms, US output and Petzval's lens gain (15 or 22 times) conflict; the text says so.
+- automobile 01-04: most pages read as summaries, so check short quotations; some worked-example inputs are assumed but NOT labelled: label them.
+- automobile 02: trials of Cugnot's big machine conflict; copper boiler pressure is an estimate.
+- automobile 03: Reithmann account rests on German Wikipedia; Hippomobile fuel and distance conflict.
+- automobile 04: original bore and stroke, and which car ran on 3 July 1886, rest on Wikipedia; patent claims read in OCR.
