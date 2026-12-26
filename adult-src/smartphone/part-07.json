@@ -1,0 +1,353 @@
+{
+ "n": 7,
+ "title": "Wireless Electronic Mail as a System: Research In Motion and the Keyboard Era",
+ "when": "1984 – 2010",
+ "abstract": "Between 1999 and 2010 Research In Motion of Waterloo, Ontario, turned a two-way pager into the standard communication tool of banks, law firms and governments. The usual explanation is that the BlackBerry had a good keyboard and an addictive effect on its owners. This chapter argues that its strength was architectural: a narrow data network, a small terminal, software inside the customer's mail system and a relay run by the company itself were designed as one arrangement, in which each part concealed the weakness of another. It examines the economics of pushing mail in place of polling for it, uses a published model to estimate the speed of thumb typing, and follows the patent case that nearly closed the American service in 2006. It then compares the company with Nokia, Palm and Microsoft licensees, and considers why the qualities that made the system dependable became obstacles after 2007. The numerical record, including contested sales and market share figures, is treated critically throughout.",
+ "sections": [
+  {
+   "heading": "The question: device, service or habit?",
+   "blocks": [
+    "Few products have been identified so completely with a kind of work. By 2006 the BlackBerry was common enough in offices that its nickname, a comparison with an addictive drug, was chosen as word of the year by an American dictionary publisher [12]. In early 2010 it accounted for about 43 per cent of smartphones in use in the United States [12]. The company that made it had been founded in 1984 by two young engineers, Mike Lazaridis and Douglas Fregin, and for its first 15 years was unknown to the public [9].",
+    "The popular account has three elements: a clever keyboard, instant mail and compulsive users. Each is true, and none explains much by itself. Small keyboards had been fitted to pocket organisers before. Electronic mail could be fetched by radio in several ways, and other devices of the period were technically more versatile. The habit was a consequence of the design and not its cause. What requires explanation is why this company's combination worked reliably enough to be trusted with the correspondence of large organisations when so many alternatives were abandoned.",
+    "The approach taken here is to regard the BlackBerry as a system extending from the customer's mail server to the user's thumbs. The handheld was the visible part. The less visible parts were a radio network designed for data only, a program installed on the customer's premises, and a relay through which every message passed. Research In Motion, or RIM, controlled three of these four and had long experience of the other. This integration was its main advantage, the basis of its income and, eventually, the source of its rigidity.",
+    "The period divides conveniently in two. Until about 2006 the company expanded among business users with little direct competition. From then until 2010 it sold to consumers on a much larger scale while the technical assumptions behind its system were ceasing to hold. The second phase produced most of the sales and nearly all the warning signs."
+   ]
+  },
+  {
+   "heading": "Before BlackBerry: learning to use a narrow channel",
+   "blocks": [
+    "RIM entered wireless data in 1988, when it began to develop products for Mobitex, a network created in Sweden by the state telecommunications administration and opened there in 1986 [3, 9]. Mobitex was not a telephone system. It divided radio spectrum into channels of 12.5 kilohertz, carried only packets of data and used a slotted access method, in which terminals compete for brief transmission periods, at 8,000 bits per second. An individual user could expect about half that rate [3]. Its original customers had vehicles, meters and field staff to manage, and needed short messages delivered dependably.",
+    "The time needed to send a message over such a link is its length in bits divided by the effective rate.",
+    {
+     "eq": "t = 8 · n / R",
+     "where": "t is the transfer time in seconds, n the number of 8-bit characters and R the effective rate, here about 4,000 bits per second"
+    },
+    "A mail of 2,000 characters contains 16,000 bits and takes about 4 seconds. A document of 100,000 bytes would take 200 seconds, during which other users in the area would be deprived of capacity. The channel was entirely adequate for written messages and useless for attachments. An engineer working within these limits learns to ask how little needs to be sent. RIM had been asking that question for almost a decade before the BlackBerry appeared.",
+    "Its first handheld, the Inter@ctive Pager, was announced in September 1996 [1]. It used an Intel 80186-class processor with 650 kilobytes of flash memory and 128 kilobytes of working memory, displayed four lines of 30 characters and weighed 277 grams before its two AA batteries were inserted. It folded like a book and its own makers called it the Bullfrog. In features it was remarkably complete: internet mail, outgoing fax, messages read aloud to a telephone, a calendar and address book, and a development kit with which customers could write programs [1]. The phrase used to sell it, e-mail on your belt, states the later BlackBerry proposition exactly [1].",
+    "The firm was financed in stages. It raised about 30 million Canadian dollars from institutions and venture investors before its shares were listed in Toronto in January 1998 [9]. An order from BellSouth, worth 70 million dollars for 100,000 units, gave it volume [9]; IBM took pagers for its service engineers [1]. The average price implied by the BellSouth order is $700, which confirms that these were professional tools bought by organisations. It is a small irony that BellSouth, which had withdrawn IBM's Simon in 1995, went on to help establish the device that succeeded where Simon had failed, by carrying less."
+   ]
+  },
+  {
+   "heading": "The 950 and 850: subtraction as a design method",
+   "blocks": [
+    "The model that followed, called the 950, was introduced in 1998 and reduced the pager to a flat unit of 134 grams [2]. It had a 32-bit Intel 386 processor, 4 megabytes of flash memory, 512 kilobytes of working memory and a monochrome display of 132 by 65 pixels, on which six to eight lines of text could be read. A ridged wheel at the side, turned and pressed by the thumb, moved the cursor and selected commands. A single AA battery lasted about two weeks [2].",
+    "That last figure deserves attention. If the cell is assumed to deliver about 3 watt-hours, a reasonable value for an alkaline type, two weeks or 336 hours of service imply an average consumption of about 9 milliwatts, including the radio receiver. No telephone of the time that listened continuously to a voice network and lit a large display could approach it. Endurance was obtained by omitting almost everything: colour, sound, voice, graphics and large files. In return the user could depend on the device throughout a journey and replace its power source at any shop.",
+    "The BlackBerry name was introduced with the 850 in January 1999 [4, 12]. The American branding firm Lexicon proposed it from a list of about 40, on the ground that the small round keys resembled the segments of the fruit [4]. RIM's own description, a breakthrough wireless email solution for mobile professionals, shows that it was selling a solution and not an instrument [12]. The hardware was nearly identical to the 950.",
+    "Details of this family are often confused, and the references consulted here disagree. One states that the 850 worked on Mobitex and later on DataTAC, a rival American data network [4]. Another says that the 850 was specifically the DataTAC version, with an 800 megahertz radio, while the 950 used Mobitex at 900 megahertz [2]. A museum catalogue dates the 850 and 950 together to July 1999 [1]. The second account is the most specific and technically coherent. The disagreement matters mainly as a warning: even for a famous product barely a generation old, simple statements about the first model may rest on copied errors.",
+    "The company's revenue rose by 80 per cent to $85 million in the period after the launch [12]. The number of BlackBerry users was still only 25,000 in 2000 [4]. The product spread at first through a small group of institutions, in finance, law and government, whose staff wrote many short, urgent messages and whose employers paid the bill."
+   ]
+  },
+  {
+   "heading": "Push: where the intelligence was placed",
+   "blocks": [
+    "Ordinary mail programs of the 1990s collected messages by polling. The client asked the server at intervals whether anything had arrived. For a machine on a cable the waste was unimportant. For a battery-powered radio every enquiry cost energy and airtime even when the answer was no. The trade-off is easily expressed.",
+    {
+     "eq": "D = T / 2; N = 1440 / T",
+     "where": "D is the average delay in minutes before a message is noticed, T the interval between polls in minutes and N the number of polls in a day"
+    },
+    "With polling every 15 minutes the average delay is 7.5 minutes and the terminal makes 96 connections daily. To reduce the delay to one minute the interval must be two minutes and the number of connections rises to 720. A user who receives 40 messages a day needs only 40 deliveries if the network can start the transmission itself. Push delivery therefore improves speed and battery life together, whereas polling must exchange one for the other.",
+    {
+     "table": {
+      "caption": "Polling compared with push for a user receiving 40 messages a day (calculated from the relations above; delays exclude transmission time and the message count is illustrative)",
+      "head": [
+       "Method",
+       "Radio contacts per day",
+       "Average delay"
+      ],
+      "rows": [
+       [
+        "Poll every 60 minutes",
+        "24",
+        "30 min"
+       ],
+       [
+        "Poll every 15 minutes",
+        "96",
+        "7.5 min"
+       ],
+       [
+        "Poll every 2 minutes",
+        "720",
+        "1 min"
+       ],
+       [
+        "Push",
+        "40",
+        "Close to zero"
+       ]
+      ]
+     }
+    },
+    "The architecture that achieved this is described with unusual clarity in a judgment of the United States Court of Appeals for the Federal Circuit [6]. There were three components: the handheld, a program called a redirector, and access to a wireless network such as Mobitex, DataTAC or GPRS. The redirector could run on an individual's desktop computer, on an internet provider's system or, as the BlackBerry Enterprise Server, beside the corporate mail server. When new mail arrived it copied the message and passed it to a relay operated by RIM in Canada, which forwarded it to the network serving the user [6]. Replies travelled back by the same route.",
+    "The relay is the least noticed and most important element. It allowed the customer's software to maintain one outward connection to RIM without dealing separately with dozens of carriers. It allowed carriers to offer the service without understanding mail. It also gave RIM a position through which all traffic passed and for which it could be paid, month after month, in proportion to users. Few handset makers have had a comparable source of recurring income.",
+    "The arrangement had a corresponding weakness. Everything depended on one operator's infrastructure. Mail that would otherwise have failed separately for separate customers could now fail for all of them together, and in September 2011 a fault in the consumer Internet Service lasted several days and affected millions of people [9]. A central relay reduces complexity at the edges by concentrating it in the middle. For the ordinary customer this is usually a good exchange, because a specialist company runs its equipment better than a hundred thousand offices could. It nevertheless converts many small risks into one large one, and it leaves the customer unable to repair the fault.",
+    "Placing software inside the customer's organisation settled the question of confidence as well. Messages were encrypted between the server and the handheld, first by Triple DES and later by AES [4]. The relay carried coded material that it did not need to read. The version for individuals, called the Internet Service, was different: it compressed data without encrypting it in the same manner [4]. The distinction was frequently lost in public discussion, in which BlackBerry was simply described as secure. For an information security officer it was the enterprise product, with its central control over devices, that justified the reputation."
+   ]
+  },
+  {
+   "heading": "The keyboard: a measured advantage",
+   "blocks": [
+    "The claim that thumbs can type quickly can be examined with more than anecdotes. In 2002 I. Scott MacKenzie and William Soukoreff of York University in Toronto published a model of two-thumb entry on small keyboards [5]. It combined the frequencies of 9,022 English words with a form of Fitts' law, a well-established relation between the time of an aimed movement, its distance and the size of the target.",
+    {
+     "eq": "MT = 176 + 64 · log₂(A / W + 1)",
+     "where": "MT is the movement time in milliseconds, A the distance to the key and W its width; the constants were taken from earlier measurements of thumb movement"
+    },
+    "If the next key is four key-widths away, the logarithm of 5 to base 2 is 2.32 and the movement takes 176 + 149, or 325 milliseconds. Pressing the same key again takes 176. Typing with one thumb would thus require around a quarter to a third of a second for each letter. With two, one thumb can travel while the other presses, and the model sets the minimum interval between alternating strokes at 88 milliseconds [5]. The gain comes from overlap.",
+    "For an expert the model predicted 60.74 words per minute, with a word counted as five characters. That corresponds to 304 characters a minute, or one every 198 milliseconds. Earlier predictions for text entry on telephone keypads ranged from about 21 to 46 words per minute, while skilled touch typists reach 80 or more [5]. The authors emphasised that theirs was a peak rate for expert users and not an average. The sensitivity tests are also revealing. Making the keys 50 per cent wider raised the predicted speed by only about 8 per cent, to 65.76 words per minute [5]. A keyboard could be made quite small before its speed collapsed, provided that both thumbs were used.",
+    "This supports RIM's central ergonomic decision, with two qualifications. The model was developed for a different keyboard, on a Sharp organiser, and does not measure a BlackBerry. It also says nothing about accuracy, learning or the feel of the keys, which users valued highly. What it shows is that the advantage over a number pad was real and large, and that it did not depend on some secret of manufacture. RIM protected its layout energetically all the same. It sued Handspring in 2002 over a keyboard patent and obtained a licence agreement [9]. The effort suggests that the company regarded the keyboard as something competitors could readily reproduce."
+   ]
+  },
+  {
+   "heading": "NTP and the price of a patent",
+   "blocks": [
+    "In 2000 a small Virginia company, NTP, wrote to several firms offering licences to patents on wireless mail derived from the work of Thomas Campana. None accepted. NTP then sued RIM in federal court in Virginia [7]. The jury found that the patents were valid and had been infringed wilfully. It adopted a royalty of 5.7 per cent and awarded about $23 million [6]. Dividing the award by the rate gives an implied base of around $400 million in infringing sales. With updated damages, an enhancement for wilfulness, interest and legal fees, the final judgment was $53.7 million, together with an injunction that was suspended during the appeal [6].",
+    "The appeal raised a question of general importance. RIM's relay stood in Canada. American patent law applies to acts within the United States, and the company argued that a system with an essential part abroad could not infringe there. In its revised opinion of August 2005 the appellate court distinguished between types of claim. It upheld submission of the system claims to the jury, but held that judgment of infringement on the method claims was wrong in law, since a method consists of steps and one of them was performed outside the country. It also found an error in the interpretation of one term and returned the case for further consideration [6]. The placing of a server had become a legal fact.",
+    "The dispute now ran on two clocks. In court the injunction approached. At the patent office, where RIM had filed 12 requests for re-examination, the same patents were being found invalid, although those decisions could be appealed and the patents remained in force meanwhile [7]. A negotiated figure of $450 million had been discussed in 2005 and abandoned. The Department of Justice asked that service be maintained because federal employees relied on it, and the Department of Defense declared an exemption limited to government users unworkable. On 3 March 2006 RIM paid $612.5 million in full settlement, without future royalties [7].",
+    "The settlement was 11.4 times the judgment under appeal. It has been cited as proof of extortion by a firm that made nothing, and as proof that an independent inventor could obtain justice from a large one. A narrower lesson is that the sum reflected the cost of interruption and not the measured value of the invention. The more indispensable a service becomes, the more an injunction is worth to the party holding it. RIM's most persuasive evidence of success, the dependence of government on its network, was also what weakened its bargaining position."
+   ]
+  },
+  {
+   "heading": "Rivals and scale: Nokia, Palm and Windows Mobile",
+   "blocks": [
+    "RIM was not competing in an empty field. Palm's organisers had been joined to telephones by Kyocera in 2001 and by Handspring, whose Treo 180 of 2002 integrated them fully on a GSM phone [11]. Microsoft licensed a small version of Windows to manufacturers. Nokia's smartphones used Symbian, the most widely used smartphone system in the world until 2010 [11]. RIM itself added voice in March 2002 with the 5810, which needed a separate headset for calls [1, 12], an indication of how far it regarded the telephone as an accessory to mail.",
+    "The software of the BlackBerry reflected its narrower purpose. Its operating system used cooperative multitasking, in which each program must voluntarily give up the processor so that others can run, and programs were written in C++ and executed directly from flash memory [2]. This is economical, since little working memory is needed and few processor cycles are lost to supervision. It also relies on the good behaviour of every program. In a closed product whose main applications come from one company, that is a reasonable assumption. It becomes a poor one when thousands of independent authors are invited to supply software, which was the direction in which the market was about to turn.",
+    "These firms embodied different views of what was being sold. Palm sold a personal organiser with communication. Microsoft's partners sold a small computer, compatible in spirit with the office machine. Nokia sold telephones in enormous numbers and put computing into the most expensive. RIM sold a service to employers, who chose the device on their staff's behalf. The administrator who had to support several hundred users could value a system that did one thing predictably above a more capable one that did not.",
+    "The difference in scale was extreme, as the following figures show. They come from a compilation of analysts' estimates whose accuracy has been questioned by Wikipedia's own editors, and should be taken as approximate.",
+    {
+     "table": {
+      "caption": "Mobile phones sold by selected manufacturers, millions of units, rounded [10]",
+      "head": [
+       "Year",
+       "Nokia",
+       "Motorola",
+       "RIM",
+       "Apple"
+      ],
+      "rows": [
+       [
+        "2005",
+        "265.6",
+        "144.9",
+        "not listed",
+        "none"
+       ],
+       [
+        "2006",
+        "344.9",
+        "209.3",
+        "not listed",
+        "none"
+       ],
+       [
+        "2007",
+        "435.5",
+        "164.3",
+        "12.0",
+        "2.3"
+       ],
+       [
+        "2008",
+        "472.3",
+        "106.6",
+        "23.0",
+        "12.0"
+       ],
+       [
+        "2009",
+        "440.9",
+        "58.5",
+        "34.0",
+        "24.9"
+       ],
+       [
+        "2010",
+        "461.3",
+        "38.6",
+        "47.5",
+        "46.6"
+       ],
+       [
+        "2011",
+        "422.5",
+        "40.3",
+        "51.5",
+        "89.3"
+       ],
+       [
+        "2012",
+        "333.9",
+        "33.9",
+        "34.2",
+        "130.1"
+       ]
+      ]
+     }
+    },
+    "In 2007 Nokia sold about 36 telephones for every BlackBerry. Motorola's figures carry another warning. Its thin Razr is credited with 130 million sales, although that number is itself disputed [10], and annual volume rose to 209 million in 2006. It had fallen by almost half two years later. A fashionable object could conquer the market quickly and lose it as quickly, because nothing attached the customer to the brand. RIM's customers were attached by the server in the office.",
+    "The growth of the user base was accordingly steady. From 1.07 million in February 2004 it reached 25 million in February 2009 [4]. That is a factor of 23.4 in five years, or an average increase of 88 per cent a year. The company's largest unit sales came in 2010 and 2011, three and four years after the iPhone's launch. A reader of RIM's accounts in 2009 would have found little evidence of approaching trouble."
+   ]
+  },
+  {
+   "heading": "From employers to consumers, 2005 to 2010",
+   "blocks": [
+    "With the Pearl, the Curve and the Bold the company moved toward the general public [9]. These models were smaller or more attractive, and offered cameras and music. The BlackBerry Messenger service supplied something the business product had not, a reason for friends to choose the same brand. Messages were addressed to a number built into the device, travelled over RIM's infrastructure and cost nothing beyond the data plan [4]. Its value to each member grew with the number of members, and in markets where text messages were charged individually it was a serious inducement. In Indonesia BlackBerry still supplied about 43 per cent of smartphones shipped in 2011 [4].",
+    "In public life the device had become a mark of position. Barack Obama relied on one throughout his campaign and retained it as president after January 2009 in spite of concern about security. Marketing specialists valued the unpaid publicity at between $25 million and $50 million [4]. Such estimates are not measurements, but the episode illustrates how thoroughly security had become part of the brand.",
+    "Management was under strain in the same years. In February 2009 the American Securities and Exchange Commission announced settled charges against the company, both chief executives and two finance officers over about 1,400 stock option grants, backdated between 1998 and 2006 and covering nearly seven million shares [8]. The defendants neither admitted nor denied the allegations. Related Canadian proceedings brought total payments of 76.85 million Canadian dollars [8]. Balsillie had given up the chairmanship in 2007, when past earnings were restated by $250 million [9]. The affair did not cause the later decline, but it occupied senior management during the period in which the market was changing.",
+    "The first response to the new kind of telephone was the Storm of 2008, a touch-screen model received with mixed to poor reviews [9]. It showed that the company understood what customers were asking for and lacked the foundation to supply it. Software written for a small processor, limited memory and a narrow channel was excellent within those limits. A device expected to display complete web pages and run large programs required a different base. RIM acquired the QNX operating system in 2010, but its new generation of phones did not appear until January 2013 [9]."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: why did the advantage expire?",
+   "blocks": [
+    "One explanation is complacency. Jim Balsillie's dismissal of the iPhone in 2007 is regularly quoted [12]. It is a weak argument taken alone, for confident public statements by executives are poor evidence of what they believe or are doing. Another blames the unusual arrangement of two chief executives, which was widely criticised once results deteriorated [9] and seldom while they were improving. Explanations that appear only after the outcome is known should be discounted accordingly.",
+    "A structural explanation fits the evidence better. RIM's system was an answer to scarcity: slow networks, small batteries, weak processors and expensive data. Compression at the relay, a compact display and delivery of text without attachments were all ways to economise. As third-generation networks and Wi-Fi spread, the value of economy fell. The features by which users then judged a phone, web browsing, applications and graphics, were precisely those that the original design had left out. The firm's skill had not declined. The price of the thing it was skilled at saving had.",
+    "A third view emphasises who chooses. As long as the employer selected the device, reliability and control ranked first. When employees began to buy their own and ask that mail be connected, the administrator's preferences counted for less. This would explain why the decline was sudden in the United States, where the number of BlackBerry users peaked at about 21 or 22 million in September 2010 and was overtaken by Apple's by April 2011, while the worldwide figure continued to rise to about 80 million in late 2012 [4, 9]. Where Messenger was the attraction and data was expensive, the older advantages lasted longer.",
+    "The statistics used in this debate need care. The 43 per cent share quoted for early 2010 [12] concerns devices in use; another source gives 56 per cent of the American market in 2009 [4], apparently on the basis of sales. A share of users changes slowly and a share of sales quickly, so that a company can look dominant and be failing at the same moment. Subscriber totals also include people who have moved on in practice but whose accounts remain. Much of the apparent mystery of RIM's fall is an effect of watching the slower indicator.",
+    "The keyboard era is therefore best regarded neither as a primitive stage nor as a lost golden age. Its principal achievement was to prove that people would accept, pay for and depend on a permanent data connection in the pocket. The company that proved it had built every part of its system for a world in which that connection was scarce."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Push delivery",
+   "def": "A method in which the server or network starts the transmission of a new message without a request from the terminal."
+  },
+  {
+   "term": "Polling",
+   "def": "Repeated enquiry by a terminal at fixed intervals to discover whether new data is available."
+  },
+  {
+   "term": "Mobitex",
+   "def": "A packet radio network of Swedish origin, carrying only data at 8,000 bits per second, on which RIM's early devices operated."
+  },
+  {
+   "term": "Redirector",
+   "def": "RIM's software that copied new mail from a user's mailbox and forwarded it to the relay; its corporate form was the BlackBerry Enterprise Server."
+  },
+  {
+   "term": "Relay",
+   "def": "The operations centre in Canada through which BlackBerry messages passed between customers' servers and wireless networks."
+  },
+  {
+   "term": "Fitts' law",
+   "def": "A relation stating that the time of an aimed movement grows with the logarithm of distance divided by target width."
+  },
+  {
+   "term": "Injunction",
+   "def": "A court order forbidding an activity, in patent cases the continued use or sale of an infringing product."
+  },
+  {
+   "term": "Installed base",
+   "def": "The number of devices in use at a given time, as distinct from the number sold during a period."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why did push delivery suit a battery-powered radio better than polling?",
+   "a": "It reduced both the delay and the number of radio contacts",
+   "wrong": [
+    "It allowed much larger attachments to be sent",
+    "It removed the need for a wireless network",
+    "It made encryption unnecessary"
+   ],
+   "why": "Polling must trade delay against the number of connections; push needs roughly one contact for each message."
+  },
+  {
+   "q": "What did the MacKenzie and Soukoreff model predict for expert two-thumb typing?",
+   "a": "About 61 words per minute",
+   "wrong": [
+    "About 12 words per minute",
+    "About 21 words per minute",
+    "About 120 words per minute"
+   ],
+   "why": "The predicted peak rate was 60.74 words per minute, well above earlier predictions for number pads."
+  },
+  {
+   "q": "Why did the location of RIM's relay matter in the NTP case?",
+   "a": "Because it was in Canada, the court treated method claims differently from system claims",
+   "wrong": [
+    "Because Canadian courts had already cancelled the patents",
+    "Because messages were stored there without encryption",
+    "Because the relay belonged to the United States government"
+   ],
+   "why": "The Federal Circuit held that judgment on the method claims was wrong in law, since one step took place outside the United States."
+  },
+  {
+   "q": "How could RIM appear dominant in the United States when its position was already weakening?",
+   "a": "Its share of devices in use fell more slowly than its share of new sales",
+   "wrong": [
+    "It stopped reporting any figures after 2007",
+    "Its sales outside the United States had ended",
+    "Analysts counted pagers made by other firms"
+   ],
+   "why": "The installed base reflects past purchases, so it responds to a change in demand only after a delay."
+  }
+ ],
+ "discussion": [
+  "Was the relay mainly a technical solution to the variety of wireless networks, or mainly a commercial device for securing recurring income? Could one be separated from the other?",
+  "Should courts be able to order the closure of a communication service on which governments and businesses depend while the validity of the patents is still being contested?",
+  "Which of RIM's advantages could have been carried into a world of fast networks and large screens, and which had to be given up?"
+ ],
+ "sources": [
+  {
+   "title": "Research in Motion Inter@ctive Pager 900",
+   "publisher": "York University Computer Museum, Toronto",
+   "url": "https://museum.eecs.yorku.ca/items/show/314"
+  },
+  {
+   "title": "BlackBerry 950",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/BlackBerry_950"
+  },
+  {
+   "title": "Mobitex",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mobitex"
+  },
+  {
+   "title": "BlackBerry",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/BlackBerry"
+  },
+  {
+   "title": "A Model of Two-Thumb Text Entry (MacKenzie and Soukoreff, Graphics Interface 2002)",
+   "publisher": "York University, Toronto",
+   "url": "https://www.yorku.ca/mack/gi2002.html"
+  },
+  {
+   "title": "NTP, Inc. v. Research In Motion, Ltd., 418 F.3d 1282 (2005)",
+   "publisher": "US Court of Appeals for the Federal Circuit, via Public.Resource.Org",
+   "url": "https://law.resource.org/pub/us/case/reporter/F3/418/418.F3d.1282.03-1615.html"
+  },
+  {
+   "title": "NTP, Inc.",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/NTP,_Inc."
+  },
+  {
+   "title": "Litigation Release No. 20902: Research in Motion Limited, 17 February 2009",
+   "publisher": "US Securities and Exchange Commission",
+   "url": "https://www.sec.gov/litigation/litreleases/lr-20902"
+  },
+  {
+   "title": "BlackBerry Limited",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/BlackBerry_Limited"
+  },
+  {
+   "title": "List of best-selling mobile phones",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/List_of_best-selling_mobile_phones"
+  },
+  {
+   "title": "History of smartphones",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_smartphones"
+  },
+  {
+   "title": "First BlackBerry device hits the market",
+   "publisher": "History.com",
+   "url": "https://www.history.com/this-day-in-history/january-19/first-blackberry-device-850-released"
+  }
+ ]
+}

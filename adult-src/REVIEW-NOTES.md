@@ -145,6 +145,8 @@ Reported by the writers. Nothing here has been confirmed yet.
 - smartphone 12: the 1 July 1991 "first GSM call" is disputed; frequency hopping was described before 1942 (1908, 1929, 1932); the 1962 Navy system came from Sylvania's separate work.
 - smartphone 17: "5.5 billion online, 2.6 billion offline" for 2024 was revised by ITU to 5.8 and 2.3 billion; 2026 is 6.3 billion online.
 - smartphone 19: (update) doesn't seem to mention Apple's 2026 foldable.
+- smartphone 05: Simon's screen given as 160x293; IBM's human-factors paper says CGA, the team archive 640x200. First sales were promised for December 1993, before May 1994.
+- smartphone 07: "about 42 percent" Windows Mobile share in 2007: not checked.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -410,3 +412,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - smartphone 18: Fairphone totals are the writer's sums of the study's components; DRC cobalt share is from Wikipedia.
 - smartphone 19: iPhone Duo yields and hinge cracks, foldable sales and Starlink details rest on Wikipedia only; the 1.5 mm fold radius and battery figures are illustrative.
 - smartphone 20: the three-laureate Nobel rule and some table entries (display types, third-party software) are general knowledge, not from the cited pages.
+- smartphone 05: no primary source for the 50,000 sales.
+- smartphone 06: Funk's traffic shares conflict; J-Phone's camera-phone share is "reportedly"; SMS dominance abroad (section 8) has no citation.
+- smartphone 07: 850/950 network and dates conflict; unit sales are disputed estimates; the AA-cell energy is an assumption.
+- smartphone 08: glass chronology conflicts (both given); the 6.9 million iPhone 3G figure is inferred; glass toughness is a typical value, uncited; operator-power background and "no 3G" reasons are thinly cited.
