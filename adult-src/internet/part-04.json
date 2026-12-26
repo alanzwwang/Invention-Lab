@@ -1,0 +1,294 @@
+{
+ "n": 4,
+ "title": "Building the ARPANET: Subnet Architecture, Contracting and the First Protocols",
+ "when": "1966 – 1972",
+ "abstract": "The ARPANET turned packet switching from a set of proposals into an operating service in about nine months of construction during 1969. This chapter asks which decisions made that possible and what they cost. It examines the case for resource sharing that persuaded the Advanced Research Projects Agency to pay for a network, the separation of a communications subnet from the computers it served, and the engineering of the Interface Message Processor as described by its designers in 1970. Worked estimates of delay, throughput and availability are compared with figures reported by the project. The chapter then follows the graduate students who were left to devise the host protocols, and the documentary practice, the Request for Comments, that they created. It argues that the most influential choices concerned boundaries: between subnet and host, between contractor and user, and between proposal and standard. A final section assesses competing accounts of the network's purpose, its designers and its date of birth.",
+ "sections": [
+  {
+   "heading": "Purpose and funding: the case for resource sharing",
+   "blocks": [
+    "In 1966 Robert Taylor, a psychologist by training, became director of the Information Processing Techniques Office of the Advanced Research Projects Agency, ARPA. His office supported time-sharing projects at several institutions and had terminals connected to three of them. Each terminal reached one machine and required its own commands. The obvious conclusion, as he later put it, was that 'there ought to be one terminal that goes anywhere you want to go' [1]. Early in 1966 he put the case to ARPA's director, Charles Herzfeld, who transferred about 1 million dollars from a ballistic missile defence programme [1].",
+    "The inconvenience of three terminals illustrated a larger expense. Every group that ARPA supported wanted a powerful computer, and each accumulated programs and data that others could not use. The designers of the network's switching computers stated the aim in 1970: to permit persons and programs at one centre to use interactively the programs and data that existed on the computers of another. They saw it as an extension of time-sharing, with the resources of all the centres pooled for one community [2].",
+    "Preliminary evidence was available. In 1965 Lawrence Roberts of Lincoln Laboratory and Thomas Marill had connected the TX-2 computer in Massachusetts to the AN/FSQ-32 in California over a telephone line. The machines could run programs for each other, but the experiment indicated that the switched telephone system was unsuited to the work [3, 4]. A path took seconds to set up. For a conversation of some minutes that is negligible; for an exchange of a few hundred characters it may exceed the useful time many times over [2].",
+    "Roberts came to ARPA as programme manager at the turn of 1967. He met resistance from the people the network was meant to serve. At a meeting of principal investigators in April 1967 several objected that their computers were already fully occupied and that handling network traffic would consume capacity and staff [1]. Sharing was attractive to those who lacked a resource, and less so to those who would be asked to supply it. The sponsor could overcome this reluctance because it paid for the computers. A network among independent institutions with separate budgets might not have begun in this way."
+   ]
+  },
+  {
+   "heading": "The subnet: a boundary as an engineering decision",
+   "blocks": [
+    "Roberts's first plan had the main computers connected directly to one another. Wesley Clark proposed at the same meeting that a separate small computer be placed at each site to handle communication, leaving the large machine with a single simple connection to its local neighbour [1]. The large computers became known as hosts, the small ones as Interface Message Processors or IMPs, and the IMPs with their connecting lines as the subnet.",
+    "The proposal answered the political objection, because it removed most of the burden from the hosts. It also had technical merits, which the design team at Bolt Beranek and Newman, BBN, later set out. A store-and-forward network relies on every node to relay the traffic of others, so its nodes should not stop when a research computer is taken down for maintenance or experiment. A switching program tailored to the input and output structure of one machine would have to be written again for every kind of host. And identical nodes could be tested, monitored and corrected as a single system [2].",
+    "BBN adopted four principles. The subnet's task was to move bits reliably from source to destination. Average transit time should be under half a second, to allow interactive use. The subnet should be wholly independent of the hosts, which must not be able to alter its operation even by accident. Finally, the question of how hosts should communicate with each other was to be kept separate from the design of the subnet [2]. The last principle was as consequential as any piece of hardware. It meant that the contractor could finish its work without knowing what the network would be used for, and that the users could later devise applications without asking the contractor.",
+    "The first principle was more demanding than it appears. The IMPs were expected to be so reliable that hosts need not keep copies of messages for retransmission [2]. This assigned responsibility for correct delivery to the network. Donald Davies had assumed the contrary, that users would provide their own error control, and networks of the 1970s that joined dissimilar systems adopted his position. The ARPANET subnet was thus a pioneering packet network whose guarantee of delivery more nearly resembled that of a traditional carrier."
+   ]
+  },
+  {
+   "heading": "Procurement and organisation",
+   "blocks": [
+    "After the meeting at Gatlinburg in October 1967, where Roberts encountered the British packet-switching design, the planned circuit speed was raised from 2.4 to 50 kilobits per second [1]. Taylor approved the specification in June 1968, and a request for quotation went to 140 potential bidders. Twelve submitted proposals. Four were rated in the first rank and two were still under consideration at the end of the year, when BBN was selected [1]. The company, of Cambridge, Massachusetts, was known originally for acoustics, and Licklider had formerly been one of its vice-presidents.",
+    "Work under the contract began in January 1969. The initial team of seven was led by Frank Heart. Will Crowther, David Walden and Bernie Cosell were the principal programmers, Severo Ornstein and Ben Barker worked on hardware, and Robert Kahn on system design and theory [1, 5]. Heart's group believed that its small size was an advantage, and said so in print: no more than four people worked on software at any time, including the assembly, editing and testing tools, because small groups can achieve complex optimisations of timing and storage that large ones seldom can [2]. The statement was a pointed one at a time when many large programming projects were late and over budget.",
+    "Other work was divided among specialists. The circuits were leased by the government, with AT&T as principal coordinator. Howard Frank's company, Network Analysis Corporation, studied topology and cost. Leonard Kleinrock's group at the University of California, Los Angeles, UCLA, was given responsibility for measurement. SRI, the Stanford Research Institute, was to maintain a Network Information Center [3]. ARPA itself retained a very small staff. It was a network assembled by contract, and Roberts's office integrated the parts.",
+    "Relations with the carriers were correct but limited. BBN reported that circuit performance was quite satisfactory but that it had been difficult to work cooperatively with the carriers on terminal equipment, and that the resulting installations were 'at best inelegant and inconvenient'. The authors predicted a competing industry in such equipment if the carriers did not integrate it more closely with computers [2]. The regulated telephone companies supplied the raw material of the network without taking part in its design. They therefore neither obstructed it nor learned much from it."
+   ]
+  },
+  {
+   "heading": "Inside the Interface Message Processor",
+   "blocks": [
+    "The IMP was a Honeywell DDP-516 minicomputer in a strengthened cabinet, with 24 kilobytes of magnetic core memory and special interfaces to modems and hosts [1]. Ruggedising added about 10 per cent to hardware cost and was justified by the need for unattended operation [2]. The program occupied about 6,000 of its 16-bit words. Most of the remainder, about 5,000 words, formed some 70 fixed buffers, each holding one packet [2].",
+    "A host could pass its IMP a message of up to 8,095 bits. The IMP divided it into as many as eight packets of roughly 1,000 bits and sent each on separately. At every hop the hardware appended 24 check digits. The receiving IMP recomputed them, and if the packet was sound and a buffer was free it returned an acknowledgement; otherwise it discarded the packet silently. The sender kept its copy until acknowledged and transmitted again after about a tenth of a second [2]. A single mechanism thus dealt with noise, a busy neighbour and a shortage of storage, which kept the program small.",
+    "Routing was distributed. About twice a second each IMP sent its neighbours its own estimates of the delay to every destination. Each neighbour added its estimate of the delay on the connecting line and selected, for every destination, the direction with the smallest total [2]. The calculation is a form of the shortest-path recurrence later associated with the names of Bellman and Ford.",
+    {
+     "eq": "D(i, d) = min over neighbours k of [ c(i, k) + D(k, d) ]",
+     "where": "D(i, d) is the estimated delay from IMP i to destination d, c(i, k) the estimated delay from i to its neighbour k, based on queue length and recent line performance, and D(k, d) the estimate most recently reported by k"
+    },
+    "No IMP held a map of the network, or needed to know even the identity of its neighbours. Lines could be rearranged without altering any program. If regular traffic and test packets both went unanswered on a line for about 2.5 seconds it was declared dead, and traffic was directed elsewhere. It was restored only after 30 consecutive successful tests, taking at least 15 seconds, so that an intermittent line would not be repeatedly adopted and abandoned [2]. The asymmetry between quick suspicion and slow trust was a sound piece of practical design.",
+    "The error check was strong for its time. The 24 digits detected every pattern of four or fewer wrong bits in a packet and every single burst shorter than 24 bits, and all but about one in 2²⁴, or 16.8 million, of the remaining patterns [2]. Since only a small fraction of packets is damaged in the first place, the designers expected years to pass between undetected errors on the lines. The check did not, however, cover the packet while it was stored in an IMP's memory or crossed the interface to a host. A guarantee that applies to each link is not the same as a guarantee from end to end, and RFC 1 already proposed an additional checksum between hosts for that reason [10].",
+    "Recovery from the IMP's own failures received equal care. A power interruption caused an orderly stop and automatic restart. A 'watchdog' timer had to be reset regularly by the main program; if it was neglected for about a minute, control passed to a small protected area of memory, which requested a fresh copy of the entire program from a neighbouring IMP over the telephone line [2]. The network could in this way repair its own nodes. Statistics, tracing of marked packets and remote inspection of memory were built in from the start, because the network was regarded as an experiment that had to be observed."
+   ]
+  },
+  {
+   "heading": "Performance: estimates and measurements",
+   "blocks": [
+    "The published design permits a check of the half-second target. Consider a packet carrying 1,000 bits from coast to coast through five IMPs, and so over four lines, in an otherwise idle network. Each packet on the line has 17 characters of overhead, 136 bits. Transmission at 50 kilobits per second takes 20 microseconds a bit, or 22.7 milliseconds a line. Propagation across the country adds about 30 milliseconds and processing about 0.35 milliseconds at each IMP [2].",
+    {
+     "eq": "T = h · (P + H) / C + t_prop + n · t_proc = 4 × 22.7 + 30 + 5 × 0.35 ≈ 123 ms",
+     "where": "h is the number of lines, P + H the packet length with overhead (1,136 bits), C the line rate (50,000 bit/s), t_prop the total propagation time, n the number of IMPs and t_proc the processing time in each"
+    },
+    "A full message of eight packets needs seven further packet times on the last line, about 159 milliseconds, making 282 in all. In 1971 Roberts and Barry Wessler reported measured responses of about 0.1 seconds for blocks of 1,000 bits and 0.3 seconds for messages of 8,000 [6]. Prediction and measurement agree closely, at least for light loads. A light load was the usual condition in the early years.",
+    "Flow control reduced the capacity available to a single user. To prevent a fast sender from flooding a slow receiver, the subnet accepted only one message at a time on each logical connection, known as a link. The next was blocked until the destination returned a short control message, the RFNM or 'Ready for Next Message' [2]. If the RFNM takes about 44 milliseconds to cross the country, each cycle lasts 282 + 44 = 326 milliseconds, and one link can carry at most 8,095/0.326, or about 25 kilobits per second, half of the line rate. File transfers could use several links at once, but the example shows a general rule: when permission to send must cross the network, long distance limits throughput as well as delay.",
+    "The switches had their own limit. BBN calculated that an IMP could handle about 700,000 bits per second of host traffic at best, and less when packets were short, since each packet needed much the same processing whatever its length [2]. This was comfortably above the capacity of the few 50-kilobit lines at each site. As lines improved, the program and not the circuit would become the bottleneck, as the National Physical Laboratory had foreseen in its own studies.",
+    "Reliability came from structure. Roberts and Wessler gave the average outage of a line as 2.3 per cent of the time, and that between a pair of nodes with duplicate paths as about 0.4 per cent [6]. The relation is easily reproduced. A route of three lines in series is available 0.977³ = 93.3 per cent of the time and so unavailable for 6.7 per cent. If two such routes fail independently, both are out for 0.067² = 0.45 per cent. By 1972 IMPs were in service 98 to 99 per cent of the time, whereas the hosts attached to them generally managed no more than 90 [7]. The communication system had become more dependable than the computers it had been built to share."
+   ]
+  },
+  {
+   "heading": "What a megabit cost",
+   "blocks": [
+    "Roberts and Wessler defended the network in terms of cost, taking as their measure the price of moving one million bits over 1,400 miles. Their comparison deserves a place among the founding documents of the field, because it turned an argument about technique into one about prices.",
+    {
+     "table": {
+      "caption": "Cost of moving one megabit 1,400 miles by various services, as calculated by Roberts and Wessler in 1971, in US dollars [6]",
+      "head": [
+       "Service",
+       "Cost per megabit ($)",
+       "Basis"
+      ],
+      "rows": [
+       [
+        "Telegram",
+        "3,300",
+        "100 words, daytime"
+       ],
+       [
+        "Telex",
+        "204",
+        "50-baud teleprinter service"
+       ],
+       [
+        "Dialled telephone, 300-baud data set",
+        "22.50",
+        "daytime rate"
+       ],
+       [
+        "Airmail letter",
+        "3.30",
+        "4 pages of 250 words"
+       ],
+       [
+        "Leased line, 2,000 baud",
+        "0.57",
+        "full duplex, fully used"
+       ],
+       [
+        "ARPANET",
+        "0.30",
+        "usage charge at an estimated 36% average load"
+       ],
+       [
+        "Leased line, 50 kilobits per second",
+        "0.23",
+        "full duplex, fully used"
+       ],
+       [
+        "Computer tape by airmail",
+        "0.034",
+        "one tape holding 100 megabits"
+       ]
+      ]
+     }
+    },
+    "Several points emerge. The range is about five orders of magnitude, from the telegram to the posted tape. The cheapest medium was the slowest in delay, and for large transfers without urgency a parcel remained unbeatable. The leased 50-kilobit line appears cheaper than the ARPANET that was built from such lines, but only if it is busy all the time. The network's own transmission would have cost 11 cents per megabit at full capacity; at 36 per cent average load, 0.11/0.36 gives the quoted 30 cents [6]. The comparison that mattered was with a leased line used as a terminal actually uses it. The authors' figure for a computer console on a dialled 300-baud line, transmitting on average only 18 bits per second, was 374 dollars per megabit [6].",
+    "The calculation should be read critically. Each node also carried a fixed charge of about 1,700 dollars a month [6], which at low volume dominated the usage charge. Suppose that a site sent 1,000 megabits in a month. Its bill would be 1,700 + 300 = 2,000 dollars, or 2 dollars per megabit. The cost of writing host software, which fell on the sites and was considerable, does not appear. And the loading of 36 per cent was a projection. Like most justifications of infrastructure, the argument was correct on condition that enough people came to use it."
+   ]
+  },
+  {
+   "heading": "The Network Working Group and the first connections",
+   "blocks": [
+    "ARPA had contracted for a subnet and had only a general expectation about what would run over it. In the summer of 1968 representatives of the first four sites, UCLA, SRI, the University of California at Santa Barbara and the University of Utah, met under the chairmanship of Elmer Shapiro of SRI. Most were graduate students. Stephen Crocker of UCLA later recalled that they had no charter and expected 'a professional crew' to arrive and take over [8]. When they met the BBN engineers in February 1969, each side was surprised by the other.",
+    "The group decided to record its discussions, and Crocker chose the title Request for Comments to avoid any appearance of claiming authority. The working assumption was that 'anyone could say anything and that nothing was official' [8]. RFC 1, 'Host Software', is dated 7 April 1969. RFC 3 of the same month laid down the conventions: notes should be 'timely rather than polished', any site might contribute, and a single sentence was long enough [9]. These rules lowered the cost of publishing an incomplete idea, and they made disagreement part of the permanent record.",
+    "RFC 1 is instructive as a technical document written before the machine existed. It assumes messages of 8,080 bits and 32 links between each pair of hosts, figures that differ from those published by BBN a year later. It proposes that remote terminals be supported through a small language, DEL, in which a distant system could send a program to the user's own computer to manage the display and keyboard locally, since a response time of half a second would make character-by-character interaction unpleasant [10]. DEL was not adopted, but the idea of sending a program across a network to run beside the user reappeared later in other forms.",
+    "Hardware set the pace. UCLA needed an interface between its Scientific Data Systems Sigma 7 and the IMP. The manufacturer quoted months, and a student, Mike Wingfield, completed the work in about five and a half weeks. The first IMP arrived on Saturday 30 August 1969, two days before it was due [8]. The second reached SRI at the start of October. On 29 October at 22.30 Charley Kline at UCLA, supervised by Kleinrock, attempted to log in to the SDS 940 at SRI, where Bill Duvall was working. After the letters 'l' and 'o' had been received the SRI system failed. A complete login succeeded about an hour later [11]. Santa Barbara and Utah followed, and the four nodes were connected by 5 December [1].",
+    "The arrival of the subnet exposed the immaturity of the host software. In December 1969 Roberts told the group that its first set of protocols, essentially remote login and little else, was inadequate, and the design was reopened [8]. A general host-to-host protocol, usually called the Network Control Protocol, was completed in December 1970 and implemented by the sites during 1971 and 1972 [3]. At a trial held at the Massachusetts Institute of Technology in October 1971 representatives of the sites tested whether each could log in to the others, and most combinations worked [8]. Two years therefore passed between the first connection and general usefulness. The IMPs had been the smaller part of the task."
+   ]
+  },
+  {
+   "heading": "Growth and unexpected failure modes",
+   "blocks": [
+    "The network reached the east coast in March 1970, when BBN's own node was connected. There were 9 IMPs in June 1970, 13 in December, 18 in September 1971 and 29 in August 1972 [1]. From 1971 a version of the IMP allowed up to 63 terminals to connect directly, without a host [1]. This opened the network to groups that had no computer of their own, and slightly undermined the original idea that every participant would contribute a resource as well as use one.",
+    "The arrangement of lines shows what the planners valued. In April 1972 the network had 24 nodes and 28 circuits [7]. Connecting every pair directly would have needed 24 × 23/2 = 276. The minimum that joins 24 nodes at all is 23, so that only five circuits were spare. Programs that varied trial layouts were used to find arrangements giving low cost, high throughput and an average delay of 0.2 seconds or less [7]. Two paths between most pairs of nodes were enough to hide ordinary line failures, and more would have been an expense without a corresponding benefit to research users.",
+    "Control of the subnet was less dispersed than its routing. BBN operated a control centre that received status reports from every node, followed up faults with the carriers, and scheduled changes to the program [2]. All IMPs ran nearly identical software issued by one contractor. Decisions about individual packets were made locally, while decisions about the rules for making them were made in Cambridge, Massachusetts. This combination of distributed operation and central administration was efficient, and it depended on there being only one administration. Networks with different owners would not be able to adopt it.",
+    "Experience revealed faults that neither theory nor simulation had predicted. The most instructive was reassembly lockup. The destination IMP had to collect all the packets of a message before delivering it. If several long messages arrived together, their packets could occupy every reassembly buffer while each message was still incomplete. The missing packets could not be accepted, for want of space, and the space could not be released until they came. Kahn, by then at ARPA, discussed the problem in a paper of 1972 and explained that flow control must take account of the storage at the destination, at some cost in delay for long messages [7].",
+    "The trouble followed from a design choice. The subnet had promised to deliver messages whole and in order, and that promise obliged small machines to hold incomplete messages. Kahn noted that hosts might perform the reassembly themselves, or might be restricted to single-packet messages [7]. The question of how much a network should do on behalf of its users was thus raised by a practical failure within three years of the first installation. It would dominate the design of the next generation of protocols."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: purpose, credit and dates",
+   "blocks": [
+    "The best-known disagreement concerns purpose. Herzfeld wrote that the ARPANET 'was not started to create a Command and Control System that would survive a nuclear attack, as many now claim' [1]. The Internet Society's history agrees [3], and the contemporary papers by BBN and by Roberts and Wessler speak of resource sharing, cost and interactive use [2, 6]. Yet Stephen Lukasik, deputy director and then director of the agency in the years when the network grew, stated that the goal was to use new computer technologies for 'military command and control against nuclear threats' [1]. The statements need not conflict. A director defending a budget within the Department of Defense and a programme manager persuading universities would naturally describe the same project differently. What the documents do not support is the claim that resistance to attack governed the design. The layout of 1972 is evidence as well. Its ratio of circuits to nodes was 28/24, or about 1.2, whereas Paul Baran had calculated that survival under heavy attack required a redundancy of about three to four. A network with five spare circuits was designed for the failures of ordinary commercial lines.",
+    "Credit is also contested. Roberts, as programme manager, chose packet switching, the topology and the contractors. Heart's group designed the IMP, its routing and its flow control, and its members have sometimes felt that public accounts gave too much prominence to the managers and theorists. Clark's suggestion of a separate subnet was made informally. The British contribution to the line speed and vocabulary was long neglected. The difficulty is a real one: systems engineering distributes invention among specification, architecture, implementation and management, and no accepted rule states how much weight each should receive.",
+    "Even the date of origin depends on a definition. The first IMP was installed around the beginning of September 1969, the first message between hosts was attempted on 29 October, the permanent link between UCLA and SRI dates from 21 November, and four nodes were working in December [1]. None of these is the birth of the Internet, if that term means a network of networks, since the ARPANET of 1969 was a single system with uniform switches under one administration. The more durable legacies were organisational: a boundary that allowed the uses of a network to be invented by people who had not built it, and an open series of documents in which they could propose how. Whether the outcome owed more to the wisdom of those arrangements or to the generosity of a sponsor that tolerated two years of slow progress is a question on which the evidence permits more than one answer."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Host",
+   "def": "A computer attached to a network as a user or provider of services, as distinct from the equipment that carries the traffic."
+  },
+  {
+   "term": "Interface Message Processor (IMP)",
+   "def": "The small computer at each ARPANET site that divided messages into packets, routed them, checked them and reassembled them."
+  },
+  {
+   "term": "Subnet",
+   "def": "In ARPANET usage, the IMPs and the lines between them, regarded as a communication system separate from the hosts."
+  },
+  {
+   "term": "RFNM",
+   "def": "Ready for Next Message, a control message from the destination that allowed the next message on the same link to enter the subnet."
+  },
+  {
+   "term": "Distributed routing",
+   "def": "A method in which each node chooses paths from information exchanged with its neighbours, without a central controller."
+  },
+  {
+   "term": "Check digits",
+   "def": "Extra bits calculated from a packet's contents so that the receiver can detect errors introduced in transmission."
+  },
+  {
+   "term": "Reassembly lockup",
+   "def": "A deadlock in which partly received messages fill all buffers and prevent the arrival of the packets needed to complete them."
+  },
+  {
+   "term": "Request for Comments (RFC)",
+   "def": "A numbered document in the open series begun in April 1969 for proposing and recording network protocols and practices."
+  },
+  {
+   "term": "Network Control Protocol",
+   "def": "The first general ARPANET protocol for communication between hosts, completed in December 1970."
+  }
+ ],
+ "check": [
+  {
+   "q": "What was the main effect of Wesley Clark's proposal for separate small computers at each site?",
+   "a": "It removed switching from the hosts and made the network an independent, uniform system",
+   "wrong": [
+    "It allowed the network to use dialled telephone calls",
+    "It made packet switching unnecessary",
+    "It let each university write its own routing program"
+   ],
+   "why": "Hosts needed only one connection to a local IMP, while identical IMPs could be built, tested and monitored as one system."
+  },
+  {
+   "q": "Two independent routes are each unavailable 6.7 per cent of the time. For about what fraction of the time are both unavailable?",
+   "a": "0.45 per cent",
+   "wrong": [
+    "3.35 per cent",
+    "13.4 per cent",
+    "6.7 per cent"
+   ],
+   "why": "Independent probabilities multiply: 0.067 × 0.067 = 0.0045, close to the 0.4 per cent reported for node pairs with duplicate paths."
+  },
+  {
+   "q": "Why could one link carry only about half the capacity of a 50-kilobit line across the country?",
+   "a": "Each message had to wait for a control message returned by the destination",
+   "wrong": [
+    "Half of every packet consisted of check digits",
+    "The IMP processed only one packet a second",
+    "The telephone company limited data traffic to half speed"
+   ],
+   "why": "The next message was blocked until the RFNM returned, so a cycle of about 326 milliseconds delivered only 8,095 bits."
+  },
+  {
+   "q": "What caused reassembly lockup?",
+   "a": "Incomplete messages filled the buffers needed by their own missing packets",
+   "wrong": [
+    "Two IMPs were given the same number",
+    "Routing tables were updated too rarely",
+    "A leased line failed during a login"
+   ],
+   "why": "The destination IMP had promised whole messages, so it held partial ones and could run out of space before any was complete."
+  }
+ ],
+ "discussion": [
+  "The ARPANET subnet guaranteed reliable, ordered delivery. What are the arguments for and against placing that responsibility in the network and not in the attached computers?",
+  "Would a network of this kind have been built in the 1960s without a sponsor that also paid for the computers it connected?",
+  "The Request for Comments series began with a deliberate denial of authority. How can documents of that kind come to function as binding standards?"
+ ],
+ "sources": [
+  {
+   "title": "ARPANET",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/ARPANET"
+  },
+  {
+   "title": "The Interface Message Processor for the ARPA Computer Network (Heart, Kahn, Ornstein, Crowther and Walden, 1970)",
+   "publisher": "AFIPS Spring Joint Computer Conference, copy on David Walden's site",
+   "url": "https://walden-family.com/public/1970-imp-afips.pdf"
+  },
+  {
+   "title": "A Brief History of the Internet",
+   "publisher": "Internet Society",
+   "url": "https://www.internetsociety.org/internet/history-internet/brief-history-internet/"
+  },
+  {
+   "title": "Internet History of 1960s",
+   "publisher": "Computer History Museum",
+   "url": "https://www.computerhistory.org/internethistory/1960s/"
+  },
+  {
+   "title": "Interface Message Processor",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Interface_Message_Processor"
+  },
+  {
+   "title": "The ARPA Network (Roberts and Wessler, 1971)",
+   "publisher": "Reproduced at krsaborio.net",
+   "url": "https://www.krsaborio.net/internet/research/1970s/7105.htm"
+  },
+  {
+   "title": "Resource-Sharing Computer Communications Networks (Robert E. Kahn, 1972)",
+   "publisher": "Proceedings of the IEEE 60(11), copy at Carleton University",
+   "url": "https://homeostasis.scs.carleton.ca/~soma/distos/2014w/kahn1972-resource.pdf"
+  },
+  {
+   "title": "RFC 1000: The Request for Comments Reference Guide",
+   "publisher": "RFC Editor",
+   "url": "https://www.rfc-editor.org/rfc/rfc1000.txt"
+  },
+  {
+   "title": "RFC 3: Documentation Conventions",
+   "publisher": "RFC Editor",
+   "url": "https://www.rfc-editor.org/rfc/rfc3.txt"
+  },
+  {
+   "title": "RFC 1: Host Software",
+   "publisher": "RFC Editor",
+   "url": "https://www.rfc-editor.org/rfc/rfc1.txt"
+  },
+  {
+   "title": "The Day the Infant Internet Uttered its First Words",
+   "publisher": "Leonard Kleinrock, UCLA",
+   "url": "https://www.lk.cs.ucla.edu/internet_first_words.html"
+  }
+ ]
+}

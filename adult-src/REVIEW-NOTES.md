@@ -125,6 +125,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - computer 05: says Lady Byron used mathematics to suppress a "poetic temperament"; historians find little evidence.
 - computer 06 (and outline keyFact): credits Hollerith's machines with the quick 1890 population total; that rough count used a keyboard-fitted machine, not punched cards.
 - computer 07 (minor): gives series = AND as Shannon's; his paper used 0 = closed and + = series.
+- internet 01: "80 times faster" and "one word every ten minutes" rest on the Queen's message, whose sixteen hours included a long interruption (Hunt); Hunt also says Whitehouse's voltage probably worsened an existing fault.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -351,3 +352,8 @@ Reported by the writers. Nothing here has been confirmed yet.
 - computer 05: 45-minute estimate for Note G; who caused its misprint.
 - computer 06: IBM's $5 million census saving (flagged in the text).
 - computer 08: Z3 relay count (2,000-2,600); Z1 destruction date (December 1943 or January 1944); meaning of the ABC's "1 in 100,000" error rate.
+- internet 01-04: most pages read as summaries, so check short quotations.
+- internet 01: words per minute on the 1858 cable (0.1, 1 or 4, all given); cable-core comparison uses assumed constants; loading-coil date is approximate.
+- internet 02: Kita (2003) carries most of the historiography; the saturation formula is uncited.
+- internet 03: survivability table is the writer's own simulation (labelled); Kleinrock's 2023 statement rests on Wikipedia.
+- internet 04: Roberts and Wessler's costs come from an OCR copy; delay, throughput and availability examples are the writer's calculations; the team's feelings about credit are uncited.

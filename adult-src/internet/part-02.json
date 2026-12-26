@@ -1,0 +1,279 @@
+{
+ "n": 2,
+ "title": "Interactive Computing and Its Patrons: Bush, Licklider, Time-Sharing and the Origins of IPTO",
+ "when": "1945 – 1964",
+ "abstract": "Before anyone could design a general computer network, someone had to want one and someone had to pay. This chapter examines how both conditions came to exist in the United States between 1945 and 1964. It traces the intellectual case for machines as aids to thought from Vannevar Bush's memex to J. C. R. Licklider's man-computer symbiosis, analyses the economic case for time-sharing one large computer among many users, and follows the institutional path by which the Advanced Research Projects Agency acquired a computing office. The central finding is that the wish for networks grew out of time-sharing and air defence, not out of telecommunications. The chapter also questions a familiar story. Recent archival work shows that time-sharing did not appear in the study from which the office arose, that Licklider's preference for it sometimes slowed interactive graphics research, and that his celebrated network memorandum was an agenda for discussion and not a programme for construction.",
+ "sections": [
+  {
+   "heading": "The problem of the record: Bush and associative retrieval",
+   "blocks": [
+    "Vannevar Bush had directed the organisation of American scientific research during the Second World War, and his essay of July 1945, 'As We May Think', was addressed to scientists about to return to civilian work. The magazine's editor introduced it as a call to take up 'the massive task of making more accessible our bewildering store of knowledge' [1]. The diagnosis was one of organisation, not of ignorance. Research was specialising and publication growing, and a result that could not be found when needed had in practice been lost.",
+    "Bush located the difficulty in the structure of indexes. A library or filing cabinet places an item in one position in a hierarchy, and a searcher must descend the hierarchy to reach it and then climb out before starting again. The mind, he wrote, 'operates by association': one item suggests another. He did not claim that a machine could equal the speed or subtlety of recollection, but he thought it could surpass memory in the permanence and clarity of what it stored [1].",
+    "The memex was his illustration. It was to be a private desk holding books, records and correspondence on microfilm, with screens, a keyboard and levers for turning pages singly, by tens or by hundreds. Its owner could join any two items so that either would afterwards call up the other, and could build a chain of such links into a named trail, annotate it, and copy it for a colleague's machine. 'The process of tying two items together is the important thing', Bush insisted [1].",
+    "His figures repay inspection. He asserted that an owner who added 5,000 pages a day would need hundreds of years to fill the desk [1]. Taking 'hundreds' at its minimum of 200 years, the claimed capacity is 5,000 × 365 × 200 = 365 million pages. If a page is assigned 2,000 characters, one byte each, the text amounts to about 0.7 terabytes, a quantity that became ordinary in a personal computer some sixty years later. The storage estimate was thus prophetic in scale. What Bush did not supply was a mechanism for updating links quickly, or for finding an item whose trail had never been made. Searching by content was exactly the part of the problem that microfilm handled worst.",
+    "Two qualifications are needed before the memex is placed at the head of a genealogy. First, it was personal and self-contained. Trails were shared by carrying film from one desk to another, and no communication line appears in the scheme. Second, it had predecessors. Emanuel Goldberg had developed microfilm retrieval equipment at Zeiss Ikon in the 1920s, and Bush's own project for a rapid microfilm selector dates from 1938-40. The historian Michael Buckland has argued that the essay owed much of its influence to its author's prestige [2]. Its later readers were nonetheless important. Douglas Engelbart encountered it in 1945 and returned to it around 1961 when planning his work on augmenting human intellect, and Ted Nelson quoted it at length in the 1965 paper in which he introduced the word 'hypertext' [2]."
+   ]
+  },
+  {
+   "heading": "The economics of batch processing and Grosch's law",
+   "blocks": [
+    "The computers actually available in the 1950s were organised on principles opposed to Bush's private desk. In batch processing, users submitted programs on cards or tape, operators assembled them into queues, and results came back after hours. The arrangement kept the processor busy. It treated the machine's time as precious and the user's as free, and at the prices of the day this was not irrational.",
+    "The belief that computing should be concentrated in a few large machines had a quantitative form. In 1953 Herbert Grosch proposed that economy in computing increases only as the square root of speed, or equivalently that performance rises as the square of cost [3].",
+    {
+     "eq": "P = k · C²,   so P/C = k · C",
+     "where": "P is computing performance, C the cost of the machine and k a constant for machines of a given generation; performance per unit of money therefore rises in proportion to the size of the purchase [3]"
+    },
+    "If the rule holds, an organisation with 2 million dollars does better to buy one machine at that price than two at half the price, because the single machine has four times the performance of either small one and twice that of the pair. Every user should then be served from the largest computer that can be afforded. A study by Kenneth Knight of machines offered between 1951 and 1963 supported the relation, although a later reanalysis found that it fitted commercial work and not scientific work. For the years 1963 to 1967 Knight himself no longer found it valid [3]. The case for sharing giant machines was therefore weakening during the same years in which it was being used to justify large projects. The history of networking contains several such instances, in which an argument stimulated an investment and then expired before the investment was complete.",
+    "The rule also concerned only one kind of advantage. A single large computer gives more arithmetic for the money, but arithmetic was not the only thing that differed from place to place. One laboratory might hold a program for symbolic algebra, another a set of experimental data, a third an unusual display. Sharing capacity means sending work to whichever machine has time to spare. Sharing resources means sending it to the one machine that can do it. The first purpose loses its force when processors become cheap. The second does not, because a program written for one design of computer could not simply be copied to another. Later arguments for a network appealed to both, often without separating them, and only the second proved durable.",
+    "Concentration had a cost that the rule left out. A programmer who waits half a day to discover a misplaced comma may lose more in salary and momentum than the computer saves. The remedy, proposed in different forms in the late 1950s, was to let the machine attend to many people in turn, so quickly that each could work as if alone. The computer would remain busy, and so would they."
+   ]
+  },
+  {
+   "heading": "Time-sharing as a technical system",
+   "blocks": [
+    "No single person originated time-sharing, and part of the difficulty in assigning credit is that the term had several meanings. John Backus described a related idea in 1954. Robert Bemer in 1957 discussed the economics of one large computer serving many users, like a power utility. In February 1959 Christopher Strachey applied for a British patent, and in June he presented a paper in Paris at a conference of the United Nations Educational, Scientific and Cultural Organization. In the same year John McCarthy circulated the memorandum from which the Compatible Time-Sharing System, CTSS, developed at the Massachusetts Institute of Technology [4]. Strachey's scheme was directed chiefly at using the machine efficiently, whereas McCarthy's was directed at giving many programmers direct access, although the two aims overlap. Licklider had himself used the phrase in the sense of several people sharing a computer in a manuscript of 1957 [5].",
+    "Building such a system required solutions to several problems at once. A clock must interrupt a running program so that control can return to the supervisor, the resident program that manages the others. Memory must be protected, so that one user's error cannot destroy another's work or the supervisor itself. Programs must be moved rapidly between main memory and secondary storage, since only a few fit at once. A scheduling rule must decide who goes next. And users need files that persist between sessions, with some means of keeping them private.",
+    "CTSS, led by Fernando Corbató, addressed each of these. It ran on a modified IBM 7090 and later a 7094 with two banks of 32,768 words of 36 bits, one reserved for the supervisor and one for user programs. The demonstration of November 1961 supported three consoles. Regular service began in 1963. The scheduler divided time into quanta of 200 milliseconds and placed programs in a series of priority queues, so that short interactions were answered quickly while long calculations sank to lower priority. The system had password logins and a facility through which users left messages for one another [6].",
+    "The queueing rule in CTSS was more than an administrative detail. If all programs were treated alike, a user who asked for a single line of text to be printed would wait behind someone else's long numerical computation. By favouring programs that had so far used little time, the supervisor let conduct reveal character: a job that kept computing was gradually recognised as a long one and moved down. No user had to declare in advance how much time was wanted, and no operator had to judge. The same principle, that a shared facility should serve short demands first and break long ones into pieces, would reappear when engineers asked how messages of very different lengths could share a transmission line.",
+    "A simple calculation indicates the limits. Suppose 30 users all demand service at the same moment and each receives one quantum in rotation. The last to be served waits 29 × 0.2 = 5.8 seconds before anything happens, ignoring the time spent swapping programs. In practice most users at any instant are reading or typing. If each request needs S seconds of processing and the user then thinks for Z seconds, the processor saturates at about the following number of users.",
+    {
+     "eq": "N* = (S + Z) / S,   and beyond it   R ≈ N · S − Z",
+     "where": "N* is the saturation number of users, S the processing time per request, Z the thinking and typing time between requests, N the actual number of users and R the average response time, all times in seconds"
+    },
+    "With S = 0.5 and Z = 30, N* is 61. With 50 users response is brisk. With 100 it is about 100 × 0.5 − 30 = 20 seconds, twice the ten-second average that the designers of the Dartmouth system said would destroy 'the illusion of having one's own computer' [4]. A time-sharing system therefore does not degrade gently. It works well until the load approaches a threshold, and then rapidly becomes unpleasant, which is why administrators limited the number of simultaneous logins.",
+    {
+     "table": {
+      "caption": "Selected early time-sharing systems and their recorded capacity [4, 5, 6, 7]",
+      "head": [
+       "System",
+       "Institution",
+       "First demonstration or service",
+       "Recorded users"
+      ],
+      "rows": [
+       [
+        "CTSS (IBM 709)",
+        "MIT Computation Center",
+        "November 1961",
+        "3 consoles"
+       ],
+       [
+        "BBN Time-Sharing System (PDP-1)",
+        "Bolt Beranek and Newman",
+        "1962",
+        "2 at first, later 5"
+       ],
+       [
+        "CTSS (IBM 7094)",
+        "MIT Project MAC",
+        "1963-64",
+        "about 100 terminals, about 30 logged in at once"
+       ],
+       [
+        "JOSS",
+        "RAND Corporation",
+        "January 1964",
+        "not stated in the sources used"
+       ],
+       [
+        "Dartmouth Time-Sharing System",
+        "Dartmouth College",
+        "March 1964",
+        "more than 100 at once by 1972"
+       ]
+      ]
+     }
+    },
+    "Statistics from Dartmouth reveal the property that mattered most for networks. Of 3,197 users in the sample reported, about three-quarters used a terminal for 30 minutes or less and consumed under four seconds of computer time [4]. A session of 30 minutes that uses four seconds of processing occupies the central processor for 4/1,800, or 0.22 per cent, of its duration. The same person's telephone connection, meanwhile, was reserved for the whole half hour. Time-sharing had solved the problem of idle capacity inside the computer and exposed it, undiminished, on the line outside."
+   ]
+  },
+  {
+   "heading": "Licklider's symbiosis and the network of thinking centres",
+   "blocks": [
+    "Joseph Carl Robnett Licklider was trained in psychology and made his scientific reputation in the study of hearing. At MIT he was drawn into the human side of air defence, and in 1957 he moved to the consulting firm Bolt Beranek and Newman, where he worked with an early PDP-1, a comparatively small machine from the Digital Equipment Corporation [5]. His paper 'Man-Computer Symbiosis' opened the first issue of the IRE Transactions on Human Factors in Electronics in March 1960 [5].",
+    "The paper is an argument about the division of labour. People, Licklider wrote, set goals, frame hypotheses and judge results. Machines carry out the routine operations that prepare the way for judgement. As evidence he offered a record of his own working time in 1957, according to which about 85 per cent of his 'thinking' time went to getting into a position to think: finding information, plotting, converting units. He admitted that the sample was small and possibly unrepresentative [8]. It was in fact a sample of one, kept by its own subject, and the percentage should be read as an illustration and not as a measurement.",
+    "The word 'symbiosis' was chosen against two alternatives. One was the 'mechanically extended man', in which the machine is merely a better tool. The other was full automation, in which the human component is eventually removed. Licklider conceded that machines might at length surpass people in thinking but expected an interim in which the two together would do better than either. An Air Force estimate he cited put militarily significant machine thinking no earlier than about 1980 [8]. The concession was also tactical. Kita's study of his papers shows that he first developed the phrase in 1958 for an Air Force committee, at a time when complete automation had strong advocates and he was competing with them for attention and money [5].",
+    "He listed five obstacles: time-sharing, memory components, memory organisation, programming languages and input-output equipment. In discussing the first he sketched, for ten or fifteen years ahead, a 'thinking center' combining the functions of a library with interactive computing, and then a network of such centres joined by wide-band lines, with individual users connected by leased wires. The purpose stated was economic: the cost of very large memories and elaborate programs would be divided among the users [8]. The network thus entered the paper as an extension of time-sharing. If many people could share a machine across a room, they could share several across a continent.",
+    "The distinctive character of the proposal emerges by comparison with Sabre, the airline reservation network that IBM built for American Airlines and that was another civilian descendant of the same air defence technology. Every Sabre agent followed one procedure laid down beforehand. The terminals supplied items of information and the centre performed a fixed operation on them, so that the system automated a clerical routine across a continent. Licklider's thinkers were to use shared machines in different ways at the same time, for purposes the designers could not specify [5]. A network intended for one application can be optimised for that application. A network intended for unknown applications has to be general, and generality was the harder requirement.",
+    "Kita has traced the image further back, to an unpublished manuscript of 1957 entitled 'The Truly SAGE System or Toward a Man-Machine System for Thinking'. It describes centres, each with a large computer used by several people at once, connected by telecommunication channels. The model was the Semi-Automatic Ground Environment, the continental air defence system, with scientists in place of radar controllers [5]. The common picture of a purely civilian and academic vision later sheltered by the military is therefore incomplete. The form of the network was borrowed from a military system, and what Licklider changed was its use."
+   ]
+  },
+  {
+   "heading": "ARPA: a customer without a laboratory",
+   "blocks": [
+    "The Soviet Union launched Sputnik 1, a sphere of 83.6 kilograms, on 4 October 1957. The event caused alarm in the United States chiefly because of what it implied about rockets able to carry nuclear weapons [9]. Among the consequences was the Advanced Research Projects Agency, established in February 1958 within the Office of the Secretary of Defense, with an initial allocation of 520 million dollars. Its first director, Roy Johnson, gave up a salary of 160,000 dollars at General Electric for one of 18,000 [10].",
+    "The agency's founding mission, military space, was soon removed. The National Aeronautics and Space Administration opened on 1 October 1958 [9], civilian space work and most of ARPA's money went to it, and other programmes were returned to the armed services. What remained was an agency with high-level access and no permanent responsibility. It redefined itself as a sponsor of high-risk research that no service would undertake alone. Jack Ruina, director from 1961 and the first scientist in the post, raised the annual budget to about 250 million dollars and delegated widely [10].",
+    "Several features of this arrangement mattered for computing. ARPA had no laboratories of its own, so it was not committed to existing equipment or staff. Its programme managers could commit large sums to a chosen group for several years without the panel review usual in civilian science. It stood above the three services and so had no particular reason to respect the boundaries between them. And it could treat a military requirement broadly. The disadvantages were the mirror image: the selection of recipients depended on personal networks, unsuccessful applicants had little recourse, and public accountability was weak.",
+    "The computing office itself began with a surplus machine. The Air Force had procured a large computer, the AN/FSQ-32, as a possible backup for its air defence system and no longer required it. In June 1961 the Department of Defense assigned ARPA a programme in command and control research, with an initial 5.8 million dollars largely devoted to installing the computer at the System Development Corporation in California [11]. A study by the Institute for Defense Analyses, delivered in November 1961, recommended research on programming, on languages for communication between people and machines, on complex processes such as pattern recognition, and on reliability [5]. Ruina then hired Licklider, who arrived in October 1962. The operation was first called Command and Control Research and was later renamed the Information Processing Techniques Office, IPTO [11]."
+   ]
+  },
+  {
+   "heading": "Spending the money: selection, Project MAC and the 1963 memorandum",
+   "blocks": [
+    "Licklider concentrated his funds on a small number of groups. Of the first nine organisations supported in 1963, eight had work related to time-sharing, and four received money for artificial intelligence [5]. The largest undertaking was Project MAC at MIT, which began on 1 July 1963 with a grant of 2 million dollars under Robert Fano. It took over CTSS on a second IBM 7094 and connected about a hundred terminals, mostly on the campus, of which some thirty could be active at once [6, 7]. Similar projects were supported at the University of California at Berkeley, the Carnegie Institute of Technology and elsewhere.",
+    "The grant can be set against the terminals to show the order of cost. Two million dollars divided by 30 simultaneous users is about 67,000 dollars for each active place, before counting any equipment supplied on other terms. That figure is only illustrative, since the grant paid for research and salaries as well as service. It nevertheless explains why a manager who had just financed several such installations would ask whether they had to be duplicated at every university, and why his successors would ask again with more force.",
+    "In April 1963, before a meeting planned for the 25th of that month, Licklider sent his contractors a memorandum of eight pages addressed to 'Members and Affiliates of the Intergalactic Computer Network'. The joke in the address has made it famous. Its content is more cautious. He wrote that perhaps 'only on rare occasions' would most or all of the computers operate together in an integrated network, but that it was 'interesting and important, nevertheless, to develop a capability for integrated network operation'. Three pages describe an experimental psychologist at a console who calls on programs and data kept elsewhere. Near the end he asserted that the military greatly needed solutions to the problems that would arise [5].",
+    "The memorandum contains no topology, no estimate of traffic and no schedule. Its contribution was to identify incompatibility as the main obstacle. Groups that had each chosen their own languages, conventions and control commands could not combine their work, however good the wires between them. The Internet Society's history, written by participants in the later network, dates his 'Galactic Network' concept to memoranda of August 1962 and credits him with convincing his successors, Ivan Sutherland, Robert Taylor and Lawrence Roberts, that networking was important [12]. Licklider left in July 1964, having built nothing of the kind.",
+    "He returned to the subject in Libraries of the Future, published in 1965 from work done largely before he joined the government. There the network is called a 'procognitive system' and is arranged in four echelons, from large specialised centres down to individual consoles, connected mostly by switched telecommunication lines. As partial models of the lower levels he named the time-sharing systems at MIT, the Carnegie Institute of Technology, the System Development Corporation, RAND and Bolt Beranek and Newman [5]. The diagram is revealing for what it assumes. Switched lines meant telephone calls. Even in his most developed account, Licklider imagined that existing carriers would provide the connections and that the intellectual difficulty lay in organising knowledge at the ends.",
+    "What he left behind was a set of dependent institutions. The funded groups shared a sponsor, a style of computing and a growing stock of programs worth borrowing. They were the potential nodes of a network before there were any links. In that respect the selection of contractors in 1963 may have done more to determine the later map than any technical document of the period."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: vision, defence and hindsight",
+   "blocks": [
+    "Three questions divide historians of these years. The first concerns Licklider's causal role. Participants' accounts present him as the origin of the network idea [12]. Kita, working from his papers at MIT, accepts that the vision was consistent from 1957 onward but denies that it directly set the office's networking agenda. Computer graphics became the priority under Sutherland, and the network project was framed later by others with their own reasons [5]. The two positions are compatible if influence is distinguished from planning. A community can absorb a goal and act on it years afterwards without any document that connects the two.",
+    "The second concerns time-sharing itself. It is now remembered as the natural path to interactive computing, but contemporaries disagreed. Wesley Clark, designer of the TX-2 computer at Lincoln Laboratory, argued that serious interaction needed displays, and that displays needed a machine devoted to one person. The study of 1961 that preceded IPTO did not mention time-sharing at all. When Engelbart proposed to use a small local computer with an interactive workstation, Licklider asked him instead to work through a remote link to the shared AN/FSQ-32, and Engelbart later described that first year as very unproductive [5]. On this evidence, the office's preference delayed one of the most original projects it supported. Clark's position was vindicated in the 1980s, when a processor for each person became cheap and commercial time-sharing collapsed: one large supplier saw its revenue fall from 31 million dollars in 1982 to 11 million in 1986 [4].",
+    "In fairness to Licklider, the economics looked different in 1962. A dedicated display computer for every researcher was beyond the means even of a generous sponsor, while shared access could be extended at once to dozens of people. He himself acknowledged in that year that the cost of computation was falling and that it was 'no longer wholly uneconomic' for one person to think in real time with a medium-scale computer [5]. The disagreement was therefore about timing. Clark was right about the destination and Licklider about the route that could be afforded in the meantime, and the shared route had the side effect of producing communities of users and a demand for links between them.",
+    "The third question is how military the enterprise was. One reading holds that defence justifications were a formality which allowed scientists to pursue their own aims. Licklider's own later remark that it 'really wasn't a command and control research program' supports it [11]. The opposite reading stresses that the money, the computer, the model system and the problem definition all came from air defence and command and control. Neither extreme fits well. The Department of Defense wanted better interaction between commanders and computers, and the researchers wanted better interaction between themselves and computers. For a time a single programme could serve both, and neither side had much incentive to examine the difference closely.",
+    "A final caution concerns evidence. Much of what is known comes from interviews given after the Internet had made its ancestors interesting. Memories of the early 1960s were then arranged around an outcome nobody had foreseen. Contemporary contracts, reports and correspondence give a less tidy picture, in which networks were one item on a long list. The strongest claim the record supports is that by 1964 there existed a funded group of interactive computing centres, an explicit statement that they might be connected, and an unsolved question about communication. The telephone system charged for time and carried silence at full price. Neither Bush nor Licklider had proposed an answer, since neither had treated transmission as the hard part."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Memex",
+   "def": "Vannevar Bush's hypothetical microfilm desk of 1945 in which a user could permanently link any two stored items and build trails through them."
+  },
+  {
+   "term": "Batch processing",
+   "def": "Operation of a computer in which jobs are collected, queued and run without interaction with the people who submitted them."
+  },
+  {
+   "term": "Time-sharing",
+   "def": "Rapid switching of one computer among several users at terminals so that each can work interactively."
+  },
+  {
+   "term": "Quantum",
+   "def": "The short interval of processor time given to a program before the scheduler may pass control to another."
+  },
+  {
+   "term": "Supervisor",
+   "def": "The permanently resident program that allocates processor time, memory and devices among users' programs."
+  },
+  {
+   "term": "Grosch's law",
+   "def": "The rule of thumb, stated in 1953, that computer performance increases as the square of cost."
+  },
+  {
+   "term": "Man-computer symbiosis",
+   "def": "Licklider's term for a partnership in which people set goals and judge while computers perform routine preparatory work interactively."
+  },
+  {
+   "term": "Command and control",
+   "def": "The military functions of gathering information, deciding and directing forces, under which ARPA's first computing research was funded."
+  },
+  {
+   "term": "IPTO",
+   "def": "The Information Processing Techniques Office, ARPA's computing research office, first headed by Licklider from October 1962."
+  }
+ ],
+ "check": [
+  {
+   "q": "If Grosch's law held exactly, how would one 2-million-dollar computer compare with a pair of 1-million-dollar computers?",
+   "a": "It would have twice the combined performance of the pair",
+   "wrong": [
+    "It would have the same performance as the pair",
+    "It would have four times the combined performance of the pair",
+    "It would have half the combined performance of the pair"
+   ],
+   "why": "Doubling the price gives four times the performance of one smaller machine, and therefore twice that of two."
+  },
+  {
+   "q": "With 0.5 seconds of processing per request and 30 seconds of thinking between requests, about how many users saturate the processor?",
+   "a": "61",
+   "wrong": [
+    "15",
+    "30",
+    "150"
+   ],
+   "why": "N* = (S + Z)/S = 30.5/0.5 = 61, beyond which response time grows with each added user."
+  },
+  {
+   "q": "What does Kita's archival study conclude about Licklider's network ideas?",
+   "a": "They drew on the SAGE system and did not directly set IPTO's networking agenda",
+   "wrong": [
+    "They were invented after he had left ARPA in 1964",
+    "They were a detailed engineering plan carried out by his successors",
+    "They were copied from the 1961 study that led to IPTO"
+   ],
+   "why": "A 1957 manuscript modelled the thinking centres on SAGE, while the later network project was framed by his successors."
+  },
+  {
+   "q": "Why did time-sharing make the inefficiency of telephone circuits more visible?",
+   "a": "A user consumed seconds of computing but held a line for the whole session",
+   "wrong": [
+    "Time-sharing systems could not use telephone lines",
+    "Terminals sent data faster than the lines could carry",
+    "Telephone companies charged by the character"
+   ],
+   "why": "In the Dartmouth illustration a 30-minute session used about four seconds of processor time, 0.22 per cent, while the circuit remained reserved throughout."
+  }
+ ],
+ "discussion": [
+  "Concentrated funding by a few programme managers produced lasting results in computing. What would be needed to show that it did better than open, peer-reviewed competition would have done?",
+  "Was Licklider's insistence on time-sharing a reasonable decision on the economic evidence of 1962, even though dedicated personal machines eventually prevailed?",
+  "How should historians weigh later interviews with participants against sparse contemporary documents when the two disagree?"
+ ],
+ "sources": [
+  {
+   "title": "As We May Think (1945), W3C historical copy, sections 6 and 7",
+   "publisher": "The Atlantic Monthly, reproduced by the World Wide Web Consortium",
+   "url": "https://www.w3.org/History/1945/vbush/vbush.shtml"
+  },
+  {
+   "title": "Memex",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Memex"
+  },
+  {
+   "title": "Grosch's law",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Grosch%27s_law"
+  },
+  {
+   "title": "Time-sharing",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Time-sharing"
+  },
+  {
+   "title": "J.C.R. Licklider's Vision for the IPTO (Chigusa Ishikawa Kita, 2003)",
+   "publisher": "IEEE Annals of the History of Computing",
+   "url": "https://worrydream.com/refs/Kita_2003_-_J.C.R._Licklider%27s_Vision_for_the_IPTO.pdf"
+  },
+  {
+   "title": "Compatible Time-Sharing System",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Compatible_Time-Sharing_System"
+  },
+  {
+   "title": "MIT Computer Science and Artificial Intelligence Laboratory (Project MAC)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Project_MAC"
+  },
+  {
+   "title": "Man-Computer Symbiosis (J. C. R. Licklider, 1960)",
+   "publisher": "IRE Transactions on Human Factors in Electronics, copy at MIT CSAIL",
+   "url": "https://groups.csail.mit.edu/medg/people/psz/Licklider.html"
+  },
+  {
+   "title": "Sputnik and the Dawn of the Space Age",
+   "publisher": "NASA History",
+   "url": "https://www.nasa.gov/history/sputnik/index.html"
+  },
+  {
+   "title": "DARPA",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/DARPA"
+  },
+  {
+   "title": "Information Processing Techniques Office",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Information_Processing_Techniques_Office"
+  },
+  {
+   "title": "A Brief History of the Internet",
+   "publisher": "Internet Society",
+   "url": "https://www.internetsociety.org/internet/history-internet/brief-history-internet/"
+  }
+ ]
+}

@@ -1,0 +1,339 @@
+{
+ "n": 3,
+ "title": "Independent Inventions: Survivability, Statistical Sharing and the Theory of Packet Switching",
+ "when": "1960 – 1967",
+ "abstract": "Packet switching was proposed at least twice, by Paul Baran at the RAND Corporation in the early 1960s and by Donald Davies at the National Physical Laboratory in Britain in 1965. This chapter asks how two such different institutions reached nearly the same design, and what the design actually achieves. It examines Baran's work on the survivability of distributed networks, his adaptive routing scheme, and Davies's proposal for a commercial data network, then sets out the theory that explains their common advantages: pipelining, the pooling of random demand, and the cost of headers and queues. A small simulation written for this chapter reproduces the form of Baran's main result. The final sections consider Leonard Kleinrock's queueing analysis, the meeting at Gatlinburg in 1967 and the later dispute over credit. The evidence supports two independent inventors of packet switching and a separate, important contribution to performance theory, and it shows how later commemoration blurred that distinction.",
+ "sections": [
+  {
+   "heading": "Baran's problem: survivability as a measurable quantity",
+   "blocks": [
+    "Paul Baran joined RAND, a research corporation working largely for the United States Air Force, in 1959. The strategic concern was that a first attack might destroy the communications needed to command surviving forces, and that an adversary who believed this might be tempted to strike. Baran observed that much of the long-distance telephone plant would physically survive. Its weakness lay in concentrating the switching at a limited number of centres [1, 8]. The question was therefore one of network structure more than of hardened equipment.",
+    "His work appeared in RAND papers from 1960 and in a series of memoranda, 'On Distributed Communications', published in 1964. The first volume defines survivability as the percentage of stations that both survive the physical attack and remain in electrical connection with the largest group of surviving stations [1]. This choice of measure deserves attention. It does not ask whether a particular pair can communicate, nor whether every survivor can. It treats small isolated groups as lost. A vague military anxiety thus became a quantity that could be computed for any proposed layout.",
+    "Baran distinguished centralised networks, in which every station connects to one hub, decentralised networks, made of linked hubs, and distributed networks, in which each station connects to several neighbours and none is special. He then defined a redundancy level. A network that joins its stations with the smallest possible number of links has level one; a grid with twice as many links has level two, and so on. For a very large array the level is the ratio of links to stations [1].",
+    "He estimated survivability by the Monte Carlo method, in which random destruction is simulated many times and the results averaged. An array of 18 by 18 stations served as the main test. He found that levels of about three to four were enough to withstand very heavy attack with little loss beyond the stations directly destroyed, and that the curves have sharp break-points. Links could be out of service about half of the time with little effect as long as stations kept working [1]. The design conclusion was radical for its period: a robust system could be made from cheap and unreliable parts, provided that there were enough alternative paths and a way of using them.",
+    {
+     "table": {
+      "caption": "Average percentage of all stations that survive and remain connected to the largest group, after random destruction of stations in an 18 × 18 array. Calculated for this chapter by a simple simulation (3,000 trials per entry) following the definition of survivability in [1]; the layouts approximate Baran's and are not his data",
+      "head": [
+       "Nominal redundancy level",
+       "Links in the array",
+       "10% destroyed",
+       "30% destroyed",
+       "50% destroyed"
+      ],
+      "rows": [
+       [
+        "1 (tree)",
+        "323",
+        "42",
+        "11",
+        "4"
+       ],
+       [
+        "2 (square grid)",
+        "612",
+        "90",
+        "64",
+        "15"
+       ],
+       [
+        "3 (one diagonal added)",
+        "901",
+        "90",
+        "69",
+        "29"
+       ],
+       [
+        "4 (both diagonals added)",
+        "1,190",
+        "90",
+        "70",
+        "44"
+       ]
+      ]
+     }
+    },
+    "The table can be read against its ceiling. With half the stations destroyed no network can score above 50 per cent. The tree collapses almost completely, the square grid reaches 15, and the array with both diagonals 44, or 88 per cent of what is possible. The abruptness is a general property of large random networks. Mathematicians call it percolation: near a critical density of surviving points, a connected region that spans the whole array suddenly appears or disappears. Baran's finding that a modest amount of redundancy buys a great deal, and further redundancy little, reflects this threshold."
+   ]
+  },
+  {
+   "heading": "Message blocks and the hot-potato rule",
+   "blocks": [
+    "Alternative paths are useless unless the network can find them after damage, when no central controller can be trusted to exist. Pre-assigning a few independent routes to each pair of stations did not solve the problem. Baran's results showed that such a scheme deteriorates markedly with even slightly unreliable stations or links [1]. Routes had to be chosen during transmission, by the stations themselves, from local information.",
+    "He therefore proposed that all traffic be cut into standard blocks of perhaps 1,024 bits, each with an address, a return address, error-detecting bits and a handover number that began at zero and rose by one at every relay. A station receiving a block could read from the handover number how far away its originator was along the incoming link. By keeping a table of the lowest recent numbers, it learned which link gave the shortest path back to every other station. The information arrived free of charge with ordinary traffic [2].",
+    "When the preferred link was occupied or broken, a station did not wait. It sent the block by the next best link, treating it as a 'hot potato'. In conventional store-and-forward telegraphy messages were held until the best line was free, which kept lines full but required storage and introduced delay. Baran found that most of the benefit could be had with very little storage at each station [2]. In a simulated network of 49 stations starting with empty tables, each learned the position of the others within half a second of simulated time, and traffic of about 50 per cent of link capacity was carried without unduly lengthening the paths. Under overload the network restricted new input and did not become unstable [2].",
+    "The scheme relied on digital transmission throughout. Analogue signals deteriorate at each relay, so a call passing through many stations would become unintelligible, whereas a digital signal can be regenerated exactly at every step. Baran pointed to pulse-regenerating repeaters then being introduced on ordinary telephone cable, which carried about 1.5 million bits per second with a repeater roughly every 6,000 feet, and to inexpensive microwave links on short towers [3]. Voice was to travel as data. In this respect the proposal looked past the computers of 1964, which are a secondary matter in the reports, towards a network for every kind of signal.",
+    "It was not built. Engineers at the American Telephone and Telegraph Company, AT&T, to whom Baran presented the plan, dismissed the notion of carrying a conversation without a dedicated circuit [8]. Institutional interest no doubt played a part, but the objections were not foolish. Real-time voice cut into blocks requires fast processors and buffers at both ends, and delay varies from block to block. The telephone system achieved high quality with simple instruments because the difficult equipment was in the exchanges. Baran's scheme reversed the distribution, with simple, cheap switches in the network and more capable equipment at the edge [8]."
+   ]
+  },
+  {
+   "heading": "Davies and the economics of interactive traffic",
+   "blocks": [
+    "Donald Davies came to the problem from a different direction. He visited the United States in 1965, attended the congress of the International Federation for Information Processing in New York, and inspected the leading time-sharing projects. On his return the National Physical Laboratory, NPL, held seminars in November with visitors from Project MAC. There, as he later recalled, the mismatch between time-sharing and communications emerged as a research question. A person at a console exchanges short lines of text with a computer at irregular intervals, and it was commonly said that only a few per cent of a telephone line's capacity was used [4].",
+    "Martin Campbell-Kelly, whose study rests on the project's own memoranda, stresses that Davies saw the commercial significance of this at once. University users on a campus had private wires or free local calls. Businesses operating reservation or banking systems had to lease long lines, and only the largest could afford private networks. The Sabre airline system of 1959-64 used multiplexed and shared lines but not message switching, because existing message switches were far too slow for a waiting customer [4].",
+    "Davies's solution was to keep the principle of the message switch and remove its delay by limiting every message to a short unit, about a line of text. He made a proposal for a national network shortly after the seminars and set it out fully in a report of June 1966. He chose the word 'packet' after consulting a linguist, because it could be translated into other languages without losing its sense [9]. In the report, terminals and computers connected to an 'interface computer', which assembled packets and passed them to a network of high-speed nodes. The document already distinguished what are now called datagram and virtual-circuit operation, and estimated that a node could handle 2,500 packets a second at a cost of about 50,000 pounds [4].",
+    "After a public lecture in 1966 Davies learned from an official of the Ministry of Defence that Baran had published a similar scheme [5]. The resemblance extends even to dimensions: NPL's design studies of August 1966 assumed lines of 1.5 megabits per second and packets of 1,024 bits [4]. Such agreement is less mysterious than it looks. Both men took the transmission rate from the same new telephone technology. Both used powers of two, as binary equipment encourages, and both needed a unit long enough to make its address a small overhead and short enough to pass quickly. Common constraints produced common numbers.",
+    "The purposes, however, were distinct. Baran sought a network that would continue after great damage, and accepted several times the minimum number of links to obtain it. Davies sought low cost and a quick response in ordinary operation, and his national scheme placed local networks beneath a high-level network of fast nodes. For Baran the multiplicity of paths was the essential property and the block was the means of exploiting it. For Davies the short unit was essential and alternative routes were an additional benefit. The two reports describe similar machines justified by different arguments.",
+    "The General Post Office, which held the British telecommunications monopoly, was friendly and slow. Davies, promoted in August 1966 to head his division, therefore built a network for his own laboratory, presented as an improvement to its computing service and as a model for a national system. In July 1967 he asked his steering committee for a total of 200,000 pounds in stages [4]. The local network was not a wide-area network and used a single minicomputer as its switch, but it was working by early 1969 and in full service in January 1970 [6, 7].",
+    "National adoption took much longer. Like most telephone administrations, the Post Office preferred circuit-switched data networks while keeping both possibilities under study. It approved an experimental packet service in August 1973 and opened the formal trial, with exchanges in London, Manchester and Glasgow, in April 1977 [6]. Eleven years separated Davies's report from a public trial. The delay is often presented as a missed opportunity, but the Post Office was then changing from a government department into a public corporation, and its data business was very small beside a telephone service in need of heavy investment [6]. A laboratory could propose a network, but only the monopoly could provide one."
+   ]
+  },
+  {
+   "heading": "Why packets work: pipelining, pooling and overhead",
+   "blocks": [
+    "Three separate mechanisms give packet switching its advantages, and it is useful to consider them one at a time. The first is pipelining. If a switch must receive an entire message before forwarding it, a message of M bits crossing h links of capacity C is transmitted h times in succession. If the message is divided, its later pieces can be crossing the first link while its earlier ones are crossing the third.",
+    {
+     "eq": "T_message = h · M / C,     T_packet = [n(P + H) + (h − 1)(P + H)] / C",
+     "where": "M is the message length in bits, h the number of links, C the capacity of each in bits per second, P the data and H the header in each packet, and n = M / P the number of packets; propagation, processing and queueing are ignored"
+    },
+    "Take a message of 100,000 bits crossing four links of 50,000 bits per second. Sent whole, it needs 4 × 2 = 8 seconds. Divided into 100 packets, each with 1,000 bits of data and a 100-bit header, it needs (100 × 1,100 + 3 × 1,100)/50,000 = 2.27 seconds, although 10 per cent more bits have been sent. A second benefit appears for other users. A short query that arrives just behind the long message waits up to two seconds at a message switch, but may wait only for the packet in progress, 0.022 seconds, if the switch takes packets from different sources in turn. It was this protection of short messages from long ones that interested Davies most.",
+    "Division cannot be carried on indefinitely, because every piece needs a header. Treating the packet length as continuous and setting the derivative of the last expression to zero gives the length that minimises transmission time.",
+    {
+     "eq": "P* = √( M · H / (h − 1) )",
+     "where": "P* is the data length per packet that minimises T_packet for a message of M bits, a header of H bits and h links, ignoring queueing"
+    },
+    "For the example, P* is √(100,000 × 100 / 3), about 1,830 bits, and the corresponding time is 2.23 seconds. The advantage over 1,000-bit packets is 2 per cent. The minimum is very flat, so designers were free to choose a size on other grounds, such as the memory available in the switch, the delay imposed on other users, or the chance of error.",
+    "Errors favour small units strongly. Suppose that one bit in 100,000 is corrupted at random. A message of 100,000 bits then arrives intact with probability e⁻¹, about 37 per cent, and must be sent 2.7 times on average over each link. A packet of 1,100 bits arrives intact with probability of about 98.9 per cent, so that only about one in ninety must be repeated. Real telephone errors came in bursts, which softens the contrast, but the direction of the effect is clear. The unit of retransmission should be small in comparison with the average distance between errors.",
+    "The second mechanism is pooling. Consider a single link receiving packets at random. In the simplest queueing model, with random arrivals and exponentially distributed lengths, the mean time a packet spends waiting and being transmitted is as follows [11].",
+    {
+     "eq": "W = 1 / (μ − λ) = (L / C) / (1 − ρ)",
+     "where": "μ = C / L is the number of packets of mean length L that the link can send per second, λ the mean arrival rate and ρ = λ / μ the fraction of time the link is busy [11]"
+    },
+    "For 1,000-bit packets on a line of 50,000 bits per second, μ is 50. At 25 packets a second the mean delay is 40 milliseconds; at 45 a second, with the line 90 per cent busy, it is 200. Now suppose that ten groups of users each generate 2.5 packets a second. If each group has a private line of 5,000 bits per second, μ is 5 and the mean delay is 400 milliseconds. If the ten lines are replaced by one of the same total capacity carrying all the traffic, the delay falls to 40 milliseconds. Utilisation is 50 per cent in both cases and nothing has been added except sharing. When one group is quiet, the others use its share.",
+    "The comparison also reveals the price. Delay is now a random variable, and it rises without limit as the load approaches capacity. A circuit network refuses new callers when full but protects those already connected. A packet network admits everyone and serves all of them worse. Whether this is acceptable depends on the application, and the difference explains a good deal of the hostility of telephone engineers, for whom a guaranteed quality of connection was a professional duty.",
+    "The third mechanism, routing each packet separately, supplies adaptability and not efficiency. It allows traffic to flow around a failure without re-establishing any connection. It also means that packets may arrive out of order, in duplicate or not at all. Someone must detect and repair this. Davies wrote that 'all users of the network will provide themselves with some kind of error control', and so placed final responsibility in the attached computers [5]. The principle that reliability should be assured at the ends, whatever the network does in between, became one of the main themes of later design.",
+    {
+     "table": {
+      "caption": "Three ways of sharing long-distance lines compared, summarising the discussion in this chapter [2, 5, 11]",
+      "head": [
+       "Property",
+       "Circuit switching",
+       "Message switching",
+       "Packet switching"
+      ],
+      "rows": [
+       [
+        "Unit to which capacity is allotted",
+        "Whole call",
+        "Whole message",
+        "Packet of limited size"
+       ],
+       [
+        "Set-up before sending",
+        "Required",
+        "None",
+        "None for datagrams"
+       ],
+       [
+        "When capacity is short",
+        "New calls refused",
+        "Long queues",
+        "Queues, variable delay, possible loss"
+       ],
+       [
+        "Capacity used during silence",
+        "Wasted",
+        "Available to others",
+        "Available to others"
+       ],
+       [
+        "Storage in the switch",
+        "Almost none",
+        "Large",
+        "Small to moderate"
+       ],
+       [
+        "After failure of a link",
+        "Call lost, must be set up again",
+        "Rerouted at next switch",
+        "Rerouted packet by packet"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "heading": "Building the case: feasibility, simulation and congestion",
+   "blocks": [
+    "A design on paper left open whether any affordable machine could switch packets quickly enough. The NPL group, led technically by Roger Scantlebury with Keith Bartlett and Peter Wilkinson, calculated in August 1966 that a node with several 1.5-megabit lines would have to process of the order of 10,000 packets a second, and concluded that no available combination of hardware and software could do it. Three designs were then compared, one that relied on special hardware as far as possible, one that relied on software, and one that divided the work. The mixed design gave the best ratio of performance to cost [4].",
+    "The most important lesson was that the limiting resource had moved. In telephony the scarce item was the line. In a packet network with fast lines it was the processor at the node, because every packet demanded a more or less fixed amount of work whatever its length. That is an argument for larger packets, and it opposes the arguments from delay and from error recovery, which favour smaller ones. The choice of packet size remained a compromise among effects that technology kept changing.",
+    "The group also examined behaviour under load. From 1968 Roger Healey simulated a hypothetical national network of 18 nodes with 1.5-megabit lines, using a routing rule based on Baran's. Half a second of simulated operation took two and a half hours of computing. The result was unwelcome. As offered traffic rose the network became congested and finally failed, and saturation set in at a total of only four to five megabits per second [4], about the capacity of three of its many lines. Packets sent on detours occupied links that other packets needed, so that additional input reduced useful output.",
+    "This finding qualified Baran's more optimistic simulation and disclosed a problem with no counterpart in telephony. Local rules that are sensible for each node can produce collective failure. Davies responded with the 'isarithmic' scheme, in which the total number of packets in the network is held constant by requiring each new packet to obtain a permit [7]. It was not generally adopted, but congestion control became, and has remained, a central concern of network research."
+   ]
+  },
+  {
+   "heading": "Kleinrock and the mathematics of store-and-forward networks",
+   "blocks": [
+    "Leonard Kleinrock's doctoral research at the Massachusetts Institute of Technology, proposed in 1961, completed in 1962 and published as a book in 1964, dealt with delay in communication nets with storage. He applied queueing theory to entire networks, asking how capacity should be distributed among links, how priorities affect delay, and what routing and topology minimise the average time in transit. One of the practical systems he studied was Plan 55-A, Western Union's message switching network for telegrams [10].",
+    "Extending single-queue theory to a network is not trivial. A message that joins a queue at one node arrives at the next with a length and timing that depend on its history, so the assumptions behind the simple formula are violated. Kleinrock's approach was to find approximations under which the network could be treated as a set of separate queues, and to test them by simulation. The resulting methods gave designers a way of estimating delay before anything was built. Davies used such techniques in his report of 1966 to show that a network could respond quickly enough for a person at a terminal [5, 10].",
+    "What the early work did not contain, by the judgement of most of those who have examined it, is the proposal to divide messages into small units handled separately. It analysed message switching. This is not a minor distinction, since the pipelining gain and the protection of short messages both depend on division. In 1970 Kleinrock extended his analysis to packet switching in the ARPANET [5], where his measurement group provided some of the first empirical evidence about how such a network behaved."
+   ]
+  },
+  {
+   "heading": "Gatlinburg, October 1967",
+   "blocks": [
+    "Lawrence Roberts had moved to the Advanced Research Projects Agency, ARPA, at the end of 1966 to plan a network linking the computers of its contractors. He presented an outline at a symposium on operating systems principles held at Gatlinburg, Tennessee, in October 1967. At the same meeting Scantlebury presented the paper by Davies, Bartlett, Wilkinson and himself, and drew Roberts's attention both to the British work and to Baran's reports, by then three years old [5, 12].",
+    "The encounter had definite effects. Roberts adopted the term 'packet' and a similar format, and the proposed line speed was raised from 2.4 to 50 kilobits per second [7, 12]. The change can be appreciated with a simple figure. A 1,000-bit packet takes 0.42 seconds to transmit at 2.4 kilobits per second and 0.02 seconds at 50. Across four links the difference is between 1.7 seconds and 0.08, that is, between a perceptible wait and an apparently immediate reply. The earlier plan would have suited the transfer of files but not a conversation with a remote machine.",
+    "Accounts differ on how much else was transferred. NPL veterans regarded their scheme as more advanced than anything then proposed in the United States [9]. A survey published in 1990 concluded that the British effort had little fundamental impact on the design of the ARPANET, while accepting lesser influences [7]. The disagreement turns partly on what is counted as design. The idea of dividing messages, the vocabulary and the line speed came to the American project through or alongside the NPL paper. The switching computers, their programs and the management of the undertaking were developed independently.",
+    "The meeting also illustrates how poorly such ideas circulated. Baran's memoranda were unclassified and had been distributed, yet a project in the same country funded by the same department reached its first public presentation without using them. The Internet Society's history remarks that the work at MIT, RAND and NPL proceeded in parallel without any of the researchers knowing about the others [12]. Reports on military voice communication were simply not read by people interested in computing."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: who invented packet switching?",
+   "blocks": [
+    "Historians and bodies such as the National Inventors Hall of Fame credit Baran and Davies as independent inventors [5, 10]. From the mid-1990s Kleinrock, supported by Roberts, claimed that the essential principles were present in his work of 1961-64. A history written by a group of pioneers that included both men describes a paper of his from July 1961 as the first on packet switching theory [12]. Other pioneers objected strongly. Davies, in an article published after his death, wrote of Kleinrock's early work: 'I can find no evidence that he understood the principles of packet switching'. Alexander McKenzie, who had worked on the ARPANET at Bolt Beranek and Newman, reported finding nothing in the book of 1964 about dividing messages into packets [5].",
+    "The case has not been left entirely one-sided. An article of 2019 in the journal Internet Histories supported Kleinrock's view, though it was criticised for not having consulted Scantlebury. In 2023 Kleinrock acknowledged that his papers of the early 1960s concerned message switching, while maintaining that he had been thinking about packets [5]. An unpublished thought is not something historians can date. On published evidence, the conclusion stated above appears secure: two inventions, and one substantial body of theory that was applied to them.",
+    "Baran and Davies themselves behaved rather differently from the later disputants. Baran wrote to Davies that they had arrived independently at the same ingredients [8]. He attributed the Internet to 'the work of a thousand people' and corrected those who believed that his own project had led directly to the ARPANET [8]. The point has wider relevance because of a persistent legend that the ARPANET was built to withstand nuclear war. The Internet Society's account calls this a false rumour which arose from the RAND study; only that study, it says, considered nuclear war, although later work on interconnecting networks did emphasise robustness, including the loss of large parts of the underlying networks [12].",
+    "Priority disputes of this kind reveal how credit is distributed. A claim to have invented a principle is worth more, as public recognition, than a claim to have analysed it, designed a component or managed a project. The historian Andrew Russell has warned that the history of the Internet 'tends to be too close to its sources' [5]. Many of its standard texts were written by participants, about events in which they had an interest, decades later. The best corrective is the contemporary memorandum, and it is significant that the fullest reconstruction of the British work depends on papers kept by one engineer, Wilkinson, because the laboratory's own administrative files had been destroyed as a matter of routine [4]."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Distributed network",
+   "def": "A network in which each node is linked to several neighbours and no node is essential to the operation of the whole."
+  },
+  {
+   "term": "Redundancy level",
+   "def": "Baran's measure of connectivity, equal in a large array to the number of links per station, with the minimum connected network at level one."
+  },
+  {
+   "term": "Monte Carlo method",
+   "def": "Estimation of a quantity by averaging the results of many simulated trials containing random choices."
+  },
+  {
+   "term": "Store and forward",
+   "def": "Operation in which a switch receives and holds a complete unit of data before sending it over the next link."
+  },
+  {
+   "term": "Packet",
+   "def": "A unit of data of limited length that carries its own addressing information and is handled separately by the network."
+  },
+  {
+   "term": "Pipelining",
+   "def": "The overlapping in time of transmissions over successive links, made possible by dividing a message into smaller units."
+  },
+  {
+   "term": "Statistical multiplexing",
+   "def": "Sharing of a link among sources on demand, relying on the fact that random bursts from different sources rarely coincide."
+  },
+  {
+   "term": "Hot-potato routing",
+   "def": "Baran's rule that a node sends a block out at once by the best available link and does not hold it until the ideal link is free."
+  },
+  {
+   "term": "Congestion collapse",
+   "def": "A state in which additional offered traffic reduces the useful traffic a network delivers."
+  }
+ ],
+ "check": [
+  {
+   "q": "How did Baran define the survivability of a network?",
+   "a": "The percentage of stations that survive and stay connected to the largest surviving group",
+   "wrong": [
+    "The percentage of links still working after an attack",
+    "The probability that the central switch survives",
+    "The number of alternative routes between two given stations"
+   ],
+   "why": "Small groups cut off from the largest group are counted as lost, so both survival and connection are required."
+  },
+  {
+   "q": "Ten 5,000-bit-per-second lines at 50 per cent load are replaced by one 50,000-bit-per-second line carrying the same traffic. What happens to mean delay in the simple queueing model?",
+   "a": "It falls to about one tenth",
+   "wrong": [
+    "It stays the same because utilisation is unchanged",
+    "It falls to about one half",
+    "It rises because more users share the line"
+   ],
+   "why": "W = (L/C)/(1 − ρ): ρ is unchanged, but C is ten times larger, so delay drops from 400 to 40 milliseconds."
+  },
+  {
+   "q": "What did Healey's simulations at NPL reveal?",
+   "a": "Rising traffic could cause congestion and network failure at fairly low total load",
+   "wrong": [
+    "Packet networks could never become congested",
+    "Only a central controller could route packets",
+    "Longer messages were always delivered sooner"
+   ],
+   "why": "The 18-node model saturated at only four to five megabits per second in total, which led to work on congestion control."
+  },
+  {
+   "q": "Why do most historians not list Kleinrock's 1961-64 work as an invention of packet switching?",
+   "a": "It analysed networks that forwarded whole messages without dividing them",
+   "wrong": [
+    "It was kept secret until the 1990s",
+    "It dealt only with telephone conversations",
+    "It was published after the ARPANET opened"
+   ],
+   "why": "The dissertation and book treated message switching; the division of messages into packets appears in the proposals of Baran and Davies."
+  }
+ ],
+ "discussion": [
+  "Baran and Davies pursued different goals but chose similar designs. Does this suggest that packet switching was inevitable once digital transmission and cheap processors were available?",
+  "Was AT&T's rejection of Baran's proposal a failure of imagination, a rational commercial decision, or a sound engineering judgement for voice in the 1960s?",
+  "What standards of evidence should apply when a scientist claims, decades later, to have had an idea that does not appear in the published work of the time?"
+ ],
+ "sources": [
+  {
+   "title": "On Distributed Communications: I. Introduction to Distributed Communications Networks, chapter I (Paul Baran, 1964)",
+   "publisher": "RAND Corporation, RM-3420-PR",
+   "url": "https://www.rand.org/pubs/research_memoranda/RM3420/RM3420-chapter1.html"
+  },
+  {
+   "title": "On Distributed Communications: I, chapter III (message blocks and routing)",
+   "publisher": "RAND Corporation, RM-3420-PR",
+   "url": "https://www.rand.org/pubs/research_memoranda/RM3420/RM3420-chapter3.html"
+  },
+  {
+   "title": "On Distributed Communications: I, chapter II (links and transmission)",
+   "publisher": "RAND Corporation, RM-3420-PR",
+   "url": "https://www.rand.org/pubs/research_memoranda/RM3420/RM3420-chapter2.html"
+  },
+  {
+   "title": "Data Communications at the National Physical Laboratory (1965-1975) (Martin Campbell-Kelly, 1988)",
+   "publisher": "Annals of the History of Computing 9, copy at the Internet Archive",
+   "url": "https://archive.org/download/DataCommunicationsAtTheNationalPhysicalLaboratory/DataCommunicationsAtTheNationalPhysicalLaboratory.pdf"
+  },
+  {
+   "title": "Packet switching",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Packet_switching"
+  },
+  {
+   "title": "Packet Switching: The first steps on the road to the information society",
+   "publisher": "National Physical Laboratory (UK)",
+   "url": "https://www.npl.co.uk/getattachment/de2d9db5-999d-4a75-99ce-6730b8c204a6/UK-role-in-Packet-Switching-(1).pdf"
+  },
+  {
+   "title": "NPL network",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/NPL_network"
+  },
+  {
+   "title": "Paul Baran",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Paul_Baran"
+  },
+  {
+   "title": "Donald Davies",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Donald_Davies"
+  },
+  {
+   "title": "Leonard Kleinrock",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Leonard_Kleinrock"
+  },
+  {
+   "title": "M/M/1 queue",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/M/M/1_queue"
+  },
+  {
+   "title": "A Brief History of the Internet",
+   "publisher": "Internet Society",
+   "url": "https://www.internetsociety.org/internet/history-internet/brief-history-internet/"
+  }
+ ]
+}
