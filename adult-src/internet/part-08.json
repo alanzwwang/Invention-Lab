@@ -1,0 +1,329 @@
+{
+ "n": 8,
+ "title": "Identifiers at Global Scale: IP Address Allocation, the Domain Name System and Their Governance",
+ "when": "How it works (part 2), 1970s – today",
+ "abstract": "A global network needs identifiers that are unique, that can be found quickly, and whose allocation is accepted as legitimate. This chapter examines the two systems that meet these needs on the Internet: numerical addresses, which serve routing, and domain names, which serve people and applications. It shows why a central table of names became unworkable in the early 1980s, analyses the delegation and caching on which the Domain Name System depends, and calculates the effect of record lifetimes on load and on resistance to forgery. It then follows the exhaustion of 32-bit addresses through classless allocation, translation and markets to the slow adoption of IP version 6. A final part considers governance, from Jon Postel's personal stewardship to the Internet Corporation for Assigned Names and Numbers. The argument is that technical decentralisation has repeatedly depended on a small amount of central coordination, and that disputes have concentrated at that centre.",
+ "sections": [
+  {
+   "heading": "Names, addresses and routes",
+   "blocks": [
+    "An identifier can say what a thing is, where it is, or how to reach it. Early network practice often confused the three. Electronic mail in the early 1980s sometimes required the sender to specify a sequence of forwarding machines, so that the same recipient had different addresses for different correspondents, and an address ceased to work when an intermediate machine was withdrawn. Paul Mockapetris's first specification of the Domain Name System, issued in November 1983, took a firm position on the matter: names \"should not contain addresses, routes, or similar information\" [2]. A name ought to remain valid when the thing it denotes is moved.",
+    "An Internet Protocol (IP) address, by contrast, is tied to location in the topology of the network. In version 4 it is a 32-bit number, written for convenience as four decimal values. Its leading bits, the prefix, identify a network, and the remainder identifies an interface within it. This structure allows a distant router to handle an entire block with a single entry. If addresses were assigned without regard to position, every router would need an entry for every machine. Economy in routing therefore requires that addresses follow topology, with the unwelcome consequence that an organisation that changes its supplier may have to change its addresses.",
+    "The two kinds of identifier impose opposite requirements. Names should be stable, memorable and independent of location. Addresses should be compact, uniform and dependent on location. A translation between them is needed, and it must be fast, since it precedes most communication; widely distributed, since the authority to change names is distributed; and reasonably trustworthy, since a false answer sends the user to the wrong place. The history of the subject is largely the history of attempts to satisfy these requirements at a scale that the original designers had not contemplated.",
+    "Both systems also need uniqueness, and uniqueness cannot be produced by local decision alone. Two organisations acting independently may choose the same name or number. Some common authority must prevent this, even if it does so only by dividing the space and leaving each division to others. That minimal function is the origin of the Internet's most persistent political controversies."
+   ]
+  },
+  {
+   "heading": "The central table and its limits",
+   "blocks": [
+    "From the early 1970s the Network Information Center at SRI in California, directed by Elizabeth Feinler, maintained the registry of names for the ARPANET [4]. The authoritative list was a text file, HOSTS.TXT. An administrator who wished to add or alter an entry notified the centre, and other sites copied the revised file at intervals. For some hundreds of machines, managed by people who largely knew one another, the arrangement was simple and adequate.",
+    "Its cost grew faster than the network. The file becomes longer in proportion to the number of hosts, and it must be sent to each of them. If N is the number of hosts and each copies the file at the same frequency, the traffic involved is proportional to N multiplied by N. The later specification of the Domain Name System states the point directly: the bandwidth consumed in distributing a new version was \"proportional to the square of the number of hosts in the network\" [1]. An increase from 200 to 2,000 hosts would have multiplied it by a hundred. Even distribution through intermediate sites left a heavy load on the centre [1].",
+    "The change in the kind of host was as important as the change in number. Networks of time-shared machines were being replaced by local networks of workstations [1]. Organisations with many small computers wished to add and rename them without waiting for a central office, and the applications that used the network were becoming more elaborate and needed a general-purpose name service [1]. In 1983 Mockapetris described the size of the table, and particularly the frequency of its updates, as \"near the limit of manageability\" [2].",
+    "The table also embodied an assumption about authority. A single list requires a single editor, who must resolve every conflict over names. Feinler's organisation performed the task successfully, but the policy questions were becoming unsuited to a technical office. The replacement was therefore a constitutional change as well as a technical one. It did not merely distribute copies of the list; it distributed the right to write it."
+   ]
+  },
+  {
+   "heading": "The design of the Domain Name System",
+   "blocks": [
+    "The Domain Name System (DNS) arranges names as a tree. Each node has a label of at most 63 octets, and a complete name is the sequence of labels from the node to the root, limited to 255 octets in all [1]. The tree is divided into zones. A zone is a connected part of the tree for which one organisation holds authoritative data, and it can delegate any subtree to another organisation by publishing records that name the servers responsible [1]. Delegation is recursive. The operator of a top-level domain need not know, and has no means of controlling, the names that a delegated organisation creates beneath its own.",
+    "Two kinds of program cooperate. Name servers hold authoritative data and answer questions about it. Resolvers act for users, following referrals from the root downwards until an authoritative answer is obtained [1]. In normal use a computer sends its question to a shared recursive resolver operated by an Internet provider, an employer or a public service, and that resolver performs the search. At least two servers are required for each zone [1]. A lookup for a name with three labels can involve questions to a root server, a top-level server and the organisation's own server, but it rarely does, for reasons considered below.",
+    "The data are not limited to addresses. Records have types, including A for a version 4 address, AAAA for version 6, MX for a mail exchanger, NS for a name server and CNAME for an alias [4]. This generality proved valuable. The system could support services that did not exist in 1983, including those that select a nearby server for each user or publish the policies of a mail domain. It also created a temptation to use DNS as a universal distributed database, for which its loose consistency is not always suitable.",
+    "That looseness was a considered choice. The specification states that access to information \"is more critical than instantaneous updates\" [1]. Changes spread gradually, and for a time different users may receive different answers. The alternative, requiring all copies to agree before a change takes effect, would have made the service unavailable whenever part of the network was unreachable. The designers thus anticipated a trade-off later discussed at length in the theory of distributed systems, and decided it in favour of availability.",
+    "The initial set of top-level domains was announced in RFC 920 of October 1984, by Jon Postel and Joyce Reynolds. It provided for government, education, commerce, the military and other organisations, for a temporary domain covering existing ARPANET hosts, and for countries under the two-letter codes of the International Organization for Standardization [3]. The adoption of an external list for countries was prudent, because it relieved the network's administrators of deciding what is a country. Guidelines indicated that top-level domains should be expected to contain more than 500 hosts and second-level domains more than 50, the latter being described as \"very soft\" [3]. These figures reveal how modest expectations were. The authors envisaged names for substantial institutions, not for products, slogans or individuals."
+   ]
+  },
+  {
+   "heading": "Caching, lifetime and load",
+   "blocks": [
+    "Without caching, each use of a name would require a journey from the root, and the root would be overwhelmed. Every DNS record therefore carries a time to live, a 32-bit number of seconds for which a resolver may keep the answer and reuse it [1]. The operator of the zone selects the value, and in doing so chooses between promptness of change and economy of traffic. A simple model shows how strongly the choice matters.",
+    {
+     "eq": "h = λT / (1 + λT)",
+     "where": "h is the fraction of queries answered from the cache, λ the average rate at which users of one resolver ask for the name, and T the time to live; queries are assumed to arrive at random"
+    },
+    "The formula follows from considering one cycle. A query that finds no cached copy causes a request to the authoritative server; during the following interval T, an average of λT further queries are answered locally; then the copy expires. Suppose that the users of a resolver request a name ten times an hour. With a lifetime of one hour, λT is 10 and about 91 per cent of queries are answered from the cache. With a lifetime of one minute, λT is one-sixth and the proportion falls to about 14 per cent. For a name requested once a second, a lifetime of one hour yields more than 99.9 per cent.",
+    "The last case explains the ability of the root to serve the world. The addresses of the servers for major top-level domains are needed constantly and change rarely, and so nearly every resolver has them already. The load on the highest levels of the tree grows with the number of resolvers and with the number of mistaken names, far more than with the number of successful lookups by users. The structure thus achieves the reverse of the old table: the parts consulted by everyone are those that need to be consulted least often.",
+    "Caching has a price. An operator planning to move a service must first reduce the lifetime, wait until older copies have expired, make the change, and then restore the longer value. An error published with a long lifetime cannot be recalled, because no central list exists of those who have copied it. The 1983 document acknowledged that caching is \"a potential source of incorrect results\" [2]. Many failures of large services have this character: the fault is corrected in minutes, but its effects persist until the copies expire.",
+    "There are thirteen root server identities, a limit associated with the original restriction of answers carried by the User Datagram Protocol to 512 octets [4]. This does not mean thirteen machines. Through anycast, a technique in which the same address is announced from many places and routing delivers each query to a nearby instance, the identities are served by a much larger number of installations around the world [4]. The arrangement improves speed and makes the root considerably more resistant to failure and to deliberate overload."
+   ]
+  },
+  {
+   "heading": "Forgery and the cost of authenticity",
+   "blocks": [
+    "DNS was designed for a cooperative environment. In its original form a resolver that sends a question accepts the first reply that appears to correspond to it. Correspondence depends on the question, the address and port, and a 16-bit identifier [5]. Anyone able to supply a false reply with the correct values before the genuine one arrives can cause the resolver to store it and to distribute it to all its users until it expires. This is known as cache poisoning. Steve Bellovin had described serious weaknesses by 1990 [6].",
+    "The degree of exposure can be estimated. RFC 5452, published in January 2009, gives an expression for the probability that a flood of forged replies succeeds during a single opportunity [5].",
+    {
+     "eq": "P = D·R·W / (N·S·I);  P(total) = 1 − (1 − P)^k",
+     "where": "D is the number of identical outstanding questions, R the forged packets per second, W the duration of the opportunity in seconds, N the number of authoritative servers, S the number of source ports in use, I the number of identifiers (65,536) and k the number of opportunities"
+    },
+    "Take the document's representative values: 7,000 packets per second, an opportunity of 0.1 seconds, 2.5 servers on average and a single fixed port. Then P is 700/(2.5 × 65,536), or 0.0043. If the record has a lifetime of one hour, there are 24 opportunities in a day, and the cumulative probability is about 10 per cent; after a week it is about 50 per cent [5]. If the resolver instead chooses its port at random from about 64,000, each opportunity becomes 64,000 times less promising. The recommendation that resolvers must vary their ports unpredictably [5] therefore obtained a large improvement without any change to the protocol. It did not, however, provide proof.",
+    "Proof requires signatures. The DNS Security Extensions (DNSSEC) attach a digital signature to each set of records, and a parent zone publishes a digest of its child's key, so that trust can be followed from a single key at the root [6]. An early version of 1999 was abandoned as impractical for large zones, a revised one was standardised in 2005, and the root was signed on 15 July 2010 [6]. Adoption has been uneven. According to figures reported in 2026, only about 4 per cent of names directly under .com were signed, whereas several national domains exceeded half [6].",
+    "The reasons are mainly economic. The owner of a name bears the cost and risk of signing: keys must be replaced, signatures renewed, and an error can make the name unreachable for all who check. The benefit is received by users, and only if their resolvers verify signatures. Encryption of web traffic already protects many users against an impostor's server. Critics, among them the network researcher Geoff Huston, have accordingly questioned whether deployment is worth pursuing [6]. Supporters reply that it is the only general means of authenticating the data themselves, whatever path they have taken. National differences suggest that incentives offered by registries have influenced adoption at least as much as technical argument.",
+    "Confidentiality is a separate matter. DNSSEC signs answers but does not conceal questions [6]. Standards for carrying queries over encrypted connections were introduced in 2016 and 2018 [4]. They prevent observation on the path, but may transfer knowledge of users' queries from many local providers to a few large resolver operators, and they can defeat filtering by employers, parents and states. Whether this is regarded as protection or as evasion depends on whose control is thought legitimate."
+   ]
+  },
+  {
+   "heading": "The scarcity of 32-bit addresses",
+   "blocks": [
+    "A 32-bit field can represent 4,294,967,296 values. The number is smaller than the present human population, but arithmetic exhaustion was not the first difficulty. The immediate problem was the shape of the allocations. From 1981 addresses were issued in three sizes, called classes. An organisation needing 2,000 addresses could not use a class C block, which has room for 254 machines, and so would receive a class B block of 65,536, leaving about 97 per cent unused. By 1991 the supply of class B blocks and the growth of routing tables were both causing alarm [7].",
+    {
+     "table": {
+      "caption": "Block sizes under classful and classless allocation, with the efficiency of each choice for an organisation needing 2,000 addresses [7]",
+      "head": [
+       "Choice",
+       "Addresses in block",
+       "Routes required",
+       "Share used by 2,000 hosts"
+      ],
+      "rows": [
+       [
+        "One class B (/16)",
+        "65,536",
+        "1",
+        "3.1%"
+       ],
+       [
+        "Eight class C (/24)",
+        "2,048",
+        "8",
+        "97.7%"
+       ],
+       [
+        "One classless /21",
+        "2,048",
+        "1",
+        "97.7%"
+       ],
+       [
+        "One class A (/8), for comparison",
+        "16,777,216",
+        "1",
+        "0.01%"
+       ]
+      ]
+     }
+    },
+    "Classless Inter-Domain Routing (CIDR), specified in September 1993, removed the fixed boundaries [7]. A prefix may be of any length, written after a stroke, so that a block marked /21 has 21 fixed bits and 2 to the power 11, or 2,048, addresses. A provider can receive one large block, divide it among customers, and announce only the whole to the rest of the world. Routers select the longest matching prefix, so a customer with special arrangements can still be announced separately. The method treated both problems at once, but aggregation works only when customers accept addresses from their provider's block. Organisations connected to two providers generally need their own entry, and the growth of such connections later caused the table to expand rapidly again [7].",
+    "Aggregation can be followed in a small example. Suppose that a provider holds a /13 block, which contains 2 to the power 19, or 524,288, addresses. It can assign 256 customers a /21 each and still appear to the rest of the world as one route instead of 256. If one of these customers moves to a competitor and keeps its addresses, the competitor must announce the /21 separately. Distant routers then hold both entries, and the longer prefix prevails, so that traffic for the departed customer goes to the new provider while the remaining 255 continue to be covered by the original route [7]. Portability for one organisation is thus paid for by every router in the core. No charge is made for this use of other parties' memory, which is why economists would describe the growth of the table as an external cost.",
+    "Translation provided a second reprieve. A network address translator lets many machines with private addresses share one public address by rewriting the source address and port of outgoing packets and recording the correspondence so that replies can be returned [9]. It was presented in 1994 as a short-term solution [9]. Since the port field has 16 bits, one public address can support at most about 65,000 simultaneous mappings for a given protocol. If a household used 500 at busy moments, one address could serve about 130 households. Providers have applied the technique to whole groups of subscribers.",
+    "The costs are less visible than the savings. A machine behind a translator cannot be reached unless it speaks first; the translator holds information about each connection, contrary to the design in which such information belongs only to the ends; and responsibility for an action cannot be assigned from an address alone. Many users have come to regard the blocking of unsolicited traffic as a security feature. It is a side effect, and the same protection can be provided by a firewall without altering addresses.",
+    "The central pool was exhausted at the beginning of 2011, when the last ordinary blocks were allocated and the final five were divided equally among the regional registries [8]. The registries reached their own limits at different times, as the table shows. Scarcity produced a market. In 2011 Microsoft bought 666,624 addresses from the bankrupt company Nortel for 7.5 million dollars, or about 11 dollars each [8]. A resource originally given without charge to those who asked had acquired a price, and organisations with large early allocations found that they held a valuable asset.",
+    {
+     "table": {
+      "caption": "Stages in the exhaustion of version 4 addresses (criteria differ between registries, so the dates are not strictly comparable) [8]",
+      "head": [
+       "Body",
+       "Region",
+       "Date",
+       "Event"
+      ],
+      "rows": [
+       [
+        "IANA",
+        "World",
+        "3 Feb 2011",
+        "Final five /8 blocks distributed"
+       ],
+       [
+        "APNIC",
+        "Asia and the Pacific",
+        "15 Apr 2011",
+        "Restricted to last /8 block"
+       ],
+       [
+        "RIPE NCC",
+        "Europe, Middle East, Central Asia",
+        "14 Sep 2012; 25 Nov 2019",
+        "Last /8 begun; final allocation announced"
+       ],
+       [
+        "LACNIC",
+        "Latin America, Caribbean",
+        "10 Jun 2014; 21 Aug 2020",
+        "Pool reached restricted stage; final allocation announced"
+       ],
+       [
+        "ARIN",
+        "North America",
+        "24 Sep 2015",
+        "Free pool exhausted"
+       ],
+       [
+        "AFRINIC",
+        "Africa",
+        "2017; 13 Jan 2020",
+        "Last /8 begun; second restricted phase"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "heading": "Version 6 and the economics of transition",
+   "blocks": [
+    "IP version 6 was first specified in December 1995 and became a full Internet Standard in July 2017 [10]. Its addresses have 128 bits, giving about 3.4 × 10^38 values, which is 2 to the power 96, or about 7.9 × 10^28, times the number in version 4. The size is intended less to number every object than to make allocation easy. An ordinary local network receives 64 bits for its hosts, so that no administrator needs to calculate how many machines may be added and a computer can select its own address [10].",
+    "The header was simplified although it is longer, 40 octets instead of 20. The checksum was removed, so routers no longer have to recalculate it, and routers never divide packets; a sender must discover the permitted size or remain within the guaranteed minimum of 1,280 octets [10]. These are lessons from experience with version 4. The designers did not provide direct compatibility. A machine with only the new protocol cannot converse with one that has only the old without some form of translation [10].",
+    "That omission governs the economics. An organisation that adopts version 6 cannot at first abandon version 4, because many correspondents have only the latter. It must operate both, at additional cost, and gains little until others have done the same. This is a classic coordination problem, and it differs from the change of 1983 in that no sponsor can set a date. Translation and the purchase of addresses offer alternatives whose cost falls on individual firms gradually. The rational course for many has been delay.",
+    "Progress has nevertheless been substantial. Measurements by Google indicated that about half its users reached it by version 6 in June 2026, with more than 70 per cent in India, France and Germany [10]. Growth has been strongest where a few operators controlled both the network and the equipment and faced a genuine shortage. The estimate describes access to one company's services, and other measurements, such as the share of traffic at exchange points or the number of websites, give different results. It is therefore accurate to say that adoption is large and increasing, and inaccurate to give a single percentage for the Internet as a whole."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: who governs the root?",
+   "blocks": [
+    "For almost three decades many of the coordinating tasks were performed by one person. Jon Postel edited the Request for Comments series from 1969 and administered the assignment of numbers and top-level names at the University of Southern California, under a function that became known as the Internet Assigned Numbers Authority (IANA) [11, 12]. He called it a \"side task\" to his research when addressing Congress in 1997 [11]. His authority rested on competence, on the confidence of colleagues and on government contracts, in proportions that were never made explicit because there had been little need.",
+    "The commercial value of names made the ambiguity untenable. On 28 January 1998 Postel asked the operators of eight of the twelve organisations running root servers to take their data from his own machine instead of from the one operated by the contractor Network Solutions. They complied. Users noticed nothing, but officials in Washington regarded it as a challenge, and he ended what he described as a test [12]. Interpretations differ. Some see a legitimate rehearsal of a technical procedure, some a demonstration that authority lay with the engineering community, and some a serious error of judgement. The facts support a limited conclusion: the root was authoritative because its operators agreed to treat it so.",
+    "Two days later the United States government issued a proposal for a private, non-profit body, and the Internet Corporation for Assigned Names and Numbers (ICANN) was incorporated in California on 30 September 1998 [11]. Postel died on 16 October [12]. The government retained a contractual role until 1 October 2016 [11]. To critics abroad, that role gave one state an improper power over a global resource. Defenders replied that it had seldom been exercised and protected the system against capture by others. After 2016 the principal question became whether a private corporation, accountable to a community that is difficult to define, is sufficiently answerable to anyone.",
+    "The enlargement of the top level shows the difficulty. From 2012 ICANN accepted applications for new top-level domains at an initial fee of 185,000 dollars [11]. Advocates argued that scarcity at the top was artificial and favoured established holders. Associations of trademark owners objected that they would be compelled to register defensively in many new domains [11]. Disputes over geographical and religious terms, among them the seven-year contest over .amazon, showed that a decision about character strings can require judgements about sovereignty and culture [11]. These are matters for which engineering provides no answer.",
+    "Scholars disagree about how much power control of the root confers. It does not include control of routes, of the content of sites, or of names beneath a delegated domain. An authority that misused it could be bypassed, since resolver operators choose which root to consult. The option is costly, however, because a divided root would destroy the uniqueness that gives names their value. The centre is therefore constrained by the possibility of departure and protected by its expense. A sound assessment avoids two exaggerations: that ICANN governs the Internet, and that it performs merely clerical work.",
+    "The two identifier systems offer a consistent lesson. Each scaled because it delegated nearly everything. Each retained a small common element, a root zone or a pool of numbers, which could not be delegated without losing uniqueness. Engineering reduced the demands on that element through caching and aggregation, but could not eliminate it. By the middle of the 1980s, when the first of these arrangements were in place, the number of hosts was still small and their users mostly academic or military. The institutions that later had to manage a commercial network were built on foundations laid for a research community, and much of the subsequent controversy arose from the difference."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Prefix",
+   "def": "The leading bits of an IP address that identify a network or block, whose length is commonly written after a stroke, as in /21."
+  },
+  {
+   "term": "Zone",
+   "def": "A connected portion of the domain name tree for which a particular set of servers holds authoritative data."
+  },
+  {
+   "term": "Delegation",
+   "def": "The transfer of responsibility for a subtree of names by publishing records that identify the servers in charge of it."
+  },
+  {
+   "term": "Recursive resolver",
+   "def": "A server that obtains a DNS answer on behalf of users by following referrals, and caches the result."
+  },
+  {
+   "term": "Time to live (DNS)",
+   "def": "The period, in seconds, for which a cached DNS record may be reused before it must be obtained again."
+  },
+  {
+   "term": "Anycast",
+   "def": "The announcement of one address from several locations so that routing carries each packet to a nearby instance."
+  },
+  {
+   "term": "CIDR",
+   "def": "Classless Inter-Domain Routing, the allocation and routing of address blocks with prefixes of any length."
+  },
+  {
+   "term": "Network address translation",
+   "def": "The rewriting of addresses and ports by an intermediate device so that many machines can share one public address."
+  },
+  {
+   "term": "DNSSEC",
+   "def": "Extensions that add digital signatures to DNS data so that a resolver can verify its origin and integrity."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why did the traffic caused by HOSTS.TXT grow with the square of the number of hosts?",
+   "a": "The file grew with the number of hosts and had to be copied to each of them",
+   "wrong": [
+    "Each host sent a message to every other host daily",
+    "The file was encrypted separately for each pair of hosts",
+    "Each new host doubled the length of every name"
+   ],
+   "why": "File length proportional to N, multiplied by N recipients, gives a total proportional to N squared."
+  },
+  {
+   "q": "A resolver's users request a name 10 times an hour and its lifetime is one hour. About what share is served from the cache?",
+   "a": "91 per cent",
+   "wrong": [
+    "10 per cent",
+    "50 per cent",
+    "99.9 per cent"
+   ],
+   "why": "With λT = 10, the model gives 10/11, or about 0.91."
+  },
+  {
+   "q": "What was the main advantage of one /21 block over eight class C blocks?",
+   "a": "It needs one routing entry instead of eight for the same number of addresses",
+   "wrong": [
+    "It contains eight times as many addresses",
+    "It can be used without an assigned network number",
+    "It allows version 4 hosts to reach version 6 hosts"
+   ],
+   "why": "Both provide 2,048 addresses, but the classless block is announced as a single prefix."
+  },
+  {
+   "q": "What does DNSSEC provide?",
+   "a": "Evidence that DNS data came from the zone's owner and was not altered",
+   "wrong": [
+    "Concealment of the names a user looks up",
+    "Protection of name servers against heavy traffic",
+    "Automatic translation between version 4 and version 6"
+   ],
+   "why": "DNSSEC signs records; it neither encrypts queries nor guarantees availability."
+  }
+ ],
+ "discussion": [
+  "Could a global name system operate without any single root, and what properties would have to be given up?",
+  "Was network address translation a necessary bridge to version 6 or the principal reason for its delay?",
+  "To whom should an organisation such as ICANN be accountable, and by what practical means?"
+ ],
+ "sources": [
+  {
+   "title": "RFC 1034: Domain Names, Concepts and Facilities (Mockapetris, 1987)",
+   "publisher": "RFC Editor",
+   "url": "https://www.rfc-editor.org/rfc/rfc1034.txt"
+  },
+  {
+   "title": "RFC 882: Domain Names, Concepts and Facilities (Mockapetris, 1983)",
+   "publisher": "RFC Editor",
+   "url": "https://www.rfc-editor.org/rfc/rfc882.txt"
+  },
+  {
+   "title": "RFC 920: Domain Requirements (Postel and Reynolds, 1984)",
+   "publisher": "RFC Editor",
+   "url": "https://www.rfc-editor.org/rfc/rfc920.txt"
+  },
+  {
+   "title": "Domain Name System",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Domain_Name_System"
+  },
+  {
+   "title": "RFC 5452: Measures for Making DNS More Resilient against Forged Answers (2009)",
+   "publisher": "RFC Editor",
+   "url": "https://www.rfc-editor.org/rfc/rfc5452.txt"
+  },
+  {
+   "title": "Domain Name System Security Extensions",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Domain_Name_System_Security_Extensions"
+  },
+  {
+   "title": "RFC 4632: Classless Inter-domain Routing (2006)",
+   "publisher": "RFC Editor",
+   "url": "https://www.rfc-editor.org/rfc/rfc4632.txt"
+  },
+  {
+   "title": "IPv4 address exhaustion",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/IPv4_address_exhaustion"
+  },
+  {
+   "title": "Network address translation",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Network_address_translation"
+  },
+  {
+   "title": "IPv6",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/IPv6"
+  },
+  {
+   "title": "ICANN",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/ICANN"
+  },
+  {
+   "title": "Jon Postel",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jon_Postel"
+  }
+ ]
+}

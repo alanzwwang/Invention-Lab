@@ -1,0 +1,368 @@
+{
+ "n": 6,
+ "title": "Internetworking: The Design, Division and Deployment of TCP/IP",
+ "when": "1973 – 1983",
+ "abstract": "This chapter examines how a protocol for joining dissimilar packet networks was conceived in 1973, published in 1974, divided into two layers in 1977 and 1978, and imposed on the ARPANET at the start of 1983. Its central question is why a design that promised so little, namely the best-effort carriage of independent packets, proved more extensible than designs that promised reliable circuits. The chapter reads the original paper by Vinton Cerf and Robert Kahn closely, separating what it settled, such as gateways, byte sequence numbers and destination reassembly, from what was later changed, such as its 24-bit address and its single undivided program. It calculates the effect of delay on window size and of loss on file transfer, assesses the end-to-end argument in its authors' own cautious form, follows the transition plan of 1981, and considers disputes about credit, European influence and the reasons for the defeat of rival standards.",
+ "sections": [
+  {
+   "heading": "The problem of dissimilar networks",
+   "blocks": [
+    "Robert Kahn moved from the contractor BBN to the Advanced Research Projects Agency (ARPA) in 1972, and there faced a problem that the ARPANET had not been designed to solve. The agency was supporting packet switching over mobile ground radio and over satellites as well as over leased telephone lines [2]. The three media had little in common. Radio links lose packets in bursts as terrain intervenes; satellite links are fairly steady but impose a long delay; leased lines are predictable. The ARPANET's own host protocol, the Network Control Program (NCP), assumed the services of the ARPANET itself, including its dependable delivery, and could not serve hosts reached through other networks [2, 6].",
+    "There were several conceivable remedies. One was uniformity: require each new network to imitate the ARPANET. A second was translation: place at each boundary a machine that converts one network's host protocol into another's. A third was to define a new protocol, common to all hosts, that would ride over every network while asking almost nothing of any. Kahn's approach, which he called open-architecture networking, was the third. The Internet Society's history, written by participants, summarises its ground rules: each network must stand on its own and need no internal change; communication is on a best-effort basis, with retransmission from the source; networks are joined by simple devices that retain no information about individual flows; and there is no global operational control [2].",
+    "Vinton Cerf, then at Stanford University, had helped to design NCP and had experience of the interface between protocols and operating systems. Kahn sought his collaboration in the spring of 1973 [2]. Their first version circulated in September 1973 at a meeting of the International Network Working Group at the University of Sussex, and a refined paper appeared in May 1974 in the IEEE Transactions on Communications [1, 2]. The setting matters. The working group included Louis Pouzin of CYCLADES and British researchers from the National Physical Laboratory, so that the design was discussed from the start among people who had built networks on different principles.",
+    "The authors rejected translation explicitly. Because host protocols are complex and unlike one another, conversion at the boundary would be undesirable even if it were always possible, and requiring every host to implement every protocol was, in their word, \"unacceptable\" [1]. The underlying reasoning is again one of numbers. Pairwise translators increase with the square of the number of networks, and each must be revised when either side changes. A common host protocol moves the burden to the hosts, each of which bears it once. The price is that every participating computer must be reprogrammed, a price that was to be collected in 1982."
+   ]
+  },
+  {
+   "heading": "What the 1974 paper specified",
+   "blocks": [
+    "The paper gives the name gateway to the interface between networks and argues that it should be \"as simple and reliable as possible\" and concerned mainly with passing data between networks that use different switching strategies [1]. A gateway looks to each attached network like an ordinary host. It receives a packet, removes the local wrapping, reads a standard internetwork header, chooses the next network from the destination address, and wraps the packet again in the form required there [1]. The device is now called a router. The important property is that the internal affairs of a network are invisible to its neighbours.",
+    "Packet size was the first practical obstacle. If every network accepts a different maximum, either all must be restricted to the smallest or packets must sometimes be cut. The authors refused to fix a universal maximum, on the ground that it would tie all networks to present technology and would require general agreement to change [1]. A gateway could therefore divide a packet, a process called fragmentation. They also ruled that the pieces should be reassembled only at the destination host, because reassembly in gateways would create buffering problems and possible deadlocks, force all fragments through the same gateway, and add delay [1].",
+    "Sequencing followed from the same decision. Numbering packets is unsatisfactory if packets can be divided in transit, so the paper numbers bytes. Each packet carries the position of its first byte in a continuous stream and a count of the bytes it holds [1]. The example given is instructive: a 600-byte packet may be split into two pieces of 300 on its first journey and three of 200 on its retransmission by another path, yet the receiver suffers no confusion, since each byte has its own number [1]. Byte numbering remains in use.",
+    "Recovery relies on time and positive acknowledgement. A sender keeps a copy of what it has transmitted and sends it again if no acknowledgement arrives within an unspecified interval. The acknowledgement states the next byte expected and thereby confirms all earlier ones. A window limits how many bytes may be outstanding, and the receiver may vary it to protect its own storage [1]. The paper credits this approach to practice in CYCLADES as well as to one mode of connection to the ARPANET [1]. Finally, each process within a host is identified by a 16-bit port number, so that many conversations can share one network address [1].",
+    "The paper was a proposal, not a finished standard. It ends by calling for a detailed specification and for experiments to discover such basic matters as how often packets arrive out of order and what the retransmission interval should be [1]. The specification, RFC 675, was written in December 1974 [9]. Several of the numbers in the paper were expressly tentative, and one of them proved seriously mistaken, as the comparison below shows.",
+    {
+     "table": {
+      "caption": "The 1974 proposal compared with the standards of 1981 [1, 5, 8]",
+      "head": [
+       "Feature",
+       "Cerf and Kahn, May 1974",
+       "IPv4 and TCP, 1981"
+      ],
+      "rows": [
+       [
+        "Program structure",
+        "One Transmission Control Program",
+        "Separate IP (hop by hop) and TCP (end to end)"
+       ],
+       [
+        "Network number",
+        "8 bits, at most 256 networks",
+        "7, 14 or 21 bits, according to address class"
+       ],
+       [
+        "Host part of address",
+        "16 bits",
+        "24, 16 or 8 bits, according to address class"
+       ],
+       [
+        "Total address length",
+        "24 bits",
+        "32 bits"
+       ],
+       [
+        "Port number",
+        "16 bits",
+        "16 bits"
+       ],
+       [
+        "Unit of sequence",
+        "Byte",
+        "Byte (octet)"
+       ],
+       [
+        "Fragmentation",
+        "By gateways, reassembly at destination",
+        "By gateways, reassembly at destination"
+       ],
+       [
+        "Service without retransmission",
+        "Not separately provided",
+        "Available directly over IP, for example by UDP"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "heading": "Delay, windows and the capacity of long paths",
+   "blocks": [
+    "The window was introduced to detect duplicates and to protect receivers, but it also determines performance. A sender that may have only W bits outstanding must stop when it has sent them and wait for an acknowledgement, which cannot arrive in less than one round-trip time. The throughput is therefore limited to one window per round trip, whatever the speed of the line. To keep a line of capacity C continuously occupied, the window must be at least equal to the capacity multiplied by the round-trip time, a quantity known as the bandwidth-delay product.",
+    {
+     "eq": "throughput ≤ min(C, W/RTT);  W(full use) = C × RTT",
+     "where": "C is the capacity in bits per second, W the window in bits and RTT the round-trip time in seconds"
+    },
+    "Satellite links show the consequence. A geostationary satellite is about 35,800 km above the equator, so a signal travels at least 71,600 km from one ground station to another. At 300,000 km per second this takes about 0.24 seconds, and a message with its acknowledgement needs about 0.48 seconds. Consider, as an illustration rather than a historical measurement, a channel of 64 kilobits per second and packets of 1,000 bits. Transmission of one packet takes 0.016 seconds. A protocol that waits for each acknowledgement sends 1,000 bits in about 0.5 seconds, or some 2,000 bits per second, about 3 per cent of capacity. Full use requires about 64,000 × 0.48 = 31,000 bits outstanding, roughly 31 packets.",
+    "A protocol suitable for both local cables and satellites thus could not have a fixed small window. By making the window a quantity advertised by the receiver, the design allowed it to range over several orders of magnitude [1]. It did not solve a related problem. The receiver can state how much storage it has, but nobody states how much traffic the intervening gateways can bear. Best-effort gateways discard packets when their queues are full, and senders that respond by immediate retransmission make matters worse. The original paper contains flow control between the ends, in the strict sense, but no adequate control of congestion within the network. That omission became evident only as the system grew.",
+    "Fragmentation also has a numerical cost. A packet divided into k pieces is lost if any piece is lost. If each piece is lost independently with probability p, the whole is lost with probability 1 − (1 − p)^k, which for small p is nearly k × p. With a one per cent loss rate and four fragments, about 3.9 per cent of packets fail, and the entire packet must then be sent again. Later practice has accordingly preferred that senders discover an acceptable size in advance. The 1974 mechanism is best understood as a guarantee that dissimilar networks can be joined at all, rather than as an efficient routine operation."
+   ]
+  },
+  {
+   "heading": "The end-to-end argument",
+   "blocks": [
+    "The principle most often associated with TCP/IP was formulated after the main design decisions. Jerome Saltzer, David Reed and David Clark of MIT presented it at a conference in 1981 and published the standard version in November 1984 [3]. Their argument is that certain functions can be performed completely and correctly \"only with the knowledge and help of the application standing at the end points of the communication system\" [3]. A network may provide a partial version of such a function to improve performance, but it cannot relieve the ends of responsibility.",
+    "Their main case is the careful transfer of a file. Data may be damaged on the disk, in the memory of either computer, by faulty software, by the network, or by a crash midway. A network that guarantees perfect transmission removes only one of these threats. The application must still compare a checksum of the file as finally stored with that of the original, and if it does so it will also detect any error the network has made [3]. The authors report a real case at MIT, in which each link between gateways was protected by a checksum but a defective gateway exchanged pairs of bytes in its own memory, about once in a million bytes. Programmers had assumed that the network was reliable, and operating-system source files were gradually corrupted [3].",
+    "The argument is more moderate than its reputation. The authors state that it \"would be too simplistic\" to exclude the lower levels from a part in reliability, and offer a quantitative reason [3]. Suppose that one packet in a hundred is lost and that a file is checked only as a whole. The probability that all n packets arrive is 0.99 to the power n. For a file of 100 packets it is about 0.37, so the whole file must be sent about 2.7 times on average; for 1,000 packets it is about 0.00004, and transfer becomes practically impossible. If each packet is checked and repeated individually, the average cost is only 1/0.99, or about one per cent more than the minimum, whatever the length of the file.",
+    {
+     "eq": "N(whole file) = 1/(1 − p)^n;  N(per packet) = 1/(1 − p)",
+     "where": "N is the average number of times each packet is sent, p the probability that a packet is lost and n the number of packets in the file"
+    },
+    "The correct conclusion is that the placement of partial reliability is an engineering trade-off, whereas the final check is a logical necessity. The authors also show that the requirement varies with the application. In a live conversation, repair by retransmission causes delays worse than the damage, and a listener can ask a speaker to repeat a phrase; in a recorded voice message the priorities are reversed [3]. A network that enforces perfect delivery imposes its cost on applications that do not want it. This observation, reached in practice by those who experimented with packet voice, contributed directly to the division of TCP.",
+    "The principle has also been used as a political argument, to support the freedom of users to introduce applications without a network operator's permission. That consequence is real, but it is not the subject of the 1984 paper, which is about correctness and cost. Distinguishing the two uses is helpful in judging modern practices. A firewall may be objectionable, or desirable, for reasons on which the original argument is silent."
+   ]
+  },
+  {
+   "heading": "Division into two protocols",
+   "blocks": [
+    "ARPA contracted three groups to implement the design: Cerf's at Stanford, one at BBN that included Ray Tomlinson, and Peter Kirstein's at University College London [2]. Independent implementation was a deliberate test of the specification. If three teams working from one text produce programs that cannot converse, the text is defective. Within about a year the versions could interoperate [2]. Tests between two networks followed from 1975 [8].",
+    "Experience exposed a flaw in the structure. The single program combined two tasks: conveying packets from network to network, which every gateway must perform, and managing a reliable stream, which concerns only the two ends. Jon Postel put the criticism in a memorandum of 15 August 1977. The designers, he wrote, were \"screwing up\" by \"violating the principle of layering\", because TCP was being used both as a host protocol and as a packaging and routing protocol for the internetwork [4]. He proposed a separate protocol for the hop-by-hop task, with a defined interface between the two [4]. In version 4, drafted in 1978, the division was made [8, 9].",
+    "The reasons were practical. Gateways no longer had to interpret the fields of a transport protocol that they did not need. Applications that preferred promptness to completeness could reach the packet service directly, by way of the User Datagram Protocol, which adds little more than ports and a checksum [2]. And transport could be modified in the hosts without altering any gateway. The last point has proved the most valuable, because hosts are replaced or updated much more easily than the shared equipment between them.",
+    "The published standard of September 1981, RFC 791, is notable for its modest claims. It says plainly that the Internet Protocol \"does not provide a reliable communication facility\" [5]. There are no acknowledgements and no retransmissions. Only the header is protected by a checksum, which must be recalculated at every gateway because a time-to-live field is reduced there, so that a packet caught in a loop is eventually destroyed [5]. Every network must be able to pass a datagram of 68 octets without further division, and every destination must be able to accept one of 576 octets, whole or in fragments [5]. These minimal obligations define what it means for a network to belong to the Internet.",
+    "The division had a cost that is easily overlooked. Each packet now carries two headers, and with 20 octets each for IP and TCP a message of a single typed character travels in a packet of 41 octets, an efficiency of about 2.4 per cent. A single specialised program could have done better. The designers judged that line capacity would become cheaper while incompatibility would remain expensive, and they accepted a fixed overhead in exchange for independence between the parts. For bulk transfer the same 40 octets are a small fraction of each packet, so the penalty falls mainly on interactive traffic.",
+    "The document also advises that an implementation should be \"conservative in its sending behavior, and liberal in its receiving behavior\" [5]. This maxim helped programs written by different hands to work together during a period of incomplete specifications. It has been questioned since, because tolerance of malformed input allows errors to become established and may conceal weaknesses. It should be read as a rule suited to a small cooperative community rather than as a timeless law."
+   ]
+  },
+  {
+   "heading": "The three-network demonstration of November 1977",
+   "blocks": [
+    "The most cited experiment took place on 22 November 1977. Messages from a van belonging to SRI, moving on roads around San Francisco Bay, travelled by packet radio to a gateway, over the ARPANET across the United States and to Europe, by satellite back across the Atlantic, and again over the ARPANET to the Information Sciences Institute of the University of Southern California in Los Angeles [7, 11]. The purpose of this very indirect route between two Californian points was to include all three kinds of network in one path.",
+    "An earlier test in August 1976 had connected two networks. A team from the packet radio project sent its weekly report from a terminal at Rossotti's, a beer garden in the Bay Area, by radio and then through the ARPANET [7]. The event is well remembered because of its setting, but the step from two networks to three was the more significant technically. With two networks, a gateway can be treated as a special case. With three, traffic must pass through an intermediate network that contains neither the source nor the destination, and that has no reason to know about either.",
+    "The demonstration was also an organisational achievement. More than 35 people at eight institutions took part, and preparation required most of a year [7]. BBN supplied gateways, written by Virginia Strazisar, and server software; Collins Radio built the radios; Linkabit worked on the satellite network; and groups in London and Norway operated the European end [7]. The list is a useful correction to accounts that attribute the Internet to two authors. A design becomes a network only when many parties have implemented it consistently.",
+    "The date should not be mistaken for a sudden birth. The Computer History Museum's own account qualifies its claim with the words \"Sort of\" [7]. Other sources mention joint operation of the same networks earlier that year. The route is described differently in different accounts, and round-trip distances quoted in popular histories depend on how the satellite path is counted. What the evidence securely establishes is that by late 1977 one host protocol had operated over three networks that differed greatly in delay, loss and speed, and that none of these networks had been redesigned for the purpose."
+   ]
+  },
+  {
+   "heading": "Managing the transition, 1981 to 1983",
+   "blocks": [
+    "An experimental protocol becomes infrastructure when the alternatives are withdrawn. The United States Department of Defense adopted TCP/IP as a standard in 1980 and declared it the standard for all military networking in March 1982 [2, 8]. The ARPANET itself still ran on NCP. In November 1981 Postel issued the transition plan, RFC 801. All hosts were to begin implementation by January 1982, and on 1 January 1983 support for NCP was to end [6].",
+    "The plan recognised that a period of coexistence was unavoidable. Selected machines running both protocols would act as relays. A user of an old host could log in to a relay and from there to a new one; files could be moved in two stages; mail would be forwarded between the old and new systems [6]. Postel estimated the pressure on relays by multiplying the number of hosts that knew only NCP by the number that knew only TCP, a rough index which he admitted to be speculative [6]. The projection is a small exercise in transition economics.",
+    {
+     "table": {
+      "caption": "Projected host conversion and relay load index in RFC 801, November 1981 (load index = NCP-only hosts × TCP-only hosts) [6]",
+      "head": [
+       "Date",
+       "All hosts",
+       "Both protocols",
+       "NCP only",
+       "TCP only",
+       "Load index"
+      ],
+      "rows": [
+       [
+        "Jan 1982",
+        "200",
+        "20",
+        "178",
+        "2",
+        "356"
+       ],
+       [
+        "Mar 1982",
+        "210",
+        "40",
+        "158",
+        "12",
+        "1,896"
+       ],
+       [
+        "May 1982",
+        "220",
+        "60",
+        "135",
+        "25",
+        "3,375"
+       ],
+       [
+        "Jul 1982",
+        "225",
+        "95",
+        "90",
+        "40",
+        "3,600"
+       ],
+       [
+        "Sep 1982",
+        "230",
+        "100",
+        "85",
+        "45",
+        "3,825"
+       ],
+       [
+        "Nov 1982",
+        "240",
+        "125",
+        "55",
+        "60",
+        "3,300"
+       ],
+       [
+        "Dec 1982",
+        "245",
+        "155",
+        "20",
+        "70",
+        "1,400"
+       ],
+       [
+        "1 Jan 1983",
+        "250",
+        "0",
+        "0",
+        "250",
+        "0"
+       ]
+      ]
+     }
+    },
+    "The index peaks in the autumn, when the two populations are both substantial, and disappears only with the last conversion. The table also reveals the reason for a fixed date. For an individual site, conversion is costly and brings little benefit while most correspondents can still be reached by the old protocol or through relays. The incentive to delay is strongest precisely when the relays work well. A credible announcement that the old service will cease changes the calculation, because the cost of not converting becomes isolation. Networks with this property are said to have strong network effects, and voluntary migration within them tends to stall.",
+    "The implementation reports attached to the plan show how uneven the preparation was. Versions for several operating systems were still experimental or being tuned at the end of 1981 [6]. Postel warned implementers against shortcuts that he had seen earlier, such as omitting the verification of checksums or the reassembly of fragments [6]. The Internet Society's account describes the actual change of January 1983 as carefully planned and surprisingly smooth, though it is an account by participants in the enterprise [2].",
+    "Two consequences followed in 1983. The military separated its operational traffic into MILNET, leaving the ARPANET for research; 45 hosts remained on the latter immediately after the division [2, 11]. And TCP/IP was distributed with Berkeley's version of the Unix operating system, which was already common in university computer science departments [11]. The first event showed that a network could be divided administratively without being divided functionally. The second transferred the protocol from a community obliged to use it to one that could choose it, at negligible cost."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: credit, influence and the defeat of rivals",
+   "blocks": [
+    "Three controversies recur in the literature. The first concerns credit for the datagram and host responsibility. CYCLADES had demonstrated both before TCP was specified [12]. The 1974 paper cites Pouzin's work, describes its window as similar to that of CYCLADES, and thanks Hubert Zimmermann, Roger Scantlebury, Davies and Pouzin for comments [1]. The debt was therefore acknowledged at the time, and later neglect is a fault of popular narrative rather than of the authors. It is equally clear that the paper went beyond its predecessors in treating the interconnection of independent networks as the primary object of design. A fair statement is that a transatlantic discussion supplied the elements and that Cerf and Kahn produced the synthesis that was built.",
+    "The second concerns a lost opportunity for agreement. In 1975 the International Network Working Group settled on a compromise transport protocol and submitted it to the CCITT, the international body of telephone administrations, which rejected it as untested; Cerf resigned as chairman later that year [9, 10]. The CCITT instead standardised X.25, based on virtual circuits, in 1976 [9]. Some European participants regretted that ARPA then proceeded with its own version instead of adopting the compromise. Whether a common protocol in 1975 would have altered later events is uncertain, since the institutional opposition to datagrams would have remained.",
+    "The third concerns the contest with Open Systems Interconnection (OSI), the programme of the International Organization for Standardization that began in 1977 and published its seven-layer reference model in the early 1980s [10]. OSI had the support of many governments; in 1988 the United States itself required OSI capability in federal purchases, with effect from 1990 [10]. A traditional explanation of its failure contrasts practical engineers with cumbersome committees. The historian Andrew Russell offers a more balanced account. OSI attempted to reconcile the computer and telecommunications industries in an open process, and its openness allowed opponents to delay it and to multiply options. The TCP/IP group was smaller, was funded by one sponsor and was insulated from commercial negotiation [10]. Its protocols were also free to obtain and already running.",
+    "These interpretations carry different lessons. If TCP/IP won because its architecture was superior, the lesson concerns design. If it won because working code was given away while its rival was being drafted, the lesson concerns timing and distribution. If it won because a military sponsor could order a change of protocol on a particular day, the lesson concerns authority, which sits uneasily with the Internet's reputation for decentralisation. The evidence supports a combination: the architecture made growth possible, public funding made the software available, and administrative compulsion created the first substantial population of users.",
+    "The deficiencies of the design are also part of the record. The 1974 authors thought that 256 networks would be \"sufficient for the foreseeable future\", a judgement made before the local-area network became common [1]. By 1981 addresses had been reorganised into three classes [5]. The basic protocols did not authenticate the source of a packet, had no adequate treatment of congestion, and offered no means for an operator to account for traffic, although the 1974 paper had expected accounting at gateways [1]. Such omissions are partly explained by the priorities of the period, in which the joining of unlike networks came before efficiency [2]. What was decided well was the boundary between what must be common to all networks and what may be left to each. Most later repairs have been made on one side or the other of that boundary without moving it."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Gateway (router)",
+   "def": "A device attached to two or more networks that forwards internetwork packets between them on the basis of their destination address."
+  },
+  {
+   "term": "Best-effort delivery",
+   "def": "A service that attempts to deliver each packet but gives no guarantee against loss, duplication, delay or reordering."
+  },
+  {
+   "term": "Fragmentation",
+   "def": "The division of a packet into smaller packets so that it can cross a network with a lower maximum packet size."
+  },
+  {
+   "term": "Window",
+   "def": "The quantity of data that a sender may have transmitted but not yet acknowledged."
+  },
+  {
+   "term": "Bandwidth-delay product",
+   "def": "Capacity multiplied by round-trip time; the amount of data in transit when a path is fully used."
+  },
+  {
+   "term": "End-to-end argument",
+   "def": "The principle that a function requiring the application's knowledge for correctness must be completed at the end points, so lower-level versions serve only to improve performance."
+  },
+  {
+   "term": "Layering",
+   "def": "The organisation of protocols so that each performs a defined task and uses the one beneath through a specified interface."
+  },
+  {
+   "term": "Flag day",
+   "def": "A fixed date on which all participants must change from one incompatible system to another."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why does TCP number bytes instead of packets?",
+   "a": "Packets may be divided differently on different journeys, while byte positions remain valid",
+   "wrong": [
+    "Byte numbers occupy fewer bits than packet numbers",
+    "Gateways use byte numbers to select routes",
+    "Byte numbers prevent packets from being lost"
+   ],
+   "why": "The 1974 paper gives the case of one packet split first in two and later in three; the receiver can place every byte in either case."
+  },
+  {
+   "q": "What limits throughput on a long satellite path when the window is small?",
+   "a": "The sender must wait a round trip after each window of data",
+   "wrong": [
+    "Satellites automatically reduce the line's bit rate",
+    "Each gateway verifies the entire file",
+    "Port numbers are exhausted"
+   ],
+   "why": "At most one window can be delivered per round trip, so throughput cannot exceed W/RTT."
+  },
+  {
+   "q": "What does the end-to-end argument say about reliability measures inside the network?",
+   "a": "They can be justified as performance improvements but cannot replace the final check",
+   "wrong": [
+    "They are always useless and should be removed",
+    "They make checks by the application unnecessary",
+    "They are needed only for live speech"
+   ],
+   "why": "Saltzer, Reed and Clark treat internal measures as a trade-off based on performance, not as a requirement for correctness."
+  },
+  {
+   "q": "Why was TCP divided into TCP and IP?",
+   "a": "Hop-by-hop forwarding and end-to-end control are distinct tasks needed by different machines and applications",
+   "wrong": [
+    "The original program was too long to print as one document",
+    "Satellite operators demanded a separate commercial protocol",
+    "Two teams had claimed the same name"
+   ],
+   "why": "Gateways needed only forwarding, and applications such as live voice did not want retransmission; Postel described the combination as a violation of layering."
+  }
+ ],
+ "discussion": [
+  "Could the change of January 1983 have been achieved without a sponsor able to compel it, and what does the answer imply for later protocol migrations?",
+  "Is the end-to-end argument weakened or merely sidestepped by the firewalls and other intermediate devices of the present Internet?",
+  "How should historians divide credit between those who demonstrated the datagram, those who designed an internetwork around it, and those who implemented it?"
+ ],
+ "sources": [
+  {
+   "title": "A Protocol for Packet Network Intercommunication (Cerf and Kahn, 1974)",
+   "publisher": "IEEE Transactions on Communications; copy at Princeton University",
+   "url": "https://www.cs.princeton.edu/courses/archive/fall06/cos561/papers/cerf74.pdf"
+  },
+  {
+   "title": "A Brief History of the Internet",
+   "publisher": "Internet Society",
+   "url": "https://www.internetsociety.org/internet/history-internet/brief-history-internet/"
+  },
+  {
+   "title": "End-to-End Arguments in System Design (Saltzer, Reed and Clark, 1984)",
+   "publisher": "ACM Transactions on Computer Systems; copy at MIT",
+   "url": "https://web.mit.edu/Saltzer/www/publications/endtoend/endtoend.pdf"
+  },
+  {
+   "title": "IEN 2: Comments on Internet Protocol and TCP (Jon Postel, 1977)",
+   "publisher": "RFC Editor",
+   "url": "https://history.rfc-editor.org/ien/ien2.txt"
+  },
+  {
+   "title": "RFC 791: Internet Protocol (1981)",
+   "publisher": "RFC Editor",
+   "url": "https://www.rfc-editor.org/rfc/rfc791.txt"
+  },
+  {
+   "title": "RFC 801: NCP/TCP Transition Plan (1981)",
+   "publisher": "RFC Editor",
+   "url": "https://www.rfc-editor.org/rfc/rfc801.txt"
+  },
+  {
+   "title": "Born in a Van: Happy 40th Birthday to the Internet!",
+   "publisher": "Computer History Museum",
+   "url": "https://computerhistory.org/blog/born-in-a-van-happy-40th-birthday-to-the-internet/"
+  },
+  {
+   "title": "Internet protocol suite",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Internet_protocol_suite"
+  },
+  {
+   "title": "Protocol Wars",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Protocol_Wars"
+  },
+  {
+   "title": "OSI: The Internet That Wasn't (Andrew L. Russell)",
+   "publisher": "IEEE Spectrum",
+   "url": "https://spectrum.ieee.org/osi-the-internet-that-wasnt"
+  },
+  {
+   "title": "Internet History of the 1980s",
+   "publisher": "Computer History Museum",
+   "url": "https://www.computerhistory.org/internethistory/1980s/"
+  },
+  {
+   "title": "CYCLADES",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/CYCLADES"
+  }
+ ]
+}

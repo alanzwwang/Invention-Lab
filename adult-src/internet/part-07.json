@@ -1,0 +1,284 @@
+{
+ "n": 7,
+ "title": "Encapsulation, Forwarding and Transport: A Quantitative Account of Packet Delivery",
+ "when": "How it works (part 1)",
+ "abstract": "This chapter explains how an ordered and reliable stream of data is constructed from a service that guarantees neither order nor delivery. It follows the division of a file into packets, the addition of headers at successive layers, the independent decisions of routers, and the recovery procedures of the Transmission Control Protocol. The treatment is quantitative. It calculates header overhead for several packet sizes, separates the four components of delay, derives the limit that a window places on throughput, works through the retransmission timer, and estimates the duration of a transfer across the Atlantic. The main finding is that performance is usually governed by propagation time and by the control of queues, rather than by the nominal capacity of a link. The chapter also examines the congestion collapse of 1986, the limited evidence that traceroute provides, and continuing disagreements about layering, fairness, buffering and the encryption of transport headers.",
+ "sections": [
+  {
+   "heading": "From file to packet: segmentation and encapsulation",
+   "blocks": [
+    "A file, a photograph and a minute of speech reach the network in the same form, as a sequence of octets, or groups of eight bits. The network needs no knowledge of what they represent. This indifference is a deliberate economy: a single system of transmission can serve every application, including applications devised after it was built. It has the corollary that meaning, correctness and presentation must be supplied by the programs at each end.",
+    "The standard description of an Internet host, RFC 1122 of 1989, distinguishes four layers: application, transport, internet and link [3]. Each adds its own control information to what it receives from above and treats the rest as opaque. The transport layer divides the application's stream into segments and places a header in front of each. The internet layer adds a header with the source and destination addresses, producing a datagram. The link layer adds what is required for a single physical step, such as an Ethernet frame. The process is called encapsulation, and the receiver reverses it. Routers along the way remove and replace only the outermost wrapping, since that alone is specific to one link.",
+    "The transport header used by the Transmission Control Protocol (TCP) occupies at least 20 octets. It contains 16-bit source and destination port numbers, which identify the communicating programs, a 32-bit sequence number, a 32-bit acknowledgement number, a 16-bit window, a 16-bit checksum and several control bits [2]. The basic version 4 Internet Protocol (IP) header is also 20 octets long and carries, among other things, two 32-bit addresses, a total length, an identifier for the protocol inside, and a time-to-live value [1]. Conventional Ethernet carries at most 1,500 octets of payload in a frame that adds 18 more [8]. A full-sized segment therefore contains 1,460 octets of user data.",
+    {
+     "table": {
+      "caption": "Overhead of sending a 3,000,000-octet file by TCP over IPv4 and Ethernet, assuming 40 octets of TCP and IP headers and 18 of Ethernet framing (calculated from header sizes in [1, 2, 8]; preamble and gaps between frames ignored)",
+      "head": [
+       "User data per packet (octets)",
+       "Frame size (octets)",
+       "Share of frame that is user data",
+       "Packets needed",
+       "Total overhead (octets)"
+      ],
+      "rows": [
+       [
+        "100",
+        "158",
+        "63.3%",
+        "30,000",
+        "1,740,000"
+       ],
+       [
+        "536",
+        "594",
+        "90.2%",
+        "5,598",
+        "324,684"
+       ],
+       [
+        "1,460",
+        "1,518",
+        "96.2%",
+        "2,055",
+        "119,190"
+       ],
+       [
+        "8,960 (jumbo frame)",
+        "9,018",
+        "99.4%",
+        "335",
+        "19,430"
+       ]
+      ]
+     }
+    },
+    "The table explains why large packets are preferred for bulk transfer and why the gain diminishes. Moving from 100 to 1,460 octets removes most of the overhead; moving from there to jumbo frames saves about three percentage points. Against the saving must be set the time for which a large packet occupies a slow link. A packet of 1,500 octets needs 214 milliseconds on a 56 kilobit per second line, long enough to disturb a conversation sharing the line, but only 12 microseconds at one gigabit per second. The common limit of 1,500 octets is thus an inheritance from earlier technology. It persists because a larger size is useful only if every link on a path supports it.",
+    "When a packet is too large for a link, a version 4 router may divide it, but the loss of any fragment wastes the remainder [1, 8]. Hosts consequently prefer to discover the smallest limit along the path. They forbid fragmentation and reduce their packet size when a router reports that a packet was too large. The method depends on those reports being delivered. Networks that discard all control messages in the name of security produce a characteristic fault, in which small messages pass and large transfers stall [8]."
+   ]
+  },
+  {
+   "heading": "Forwarding and the construction of routes",
+   "blocks": [
+    "A router performs two separate functions that are easily confused. Forwarding is the action taken for each packet: read the destination, consult a table, choose an outgoing link, reduce the time-to-live, revise the header checksum and transmit. Routing is the slower process by which the table is constructed. Forwarding must be completed in a tiny fraction of a second and is commonly assisted by special hardware. Routing involves the exchange of messages among routers and may take seconds or minutes to settle after a change.",
+    "The forwarding table does not contain individual hosts. It lists prefixes, meaning blocks of addresses with the same leading bits, and the most specific matching entry is used [7]. The arrangement has some resemblance to a postal system in which distant offices need only the country and the local office needs the street. A router at the edge of a small network may hold a few entries and a default route. Routers in the core, which cannot delegate the decision, need a full table. The number of version 4 prefixes in that table exceeded 512,000 in August 2014 and one million by September 2025 [7].",
+    "The Internet is divided administratively into autonomous systems, each being a network or group of networks under one routing policy. Within a system, operators use protocols that seek short or fast paths. Between systems the Border Gateway Protocol (BGP) has been used since 1989, with its fourth version dating from the mid-1990s [7]. BGP announces reachability: a network tells its neighbours which prefixes it can reach and through which sequence of systems. A recipient ranks the alternatives. Local preference, which usually expresses a commercial relationship, is considered before the length of the path [7]. The route that a packet takes is therefore often the one that is cheapest or contractually preferred, not the one that is geographically shortest.",
+    "Trust is the principal weakness of this scheme. In its original form BGP accepts a neighbour's announcement without proof that the neighbour is entitled to make it, so that an error or a deliberate falsehood can divert traffic [7]. A notable accident in April 1997, known by the number of the network concerned as the AS 7007 incident, disrupted much of the Internet [7]. Size is another weakness. On 12 August 2014 about 15,000 additional routes caused the global table to pass the default memory allocation of some older routers, which then fell back on slow software processing, and several large services were affected [7]. The event shows that a system without a central controller can still possess common limits, embedded in widely used equipment.",
+    "Because every packet is forwarded separately, successive packets may follow different paths and arrive out of order. In practice, routers with several equally good links generally assign packets to links by a calculation on their addresses and ports, so that one conversation keeps to one path. Reordering is thus possible and must be tolerated, but it is not the ordinary condition. The time-to-live field supplies protection against a more serious fault. If inconsistent tables send a packet in a circle, each router reduces the number and the packet is destroyed at zero [1]."
+   ]
+  },
+  {
+   "heading": "The anatomy of delay",
+   "blocks": [
+    "The time taken by a packet on each link has four components: processing in the router, waiting in a queue, transmission of its bits onto the link, and propagation of the signal to the other end. The first is normally negligible. The others behave quite differently, and confusion between them is the source of many mistaken expectations.",
+    {
+     "eq": "D = Σ (p + q + L/C + d/v)",
+     "where": "D is the one-way delay summed over all links, p the processing time, q the queueing time, L the packet length in bits, C the link capacity in bits per second, d the link length and v the signal speed, about 200,000 km/s in glass fibre"
+    },
+    "Transmission time falls as capacity rises. Propagation time does not. Light in optical fibre travels at about 200,000 kilometres per second, roughly two-thirds of its speed in a vacuum, because of the refractive index of the glass [10]. This amounts to 5 microseconds for each kilometre. For a cable path of 6,000 kilometres, comparable to a route between London and New York, the one-way minimum is 30 milliseconds and the round trip 60. For the 16,000 kilometres between Sydney and New York the corresponding one-way figure is 80 milliseconds [10]. No increase in capacity can reduce these values. Only a shorter route, a faster medium or a nearer copy of the data can do so.",
+    "The last possibility has had large economic consequences. If the distance cannot be crossed more quickly, material that is often requested may be stored close to those who request it. Networks of distributed copies are a response to propagation delay as much as to the cost of capacity.",
+    "Queueing time depends on load and is not proportional to it. Under standard assumptions of random arrivals, both the average delay and its variation grow approximately as 1/(1 − ρ), where ρ is the fraction of capacity in use [4]. The factor is 2 at half load, 4 at three-quarters, 10 at nine-tenths and 100 at ninety-nine hundredths. A link that is nearly full is thus not merely slow but unpredictable. This property limits the efficiency that can sensibly be demanded of a shared network, and it makes the average delay a poor description of what users experience."
+   ]
+  },
+  {
+   "heading": "Constructing reliability: sequence, acknowledgement and time",
+   "blocks": [
+    "TCP begins by agreeing on starting numbers. The initiator sends a segment with the SYN control bit and its initial sequence number; the respondent acknowledges it and supplies its own; the initiator acknowledges that. The three-way exchange is necessary because old duplicates may still be travelling through the network. A respondent that receives a request cannot tell whether it is current unless the other side confirms it [2]. The procedure costs one round trip before data can usefully be sent, which on a transoceanic path is a noticeable expense.",
+    "Every octet then has a number. An acknowledgement names the next octet expected and confirms all before it. The space of sequence numbers contains 2 to the power 32 values, about 4.29 billion, and arithmetic is performed modulo that number [2]. At one gigabit per second the entire space is used in about 34 seconds, and at ten gigabits in about 3.4. An old packet delayed for that long could be mistaken for a new one, so fast connections need an additional timestamp. The example is typical of protocol history: a field that appeared generous when lines were slow becomes constraining when they improve by a factor of a million.",
+    "Loss is inferred, not reported. The sender must decide how long to wait for an acknowledgement, and both errors are costly. If it waits too long, the connection is idle; if it does not wait long enough, it repeats packets that are only delayed, and adds load to a network that is already slow. The present rule maintains a smoothed estimate of the round-trip time and an estimate of its variation, and sets the timer to the first plus four times the second [5].",
+    {
+     "eq": "RTTVAR = ¾·RTTVAR + ¼·|SRTT − R|;  SRTT = ⅞·SRTT + ⅛·R;  RTO = SRTT + 4·RTTVAR",
+     "where": "R is the newest round-trip measurement, SRTT the smoothed round-trip time, RTTVAR the smoothed variation and RTO the retransmission timeout; the first formula uses the previous SRTT"
+    },
+    "Suppose that the smoothed time is 100 milliseconds and the variation 10, giving a timeout of 140. A new measurement of 180 milliseconds arrives. The variation becomes 0.75 × 10 + 0.25 × 80 = 27.5; the smoothed time becomes 0.875 × 100 + 0.125 × 180 = 110; and the timeout becomes 110 + 4 × 27.5 = 220 milliseconds. One surprising measurement has moved the average by a tenth and the timeout by more than half. The rule is sensitive to uncertainty, which is its purpose. The standard also recommends a minimum of one second, doubles the timeout after each failure, and forbids measurement from repeated segments, because the sender cannot know which copy was acknowledged [5].",
+    "Waiting for a timer is slow. When a segment is missing but later ones arrive, the receiver repeats its last acknowledgement for each. After three such duplicates, the sender concludes that the segment has been lost and sends it immediately [6]. The threshold of three is a compromise: a lower number would misinterpret slight reordering as loss. Errors in content are treated in the same way as loss. The checksum, which is compulsory for TCP, covers the header, the data and the principal address fields, and a segment that fails is discarded without comment [2]. A 16-bit sum is a modest protection, and applications that require strong assurance of integrity must add their own.",
+    "These services are optional. The User Datagram Protocol, which provides ports and a checksum but neither ordering nor repetition, exists for applications to which they would be a hindrance [3]. A packet of live speech that arrives after its moment has passed is of no value, and waiting for it delays everything behind it. A short question to a name server is also better served by a single datagram, repeated by the application if no answer comes, than by a connection that costs a round trip to establish. The choice between the two protocols is therefore a statement about the value of time relative to completeness. It places a responsibility on the application, since software that avoids TCP also avoids its restraint under congestion and must supply an equivalent."
+   ]
+  },
+  {
+   "heading": "Congestion collapse and its remedy",
+   "blocks": [
+    "The window advertised by a receiver prevents a fast sender from overwhelming it, but says nothing about the state of the network between them. For several years this gap had little effect. Then, in October 1986, throughput between the Lawrence Berkeley Laboratory and the University of California at Berkeley, sites 400 yards apart, fell from 32 kilobits per second to 40 bits per second [4]. It was the first of a series of events that Van Jacobson and Michael Karels, following a term introduced by John Nagle, called congestion collapse.",
+    "The mechanism was a positive feedback. Queues grew, round trips lengthened, and inaccurate timers expired although nothing had been lost. Senders repeated packets that were waiting in the queues, which increased the load further. The links were fully occupied in carrying duplicates. Jacobson and Karels compared retransmission under these circumstances to pouring gasoline on a fire, and noted that gateways were commonly discarding ten per cent of arriving packets [4]. They located the fault chiefly in implementations and not in the protocol as written.",
+    "Their remedy rested on a principle that they called the conservation of packets: in steady operation a new packet should not enter the network until an old one has left [4]. Since acknowledgements arrive at the pace of the slowest link, they can serve as a clock for transmission. The sender keeps a second limit, the congestion window, and may have outstanding only the smaller of that and the receiver's window. It starts with a small value and doubles it every round trip, a phase misleadingly called slow start. After evidence of congestion it reduces the window, and then increases it by about one segment per round trip [4, 6].",
+    "The published measurements show how much had been lost by impatience. On a path whose slowest link could carry 20 kilobytes per second to the test connection, the older software used only 35 per cent of that rate, sent almost every packet at least twice, and sent some data five times. With slow start the same machines wasted nothing on repetition; two seconds were spent in opening the window, after which the full rate was obtained [4]. The authors also calculated the effect of losses that are not caused by congestion. For the older TCP, a loss probability p and a window of w packets reduced throughput by the factor 1/(1 + 2pw). With one per cent loss and the eight-packet window typical of an ARPANET path, the factor is 1/1.16, a reduction of about 14 per cent [4]. The expression shows that sensitivity to random loss increases with the window, and hence with distance and capacity, which is why long, fast paths and unreliable radio links remain difficult cases.",
+    "The asymmetry between additive increase and multiplicative decrease is essential. Consider two connections sharing a link. When capacity is available, each adds the same amount, and the difference between them is unchanged. When congestion occurs, each is halved, and so is the difference. Repetition brings them towards equal shares, without any communication between them and without a controller that knows how many there are. Stability thus emerges from a rule of conduct followed by independent parties. The current TCP standard makes the basic mechanisms obligatory [2].",
+    "The achievement was both technical and social. The algorithms required no change to routers and were distributed with Berkeley Unix, and so they could be adopted quickly. Compliance could not be enforced, however. A sender that ignored the rule would obtain more than its share at the expense of the rest. That most software has observed it is due to the small number of operating-system suppliers and to a professional norm, rather than to any mechanism in the network."
+   ]
+  },
+  {
+   "heading": "A worked transfer across an ocean",
+   "blocks": [
+    "The elements can be combined in an estimate. A file of 3,000,000 octets is to be sent on a path with a capacity of 100 megabits per second and a round-trip time of 70 milliseconds. From the table, it requires 2,055 frames of 1,518 octets, or about 25 million bits, which would occupy the link for 0.25 seconds. A user who divides the size by the advertised speed will expect this result.",
+    "The actual sequence is longer. The handshake takes one round trip. With an initial window of three segments, the value permitted for this size by the 2009 standard [6], the successive windows are 3, 6, 12, 24, 48, 96, 192 and 384. After eight round trips the sender has transmitted 765 segments and its next window is 768. The link holds 100,000,000 × 0.070 = 7 million bits per round trip, about 580 frames, so that from this point it can be kept busy. The remaining 1,290 frames need about 0.16 seconds, and the last must still cross the ocean, taking 0.035.",
+    "The total is approximately 0.07 + 0.56 + 0.16 + 0.035 = 0.82 seconds, more than three times the simple estimate. Doubling the capacity of the link would remove less than a tenth of a second. Halving the round-trip time would remove about a third of a second. The example explains why short transfers often seem insensitive to a faster subscription, and why designers of protocols have worked to eliminate round trips. It omits server delay, name lookup and encryption, and many modern systems start with a larger window, so the figures illustrate relationships and should not be read as a prediction.",
+    "A second limit appears on long paths. The window field contains 16 bits, so that without extension no more than 65,535 octets can be outstanding. With a round trip of 70 milliseconds, throughput cannot exceed 65,535 × 8 / 0.070, or about 7.5 megabits per second, however fast the link. The window scaling extension multiplies the field by a factor agreed in the handshake [2]. A computer with this extension absent or disabled will give satisfactory results in a local test and disappointing ones across an ocean, a fault that has often been attributed to the network operator."
+   ]
+  },
+  {
+   "heading": "Observing the path: the uses and limits of traceroute",
+   "blocks": [
+    "The network offers no direct means of asking which route a packet has taken. The program traceroute, written by Van Jacobson in 1987 after a suggestion by Steve Deering, obtains an indirect answer from the time-to-live field [9]. It sends a packet whose value is one. The first router reduces it to zero, discards the packet and returns an error message, which reveals an address and a time. Values of two, three and so on reveal later routers in turn, until the destination replies.",
+    "The output is persuasive and is often over-interpreted. Each line reports a round trip, not the time spent at that router. A router may give low priority to error messages, so that a large value at one step followed by smaller values later indicates a slow reply and not a slow path. Some routers do not respond, or limit the rate of their responses. The message returns by its own route, which may differ from the outward one. If traffic is divided among parallel links, consecutive probes may travel differently, and the program may display a sequence of routers that no single packet has followed [9]. Later versions hold certain header fields constant in order to reduce this error [9].",
+    "Physical reasoning is a useful check. Suppose successive lines show 9 and 71 milliseconds. The increase of 62 milliseconds in round-trip time corresponds to at most 31 milliseconds of one-way propagation, or 6,200 kilometres of fibre. An ocean crossing is a plausible explanation. An apparent increase of 5 milliseconds could not represent the same crossing, whatever the name of the router suggests, since names may be out of date. Delay gives an upper bound on distance, never a lower one, because queues and detours can add time but nothing can remove it.",
+    "The wider point is methodological. Knowledge of the Internet's structure is largely assembled from such partial measurements, made from particular places at particular times. Statements about the number of steps in a typical path, or the route of traffic between two countries, are summaries of samples. They are best reported with their vantage points and dates."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: layers, buffers, fairness and encryption",
+   "blocks": [
+    "The first disagreement concerns description. Internet documents use four layers; the Open Systems Interconnection model uses seven; textbooks often teach five. The number has no physical reality. RFC 1122 presents its layers as an account of host software and states that information about the state of a connection belongs in hosts [3]. Strict separation also has costs, because one layer may need to know what another knows. A wireless link that loses packets through interference will be treated by a loss-based TCP as if it were congested. Layering is a means of controlling complexity, and its boundaries are justified by results.",
+    "The second concerns buffers. Early designers feared loss and suppliers provided generous memory; one customary rule was about 250 milliseconds of storage [11]. Since a loss-based sender increases its window until packets are discarded, a large buffer fills and remains filled. Each packet then waits, and interactive uses suffer although no link has failed. Jim Gettys and others gave this problem, called bufferbloat, wide publicity around 2010 and 2011, though a related analysis dates from 1985 [11]. Remedies include algorithms that discard packets early when queues persist, and senders that estimate capacity and delay directly, such as Google's BBR [11]. The debate reversed an apparently obvious assumption, that fewer losses must mean better service.",
+    "The third concerns fairness. Equal shares per connection is the result to which the classical algorithm tends, but it is not evidently just. An application that opens ten connections receives ten shares, and a connection with a short round trip gains capacity faster than one with a long round trip. Economists and engineers have proposed alternative criteria based on users, on payment or on the congestion that each sender causes. None is universal. New algorithms must also coexist with old ones, and it is difficult to distinguish a more efficient method from a more aggressive one except by careful experiment.",
+    "The fourth concerns who may see and alter the transport header. Firewalls, address translators and performance devices came to inspect TCP and sometimes to reject unfamiliar options, which made the protocol hard to change, a condition called ossification [12]. QUIC, developed at Google from 2012 and standardised as RFC 9000 in May 2021, runs over the simple User Datagram Protocol, encrypts most of its control information, combines the transport and security handshakes, and retransmits separate streams independently [12]. Supporters consider it a restoration of end-to-end design. Some network operators object that they lose information used for diagnosis. The complaint is not trivial, since measurement of round trips and loss inside the network has been one of the principal means of locating faults.",
+    "What is not in dispute is the general form of the solution. Forty years after its specification, the network still promises only to try, and the ends still number, acknowledge, time and repeat. Most changes have been improvements in the judgement with which the ends perform these tasks: how to interpret delay, when to regard silence as loss, and how quickly to increase demand. The history suggests that the minimal service was not a provisional version of a better one but the feature that allowed the rest to be revised."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Encapsulation",
+   "def": "The placing of a unit of data from one protocol layer inside the payload of the layer beneath, with an added header."
+  },
+  {
+   "term": "Segment",
+   "def": "The unit of data exchanged by TCP, consisting of a TCP header and a portion of the application's octet stream."
+  },
+  {
+   "term": "Propagation delay",
+   "def": "The time a signal needs to travel the length of a link, determined by distance and signal speed."
+  },
+  {
+   "term": "Autonomous system",
+   "def": "A network or group of networks that presents a single routing policy to the rest of the Internet."
+  },
+  {
+   "term": "Retransmission timeout",
+   "def": "The interval after which a sender regards unacknowledged data as lost and sends it again."
+  },
+  {
+   "term": "Congestion window",
+   "def": "A limit maintained by the sender on outstanding data, adjusted according to evidence of congestion in the network."
+  },
+  {
+   "term": "Path MTU discovery",
+   "def": "A procedure by which a host finds the largest packet that can cross every link of a path without fragmentation."
+  },
+  {
+   "term": "Bufferbloat",
+   "def": "Excessive delay caused by persistently full, oversized packet buffers."
+  },
+  {
+   "term": "Ossification",
+   "def": "The loss of a protocol's ability to change because intermediate devices depend on its existing form."
+  }
+ ],
+ "check": [
+  {
+   "q": "A path has a 70 ms round trip and a maximum window of 65,535 octets. What is the approximate maximum throughput?",
+   "a": "7.5 megabits per second",
+   "wrong": [
+    "0.94 megabits per second",
+    "75 megabits per second",
+    "It is limited only by the link capacity"
+   ],
+   "why": "One window per round trip gives 65,535 × 8 / 0.070 ≈ 7.5 million bits per second."
+  },
+  {
+   "q": "What turned heavy load into congestion collapse in 1986?",
+   "a": "Senders retransmitted packets that were only delayed, adding duplicates to full queues",
+   "wrong": [
+    "Routers ran out of addresses for new hosts",
+    "The optical fibre attenuated the signal",
+    "Receivers advertised windows that were too small"
+   ],
+   "why": "Poor timer estimates produced unnecessary repetition, so the links carried duplicates and useful throughput fell sharply."
+  },
+  {
+   "q": "Why does the retransmission timer include an estimate of variation?",
+   "a": "Round-trip times fluctuate, and a timer based on the average alone would expire too early",
+   "wrong": [
+    "The variation shows which router dropped the packet",
+    "It allows the receiver to reorder segments",
+    "It replaces the need for acknowledgements"
+   ],
+   "why": "Variation grows quickly with load, so a margin of four times the estimated variation avoids needless retransmission."
+  },
+  {
+   "q": "One traceroute line shows 120 ms and the next shows 40 ms. What is the best interpretation?",
+   "a": "The first router was slow to generate its reply; the path to the second is at most 40 ms",
+   "wrong": [
+    "The packet travelled backwards in time between routers",
+    "The second router is nearer to the source than the first",
+    "The first link has a capacity one-third that of the second"
+   ],
+   "why": "Each line is an independent round-trip measurement, and routers often give low priority to producing error messages."
+  }
+ ],
+ "discussion": [
+  "Should fairness on a shared link be defined by connection, by user, by payment or by the harm imposed on others, and who should decide?",
+  "Does encryption of transport headers strengthen the end-to-end principle or transfer power from network operators to a few large software providers?",
+  "Which present protocol limits are likely to appear as short-sighted as the 16-bit window, and can they be identified in advance?"
+ ],
+ "sources": [
+  {
+   "title": "RFC 791: Internet Protocol (1981)",
+   "publisher": "RFC Editor",
+   "url": "https://www.rfc-editor.org/rfc/rfc791.txt"
+  },
+  {
+   "title": "RFC 9293: Transmission Control Protocol (2022)",
+   "publisher": "RFC Editor",
+   "url": "https://www.rfc-editor.org/rfc/rfc9293.txt"
+  },
+  {
+   "title": "RFC 1122: Requirements for Internet Hosts, Communication Layers (1989)",
+   "publisher": "RFC Editor",
+   "url": "https://www.rfc-editor.org/rfc/rfc1122.txt"
+  },
+  {
+   "title": "Congestion Avoidance and Control (Jacobson and Karels, 1988)",
+   "publisher": "Lawrence Berkeley National Laboratory",
+   "url": "https://ee.lbl.gov/papers/congavoid.pdf"
+  },
+  {
+   "title": "RFC 6298: Computing TCP's Retransmission Timer (2011)",
+   "publisher": "RFC Editor",
+   "url": "https://www.rfc-editor.org/rfc/rfc6298.txt"
+  },
+  {
+   "title": "RFC 5681: TCP Congestion Control (2009)",
+   "publisher": "RFC Editor",
+   "url": "https://www.rfc-editor.org/rfc/rfc5681.txt"
+  },
+  {
+   "title": "Border Gateway Protocol",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Border_Gateway_Protocol"
+  },
+  {
+   "title": "Maximum transmission unit",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Maximum_transmission_unit"
+  },
+  {
+   "title": "Traceroute",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Traceroute"
+  },
+  {
+   "title": "Optical fiber",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Optical_fiber"
+  },
+  {
+   "title": "Bufferbloat",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bufferbloat"
+  },
+  {
+   "title": "QUIC",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/QUIC"
+  }
+ ]
+}

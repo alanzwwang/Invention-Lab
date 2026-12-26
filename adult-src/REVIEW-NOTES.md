@@ -128,6 +128,8 @@ Reported by the writers. Nothing here has been confirmed yet.
 - internet 01: "80 times faster" and "one word every ten minutes" rest on the Queen's message, whose sixteen hours included a long interruption (Hunt); Hunt also says Whitehouse's voltage probably worsened an existing fault.
 - computer 17: says Spacewar's code was copied widely (Monnens and Goldberg find slow spread before 1967); blames Osborne's collapse on the early announcement (disputed); Sony's 1994 "GPU" expansion is disputed.
 - computer 20: IBM's Sycamore rebuttal was 2.5 days; a 2024 estimate is about 6 seconds.
+- internet 06: the 8-bit network / 24-bit host split is the later 32-bit scheme; the May 1974 paper proposed 8 + 16 bits (24 in total).
+- internet 05: gives 3 May 1978 for the DEC mass mailing without mentioning that sources conflict (1, 2 or 3 May).
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -364,3 +366,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - computer 18: data centre and cobalt figures rest on Wikipedia; digital divide, privacy and passwords left out.
 - computer 19: AlphaGo and the 2024 Physics Nobel left out.
 - computer 20: the "X + Y > Z" (Mosca) credit is from general knowledge: confirm.
+- internet 05: date of the DEC mass mailing (1, 2 or 3 May 1978) and its recipient total; both flagged in the text.
+- internet 06: the 1977 demo route varies between accounts; total distance left out.
+- internet 07: transfer and cache examples are the writer's own illustrative calculations.
+- internet 08: 2026 adoption figures (DNSSEC, IPv6, routing-table size) come only from Wikipedia; IPv4 run-out dates use different criteria by registry; address-sharing examples are the writer's own calculations.
