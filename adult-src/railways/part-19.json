@@ -1,0 +1,352 @@
+{
+ "n": 19,
+ "title": "Beyond the Wheel: Maglev, Tube Transport and the Decarbonised Railway",
+ "when": "1934 – the future",
+ "abstract": "Magnetic levitation has been technically proven for decades and holds the speed record for guided trains, yet only a few short lines operate. This chapter asks why. It explains the two main methods of levitation, shows by calculation that lifting a train is cheap while pushing air aside is not, and examines evidence from Germany, Shanghai, California and Japan. The recurrent obstacle is the cost of a guideway that must be complete before it is useful and cannot join existing track. The Chūō Shinkansen, whose estimated cost doubled between 2014 and 2025, is treated as a test still in progress. The same methods are applied to the hyperloop, which fails on capacity more clearly than on physics. The final sections compare electrification, batteries, hydrogen and radio-based signalling, and argue that the most valuable innovations now are those that make the ordinary railway cleaner and fuller.",
+ "sections": [
+  {
+   "heading": "Two ways to levitate, and why neither is simple",
+   "blocks": [
+    "A magnetically levitated train replaces the contact of wheel and rail with a force that acts across a gap. The idea has several origins. Alfred Zehden patented a train driven by a linear motor in the first decade of the twentieth century, Émile Bachelet demonstrated a levitated model in 1912, and Hermann Kemper obtained a series of German patents between 1937 and 1941 for vehicles both suspended and driven by magnetism [2]. Kemper had applied for the first of these in 1934. Eric Laithwaite built full-size linear induction motors in Britain in the late 1940s, and at Brookhaven in the 1960s James Powell and Gordon Danby worked out how superconducting magnets could provide stable lift [2]. No single person invented maglev, because it is a combination of suspension, guidance and propulsion that matured separately.",
+    "The basic obstacle is stability. Earnshaw's theorem shows that a body cannot be held in stable equilibrium by any arrangement of fixed magnets alone [2]. A working system must therefore introduce something that varies: a controlled current, or a current induced by motion. These two solutions define the two main families of technology.",
+    "In electromagnetic suspension, used by the German Transrapid, electromagnets on the vehicle wrap around the guideway and are pulled upwards towards iron beneath it. The attraction between a magnet and iron across a gap can be estimated as follows.",
+    {
+     "eq": "F = B² · A / (2 μ₀) ∝ (I / g)²",
+     "where": "F is the attractive force, B magnetic flux density in the gap, A pole area, μ₀ the magnetic constant (4π × 10⁻⁷ H/m), I coil current, g the gap; the proportionality neglects saturation and leakage"
+    },
+    "A field of 1 tesla gives about 400 kilonewtons for each square metre of pole, enough to support roughly 40 tonnes, so lifting a train is not difficult. Holding it still is. Because force varies inversely with the square of the gap, a vehicle that sinks so that the gap grows by 10 per cent loses about 17 per cent of its support and continues to fall, while one that rises is pulled harder still. Sensors measure the gap 100,000 times a second and electronics adjust the current to hold it near 10 millimetres [3]. The levitation is an achievement of control engineering at least as much as of magnetism.",
+    "In electrodynamic suspension, developed in Japan, superconducting magnets on the vehicle induce currents in coils along the guideway walls. The coils are wound in a figure of eight and cross-connected, so that any departure from the central position produces a restoring force [4]. This arrangement is naturally stable and needs no active control of the gap, which is about 100 millimetres [4]. The price is that induced currents depend on movement. Below about 150 kilometres per hour the train runs on rubber wheels [4]. It must also carry a cryogenic system to keep its magnets superconducting. The large clearance suits a country with frequent earthquakes, where a guideway cannot be relied on to stay aligned within millimetres. It does not permit careless construction, however, because the smoothness of the ride still depends on the accuracy of the guideway [1].",
+    "Both systems at high speed use a linear synchronous motor. The windings lie in the guideway and are supplied section by section, creating a magnetic wave that carries the vehicle's magnets with it. The heavy power equipment thus stays on the ground, and acceleration no longer depends on friction. The consequence for cost is severe, since the motor of the train has become as long as the railway."
+   ]
+  },
+  {
+   "heading": "What removing the wheel does and does not save",
+   "blocks": [
+    "Popular accounts say that maglev is fast because it has no friction. This is misleading. Rolling resistance of steel on steel is already very low, and at high speed the dominant resistance is that of air, which acts on a levitated train as it does on any other.",
+    "Published figures for the Transrapid allow a calculation. With a drag coefficient of about 0.26 and a frontal area of 16 square metres [3], the aerodynamic power is",
+    {
+     "eq": "P = ½ · ρ · C_d · A · v³",
+     "where": "P is power, ρ air density (about 1.225 kg/m³), C_d drag coefficient, A frontal area, v speed in m/s"
+    },
+    "At 400 kilometres per hour, or 111.1 metres per second, this gives about 3.5 megawatts, in agreement with the published value of 3.53 [3]. Levitation and guidance need about 1.7 kilowatts per tonne [3], so a train of 150 tonnes would use some 0.26 megawatts to stay in the air, about 7 per cent as much. Levitation is cheap. Speed is not: at 500 kilometres per hour the aerodynamic figure rises to about 6.8 megawatts, almost twice the value at 400 and more than four and a half times the value at 300.",
+    "What maglev removes is therefore not chiefly energy loss but three limits. Traction no longer depends on adhesion, so that acceleration can be stronger and gradients of up to 10 per cent become possible [1]. Wheels, rails and overhead contact wires no longer wear out at high speed. And current need not be collected through a sliding contact. These are real advantages, particularly above about 350 kilometres per hour, where conventional equipment becomes expensive to maintain.",
+    "The energy comparison with conventional high-speed rail is correspondingly modest or unfavourable. One set of estimates gives 90 to 100 watt-hours per seat-kilometre for Japan's L0 maglev between Tokyo and Osaka, and about 70 for the N700 Shinkansen [5]. JR Central's own figure for the N700 is 90 megajoules per seat for the whole journey [7]. That is 25 kilowatt-hours over 515 kilometres, or about 49 watt-hours per seat-kilometre, which would make the difference greater. The discrepancy shows how much such comparisons depend on speed profile, seating and what is included. Against aircraft the ranking is clear. JR Central's figure for a Boeing 777 between the same cities is 746 megajoules per seat [7]. Maglev is more frugal than flying and more extravagant than the railway it would supplement.",
+    "Tunnels worsen the position. A train in a tube must push air through the space between itself and the wall, and the Tokyo to Nagoya section is planned to be nearly 90 per cent underground [5]. The aerodynamic resistance there will exceed the open-air value calculated above.",
+    "Noise follows the same logic. At low speed a maglev is markedly quieter than a wheeled train. Above about 155 miles per hour, however, the sound of the air predominates, and the American review of 2005 reported levels of up to 90 decibels at 100 feet [1]. The same review observed that steady cruising, the condition used in most claims for low energy consumption, is seldom typical of real routes. A line with several stops and curves can use several times as much energy as the cruising figure suggests, because the vehicle must repeatedly be brought back to speed [1]."
+   ]
+  },
+  {
+   "heading": "Demonstration without diffusion: Germany, Britain and Shanghai",
+   "blocks": [
+    "The first maglev in regular public service was modest. A shuttle at Birmingham Airport ran from 1984 to 1995 and was withdrawn when its specialised electronics became unreliable and hard to replace [2]. The failure was not of principle but of support: a unique system has no market in spare parts. Low-speed urban lines have since opened in Japan, South Korea and China. The Linimo line near Nagoya, opened in 2005, is 9 kilometres long and exploits the quietness and climbing ability of the technology and not its speed [2].",
+    "Germany invested for decades in high-speed maglev, with a test track in Emsland. On 22 September 2006 a Transrapid train struck a maintenance vehicle there at 170 kilometres per hour, and 23 people died [3]. The cause was human error in clearing the line, a type of accident as old as railways, and it showed that novel vehicles do not remove the need for rigorous operating rules. The proposed link to Munich Airport was cancelled in March 2008 when its estimated cost rose from 1.85 billion euros to more than 3 billion [3]. Germany thus developed the technology and never built a commercial line with it.",
+    "China bought it. The line between Shanghai and Pudong Airport, about 30 kilometres long, opened to commercial service in 2004. It reached 431 kilometres per hour until 2021, when the maximum was reduced to 300, giving an average of 224 [2]. A cost of about 1.2 billion dollars was reported, or 64 million dollars per mile, a figure that American analysts advised treating with great caution because of differences in accounting and labour costs [1]. The line proved that a high-speed maglev could operate reliably. It did not prove that anyone needed it to. On so short a route the train spends much of its time accelerating and braking, and plans to extend it have been stalled since a conventional high-speed line opened between Shanghai and Hangzhou [2].",
+    "The United States studied the question with unusual care. In 2005 the Federal Railroad Administration reported to Congress on costs and benefits, drawing on planning studies for several corridors [1]. The California figures are the most useful because both technologies were estimated for the same route by the same method.",
+    {
+     "table": {
+      "caption": "Estimated capital cost of high-speed rail and maglev in California, million US dollars per mile at 2004 prices [1]",
+      "head": [
+       "Environment",
+       "New high-speed rail",
+       "Maglev",
+       "Maglev as % of rail"
+      ],
+      "rows": [
+       [
+        "Least-developed regions",
+        "14.2",
+        "27.4",
+        "192"
+       ],
+       [
+        "Average suburban",
+        "49.2",
+        "60.2",
+        "122"
+       ],
+       [
+        "Mountainous",
+        "54.7",
+        "65.6",
+        "120"
+       ],
+       [
+        "Dense urban",
+        "87.5",
+        "98.5",
+        "113"
+       ],
+       [
+        "Average, baseline system",
+        "37.7",
+        "51.1",
+        "136"
+       ]
+      ]
+     }
+    },
+    "The pattern is instructive. Maglev's additional cost was close to 11 million dollars per mile almost everywhere, because it represents the guideway's coils and power supply. Where land, structures and tunnels dominate, the proportion is small. In open country it nearly doubles the bill. The California estimates put the maglev journey between San Francisco and Los Angeles at 2.25 hours, against 2.75 by rail, and forecast 26 per cent more passengers [1].",
+    "Nevertheless, the report found that maglev's benefits exceeded its costs in only two corridors, and that one or other form of conventional high-speed rail did better in most of those studied. California chose conventional technology, chiefly because it could connect with and use existing railway routes through dense urban areas [1]. That judgement identifies the main weakness of maglev. A wheeled high-speed train can use a new line where it exists and an old one where it does not. A maglev is useless until its own guideway is complete from end to end.",
+    "Operation adds a further constraint that is easily missed. Conventional trains change track by moving two light tapered rails. A maglev must bend or shift a long and massive section of guideway [1]. Junctions, depots and emergency crossovers therefore cost more, and planners tend to provide fewer of them. A line with few crossovers is efficient while everything works, but it offers little flexibility when a vehicle fails or a section must be closed for repair. High capacity in theory depends on resilience in practice, and resilience depends on alternatives."
+   ]
+  },
+  {
+   "heading": "The Chūō Shinkansen: a test case in progress",
+   "blocks": [
+    "Japan is the only country building a long-distance maglev. Its programme began in 1962, two years before the first Shinkansen opened, and has continued through a succession of test tracks. An L0 Series train carrying people reached 603 kilometres per hour on 21 April 2015, the highest speed recorded for a railed or guided train [4]. The planned line will run for 285.6 kilometres from Shinagawa in Tokyo to Nagoya in about 40 minutes, and later to Osaka, 438 kilometres in about 67 minutes [5].",
+    "The justification offered is not speed alone. The existing line is heavily used, more than sixty years old and exposed to earthquakes along the coast. A second route inland would provide insurance as well as capacity. Critics have asked whether maglev is the best way to obtain it, since engineers of the operating company themselves estimated in the early 2000s that it would cost 20 to 30 per cent more than a new conventional line on the same route [1].",
+    "The cost has risen repeatedly. In October 2025 JR Central published a detailed notice explaining an increase to 11.0 trillion yen for the first section.",
+    {
+     "table": {
+      "caption": "Official estimates of construction cost, Shinagawa to Nagoya section [6]; cost per kilometre calculated for 285.6 km",
+      "head": [
+       "Basis",
+       "Trillion yen",
+       "Billion yen per km"
+      ],
+      "rows": [
+       [
+        "Construction plans approved in 2014 and 2018",
+        "5.52",
+        "19.3"
+       ],
+       [
+        "Revision announced in April 2021",
+        "7.04",
+        "24.6"
+       ],
+       [
+        "Revision announced in October 2025",
+        "11.0",
+        "38.5"
+       ]
+      ]
+     }
+    },
+    "About 2.3 trillion yen of the latest increase was attributed to rising prices, including 1.0 trillion set aside against future increases, and 1.2 trillion to difficult construction work [6]. Only 0.4 trillion reflected improved specifications, among them the supports of the guideway. The notice describes rock in the mountain tunnels that proved more brittle than surveys had suggested, larger excavations with more spoil to remove, altered foundations for viaducts, and stronger measures against ground movement beneath the stations at Shinagawa and Nagoya [6]. The ground, and not levitation, is the principal source of uncertainty, as it has been on many conventional lines.",
+    "The company's calculations permit a revealing estimate. It assumed fares only 700 yen above those of the fastest existing service and expected revenue to rise by about 70 billion yen in the year after opening. It also stated that each further 1,000 yen on the fare would bring about 30 billion yen a year [6], which implies some 30 million passengers. If the full 11 trillion yen had to be recovered over 60 years at the 3 per cent interest rate assumed in the notice, the annual charge would be about 397 billion yen, or roughly 13,000 yen for each passenger. The expected additional revenue is less than a fifth of that sum. This does not make the project irrational, for the company can support it from the profits of the existing line and values the second route for reasons that fares do not capture. It does mean that the maglev is being paid for largely by passengers of the old Shinkansen.",
+    "Time has been lost as well as money. Shizuoka Prefecture, through which a short part of the tunnel passes, withheld consent from 2020 because of fears that it would drain water from the Ōi River. An agreement on compensation was reached in January 2026, and approval for work in the prefecture followed in July [5]. JR Central had used 2035 as a date for its financial calculations but stated that this was not a forecast of opening [6]. The original target was 2027. The dispute is sometimes presented as obstruction by a local politician. It can equally be described as the normal difficulty of asking a region to bear environmental risk for a line that offers it no station."
+   ]
+  },
+  {
+   "heading": "Hyperloop and the discipline of arithmetic",
+   "blocks": [
+    "If air is the obstacle, one answer is to remove it. Proposals for trains in evacuated tubes date from the early twentieth century, and earlier pneumatic schemes go back to George Medhurst in 1799 [9]. In August 2013 Elon Musk published a design study under the name Hyperloop, describing capsules for 28 passengers travelling at up to 1,220 kilometres per hour in a tube held at about 100 pascals, a thousandth of atmospheric pressure. The cost between Los Angeles and San Francisco was put at 6 billion dollars [8, 9].",
+    "The United States Department of Transportation's Volpe Center examined the concept for NASA in 2016. It noted that the estimate was less than a tenth of the cost then given for California's high-speed railway, and drew attention to omitted or doubtful items, including tunnels, terminals and land [8]. Its most telling observations concerned capacity. With 28 seats and a departure every 30 seconds, one tube carries at most 3,360 passengers an hour. A high-speed railway with 1,000 seats per train and 12 trains an hour carries 12,000 [8].",
+    "The interval of 30 seconds is itself demanding. The distance between capsules and the distance needed to stop can be compared directly.",
+    {
+     "eq": "d = v · t ;  s = v² / (2a)",
+     "where": "d is the separation of capsules launched at interval t and speed v; s the stopping distance at constant deceleration a"
+    },
+    "At 295 metres per second, capsules launched 30 seconds apart are 8.85 kilometres apart. Braking at half the acceleration of gravity takes 8.87 kilometres, so there is no margin if a capsule ahead stops abruptly. The NASA analysis reported by Volpe considered the headway feasible, but on the assumption that every capsule would learn instantly of a stoppage and could brake at up to 1 g if necessary [8]. At a gentler quarter of gravity, still well above the rate used in ordinary service braking on railways, stopping requires 17.7 kilometres and therefore an interval of about a minute. Capacity then falls to 1,680 passengers an hour, equivalent to fewer than two full high-speed trains.",
+    "Low capacity turns a cost problem into an impossibility, because the expense of the tube must be divided among few travellers. Energy use offers little compensation. The Volpe report cited about 3,230 British thermal units per passenger-mile for air travel, 1,180 for maglev and 975 for high-speed rail, and observed that rail and maglev already achieve the reduction claimed for the new system relative to flying [8].",
+    "Experience has been consistent with the analysis. Two people travelled at 172 kilometres per hour in a short test tube in November 2020. The company concerned, Hyperloop One, gave up passenger development in 2022 and closed in December 2023. Two European developers became insolvent in March 2026 [9]. No hyperloop has carried paying passengers. The episode nevertheless had some value. It drew public attention to the cost of infrastructure, trained a generation of student engineers, and provided an unusually clear example of a proposal that performed well on the measure most easily advertised, maximum speed, and poorly on those that determine whether a railway works."
+   ]
+  },
+  {
+   "heading": "Decarbonising the ordinary railway",
+   "blocks": [
+    "Most rail travel takes place at less than 200 kilometres per hour, and the most important technical choice facing many operators is how to replace diesel. On British government factors for 2022, national rail emits about 35 grams of carbon dioxide equivalent per passenger-kilometre, against 170 for an average petrol car and 246 for a domestic flight, while Eurostar emits about 4 [11]. The gap between 35 and 4 indicates what can still be gained by electrification, clean electricity and high occupancy.",
+    "Such averages need care. They depend on the assumed number of passengers, the source of electricity and, for aircraft, the treatment of effects at high altitude, which the source includes by multiplying carbon dioxide emissions by 1.9 [11]. They also exclude the construction of roads, railways and airports. For comparing modes on an established network they are adequate. For deciding whether to build a new line they are not, since the emissions of construction may take decades of traffic to recover, as the previous chapter showed for China.",
+    "Overhead wires are the most efficient solution where traffic is heavy, since the train carries neither fuel nor battery and can return braking energy to the supply. Their cost is fixed, however, and cannot be justified on every rural line. Two alternatives have been tried in public service. Hydrogen trains, introduced in Lower Saxony in 2018, use fuel cells to generate electricity on board. Battery trains charge from existing wires and run beyond them.",
+    {
+     "table": {
+      "caption": "Comparison of traction options in a 2022 study for Northern Ireland by the European Investment Bank, as reported in the trade press [10]",
+      "head": [
+       "Option",
+       "Energy use (kWh per km)",
+       "30-year cost (million euros)"
+      ],
+      "rows": [
+       [
+        "Battery",
+        "6.45",
+        "893"
+       ],
+       [
+        "Diesel",
+        "not given",
+        "1,105"
+       ],
+       [
+        "Hydrogen",
+        "18.44",
+        "1,145"
+       ],
+       [
+        "Full electrification",
+        "6.12",
+        "1,271"
+       ]
+      ]
+     }
+    },
+    "The factor of nearly three between hydrogen and battery follows from the chain of conversions. Electricity makes hydrogen, which is compressed, transported and turned back into electricity, and each step loses energy. A smaller energy requirement also means fewer wind turbines or power stations for the same service. Reliability has been a second difficulty. The first complete hydrogen fleet had only 4 of its 14 trains available in August 2025 because replacement fuel-cell modules had not arrived [10].",
+    "In October 2026 the same German authority that had pioneered hydrogen joined in ordering 113 battery trains, having found them cheaper for its remaining unwired routes, although it retained its existing hydrogen fleet [10]. Supply was a third weakness. A failure of hydrogen deliveries in December 2024 interrupted operation on a line near Berlin, whereas battery trains draw on the electricity network that other trains already use [10]. Hydrogen's remaining case is on long lines without wires, where a battery of reasonable weight cannot cover the distance. The same study's cost ranking should not be generalised. On a densely used network full electrification becomes the cheapest choice, because its high fixed cost is divided among many more trains. Britain's infrastructure manager, looking at its own unwired lines in 2020, recommended wires for about 11,700 single-track kilometres, hydrogen for 900 and batteries for 400 [10]."
+   ]
+  },
+  {
+   "heading": "Automation and the value of capacity",
+   "blocks": [
+    "The least visible innovation may prove the most productive. Traditional signalling divides a line into fixed blocks and admits one train to each. In a communications-based system, trains report their position continuously by radio, and each receives a limit of movement that advances with the train in front [12]. The protected space is then little more than braking distance plus a margin for uncertainty, and trains can follow more closely.",
+    "Consider a metro train 140 metres long travelling at 20 metres per second and braking at 1 metre per second squared. It needs 200 metres to stop. Adding its own length and a margin of 50 metres gives 390 metres, which it covers in just under 20 seconds. A fixed-block system might require several times as much. In practice the interval is governed by stations, where trains must stop and exchange passengers, so that actual headways are commonly 90 seconds or more. The calculation shows why signalling investment has to be accompanied by attention to doors, platforms and terminal tracks. On New York's Canarsie Line the system supports 26 trains an hour, while the conventional backup allows only 12 [12].",
+    "Automation is graded from 1, in which a driver controls the train, to 4, in which there are no staff on board [12]. Unattended operation permits frequent short trains at quiet times, since cost no longer rises with the number of drivers. It suits closed metros and is much harder on an open railway with level crossings, mixed traffic and intruders. It also moves risk instead of abolishing it. A loss of radio communication may stop the whole line, and recovery depends on staff using manual procedures that they rarely practise [12]. Early installations also suffered from equipment that could not work with that of other suppliers [12], leaving operators dependent on a single company for the life of the system. The resemblance to the Birmingham shuttle is close. In both cases the difficulty lay less in making the technology work than in keeping it supported over several decades. The labour questions raised by the diesel fireman have returned in a new form."
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "Three questions divide specialists. The first is whether maglev failed or was merely unlucky. Supporters argue that conventional high-speed rail was established first and that each country then compared an unfamiliar system with a network already in place. The California estimates give this some force, for the extra cost of maglev was moderate in difficult terrain [1]. Opponents reply that the ability to connect with existing track is not a historical accident to be regretted but a genuine economic property.",
+    "The second is the social value of extreme speed. From Tokyo to Osaka the maglev would save more than an hour compared with the present service [5]. But the benefit of each further increase shrinks. On a journey of 300 kilometres, raising average speed from 100 to 200 kilometres per hour saves 90 minutes, from 200 to 300 saves 30, and from 300 to 500 saves 24. Energy use rises in the opposite direction. Access to stations, waiting and reliability soon matter more than the speed of the train.",
+    "The third concerns evidence itself. Forecasts for new technology are generally prepared by those who wish to build it, and independent data arrive late. The most reliable sources used here are of kinds that promoters seldom quote: a government comparison made with common assumptions, a company's statutory notice to investors, and an operator's record of trains available for service. They share a feature. Each measures the whole system over time and not the best performance of a vehicle on one day. By that standard the most promising railway technologies of the present are electrification, batteries at the margins of the network, and signalling that allows existing track to carry more trains. Maglev remains a proven technology in search of the rare corridor that can fill it."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Electromagnetic suspension (EMS)",
+   "def": "Levitation by actively controlled electromagnets on the vehicle that are attracted upwards to iron in the guideway."
+  },
+  {
+   "term": "Electrodynamic suspension (EDS)",
+   "def": "Levitation by forces between magnets on a moving vehicle and the currents they induce in guideway conductors."
+  },
+  {
+   "term": "Linear synchronous motor",
+   "def": "An electric motor laid out flat, in which a travelling magnetic field in the guideway pulls the vehicle's magnets along at the same speed."
+  },
+  {
+   "term": "Earnshaw's theorem",
+   "def": "The result that no arrangement of fixed magnets or charges alone can hold a body in stable equilibrium."
+  },
+  {
+   "term": "Headway",
+   "def": "The time or distance between successive vehicles on the same line."
+  },
+  {
+   "term": "Moving block",
+   "def": "A signalling principle in which the protected zone around a train travels with it instead of being a fixed section of track."
+  },
+  {
+   "term": "Fuel cell",
+   "def": "A device that combines hydrogen with oxygen to produce electricity directly, with water as the product."
+  },
+  {
+   "term": "Grade of automation",
+   "def": "A standard scale describing how far the driving and supervision of trains are performed without staff on board."
+  },
+  {
+   "term": "Interoperability",
+   "def": "The ability of trains to run across different lines and networks without a change of vehicle."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why does electromagnetic suspension need continuous electronic control?",
+   "a": "The attraction grows as the gap closes and weakens as it opens, so the position is unstable",
+   "wrong": [
+    "The magnets must be reversed at every station",
+    "Superconducting coils work only when current is switched rapidly",
+    "The guideway changes polarity with the direction of travel"
+   ],
+   "why": "Force varies roughly with the inverse square of the gap. Without correction the vehicle would either fall away or clamp to the guideway."
+  },
+  {
+   "q": "What did the 2005 US comparison for California show about the extra cost of maglev over high-speed rail?",
+   "a": "It was roughly constant per mile, so proportionally greatest in undeveloped country",
+   "wrong": [
+    "It was greatest in dense cities, where it doubled the cost",
+    "Maglev was cheaper in mountainous terrain",
+    "There was no measurable difference in any setting"
+   ],
+   "why": "The difference was about 11 to 13 million dollars per mile. That is 13 per cent extra in dense cities but 92 per cent in the least-developed regions."
+  },
+  {
+   "q": "Why is a hyperloop's low passenger capacity so damaging to its economics?",
+   "a": "The high fixed cost of the tube must be divided among few passengers",
+   "wrong": [
+    "Small capsules use more energy than an aircraft",
+    "The law forbids vehicles with fewer than 100 seats",
+    "Low capacity makes it impossible to maintain a vacuum"
+   ],
+   "why": "At 28 seats and 30-second intervals the maximum is 3,360 passengers an hour, against about 12,000 for the high-speed railway used in the comparison."
+  },
+  {
+   "q": "Why does a hydrogen train need nearly three times as much electricity per kilometre as a battery train?",
+   "a": "Energy is lost in making, compressing and converting hydrogen back to electricity",
+   "wrong": [
+    "Hydrogen trains are always three times heavier",
+    "Battery trains do not need energy for acceleration",
+    "Fuel cells cannot power electric motors"
+   ],
+   "why": "The figures reported were 18.44 kWh per kilometre for hydrogen and 6.45 for battery operation."
+  }
+ ],
+ "discussion": [
+  "Is the inability of maglev to share existing track a decisive economic weakness, or a disadvantage that any new transport network must accept at first?",
+  "Should the passengers of a profitable existing railway pay for a new line that most of them may never use?",
+  "How should governments decide when a widely publicised technology deserves public research money, and when it does not?"
+ ],
+ "sources": [
+  {
+   "title": "Report to Congress: Costs and Benefits of Magnetic Levitation (2005)",
+   "publisher": "Federal Railroad Administration, US Department of Transportation",
+   "url": "https://rosap.ntl.bts.gov/view/dot/83590/dot_83590_DS1.pdf"
+  },
+  {
+   "title": "Maglev",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Maglev"
+  },
+  {
+   "title": "Transrapid",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Transrapid"
+  },
+  {
+   "title": "SCMaglev",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/SCMaglev"
+  },
+  {
+   "title": "Chūō Shinkansen",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ch%C5%AB%C5%8D_Shinkansen"
+  },
+  {
+   "title": "Notice Concerning Total Construction Costs for the Chuo Shinkansen Section between Shinagawa and Nagoya (29 October 2025)",
+   "publisher": "Central Japan Railway Company",
+   "url": "https://global.jr-central.co.jp/en/news/_pdf/2025/0008.pdf"
+  },
+  {
+   "title": "Fact Sheets 2025: Environmental Superiority of Railways",
+   "publisher": "Central Japan Railway Company",
+   "url": "https://company.jr-central.co.jp/ir/factsheets/_pdf/factsheets2025-06.pdf"
+  },
+  {
+   "title": "Hyperloop Commercial Feasibility Analysis: High Level Overview (C. Taylor, D. Hyde and L. Barr, 2016)",
+   "publisher": "Volpe Center, US Department of Transportation, for NASA",
+   "url": "https://rosap.ntl.bts.gov/view/dot/12308/dot_12308_DS1.pdf"
+  },
+  {
+   "title": "Hyperloop",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hyperloop"
+  },
+  {
+   "title": "Hydrogen trains have lost the easy routes to batteries",
+   "publisher": "Global Railway Review",
+   "url": "https://www.globalrailwayreview.com/hydrogen-trains-have-lost-the-easy-routes-to-batteries/2318024.article"
+  },
+  {
+   "title": "Which form of transport has the smallest carbon footprint?",
+   "publisher": "Our World in Data, University of Oxford",
+   "url": "https://ourworldindata.org/travel-carbon-footprint"
+  },
+  {
+   "title": "Communications-based train control",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Communications-based_train_control"
+  }
+ ]
+}

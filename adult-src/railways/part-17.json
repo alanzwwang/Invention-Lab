@@ -1,0 +1,382 @@
+{
+ "n": 17,
+ "title": "Dieselisation: Thermodynamics, Accounts and the Contraction of the Railway",
+ "when": "1890s – 1970s",
+ "abstract": "Why did railways discard the steam locomotive within about two decades, and why did a better machine not restore their fortunes? This chapter follows the compression-ignition engine from Rudolf Diesel's revised theory to the diesel-electric locomotive, whose essential feature was the electrical transmission that turned constant engine power into high pull at low speed. It then tests the usual explanations against figures. The New York Central's trial of 1946 shows the best steam engines close to the diesel in cost per mile, with fuel, not repairs or wages, making the difference. The wider savings came from availability, standardisation, closed depots and, after long conflict, smaller crews. British records show a faster and less orderly conversion. The chapter ends with the loss of passengers, the Beeching report and Amtrak, and argues that dieselisation cut the cost of running railways without answering what they should be used for.",
+ "sections": [
+  {
+   "heading": "Compression ignition: theory, revision and prototype",
+   "blocks": [
+    "Rudolf Diesel's engine began as an argument about waste. Trained in the thermodynamics taught by Carl von Linde, he estimated that as much as 90 per cent of the energy in the fuel of a steam engine was lost, and set out to build an internal combustion machine that would approach the Carnot limit, the highest efficiency that any heat engine can reach between two given temperatures [1]. German patent 67207 was granted for the idea in 1892, and a treatise presenting it as the rational successor to the steam engine followed in 1893 [1].",
+    "The first theory did not survive contact with calculation. By the summer of 1893 Diesel had recognised that his original cycle was wrong, and he filed a further application covering a corrected version [1]. The distinction matters to historians because the engine that worked was not simply the engine first patented. What did survive was the operating principle. Air alone is compressed in the cylinder until it is hot enough to ignite fuel, and the fuel is then injected near the end of the compression stroke. Because there is no fuel in the cylinder during compression, there is nothing to detonate early, and the compression ratio can be much higher than in an engine that compresses a ready-made mixture.",
+    "The benefit can be stated with the idealised air-standard cycle that now carries Diesel's name, in which heat is added at constant pressure and rejected at constant volume [2].",
+    {
+     "eq": "η = 1 − (1 / r^(γ−1)) · (α^γ − 1) / [γ(α − 1)]",
+     "where": "η is the ideal thermal efficiency, r the compression ratio, α the cut-off ratio (cylinder volume at the end of combustion divided by volume at its start), γ the ratio of specific heats of the gas, about 1.4 for cold air"
+    },
+    "Take a compression ratio of 16 and a cut-off ratio of 2.5 as illustrative values. Then 16 to the power 0.4 is 3.03, 2.5 to the power 1.4 is 3.61, and the formula gives 1 − 0.330 × 2.61 / 2.10, or about 59 per cent. The same factor of 3.03 multiplies the absolute temperature during ideal compression, so air drawn in at 300 kelvin would leave the compression stroke at about 910 kelvin, comfortably above the point at which fuel oil ignites. Friction and heat loss put real engines well below the ideal, as the derivation itself warns [2]. The formula nevertheless shows where the advantage lies: efficiency rises with compression, and compression is what ignition by hot air both requires and permits.",
+    "Development at Maschinenfabrik Augsburg, under Heinrich von Buz and with support from Krupp, occupied the years from 1893 to 1897 [1]. The engine officially tested in 1897 was a single vertical cylinder working on four strokes and rated at 25 horsepower [1]. Its measured efficiency of about 26 per cent compares with the 6 to 10 per cent commonly quoted for steam power [3]. It was a stationary machine, heavy for its output, and nothing about it suggested a locomotive. A quarter of a century passed before the engine could be made light enough, and before anybody had solved the separate problem of connecting it to a wheel."
+   ]
+  },
+  {
+   "heading": "The transmission problem and the electric solution",
+   "blocks": [
+    "A steam locomotive has no gearbox because it does not need one. Steam at boiler pressure can act on the pistons while the wheels are still. An internal combustion engine produces nothing at zero speed, and gives its full power only near its rated speed. A diesel locomotive therefore needs some device that will turn constant power at the crankshaft into high force at low speed and low force at high speed on the rail.",
+    "The early record shows how hard this was. Diesel, Adolf Klose and the Sulzer firm formed a company for the purpose in 1906. The Prussian State Railways ordered a locomotive in 1909 and received it in September 1912: 95 tonnes, 883 kilowatts, with a mechanical drive and a design speed of 100 kilometres per hour [3]. Trials in 1913 exposed serious faults, and the war ended the experiment [3]. Mechanical transmission later found a lasting place in shunters and light railcars. Hydraulic transmission, using torque converters, appeared in a German locomotive of 1935 and was developed seriously in Germany and later in Britain [3].",
+    "The solution that prevailed was electrical. The engine drives a generator, and the generator feeds traction motors geared to the axles. Railcars on this plan were built for the Saxon railways in 1914. In the same year Hermann Lemp of General Electric patented a control system that governed engine and electrical load together through one lever, and it became the pattern for later practice [3]. Lemp's contribution is easily overlooked because it was not a new machine. Without coordination, however, a driver who demanded too much current would stall the engine, and one who demanded too little would waste its capacity. Automatic matching of load to engine made the combination usable by ordinary crews.",
+    "If a locomotive delivers constant power, the relation between pull and speed follows at once.",
+    {
+     "eq": "F = 375 · η_t · P / V",
+     "where": "F is tractive force at the rail in pounds-force, P engine power in horsepower, V speed in miles per hour, η_t transmission efficiency; 375 converts horsepower to pound-miles per hour"
+    },
+    "Consider the four-unit freight demonstrator that General Motors' Electro-Motive subsidiary built in 1939, with 5,400 horsepower and a weight of 900,000 pounds, all of it carried on driven axles [4]. Drivetrain efficiency in diesel-electric locomotives is roughly 85 per cent [3], so about 4,590 horsepower reached the rail. At 60 miles per hour the available pull was therefore about 28,700 pounds-force. At 10 miles per hour it was about 172,000. If a quarter of the weight on the wheels could be converted into pull before slipping, an assumption typical of such estimates, the limit set by adhesion was 225,000 pounds-force, and it would be reached at about 7.7 miles per hour. Below that speed the wheels, and the heating of the motors, governed performance. Above it the engine did.",
+    "This curve explains much of the diesel's reputation. A large steam engine might develop more power at speed, but its pull at starting was fixed by cylinder dimensions and boiler pressure, and it carried much of its weight, including the tender, on axles that did no work. The diesel put more force on the rail exactly where trains stall. It could also use its motors as generators on descents and dissipate the energy in roof-mounted resistances, sparing brake shoes and wheels. This dynamic braking loses effect at very low speed, but on long mountain gradients it changed how trains were handled [3].",
+    "The third property was modularity. Because the controls were electrical, several units could be worked from one cab [3]. A steam locomotive had to be designed for a particular task, whereas diesel power could be assembled in standard blocks and divided again at the next terminal. The implications for manufacturing and labour, discussed below, were at least as important as the thermodynamics."
+   ]
+  },
+  {
+   "heading": "From yard engine to road freight, 1923 to 1945",
+   "blocks": [
+    "The diesel entered American service through regulation rather than through performance. New York's Kaufman Act of 1923 prohibited steam operation in the city, and the first commercial diesel switching locomotives, built by a consortium of ALCO, General Electric and Ingersoll-Rand, went to work there in 1925 [3, 5]. Yard duty suited them. A switching engine spends much of its day waiting, and a steam engine burns coal while it waits. A diesel could idle on little fuel or be shut down entirely.",
+    "Fast passenger service came next. Lighter engines developed by General Motors' Winton subsidiary gave far better ratios of power to weight in the early 1930s [5], and in 1934 the Burlington put a diesel train into main-line service [7]. In Germany a two-car diesel set known as the Fliegender Hamburger represented the same idea: high speed from low weight and modest power [5]. These trains attracted enormous publicity, but they were a special case. They showed that a diesel could pull a light train quickly. They did not show that it could move coal.",
+    "That demonstration was made between November 1939 and October 1940, when Electro-Motive's No. 103 worked over 20 railroads in 35 states and covered 83,764 miles [4]. A commemorative brochure of the American Society of Mechanical Engineers preserves some of the results. On the Baltimore and Ohio's climb from M&K Junction to Terra Alta in West Virginia, 11.4 miles at a gradient of 2.2 per cent, three articulated steam engines were normally used together on 4,590 adjusted tons and took 80.5 minutes. No. 103 took 1,952 adjusted tons up alone in 41.3 minutes [4].",
+    "The figures reward a second look, because they are usually repeated as a simple victory. Steam moved 4,590 × 11.4 / 80.5, or about 650 ton-miles a minute; the diesel moved 1,952 × 11.4 / 41.3, or about 539. The steam consist was therefore clearing more traffic from the hill. But it needed three locomotives, and each contributed only about 217 ton-miles a minute. The diesel, counted as one locomotive with one crew, did two and a half times as much as any one of them. The advantage was real, yet it depended on how a locomotive was counted. Four coupled units with four engines were one machine in the timetable and, crucially, on the payroll. The brochure was prepared by a railway with help from the manufacturer [4], and its comparisons are those a proud builder would select.",
+    "Water was the other argument. Western lines crossing arid country had to find it, treat it and sometimes haul it, and they were among the most receptive customers, while railways serving the coalfields hesitated [5]. War then distorted the market. The Navy had first claim on diesel engines, and the War Production Board restricted what could be built, barring passenger locomotives from September 1942 to February 1945 [5]. Even so, about three quarters of new orders during the war were for diesels [7]. The effect was to delay a decision that many managements had already reached, and to release it all at once when peace returned.",
+    "Steam's share of the American locomotive market was 30 per cent in 1945 and 2 per cent in 1948. By the middle of the 1950s about 90 per cent of steam locomotives had been retired [5]. The Norfolk and Western, a coal carrier that designed and built its own engines, bought its last new steam locomotives in 1953 and 1954, and used steam on passenger trains until 1959 [5]. After 1960 the steam locomotive survived in the United States only at the margins."
+   ]
+  },
+  {
+   "heading": "What the accounts showed: the Niagara trials of 1946",
+   "blocks": [
+    "Few comparisons between steam and diesel were made fairly, since most set old steam engines in worn-out depots against new diesels with new facilities. A study of 1959 made precisely this objection [3]. The best-known exception is the trial conducted by the New York Central in 1946. Six new 4-8-4 steam locomotives of the Niagara class, given intensive maintenance, were matched against six two-unit passenger diesels on the run between New York and Chicago [6].",
+    {
+     "table": {
+      "caption": "New York Central comparison of 1946, per locomotive per year, in 1946 dollars; per-mile values in the lower rows are calculated from the annual figures [6]",
+      "head": [
+       "Item",
+       "Steam (Niagara)",
+       "Two-unit diesel (4,000 hp)"
+      ],
+      "rows": [
+       [
+        "Miles run",
+        "288,000",
+        "324,000"
+       ],
+       [
+        "Horsepower at the drawbar",
+        "5,000",
+        "3,320"
+       ],
+       [
+        "Relative first cost",
+        "100",
+        "147"
+       ],
+       [
+        "Fuel",
+        "$118,080",
+        "$90,720"
+       ],
+       [
+        "Repairs",
+        "$102,528",
+        "$114,048"
+       ],
+       [
+        "Crew wages (two men)",
+        "$55,987",
+        "$64,120"
+       ],
+       [
+        "Interest, depreciation, insurance",
+        "$24,453",
+        "$38,841"
+       ],
+       [
+        "Total annual cost",
+        "$350,095",
+        "$359,471"
+       ],
+       [
+        "Fuel per mile",
+        "41.0 cents",
+        "28.0 cents"
+       ],
+       [
+        "Repairs per mile",
+        "35.6 cents",
+        "35.2 cents"
+       ],
+       [
+        "Crew wages per mile",
+        "19.4 cents",
+        "19.8 cents"
+       ],
+       [
+        "Total cost per mile",
+        "$1.22",
+        "$1.11"
+       ]
+      ]
+     }
+    },
+    "The table contradicts several common explanations. Repairs per mile were nearly identical. So were crew wages, because each train had one crew of two whichever machine was used. Operating cost was 14.1 cents a mile lower for the diesel, and fuel accounted for 13.0 cents of that difference. Water cost the steam engine about 3 cents a mile against less than half a cent, but the diesel gave most of this back through its greater consumption of lubricating oil.",
+    "Nor was the diesel ahead on every measure. The steam locomotive cost about two thirds as much to buy and offered half as much power again. When the railway estimated the cost of a three-unit diesel of comparable power, the total came to $1.48 a mile, well above steam [6]. Per unit of power available at the drawbar, the Niagara remained the cheaper machine.",
+    "Why, then, did the New York Central abandon steam within a few years? Two answers are consistent with the evidence. The first is that most trains did not need 5,000 horsepower, so spare steam capacity had no value, whereas diesel power could be bought in the quantity required. The second concerns representativeness. The steam mileage was achieved by exceptional organisation applied to a small group of new engines. An average of 288,000 miles a year is 790 miles a day, every day. A railway could not extend that treatment to an entire fleet of mixed ages at reasonable cost. Railways that converted reported that diesels were available for three or four times as many revenue-earning hours as the steam engines they replaced [3]. The trial shows what steam could do at its best. The purchasing decisions reflected what it did in ordinary service.",
+    "Coal prices, strikes and wages also moved against steam after the war, and no calculation made in 1946 could settle what fuel would cost over a locomotive's life of several decades. Managements were choosing between forecasts as well as between machines."
+   ]
+  },
+  {
+   "heading": "Labour, manufacturing and the economics of adoption",
+   "blocks": [
+    "The largest savings appeared when dieselisation was complete rather than partial. While both forms of traction remained, a railway paid for two sets of depots, fuel supplies and skills. Once the last steam engine had gone from a district, the water tanks, ash pits and roundhouses could go too [4]. The logic pushed companies towards rapid and total conversion, even where individual steam locomotives had years of useful life left. Jeffrey Schramm's study of the American transition concludes that railroads dieselised mainly to control costs, especially labour costs, though companies followed different strategies at different times [12].",
+    "The human consequence was the disappearance of whole trades. Boilermakers, hostlers and water-supply staff had no equivalent in a diesel depot, and towns that existed because steam engines had to be serviced at regular intervals lost their purpose. The most public conflict concerned the locomotive fireman. A diesel has no fire, but union agreements kept a second man in the cab. In November 1959 the carriers proposed a general revision of working rules. The dispute lasted until Congress, in Public Law 88-108 of 28 August 1963, sent the firemen question to compulsory arbitration [8].",
+    "The award of 26 November 1963 allowed each carrier to list the freight and yard crews on which it considered a fireman unnecessary. The union could protect up to 10 per cent of those crews. The remaining posts could be eliminated, with severance pay or continued employment according to length of service, and yard engines could run without a fireman only if fitted with a working dead-man control [8]. The arrangement took effect on 7 May 1964, after the Supreme Court had declined to intervene [8]. More than two decades had passed since the first road freight diesels. The labour saving that is often treated as an automatic property of the machine was in fact the product of a long negotiation about who should receive the gains.",
+    "On the manufacturing side, the transition destroyed an industry and created another. Steam locomotives were largely built to each railway's own specification. Diesel builders sold standard models with parts that could be produced in quantity and held in stock [3]. Economists have found the case instructive. Leonardo Felli and François Ortalo-Magné note that American railways reduced their investment in steam from about 1924, the year in which a diesel was first demonstrated commercially, and several years before investment in diesels took off [7]. Their model explains this as rational anticipation. A company that expects a better machine to arrive will buy fewer of the old kind and work them harder.",
+    "The same model includes learning by doing: each locomotive built makes the next cheaper, so early buyers confer a benefit on later ones for which they are not paid [7]. On this view the slow start and sudden finish of dieselisation need no special explanation from conservatism or marketing. The authors are careful to say that other mechanisms also operated, including the wish to wait for information and the need to create fuelling and repair facilities [7]. The depression of the 1930s and the war complicate any simple reading of the statistics."
+   ]
+  },
+  {
+   "heading": "Britain: conversion in haste",
+   "blocks": [
+    "British experience shows that the same technology could produce a very different result. The nationalised railway inherited worn-out equipment in 1948, had abundant domestic coal, and built 1,487 new steam locomotives between 1948 and 1953 [10]. The Modernisation Plan, published in December 1954, reversed the policy. It was to cost £1.24 billion and included about 2,500 main-line diesels. A pilot scheme of 171 locomotives was intended to test competing designs before large orders were placed [10].",
+    "The test was not completed. As losses mounted, orders were increased in 1957 and again in 1958, when the target became 2,300 diesels by the end of 1963. The intended three standard types became 14 designs. Many were unreliable, and a large number were withdrawn after about ten years [10]. Money was also spent on marshalling yards for wagonload freight at the moment when that traffic was leaving the railway, and the final cost exceeded £1.6 billion [10]. The rolling-stock appendix of the 1963 Beeching report allows the pace of change to be followed year by year.",
+    {
+     "table": {
+      "caption": "British Railways locomotive stock at 31 December [9]",
+      "head": [
+       "Year",
+       "Steam",
+       "Diesel shunting",
+       "Other diesel"
+      ],
+      "rows": [
+       [
+        "1953",
+        "18,589",
+        "252",
+        "8"
+       ],
+       [
+        "1955",
+        "17,960",
+        "447",
+        "9"
+       ],
+       [
+        "1957",
+        "16,959",
+        "775",
+        "28"
+       ],
+       [
+        "1958",
+        "16,108",
+        "1,091",
+        "110"
+       ],
+       [
+        "1959",
+        "14,457",
+        "1,373",
+        "427"
+       ],
+       [
+        "1960",
+        "13,276",
+        "1,708",
+        "842"
+       ],
+       [
+        "1961",
+        "11,691",
+        "1,894",
+        "1,285"
+       ],
+       [
+        "1962",
+        "8,796",
+        "2,010",
+        "1,673"
+       ]
+      ]
+     }
+    },
+    "Two features stand out. Until 1957 dieselisation was almost entirely a matter of shunting engines, as it had been in the United States before 1934. Then in five years the fleet of larger diesels rose from 28 to 1,673 while the steam fleet nearly halved. The 8,163 steam locomotives that disappeared between the end of 1957 and the end of 1962 were not replaced one for one, since the diesel fleet of both kinds grew by only 2,880. Part of the difference reflects higher availability, some of the work passed to multiple-unit trains, and part of it reflects traffic that had gone.",
+    "The last steam locomotive for British Railways was completed in 1960, only eight years before the type was withdrawn from the standard-gauge network [10]. A machine normally expected to work for several decades had become an embarrassment in less than one. Historians including Christian Wolmar and David Henshaw have called the Plan a costly failure and a missed opportunity, while Tanya Jackson has argued that it laid the foundations of the InterCity network and of 25-kilovolt electrification [10]. Its lasting political effect was that the Treasury ceased to trust the railway's investment proposals [10]."
+   ]
+  },
+  {
+   "heading": "Losing the passenger: Beeching and Amtrak",
+   "blocks": [
+    "Better traction did not solve the problem of demand. Richard Beeching's report of March 1963 stated the point plainly: neither modernisation nor more economical working could make the railway pay in its existing form [9]. The number of private cars in Britain had risen from 1.9 million in 1938 to 6.0 million in 1961, and was expected to reach 13 million by 1970 [9]. The operating loss for 1961 was £86.9 million, or £135.9 million once interest and other central charges were included [9].",
+    "The report's distinctive contribution was measurement. One third of route mileage carried 1 per cent of passenger-miles, and half of all stations produced 2 per cent of passenger receipts [9]. Its analysis of a rural stopping service can be reconstructed. Assume one diesel train an hour each way from seven in the morning to ten at night, or 224 trains a week. At between 4 and 6 shillings per train-mile, movement alone cost £45 to £67 a week for each mile of route. At 2 pence per passenger-mile, 6,000 passengers a week brought in £50.",
+    {
+     "eq": "R = p · n / 240",
+     "where": "R is weekly revenue in pounds per mile of route, n the passengers carried per week over that mile, p the fare in old pence per mile; there were 240 pence in a pound"
+    },
+    "On these assumptions 6,000 passengers a week barely covered the cost of running the trains, and about 10,000 were needed where freight already paid for the track. A line dependent on passengers alone needed about 17,000 [9]. The arithmetic was sound. The debate has concerned the assumptions: a fixed train every hour, stations staffed at £2,500 a year, and full signalling were features of the existing railway, not laws of nature.",
+    "The proposed remedy was smaller than its reputation. Withdrawing the listed services was expected to save £33 million a year and lose £15 million of revenue, a net gain of £18 million before savings on track and signalling [9]. Set against a total deficit of £135.9 million, that is about 13 per cent. The report proposed closing 2,363 stations and some 5,000 route miles to passengers, and closures continued under governments of both parties, but the railway did not return to profit [10].",
+    "The American crisis followed a similar curve under different ownership. Rail held 74 per cent of commercial intercity passenger-miles in 1945 and 32 per cent in 1957. Passenger route-miles fell from 107,000 in 1958 to 49,000 in 1970, and the loss of the mail contracts in 1967 removed a hidden subsidy [11]. The Rail Passenger Service Act, signed on 30 October 1970, transferred the burden to a federally funded corporation. When Amtrak began on 1 May 1971 it kept 184 of the 366 trains then running [11]. Private railways were thus relieved of passengers in order to survive on freight.",
+    "Beeching's constructive proposal pointed in the same direction. He described 'liner trains' of permanently coupled flat wagons carrying large containers between about 55 terminals, with door-to-door costs below those of road haulage at distances of around 100 miles and more [9]. The network was costed at £100 million. It rested on a simple insight: the train is cheap to run once assembled, and what ruins the economics of rail freight is collecting, sorting and delivering individual wagons. Container traffic became an established British Rail business under the name Freightliner [10], and the same principle governs the long intermodal trains that diesel locomotives now haul across North America."
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "Three disagreements run through the literature. The first is whether steam was abandoned too early. Engineers who admire the last steam designs point to the Niagara figures, and to the fact that a mature technology in poor condition was being compared with a new one receiving every attention [3, 6]. The case has substance in so far as it corrects the idea that steam was simply obsolete by 1946. It is weaker as a counterfactual, because it assumes that the best practice of one elite class could have been made general, and because it gives little weight to the cost of labour after the war.",
+    "The second concerns agency. One interpretation emphasises the marketing, credit and standardisation offered by General Motors, and treats dieselisation as something sold to the railways. Another emphasises the railways' own calculations and their very different circumstances. Schramm's finding that some companies acted because of legislation in the 1920s, others in pursuit of streamlined publicity in the 1930s and others for performance in the 1940s supports a plural explanation [12]. So does the contrast between arid western lines and coal-hauling eastern ones [5].",
+    "The third is whether the closures of the 1960s were justified. Defenders can point to the concentration of traffic revealed by the surveys. Critics argue that the report undervalued the contribution of branches to the main lines, considered closure more seriously than cheaper operation, and ignored social benefits. The report did in fact address feeder traffic, allowing £3 million of the lost revenue under that heading [9], so the quarrel is about the size of the allowance and not its absence. It also dismissed rail buses and thinner services in a few paragraphs [9]. Because the closed lines cannot be observed as they would have been, neither side can prove its case from the outcome.",
+    "The evidence itself has limits. Railway accounts allocated joint costs by convention, as the Beeching report openly acknowledged when it said that such allocations could not be made beyond dispute [9]. Manufacturers published successes. Trials used favourable locomotives. A cautious conclusion is that the diesel's superiority was genuine but was a property of the whole system, including labour agreements, depots, parts supply and traffic, and not of the engine alone. Schramm's final observation is the most sobering. Dieselisation in the United States was complete by 1960, and the industry went on declining for another two decades [12]. A better locomotive could lower the cost of running a railway. It could not decide what a railway was for."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Compression ignition",
+   "def": "Ignition of fuel by the temperature of air that has been compressed in the cylinder, without a spark or flame."
+  },
+  {
+   "term": "Diesel-electric transmission",
+   "def": "A drive in which a diesel engine turns a generator whose current feeds motors geared to the axles."
+  },
+  {
+   "term": "Tractive effort",
+   "def": "The force that a locomotive exerts at the rim of its driving wheels to move itself and its train."
+  },
+  {
+   "term": "Adhesion",
+   "def": "The friction between wheel and rail, which limits tractive effort to a fraction of the weight on the driven axles."
+  },
+  {
+   "term": "Dynamic braking",
+   "def": "Braking in which traction motors act as generators and the electricity produced is dissipated as heat in resistors."
+  },
+  {
+   "term": "Multiple-unit control",
+   "def": "Operation of several coupled locomotives or powered vehicles from a single cab."
+  },
+  {
+   "term": "Availability",
+   "def": "The proportion of time during which a locomotive is fit and ready for service."
+  },
+  {
+   "term": "Learning by doing",
+   "def": "The fall in production cost that results from accumulated experience of making a product."
+  },
+  {
+   "term": "Joint cost",
+   "def": "A cost, such as that of track, incurred for several services together and divisible between them only by convention."
+  }
+ ],
+ "check": [
+  {
+   "q": "In the New York Central trial of 1946, which item accounted for most of the diesel's lower operating cost per mile?",
+   "a": "Fuel",
+   "wrong": [
+    "Repairs",
+    "Crew wages",
+    "Enginehouse expenses"
+   ],
+   "why": "Fuel cost 41 cents a mile for steam and 28 for the diesel. Repairs and crew wages per mile were almost equal."
+  },
+  {
+   "q": "Why does a diesel locomotive need a transmission when a steam locomotive does not?",
+   "a": "The engine gives no force at rest and full power only near its rated speed",
+   "wrong": [
+    "Diesel fuel burns too slowly to move pistons directly",
+    "Steam engines have more cylinders and therefore more power",
+    "Diesel wheels are too small to be driven by rods"
+   ],
+   "why": "Steam can push on a stationary piston. A diesel must keep turning, so generator and motors match its constant power to the varying force needed at the rail."
+  },
+  {
+   "q": "What did the arbitration award of November 1963 decide?",
+   "a": "Most firemen's posts on freight and yard diesels could be eliminated, with protection for existing staff",
+   "wrong": [
+    "Every diesel locomotive must carry a fireman",
+    "Diesels must be withdrawn from yard service",
+    "Railways must return firemen to steam locomotives"
+   ],
+   "why": "The union could retain firemen on up to 10 per cent of the listed crews, and long-serving staff received job or severance protection."
+  },
+  {
+   "q": "About what share of the total 1961 British deficit would the listed passenger closures have removed, by the Beeching report's own estimate before track savings?",
+   "a": "About 13 per cent",
+   "wrong": [
+    "About 45 per cent",
+    "About 75 per cent",
+    "All of it"
+   ],
+   "why": "The net annual improvement was put at £18 million, against a deficit of £135.9 million including interest and central charges."
+  }
+ ],
+ "discussion": [
+  "If the best steam locomotives were competitive with diesels in 1946, was it rational for railways to abandon the technology entirely within about ten years?",
+  "Who should receive the savings when a new machine removes the need for a skilled job, and what does the firemen's dispute suggest about how such questions are settled?",
+  "How should a public railway value a lightly used line whose costs are certain but whose social benefits are hard to measure?"
+ ],
+ "sources": [
+  {
+   "title": "Rudolf Diesel",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rudolf_Diesel"
+  },
+  {
+   "title": "Diesel cycle",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Diesel_cycle"
+  },
+  {
+   "title": "Diesel locomotive",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Diesel_locomotive"
+  },
+  {
+   "title": "Freight-Service Diesel-Electric Locomotive, 1939: National Historic Mechanical Engineering Landmark (brochure, 1982)",
+   "publisher": "American Society of Mechanical Engineers",
+   "url": "https://asme.org/getmedia/3533d167-5b07-46d7-baf5-b5e8a35c82f8/78.pdf"
+  },
+  {
+   "title": "Dieselisation",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dieselisation"
+  },
+  {
+   "title": "New York Central Niagara",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/New_York_Central_Niagara"
+  },
+  {
+   "title": "Technological Innovations: Slumps and Booms (L. Felli and F. Ortalo-Magné, CARESS Working Paper 97-17, 1997)",
+   "publisher": "University of Pennsylvania",
+   "url": "https://economics.sas.upenn.edu/sites/default/files/filevault/97-17.pdf"
+  },
+  {
+   "title": "Thirtieth Annual Report of the National Mediation Board, fiscal year 1964",
+   "publisher": "National Mediation Board (United States)",
+   "url": "https://nmb.gov/NMB_Application/wp-content/uploads/2025/05/1964-Annual-Report.pdf"
+  },
+  {
+   "title": "The Reshaping of British Railways, Part 1: Report (HMSO, 1963)",
+   "publisher": "British Railways Board, hosted by the Railways Archive",
+   "url": "https://railwaysarchive.co.uk/documents/BRB_Beech001a.pdf"
+  },
+  {
+   "title": "History of rail transport in Great Britain 1948-1994",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_rail_transport_in_Great_Britain_1948%E2%80%931994"
+  },
+  {
+   "title": "Amtrak",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Amtrak"
+  },
+  {
+   "title": "Out of Steam: Dieselization and American Railroads, 1920-1960 (J. W. Schramm, 2010; abstract)",
+   "publisher": "Missouri University of Science and Technology",
+   "url": "https://scholarsmine.mst.edu/his_polsci_facwork/145"
+  }
+ ]
+}

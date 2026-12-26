@@ -35,6 +35,8 @@ Reported by the writers. Nothing here has been confirmed yet.
 - railways 07: the 1831 account blames Sans Pareil's stop on its pump and melted plug, not a cracked cylinder; overweight by about 560-616 lb, not 300.
 - railways 08: Booth dates Rocket's Chat Moss crossing 1 January 1830, not 28 December 1829.
 - steam-engine (chapters 13-16, find the exact place): Nasmyth's steam-hammer patent dated 9 December 1842, as on Wikipedia; his memoir says June 1842.
+- railways 19: "more than 9 trillion yen" is out of date (Nagoya section alone now 11.0 trillion); the claim that a wide gap needs a less precise guideway conflicts with a 2005 FRA report.
+- railways outline: "about 1 million km" of track is low (about 1.38 million route km); standard gauge about 60%, not 55%.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -101,3 +103,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - steam-engine 14: Charlotte Dundas trial (1802 or 1803); the Savannah's engine use.
 - steam-engine 15: Sultana deaths 1,100 to 1,547; 1833 Act's daily limit for ages 9-12 given as 8 or 9 hours; safety-table averages are the writer's own: recompute.
 - steam-engine 16: efficiencies recalculated by the writer from Thomson's 1849 data: recompute.
+- railways 17: Beeching stock table read from OCR; Niagara trial figures rest on Wikipedia.
+- railways 18: Adamuz (2026) inquiry unfinished; network lengths will date.
+- railways 19: Chuo opening date unsettled; 13,000 yen per passenger is the writer's estimate; L0/N700 energy sources conflict; Kemper's 1934 date was taken from the family edition: find a source.
+- railways 20: Indian income figures come from the 2010 working paper, not the 2018 published version; traffic densities calculated from mixed years; bison section rests on Wikipedia.

@@ -1,0 +1,376 @@
+{
+ "n": 18,
+ "title": "High-Speed Rail as a System: Physics, Safety and Public Investment",
+ "when": "1964 – today",
+ "abstract": "High-speed rail is often presented as a triumph of fast trains. This chapter argues that it is better understood as a new kind of railway line whose value depends on geometry, control and traffic. It begins with the Tōkaidō Shinkansen of 1964, which combined proven components, was approved on an unrealistic budget and cost almost twice as much. Simple physics then shows why curve radius, air resistance and braking distance dominate design, using figures from the French speed records. Japanese and French approaches are compared, and accidents at Eschede, Wenzhou and Adamuz are examined as failures of testing, signalling and inspection. The second half turns to economics: the Channel and Gotthard tunnels, the European auditors' criticism of costs, and the World Bank's assessment of China. The central finding is that traffic density matters more than speed in deciding whether such a railway repays its cost.",
+ "sections": [
+  {
+   "heading": "A system assembled from known parts",
+   "blocks": [
+    "In 1964 Japan opened a railway on which trains ran at 210 kilometres per hour as an everyday service. Vaclav Smil, who has examined it as a case in the history of technology, points out that it required no fundamental invention [1]. Steel wheels on steel rails, ballasted track, electric motors and overhead alternating-current supply were all established. Its chief engineer, Hideo Shima, told the World Bank in 1960 that the scheme contained no experimental factor and was an integration of proven advances [1]. That was a negotiating position, since the Bank was reluctant to finance experiments, but it was also a fair description.",
+    "Nor was high speed itself new. German electric railcars had exceeded 200 kilometres per hour on a military test line in 1903, and French locomotives reached 331 in 1955 [3]. These were demonstrations. They showed what a carefully prepared vehicle could do once on a cleared line. The unanswered question was whether speeds above 200 could be offered many times an hour, for decades, by ordinary staff carrying ordinary passengers. This is a question about systems, and it explains why the decisive innovation was the railway line rather than the train.",
+    "Japan's circumstances forced the issue. Its network had been built to a gauge of 1,067 millimetres with tight curves, which could not be adapted to high speed [2]. The route between Tokyo and Osaka was reaching saturation. A pre-war project for a standard-gauge line had left behind some land and tunnels when it was abandoned during the war [1, 2]. Since a new line was needed in any case for capacity, it could be designed without compromise: standard gauge, no level crossings, no freight, and no slower trains.",
+    "The proposal was unfashionable. In the late 1950s cheap oil favoured the car, and jet aircraft were entering service. Many experts expected railways to decline everywhere as they were already declining in the United States [1]. Approval came in December 1958 and construction began in April 1959. The budget presented to government was 194.8 billion yen. The final cost was about 380 billion [1]. Smil calls the first figure unrealistically low and links it to the need to secure approval. The president of Japanese National Railways, Shinji Sogō, and Shima both resigned in 1963 because of the overrun, and neither held office when the line opened on 1 October 1964 [1, 2].",
+    "The World Bank's loan of 80 million dollars was about 15 per cent of the original budget [1], and a smaller fraction of the final one. Its importance was partly political, for an international commitment made abandonment more difficult. The pattern of a low initial estimate, a commitment that cannot easily be reversed, and a cost close to double the forecast will be familiar from later megaprojects. What is unusual is that this project then attracted enough traffic to make the question of blame seem unimportant."
+   ]
+  },
+  {
+   "heading": "The physics of speed: curves, air and stopping",
+   "blocks": [
+    "Three physical constraints shape every high-speed line. The first is curvature. A train rounding a curve at speed v on radius R requires a lateral acceleration, part of which is supplied by raising the outer rail, known as cant, and part of which is felt by passengers and track.",
+    {
+     "eq": "a = v² / R",
+     "where": "a is lateral acceleration in m/s², v speed in m/s, R curve radius in metres"
+    },
+    "The first Shinkansen line was built with a minimum radius of 2,500 metres [1, 2]. At its original 210 kilometres per hour, or 58.3 metres per second, the acceleration is 1.36 m/s², about 14 per cent of gravity. At 285 kilometres per hour on the same curve it is 2.51 m/s², almost twice as much. Later lines adopted 4,000 metres as the minimum [1]. That radius reduces the figure at 285 to 1.57 m/s². Because the radius required rises with the square of speed, geometry fixed in the 1960s still restrains the busiest line in Japan, whatever trains are bought for it. It also explains why upgrading an old railway to more than about 200 kilometres per hour is usually impractical. The curves were laid for steam.",
+    "Chinese design standards, codified long after the first Shinkansen, allow the rule to be checked. The normal minimum radius rises from 2,200 metres at 200 kilometres per hour to 7,000 at 350 [7]. The final column of the table divides the square of speed by the radius. The result is nearly constant, and close to the value for Tokyo to Osaka in 1964. Engineers in different countries and decades have arrived at almost the same tolerance, because it is set by the human body and the stability of track and not by the power of trains.",
+    {
+     "table": {
+      "caption": "Normal minimum curve radius in Chinese standards for high-speed lines on ballastless track where given [7]; lateral acceleration calculated here",
+      "head": [
+       "Design speed (km/h)",
+       "Minimum radius (m)",
+       "v²/R (m/s²)"
+      ],
+      "rows": [
+       [
+        "200",
+        "2,200",
+        "1.40"
+       ],
+       [
+        "250",
+        "3,200",
+        "1.51"
+       ],
+       [
+        "350",
+        "7,000",
+        "1.35"
+       ],
+       [
+        "210 (Tōkaidō, 1964)",
+        "2,500",
+        "1.36"
+       ]
+      ]
+     }
+    },
+    "The second constraint is the air. Aerodynamic drag grows approximately as the square of speed, and the power needed to overcome it as the cube.",
+    {
+     "eq": "F = k · v² ;  P = F · v = k · v³",
+     "where": "F is aerodynamic drag, k a constant that depends on the size, shape and surface of the train, v speed, P the power needed to overcome drag"
+    },
+    "French record trials provide real numbers. Before the final modifications in 1990, the test train's aerodynamic drag was measured at 88 kilonewtons at 460 kilometres per hour [5]. That is a power of 11.2 megawatts for air resistance alone. Scaled by the square of speed, the drag at 574.8 kilometres per hour would be about 137 kilonewtons. The train that reached that speed on 3 April 2007 had 19.6 megawatts, against 9.3 for the standard model [5]. Dividing 19.6 megawatts by 159.7 metres per second gives an available force of only about 123 kilonewtons. The record would have been impossible with the earlier drag. Engineers reported a reduction of about 15 per cent, which brings the estimate to roughly 117 kilonewtons and leaves a small margin [5]. The calculation is approximate, since the two trains differed in length and shape, but it shows why each increment of speed becomes so expensive.",
+    "The third constraint is stopping. With a steady deceleration of 0.7 metres per second squared, a plausible value for service braking, a train at 285 kilometres per hour needs about 4.5 kilometres to stop. No driver can see that far, and no lineside signal can be read reliably at such a speed. The signalling must therefore be in the cab, and the system must be able to apply the brakes itself. At the minimum interval of three minutes used on the Tōkaidō line [2], successive trains at full speed are about 14 kilometres apart, so the braking distance is protected with a margin that the control system must continuously verify."
+   ]
+  },
+  {
+   "heading": "Two architectures: Japan and France",
+   "blocks": [
+    "The Shinkansen distributed its motors along the train. Shima argued in the late 1950s that this would limit axle loads, reduce stress on the track and allow the motors to be used for braking [1]. Because so many axles were driven, trains could accelerate quickly, which matters on a line with frequent stations. Air-sealed bodies wide enough for five seats across gave a 16-car train 1,323 places [2]. At 16 trains an hour that is about 21,000 seats an hour in each direction. The line was conceived as a conveyor, and its economics follow from filling it.",
+    "Isolation was as important as speed. Nothing else uses the track. There are no level crossings, and the railway closes from midnight to six in the morning for inspection and repair [1, 2]. Automatic train control enforces speed, centralised traffic control manages the whole line, and since 1992 an earthquake system has detected the first, weaker seismic waves and begun braking before the stronger ones arrive [1, 2]. Average delay, including that caused by weather and earthquakes, has been reported in tens of seconds: 36 in 2013 and 24 in 2016 [1, 2].",
+    "France chose differently. The TGV, first planned with gas turbines and converted to electric power after the oil crisis of 1973, began public service between Paris and Lyon on 27 September 1981 [4]. It kept its power cars at the ends and linked its coaches in a fixed articulated set, with adjoining coaches sharing a bogie [4]. More significantly, France already had standard gauge. A TGV could leave the new line and continue on conventional tracks to city-centre stations and to towns that would never justify a new line. High-speed infrastructure could therefore be built in stages, each producing benefits beyond its own ends.",
+    "The two approaches embody different views of what high-speed rail is for. The Japanese model maximises reliability and capacity on a corridor and accepts high construction cost. The French model maximises geographical reach and accepts some exposure to the delays of the older network. Germany and others built lines that also carried slower traffic, which widened their use but imposed gentler gradients and more complicated operation. Spain, whose traditional gauge was broader, built new lines to standard gauge and created by January 2025 a network of 3,973 kilometres, the longest in Europe [3].",
+    "Noise set another limit. In Japan sound levels must stay below about 70 to 75 decibels in built-up areas, and such areas make up 86 per cent of the route between Tokyo and Osaka. Smil notes that aerodynamic noise rises with roughly the sixth power of speed [1]. On that rule an increase from 210 to 285 kilometres per hour multiplies the acoustic power by a factor of about six, or 8 decibels. The long, flattened noses of recent trains are shaped less for drag than to reduce the pressure wave that emerges from tunnels as an audible boom [2]. Speed had become an environmental question as well as a mechanical one."
+   ]
+  },
+  {
+   "heading": "Safety and its limits",
+   "blocks": [
+    "More than ten billion passengers have used the Shinkansen without a passenger death from collision or derailment [2]. Two trains have derailed in passenger service, one in the Niigata earthquake of 23 October 2004 and another in a blizzard in 2013, with no deaths [2]. The record is sometimes simplified into a claim that nobody has ever been killed, which is wrong. A passenger died after being caught in a door, and there have been suicides [2]. The French network has also avoided passenger deaths in normal high-speed operation, although a test train derailed at Eckwersheim in 2015, killing eleven people [4].",
+    "Three other accidents show how such systems fail. On 3 June 1998 a German ICE derailed at Eschede at about 200 kilometres per hour, and 101 people died [8]. Its wheels consisted of a steel tyre separated from the wheel body by a rubber ring, adopted to cure vibration. The tyre flexed slightly at each revolution, about 500,000 times a day, and a fatigue crack grew until it broke. The design had come from trams and had not been tested at high speed in Germany. A tram operator had warned others about cracks in similar wheels in 1997, and automatic checks had flagged a defect in the wheel in the week before the crash [8]. The case became a standard lesson in fatigue: a component may pass every static test and still fail after many small cycles.",
+    "The collision near Wenzhou in China on 23 July 2011 was a failure of information. Lightning damaged a trackside signalling unit. Instead of failing safe, it reported that an occupied section was clear, and a second train was allowed to enter. Neither train was travelling faster than 99 kilometres per hour, yet 40 people died [9]. The official investigation blamed severe design defects in the control equipment, inadequate inspection and poor response to the malfunction. It named 54 officials as responsible and criticised the former railway minister for compressing the construction schedule [9]. The cause was therefore not speed but the haste with which safety equipment had been approved.",
+    "On 18 January 2026 the rear coaches of a train on the Madrid to Seville line derailed near Adamuz and obstructed the opposite track. A second train struck them about 20 seconds later, and 46 people were killed. Preliminary findings pointed to a faulty rail weld on a section renewed in May 2025, and to track-circuit monitoring whose alarm threshold was too low to report a change recorded the previous night [10]. The inquiry was still in progress in the reports used here, so any conclusion must be provisional. Taken together the cases support a consistent interpretation. High-speed rail is very safe where design, construction and maintenance are independently checked, and its margin disappears when a small defect passes through several of those checks unnoticed."
+   ]
+  },
+  {
+   "heading": "Tunnels as economic experiments",
+   "blocks": [
+    "High-speed and high-capacity railways need gentle gradients and curves, and in difficult country that means tunnels. Two European examples have been studied closely enough to compare intention with outcome. The Channel Tunnel, opened in 1994, was financed privately. Ricard Anguera's evaluation, published in 2006, found that construction costs had roughly doubled and that forecasts had greatly overestimated the size and growth of the cross-Channel market [11]. The tunnel did win about the share of traffic predicted, but only through a price war with the ferries that reduced everyone's revenue.",
+    "Anguera concluded that the British economy would have been better off if the tunnel had never been built [11]. The structure of the finding is as interesting as the verdict. Users gained a great deal, chiefly through lower fares and not through saved time, while the owners of the tunnel and the ferries lost heavily. Resources had in effect been transferred from investors to travellers. The evaluation covered only the first decade of an asset designed to last for more than a century, and it did not claim to measure political or strategic value. Those who dispute its conclusion generally do so on these grounds.",
+    "The Gotthard Base Tunnel, 57.1 kilometres long and opened in 2016, was publicly financed for a public purpose: to move freight from Alpine roads to rail. In 2025 it carried an average of 155 trains a day, 66 for passengers and 89 for freight. Rail tonnage on the route rose from 15.3 million tonnes in 2015 to 17.9 million in 2024, and daily passengers from 9,000 to about 16,400 [12]. Yet 960,000 lorries still crossed the Swiss Alps in 2024, against a legal target of 650,000. The federal transport office estimates that there would be about 800,000 more without the base tunnels [12]. Whether this is success or failure depends on whether one compares the result with the target or with the world in which the tunnel does not exist.",
+    "The Gotthard case also shows vulnerability. A derailment in August 2023 closed one of its two tubes for more than a year [12]. A base tunnel concentrates traffic that was formerly spread over several routes, so the same quality that makes it efficient makes an interruption costly."
+   ]
+  },
+  {
+   "heading": "Counting the cost in Europe and China",
+   "blocks": [
+    "The European Court of Auditors examined ten high-speed lines in 2018. Excluding tunnelling projects, they cost an average of 25 million euros per kilometre. Trains ran at only about 45 per cent of design speed on average, two lines achieved an average above 200 kilometres per hour, and none exceeded 250 [6]. Since cost rises steeply with design speed, the auditors questioned whether very high speed had been necessary in each case. They called the European network an ineffective patchwork because national governments had built sections without completing links between them [6].",
+    {
+     "table": {
+      "caption": "High-speed lines audited by the European Court of Auditors, 2018, in million euros [6]",
+      "head": [
+       "Line",
+       "Initial cost per km",
+       "Final cost per km",
+       "Cost per minute saved"
+      ],
+      "rows": [
+       [
+        "Madrid-Barcelona-French border",
+        "11.0",
+        "15.2",
+        "39.7"
+       ],
+       [
+        "LGV Est Européenne",
+        "12.9",
+        "16.5",
+        "51.6"
+       ],
+       [
+        "Rhin-Rhône",
+        "14.9",
+        "18.8",
+        "34.5"
+       ],
+       [
+        "Berlin-Munich",
+        "12.4",
+        "21.9",
+        "104.9"
+       ],
+       [
+        "Stuttgart-Munich",
+        "6.9",
+        "49.7",
+        "368.7"
+       ]
+      ]
+     }
+    },
+    "Traffic determines whether such sums can be justified. The auditors used a benchmark of nine million passengers a year, and only three of the lines examined exceeded it in 2016 [6]. The reason can be shown with an annual capital charge.",
+    {
+     "eq": "c = K · i / [1 − (1 + i)^(−N)] / D",
+     "where": "c is capital cost per passenger-kilometre, K construction cost per kilometre, i the interest rate, N the repayment period in years, D annual passengers per kilometre of line"
+    },
+    "Take 25 million euros per kilometre, 4 per cent and 40 years, chosen here for illustration. The annual charge is about 1.26 million euros per kilometre. At nine million passengers it adds 14 cents to the cost of each passenger-kilometre, or 70 euros on a journey of 500 kilometres, before a train has moved. At 95 million, the density the World Bank gives for the line between Tokyo and Osaka [7], it adds 1.3 cents. No plausible improvement in engineering matters as much as this ratio. The success of the first Shinkansen was largely a matter of geography.",
+    "China has carried the argument furthest. Its network opened in earnest in 2008 and passed 50,000 kilometres by 2025, more than two thirds of the world total [3]. A World Bank study of 2019 put average construction cost at 17 to 21 million dollars per kilometre, about two thirds of the level elsewhere, despite extensive use of viaducts. It credited standardised designs, a steady programme and a competitive supply industry more than low wages [7]. The same study estimated the economic return on the network as it stood in 2015 at 8 per cent, and set out the components.",
+    {
+     "table": {
+      "caption": "World Bank estimate of costs and benefits of China's high-speed network as of 2015, in billions of 2015 yuan discounted at 7 per cent [7]",
+      "head": [
+       "Component",
+       "Value"
+      ],
+      "rows": [
+       [
+        "Construction cost",
+        "-3,367"
+       ],
+       [
+        "Infrastructure maintenance",
+        "-465"
+       ],
+       [
+        "Greenhouse gas effect",
+        "-126"
+       ],
+       [
+        "Passengers' time savings",
+        "2,209"
+       ],
+       [
+        "Operating cost savings",
+        "889"
+       ],
+       [
+        "Regional benefits",
+        "596"
+       ],
+       [
+        "Generated traffic",
+        "473"
+       ],
+       [
+        "Conventional rail construction deferred",
+        "442"
+       ],
+       [
+        "Accident and road congestion savings",
+        "11"
+       ],
+       [
+        "Net total",
+        "662"
+       ]
+      ]
+     }
+    },
+    "Three points deserve emphasis. Saved time provides nearly half of gross benefits, so the result depends on the value placed on passengers' hours. The greenhouse entry is negative, for reasons examined in the next section. And the outcome is highly sensitive to traffic. With 15 million passengers a year instead of 23 million the return would fall to about 5 per cent, and at about 7 million it would be zero [7]. Lines of 350 kilometres per hour with dense traffic could cover debt service, while many 250-kilometre lines could barely pay for operation and maintenance [7]. The study took no account of lines built later, many of them in less populated regions."
+   ]
+  },
+  {
+   "heading": "Energy, carbon and the choice of speed",
+   "blocks": [
+    "Electric trains are commonly described as a low-carbon form of transport, and per passenger they usually are. For high-speed rail the claim needs three qualifications. The first is speed itself. The World Bank's study notes that a high-speed service typically produces about twice the carbon dioxide per passenger-kilometre of a conventional electric train, though only a third to a half of that of an aircraft [7]. A passenger who changes from a slow train to a fast one therefore increases emissions, while one who changes from an aircraft reduces them.",
+    "The second is electricity supply. With the Chinese grid of the time, which emitted 0.98 kilograms for each kilowatt-hour, operation produced 35 to 60 grams per passenger-kilometre at 75 per cent occupancy [7]. In a country with nuclear or renewable generation the figure is far smaller. The same train can thus have very different consequences on either side of a frontier, and its performance improves without any change to the railway as the grid is decarbonised.",
+    "The third is construction. Cement, steel and site energy for a typical Chinese high-speed line release 25,000 to 35,000 tonnes of carbon dioxide per route-kilometre, depending on the proportion of bridges and tunnels [7]. The effect of traffic can again be calculated.",
+    {
+     "eq": "e = M / (D · N)",
+     "where": "e is construction emission per passenger-kilometre, M emission per kilometre of line, D annual traffic density, N the number of years over which the line is used"
+    },
+    "With 30,000 tonnes, 23 million passengers a year and an assumed life of 60 years, the construction share is about 22 grams per passenger-kilometre, a substantial addition to operation. With 50 million passengers it falls to 10 grams. With 5 million it rises to 100, which exceeds the operating emissions several times over where electricity is clean. This is why the net effect in China in 2015 was small. The study put the net effect of the network on emissions at only about 2 per cent, in effect close to neutral, because half of its passengers had moved from conventional trains. It expected a substantial reduction to develop as travel that would otherwise have shifted to air and road was retained by rail, and as electricity became cleaner [7].",
+    "The choice of design speed deserves the same scrutiny. According to Chinese feasibility studies, building a given line for 350 instead of 250 kilometres per hour adds between 10 and 30 per cent to its cost [7]. Over 300 kilometres at constant speed the faster train would save 21 minutes, less in practice because of acceleration and station stops. The aerodynamic force would be nearly twice as great. The European auditors made a similar point when they observed that lines built for very high speed were seldom used at that speed, and recommended that the need for it be tested in each case before public money was committed [6]. For many routes the more valuable improvement is a direct connection, a reliable interchange or a more frequent service.",
+    "Planning practice affects cost as well. The auditors found overruns of 78 per cent at the level of whole lines, and five of the ten lines were delayed by more than a decade [6]. Where building programmes are intermittent, each project must assemble its specialists and equipment afresh, and political sponsors change before completion. China's contractors were able to spread the cost of beam factories and launching machines over a long series of similar projects [7]. The lesson is not easily transferred, since it depends on a scale of construction, a system of land acquisition and a concentration of authority that other societies may be unable or unwilling to reproduce."
+   ]
+  },
+  {
+   "heading": "Evidence and debate",
+   "blocks": [
+    "The clearest effect of high-speed rail is on air travel. In Japan rail holds about 85 per cent of the combined market between Tokyo and Osaka, a journey of under two and a half hours, about 67 per cent to Hiroshima at three and three quarter hours, and about 10 per cent to Fukuoka at nearly five [3]. The decline with journey time is steep, and rail loses its advantage at about four hours. Similar substitution followed the opening of lines from Paris to Lyon and from Madrid to Seville [3]. In China, about half of high-speed passengers in 2015 came from conventional trains, a quarter from buses and cars, and only a tenth from aircraft [7]. The environmental benefit of a line therefore depends on local alternatives and cannot be assumed from its speed.",
+    "Effects on regional development are more contested. Advocates cite revived towns and wider labour markets. Sceptics reply that growth near stations may have moved from elsewhere, and that better links to a capital can drain a provincial city as easily as enrich it. The World Bank included regional benefits but showed that removing them would lower its estimated return from 8 to 6.8 per cent [7], a useful example of how to handle an uncertain quantity.",
+    "A third dispute concerns subsidy. Supporters often say that the Shinkansen was profitable. The first line was, but later extensions to thinly populated regions were more political in origin, and the debts associated with Shinkansen construction contributed to the breakup of Japanese National Railways in 1987 [2]. Smil judges that rapid trains need government support wherever they have been built, and that the proper comparison is with other public infrastructure such as motorways [1]. That argument shifts the question from whether a line makes a profit to whether its benefits exceed its cost, but it does not answer it for any particular line.",
+    "Comparisons between countries are hampered by definitions. Lists of high-speed railways mix new lines of 300 kilometres per hour with upgraded track at 200 [3]. Costs may or may not include land, stations, trains and interest. Evaluations made soon after opening miss long-term growth, while those made by promoters miss failures. Within these limits a cautious generalisation is possible. High-speed rail performs well between large cities roughly 300 to 900 kilometres apart, a range that Smil also proposes [1], where existing lines are congested and the new one can be filled. Outside those conditions the engineering may be equally impressive and the investment much harder to defend."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Cant",
+   "def": "The height by which the outer rail of a curve is raised above the inner one to supply part of the lateral acceleration."
+  },
+  {
+   "term": "Distributed traction",
+   "def": "An arrangement in which motors are placed under many vehicles of a train instead of in a locomotive or power car."
+  },
+  {
+   "term": "Cab signalling",
+   "def": "The display of signal and speed information inside the driving cab in place of, or in addition to, lineside signals."
+  },
+  {
+   "term": "Automatic train control",
+   "def": "A system that continuously compares a train's speed with the permitted speed and applies the brakes if it is exceeded."
+  },
+  {
+   "term": "Fail-safe",
+   "def": "The design principle that a fault should cause equipment to adopt its safest state, such as showing a line as occupied."
+  },
+  {
+   "term": "Metal fatigue",
+   "def": "The growth of cracks in a component under repeated loads that are individually too small to break it."
+  },
+  {
+   "term": "Traffic density",
+   "def": "The annual number of passengers, or tonnes, carried over each kilometre of a line."
+  },
+  {
+   "term": "Economic rate of return",
+   "def": "The discount rate at which a project's total benefits to society equal its total costs, including those not reflected in fares."
+  },
+  {
+   "term": "Base tunnel",
+   "def": "A long tunnel through the foot of a mountain range that avoids the gradients and curves of a higher route."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why does the original Tōkaidō Shinkansen line restrict the speed of modern trains more than later lines do?",
+   "a": "Its minimum curve radius is 2,500 metres, compared with 4,000 on newer lines",
+   "wrong": [
+    "Its rails are laid to narrow gauge",
+    "It has no overhead electric supply",
+    "It shares its track with freight trains"
+   ],
+   "why": "Lateral acceleration is v²/R, so a tighter curve must be taken more slowly. Alignment cannot be changed simply by buying better trains."
+  },
+  {
+   "q": "What did the official inquiry identify as central to the Wenzhou collision of 2011?",
+   "a": "Signalling equipment that showed an occupied section as clear after a lightning strike",
+   "wrong": [
+    "A fatigue crack in a wheel tyre",
+    "Excessive speed on a sharp curve",
+    "An earthquake that displaced the track"
+   ],
+   "why": "The equipment did not fail safe. Neither train exceeded 99 km/h, and the inquiry criticised design, inspection and management."
+  },
+  {
+   "q": "According to the World Bank study, about what traffic density would reduce the economic return on China's network to zero?",
+   "a": "About 7 million passengers a year",
+   "wrong": [
+    "About 23 million passengers a year",
+    "About 40 million passengers a year",
+    "About 95 million passengers a year"
+   ],
+   "why": "The estimate of 8 per cent applied at 23 million. At 15 million it fell to about 5 per cent, and at 7 million to zero."
+  },
+  {
+   "q": "What was the main source of the users' gains found in Anguera's evaluation of the Channel Tunnel?",
+   "a": "Lower fares caused by competition between the tunnel and the ferries",
+   "wrong": [
+    "Travel time savings as originally forecast",
+    "Higher employment in the construction industry",
+    "Reduced carbon emissions from air travel"
+   ],
+   "why": "The price war transferred money from the operators to travellers. The owners of both the tunnel and the ferries lost heavily."
+  }
+ ],
+ "discussion": [
+  "Should a project that is approved on a misleading estimate, but later proves valuable, be regarded as a success of planning or a failure of accountability?",
+  "If most of the benefit of a high-speed line is saved time, how should the time of business travellers, commuters and tourists be valued relative to one another?",
+  "Would you judge the Gotthard Base Tunnel against its legal target for lorry traffic or against an estimate of what would have happened without it, and why?"
+ ],
+ "sources": [
+  {
+   "title": "Fifty Years of the Shinkansen (V. Smil, The Asia-Pacific Journal: Japan Focus, 2014)",
+   "publisher": "Cambridge University Press",
+   "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/1570F2D69FE0D078C8C0C41D46CEAE11/S1557466014028162a.pdf/fifty-years-of-the-shinkansen.pdf"
+  },
+  {
+   "title": "Shinkansen",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Shinkansen"
+  },
+  {
+   "title": "High-speed rail",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/High-speed_rail"
+  },
+  {
+   "title": "TGV",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/TGV"
+  },
+  {
+   "title": "TGV world speed record",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/TGV_world_speed_record"
+  },
+  {
+   "title": "A European high-speed rail network: not a reality but an ineffective patchwork (Special Report 19/2018)",
+   "publisher": "European Court of Auditors",
+   "url": "https://op.europa.eu/webpub/eca/special-reports/high-speed-rail-19-2018/en/"
+  },
+  {
+   "title": "China's High-Speed Rail Development (M. Lawrence, R. Bullock and Z. Liu, 2019)",
+   "publisher": "World Bank",
+   "url": "https://documents1.worldbank.org/curated/en/933411559841476316/pdf/Chinas-High-Speed-Rail-Development.pdf"
+  },
+  {
+   "title": "Eschede train disaster",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Eschede_train_disaster"
+  },
+  {
+   "title": "Wenzhou train collision",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wenzhou_train_collision"
+  },
+  {
+   "title": "2026 Adamuz train derailments",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2026_Adamuz_train_derailments"
+  },
+  {
+   "title": "The Channel Tunnel: an ex post economic evaluation (R. Anguera, Transportation Research Part A 40, 2006; abstract)",
+   "publisher": "IDEAS/RePEc",
+   "url": "https://ideas.repec.org/a/eee/transa/v40y2006i4p291-315.html"
+  },
+  {
+   "title": "The Gotthard Base Tunnel, ten years on",
+   "publisher": "Swissinfo, Swiss Broadcasting Corporation",
+   "url": "https://www.swissinfo.ch/eng/swiss-democracy/the-gotthard-base-tunnel-ten-years-on/91672319"
+  }
+ ]
+}
