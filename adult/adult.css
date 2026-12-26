@@ -1,0 +1,40 @@
+/* Invention Lab, Advanced Edition: plain, compact, serious. Arial, small type, no animation. */
+:root{--ink:#1b1d21;--soft:#545b66;--panel:#f6f7f9;--line:#d9dde3;--accent:#1f3a5f;--ok:#1e6b3a;--bad:#9b2226;--font:Arial,"Helvetica Neue",Helvetica,"Cambria Math","Segoe UI Symbol",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;padding-bottom:26px;font:14px/1.62 var(--font);color:var(--ink);background:#fff}
+a{color:var(--accent)}img{max-width:100%}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}main:focus{outline:none}
+.container{width:min(1000px,100% - 32px);margin:0 auto}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:6px 10px;z-index:30}
+.site-header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.nav-wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;padding:8px 0}
+.logo{font-weight:700;font-size:15px;color:var(--ink);text-decoration:none;margin-right:auto}
+.site-nav{display:flex;gap:14px}.site-nav a{font-size:13px;color:var(--soft);text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}.site-nav a.active{color:var(--ink);border-color:var(--accent)}
+.mode-switch{font-size:12px;text-decoration:none;border:1px solid var(--accent);border-radius:3px;padding:6px 10px;white-space:nowrap}.mode-switch:hover{background:var(--accent);color:#fff}
+main{padding:22px 0 36px}
+h1{font-size:25px;line-height:1.25;margin:4px 0 6px}h2{font-size:18px;margin:30px 0 8px;padding-bottom:4px;border-bottom:1px solid var(--line)}h3{font-size:15px;margin:20px 0 6px}
+p{margin:9px 0}.soft{color:var(--soft)}.small{font-size:12.5px}
+.crumbs{font-size:12px;color:var(--soft);margin:0 0 8px}
+.btn{display:inline-block;font:700 13px/1.2 var(--font);text-decoration:none;color:#fff;background:var(--accent);border:1px solid var(--accent);padding:9px 14px;border-radius:3px;cursor:pointer}.btn:hover{background:#16304f}.btn.ghost{background:#fff;color:var(--accent)}
+.courses{display:grid;grid-template-columns:repeat(auto-fill,minmax(225px,1fr));gap:14px;margin-top:14px}
+.course{display:flex;flex-direction:column;text-decoration:none;color:var(--ink);border:1px solid var(--line)}.course:hover{border-color:var(--accent)}
+.course img{width:100%;height:130px;object-fit:cover;filter:grayscale(.3);background:var(--panel)}.course div{padding:10px 12px 12px}.course b{color:var(--accent);font-size:15px}.course p{margin:4px 0;font-size:13px;line-height:1.45}
+table{border-collapse:collapse;width:100%;font-size:13px}th,td{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}th{background:var(--panel)}
+.tbl{overflow-x:auto;margin:16px 0}.tbl caption,.cap{caption-side:top;text-align:left;font-size:12.5px;font-weight:700;padding:0 0 6px}
+.toc td:first-child,.toc th:first-child{width:44px;text-align:right}
+.chapter{max-width:780px;margin:0 auto}
+.abstract{background:var(--panel);border-left:3px solid var(--accent);padding:10px 16px;margin:16px 0}.abstract b{font-size:12px;text-transform:uppercase;letter-spacing:.3px;color:var(--accent)}
+.chapter .txt{font-size:15px;line-height:1.68}
+.eq{margin:14px 0;padding:10px 14px;background:var(--panel);border:1px solid var(--line);overflow-x:auto}.eq span{font:16px/1.5 "Cambria Math","STIX Two Math",Cambria,"Times New Roman",serif;white-space:pre-wrap}.eq small{display:block;margin-top:4px;color:var(--soft);font-size:12.5px}
+.cite{font-size:11px;vertical-align:super;line-height:0;text-decoration:none}
+figure{margin:18px 0;border:1px solid var(--line)}figure img{display:block;width:100%;max-height:400px;object-fit:contain;background:var(--panel)}figcaption{padding:7px 10px;font-size:12.5px;color:var(--soft)}
+.contents{font-size:13px;columns:2;padding-left:20px;margin:8px 0}.contents li{break-inside:avoid;margin:3px 0}
+dt{font-weight:700;margin-top:8px}dd{margin:0 0 0 14px}
+.q{border:1px solid var(--line);padding:10px 14px;margin:0 0 10px}.q legend,.q .t{font-weight:700;font-size:14px;margin:0 0 6px}.opt{display:block;width:100%;text-align:left;font:13.5px/1.4 var(--font);color:var(--ink);background:#fff;border:1px solid var(--line);padding:8px 10px;margin:5px 0;cursor:pointer}.opt:hover:enabled{border-color:var(--accent)}.opt.yes{border-color:var(--ok);background:#eef7f1}.opt.no{border-color:var(--bad);background:#fbeeee}.opt:disabled{color:var(--ink);cursor:default}.opt.sel{border-color:var(--accent);background:#e8edf4}.why{font-size:13px;color:var(--soft)}
+.src{font-size:12.5px;padding-left:22px}.src li{margin:4px 0;overflow-wrap:anywhere;scroll-margin-top:60px}.src li:target{background:#fff8e1}
+.pager{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-top:26px;padding-top:14px;border-top:1px solid var(--line)}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.tools input,.tools select{font:14px var(--font);padding:8px;border:1px solid #9aa3af;border-radius:2px;min-width:200px;color:var(--ink);background:#fff}
+.score{background:var(--panel);border:1px solid var(--line);padding:12px 14px;margin:0 0 14px}
+.site-footer{border-top:1px solid var(--line);background:var(--panel);color:var(--soft);text-align:center;padding:14px 16px;font-size:12px}
+@media(max-width:640px){.site-header{position:static}.contents{columns:1}h1{font-size:21px}.src li{scroll-margin-top:10px}.hide-s{display:none}}
+@media print{.site-header,.pager,.tools,#page-version{display:none}}

@@ -238,6 +238,7 @@ function markRead(st, n) {
 /* ---------- router ---------- */
 const toTop = () => window.scrollTo({ top: 0, behavior: "instant" });
 async function route() {
+  $("#adultSwitch").href = "adult/index.html" + (location.hash.length > 2 ? location.hash : ""); // adult mode opens the same chapter
   clearInterval(readTimer); if (endObserver) endObserver.disconnect(); // leaving a chapter stops its reading clock
   const [slug, n] = location.hash.replace(/^#\/?/, "").split("/");
   if (!slug) { renderLibrary(); toTop(); return; }
