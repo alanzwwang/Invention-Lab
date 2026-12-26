@@ -1,0 +1,284 @@
+{
+ "n": 18,
+ "title": "Reusable Launch Vehicles and the Economics of Commercial Spaceflight",
+ "when": "2000 – today",
+ "abstract": "Between 2015 and 2026 the recovery of an orbital rocket's first stage changed from an experiment into a routine operation. This chapter asks how that was done and what it has achieved economically. It explains the sequence of engine firings used by Falcon 9, estimates the payload given up to recover a booster, and examines the guidance problem of arriving at zero height and zero speed together. A simple cost model shows that reuse pays only when refurbishment is cheap and flights are frequent, which explains why the Space Shuttle and Falcon 9 led to opposite conclusions. Evidence from NASA studies suggests that the first large fall in launch prices came from design, vertical integration and fixed-price contracting, before boosters were regularly reused. The chapter also considers public funding, the contrasting records of two commercial crew suppliers, the Starship test programme, and the concentration of launch and satellite services in a single company.",
+ "sections": [
+  {
+   "heading": "Two traditions of recovery",
+   "blocks": [
+    "An expendable rocket is discarded in a matter of minutes, although its first stage contains most of the engines and much of the manufacturing cost. The attraction of recovering it was obvious from the beginning of spaceflight, and so was the objection. Everything needed for recovery must be carried upward, and it reduces the payload. The question was never whether a rocket could be recovered in principle, but whether the value of the recovered hardware would exceed the cost of the lost payload, the additional development and the inspection and repair.",
+    "Two traditions developed. The first gave the vehicle wings. NASA's early designs for the Space Shuttle, begun in 1968, envisaged a piloted booster that would fly back to a runway as well as a reusable orbiter. The estimated development cost was too high, and the vehicle that flew from 1981 combined a reusable orbiter and recoverable solid boosters with an external tank that was lost on each flight [3]. The second tradition used the engines themselves for landing. In the 1990s the experimental DC-X of McDonnell Douglas took off and landed vertically under computer control and was prepared rapidly for further flights [3]. It never went near orbital speed, but it showed that vertical landing was a manageable control problem.",
+    "The Shuttle had a powerful effect on expert opinion. A NASA study by Harry Jones puts its cost at about 1.5 billion dollars for 27,500 kilograms delivered to low orbit, or about 54,500 dollars per kilogram, well above the average for expendable launchers introduced between 1970 and 2000 [6]. Jones cites an earlier analysis in which some 10,000 contractors and 1,000 civil servants were needed for launch operations, and in which this workforce, with mission and crew operations, made up about a third of operating costs. Because the workforce had to be paid whether or not a vehicle flew, a low rate of flight made each mission dearer still [6]. Many observers concluded that reuse did not save money. A narrower conclusion was available: that reuse does not save money when each flight requires a large standing workforce and flights are few.",
+    "The new companies differed in aims as well as methods. Blue Origin, founded in 2000 by Jeff Bezos, developed the suborbital New Shepard, whose booster flew above 100 kilometres and landed upright on 23 November 2015, and flew again two months later [3]. SpaceX, founded in 2002 by Elon Musk, brought back the first stage of an orbital mission on 21 December of the same year [2]. Both were firsts, but of different kinds. A suborbital booster travels nearly straight up and down. The stage of an orbital launcher separates at high horizontal speed, and must lose or reverse it."
+   ]
+  },
+  {
+   "heading": "The propellant price of bringing a stage home",
+   "blocks": [
+    "After separation a Falcon 9 booster can follow one of two plans. If the payload is light enough it turns around and fires its engines to reverse its horizontal motion, and so returns to a pad near the launch site. If not, it continues along its natural path and lands on a ship. In either case it makes a second firing as it meets denser air, to limit heating, and a final one just before touchdown [2]. Grid fins steer it between the firings. The cost of these manoeuvres can be estimated with the rocket equation.",
+    {
+     "eq": "Δv = Isp g₀ ln(m₀ / m₁)",
+     "where": "Δv is the ideal change in velocity, Isp the specific impulse, g₀ standard gravity (9.81 m/s²), m₀ the mass before the firing and m₁ the mass after it"
+    },
+    "Published figures for the present version give a lift-off mass of 549 tonnes, a first stage of 25.6 tonnes when empty with 395.7 tonnes of propellant, and a specific impulse between 283 seconds at sea level and 312 in vacuum [1]. Suppose that 30 tonnes of propellant are kept for the return, a figure chosen here for illustration. Acting on the nearly empty stage at 283 seconds, they yield 2,776 × ln(55.6/25.6), or about 2,150 metres per second. That is a considerable capability from about 8 per cent of the propellant, and it exists because the stage has by then shed the weight of everything above it.",
+    "The price is paid on the way up. With an average specific impulse of 290 seconds, burning all the propellant would give the whole vehicle an ideal velocity gain of about 3,630 metres per second. Burning 30 tonnes less gives about 3,120. The upper stage must supply the missing 510, and can do so only by carrying less. Losses from gravity and air resistance are ignored here, but the size of the effect is realistic. The published capacity to low Earth orbit is 22.8 tonnes when the booster is expended and 17.5 when it lands on a ship, a reduction of 23 per cent [1]. For the higher transfer orbits used by communications satellites the reduction is from 8.3 tonnes to 5.5, or 34 per cent, and to 3.5 tonnes if the booster returns to the launch site [1].",
+    "The comparison shows why the first stage was the natural candidate. A kilogram added to the first stage reduces the payload by only a fraction of a kilogram, since the stage is dropped early. A kilogram added to the upper stage, which goes all the way to orbit, costs a full kilogram of payload. The upper stage must also survive a return from orbital speed, with some ten or more times the energy per kilogram. SpaceX studied a reusable second stage for Falcon 9 and abandoned it in favour of a new and much larger vehicle [13]. The second stage of Falcon 9, which costs about 12 million dollars to make, is still thrown away on each flight [1]."
+   ]
+  },
+  {
+   "heading": "Guidance: zero height and zero speed at the same instant",
+   "blocks": [
+    "The landing itself is a problem in control. Lars Blackmore, who led rocket landing at SpaceX, described the difficulty in a paper for the National Academy of Engineering. The returning stage weighs about 35 tonnes, experiences up to six times the acceleration of gravity as it enters the atmosphere, and is pushed off course by winds. Unlike a warhead, it cannot simply travel so fast that the wind has no time to act, and unlike an aeroplane it has no wings with which to correct its path easily [4]. The accumulated uncertainty in position is called dispersion. To touch down safely in 99 per cent of cases, the booster must bring its dispersion within about 10 metres for a ship and 30 metres for a pad on land [4].",
+    "The engines are too strong for a gentle approach. One Merlin engine produces about 854 kilonewtons at full power [1]. A stage of 28 tonnes, nearly empty, weighs about 275 kilonewtons. The ratio of thrust to weight is then about 3.1, and even a deeply throttled engine lifts more than the stage weighs. The vehicle therefore cannot hover. It must begin its last firing at the one moment that brings its speed to zero at the surface.",
+    {
+     "eq": "h = v² / (2a);  a = T/m − g",
+     "where": "h is the height at which the firing must begin, v the speed at that point, a the net deceleration, T the thrust, m the mass and g the acceleration of gravity"
+    },
+    "If the net deceleration equals one g, or 9.8 metres per second squared, a stage falling at 250 metres per second must begin the firing about 3,190 metres up and will take about 25 seconds to stop. An error of half a second in starting displaces the stopping point by some 125 metres. In practice the computer corrects continuously by varying thrust, but the calculation shows how little room there is. Blackmore's description is exact: if the rocket reaches zero velocity too low it crashes, and if too high it begins to rise again [4].",
+    "The computer must also find a path sideways to the target without exceeding the limits of the engine, the propellant or the tilt of the vehicle, and it must do so within a fraction of a second. General optimisation methods offer no assurance of finishing in time or of finding the best answer. Research on Mars landing during the 2000s showed how the problem could be recast in a convex form, a class for which efficient algorithms reliably find the optimum. SpaceX used an academic code generator, CVXGEN, to produce the software that runs on the rocket [4]. A method developed for planetary exploration, with mathematics published in open journals, thus became part of a commercial product.",
+    "The benefit also flowed the other way. Before 2013 no rocket engine had been fired into an oncoming supersonic flow in flight. Falcon 9's return required precisely that, in thin air at heights where conditions resemble those near Mars. From 2014 NASA and SpaceX shared flight data in a three-year partnership, in which the agency gathered infrared images and compared the measurements with computer models [5]. A government test programme for the same purpose would have been expensive. Here the data came from boosters that had already completed their paid work and would otherwise have been discarded."
+   ]
+  },
+  {
+   "heading": "From failure to routine",
+   "blocks": [
+    "The public record begins with a much smaller vehicle. Falcon 1 failed three times. In March 2006 a fuel leak started a fire within a minute of launch. SpaceX first attributed it to a badly fastened nut, but a review by the defence research agency DARPA found that the nut had been tight and that corrosion by salt had caused it to fail [9]. In March 2007 the stages touched at separation, and propellant sloshing led to an early shutdown. In August 2008 residual thrust drove the first stage into the second [9]. On 28 September 2008 the fourth attempt placed a dummy payload of 165 kilograms in orbit, making Falcon 1 the first privately developed vehicle using only liquid propellants to do so [9]. The qualification matters, because the solid-propellant Pegasus of Orbital Sciences had reached orbit with a payload in 1990.",
+    "Recovery of the larger Falcon 9 followed a similar course. The company used boosters whose commercial task was already complete, so that each attempt was cheap compared with a dedicated test. In January 2016 a leg failed to latch, and a stage toppled over on its ship. In February another struck the deck too fast. The first success at sea came on 8 April 2016. Five of eight attempts succeeded that year, and all fourteen in 2017 [2]. The first of its boosters to carry a second payload flew again on 30 March 2017 [2]. By 19 December 2026 the total stood at 672 landings in 683 attempts, a success rate of 98.4 per cent, and one booster had made 37 flights [1].",
+    "This frequency altered the evidence available about reliability. With 711 complete successes in 714 flights [1], the Falcon 9 family offers a sample larger than that of most earlier launchers. A stage that comes back can also be examined. Wear in turbines, cracks and damage from heat become visible, whereas an expended stage leaves only its telemetry. Some insurers and customers at first regarded a used booster as a risk. Long experience allowed the opposite view, that a booster which has flown has proved its workmanship. Neither view is a law of nature. Fatigue must eventually make an old structure less reliable than a new one, and the best age for retirement has to be discovered from data.",
+    "Others have found the path difficult. Rocket Lab recovered nine of its small Electron boosters from the sea between 2020 and 2024 before giving up their reuse, explaining that the savings were diminishing [3]. Blue Origin landed the first stage of its large New Glenn on 13 November 2025, becoming the second company to recover a booster of orbital class. In China the first stages of Zhuque-3 and Long March 12A were destroyed while attempting to land in December 2025, while a Long March 10B succeeded on its first flight on 10 July 2026 [3]. More than ten years therefore passed between the first American success and the first elsewhere, which suggests that the obstacle was not knowledge of the principle but accumulated engineering and money."
+   ]
+  },
+  {
+   "heading": "When does reuse pay?",
+   "blocks": [
+    "The economics can be examined with a model containing only four quantities: the cost of the booster, the cost of preparing it again, the cost of everything that is used once, and the fraction of payload that remains.",
+    {
+     "eq": "c = [ B/n + R (n − 1)/n + E ] / f",
+     "where": "c is the cost per unit of payload relative to an expendable launch, B the booster's share of the expendable cost, n the number of flights per booster, R the cost of each refurbishment, E the share of all other costs, and f the fraction of expendable payload retained"
+    },
+    "For illustration, let the booster account for 60 per cent of the cost of an expendable launch and everything else for 40, and let the retained payload be 17.5/22.8, or 0.77. Two cases may be compared. In the first, refurbishment costs a tenth of a new booster, the upper limit claimed by Musk in 2020 [2]. In the second it costs half.",
+    {
+     "table": {
+      "caption": "Cost per kilogram relative to an expendable launch (1.00), from the model above with B = 0.60, E = 0.40 and f = 0.77; payload fraction derived from [1], low refurbishment cost from [2], the other values assumed",
+      "head": [
+       "Flights per booster",
+       "Refurbishment 10% of a new booster",
+       "Refurbishment 50% of a new booster"
+      ],
+      "rows": [
+       [
+        "1",
+        "1.30",
+        "1.30"
+       ],
+       [
+        "2",
+        "0.95",
+        "1.11"
+       ],
+       [
+        "3",
+        "0.83",
+        "1.04"
+       ],
+       [
+        "10",
+        "0.67",
+        "0.95"
+       ],
+       [
+        "30",
+        "0.62",
+        "0.93"
+       ]
+      ]
+     }
+    },
+    "Three conclusions follow. With cheap refurbishment the second flight is enough to break even, which agrees with Musk's statement that the company did so on the second flight and gained from the third [2]. With expensive refurbishment the advantage is negligible even after many flights, which is the lesson of the Shuttle. And the gains level off quickly. Beyond about ten flights the booster has almost vanished from the account, and the expended upper stage, the operations and the lost payload dominate. Further large reductions require recovery of the whole vehicle, which is the reasoning behind Starship.",
+    "Flight rate enters in a further way, through costs that do not depend on the number of launches. Suppose that a launch company must spend 500 million dollars a year on its pads, engineers and factory whatever it flies. Five launches would each carry 100 million of that burden, and fifty would each carry 10 million. No plausible improvement in refurbishment could equal such a change. This is the mechanism that Jones's sources identified in the Shuttle, whose workforce was a fixed cost spread over few missions [6], and it explains why comparisons of cost per flight between vehicles are misleading unless the number of flights is also given. It also means that reuse and frequency support each other. A recovered booster makes frequent launches possible without a larger factory, and frequent launches make it worthwhile to have developed recovery.",
+    "The model omits two items. Development must be recovered, and SpaceX is reported to have spent more than a billion dollars on reuse by 2017 [2]. If each reused flight saves 20 million dollars, that sum is repaid after 50 flights, a trivial number for a company with hundreds and an impossible one for a launcher that flies five times a year. A reusable vehicle also shuts down a production line. If ten boosters each fly 20 times, only ten need to be built, and the factory loses the efficiencies of volume. Arianespace's management gave such reasons for caution: the stress on structures, the fuel needed for the return and the need for many launches [13]. For a launcher with few annual missions the argument was reasonable. Its weakness was the assumption that the number of missions would stay the same."
+   ]
+  },
+  {
+   "heading": "What actually lowered the price?",
+   "blocks": [
+    "It is often said that reuse made launches cheap. The chronology is more complicated. Jones calculated a fall from 54,500 dollars per kilogram on the Shuttle to 2,720 on Falcon 9, a factor of twenty, from an advertised price of 62 million dollars and a payload of 22,800 kilograms [6]. That payload is the capacity of an expended rocket, and Jones observed at the time that the savings from reuse lay in the future [6]. The low price therefore preceded routine recovery. He attributed it to a simple design with nine identical engines, manufacture within a single company, modern production methods, a small workforce and the pressure of competition [6].",
+    "The comparison also needs care. The Shuttle carried a crew of up to seven and a large laboratory or crane, and it returned with cargo. A price per kilogram treats it as a freight lorry. When the comparison is limited to delivery to the International Space Station, the advantage falls to a factor of about four, since the Dragon capsule adds cost and reduces the load [6]. Edgar Zapata of NASA, who used the cargo actually delivered and not the maximum possible, found about 89,000 dollars per kilogram for SpaceX and 135,000 for Orbital ATK, against about 272,000 for a hypothetical continuation of the Shuttle [7]. The advantage is real by each measure, but its size ranges from two to twenty according to the question asked.",
+    "Development costs give stronger evidence of a change in method. NASA's own model predicted that Falcon 9 would have cost about 4.0 billion dollars under traditional procedures and 1.7 billion under a more commercial approach. SpaceX reported about 300 million, with a further 90 million for Falcon 1, and NASA verified the figures [7]. The agency said that it was difficult to determine exactly why the actual cost was so much lower, and mentioned fewer processes, less oversight and lower overheads as possible reasons [7]. Such candour is useful. A single company is one observation, and its success does not prove that any supplier given the same contract would do as well.",
+    "Prices, moreover, are not costs. The list price of a Falcon 9 was about 74 million dollars in 2026, higher than in 2018, while estimates of the internal cost of a flight with a used booster ranged from 15 to 28 million [1]. At 17.5 tonnes per flight the price corresponds to about 4,200 dollars per kilogram and the estimated cost to between about 860 and 1,600. The difference is what one would expect of a supplier that needs only to be cheaper than its nearest competitor. The main beneficiary of reuse has been SpaceX itself, which could launch its own satellites at cost."
+   ]
+  },
+  {
+   "heading": "Public money and private risk: the fixed-price experiment",
+   "blocks": [
+    "The commercial sector was not created without the state. Under the Commercial Orbital Transportation Services programme, begun in 2006, NASA paid agreed sums for demonstrated milestones and left the companies to own their vehicles and find the remaining money. SpaceX received 396 million dollars and Orbital Sciences 288 million. A third firm, Rocketplane Kistler, failed to raise private capital, and its agreement was ended after 32 million of an intended 207 million had been paid [10]. The arrangement had two advantages: a failing participant could be dropped at limited expense, and success gave NASA a choice of supplier. In December 2008 both survivors received contracts for deliveries [10], which provided the assured demand that private lenders would have been slow to supply.",
+    "The method was then applied to astronauts, with less even results. In September 2014 NASA awarded fixed-price contracts of 4.2 billion dollars to Boeing and 2.6 billion to SpaceX [11]. Boeing was the established contractor and was widely regarded as the safer choice. SpaceX carried its first crew in May 2020. Boeing's Starliner did not carry one until June 2024, when helium leaks and the failure of thrusters led NASA to bring the capsule home empty and its crew in a SpaceX vehicle. In February 2026 the agency classed the events as a mishap of the most serious type [11].",
+    "NASA's inspector general had already drawn attention to weaknesses in 2019. The office estimated the cost of a seat at about 55 million dollars with SpaceX and 90 million with Boeing. It also found that NASA had agreed to pay Boeing 287.2 million dollars above its fixed prices to avoid a possible gap in flights, and judged that this payment was unnecessary [8]. The agency's managers believed that it was needed to retain a second supplier. The dispute exposes a limit of the fixed-price principle. If the customer cannot allow a supplier to fail, the supplier can renegotiate, and the price is not truly fixed. Yet the wish for two suppliers was vindicated in an unexpected way: it was the cheaper and less experienced company that prevented a gap when the other failed.",
+    "The same vehicles also created a private market for human spaceflight, but its scale should be kept in proportion. Later contract extensions put the price of a NASA seat on Crew Dragon at 65 to 72 million dollars [11]. That was close to what Russia had charged, about 80 million on average for the last large group of Soyuz seats [8], and it had not followed the cost of cargo downward. A capsule must be recovered, inspected and supported by a large team for only four passengers. For human flight the rocket is a minor part of the bill, and cheaper boosters alone will not make travel to orbit widely affordable."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: Starship, demand and concentration",
+   "blocks": [
+    "Starship is an attempt to go beyond the levelling-off shown in the cost model by recovering both stages. Its development has relied on flying incomplete vehicles and accepting their loss. The first flight, on 20 April 2023, ended in destruction. The booster was first caught by the arms of the launch tower on 13 October 2024. In 2025 three consecutive flights failed. By 21 December 2026 there had been sixteen flights, eleven of them counted as successes, and in the sixteenth both the booster and the ship were caught by the tower [12]. Such totals depend on definitions. The third flight counts as a success, although both stages were lost [12], and the company described the first as successful because the vehicle had cleared the pad.",
+    "Supporters regard this as rapid learning, in which failures early in a programme replace years of analysis. Critics answer that falling debris, closed airspace and damage around the launch site are costs borne by others, and that a method suited to unoccupied tests says little about safety with crews. Neither side can yet settle the economic question. Catching a ship is not the same as flying it again quickly with little work, and the Shuttle showed that the second is where hopes of cheap reuse may fail. The heat shield, which must survive repeated entries from orbital speed, is the component to watch.",
+    "A second dispute concerns demand. Cheap launch was expected to attract many new customers. The largest by far has been SpaceX's own Starlink network, with about 11,150 satellites in orbit in October 2026, 13.6 million subscribers and revenues of 11.4 billion dollars in 2025 [14]. The economic effect of reuse therefore appeared less in the published price of a launch than in the creation of a service that no company paying market prices could easily have matched. Whether other large uses will emerge, or whether lower prices will simply divide a limited market among more suppliers, is not known.",
+    "The third dispute concerns power. By one estimate SpaceX carried about 87 per cent of all the mass launched into orbit in 2023 [13], and Starlink accounts for about three-quarters of active manoeuvrable satellites [14]. An early advantage in reuse produces more flights, more data and lower costs, which reinforce it. European governments have responded with subsidies for Ariane 6, though France's court of auditors warned in 2019 that the response to competition had been too cautious [13]. Researchers have warned that such dependence on one supplier gives it dangerous leverage over governments [13]. Defenders reply that the position was won by lower prices and better performance and that rivals are now landing boosters of their own. Both statements can be true. A technology may lower costs for everyone and still leave the public dependent on the decisions of very few people."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Boostback burn",
+   "def": "An engine firing after stage separation that reverses a booster's horizontal motion so that it can return towards the launch site."
+  },
+  {
+   "term": "Supersonic retropropulsion",
+   "def": "The use of rocket thrust directed against an oncoming supersonic flow in order to slow a vehicle."
+  },
+  {
+   "term": "Dispersion",
+   "def": "The spread of possible trajectories or landing points caused by winds, engine variation and other uncertainties."
+  },
+  {
+   "term": "Convex optimisation",
+   "def": "A class of mathematical problems in which any local best solution is also the overall best, so that algorithms can find it reliably and quickly."
+  },
+  {
+   "term": "Refurbishment cost",
+   "def": "The expense of inspecting, repairing and preparing recovered hardware for its next flight."
+  },
+  {
+   "term": "Space Act Agreement",
+   "def": "A flexible legal arrangement through which NASA can support a partner without the full requirements of a normal government procurement contract."
+  },
+  {
+   "term": "Fixed-price contract",
+   "def": "An agreement in which the supplier receives a set sum and bears the risk of cost overruns."
+  },
+  {
+   "term": "Vertical integration",
+   "def": "The manufacture of most components within one company instead of by outside suppliers."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why does recovering the first stage cost much less payload than recovering the upper stage?",
+   "a": "The first stage is dropped early, so extra mass on it reduces payload by only a fraction of that mass",
+   "wrong": [
+    "The first stage uses a different kind of gravity turn",
+    "The upper stage has no engines",
+    "The first stage never leaves the ground"
+   ],
+   "why": "Mass on the upper stage goes all the way to orbit and displaces payload kilogram for kilogram. The upper stage also has to survive return from orbital speed."
+  },
+  {
+   "q": "According to the cost model, what mainly prevents savings even after many flights?",
+   "a": "A high cost of refurbishment between flights",
+   "wrong": [
+    "The use of ships as landing sites",
+    "The price of propellant",
+    "The number of engines on the first stage"
+   ],
+   "why": "With refurbishment at half the price of a new booster the cost per kilogram barely falls below that of an expendable launch, as with the Shuttle."
+  },
+  {
+   "q": "What does the evidence from Jones's study suggest about the first large fall in launch prices?",
+   "a": "It came before routine reuse, through design, integration and competition",
+   "wrong": [
+    "It was caused entirely by reusing boosters",
+    "It resulted from a fall in the price of kerosene",
+    "It was only an effect of inflation"
+   ],
+   "why": "The figure of 2,720 dollars per kilogram used the expendable payload capacity, and Jones stated that savings from reuse were still to come."
+  },
+  {
+   "q": "Why did NASA's inspector general criticise the extra 287.2 million dollars promised to Boeing?",
+   "a": "The office judged that it was unnecessary for avoiding a gap in flights",
+   "wrong": [
+    "It was paid to the wrong company by mistake",
+    "It was used to buy Falcon 9 boosters",
+    "It exceeded the whole value of the contract"
+   ],
+   "why": "The report found that the risk of a gap was small when the decision was made and that other means of covering it existed."
+  }
+ ],
+ "discussion": [
+  "Should governments pay more to keep a second launch supplier in business, even if it is dearer and performs less well?",
+  "How should the success of a deliberately risky test flight be defined, and who should decide?",
+  "If reuse reduces a company's costs but not its prices, who has benefited from the innovation?"
+ ],
+ "sources": [
+  {
+   "title": "Falcon 9",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Falcon_9"
+  },
+  {
+   "title": "SpaceX reusable launch system development program",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/SpaceX_reusable_launch_system_development_program"
+  },
+  {
+   "title": "Reusable launch vehicle",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Reusable_launch_vehicle"
+  },
+  {
+   "title": "Autonomous Precision Landing of Space Rockets (L. Blackmore, 2016)",
+   "publisher": "National Academy of Engineering, The Bridge (archived copy)",
+   "url": "https://gwern.net/doc/technology/2017-blackmore.pdf"
+  },
+  {
+   "title": "Advancing Supersonic Retropropulsion Using Mars-Relevant Flight Data: An Overview (2017)",
+   "publisher": "NASA Technical Reports Server",
+   "url": "https://ntrs.nasa.gov/citations/20170008535"
+  },
+  {
+   "title": "The Recent Large Reduction in Space Launch Cost (H. W. Jones)",
+   "publisher": "NASA Technical Reports Server; International Conference on Environmental Systems",
+   "url": "https://ntrs.nasa.gov/citations/20200001093"
+  },
+  {
+   "title": "An Assessment of Cost Improvements in the NASA COTS/CRS Program (E. Zapata, 2017)",
+   "publisher": "NASA Technical Reports Server",
+   "url": "https://ntrs.nasa.gov/citations/20170008895"
+  },
+  {
+   "title": "NASA's Management of Crew Transportation to the International Space Station (IG-20-005)",
+   "publisher": "NASA Office of Inspector General",
+   "url": "https://oig.nasa.gov/wp-content/uploads/2024/02/IG-20-005.pdf"
+  },
+  {
+   "title": "Falcon 1",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Falcon_1"
+  },
+  {
+   "title": "Commercial Orbital Transportation Services",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Commercial_Orbital_Transportation_Services"
+  },
+  {
+   "title": "Commercial Crew Program",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Commercial_Crew_Program"
+  },
+  {
+   "title": "SpaceX Starship flight tests",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/SpaceX_Starship_flight_tests"
+  },
+  {
+   "title": "Space launch market competition",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Space_launch_market_competition"
+  },
+  {
+   "title": "Starlink",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Starlink"
+  }
+ ]
+}

@@ -1,0 +1,291 @@
+{
+ "n": 17,
+ "title": "Interplanetary Trajectories, Remote Operation and the Problem of Landing on Mars",
+ "when": "1962 – today",
+ "abstract": "Robotic planetary exploration is governed by a small set of physical constraints: the energy needed to change orbits around the Sun, the power that can be delivered to a distant receiver, the delay imposed by the speed of light, and the density of the atmosphere at the destination. This chapter examines how engineers have worked within those constraints since the first successful flybys of the 1960s. It derives the cost and timing of a transfer to Mars, explains why planetary flybys made the outer solar system reachable, and shows by calculation why Mars is harder to land on than either Earth or the Moon. It then turns to organisation and cost, using the loss of Mars Climate Orbiter and the troubled history of Mars Sample Return. Two scientific disputes, over the Viking biology results and over the date at which Voyager 1 left the heliosphere, show how hard it is to draw firm conclusions from a few instruments that nobody can repair or recalibrate.",
+ "sections": [
+  {
+   "heading": "The energetic cost and the calendar of a transfer",
+   "blocks": [
+    "A spacecraft leaving Earth for another planet does not begin from rest. It already shares Earth's motion around the Sun, close to 30 kilometres per second, and the task of the launch vehicle is to alter that motion by a comparatively small amount. The most economical two-impulse path between two circular orbits in the same plane is an ellipse that touches the inner orbit at one end and the outer at the other. It was described by the German engineer Walter Hohmann in a book of 1925, more than three decades before any vehicle could make use of it [1]. For a journey to Mars the spacecraft is accelerated in the direction of Earth's travel, which raises the far point of its orbit until it reaches the orbit of Mars. For Venus the impulse is applied in the opposite sense, so that the craft falls inward [2].",
+    "The speed on any such orbit follows from the conservation of energy, usually written in a form known as the vis-viva equation. The duration of the transfer is half the period of the ellipse and follows from Kepler's third law [1].",
+    {
+     "eq": "v² = μ (2/r − 1/a);  t = π √(a³/μ)",
+     "where": "v is orbital speed, r the distance from the Sun, a the semi-major axis of the transfer ellipse, μ the Sun's gravitational parameter (1.327 × 10¹¹ km³/s²), and t the transfer time"
+    },
+    "Take the mean distances of Earth and Mars from the Sun as 149.6 and 227.9 million kilometres. The transfer ellipse then has a semi-major axis of 188.75 million kilometres. Substitution gives a speed at departure of about 32.7 kilometres per second, some 2.9 more than Earth's own, and a transfer time of about 2.24 × 10⁷ seconds, or 259 days. These are idealised figures, because the orbit of Mars is noticeably eccentric and slightly inclined to that of Earth, but they agree with the published values of 2.929 kilometres per second and about nine months [1].",
+    "The excess of 2.9 kilometres per second is measured after the craft has escaped from Earth. What the rocket must supply from a low parking orbit is less obvious. Because kinetic energy depends on the square of speed, an engine fired deep in Earth's gravitational field, where the vehicle is moving fast, adds more energy than the same engine fired far away. This is the Oberth effect. An impulse of about 3.6 kilometres per second from low Earth orbit is enough to send a craft towards Mars, only about 0.4 more than is needed merely to escape Earth [1]. Judged by propulsion alone, Mars is not much more distant than the Moon. The difficulties lie in time, communication and arrival.",
+    "The calendar is set by the relative motion of the planets. Earth completes a circuit in 365.25 days and Mars in about 687. The interval between similar alignments, the synodic period, is the reciprocal of the difference between the two rates: 1 / (1/365.25 − 1/687), or about 780 days. Minimum-energy opportunities for Mars therefore recur roughly every 25 to 26 months, and for Venus about every 19 [1, 2]. This rhythm has organisational consequences. A delay of a few weeks in testing can become a delay of more than two years, with a trained team to be paid throughout. The fixed date creates pressure to accept unresolved risks, a theme that recurs in failure investigations. Navigators also distinguish between Type I paths, which sweep through less than 180 degrees around the Sun, and Type II paths, which sweep through more [2]. The choice trades launch energy against flight time and arrival speed, so that even the trajectory is a compromise among several groups of engineers."
+   ]
+  },
+  {
+   "heading": "Planetary flybys as a source of energy",
+   "blocks": [
+    "Direct transfers become impractical beyond Jupiter. The required launch energy rises steeply and the flight times grow to decades. The solution was to use the planets themselves. A spacecraft passing a planet leaves it with the same speed, relative to that planet, with which it arrived. Its direction, however, has changed. Since the planet is itself moving around the Sun, a change of direction in the planet's frame of reference becomes a change of both speed and direction in the Sun's. A craft that passes behind a planet, as seen along its orbital path, gains energy, and one that passes in front loses it. The planet pays the difference, by an amount too small to measure [2].",
+    {
+     "eq": "sin(δ/2) = 1 / (1 + rₚ v∞² / μₚ);  Δv = 2 v∞ sin(δ/2)",
+     "where": "δ is the angle through which the path is turned, rₚ the closest distance to the planet's centre, v∞ the approach speed far from the planet, μₚ the planet's gravitational parameter, and Δv the size of the velocity change"
+    },
+    "An illustrative calculation shows how large the effect can be. Suppose a craft approaches Jupiter at 10 kilometres per second and passes at five Jupiter radii, or about 357,000 kilometres, from its centre. Jupiter's gravitational parameter is 1.267 × 10⁸ km³/s². The path is turned through about 102 degrees and the velocity changes by about 15.6 kilometres per second. No propellant is used except for small corrections. A chemical stage able to supply the same change would have to consist almost entirely of propellant. The formula also reveals the limits of the method. A fast approach is bent less than a slow one, a small planet bends it less than a large one, and the distance of closest approach cannot be less than the radius of the planet and its atmosphere.",
+    "The technique can equally be used to lose speed. When the Galileo spacecraft reached Jupiter it was directed in front of the moon Io, which removed enough energy to save about 90 kilograms of propellant in entering orbit [2]. Credit for the method is divided. The underlying mechanics had long been familiar to astronomers studying the orbits of comets, and NASA's own teaching text says that Michael Minovitch championed the use of the technique in the early 1960s [2]. That is a more careful claim than the frequent statement that he discovered it.",
+    "The best-known application depended on chance. In the late 1970s Jupiter, Saturn, Uranus and Neptune were arranged so that one spacecraft could be passed from each to the next. NASA puts the interval between such arrangements at about 175 years, and the flight time to Neptune fell from about 30 years to 12 [3]. Voyager 2 was launched on 20 August 1977. Voyager 1 followed on 5 September by a faster and shorter route, and so reached Jupiter first [3]. The second craft's journey to all four giant planets more than doubled its speed relative to the Sun [2].",
+    "The two flights were planned as a pair, with one insuring the other. Saturn's moon Titan, known to have a substantial atmosphere, was given a higher priority than Pluto. The path needed for a close passage of Titan carried Voyager 1 out of the plane of the planets and ended its planetary tour. Had it failed, Voyager 2 would have been diverted to Titan instead, and Uranus and Neptune would have been given up [14]. The visit of 1986 and the visit of 1989 therefore depended on the success of a different spacecraft in 1980, an example of how scientific priorities are built into trajectories years before their results are known."
+   ]
+  },
+  {
+   "heading": "Power, distance and delay",
+   "blocks": [
+    "A probe's scientific value depends on what it can send home. Radio energy spreads over an area that grows as the square of the distance, so the power collected falls accordingly. When Mariner 4 passed Mars in July 1965 its transmitter radiated about 10 watts, and roughly a billionth of a billionth of a watt was gathered by the antennas on Earth [4]. Three responses are possible: a more powerful transmitter, a larger and more accurately pointed antenna, or a slower rate of transmission, which allows more energy to be received for each unit of information.",
+    {
+     "eq": "P_received ≈ P_transmitted × G × A / (4π d²);  G ≈ (πD/λ)²",
+     "where": "G is the gain of the spacecraft antenna of diameter D at wavelength λ, A the collecting area on Earth, and d the distance; both antennas are treated as perfect"
+    },
+    "Voyager 1 provides a demanding test. Its signal is about 23 watts [11], its dish is 3.7 metres across, and it transmits at 8.4 gigahertz [14], a wavelength of about 3.6 centimetres. The ideal gain is then about 106,000. In November 2026 it became the first spacecraft to reach a distance of one light-day, about 25.9 billion kilometres [14]. A perfect 70-metre dish on Earth would have an area of 3,850 square metres and would collect about 1.1 × 10⁻¹⁸ watts. Real antennas do less well. The result is nevertheless usable, because receivers are cooled, the bandwidth is narrow and the data rate is modest. NASA quoted about 160 bits per second for the instrument data in 2013 [11].",
+    "Electrical power is the second constraint. Sunlight weakens with the square of distance as well, so that at Jupiter it is about one twenty-seventh as strong as at Earth. The Voyagers therefore carry radioisotope thermoelectric generators, in which the heat from decaying plutonium-238 is converted directly to electricity by thermocouples. Voyager 1's three units produced about 470 watts at launch, and the isotope has a half-life of 87.7 years [14]. After 49 years radioactive decay alone would leave about 68 per cent of the original output, or some 320 watts. The true figure is lower, because the thermocouples also deteriorate. The result is a controlled retreat, in which instruments are switched off in turn. The cosmic ray system was turned off in February 2025 and the low-energy charged particle instrument in April 2026 [14].",
+    "The third constraint, delay, cannot be reduced by engineering. A signal to Mars takes between about 3 and 22 minutes in each direction, depending on the positions of the planets. During the arrival of the Curiosity rover in August 2012 the delay was a little under 14 minutes, while the interval from entry to touchdown was about seven [7]. By the time the first news of entry had arrived on Earth, the rover had already been on the ground for several minutes. Controllers were spectators of a recording. Every decision had to be written into software beforehand, together with the responses to those faults that the designers had thought of. This moves the point at which human judgement is exercised from the moment of action to the years of design and testing before it."
+   ]
+  },
+  {
+   "heading": "Arrival: why the atmosphere of Mars is the wrong thickness",
+   "blocks": [
+    "The first obstacle to landing on another planet was ignorance of the conditions there. Soviet designers preparing Venera 7 made its lander strong enough for pressures of 18 megapascals and temperatures of 580 degrees Celsius. The margin was generous because the surface conditions were uncertain, and it was bought at the expense of scientific instruments. The lander entered the atmosphere on 15 December 1970. Its parachute failed during the descent, and it struck the ground at about 16.5 metres per second. It was thought to have fallen silent until analysis of the recordings, weeks later, revealed about 23 minutes of very weak signal. The temperature was 475 degrees, with an uncertainty of 20, and the pressure was calculated, not directly measured, as about 9 megapascals, some ninety times that at the surface of Earth [5]. An atmosphere so dense makes braking easy and survival hard.",
+    "Mars presents the reverse problem. Mariner 4 found such a low surface pressure in 1965 that future landers would need rockets as well as parachutes [4]. The air is dense enough at entry speed to demand a heat shield, but too thin to finish the work. The quantity that matters most is the ballistic coefficient, the mass of a vehicle divided by its drag area. When drag balances weight, the vehicle falls at a steady terminal speed.",
+    {
+     "eq": "β = m / (C_d A);  v_t = √(2 β g / ρ)",
+     "where": "β is the ballistic coefficient in kg/m², m the mass, C_d the drag coefficient, A the frontal area, g the local gravity and ρ the air density"
+    },
+    "The table applies this formula to a range of vehicles near the surface. The densities are representative round values of 1.225 and 0.020 kilograms per cubic metre for Earth and Mars, with gravity of 9.81 and 3.71 metres per second squared.",
+    {
+     "table": {
+      "caption": "Terminal speed near the surface for four ballistic coefficients, calculated from the equation above; the need for both parachutes and rockets is documented in [4] and [6]",
+      "head": [
+       "Ballistic coefficient (kg/m²)",
+       "Earth (m/s)",
+       "Mars (m/s)"
+      ],
+      "rows": [
+       [
+        "65",
+        "32",
+        "155"
+       ],
+       [
+        "130",
+        "46",
+        "220"
+       ],
+       [
+        "300",
+        "69",
+        "334"
+       ],
+       [
+        "600",
+        "98",
+        "472"
+       ]
+      ]
+     }
+    },
+    "The speed of sound near the surface of Mars is roughly 240 metres per second. A dense vehicle may therefore still be travelling faster than sound when it meets the ground. Curiosity illustrates the scale. The rover of 899 kilograms and its entry system of 2,401 kilograms [7] together make about 3,300 kilograms behind a shield 4.5 metres in diameter. With an assumed drag coefficient of 1.6 the ballistic coefficient is about 130. Without a parachute it would reach the plain at about 220 metres per second, or nearly 800 kilometres per hour.",
+    "Curiosity entered at about 5.8 kilometres per second and opened its parachute at about 470 metres per second [7]. Since energy varies with the square of speed, the ratio of these values shows that more than 99 per cent of the kinetic energy had been removed by the heat shield alone. The parachute, about 16 metres across, dealt with most of what remained, and rockets with the last 100 metres per second [7]. Each device works only within a certain range of speed and density, and each must hand over to the next before the ground arrives. The timeline is short because the usable depth of atmosphere is small. High ground is worse still: in 2006 Robert Braun and Robert Manning pointed out that every successful American landing until then had been at an elevation of 1.4 kilometres or more below the reference level, where the extra air gave more time [6]."
+   ]
+  },
+  {
+   "heading": "From airbags to guided landing",
+   "blocks": [
+    "The five American systems that had landed by 2006 all weighed less than 0.6 tonnes on the surface, and their uncertainty in position was measured in hundreds of kilometres [6]. Geologists were obliged to choose large, flat and therefore often uninteresting plains. Two changes altered this. The first was guided entry. An entry capsule whose centre of mass is displaced from its axis flies at a slight angle and generates a little lift. By rolling the capsule, a computer can direct that lift upward, downward or sideways, and so correct for errors in the approach and for variations in the density of the air. With this method the target ellipse for Curiosity was reduced to 20 by 7 kilometres, and the rover came down less than 2.4 kilometres from its centre [7].",
+    "The second change concerned the last few metres. Airbags had served well for small landers, but their mass grows quickly with the load, and a legged platform has to leave its rover on a deck from which it must descend. For Curiosity the engines were placed above the load. The descent stage lowered the rover on a tether about 7.5 metres long, which kept the exhaust away from the soil and allowed the wheels to serve as the landing gear. The stage then flew away and crashed about 650 metres off [7]. The arrangement looked improbable, but it removed several problems at a stroke, including the platform, the ramps and the risk of toppling on a rock.",
+    "Mars 2020, which carried Perseverance, repeated the design in 2021 and added terrain relative navigation. A camera photographed the ground during the descent, a computer matched the images to a map prepared from orbit, and the craft steered away from known hazards. The ellipse fell to 7.7 by 6.6 kilometres, and the craft's position was determined to within about 40 metres [8]. This permitted a landing at Jezero Crater, whose cliffs, boulders and dunes made it attractive to geologists and dangerous to earlier systems. The progression shows how engineering and science are linked. Better navigation is not merely safer. It widens the range of questions that can be asked by changing which places can be visited.",
+    "A different kind of advance came from an experiment that was allowed to fail. The Ingenuity helicopter was meant to make up to five flights in 30 days, using commercial mobile-telephone processors that had not been specially hardened against radiation. It made 72 in almost three years [12]. Its last flight, on 18 January 2024, ended when it was crossing steep ripples of sand with so little visible texture that the navigation system could not measure its motion. It touched down with a high horizontal speed and all four blades broke [12]. The fault is instructive, for the same principle, estimating motion by tracking features on the ground, supported both the success at Jezero and the loss of the helicopter. A method can be reliable only within the conditions for which it has been tested.",
+    "None of this extends easily to human expeditions. Braun and Manning cited plans that called for between 40 and 80 tonnes to be landed within tens of metres of equipment already in place [6]. If a system had the same proportion of rover to entry mass as Curiosity, 40 tonnes on the surface would imply an entry mass of nearly 150. To keep the same ballistic coefficient the shield would have to be about 30 metres across, wider than any existing launcher could carry in one rigid piece. That is why studies turn to inflatable or unfolding shields and to engines fired against the oncoming flow at supersonic speed. The scaling is a rough one, but it explains why experts regard landing, and not the journey itself, as a central obstacle."
+   ]
+  },
+  {
+   "heading": "Organisation, interfaces and the price of failure",
+   "blocks": [
+    "The most studied loss in planetary exploration involved no exotic physics. Mars Climate Orbiter was launched on 11 December 1998 and disappeared on 23 September 1999 as it was about to enter orbit. Ground software written by the contractor, Lockheed Martin, reported the effect of small thruster firings in pound-force seconds. The navigation software at the receiving end expected newton-seconds, as the interface specification required [9]. One pound-force is about 4.45 newtons, so each firing was underestimated by that factor.",
+    "The individual firings were small, but they were repeated over a cruise of nine months and their errors accumulated in one direction. The plan had been to pass 226 kilometres above the surface. A week before arrival navigators estimated 150 to 170 kilometres, and a day before, 110. The craft was believed able to survive at 80. Reconstruction afterwards gave 57 [9]. The sequence is important, because the discrepancy was visible in advance. Navigators had raised concerns, which were set aside because they had not been entered on the proper form, and a possible final correction was discussed but not made [9].",
+    "NASA's associate administrator Edward Weiler drew the distinction that later writers have adopted: people make errors, and the failure lay in the checks that should have caught this one [9]. The conversion mistake was the trigger and the weakness of the organisation was the cause. An independent assessment led by Thomas Young judged that the programme had been underfunded by at least 30 per cent [9]. The orbiter and its companion, Mars Polar Lander, which was lost about ten weeks later, belonged to a period in which NASA tried to fly more missions at lower cost. The combined cost was 327.6 million dollars [9], a modest sum by the standards of the field.",
+    "The argument is less one-sided than it first appears. If two cheap missions out of three succeed, the programme may yield more science than one expensive mission that must not fail. Such a comparison requires honest accounting, a tolerance for public failure, and failures that are independent of one another. The two losses of 1999 were not independent, since both projects shared funding, management and contractors. A shared weakness undermines the statistical advantage of having several spacecraft.",
+    "Large missions carry the opposite risk. Curiosity's development cost reached 2.47 billion dollars, an overrun of 84 per cent [7]. Its successor was built partly from the same designs, yet still cost about 2.8 billion including operations [8]. The most ambitious of all robotic plans, the return to Earth of samples collected by Perseverance, then outgrew what its sponsors would pay. A review board in 2020 thought a cost of 3.8 to 4.4 billion dollars most probable. After a second review in 2023 the expected figure exceeded 11 billion, with delivery no earlier than 2040 [13]. NASA called this unacceptable and asked for alternatives. Congress confirmed in January 2026 that the programme would not be funded, although NASA announced a new study of how to retrieve the samples in November of the same year [13]."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: life at Viking, and the edge of the heliosphere",
+   "blocks": [
+    "Two controversies show how planetary scientists argue from limited data. The first concerns the Viking landers of 1976, which each carried experiments to look for life. In the Labeled Release test, designed by Gilbert Levin, a dilute nutrient solution marked with radioactive carbon was added to soil. Gas containing the marker was given off at both sites. When the soil had first been heated to 160 degrees Celsius for three hours the effect vanished, as would be expected if organisms had been killed [10]. By the criteria agreed before the flight, this looked like a positive result.",
+    "Other findings pointed the opposite way. A gas chromatograph with a mass spectrometer found no significant organic matter in the soil, which appeared to contain less carbon than lifeless samples from the Moon. A second and third injection of nutrient did not release more gas, as growing organisms would have done [10]. Most scientists concluded that a reactive chemical in the soil was responsible. Levin never accepted this, and continued to argue with Patricia Ann Straat that no proposed chemistry reproduced every feature of the data, in particular the partial loss of activity after mild heating [10].",
+    "The discovery of perchlorate by the Phoenix lander in 2008 complicated both sides of the case. Perchlorate, when heated, destroys organic compounds and yields the same simple chlorinated molecules that Viking had seen and that had been put down to cleaning fluid. The absence of organic matter was therefore less certain than it had seemed. Yet the products of irradiated perchlorate can also imitate the Labeled Release result without any life [10]. The new evidence weakened an argument against biology and strengthened an alternative to it at the same time.",
+    {
+     "eq": "P(L|S) = P(S|L) P(L) / [ P(S|L) P(L) + P(S|N) P(N) ]",
+     "where": "L means life is present, N that it is not, and S that a signal is seen; P denotes probability"
+    },
+    "Bayes's theorem makes the structure of the dispute explicit. Suppose, purely for illustration, that one gave life a prior probability of 5 per cent and the experiment a 90 per cent chance of detecting it. If lifeless soil would give a similar signal only 1 per cent of the time, the result would raise the probability of life to about 83 per cent. If unfamiliar chemistry could do so 30 per cent of the time, it would rise only to about 14 per cent. The disagreement is less about what the instrument recorded than about how often a dead planet might produce the same thing. In 1976 nobody knew enough Martian chemistry to say, which is a strong argument for studying geology and chemistry before searching for organisms.",
+    "The second controversy concerned a boundary. The heliosphere is the region filled by the solar wind, and its outer edge is the heliopause. In August 2012 Voyager 1 recorded an abrupt fall in particles from the Sun and a rise in cosmic rays from outside. The direction of the magnetic field, however, changed by only about 2 degrees, and many had expected a much larger shift. In December 2012 the project scientist Edward Stone was still saying that the craft was apparently inside [14]. The instrument that could have settled the matter by measuring the surrounding plasma had stopped working in 1980 [14].",
+    "The answer came by an indirect route. A solar eruption of March 2012 reached the spacecraft more than a year later and set the plasma oscillating. The frequency of such oscillations depends on the density of electrons. The measurement of 9 April 2013 indicated a plasma more than 40 times denser than that of the outer heliosphere, and extrapolation from this and an earlier, fainter event led back to August 2012. The team settled on 25 August as the date of crossing [11]. What had been abandoned was not an observation but an assumption, that the magnetic field must turn sharply at the boundary. The case also shows that a date which now appears in reference books as a simple fact was the outcome of a year of argument about which quantity should define the edge."
+   ]
+  },
+  {
+   "heading": "What robotic exploration has and has not shown",
+   "blocks": [
+    "The record supports several conclusions. The first is that propulsion has seldom been the only limit. The energy needed for Mars was available by the early 1960s, while reliable landing at a chosen spot took another half century and depended chiefly on sensors, computing and knowledge of the atmosphere [6, 8]. The second is that knowledge accumulates across missions in a way that budgets do not easily record. Mariner 4's measurement of pressure shaped every later lander [4], and maps from orbit made it possible to steer towards Jezero. A programme that funds only landings consumes this inheritance without renewing it.",
+    "The third concerns the relation between robotic and human exploration. Machines have been sent to places where no person could survive, and have worked for decades: the two Voyagers cost 865 million dollars up to the encounter with Neptune in 1989 [3], and were still returning data 37 years after it. A person on the spot could plainly examine an outcrop faster than a rover commanded once a day. Yet the comparison should be made at equal cost, and the landing problem described above suggests that the difference in cost would be very large. The scientific case for sending people therefore rests on estimates that have not been tested, and the case is often made on other grounds, including national prestige and long-term settlement, which engineering cannot settle.",
+    "Finally, every mission described here was launched on an expendable rocket. Launch accounted for 91.7 million dollars of the 327.6 million spent on the Mars missions of 1998 [9], but for only 243 million of about 2.8 billion for Perseverance [8], or less than a tenth. Cheaper launch would not by itself make such a rover cheap. It might do so indirectly, by allowing heavier and simpler designs, by permitting spare spacecraft, or by reducing the penalty for failure. Whether those indirect savings are real is one of the central questions raised by the reusable launch vehicles considered in the next chapter."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Hohmann transfer",
+   "def": "The elliptical path between two circular orbits in one plane that touches both, and that normally requires the least propellant for a two-impulse transfer."
+  },
+  {
+   "term": "Synodic period",
+   "def": "The time between successive similar alignments of two planets as seen from the Sun, about 780 days for Earth and Mars."
+  },
+  {
+   "term": "Gravity assist",
+   "def": "A change in a spacecraft's velocity relative to the Sun obtained by passing close to a moving planet or moon."
+  },
+  {
+   "term": "Oberth effect",
+   "def": "The greater gain in orbital energy produced when a given impulse is applied while a vehicle is moving fast, deep in a gravitational field."
+  },
+  {
+   "term": "Ballistic coefficient",
+   "def": "A vehicle's mass divided by the product of its drag coefficient and frontal area, which determines how readily an atmosphere slows it."
+  },
+  {
+   "term": "Terrain relative navigation",
+   "def": "Determination of a lander's position by matching images taken during descent with a stored map."
+  },
+  {
+   "term": "Radioisotope thermoelectric generator",
+   "def": "A power source that converts the heat of radioactive decay into electricity by means of thermocouples."
+  },
+  {
+   "term": "Heliopause",
+   "def": "The boundary at which the outward pressure of the solar wind is balanced by that of the interstellar medium."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why does a flyby change a spacecraft's speed relative to the Sun if its speed relative to the planet is the same before and after?",
+   "a": "The planet is moving, so a change of direction in its frame becomes a change of speed in the Sun's frame",
+   "wrong": [
+    "The planet's atmosphere pushes the craft forward",
+    "The craft burns most of its propellant at closest approach",
+    "The planet's gravity is stronger on the way out than on the way in"
+   ],
+   "why": "The spacecraft's motion relative to the planet is only turned, but adding the planet's own orbital velocity to the turned path gives a different total. The planet loses an immeasurably small amount of energy."
+  },
+  {
+   "q": "What happens to terminal speed on Mars if the ballistic coefficient is multiplied by four?",
+   "a": "It doubles",
+   "wrong": [
+    "It quadruples",
+    "It stays the same",
+    "It falls by half"
+   ],
+   "why": "Terminal speed varies with the square root of the ballistic coefficient, so a factor of four in one gives a factor of two in the other."
+  },
+  {
+   "q": "What did the inquiry into Mars Climate Orbiter suggest was most seriously at fault?",
+   "a": "The checks that should have detected a mismatch of units",
+   "wrong": [
+    "The strength of the launch vehicle",
+    "The heat shield material",
+    "An unpredicted dust storm"
+   ],
+   "why": "The unit error was the trigger, but warnings from navigators were not followed up and the discrepancy was visible before arrival."
+  },
+  {
+   "q": "Which evidence persuaded most scientists that Voyager 1 had entered interstellar space?",
+   "a": "Plasma oscillations that indicated a much higher electron density",
+   "wrong": [
+    "A sharp reversal of the magnetic field",
+    "Photographs of the heliopause",
+    "A direct reading from its plasma spectrometer"
+   ],
+   "why": "The plasma instrument had failed in 1980 and the field barely changed direction, so density was inferred from the frequency of oscillations."
+  }
+ ],
+ "discussion": [
+  "Should a space agency prefer several inexpensive planetary missions, some of which will fail, to one costly mission designed not to fail?",
+  "What evidence, gathered by robots alone, would be sufficient to convince a sceptical scientist that life exists or once existed on Mars?",
+  "When a decision must be written into software years in advance, who should be held responsible for its consequences?"
+ ],
+ "sources": [
+  {
+   "title": "Hohmann transfer orbit",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hohmann_transfer_orbit"
+  },
+  {
+   "title": "Basics of Space Flight, Chapter 4: Trajectories",
+   "publisher": "NASA Science",
+   "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter4-1/"
+  },
+  {
+   "title": "Voyager Fact Sheet",
+   "publisher": "NASA Science",
+   "url": "https://science.nasa.gov/mission/voyager/fact-sheet/"
+  },
+  {
+   "title": "Mariner 4",
+   "publisher": "NASA Science",
+   "url": "https://science.nasa.gov/mission/mariner-4/"
+  },
+  {
+   "title": "Venera 7",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Venera_7"
+  },
+  {
+   "title": "Mars Exploration Entry, Descent and Landing Challenges (R. D. Braun and R. M. Manning, 2006)",
+   "publisher": "NASA Technical Reports Server; IEEE Aerospace Conference",
+   "url": "https://ntrs.nasa.gov/citations/20060050781"
+  },
+  {
+   "title": "Mars Science Laboratory",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mars_Science_Laboratory"
+  },
+  {
+   "title": "Mars 2020",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mars_2020"
+  },
+  {
+   "title": "Mars Climate Orbiter",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mars_Climate_Orbiter"
+  },
+  {
+   "title": "Viking lander biological experiments",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Viking_lander_biological_experiments"
+  },
+  {
+   "title": "NASA Spacecraft Embarks on Historic Journey Into Interstellar Space",
+   "publisher": "NASA Jet Propulsion Laboratory",
+   "url": "https://www.jpl.nasa.gov/news/nasa-spacecraft-embarks-on-historic-journey-into-interstellar-space/"
+  },
+  {
+   "title": "NASA Performs First Aircraft Accident Investigation on Another World",
+   "publisher": "NASA Jet Propulsion Laboratory",
+   "url": "https://www.jpl.nasa.gov/news/nasa-performs-first-aircraft-accident-investigation-on-another-world/"
+  },
+  {
+   "title": "NASA-ESA Mars Sample Return",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/NASA-ESA_Mars_Sample_Return"
+  },
+  {
+   "title": "Voyager 1",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Voyager_1"
+  }
+ ]
+}

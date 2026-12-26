@@ -98,6 +98,8 @@ Reported by the writers. Nothing here has been confirmed yet.
 - rockets 08: dog flight, "summer 1951"; sources give 22 July or 15 August (both are summer, probably fine).
 - airplane 18: FAA renamed 1967 (Wikipedia: 1966); 23 August 1958 is the Act's signing date, not the agency's start (writer's memory: check).
 - airplane 19: F-16 as first production digital fly-by-wire; early F-16s were analogue (writer's memory: check).
+- rockets 18: "more than 25" flights per booster is out of date (now 37); credits cheaper launches mainly to reuse, but Jones's $2,720/kg uses expendable payload and predates routine reuse.
+- rockets 20: dates the $4.1 billion estimate to 2022; the Inspector General's report is November 2021.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -276,3 +278,8 @@ Reported by the writers. Nothing here has been confirmed yet.
 - rockets 14: Saturn V delta-v table is the writer's calculation with an assumed 2.8 km/s first-stage exhaust velocity: recompute.
 - rockets 15: average cost per flight at 500 flights mixes price years; Salyut 7's days in orbit counted from its dates.
 - rockets 16: 2026 facts (Tiangong visitor, spacewalk totals) rest on Wikipedia only; propellant figures are estimates.
+- rockets 17-20: 14 sources each (12 wanted); 2026 facts (Falcon 9 totals, Starship flights, Artemis dates, Chang'e 7) come from Wikipedia and will date.
+- rockets 17: 40 m Mars 2020 accuracy and Voyager's one-light-day date are Wikipedia only.
+- rockets 18: Blackmore's paper is cited from a gwern.net copy.
+- rockets 19: Vaughan, Perrow and the 135-flight total are from memory, uncited: confirm or cite.
+- rockets 20: 5%-per-sievert cancer risk is from memory, uncited: confirm or cite; Chandrayaan-3's cost is approximate.

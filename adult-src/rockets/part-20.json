@@ -1,0 +1,272 @@
+{
+ "n": 20,
+ "title": "Returning to the Moon and Planning for Mars: Architecture, Resources and Feasibility",
+ "when": "Today – the future",
+ "abstract": "More than fifty years after the last Apollo landing, crews have again travelled around the Moon, and several states are preparing to land there. This chapter examines the state of those plans at the end of 2026 and the technical assumptions on which they rest. It describes the Artemis architecture and the reasons for its cost and repeated revision, the parallel Chinese programme, and the sequence of robotic landings by China and India. It then tests three common claims by calculation: that lunar ice could supply propellant, that refuelling in orbit makes heavy landers possible, and that nuclear propulsion would transform the journey to Mars. Each is physically sound, and each depends on quantities or operations that have not been demonstrated at the necessary scale. The chapter concludes by distinguishing engineering uncertainty from political uncertainty, and by asking what the longer history of rocketry can and cannot teach about forecasts.",
+ "sections": [
+  {
+   "heading": "The state of the Artemis programme",
+   "blocks": [
+    "Any account of a programme in progress must begin with a date. This one describes the position in December 2026. Two missions have flown. Artemis I, without a crew, was launched on 16 November 2022 and sent the Orion capsule around the Moon. Artemis II followed on 1 April 2026 with Reid Wiseman, Victor Glover, Christina Koch and Jeremy Hansen aboard, and returned to the Pacific after 9 days, 1 hour and 32 minutes [2]. It reached 406,771 kilometres from Earth, passing the record set by Apollo 13 in 1970, and came within 6,545 kilometres of the Moon [2]. It was the first crewed flight beyond low Earth orbit since 1972.",
+    "The crew did not enter lunar orbit. Their path was a free return, in which the Moon's gravity bends the trajectory back towards Earth, so that a failure of the main engine after departure would not have stranded them. The choice was also dictated by capacity: the service module does not carry enough propellant to enter and leave a low lunar orbit [2]. That limitation, seldom mentioned in popular accounts, explains a good deal of the programme's complexity. A lander must meet Orion in a distant orbit and carry the crew both down and up over a greater range than the Apollo lunar module did.",
+    "The next steps have been revised repeatedly. Under the plan current at the end of 2026, Artemis III is to be a test in Earth orbit during 2027, in which Orion will practise meeting commercial landers. The first landing is assigned to Artemis IV, with a target of early 2028, and a second to Artemis V later that year [1]. The planned Gateway station in lunar orbit has been cancelled, as have the larger versions of the Space Launch System, although the legislation that calls for the latter has not been repealed [1]. These dates are intentions. In 2019 the landing was promised for 2024. NASA's inspector general judged in November 2021 that this would be missed by several years [4], and has been shown to be right.",
+    "The pattern of delay has more than one cause. Orion's heat shield lost pieces of charred material during the return of Artemis I. After more than 100 thermal tests, engineers concluded that gas had formed within the shield and could not escape through material that was insufficiently permeable. Orion had dipped into the atmosphere, risen and entered again, and between the two periods of strong heating the gas pressure cracked the outer layer. Earlier ground tests had not revealed the fault because they had used higher rates of heating, under which the char became porous [3]. The case is instructive. A test that is more severe in one respect may be less revealing in another, and only flight reproduced the actual sequence.",
+    "NASA kept the same type of shield for Artemis II but changed the entry to a steeper path that shortened the period of heating. Some former engineers and astronauts criticised the decision, and the publication of a heavily redacted review did not reassure them [2]. The capsule returned safely. As the history of the Shuttle shows, a successful flight does not prove that such a decision was correct, but the agency had at least identified the mechanism, which had not been done for the seals of Challenger. Later shields are being made with more permeable material [3]."
+   ]
+  },
+  {
+   "heading": "Cost, contracts and the shape of the architecture",
+   "blocks": [
+    "The cost of Artemis has been a subject of official criticism. The inspector general estimated in 2021 that total spending would reach 93 billion dollars by the end of the 2025 financial year, and that each of the first four launches of the Space Launch System with Orion would cost 4.1 billion to build and operate, excluding development [4]. Of this sum 2.2 billion was for the rocket and 568 million for the ground systems. The report attributed the expense to contracts awarded without competition, to agreements that repaid contractors' costs with a fee, and to the fact that, apart from the capsule, almost everything is used once [4].",
+    "The figures impose a limit on ambition. At 4.1 billion dollars a launch, a single flight each year would absorb around a sixth of an annual budget of about 25 billion. Two would absorb a third. A base visited by several crews a year is therefore not compatible with the present launcher at present budgets, whatever the merits of the rocket. Defenders point out that it is the only system that has sent a crew capsule to the Moon since Apollo, and that spending on a vehicle that works should not be compared with estimates for those that do not yet exist.",
+    "The landers were bought differently. SpaceX received a fixed-price contract worth 2.89 billion dollars in April 2021 for a lunar version of Starship, later increased by 1.15 billion, and Blue Origin received 3.4 billion in 2023 for its Blue Moon lander [5]. The first award was contested by the losing bidders before the Government Accountability Office and then in court, which delayed the work by several months [5]. NASA had wanted two suppliers from the outset but had been given 2.5 billion dollars less for the purpose than it had requested [4]. Subsequent delays to Starship led it to reopen the question of which company would provide the first lander [5].",
+    "The result is a hybrid. A government rocket and capsule, based on the technology of the Shuttle and purchased by traditional methods, must work with commercial landers bought at fixed prices and developed by repeated flight testing. Each side of the arrangement bears the risks of the other. An observer might conclude that nobody would have designed such a system from the beginning. That is true, but it misses the point. The architecture is a settlement among Congress, contractors, successive administrations and engineers, and its survival through several changes of government is a result of the breadth of that settlement."
+   ]
+  },
+  {
+   "heading": "Refuelling in orbit: an enabling operation not yet proven",
+   "blocks": [
+    "Both commercial landers depend on moving very cold liquid propellants from one spacecraft to another in orbit. The reason lies in the rocket equation. A large vehicle arrives in low Earth orbit with its tanks nearly empty. If they can be filled there, it begins its journey as though launched from a planet of much weaker gravity, and a single design can deliver many tonnes to the Moon. The price is the number of launches. SpaceX's bid was based on 14 tanker flights. Later estimates have ranged from about 10, given by a company vice-president in 2024, to the high teens, given by a NASA official in 2023 [5].",
+    "The range has consequences for reliability. Assume that every tanker flight must succeed and that each has a probability of success of 98 per cent, a high figure for a new vehicle. The chance that 14 in succession succeed is 0.98 to the power of 14, or about 75 per cent, and for 16 it is 72. In practice a failed tanker can be replaced, so the mission need not be lost, but the replacement takes time during which propellant already in orbit warms and boils away. The rate of launch, the loss by boiling and the reliability of the tankers are therefore not independent. A slow campaign needs more flights to replace what is lost.",
+    "The transfer raises problems that are simple on Earth. In free fall liquid does not settle at the bottom of a tank, and gas may be drawn into a pipe in its place. A small steady acceleration can settle the liquid, at some cost in propellant. The receiving tank must be cooled before it can be filled, and its pressure controlled as vapour forms. SpaceX moved propellant between tanks inside a single vehicle during its third test flight in March 2024 [5]. A transfer between two ships had not been carried out by late 2026, and a schedule presented by NASA in October placed it in early 2027 [5]. Starship itself first reached orbit only on 28 September 2026, on its fourteenth flight, which ended early after an engine shut down prematurely [5]. An uncrewed landing on the Moon, required before any crew is carried, was not expected before late 2027 [5], which leaves very little margin before a landing planned for early 2028. The operation appears to violate no physical principle, but an entire plan rests on an event that has yet to occur."
+   ]
+  },
+  {
+   "heading": "Other routes to the Moon: China and India",
+   "blocks": [
+    "China has followed a more stable plan. Its robotic programme moved from orbiters to landers and then to the return of samples, with each mission testing elements needed for the next. Chang'e 4 made the first soft landing on the far side on 3 January 2019, using a relay satellite because the Moon blocks direct radio contact with Earth. Chang'e 5 returned 1,731 grams of material from the near side in December 2020 after an automatic meeting and docking in lunar orbit [6]. Chang'e 6 repeated the procedure in the Apollo Basin on the far side, landing on 1 June 2024 and delivering the first samples from that hemisphere on 25 June [7]. The procedure of separate ascent vehicle, docking and return capsule closely resembles that of a crewed expedition.",
+    "The stated aim is to land two astronauts in 2029 or 2030. A crew ship, Mengzhou, and a lander, Lanyue, are to be launched separately on Long March 10 rockets and joined in lunar orbit [6]. This scheme resembles Apollo more than Artemis. It requires two large launches in place of perhaps a dozen or more, needs no transfer of propellant and delivers a much smaller load. It may well be the quicker way to a first landing and a less capable foundation for a permanent base. China and Russia have also announced an international research station near the south pole, with construction planned from 2031, and have recruited a small group of partners [6]. The American-led Artemis Accords had 79 signatories in December 2026 [1].",
+    "It is tempting to describe this as a second space race, and officials in Washington often do. The comparison is useful in explaining budgets but misleading in other respects. In the 1960s both sides pursued a single symbolic goal and then lost interest. The present aims are longer and less clear, and include access to particular sites. Chinese decisions also seem to follow a domestic planning cycle and not each change in American dates. A race in which only one participant alters its timetable in response to the other is an unusual one.",
+    "India shows what can be achieved at much lower expense. The lander of Chandrayaan-2 crashed in September 2019 when errors in thrust and attitude built up faster than its control system could correct them. For Chandrayaan-3 the engineers removed the fixed central engine, allowed control during every phase of descent, raised the permitted rate of correction from 10 to 25 degrees per second, added an instrument to measure velocity and strengthened the legs [8]. The lander touched down on 23 August 2023 at about 69 degrees south, the highest southern latitude then reached, on a budget of the order of 75 million dollars [8]. It worked for about twelve days, until sunset. Its thermometer recorded a surface temperature of about 82 degrees Celsius, warmer than predicted [8]. The example is notable for its method: engineers designed the second attempt around the possible failures of the first."
+   ]
+  },
+  {
+   "heading": "Lunar ice: resource or hypothesis?",
+   "blocks": [
+    "The attraction of the south pole rests on geometry. The Moon's axis is nearly perpendicular to the plane of its orbit around the Sun, so that sunlight at the poles is always almost horizontal. Some crater floors have received no direct sunlight for very long periods and are cold enough to trap water, while nearby ridges are lit for much of the year and could supply solar power. Several kinds of evidence indicate that water is present. In October 2009 a spent rocket stage was directed into the crater Cabeus, and analysis of the debris gave a water content of 5.6 per cent by mass, with an uncertainty of 2.9 [9]. In 2018 data from an instrument on India's first lunar orbiter were interpreted as showing exposed ice in shadowed areas near both poles [9].",
+    "Estimates of the total range from hundreds of millions to about a billion tonnes [9]. They should not be read as reserves in the mining sense. A reserve is a deposit whose grade, depth and accessibility have been measured well enough to plan its extraction. For lunar ice there is one direct sample of one crater, and indirect measurements that do not agree. Radar evidence suggests small pieces mixed with soil and not thick sheets. Imaging by the Japanese Kaguya spacecraft found no visible ice in shaded craters near the south pole, and one neutron survey found no significant difference between shadowed and sunlit regions [9].",
+    {
+     "eq": "M_soil = M_water / (g × η);  E = M_water × 15.9 MJ/kg / ε",
+     "where": "g is the mass fraction of water in the soil, η the fraction recovered, E the electrical energy needed to split the water, and ε the efficiency of electrolysis"
+    },
+    "A calculation shows the scale of a useful industry. Suppose that 100 tonnes of propellant a year are wanted, burned at the usual ratio of six parts of oxygen to one of hydrogen by mass. This contains 14.3 tonnes of hydrogen, and to obtain it about 129 tonnes of water must be split, since water is one-ninth hydrogen. At the Cabeus value of 5.6 per cent, with perfect recovery, some 2,300 tonnes of soil must be excavated. At the ends of the uncertainty the figure is about 1,500 or 4,800. Electrolysis at 70 per cent efficiency would need a continuous supply of about 93 kilowatts throughout the year, before allowing for digging, heating, purification and cooling to liquid. That is comparable with the power of the largest space installations, and it must be delivered to a place with no sunlight at temperatures at which ordinary steel becomes brittle.",
+    "None of this shows the idea to be impossible. Thousands of tonnes a year is a small quarry by terrestrial standards. It shows that the case depends on the grade of the deposit, the durability of machines and the number of customers. Propellant made on the Moon has a large advantage in energy for journeys that begin there, but if the only customer is a lander making two flights a year, it may be cheaper to bring propellant from Earth, particularly if reusable rockets succeed. The two great hopes of present planning, cheap launch and lunar propellant, are partly in competition. The first question is therefore geological. China's Chang'e 7, intended to search for resources near the south pole, was expected to fly in 2026 or 2027 [6], while an earlier American rover for the same purpose was cancelled in 2018 [10]."
+   ]
+  },
+  {
+   "heading": "Mars: time, dose and mass",
+   "blocks": [
+    "A crewed expedition to Mars differs from a lunar one in kind. With ordinary propulsion the usual plan requires about six months of travel each way and a stay of about 500 days while the planets return to a suitable alignment, roughly 1,000 days in all. An alternative with a short stay can be completed in less than 15 months but demands much more energy [12]. There is no quick return. An injury, an equipment failure or a shortage must be dealt with by the crew, with advice that arrives after a delay of up to about 20 minutes in each direction.",
+    "Radiation is the best-measured of the biological risks. The detector carried by the Curiosity spacecraft indicated a dose equivalent of about 0.66 sievert for the round trip in transit alone, without the time on the surface [12]. By conventional estimates one sievert raises the lifetime risk of fatal cancer by about five percentage points, so that the transit adds a little over three. Whether that is acceptable is a question of values and not of measurement. The uncertainty is greater than the figure suggests, because the estimates derive largely from people exposed to other types of radiation at higher rates. Shielding is of limited use against the most energetic cosmic rays, and thin shields can add secondary particles. The most dependable protection is a shorter journey.",
+    "The mass of the expedition is dominated by the propellant for the return. Making some of it on Mars would reduce what must be launched from Earth. The atmosphere is mostly carbon dioxide, from which oxygen can be separated, and the MOXIE experiment on the Perseverance rover demonstrated the process. In 16 runs between 2021 and 2023 it made 122 grams of oxygen, at up to 12 grams an hour and with a purity of at least 98 per cent [11]. Suppose that an ascent vehicle needs 25 tonnes of oxygen, a figure assumed here for illustration, to be produced in 10,000 hours, or about 14 months. The rate would be 2.5 kilograms an hour, some 200 times MOXIE's best. The enlargement appears feasible, but the plant would have to run unattended for more than a year with electric power that solar panels might not maintain through a dust storm.",
+    "If methane is also to be made, hydrogen or water is needed. The Sabatier reaction, known since the early twentieth century, combines carbon dioxide with hydrogen to form methane and water, and the water can be split to recover hydrogen [10]. The chemistry is industrially familiar. The difficulty lies in mining ice with machines that nobody can repair. A prudent plan would send the plant one launch opportunity ahead and dispatch the crew only when the tanks had been reported full. It follows that a serious human expedition would announce itself at least two years before departure, by the landing of tens of tonnes of industrial equipment. No such cargo has been launched."
+   ]
+  },
+  {
+   "heading": "Would better engines change the answer?",
+   "blocks": [
+    "Two alternatives to chemical propulsion are often proposed. Their merits can be judged by exhaust velocity, which sets the fraction of a vehicle that must be propellant.",
+    {
+     "eq": "m_prop / m₀ = 1 − exp(−Δv / (Isp g₀))",
+     "where": "m_prop is the mass of propellant, m₀ the initial mass, Δv the required change in velocity, Isp the specific impulse in seconds and g₀ 9.81 m/s²"
+    },
+    {
+     "table": {
+      "caption": "Propellant as a percentage of initial mass, calculated for a departure from Earth orbit of 3.6 km/s and a faster mission of 7.5 km/s; the nuclear value of 900 s lies within the range given in [13], the chemical values are typical",
+      "head": [
+       "Propulsion",
+       "Specific impulse (s)",
+       "Δv 3.6 km/s",
+       "Δv 7.5 km/s"
+      ],
+      "rows": [
+       [
+        "Methane and oxygen",
+        "370",
+        "63%",
+        "87%"
+       ],
+       [
+        "Hydrogen and oxygen",
+        "450",
+        "56%",
+        "82%"
+       ],
+       [
+        "Nuclear thermal, hydrogen",
+        "900",
+        "33%",
+        "57%"
+       ]
+      ]
+     }
+    },
+    "In a nuclear thermal rocket a reactor heats hydrogen, which leaves through a nozzle at about twice the speed attainable by burning it. The table shows that the advantage increases with the difficulty of the mission. For the faster journey the hydrogen and oxygen vehicle retains 18 per cent of its initial mass for structure, tanks, engines and payload, while the nuclear vehicle retains 43. The principle was thoroughly tested. Between 1959 and the early 1970s American programmes ran about 20 reactors and engines on the ground for a total of over 17 hours [13]. None was ever flown.",
+    "Reality reduces the advantage. Liquid hydrogen has a very low density and needs large insulated tanks. The reactor and its shield are heavy, and a solid-core engine has a ratio of thrust to weight of about 7, against about 70 for chemical engines [13]. Tests that once released exhaust into the open air would now require it to be captured. The most recent American project, DRACO, was suspended early in 2025 because of difficulties over reactor testing, and then cancelled. The defence research agency cited falling launch costs as one reason, since cheaper launch makes extra chemical propellant more affordable [13]. As with lunar ice, the success of reusable rockets weakens the case for a more advanced technology.",
+    "Electric propulsion takes the opposite approach, with a very high exhaust velocity and a very small force. Each engine on NASA's Dawn spacecraft produced at most 91 millinewtons while consuming 3.25 milligrams of xenon a second [14]. Dividing one by the other gives an exhaust velocity of 28 kilometres per second, roughly six to nine times that of chemical rockets. Dawn carried 425 kilograms of xenon and was planned to thrust for more than 2,000 days, and could thereby enter orbit around two different bodies in the asteroid belt. The acceleration was so slight that it would have needed about four days to pass from rest to 60 miles per hour [14]. For cargo this may be excellent. For a crew it would require megawatts of electrical power at low mass, which no spacecraft has possessed. A mixed scheme, with slow electric freighters and faster crew ships, is a logical compromise."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: purposes, forecasts and the use of history",
+   "blocks": [
+    "Experts disagree about the order of tasks. One school regards the Moon as a necessary rehearsal, three days from help, in which habitats, suits, landers and power systems can be tested before they are trusted for three years. Another considers it a diversion. The Moon has no atmosphere, a different gravity and nights lasting two weeks, so equipment designed for it may not suit Mars, and a lunar base could consume the money for several decades. A third doubts that people should be sent at all while robots improve every year. The first two disagree about means and could in principle be reconciled by evidence. The third questions the end, and cannot be answered by engineering.",
+    "Costs do not resolve the matter, because the estimates are so weak. A figure of about 500 billion dollars for a human landing on Mars was offered in 2010, with the warning that the actual cost would probably be higher [12]. No design existed on which a firm estimate could have been based. Assertions by private companies that the cost would be a small fraction of this are equally untested. The proper response is to ask which demonstrations would reduce the uncertainty most cheaply. The present chapter suggests four: a transfer of propellant between ships, a drilled measurement of polar ice, a year of operation by an oxygen plant on Mars, and the landing there of a load of more than ten tonnes. Progress is better measured by these events than by announced dates.",
+    "What does the long history of rocketry contribute? It gives some support to optimism. Tsiolkovsky's calculations of 1903 were followed by a satellite within 54 years and a lunar landing within 66. It also gives reasons for caution. Neither came from the steady growth of knowledge alone. Both depended on weapons programmes and on a rivalry that made governments willing to pay almost any price. When the rivalry eased, Mars expeditions that had been planned for the 1980s disappeared, although the technical obstacles were no greater than before. The limiting factor in human exploration has generally been sustained political commitment, and there is no equation for that.",
+    "History also corrects the habit of attributing progress to single persons or nations. Gunpowder rockets from China, iron cases from Mysore, mathematics from a Russian provincial town, liquid fuel from Massachusetts, large engines built in Germany partly by forced labour, a Soviet launcher, an American lunar module and boosters that land on ships form a chain in which most links were made for purposes other than exploration. It is reasonable to expect that whatever carries people to Mars will have been developed in part for some other use, such as communications, defence or commerce. The present period resembles earlier ones in that respect. It differs in that the capacity to reach orbit is now shared by more states and by private firms, so that the abandonment of a plan by one of them need not end the enterprise. That is perhaps the strongest reason for thinking that the return to the Moon may prove more lasting than the first visit, and it is a reason for expectation, not a prediction."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Free-return trajectory",
+   "def": "A path on which the gravity of the Moon or a planet bends a spacecraft back towards Earth without a major engine firing."
+  },
+  {
+   "term": "Cryogenic propellant",
+   "def": "A propellant, such as liquid oxygen or hydrogen, that must be stored at very low temperature and gradually boils away."
+  },
+  {
+   "term": "Permanently shadowed region",
+   "def": "An area near a pole of the Moon that never receives direct sunlight and can therefore trap volatile substances such as water."
+  },
+  {
+   "term": "In-situ resource utilisation",
+   "def": "The production of useful materials, such as oxygen or propellant, from substances found at the destination."
+  },
+  {
+   "term": "Reserve",
+   "def": "In mining, a deposit measured well enough to show that it can be extracted economically."
+  },
+  {
+   "term": "Sabatier reaction",
+   "def": "A chemical reaction in which carbon dioxide and hydrogen form methane and water over a catalyst."
+  },
+  {
+   "term": "Nuclear thermal rocket",
+   "def": "A rocket in which a reactor heats a propellant, usually hydrogen, that is expelled through a nozzle."
+  },
+  {
+   "term": "Sievert",
+   "def": "The unit of equivalent radiation dose, which takes into account the biological effect of different types of radiation."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why did Orion's heat shield crack on Artemis I although ground tests had not shown the problem?",
+   "a": "The tests used higher heating rates, at which the char became porous and let gas escape",
+   "wrong": [
+    "The shield had been fitted the wrong way round",
+    "The tests were carried out on a different planet's atmosphere",
+    "The capsule returned much faster than any test had assumed"
+   ],
+   "why": "In flight, a period of lower heating between two dips allowed gas to form in material that was not permeable. Pressure then cracked the outer layer."
+  },
+  {
+   "q": "Why should estimates of lunar ice not be called reserves?",
+   "a": "Its grade, depth and accessibility have not been measured well enough to plan extraction",
+   "wrong": [
+    "International law prohibits the word",
+    "Ice cannot be converted into propellant",
+    "The Moon has been shown to contain no water"
+   ],
+   "why": "There is one direct measurement from one crater, together with indirect observations that partly conflict."
+  },
+  {
+   "q": "How does the advantage of nuclear thermal propulsion change as the required Δv rises?",
+   "a": "It increases, because chemical vehicles become almost entirely propellant",
+   "wrong": [
+    "It disappears completely",
+    "It stays exactly constant",
+    "It decreases, because reactors work only at low speed"
+   ],
+   "why": "The propellant fraction depends exponentially on Δv divided by exhaust velocity, so a higher exhaust velocity matters more for demanding missions."
+  },
+  {
+   "q": "How might cheap launch weaken the case for making propellant on the Moon?",
+   "a": "It lowers the price of bringing propellant from Earth",
+   "wrong": [
+    "It makes lunar ice melt faster",
+    "It increases the Moon's gravity",
+    "It prevents landers from being refuelled"
+   ],
+   "why": "Lunar production must repay a large investment in machines and power, and its competitor is propellant delivered by reusable rockets."
+  }
+ ],
+ "discussion": [
+  "Which single demonstration would most change your estimate of when people could reach Mars, and why?",
+  "Is a complicated architecture that keeps political support preferable to an efficient one that may be cancelled?",
+  "Should limits on radiation exposure be relaxed for volunteers on a mission of historic importance?"
+ ],
+ "sources": [
+  {
+   "title": "Artemis program",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Artemis_program"
+  },
+  {
+   "title": "Artemis II",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Artemis_II"
+  },
+  {
+   "title": "NASA Identifies Cause of Artemis I Orion Heat Shield Char Loss",
+   "publisher": "NASA",
+   "url": "https://www.nasa.gov/missions/artemis/nasa-identifies-cause-of-artemis-i-orion-heat-shield-char-loss/"
+  },
+  {
+   "title": "NASA's Management of the Artemis Missions (IG-22-003, November 2021)",
+   "publisher": "NASA Office of Inspector General",
+   "url": "https://oig.nasa.gov/wp-content/uploads/2024/02/IG-22-003.pdf"
+  },
+  {
+   "title": "Starship HLS",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Starship_HLS"
+  },
+  {
+   "title": "Chinese Lunar Exploration Program",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Chinese_Lunar_Exploration_Program"
+  },
+  {
+   "title": "Chang'e-6, China's Lunar Far Side Sample Return Mission",
+   "publisher": "The Planetary Society",
+   "url": "https://www.planetary.org/space-missions/change-6"
+  },
+  {
+   "title": "Chandrayaan-3",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Chandrayaan-3"
+  },
+  {
+   "title": "Lunar water",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lunar_water"
+  },
+  {
+   "title": "In situ resource utilization",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/In_situ_resource_utilization"
+  },
+  {
+   "title": "NASA's Oxygen-Generating Experiment MOXIE Completes Mars Mission",
+   "publisher": "NASA",
+   "url": "https://www.nasa.gov/missions/mars-2020-perseverance/perseverance-rover/nasas-oxygen-generating-experiment-moxie-completes-mars-mission/"
+  },
+  {
+   "title": "Human mission to Mars",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Human_mission_to_Mars"
+  },
+  {
+   "title": "Nuclear thermal rocket",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nuclear_thermal_rocket"
+  },
+  {
+   "title": "Dawn: Ion Propulsion",
+   "publisher": "NASA Science",
+   "url": "https://science.nasa.gov/mission/dawn/technology/ion-propulsion/"
+  }
+ ]
+}

@@ -1,0 +1,310 @@
+{
+ "n": 19,
+ "title": "Risk, Law and External Costs in the Use of Outer Space",
+ "when": "1940s – today",
+ "abstract": "Spaceflight imposes costs that do not appear in the price of a launch: deaths among crews and ground staff, debris that endangers other users, emissions into the upper atmosphere, and public money diverted from other purposes. This chapter examines how those costs have been estimated, hidden, regulated and disputed. It uses probability to show why a run of successful flights could not justify the confidence that preceded the loss of Challenger, and compares the organisational failures behind Challenger, Columbia and the Nedelin disaster. It then sets out what the Outer Space Treaty forbids and what it leaves open. The physics of orbital debris is treated as a problem of a shared resource, with estimates of collision energy and frequency. Final sections consider rocket soot, astronomy and the claims made for the economic returns from space spending. A common pattern emerges: risks that are small for each decision-maker can become large in aggregate when no institution is responsible for the total.",
+ "sections": [
+  {
+   "heading": "Counting the human cost",
+   "blocks": [
+    "Measured by the number of people who have flown, space travel remains among the most dangerous organised activities. By April 2026 some 791 people had travelled to space, and 19 had died in accidents during flight, or about 2.4 per cent [4]. That figure includes the pilot of an X-15 rocket aircraft lost in 1967, whose flight passed the American definition of the edge of space but not the more common limit of 100 kilometres. Definitions therefore affect even so simple a statistic. Eleven more had died in training or tests, among them the three astronauts killed on the launch pad in Apollo 1 [4], and deaths among workers on the ground are harder to count.",
+    {
+     "table": {
+      "caption": "Fatal accidents during flight to April 2026 [4]",
+      "head": [
+       "Date",
+       "Vehicle",
+       "Immediate cause",
+       "Deaths"
+      ],
+      "rows": [
+       [
+        "24 April 1967",
+        "Soyuz 1",
+        "Parachute failure during landing",
+        "1"
+       ],
+       [
+        "15 November 1967",
+        "X-15",
+        "Loss of control and structural breakup",
+        "1"
+       ],
+       [
+        "30 June 1971",
+        "Soyuz 11",
+        "Loss of cabin pressure after undocking",
+        "3"
+       ],
+       [
+        "28 January 1986",
+        "Challenger",
+        "Failure of a booster joint and breakup",
+        "7"
+       ],
+       [
+        "1 February 2003",
+        "Columbia",
+        "Breakup on entry after damage to the wing",
+        "7"
+       ]
+      ]
+     }
+    },
+    "The table has two notable features. First, only one of the five accidents, that of Soyuz 11, killed its crew above 100 kilometres. The dangerous periods are those in which large amounts of energy are added or removed, namely ascent and return. Secondly, all five had causes that lay in a particular component, yet none can be explained by the component alone. The valve that opened in Soyuz 11 was fatal because the crew had no pressure suits, and they had none because the capsule had been designed without room for them. In each case a technical fault met an earlier decision that had removed the margin for surviving it.",
+    "The worst loss of life occurred on the ground. On 24 October 1960 a prototype R-16 missile was being prepared at Baikonur. A fault in the electrical sequence ignited the engine of the second stage while the first stage, directly beneath and full of propellant, was still surrounded by staff [5]. Troubleshooting was being carried out on a fuelled vehicle under pressure to launch before the anniversary of the revolution on 7 November. The dead included Marshal Mitrofan Nedelin, commander of the strategic missile forces. A state commission counted 78 in 1994, but published estimates range from 54 to 126 and beyond [5].",
+    "The uncertainty is itself a consequence of policy. The Soviet government announced that Nedelin had died in an air crash and instructed the families of other victims to say the same. It did not acknowledge the accident until April 1989 [5]. Secrecy had a cost beyond the injustice done to the bereaved. Engineers in other organisations could not study what had happened, and the rule it should have established, that a fuelled rocket must be approached only by those few whose presence is unavoidable, had to be reinforced without its most convincing evidence.",
+    "The American record is more open, but openness came partly from circumstance. Challenger broke up before a television audience, and a presidential commission with public hearings was politically unavoidable. It would be too simple to conclude that open societies learn and closed ones do not. The Soviet programme introduced pressure suits after Soyuz 11 and has lost no crew in flight since 1971, while NASA, with full public inquiries, lost a second orbiter through a comparable failure of judgement. Publication makes learning possible. It does not guarantee that the lesson will still be applied when the people who learned it have retired."
+   ]
+  },
+  {
+   "heading": "Challenger and the arithmetic of confidence",
+   "blocks": [
+    "The loss of Challenger on 28 January 1986 is the most closely documented example of a failure to interpret warnings. The joints of the solid boosters were sealed by rubber O-rings, which were not expected to be touched by hot gas. On earlier flights some had been eroded. An official constraint on launching was imposed after the damage found in 1985, and was then formally waived for six flights in succession. Senior managers who approved the launch knew neither of the constraint nor of the waivers [1].",
+    "On the evening before the launch, engineers of the manufacturer, Morton Thiokol, recommended against flying below 53 degrees Fahrenheit, about 12 degrees Celsius, the lowest temperature of which they had experience. NASA officials challenged the recommendation. After a private discussion Thiokol's management reversed it over the objections of its engineers, and the presidential commission concluded that this was done \"in order to accommodate a major customer\" [1]. Robert Lund, the vice-president who changed his position, explained that the burden of proof had shifted: \"We had to prove to them that we weren't ready\" [1]. In a sound system the question would have been whether the vehicle had been shown to be safe.",
+    "Richard Feynman, a member of the commission, asked how likely those involved had thought a disaster to be. Estimates ranged from about 1 in 100, given by working engineers, to 1 in 100,000, given by management [2]. Elementary probability shows how poorly the second figure was supported.",
+    {
+     "eq": "P(no loss in n flights) = (1 − p)ⁿ;  p₉₅ ≈ 3/n",
+     "where": "p is the probability of loss on one flight, n the number of flights without loss, and p₉₅ the approximate upper limit of p at 95 per cent confidence"
+    },
+    "Before January 1986 the Shuttle had flown 24 times without losing a crew. If the true risk had been 1 in 100, such a record would be expected 79 per cent of the time. Even with a risk of 1 in 25, it would occur 38 per cent of the time. The record was therefore compatible with a very dangerous vehicle, and the most that could be claimed from it was that the risk was probably below about 1 in 8. A claim of 1 in 100,000 could rest only on analysis of the design, and the analysis had just been contradicted by the erosion. Over the complete programme of 135 flights two orbiters were lost, a rate of 1 in 68. If the managers' figure had been correct, the chance of losing two or more would have been less than one in a million.",
+    "Feynman also attacked the idea that erosion through one-third of a ring's radius left a \"safety factor of three\". A factor of safety is an allowance for unexpected loads on a part that is working as designed. The rings had not been designed to erode, and so any erosion was \"a clue that something was wrong\" and could not be a measure of margin [2]. The sociologist Diane Vaughan later gave the wider process a name, the normalization of deviance: each departure from expectation, having done no harm, becomes part of what is expected."
+   ]
+  },
+  {
+   "heading": "Columbia and the limits of institutional learning",
+   "blocks": [
+    "Seventeen years later a different component produced a similar history. About 82 seconds after the launch of Columbia a piece of insulating foam broke from the external tank and struck the front edge of the left wing. The loss of foam from this area had been observed on six earlier occasions, without serious damage, and managers had come to regard it as an acceptable risk [3]. Requests for images of the wing in orbit were not pursued. On return, on 1 February 2003, hot gas entered through the damaged panel and destroyed the structure within.",
+    "The investigation board gave organisational causes the same importance as physical ones. Its 29 recommendations included better imaging, methods of inspecting the vehicle in flight, and an independent technical authority with control over requirements and waivers [3]. That last proposal answered a weakness that had also been visible in 1986. Those responsible for the schedule and the budget were also those who decided whether an anomaly mattered. An authority that does not answer to the programme can refuse a waiver without having to consider its effect on the calendar.",
+    "Two interpretations compete. One regards such accidents as failures of management that a better organisation would have prevented, since the information existed and was not passed on or believed. The other, associated with the sociologist Charles Perrow, holds that in complex systems whose parts interact quickly some accidents are to be expected whatever the quality of management. The history of the Shuttle offers support to both. Particular errors were avoidable, yet a design with no means of escape during much of the ascent, and with a fragile heat shield exposed to falling debris, left very little tolerance for the errors that every organisation makes. The practical inference is that management reform is not a substitute for a forgiving design. Later American crew vehicles returned to a capsule on top of the rocket, away from falling debris, with a system for separating it from a failing launcher.",
+    "Risk must also be judged against purpose and consent. Test crews understand hazards better than passengers do, and passengers better than people under the flight path. That distinction underlies much regulation: the public, which has not consented and receives no direct benefit, is given the strictest protection, while participants may accept far higher risks if they are properly informed. The history of Challenger, whose crew did not know about the debate over the seals, shows how demanding the condition of being informed can be."
+   ]
+  },
+  {
+   "heading": "What the Outer Space Treaty does and does not prohibit",
+   "blocks": [
+    "Every orbital launcher of the first decade was derived from a missile or from missile technology, and the law of space began as arms control. The Outer Space Treaty was opened for signature on 27 January 1967 and entered into force on 10 October. By October 2025 it had 118 parties, among them all the major spacefaring states [6]. It drew on the Antarctic Treaty of 1961, another agreement that set aside territorial claims in a place where they could not yet be enforced [6].",
+    "Its military provisions are narrower than is often supposed. Nuclear and other weapons of mass destruction may not be placed in orbit, on celestial bodies or otherwise stationed in space. On the Moon and other bodies, military bases, manoeuvres and the testing of weapons are forbidden altogether. Conventional weapons in orbit are not prohibited, nor are military satellites, and nuclear missiles that pass through space on their way to a target are not considered to be stationed there [6]. The treaty protected what neither superpower much wanted to do and left alone what both were already doing. This does not make it worthless. It closed an expensive line of competition before large interests had formed around it.",
+    "Two other provisions have grown in importance. States bear international responsibility for national activities in space, including those of private companies, which must be authorised and continually supervised. States are also liable for damage caused by their space objects [6]. A company therefore needs a government's permission, and the government that gives it accepts a risk on behalf of its taxpayers. This is the legal basis of launch licensing and of compulsory insurance.",
+    "The prohibition of national appropriation is the main source of present disagreement. No state may claim the Moon by declaration, use or occupation. Whether a company that extracts ice or metal thereby appropriates part of the Moon, or simply makes use of it as a fishing vessel makes use of the sea, is not stated. The United States adopted a law in 2015 that recognises private rights in extracted resources, and Luxembourg, Japan and others have passed or prepared similar measures [6]. The American-led Artemis Accords take the same view. Critics reply that a small group of states is settling by practice a question that belongs to all parties. The argument matters because useful sites are few, and because the first practice to be established is likely to be treated as the rule."
+   ]
+  },
+  {
+   "heading": "Debris: the physics of a shared resource",
+   "blocks": [
+    "An orbit is useful only as long as others keep it clean. NASA estimates that there are about 50,000 objects large enough to be tracked and 100 million of about a millimetre [7]. The European Space Agency's figure for objects larger than one centimetre is over 1.2 million [9]. These sizes correspond to three kinds of danger. Objects above ten centimetres can be tracked and avoided. Those below one centimetre can often be stopped by shields. Between them lies a class too small to be followed reliably and too large to be resisted.",
+    {
+     "eq": "E = ½ m v²;  P ≈ 1 − exp(−n A v t)",
+     "where": "E is kinetic energy, m the mass of a fragment, v the relative speed, P the probability of a collision, n the number of objects per unit volume, A the exposed cross-section and t the time"
+    },
+    "The energy follows from the speed, which averages about 10 kilometres per second in a collision in low orbit [7]. An aluminium sphere one centimetre across has a mass of about 1.4 grams. At that speed it carries some 71,000 joules, as much as a car of one tonne moving at 43 kilometres per hour, delivered to an area the size of a fingertip.",
+    "The frequency can be estimated by treating debris as a dilute gas. Take, for illustration, a density of 4 × 10⁻⁸ trackable objects per cubic kilometre, a satellite with a cross-section of 10 square metres, and a speed of 10 kilometres per second. In a year of 3.16 × 10⁷ seconds the probability of a collision is about 1.3 × 10⁻⁴, or 1 in 8,000. The owner of one satellite may reasonably ignore such a risk. For 4,000 similar objects in the same region the expected number is about one every two years. If the density of objects doubles, each one meets twice as many others, and there are twice as many of them, so that the number of collisions rises fourfold.",
+    "This is what Donald Kessler and Burton Cour-Palais recognised in 1978, when they predicted that collisions between satellites would in time generate a belt of fragments, as collisions among asteroids had done on a far longer scale [11]. Above a critical density, fragments are created faster than the thin upper atmosphere can remove them. Removal depends very strongly on height.",
+    {
+     "table": {
+      "caption": "Typical time for debris to fall from orbit at different altitudes, from NASA's Orbital Debris Program Office [7]",
+      "head": [
+       "Altitude",
+       "Typical time to re-entry"
+      ],
+      "rows": [
+       [
+        "Below 600 km",
+        "Several years"
+       ],
+       [
+        "About 800 km",
+        "Often centuries"
+       ],
+       [
+        "Above 1,000 km",
+        "A thousand years or more"
+       ]
+      ]
+     }
+    },
+    "Two events demonstrated the problem. In 2007 China destroyed one of its own weather satellites, of 750 kilograms, at more than 850 kilometres, where the fragments will persist for generations [11]. On 10 February 2009 the working satellite Iridium 33 and the abandoned Russian Kosmos 2251 collided at 11.7 kilometres per second, 789 kilometres above Siberia [10]. More than 2,000 large fragments had been catalogued by 2011, and 1,128 were still in orbit in 2024 [10]. The warning system had not failed through ignorance. A public service had calculated that the two would pass 584 metres apart. The company was receiving about 400 notices a week of approaches within five kilometres, and an official had put the risk at 1 in 50 million for each [10]. With imprecise orbits and so many warnings, moving for every one was impracticable, and nothing marked this one as exceptional.",
+    "Deliberate destruction has continued in spite of this experience. In November 2021 Russia destroyed its old satellite Kosmos 1408, producing about 1,500 pieces large enough to track and many more that were not [11]. The orbit was low enough for most of the fragments to fall back within a few years, and the European Space Agency observed the resulting peak of re-entries in 2022 [9]. The military value of such a test lies in demonstrating a capability to rivals, while its cost falls on every user of nearby orbits, including the state that conducted it. The International Space Station gives a measure of the burden. It is moved when the chance of a collision exceeds 1 in 10,000, and had carried out 41 such manoeuvres since 1999 [7]. Each interrupts scientific work and consumes propellant that has to be brought from the ground."
+   ]
+  },
+  {
+   "heading": "Rules, incentives and the problem of the total",
+   "blocks": [
+    "The American standard practices, revised in 2019, show how the risk is regulated. The probability of an accidental explosion during operation should be below 1 in 1,000 for each spacecraft or rocket stage. The same limit applies to collision with a large object during its life in orbit. A satellite should leave low orbit within 25 years of completing its mission, and disposal should succeed in at least 90 per cent of cases, with a goal of 99. The risk of a human casualty from surviving pieces should be less than 1 in 10,000 for each re-entry [8].",
+    "Each limit looks strict in isolation. Their sum does not. The European Space Agency reports that intact satellites and rocket bodies now re-enter more than three times a day on average [9], or over a thousand a year. If every one of them merely met the limit of 1 in 10,000, the expected number of casualties would be about 0.1 a year, or one in ten years. For a constellation of 10,000 satellites a 90 per cent success rate in disposal would leave 1,000 dead objects. Standards written for each object, at a time when objects were few, do not control the total when they become numerous. The 2019 revision recognised the difficulty. It defined a large constellation as one of 100 or more spacecraft and asked its operator to limit the cumulative risk from re-entries, but it set no number for that limit [8].",
+    "Economists recognise here the problem of a common resource. The operator who leaves a dead satellite in orbit saves the cost of disposal, while the additional risk is spread among all users, present and future. The possible remedies are familiar from fisheries and pollution: binding rules, a charge for the use of an orbit, refundable deposits, or tradable permits. All require an authority that can bind every participant, and none exists. The liability rules are of limited help, since it is seldom possible to prove whose fragment destroyed a satellite. No international law required the disposal of dead satellites even after the collision of 2009 [10].",
+    "There has been progress nevertheless. About 90 per cent of rocket bodies in low orbit now comply with the 25-year standard, and some 80 per cent with a stricter one of five years. In 2024 controlled re-entries of rocket bodies outnumbered uncontrolled ones for the first time [9]. The agency's assessment remains pessimistic. Fragmentation is adding objects faster than natural decay removes them, so that the number would grow even without further launches, and it concludes that the active removal of large objects has become necessary [9]. Such removal is technically hard and legally awkward, since a dead satellite still belongs to the state that launched it, and a machine able to seize it could also be used as a weapon."
+   ]
+  },
+  {
+   "heading": "Atmosphere, sky and the public purse",
+   "blocks": [
+    "Rockets burn little fuel by comparison with aviation, and for many years their emissions were considered negligible. The place of emission changes the calculation. Soot from kerosene engines is released directly into the stratosphere, where no rain removes it and where it absorbs sunlight. Researchers at the American National Oceanic and Atmospheric Administration estimated present emissions at about 1,000 tonnes a year and modelled ten times that amount, which they considered plausible within two decades. Parts of the stratosphere warmed by between 0.5 and 2 degrees Celsius, winds changed, and ozone was reduced over the northern hemisphere, by up to about 4 per cent at the pole in June [12]. The authors described the work as a first step. It is a projection from a model and not an observation, and engines burning methane or hydrogen would behave differently. Its importance is to show that the effect per tonne may be far greater than at ground level.",
+    "Astronomy has been affected sooner. Before 2019 few satellites were bright enough to matter to observers. The share of twilight images from one survey crossed by the trails of Starlink satellites rose from under 0.5 per cent in late 2019 to 18 per cent in August 2021. For the wide-field telescope of the Vera C. Rubin Observatory, researchers estimated that between 30 and 40 per cent of exposures in the first and last hours of the night could be compromised [14]. Operators have experimented with darker surfaces and the International Astronomical Union established a centre in 2022 to coordinate the response [14]. Measures remain largely voluntary. The dispute is not between a useful service and a useless one. Satellite links reach ships, remote settlements and disaster areas, and neither side can easily express its benefit in the other's terms.",
+    "The oldest debate concerns money. NASA's share of American federal spending reached 4.41 per cent in 1966 and was about 0.35 per cent in 2025 [13]. The public consistently overestimates it: respondents in 1997 guessed 20 per cent on average, and in 2018 6.4 per cent [13]. The perception affects the argument, because a transfer of the real sum to social programmes would change them far less than many people suppose. It does not settle the matter. An expenditure of some 25 billion dollars a year may be small as a proportion and still be badly spent."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: returns, rationales and responsibility",
+   "blocks": [
+    "Supporters of space programmes have long tried to show that they pay for themselves. A study of 1971 estimated that civilian space research had already returned 52 billion dollars and projected a yearly return of 33 per cent. Another, in 1989, traced 259 applications of NASA technology and credited them with 21.6 billion dollars in sales and benefits [13]. Such figures should be treated with caution. They are usually commissioned by interested parties. They tend to count the whole value of a product to which space research contributed a part. Above all, they seldom ask what the same engineers would have produced if they had been employed on something else, which is the comparison that matters to a government choosing between programmes. As early as 1968 the physicist Ralph Lapp asked why, if the returns were so large, the agency needed public funds at all [13].",
+    "Lapp's objection is effective against exaggerated claims but proves too much. Many investments with a high value to society earn nothing for the investor. Weather observation from orbit benefits everyone within reach of a forecast, whether or not they pay, and private firms would supply too little of it. The strongest economic case for public spending thus concerns specific services, such as forecasting, navigation and the monitoring of climate, and rests on their direct usefulness. It does not extend automatically to human exploration, whose defenders appeal instead to knowledge, prestige, international cooperation or the value of the undertaking itself. These are legitimate reasons, but they are political judgements and not returns on investment.",
+    "Specialists on debris also disagree. The principle of a collision cascade is generally accepted, but there is no agreement on whether one has begun or how severe it would be [11]. Kessler wrote in 2009 that the environment was already unstable [11]. Others point out that the process would unfold over decades or centuries, that it would affect some altitudes and not others, and that it would not prevent spacecraft from passing through on the way to higher orbits. One economic study placed a threshold near 72,000 satellites, while describing the figure as a first approximation [11]. The popular image of a sudden catastrophe that closes space altogether is not supported. A slow rise in the cost and risk of using the best orbits is less dramatic and more probable, and for that reason harder to bring to public attention.",
+    "The cases in this chapter have a common structure. A waiver for one flight, a dead satellite in one orbit, or a kilogram of soot from one launch seemed acceptable to the person who decided. The harm lay in repetition, and the total belonged to nobody. The successful responses, such as an independent technical authority after Columbia or the disposal standards of the past two decades, gave somebody responsibility for the sum. Feynman ended his report on Challenger with a sentence that applies more widely than to rockets: \"For a successful technology, reality must take precedence over public relations, for nature cannot be fooled\" [2]. The institutional difficulty is to ensure that someone is employed to say so, and that others are obliged to listen."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Normalization of deviance",
+   "def": "The gradual acceptance of departures from a standard as normal because they have not yet caused a disaster."
+  },
+  {
+   "term": "Waiver",
+   "def": "A formal decision to proceed although a stated safety or technical requirement has not been met."
+  },
+  {
+   "term": "Kessler syndrome",
+   "def": "A process in which collisions among orbiting objects create fragments that cause further collisions faster than debris is removed."
+  },
+  {
+   "term": "Externality",
+   "def": "A cost or benefit of an activity that falls on people who take no part in it and is not reflected in its price."
+  },
+  {
+   "term": "National appropriation",
+   "def": "The assertion of sovereignty over territory, which the Outer Space Treaty forbids for outer space and celestial bodies."
+  },
+  {
+   "term": "Active debris removal",
+   "def": "The deliberate capture or deflection of a dead object in order to bring it out of a crowded orbit."
+  },
+  {
+   "term": "Conjunction",
+   "def": "A predicted close approach between two orbiting objects."
+  },
+  {
+   "term": "Stratosphere",
+   "def": "The stable atmospheric layer above the weather-bearing troposphere, containing most of the ozone and little rain or vertical mixing."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why did 24 successful Shuttle flights not support a risk estimate of 1 in 100,000?",
+   "a": "Such a record would also be likely if the risk were as high as 1 in 100 or even 1 in 25",
+   "wrong": [
+    "The flights had not carried any crew",
+    "A risk can never be calculated for a rocket",
+    "The flights had all taken place in cold weather"
+   ],
+   "why": "With 24 flights and no loss, the approximate upper limit at 95 per cent confidence is about 1 in 8. A much smaller figure had to rest on engineering analysis, which the erosion contradicted."
+  },
+  {
+   "q": "Which activity does the Outer Space Treaty prohibit?",
+   "a": "Placing nuclear weapons in orbit",
+   "wrong": [
+    "Operating military reconnaissance satellites",
+    "Launching satellites owned by private companies",
+    "Using military personnel for scientific missions"
+   ],
+   "why": "The treaty bans weapons of mass destruction stationed in space and military bases on celestial bodies, but it does not prohibit all military activity."
+  },
+  {
+   "q": "If the number of objects in a region of orbit doubles, what happens to the expected number of collisions among them?",
+   "a": "It rises about fourfold",
+   "wrong": [
+    "It doubles",
+    "It stays the same",
+    "It rises about tenfold"
+   ],
+   "why": "Each object encounters twice as many others, and there are twice as many objects, so the collision rate varies with the square of the number."
+  },
+  {
+   "q": "Why can a small quantity of rocket soot have a disproportionate effect?",
+   "a": "It is released in the stratosphere, where it is not washed out and absorbs sunlight",
+   "wrong": [
+    "It is radioactive",
+    "It falls back immediately on the launch site",
+    "It reacts with the vacuum of space"
+   ],
+   "why": "Soot near the ground is soon removed by rain, but in the stratosphere it persists, warms the surrounding air and can affect circulation and ozone."
+  }
+ ],
+ "discussion": [
+  "Should an engineer who disagrees with a decision to launch have the power to stop it, and what would be the disadvantages?",
+  "Would a charge for occupying an orbit be fair to countries that have not yet launched satellites of their own?",
+  "Can human spaceflight be justified if its economic returns cannot be demonstrated?"
+ ],
+ "sources": [
+  {
+   "title": "Report of the Presidential Commission on the Space Shuttle Challenger Accident, Chapter V: The Contributing Cause of the Accident",
+   "publisher": "NASA History Office",
+   "url": "https://www.nasa.gov/history/rogersrep/v1ch5.htm"
+  },
+  {
+   "title": "Appendix F: Personal Observations on the Reliability of the Shuttle (R. P. Feynman)",
+   "publisher": "NASA History Office",
+   "url": "https://www.nasa.gov/history/rogersrep/v2appf.htm"
+  },
+  {
+   "title": "Columbia Accident Investigation Board",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Columbia_Accident_Investigation_Board"
+  },
+  {
+   "title": "List of spaceflight-related accidents and incidents",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/List_of_spaceflight-related_accidents_and_incidents"
+  },
+  {
+   "title": "Nedelin catastrophe",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nedelin_catastrophe"
+  },
+  {
+   "title": "Outer Space Treaty",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Outer_Space_Treaty"
+  },
+  {
+   "title": "Frequently Asked Questions",
+   "publisher": "NASA Orbital Debris Program Office",
+   "url": "https://orbitaldebris.jsc.nasa.gov/faq/"
+  },
+  {
+   "title": "U.S. Government Orbital Debris Mitigation Standard Practices, November 2019 Update",
+   "publisher": "United States Government; NASA Orbital Debris Program Office",
+   "url": "https://orbitaldebris.jsc.nasa.gov/library/usg_orbital_debris_mitigation_standard_practices_november_2019.pdf"
+  },
+  {
+   "title": "ESA Space Environment Report 2025",
+   "publisher": "European Space Agency",
+   "url": "https://www.esa.int/Space_Safety/Space_Debris/ESA_Space_Environment_Report_2025"
+  },
+  {
+   "title": "2009 satellite collision",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2009_satellite_collision"
+  },
+  {
+   "title": "Kessler syndrome",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kessler_syndrome"
+  },
+  {
+   "title": "Projected increase in space travel may damage ozone layer",
+   "publisher": "NOAA Chemical Sciences Laboratory",
+   "url": "https://csl.noaa.gov/news/2022/352_0621.html"
+  },
+  {
+   "title": "Budget of NASA",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Budget_of_NASA"
+  },
+  {
+   "title": "Satellite internet constellation",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Satellite_internet_constellation"
+  }
+ ]
+}
