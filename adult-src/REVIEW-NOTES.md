@@ -3,7 +3,7 @@
 Reported by the writers. Nothing here has been confirmed yet.
 
 ## On hold
-- rockets 01-04 (advanced edition): not written. A safety filter stopped the writer during chapter 01 (26 December 2026). Do not retry or reword around it; Alan decides what happens to these chapters.
+- rockets 01-04 (advanced edition): not written. A safety filter stopped the writer during chapter 01 (26 December 2026). Do not retry or reword around it. Alan agreed (26 December 2026): the adult course starts at chapter 5, with a short note that chapters 1-4 are only in family mode.
 
 ## Possible mistakes in the family edition (check, then fix at the end)
 - printing-press 04: papermaking entering Europe through Sicily; Johns (Oxford, 2018) finds no evidence of papermaking in Muslim Sicily. Fabriano's water-driven hammers are disputed (Burns); first clear water-powered mill is Xativa, 1282.

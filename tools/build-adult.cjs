@@ -17,6 +17,8 @@ const BLURB = {
   internet: 'Packet switching, protocols, governance, security and platform economics.',
   smartphone: 'Radio, batteries, displays, systems on a chip and mobile software markets.',
 };
+// Shown on the course page.
+const NOTE = { rockets: { text: 'Chapters 1 to 4 are only available in family mode.', link: '../deep.html#/rockets/1' } };
 const pad = (n) => String(n).padStart(2, '0'), words = (s) => String(s || '').split(/\s+/).filter(Boolean).length;
 (async () => {
   global.window = {}; const OUT = path.join(R, 'adult', 'data'); fs.mkdirSync(OUT, { recursive: true });
@@ -31,7 +33,7 @@ const pad = (n) => String(n).padStart(2, '0'), words = (s) => String(s || '').sp
       p.check.forEach((c) => exam.push({ s: slug, n, ...c }));
     }
     fs.writeFileSync(path.join(OUT, slug + '.js'), `/* Built by tools/build-adult.cjs from adult-src/${slug}. */\n(window.ADULT = window.ADULT || {})[${JSON.stringify(slug)}] = ${JSON.stringify({ slug, title: kid.title, blurb: BLURB[slug], chapters })};\n`);
-    lib.push({ slug, title: kid.title, blurb: BLURB[slug], words: chapters.reduce((t, c) => t + c.words, 0), cover: '../' + ((kid.parts.find((p) => p.photos.length) || {}).photos || [{}])[0].src, toc: chapters.map((c) => [c.n, c.title, c.when, c.words]) });
+    lib.push({ slug, title: kid.title, blurb: BLURB[slug], note: NOTE[slug], words: chapters.reduce((t, c) => t + c.words, 0), cover: '../' + ((kid.parts.find((p) => p.photos.length) || {}).photos || [{}])[0].src, toc: chapters.map((c) => [c.n, c.title, c.when, c.words]) });
   }
   fs.writeFileSync(path.join(OUT, 'library.js'), `/* Built by tools/build-adult.cjs. */\nwindow.ADULT_LIB = ${JSON.stringify(lib)};\n`);
   fs.writeFileSync(path.join(OUT, 'exam.js'), `/* Built by tools/build-adult.cjs. */\nwindow.ADULT_EXAM = ${JSON.stringify(exam)};\n`);
