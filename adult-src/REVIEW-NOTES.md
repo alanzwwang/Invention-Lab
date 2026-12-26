@@ -96,6 +96,8 @@ Reported by the writers. Nothing here has been confirmed yet.
 - airplane 08: propellers with three spruce layers (the Smithsonian record says two pieces); engine request 180 lb, Orville wrote 200; "spring steel" shafts, Orville wrote tool steel.
 - rockets 05: says Nell flew by "pumping" its liquids; Goddard's report says pumps were removed (tank pressure).
 - rockets 08: dog flight, "summer 1951"; sources give 22 July or 15 August (both are summer, probably fine).
+- airplane 18: FAA renamed 1967 (Wikipedia: 1966); 23 August 1958 is the Act's signing date, not the agency's start (writer's memory: check).
+- airplane 19: F-16 as first production digital fly-by-wire; early F-16s were analogue (writer's memory: check).
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -266,3 +268,7 @@ Reported by the writers. Nothing here has been confirmed yet.
 - rockets 06: Kummersdorf demonstration (22 June or August 1932); Sander's 1929 flights (called unverified).
 - rockets 07: V-2 totals and accuracy vary by source.
 - rockets 08: uncited general knowledge: softened Paperclip dossiers, R-7 ground-ignition and four-chamber reasons, Jupiter-C height: cite or soften.
+- airplane 17: Hummels read as abstract only.
+- airplane 17-20: several pages read as summaries; worked-example inputs mostly labelled assumptions; general remarks in the debate sections are uncited (Reason's model, automation safety, European military orders).
+- airplane 19: composite shares read off a GAO chart; MCAS and drone-casualty figures rest on Wikipedia.
+- airplane 20: 2026 items will date; hydrogen, eVTOL and patent-war facts rest on Wikipedia.

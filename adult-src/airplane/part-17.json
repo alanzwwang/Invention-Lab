@@ -1,0 +1,370 @@
+{
+ "n": 17,
+ "title": "Scale, Reliability and Regulation: The Economics of Mass Air Travel",
+ "when": "1969 – 2019",
+ "abstract": "World airline passengers rose from about 310 million in 1970 to about 4.46 billion in 2019. This chapter asks how much of that growth can be credited to large aircraft, how much to better engines, and how much to changes in law and business practice. It begins with the economics of aircraft size, in which a lower cost per seat is bought with a greater risk of empty seats, and follows that trade through the Boeing 747, the Airbus A300 and the Airbus A380. It then shows how proof of engine reliability opened the oceans to twin-engine aircraft and removed much of the case for very large ones. United States fare data from 1980 to 2005 show large but uneven reductions, with no sharp break at deregulation in 1978. The closing sections treat the network as a carrier of freight and of infection, and set out why economists still disagree about the causes of cheap flight.",
+ "sections": [
+  {
+   "heading": "Why a larger aircraft is cheaper, and when it is not",
+   "blocks": [
+    "Airline economics rests on a distinction between two outputs. The airline produces available seat-kilometres, one seat flown one kilometre, but it sells revenue passenger-kilometres, one paying passenger flown one kilometre. The ratio of the second to the first is the load factor. Seats cannot be stored: one that leaves empty is lost for good, while most of the cost of flying it has already been incurred. Every important decision about the size of aircraft, the price of tickets and the shape of networks turns on this fact.",
+    {
+     "eq": "break-even load factor = (cost per available seat-km) / (revenue per passenger-km)",
+     "where": "both quantities are measured in the same currency; a value above 1 means that the flight loses money even when it is full"
+    },
+    "Size lowers the cost of a seat because several costs grow more slowly than capacity. A flight needs one flight-deck crew and one approach whether it has 150 seats or 350, and a larger airframe has less structure and wetted surface for each seat. Suppose, for illustration, that the cost of a trip grows as the 0.7 power of the number of seats. An aircraft with 366 seats then costs (366/150)^0.7 ≈ 1.87 times as much to fly as one with 150 seats, but offers 2.44 times the capacity, so each seat costs about 23 per cent less. The exponent is an assumption, chosen to show the form of the argument and not to describe any particular type.",
+    "The same example shows the danger. If the small aircraft covers its costs with 90 passengers, the large one needs 90 × 1.87 ≈ 168 at the same fare. Its break-even load factor is lower, 46 per cent against 60, yet it must find 78 more customers for every departure. When demand is thin or falls suddenly, the cheaper seat belongs to the more vulnerable aeroplane. The Boeing 747 made the point plainly. With 70 per cent of its seats filled it still burned more than 95 per cent of the fuel of a full aircraft [1]. Fuel for each passenger was therefore at least 0.95/0.70 ≈ 1.36 times the full-aircraft figure, a penalty of 36 per cent.",
+    "There is also a cost that never appears in the accounts of the airline. If a route carries a fixed number of people, larger aircraft mean fewer departures, and passengers must travel at times that suit them less. With departures spread evenly at an interval H, and preferred times spread evenly as well, the average gap between the preferred time and the nearest flight is H/4. Four flights in a sixteen-hour day give an average displacement of one hour; two flights of twice the size give two hours. Business travellers pay heavily to avoid such delay. The history of large airliners is in good part the history of this conflict between the cost of a seat and the value of frequency."
+   ]
+  },
+  {
+   "heading": "The 747 as an engineering answer to a cost target",
+   "blocks": [
+    "The 747 began as a commercial specification. Pan American wanted the cost of a seat cut by about 30 per cent, and in April 1966 it ordered 25 aircraft for 525 million dollars. Boeing promised delivery by the end of 1969, which left some 28 months for design, about two-thirds of the usual time. The prototype was shown on 30 September 1968, flew on 9 February 1969, was certificated that December and entered service on 22 January 1970 [1]. The fuselage, 6.5 metres wide, placed ten economy seats across two aisles. The flight deck was raised above the main deck so that freight could be loaded through the nose, because Boeing thought the type might end its life as a freighter once passengers had moved to supersonic aircraft [1].",
+    "Capacity on this scale depended on the high-bypass turbofan. In such an engine most of the air passes through a large front fan and around the core, so that thrust comes from a big mass of air given a modest increase in speed. The advantage can be put in one standard expression.",
+    {
+     "eq": "η_p = 2 / (1 + V_j / V₀)",
+     "where": "η_p is propulsive efficiency, the share of the jet's mechanical energy that does useful work on the aircraft; V_j is the exhaust speed relative to the engine and V₀ the flight speed"
+    },
+    "At a cruising speed of 250 metres per second, a jet leaving at 500 metres per second gives an efficiency of 2/3, or 67 per cent, and one leaving at 330 metres per second gives about 86 per cent. These are illustrative speeds, but they show why an increase of nearly 30 per cent in propulsive efficiency was available from geometry alone, before any improvement in the core. The price was a large, flexible engine with little service history. Early JT9Ds stalled when the throttle was moved quickly, and their turbine casings distorted after short use. At one point as many as twenty finished airframes stood at the Everett factory waiting for engines [1].",
+    "The published figures for the later 747-200B allow a rough check on what the design achieved. It held 204,360 litres of fuel, seated 366 in a typical layout and had a range of 12,150 kilometres [1]. Dividing the whole fuel capacity by the seat-kilometres gives 204,360 / (366 × 12,150) ≈ 0.046 litres, or 4.6 litres for each 100 seat-kilometres. That is an upper estimate, since an aircraft does not land with empty tanks. It is nevertheless comparable with a car carrying one or two people, though the aircraft travels thousands of kilometres in a single trip.",
+    "Financially the programme was a wager with the company itself as the stake. Boeing's debts passed 2 billion dollars, of which 1.2 billion was owed to banks, a record at the time [1]. The first aircraft arrived as traffic growth weakened. In the long run the type sold well: 1,574 were built, the last being delivered in January 2023 [1]. Yet Boeing itself estimated that about half of the early sales were made for the sake of range and not of payload [1]. Many airlines, in other words, bought the largest aircraft because it was also the one that flew farthest. That advantage would last only as long as smaller aircraft could not match it."
+   ]
+  },
+  {
+   "heading": "The A300 and the economics of two engines",
+   "blocks": [
+    "European manufacturers had technical skill but small home markets. In September 1967 the French, West German and British governments signed a memorandum for a 300-seat Airbus, in which France and Britain were each to have 37.5 per cent of the work and West Germany 25. Britain withdrew in April 1969; France and West Germany went ahead on 29 May. Airbus Industrie was formally created on 18 December 1970, held in equal halves, and Spain's CASA took 4.2 per cent in 1971 [2]. Hawker Siddeley, the British firm designing the wing, stayed in the programme without its government, putting in 35 million pounds of its own and borrowing the same sum from West Germany [2]. British Aerospace joined as a full partner with 20 per cent in 1979.",
+    "The new consortium looked for a gap that the Americans had left. The A300 was a wide-body for short and medium routes, with two engines where its rivals had three or four. Two engines mean fewer parts to maintain and, for a given total thrust, better use of the efficiency that comes with large fans. The planned Rolls-Royce engine was dropped in favour of General Electric's CF6-50, partly because American airlines already trusted the supplier [2]. This was industrial policy with a commercial discipline: the partners shared the work by political bargain, but chose components with the customer in mind.",
+    "Success was not quick. The aircraft first flew on 28 October 1972. Between December 1975 and May 1977 Airbus won no new orders, unsold airframes stood at Toulouse, and output fell to about one aircraft every two months [2]. What broke the deadlock was a trial. In 1977 Eastern Air Lines received four A300B4s for six months, paying only for training and routine operating costs, with the right to return them. Eastern's president, Frank Borman, reported that they burned 30 per cent less fuel than the airline's three-engine Lockheed L-1011s, and Eastern ordered 23 [2]. The arrangement shifted the risk of an unknown product from buyer to seller, a solution available only to a manufacturer whose owners could wait.",
+    "Crew costs were attacked next. The version delivered to Garuda in 1982 was the first wide-body certificated for two pilots with no flight engineer [2]. In all, 561 A300s were delivered by 2007 [2]. The larger result was structural. A market that had seemed likely to become wholly American turned into a contest between two suppliers, a pattern that has lasted, together with a long dispute over state support that is taken up below."
+   ]
+  },
+  {
+   "heading": "Reliability as an economic variable: twin-engine flight over oceans",
+   "blocks": [
+    "For decades the law assumed that engines failed often. An American rule of 1953 kept twin-engine aircraft within 60 minutes, at single-engine cruising speed, of an airport where they could land [4]. In the piston era this was sensible. The rule was waived for three-engine aircraft in 1964 [4], and its effect on design was considerable: an ocean crossing meant three or four engines, and airlines paid to buy, fuel and overhaul them.",
+    "Extended-range twin-engine operations, known as ETOPS, replaced a rule about the number of engines with one about demonstrated performance. In 1985 the United States allowed 120 minutes, and on 1 February TWA flew a Boeing 767-200 from Boston to Paris under it. Approval for 180 minutes was made possible in 1988 and first used in 1989 [4]. The permission had to be earned from fleet records. The 120-minute standard required fewer than one engine shutdown in flight for every 20,000 engine-hours, the 180-minute standard fewer than one in 50,000, and anything beyond that fewer than one in 100,000 [4].",
+    {
+     "table": {
+      "caption": "Diversion limits for twin-engine airliners. Distances assume a single-engine speed of 400 knots, an illustrative value [4]",
+      "head": [
+       "Limit",
+       "First applied",
+       "Required shutdown rate (per engine-hour)",
+       "Radius from a usable airport"
+      ],
+      "rows": [
+       [
+        "60 minutes",
+        "1953",
+        "none stated",
+        "about 740 km"
+       ],
+       [
+        "120 minutes",
+        "1985",
+        "better than 1 in 20,000",
+        "about 1,480 km"
+       ],
+       [
+        "180 minutes",
+        "1988-89",
+        "better than 1 in 50,000",
+        "about 2,220 km"
+       ],
+       [
+        "330 minutes",
+        "2011-15",
+        "better than 1 in 100,000",
+        "about 4,070 km"
+       ]
+      ]
+     }
+    },
+    "A simple calculation explains the regulators' reasoning. At one shutdown in 50,000 hours, the chance that one of two engines stops during a ten-hour flight is 2 × 10 / 50,000 = 4 × 10⁻⁴. The chance that the other then fails during a three-hour diversion is 3 / 50,000 = 6 × 10⁻⁵. If the two events are independent, the chance of losing both is 2.4 × 10⁻⁸, or about one flight in 42 million. The weak word is \"independent\". Contaminated fuel, or the same mistake made on both engines by the same maintenance team, would defeat both at once. A rule built on failure rates therefore protects passengers only if it is joined to controls on maintenance and systems that keep such common causes rare.",
+    "The commercial consequences were wide. By the middle of the 2010s twins dominated the North Atlantic, and by 2014 the Boeing 787 had approval for 330 minutes and the Airbus A350 for 370 [4]. A 250-seat aircraft could now fly almost any route that a 400-seat aircraft could. Range, which had sold so many 747s, was no longer tied to size."
+   ]
+  },
+  {
+   "heading": "The A380 and a forecast that failed",
+   "blocks": [
+    "Airbus launched the A380 on 19 December 2000 with 50 firm orders. Its case rested on hubs: if traffic kept growing and the great airports ran out of runway slots, airlines would have to put more people on each aircraft. The aim was an operating cost 15 to 20 per cent below that of the 747-400 [3]. Boeing had abandoned a joint study of very large aircraft in 1995, reportedly because it doubted that a development cost of 15 billion dollars could be recovered [3]. The two firms were looking at the same traffic and drawing opposite conclusions about how it would be divided among routes.",
+    "Compromise was built into the shape. The best wing for so heavy an aircraft would have spanned about 90 metres, but airports could accept only about 80. Induced drag, the drag that accompanies lift, varies with the inverse square of span at a given weight and speed, so the shorter wing had (90/80)² ≈ 1.27 times the induced drag. The overall penalty in fuel has been put at about 10 per cent [3]. The A380 was thus burdened by the infrastructure that it was supposed to relieve. In service Singapore Airlines found that it burned about 20 per cent less fuel per seat-mile than its 747-400s [3], a good result against a design of the 1980s, and a less impressive one against the twins that soon followed.",
+    "Production supplied a second lesson. Each aircraft contained some 530 kilometres of wiring, made up of about 98,000 wires and 40,000 connectors. German and Spanish engineers used one version of the design software while British and French engineers used a later one, and rules for bending aluminium wire did not pass correctly between them. Three successive delays, announced in 2005 and 2006, were expected to cost 4.8 billion euros by 2010, and Airbus also blamed a culture in which bad news travelled slowly [3]. The cause was not a failure of aerodynamics or materials. It was a failure to manage a shared description of the product across four countries.",
+    "Estimates of the total development cost reach about 25 billion dollars [3]. Spread over the 251 aircraft that went to airlines, that is roughly 100 million dollars each, before the cost of building them. In February 2019, after Emirates cut its order, Airbus announced the end of production, and the last aircraft was delivered in December 2021 [3]. The aircraft also had little value as a freighter, because of its floor structure and the position of its cockpit, so it lacked the second life that had been designed into the 747 [3]."
+   ]
+  },
+  {
+   "heading": "From administered fares to low-cost competition",
+   "blocks": [
+    "International aviation was organised as an exchange of permissions. The Chicago Convention of 1944 left states free to decide who might serve them, and disagreement there produced the \"freedoms of the air\", a ladder of rights from overflight to the carriage of domestic traffic in another country. The first two, overflight and technical stops, were widely granted by treaty. The commercial rights were left to bargaining between pairs of states, which could also fix capacity, frequency and the airlines allowed to fly [8]. The United States sought more openness, while most other countries feared that its large airlines would dominate [8]. The European Union later built the main exception, a single market in which an airline of one member may fly domestic routes in another [8].",
+    "Within the United States a federal board set fares and approved routes until the Airline Deregulation Act of 1978. Because permitted fares were based on costs plus a fixed return, airlines had little reason to resist rising costs, and long routes were priced to subsidise short ones [6]. What followed can be measured. Between 1978 and 2005 traffic rose from 188 to 584 billion passenger-miles and capacity from 306 to 758 billion seat-miles [6]. The ratios give load factors of 61 and 77 per cent. That change alone would reduce the cost of carrying each passenger by about a fifth, 1 − 61.4/77.0, even if the cost of a seat had not moved.",
+    {
+     "table": {
+      "caption": "United States domestic round-trip fares in constant 2005 dollars, from the Government Accountability Office's analysis of ticket data [6]",
+      "head": [
+       "Market",
+       "1980",
+       "2005",
+       "Change"
+      ],
+      "rows": [
+       [
+        "Median, all trips",
+        "$414",
+        "$256",
+        "−38%"
+       ],
+       [
+        "Median, over 1,500 miles",
+        "$680",
+        "$326",
+        "−52%"
+       ],
+       [
+        "Median, 250 miles or less",
+        "$230",
+        "$201",
+        "−13%"
+       ],
+       [
+        "Mean, smallest markets",
+        "$412",
+        "$348",
+        "−16%"
+       ]
+      ]
+     }
+    },
+    "The gains were real and unequal. Travellers on long, busy routes gained most, and those in small places least. The average number of effective competitors on a route rose from 2.2 to 3.5, and routes with a single carrier fell from 20 to 5 per cent of those studied [6]. Incumbents defended themselves through control of gates and slots, frequent-flyer schemes and ticket distribution systems [6]. Workers and creditors carried part of the adjustment. There were 162 airline bankruptcy filings between 1978 and the time of the report, and the ending of pension plans at United and US Airways cost the federal insurer nearly 10 billion dollars and plan members more than 5 billion [6].",
+    "Low-cost carriers turned the pressure into a system. Pacific Southwest Airlines had shown in California from 1949 what an airline outside federal control could do, and Southwest followed its example in Texas from 1971 [7]. The model combines one or two aircraft types, short stops on the ground, direct flights, one class of service and separate charges for extras [7]. Its elements support one another. A single type simplifies crew training and spares, and quick turnrounds spread the fixed cost of the aircraft over more flights each day. By 2018 such airlines offered about 41 per cent of seats in Europe, 32 per cent in North America and 12 per cent in Africa [7]. Over long distances the model has done less well. Oasis Hong Kong, Primera Air and the long-haul arm of Norwegian all failed or withdrew [7], since on a ten-hour flight the time saved at the gate is a small share of the day."
+   ]
+  },
+  {
+   "heading": "Networks, freight and the unequal spread of flying",
+   "blocks": [
+    "Hub-and-spoke networks answer the problem of thin demand by pooling it. If an airline links n cities to one hub, n routes serve n(n + 1)/2 pairs of places, counting the hub itself. Forty spokes therefore serve 820 pairs, and a forty-first adds 41 more. That increasing return explains why networks tend to concentrate and why a strong hub is hard to challenge. The costs fall on passengers, through longer journeys and missed connections, and on airports, which must handle waves of arrivals and departures.",
+    {
+     "table": {
+      "caption": "World airline passengers, millions, with average annual growth since the previous row; growth rates calculated here [9]",
+      "head": [
+       "Year",
+       "Passengers",
+       "Annual growth"
+      ],
+      "rows": [
+       [
+        "1970",
+        "310",
+        "-"
+       ],
+       [
+        "1980",
+        "642",
+        "7.5%"
+       ],
+       [
+        "1990",
+        "1,025",
+        "4.8%"
+       ],
+       [
+        "2000",
+        "1,674",
+        "5.0%"
+       ],
+       [
+        "2010",
+        "2,669",
+        "4.8%"
+       ],
+       [
+        "2019",
+        "4,456",
+        "5.9%"
+       ],
+       [
+        "2020",
+        "1,772",
+        "−60.2%"
+       ],
+       [
+        "2023",
+        "4,269",
+        "34% (three-year average)"
+       ]
+      ]
+     }
+    },
+    "The series shows fourteen-fold growth from 1970 to 2019, or about 5.6 per cent a year [9]. It counts boardings, not people. Gössling and Humpe estimate that only about 11 per cent of the world's population flew at all in 2018, and that at most 1 per cent of people, the most frequent flyers, probably caused more than half of the emissions of passenger aviation. Surveys they collected indicate that 53 per cent of American adults and 65 per cent of Germans did not fly in the year studied [11]. These are estimates built from incomplete surveys, but the direction is clear. Mass air travel is a mass phenomenon in rich countries and among prosperous groups elsewhere; for most people it remains outside ordinary life.",
+    "Freight changed trade in a similar way. David Hummels found that the price of air shipping fell by about a factor of ten from the 1950s, while the cost of ocean shipping, measured as a share of the value of goods, fell surprisingly little [10]. Sea transport had its own revolution in the container, but dearer fuel and other shocks offset much of the gain. Air freight therefore altered the kind of goods that could be traded at a distance. It suits things that are valuable for their weight, that spoil, or whose demand is hard to predict, because speed allows a supplier to wait and see what is wanted. Since much of this cargo travels beneath the passengers, the wide cabin that lowered fares also gave world trade a new supply of capacity."
+   ]
+  },
+  {
+   "heading": "The network as a path for infection",
+   "blocks": [
+    "A network that joins cities within a day joins their diseases too. In January 2020 this could be studied almost as it happened. Matteo Chinazzi and colleagues used a model of more than 3,200 linked populations, supplied with airline data, to follow the new coronavirus from Wuhan. They concluded that the travel quarantine imposed there on 23 January delayed the epidemic elsewhere in mainland China by only three to five days, because infected travellers had already left. The effect abroad was greater, with exported cases reduced by nearly 80 per cent until the middle of February [12].",
+    "The most instructive result is that restrictions stopping even 90 per cent of travel would, without other measures, delay the epidemic by no more than about two weeks [12]. Exponential growth explains it. If infections double every T days, and controls stop a fraction c of travellers, then the flow of infected travellers reaches any chosen level later by a time that depends only on the logarithm of the reduction.",
+    {
+     "eq": "Δt = T · log₂[1 / (1 − c)]",
+     "where": "Δt is the delay, T the doubling time of the epidemic at its source, and c the fraction of infected travellers prevented from travelling"
+    },
+    "The study estimated a doubling time of 4.2 days [12]. With c = 0.9 the delay is 4.2 × 3.32 ≈ 14 days, in agreement with the much more elaborate model. Raising c to 0.99 would double the delay to 28 days, not end the threat. Border controls purchase time, and their value depends on what is done with it: the authors found that travel limits had a substantial effect only when transmission within communities was also reduced, by half or more [12].",
+    "The epidemic in turn exposed the fragility of the airline business. World passengers fell from 4.46 billion in 2019 to 1.77 billion in 2020 [9]. An industry with high fixed costs and a product that cannot be stored has no good answer to such a shock. Large four-engine aircraft suffered most, since they were the hardest to fill, and several airlines retired their 747s and A380s sooner than they had planned [5]. The crisis hastened a decision that the economics of twins had already made likely."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: what made flying cheap?",
+   "blocks": [
+    "One school gives the credit to deregulation. Work by Steven Morrison and Clifford Winston, cited by the Government Accountability Office, estimated that fares were on average 22 per cent lower than they would have been under continued regulation. Severin Borenstein and Nancy Rose, using a related method, put the figure for 2004 at about 30 per cent, a saving of 5 billion dollars in that year [6]. Both studies compare real fares with an imaginary one, the fare the old board would have allowed. They rely on an official formula that adjusts regulated fares for costs, and Borenstein and Rose themselves accept that the formula becomes less plausible with every year that passes [6].",
+    "Critics reply that fares were already falling. The accountability office's own series of average fare per mile declines steadily from the early 1960s, after the arrival of jets, with no sharp break in 1978 [6]. That does not prove that the law had no effect, since the earlier fall might have slowed as the first gains from jets were used up. It does show that a simple comparison of dates cannot settle the question. The office concluded that competition probably played a significant part, but that its share could not easily be separated from technology and general economic change [6].",
+    "Technology alone is not enough either. The International Council on Clean Transportation calculated that average fuel burn per tonne-kilometre of new aircraft fell 41 per cent between 1970 and 2019, with the fastest progress, 2.8 per cent a year, in the 1980s [5]. It also gives fuel as about a quarter of airline operating costs [5]. If fuel is 25 parts in 100 today, then at the old rate of consumption it would have been 25/0.59 ≈ 42 parts, and total costs 117. At constant fuel prices, better fuel burn would thus explain a fall in cost of about 15 per cent. Fuel is not the only channel, since jets also raised speed and cut maintenance, but fares fell by far more than this one can account for. Fuller cabins, denser seating, cheaper labour and simpler service must supply much of the rest.",
+    "A last dispute concerns the A380. It is often described as proof that travellers prefer direct flights to hubs. The evidence is less tidy. Large hubs in the Gulf and elsewhere continued to grow, and Emirates, a hub airline, was the type's main customer. The better-supported reading is that both kinds of network survived, but that efficient long-range twins served each of them with less risk. Public money complicates the judgement further. France, Germany and Britain lent the programme 3.5 billion euros at the start, and in 2018 the World Trade Organization found that support for it had included improper subsidies [3]; American support for Boeing was challenged in parallel cases. Whether such aid wasted resources, or preserved competition that lowered the price of aircraft for everyone, depends once more on a world that cannot be observed."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Load factor",
+   "def": "The share of available seat-kilometres that is actually sold, usually given as a percentage."
+  },
+  {
+   "term": "Break-even load factor",
+   "def": "The load factor at which revenue exactly covers the cost of the flight."
+  },
+  {
+   "term": "Yield",
+   "def": "Average revenue received for carrying one passenger one mile or one kilometre."
+  },
+  {
+   "term": "High-bypass turbofan",
+   "def": "A jet engine in which most of the air is driven by a front fan around the core, giving thrust with a slower and more efficient exhaust."
+  },
+  {
+   "term": "ETOPS",
+   "def": "Rules that allow twin-engine airliners to fly beyond the basic diversion limit when aircraft, engines and maintenance meet proven standards of reliability."
+  },
+  {
+   "term": "Hub-and-spoke network",
+   "def": "A route system in which passengers from many cities are brought to one airport and exchanged between flights there."
+  },
+  {
+   "term": "Freedoms of the air",
+   "def": "A numbered set of rights that one state may grant to the airlines of another, from overflight to carriage between points abroad."
+  },
+  {
+   "term": "Induced drag",
+   "def": "The drag that arises from the production of lift by a wing of finite span and falls as the span increases."
+  }
+ ],
+ "check": [
+  {
+   "q": "A 747 with 70 per cent of its seats filled burned more than 95 per cent of the fuel of a full one. What follows for fuel per passenger?",
+   "a": "It was at least about 36 per cent higher than on a full flight",
+   "wrong": [
+    "It was about 5 per cent higher than on a full flight",
+    "It was about 25 per cent lower than on a full flight",
+    "It was the same, because fuel depends on the number of seats"
+   ],
+   "why": "Fuel per passenger scales as 0.95/0.70, which is about 1.36."
+  },
+  {
+   "q": "What did ETOPS rules put in place of the old 60-minute limit?",
+   "a": "Permission based on demonstrated engine reliability and proper maintenance",
+   "wrong": [
+    "A ban on ocean flights by aircraft with fewer than four engines",
+    "A requirement that twins carry a third engine in reserve",
+    "A limit based on the number of passengers on board"
+   ],
+   "why": "Longer diversion times were tied to recorded rates of in-flight shutdown, such as fewer than one in 50,000 engine-hours for 180 minutes."
+  },
+  {
+   "q": "How did United States fares change between 1980 and 2005, after inflation?",
+   "a": "They fell most on long routes and least on short and thin ones",
+   "wrong": [
+    "They fell by the same proportion in every market",
+    "They rose on long routes and fell sharply on short ones",
+    "They did not change until low-cost airlines appeared in 1998"
+   ],
+   "why": "The median fell 52 per cent on trips over 1,500 miles, but only 13 per cent on trips of 250 miles or less."
+  },
+  {
+   "q": "Why would stopping 90 per cent of travellers have delayed the 2020 epidemic by only about two weeks?",
+   "a": "Because exponential growth soon replaces the reduction in numbers",
+   "wrong": [
+    "Because the virus travelled mainly in air freight",
+    "Because aircraft cabins had no air filters",
+    "Because the restrictions applied only to domestic flights"
+   ],
+   "why": "With a doubling time of 4.2 days, a tenfold reduction is made good after about 3.3 doublings, or 14 days."
+  }
+ ],
+ "discussion": [
+  "Should governments support aircraft manufacturers in order to keep more than one supplier in the market, and how could the benefit be measured?",
+  "If deregulation lowered average fares but left small communities and airline workers worse off, by what standard should it be judged?",
+  "Airports, runways and gates shaped the A380 as much as aerodynamics did. In what other technologies has existing infrastructure decided the form of a new design?"
+ ],
+ "sources": [
+  {
+   "title": "Boeing 747",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Boeing_747"
+  },
+  {
+   "title": "Airbus A300",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Airbus_A300"
+  },
+  {
+   "title": "Airbus A380",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Airbus_A380"
+  },
+  {
+   "title": "ETOPS",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/ETOPS"
+  },
+  {
+   "title": "Fuel Burn of New Commercial Jet Aircraft: 1960 to 2019 (Zheng and Rutherford, 2020)",
+   "publisher": "International Council on Clean Transportation",
+   "url": "https://theicct.org/wp-content/uploads/2021/06/Aircraft-fuel-burn-trends-sept2020.pdf"
+  },
+  {
+   "title": "Airline Deregulation: Reregulating the Airline Industry Would Likely Reverse Consumer Benefits and Not Save Airline Pensions (GAO-06-630, 2006)",
+   "publisher": "US Government Accountability Office",
+   "url": "https://www.gao.gov/assets/gao-06-630.pdf"
+  },
+  {
+   "title": "Low-cost carrier",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Low-cost_carrier"
+  },
+  {
+   "title": "Freedoms of the air",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Freedoms_of_the_air"
+  },
+  {
+   "title": "Number of airline passengers (data series, ICAO via World Bank)",
+   "publisher": "Our World in Data",
+   "url": "https://ourworldindata.org/grapher/number-airline-passengers.csv?tab=chart&country=~OWID_WRL"
+  },
+  {
+   "title": "Transportation Costs and International Trade in the Second Era of Globalization (Hummels, 2007; abstract)",
+   "publisher": "Journal of Economic Perspectives",
+   "url": "https://www.aeaweb.org/articles?id=10.1257/jep.21.3.131"
+  },
+  {
+   "title": "The global scale, distribution and growth of aviation: Implications for climate change (Gössling and Humpe, 2020)",
+   "publisher": "Global Environmental Change, via PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9900393"
+  },
+  {
+   "title": "The effect of travel restrictions on the spread of the 2019 novel coronavirus (COVID-19) outbreak (Chinazzi et al., 2020)",
+   "publisher": "Science, via PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7164386/"
+  }
+ ]
+}

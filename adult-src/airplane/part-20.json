@@ -1,0 +1,299 @@
+{
+ "n": 20,
+ "title": "Energy, Evidence and Invention: The Prospects of Flight and the Writing of Its History",
+ "when": "Today – the future, looking back",
+ "abstract": "Aviation has relied on liquid hydrocarbons since 1903, and most plans for its future are attempts to replace or reduce them. This chapter examines the main proposals with the same simple tools: energy per kilogram, energy per litre, lift-to-drag ratio and rates of growth. Battery aircraft are shown to be limited to short routes until storage improves about fourfold. Hydrogen solves the problem of weight by creating one of volume, and sustainable fuels work in existing aircraft but remain scarce, with a record of missed targets. Solar Impulse, the X-59 and electric air taxis are treated as experiments that answer particular questions and not as previews of a settled future. The second part turns to the past. Patent data, the quarrel over the Wrights' patent and the Smithsonian dispute show how accounts of invention are made. The conclusion compares what aviation's history can support with what it cannot.",
+ "sections": [
+  {
+   "heading": "The energy problem stated quantitatively",
+   "blocks": [
+    "Two rates define the difficulty. A study led by Andreas Schäfer reported that the fuel burned by the American narrow-body fleet for each passenger-kilometre could be cut by about 2 per cent a year until 2050 without net cost, but that world demand for air travel was expected to grow by about 4.5 per cent a year [1]. Put together, 1.045 × 0.98 ≈ 1.024, so total fuel use would still rise by 2.4 per cent a year and double in about 29 years. Better aircraft of the present kind are necessary, but they cannot by themselves reduce emissions while traffic grows at that pace.",
+    "The reason for depending on kerosene is physical. It holds a great deal of energy in a small mass and volume, it is liquid at ordinary temperatures, and an aircraft becomes lighter as it is consumed. For an aircraft burning fuel, the distance flown in cruise follows the Breguet relation. For one powered by batteries, whose mass does not change, the expression is simpler.",
+    {
+     "eq": "R_fuel = (η·H/g)·(L/D)·ln(W_i/W_f);   R_battery = (η·e/g)·(L/D)·(m_b/m)",
+     "where": "R is range, η overall efficiency, H the heat content of fuel per kilogram, e the energy stored per kilogram of battery, g the acceleration of gravity, L/D the lift-to-drag ratio, W_i and W_f the initial and final weights, m_b the battery mass and m the total mass"
+    },
+    "Take an airliner with a lift-to-drag ratio of 17, an engine efficiency of 0.35 and fuel holding 43 megajoules per kilogram. If its weight at the start of cruise is 1.3 times that at the end, the range is about 6,800 kilometres. Now give the same airframe batteries amounting to 40 per cent of its mass, an overall efficiency of 0.75, and packs storing 200 watt-hours per kilogram, or 0.72 megajoule. The range is (0.75 × 720,000 / 9.81) × 17 × 0.4 ≈ 374,000 metres, or about 370 kilometres, before any allowance for climb or reserves. The efficiencies and mass fractions are assumptions, but no reasonable change in them closes a gap of eighteen to one."
+   ]
+  },
+  {
+   "heading": "Batteries, hydrogen and the choice of carrier",
+   "blocks": [
+    "Schäfer and colleagues put the best lithium-ion cells of 2018 at about 250 watt-hours per kilogram, or roughly 200 once they are assembled in a pack. That is 1.7 per cent of the energy in the same mass of jet fuel. They calculated that an aircraft of the size of the Airbus A320 would need packs of about 800 watt-hours per kilogram to fly up to 600 nautical miles, or 1,111 kilometres. In the long run the specific energy of the main battery types has risen by about 3 per cent a year, with 4 per cent since 2000 [1].",
+    "From 200 to 800 is two doublings. At 3 per cent a year that takes about 47 years, and at 4 per cent about 35, so the goal lies around or after the middle of the century. The authors warn that there is no law behind the trend, because large steps require new chemistry [1]. Nor would success alone make flight clean. They estimated that a first battery airliner charged from the American grid of 2015 would have caused emissions of 91 grams of carbon dioxide per passenger-kilometre, about 20 per cent more than a modern jet over the whole fuel cycle [1]. The benefit depends on the power station. One gain, however, would be independent of it: without combustion in flight there would be no exhaust to form contrails. When the authors doubled the jet's figure to allow for such effects, the battery aircraft came out about 30 per cent better, even on that grid [1]. The same two machines thus change places according to whether the short-lived warming is counted.",
+    "Cost and geography narrow the field further. The authors found that a first-generation aircraft would pay its way only with batteries at about 100 dollars per kilowatt-hour or less, together with policies that made electricity cheaper or jet fuel dearer. A charge of 100 dollars for each tonne of carbon dioxide would add about 0.97 dollar to a gallon of jet fuel, enough to make it competitive in their model. A range of 1,200 nautical miles would need at least 1,600 watt-hours per kilogram, so battery aircraft would serve networks within continents and not between them. Electricity itself is a lesser obstacle: serving every flight of up to 400 to 600 nautical miles would have taken between 0.6 and 1.7 per cent of the world's consumption in 2015. Even noise is not a simple gain. The area disturbed at take-off would fall by more than half, but the area disturbed at landing would grow by about 15 per cent, because the aircraft arrives with all its batteries still aboard [1].",
+    "Hydrogen turns the problem round. It holds about 119.9 megajoules per kilogram, 2.8 times as much as kerosene, but even as a liquid at 20 kelvin it holds only about 8.5 megajoules per litre, against 31.3 [2].",
+    {
+     "table": {
+      "caption": "Carrying 870 gigajoules, the energy in 20 tonnes of kerosene. Calculated here from published energy densities; battery at 200 watt-hours per kilogram; container and tank masses excluded [1, 2]",
+      "head": [
+       "Carrier",
+       "Mass (tonnes)",
+       "Volume (cubic metres)"
+      ],
+      "rows": [
+       [
+        "Kerosene",
+        "20",
+        "28"
+       ],
+       [
+        "Liquid hydrogen",
+        "7.3",
+        "102"
+       ],
+       [
+        "Lithium-ion packs",
+        "about 1,200",
+        "not calculated"
+       ]
+      ]
+     }
+    },
+    "The fuel is far lighter, but it needs nearly four times the space, and the tanks must be insulated and roughly round. They cannot be placed inside a thin wing, so they occupy the fuselage, adding length, surface and drag [2]. Airports would need a wholly new supply of a very cold liquid. In 2021 less than 5 per cent of hydrogen was made without emissions [2]. Turbines burning hydrogen produce no carbon dioxide or soot, but they still form some nitrogen oxides and release more water vapour, whose effect at altitude is not fully understood. Test flights go back to 1957, when a modified B-57 bomber ran one engine on hydrogen, and to the Soviet Tu-155 of 1988 [2]. The concept has never lacked demonstrations. What it lacks is a complete system.",
+    "Commercial plans have moved in step with that difficulty. Airbus announced three concepts in 2020 with a target of 2035 for service. By 2025 the target had been put back by five to ten years [2]. Universal Hydrogen, which had flown a converted regional aircraft in 2023, closed the following year [2]. These are not proofs of impossibility. They do show that a technical demonstration and a business are separated by certification, infrastructure and patient capital."
+   ]
+  },
+  {
+   "heading": "Sustainable fuel and the record of targets",
+   "blocks": [
+    "The third approach leaves the aircraft alone and changes the origin of the fuel. Sustainable aviation fuel is made from wastes, plant matter or captured carbon and hydrogen. In the engine it releases about as much carbon dioxide as kerosene does. The saving lies in the life cycle, because the carbon was recently taken from the air [3]. American rules require qualifying fuels to cut life-cycle emissions by at least half, and early work suggests that they also reduce the soot and ice that form contrails by 50 to 70 per cent [3]. Blends are limited to 50 per cent, although tests have used more, and in 2023 Virgin Atlantic flew a Boeing 787 from London to New York entirely on such fuel [4].",
+    "The range of results is wide. Depending on the raw material, published savings run from 20 to 98 per cent, and where natural land is cleared to grow a crop the total can be worse than for fossil fuel [4]. Waste oils avoid that problem but are limited in amount. \"Sustainable\" is therefore a claim to be verified for each supply chain and not a property of the product.",
+    {
+     "table": {
+      "caption": "Sustainable aviation fuel produced in the United States and jet fuel used by its major airlines, millions of US gallons; shares calculated here [3]",
+      "head": [
+       "Year",
+       "Sustainable fuel",
+       "Jet fuel used",
+       "Share"
+      ],
+      "rows": [
+       [
+        "2016",
+        "1.9",
+        "17,138",
+        "0.011%"
+       ],
+       [
+        "2018",
+        "1.8",
+        "18,325",
+        "0.010%"
+       ],
+       [
+        "2020",
+        "4.6",
+        "11,067",
+        "0.042%"
+       ],
+       [
+        "2022",
+        "15.8",
+        "17,510",
+        "0.090%"
+       ]
+      ]
+     }
+    },
+    "Forecasts in this field deserve particular scepticism, because their record can be checked. In 2007 the airlines' international association aimed for a tenth of all jet fuel to come from such sources by 2017. The American regulator later aimed for a billion gallons a year by 2018. Actual American production in 2018 was 1.8 million [3], less than two-thousandths of the goal. The aim announced in 2021 was 3 billion gallons by 2030. To reach that from 15.8 million in 2022 would require growth of about 93 per cent in every one of eight years. The Government Accountability Office remarked that the earlier goal had been set without any means of tracking progress [3].",
+    "The obstacles are economic more than chemical. Estimates put the price at between two and eight times that of ordinary jet fuel. A new plant may cost a billion dollars, and producers' schedules of a few years have in practice become five to ten [3]. In addition, the same oils and refineries can make renewable diesel for road vehicles, which received more generous credits. In 2022 American plants made about 796 million gallons of renewable diesel, some fifty times as much [3]. The European Union has chosen compulsion, with a required share of 6 per cent in 2030 and 70 per cent in 2050 [4]. A mandate creates a certain market but does not guarantee supply, and it passes the cost to passengers. Whether they accept it will be as important as any improvement in refining.",
+    "Subsidy raises its own questions. A tax credit is paid for by taxpayers, some of whom do not fly, and by holding down the price of tickets it may encourage additional flights that cancel part of the saving. Critics also point out that a tonne of carbon dioxide avoided on the road is worth exactly as much to the climate as a tonne avoided in the air. If the same waste oil can make either fuel, moving it to aircraft may improve the airlines' accounts without improving the atmosphere [3]. The best reply is that road vehicles can be electrified and long-distance aircraft cannot, so that scarce liquid fuels should in time be kept for the uses that have no alternative. The argument is about sequence as well as quantity."
+   ]
+  },
+  {
+   "heading": "What demonstrators demonstrate: Solar Impulse and the X-59",
+   "blocks": [
+    "An experimental aircraft is an argument in physical form, and it is important to know which proposition it supports. Solar Impulse 2 flew round the world in stages between March 2015 and July 2016 without fuel, covering about 42,000 kilometres in 558 hours of flight. Its longest leg, from Japan to Hawaii, took almost 118 hours [5]. It had a span of 71.9 metres and a mass of only 2,300 kilograms, of which 633 were batteries [5].",
+    "The energy account explains both its achievement and its limits. The 269.5 square metres of cells gave at most 66 kilowatts, or about 245 watts for each square metre in full sun. The batteries stored 164 kilowatt-hours [5], enough to supply 16 kilowatts through a ten-hour night. That is sufficient for one person at an average speed of 76 kilometres an hour. A narrow-body jet burning, say, 2,400 kilograms of fuel an hour releases heat at a rate of about 29 megawatts, more than 400 times the peak output of those cells. The project proved that an aircraft can balance its energy over a full day and night. It did not show that airliners could be powered by their own solar panels, and the arithmetic excludes it. Its useful descendants are light, uncrewed aircraft that stay aloft for long periods.",
+    "NASA's X-59 tests a different kind of proposition, one about people. A supersonic aircraft generates shock waves that merge into the double report heard on the ground. The X-59 is 30.4 metres long and only 9 metres in span, and its shape is designed to keep the shocks from merging. It is meant to cruise at about Mach 1.4 at 55,000 feet and to produce a noise of about 75 decibels on the scale of effective perceived noise, against 105 to 110 for Concorde [6]. It first flew on 28 October 2025, exceeded the speed of sound on 5 June 2026, reached Mach 1.4 soon afterwards [6], and had completed fifty flights by December 2026 [7].",
+    "The aerodynamic result is only half of the programme. NASA intends to fly over communities, ask residents what they heard, and give the results to regulators as a basis for limits on noise [7]. This is a notable change from the 1960s, when supersonic transport was developed first and the public reaction was discovered later. Yet a quieter boom would not remove the older objections. Concorde's lift-to-drag ratio at Mach 2 was about 7, against 17 for a Boeing 747, and one independent estimate is that new supersonic airliners would burn five to seven times as much fuel for each passenger as subsonic ones [8]. The legal setting is also moving independently of the evidence. The United States stopped funding its own supersonic airliner in 1971 and prohibited civil supersonic flight over land. In June 2025 a presidential order directed the regulator to repeal that prohibition [8], before the community surveys had begun. A programme can succeed completely on its own terms and still leave open whether its application is desirable."
+   ]
+  },
+  {
+   "heading": "Electric vertical flight and the cost of hovering",
+   "blocks": [
+    "Many companies are developing electric aircraft that take off vertically and carry a few passengers over short distances. The attraction of electric drive is that power can be divided among several small motors with little loss, which gives redundancy and freedom of layout. Some designs are simple multicopters. Others tilt their propellers for cruise, or carry one set for lift and another for forward flight [9]. The choice is a compromise between hovering and cruising, and the reason can be seen in the ideal power needed to hover.",
+    {
+     "eq": "P = W·√[(W/A) / (2ρ)]",
+     "where": "P is the ideal hover power, W the weight, A the total area swept by the rotors and ρ the density of the air; W/A is called the disc loading"
+    },
+    "For an aircraft of 2,200 kilograms, weighing 21.6 kilonewtons, a disc loading of 250 newtons per square metre gives an ideal power of about 220 kilowatts. At 500 it is about 310 kilowatts, and at 5,000, typical of small ducted fans, about 980. Real values are higher. Large slow rotors hover cheaply but make poor propellers in fast flight, and small fast ones do the reverse. Batteries limit both energy and the rate at which it can be delivered, and the highest demand comes at the end of the flight, when they are most depleted.",
+    "Noise belongs to the same bargain. Lower disc loading allows slower blades and less sound, so that good neighbours need large rotors, which are harder to fit on a compact vehicle. The projected market depends on many flights over dense cities, and therefore on a level of public acceptance that has not been tested at scale. A helicopter service that annoys a district a few times a day is a nuisance; one that does so every minute would be a political question.",
+    "Regulation is advancing. The Chinese authority certificated EHang's two-seat multicopter without a pilot in October 2023 and named four compliant manufacturers in July 2026. Europe issued a special set of requirements in 2019 [9]. Large provisional orders have been announced [9]. As of late 2026, however, these aircraft remain in testing and early trials and are not part of ordinary transport. Orders that may be cancelled are a poor guide, and the unit cost of a pilot, a battery that wears out and a landing site shared by few passengers has yet to be demonstrated in regular service. The comparison that matters is not with a helicopter but with a train or a car."
+   ]
+  },
+  {
+   "heading": "How the aeroplane was invented: evidence from patents",
+   "blocks": [
+    "The history of the aeroplane is often used to support advice about innovation, so it is worth asking what the evidence shows. Peter Meyer, an economist at the United States Bureau of Labor Statistics, assembled data on about 12,700 patents in aeronautics from several countries between 1880 and 1914. Their number grew by 5 to 7 per cent a year from 1880 to 1906. It then jumped, more than quadrupling between 1907 and 1910, and declined afterwards [10].",
+    "Two findings bear on familiar stories. The movement of inventors from balloons and flapping wings to fixed wings was under way before 1900, before anyone had made a sustained powered flight, and it accelerated after 1903 [10]. Belief in the fixed wing was thus spreading through a community, and was not created by one demonstration. Secondly, Meyer describes the period before the Wrights as an \"open source\" era. He knows of no earlier patent disputes in the field. Some experimenters, among them Lawrence Hargrave and Alberto Santos-Dumont, preferred not to claim ownership, and knowledge moved through journals, societies and correspondence [10].",
+    "This evidence has limits. Patents record what people chose to claim, not what they built or understood, and the examiners of the day did not require proof that a machine would fly. National systems of classification differed. The author acknowledges that the data had to be coded selectively [10]. The figures show the direction of attention in a large population of inventors. They do not measure the quality of ideas, and they cannot explain why two brothers in Dayton succeeded where better-funded teams failed. For that, historians turn to notebooks, letters and surviving machines, which support a different emphasis: the systematic testing of components, and the recognition that control was the central problem.",
+    "The two accounts are complementary. Shared knowledge gave the Wrights their starting point, including published tables, reports of gliding and advice from a wide network. Private and disciplined work then found errors in part of that inheritance. A policy that supported only open exchange or only individual reward would describe half of the process. The balance also shifted with time, because an activity pursued by enthusiasts without profit became, within about five years, an industry with investors to satisfy."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: patents, museums and the control of credit",
+   "blocks": [
+    "The Wright patent, granted on 22 May 1906, covered a method of lateral control broad enough for American courts to apply it to ailerons as well as to wing-warping. The brothers sued Glenn Curtiss, won in 1913, and won again on appeal in January 1914. In 1917, under government pressure, the manufacturers formed a pool in which every member could use every patent for a fixed fee [11].",
+    "Did the litigation hold back American aviation? Many historians, including Walter Boyne, have said so, pointing to the small American industry of 1917 and to its dependence on European designs. Ron Katznelson and John Howells dispute the claim and argue that manufacturers met no real patent barrier [11]. Meyer's figures offer indirect evidence: the lawsuits do not appear to have changed the number of American patents in comparison with other countries [10]. Filing patents is not the same as building aircraft, however. There is also a rival explanation for European leadership, which is that European governments, expecting war, bought aircraft and the American government bought few. Because both causes acted in the same years, the dispute is likely to continue.",
+    "A second quarrel concerned recognition. In 1914 Curtiss, with the support of the Smithsonian Institution, prepared Samuel Langley's failed Aerodrome of 1903 for new trials. The Institution called the work restoration, while critics called it alteration. If the machine could be shown capable of flight, the reputation of the Wrights, and perhaps the scope of their patent, would be reduced. Orville Wright sent the 1903 Flyer to the Science Museum in London in 1928. In 1942 the Smithsonian published a list of 35 changes that Curtiss had made and withdrew its earlier claims, and the Flyer returned in 1948 [12].",
+    "The dispute had consequences for the object itself. For twenty years the most important aircraft in American history was shown in another country, and the American public was told that a different machine had been capable of flight first. Museums do not simply store evidence. By choosing what to restore, how to label it and which parts to replace, they make arguments, and the visitor usually has no means of seeing that a choice was made. The list of 35 changes was valuable for that reason: it turned a claim of authority into a set of statements that others could check.",
+    "The settlement had a peculiar feature. The agreement with the Wright estate forbids the Smithsonian to state that any earlier aircraft achieved controlled powered flight with a pilot [12]. Supporters of other claimants present this as proof that the museum cannot be trusted. The inference is weak, because the case for the Wrights rests on photographs, diaries, witnesses and later public flights, and is accepted by historians who are bound by no contract. The clause is nevertheless unfortunate. A conclusion supported by evidence gains nothing from a legal obligation to repeat it, and loses some of its authority.",
+    "The episode shows why \"who was first?\" is a less innocent question than it seems. The answer depends on the definition: powered, sustained, controlled, carrying a person, taking off unaided. Each word was sharpened in the course of disputes over money and national honour. It is better to state what each person did, and what evidence survives, than to defend a title."
+   ]
+  },
+  {
+   "heading": "What the history can and cannot tell us",
+   "blocks": [
+    "Only sixty-six years separate the first powered flights from the first landing on the Moon, and the comparison is often used to suggest that any present difficulty will soon be overcome. It should be handled with care. The speed of airliners rose rapidly until about 1960 and has scarcely changed since, because drag near the speed of sound imposes a cost that few passengers will pay. Progress moved into efficiency, reliability and price. A technology may improve for a long time without improving in the dimension that earlier enthusiasts expected.",
+    "Some regularities do recur across the period. Success came to those who measured before they built at full size, from wind-tunnel tests of small wings to pressure tests of whole fuselages. New technology usually entered through a small use where its advantages outweighed its faults. The jet engine did so in military aircraft, where speed mattered more than fuel, and Schäfer's group expects electric power to spread upwards in the same way, from very small vehicles or short regional routes to larger aircraft [1]. Institutions such as airworthiness rules, accident investigation and shared standards mattered as much as machines. And the harms were commonly recognised late, by people other than those who gained.",
+    "The record offers less support for prediction. In 1969 informed opinion expected supersonic travel to become normal and the 747 to end as a freighter. Few expected cheap tickets, computer reservations and twin-engine aircraft to matter more. Even success was discounted: Concorde did everything that was asked of it technically, and yet its fuel use, noise and small cabin confined it to a few routes [8]. The errors were not foolish. They followed from extending the most visible trend. The same caution applies to present expectations about air taxis or hydrogen, whether they are hopeful or dismissive.",
+    "It remains possible to say what would change the outlook. For batteries, it would be a pack of several hundred watt-hours per kilogram that survives thousands of cycles. For hydrogen, a supply of clean fuel at an airport and a certified tank. For sustainable fuel, output measured in billions of gallons and not in announcements. For quiet supersonic flight, a tolerable response from people on the ground and an acceptable answer about fuel. Each is a test with a visible result. That is the most durable method the history of the aeroplane has to teach: to state in advance what would count as success, and then to go and measure it."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Specific energy",
+   "def": "The energy stored per unit mass of a fuel or battery, often given in watt-hours or megajoules per kilogram."
+  },
+  {
+   "term": "Breguet range equation",
+   "def": "A relation giving the cruising range of an aircraft from its efficiency, lift-to-drag ratio, energy source and change of weight."
+  },
+  {
+   "term": "Life-cycle emissions",
+   "def": "All emissions caused by a product, including those from producing, transporting and using it."
+  },
+  {
+   "term": "Sustainable aviation fuel",
+   "def": "Jet fuel made from non-fossil sources that is claimed or certified to have lower life-cycle emissions than kerosene."
+  },
+  {
+   "term": "Disc loading",
+   "def": "The weight supported by a rotor or propeller system divided by the area it sweeps."
+  },
+  {
+   "term": "Technology demonstrator",
+   "def": "An aircraft built to test a particular idea and not intended for sale or regular service."
+  },
+  {
+   "term": "Patent pool",
+   "def": "An agreement by which several owners license their patents to one another, or to members, on common terms."
+  },
+  {
+   "term": "Lift-to-drag ratio",
+   "def": "The lift produced by an aircraft divided by its drag, a basic measure of aerodynamic efficiency."
+  }
+ ],
+ "check": [
+  {
+   "q": "If fuel burn per passenger-kilometre falls by 2 per cent a year while traffic grows by 4.5 per cent, what happens to total fuel use?",
+   "a": "It rises by about 2.4 per cent a year",
+   "wrong": [
+    "It falls by about 2 per cent a year",
+    "It stays constant",
+    "It rises by about 6.5 per cent a year"
+   ],
+   "why": "The combined factor is 1.045 × 0.98, or about 1.024, so fuel use doubles in about 29 years."
+  },
+  {
+   "q": "What is the main physical drawback of liquid hydrogen as an aircraft fuel?",
+   "a": "It needs nearly four times the volume of kerosene for the same energy",
+   "wrong": [
+    "It holds less energy per kilogram than kerosene",
+    "It cannot be burned in any kind of turbine",
+    "It releases more carbon dioxide than kerosene when burned"
+   ],
+   "why": "Hydrogen is light for its energy but occupies much more space, and it must be kept very cold in bulky tanks."
+  },
+  {
+   "q": "What did Meyer's study of aeronautical patents show about fixed-wing designs?",
+   "a": "The shift towards them had begun before 1900 and speeded up after 1903",
+   "wrong": [
+    "They first appeared in patents after the lawsuits of 1914",
+    "They declined steadily from 1880 to 1910",
+    "They were patented only in the United States"
+   ],
+   "why": "Interest in fixed wings was already spreading through an international community before powered flight had been achieved."
+  },
+  {
+   "q": "What is the X-59 programme mainly intended to find out?",
+   "a": "How a shaped, quieter sonic boom sounds and how people on the ground respond to it",
+   "wrong": [
+    "Whether an airliner can fly on solar power alone",
+    "Whether hydrogen can be stored in thin wings",
+    "Whether passengers will pay for flights to orbit"
+   ],
+   "why": "NASA plans to survey communities and give the results to regulators who set noise limits."
+  }
+ ],
+ "discussion": [
+  "Should a fixed supply of sustainable fuel be used in aviation, or in sectors where it might replace more fossil fuel for the same money?",
+  "If clean long-distance flight proves impossible for several decades, on what principles should the right to fly be rationed or priced?",
+  "Would the aeroplane have developed faster if the Wrights had not sought a patent, or later, because they would have had less reason to finish the work?"
+ ],
+ "sources": [
+  {
+   "title": "Technological, economic and environmental prospects of all-electric aircraft (Schäfer et al., 2019)",
+   "publisher": "Nature Energy, copy hosted by HACAN",
+   "url": "https://hacan.org.uk/wp-content/uploads/2021/10/Schafer-et-al-2019-tech-economic-env-prospects-of-electric-aircraft.pdf"
+  },
+  {
+   "title": "Hydrogen-powered aircraft",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hydrogen-powered_aircraft"
+  },
+  {
+   "title": "Sustainable Aviation Fuel: Agencies Should Track Progress toward Ambitious Federal Goals (GAO-23-105300, 2023)",
+   "publisher": "US Government Accountability Office",
+   "url": "https://www.gao.gov/assets/gao-23-105300.pdf"
+  },
+  {
+   "title": "Sustainable aviation fuel",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sustainable_aviation_fuel"
+  },
+  {
+   "title": "Solar Impulse",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Solar_Impulse"
+  },
+  {
+   "title": "Lockheed Martin X-59 Quesst",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_X-59_Quesst"
+  },
+  {
+   "title": "Quesst mission",
+   "publisher": "NASA",
+   "url": "https://www.nasa.gov/mission/quesst/"
+  },
+  {
+   "title": "Supersonic transport",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Supersonic_transport"
+  },
+  {
+   "title": "eVTOL",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/EVTOL"
+  },
+  {
+   "title": "Using multinational patent data to measure a design change in early aviation (Meyer, 2024)",
+   "publisher": "Scientometrics, copy at US Bureau of Labor Statistics",
+   "url": "https://www.bls.gov/dpr/working-papers/scientometrics-meyer-aero-patents-final.pdf"
+  },
+  {
+   "title": "Wright brothers patent war",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wright_brothers_patent_war"
+  },
+  {
+   "title": "Wright Flyer",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wright_Flyer"
+  }
+ ]
+}

@@ -1,0 +1,315 @@
+{
+ "n": 19,
+ "title": "Delegated Control: Fly-by-Wire, Automation and Uncrewed Flight",
+ "when": "1918 – today",
+ "abstract": "This chapter follows one question through a century of aviation: which decisions may be handed to a machine, and what evidence should be demanded first? It begins with fly-by-wire, in which computers stand between pilot and control surfaces, and shows why feedback allows an aircraft to be flown that no human could hold steady. It then examines redundancy, automatic landing and satellite navigation, each of which turned trust into a numerical claim about failure. The two Boeing 737 MAX accidents of 2018 and 2019 show how such claims break down when assumptions about people go untested. The Boeing 787 raises a parallel problem in materials. The second half treats uncrewed aircraft, from the Kettering Bug of 1918 to armed drones, medical delivery in Rwanda and the Mars helicopter Ingenuity. The conclusion is that autonomy succeeds where its limits are measured and its environment is constrained, and fails at the edges of both.",
+ "sections": [
+  {
+   "heading": "The computer between pilot and wing",
+   "blocks": [
+    "In a conventional aircraft the pilot moves a surface. In a fly-by-wire aircraft the pilot states an intention, and computers decide which surfaces should move, how far and how fast. The change was made in stages. The Avro Canada Arrow of 1958 was the first aircraft beyond the purely experimental to be designed and flown with electrical signalling of its controls. In 1972 NASA flew a modified F-8 Crusader with a digital system and no mechanical backup, using guidance hardware from the Apollo programme. Concorde carried an analogue system into airline service, and the Airbus A320, in service from 1988, was the first airliner built in quantity with digital control [1].",
+    "Lighter components were one attraction. A deeper one was freedom in design. An aircraft that is stable by itself returns to its original attitude after a disturbance, but it pays for that virtue with a larger tail and more drag. If a computer supplies the stability, the surfaces can be smaller and the aircraft can respond faster [1]. In a fighter the natural stability may even be negative. A small disturbance then grows, and it must be caught before it becomes large.",
+    {
+     "eq": "x(t) = x₀ · 2^(t / T₂)",
+     "where": "x is the size of the disturbance, x₀ its initial value, t the time and T₂ the time the motion takes to double when no control is applied"
+    },
+    "Suppose that the doubling time is a quarter of a second, a figure chosen for illustration. A person who needs half a second to notice and respond acts on a disturbance that has already grown fourfold, and the correction is late and probably too large. A computer that acts within a hundredth of a second meets a disturbance that has grown by only 2^0.04 ≈ 1.03, or 3 per cent. The computer is not a better pilot in any general sense. It is a faster one at a task in which speed is everything, and it does not tire.",
+    "Once every command passes through software, the designer can also refuse some of them. Airbus chose what is called normal law, in which the system prevents the pilot from exceeding set limits, for example of angle of attack, so long as sensors and computers are healthy. After certain failures the system falls back to alternate law, and some protections are lost [1]. Boeing introduced protections on the 777 but preferred to let a determined pilot push through them. The two philosophies disagree about a question that engineering cannot settle alone: whether the rare emergency that needs an illegal manoeuvre is more likely than the ordinary error that a limit would have stopped.",
+    "A less obvious effect concerns knowledge. In a mechanical aircraft the forces on the controls inform the pilot about speed and load. A sidestick transmits none of this unless it is added artificially. The information must be shown on displays instead, and it reaches the pilot as something to be read rather than felt. Much of the later debate about automation is about this loss of a channel that nobody had designed, and that was therefore not listed among the things to be replaced."
+   ]
+  },
+  {
+   "heading": "Redundancy and the arithmetic of trust",
+   "blocks": [
+    "No computer is reliable enough by itself. Most fly-by-wire systems use three or four that perform the same calculation and compare results, so that one giving a different answer can be excluded [1]. If each of three channels fails with a small probability p during a flight, majority voting is defeated only when at least two fail.",
+    {
+     "eq": "P ≈ 3p² + β·p",
+     "where": "P is the probability of losing the voted system, p the probability that a single channel fails, and β the fraction of failures that strike all channels together"
+    },
+    "Let p be 10⁻⁴ for an hour of flight. The first term gives 3 × 10⁻⁸, more than three thousand times better than one channel. Now suppose that one failure in a hundred has a common cause, so that β is 0.01. The second term is then 10⁻⁶, some thirty times larger than the first, and adding a fourth or fifth identical channel would do nothing to reduce it. This is why designers separate wiring and power supplies, and sometimes have different teams write software for different processors. Diversity is an attack on β, and β is much harder to measure than p.",
+    "Automatic landing was the first field in which such reasoning became public policy. Britain set up its Blind Landing Experimental Unit just after the Second World War, because fog regularly closed its airports. A Trident airliner landed automatically at Bedford in March 1964, and on 10 June 1965 another did so at Heathrow with passengers aboard. The Trident used three channels with voting. The target was framed as a probability: a level of safety of one failure in ten million was used in the analysis of faults [3]. That number was a political decision in numerical form, since somebody had to say how safe was safe enough.",
+    "Approval for lower and lower visibility followed as evidence accumulated, with the Trident cleared for the most demanding category in stages between 1968 and 1975 [3]. Several features made the problem tractable. The runway was surveyed, the radio beams were calibrated, the approach was always the same, and trained people stood ready to intervene. Automatic landing is thus a warning against a common inference. It showed that a machine could do one difficult thing in an environment prepared for it. It did not show that the machine could cope with an environment that had not been prepared."
+   ]
+  },
+  {
+   "heading": "Navigation by timing signals",
+   "blocks": [
+    "Satellite navigation changed what an aircraft could know about its own position. The United States Department of Defense began the Global Positioning System in 1973, launched a prototype satellite in 1978 and had 24 in operation by 1993. The satellites move at about 20,200 kilometres above the Earth. After a Korean airliner was shot down in 1983, President Reagan ordered that the system should be made available to civilians, and the deliberate degradation of the public signal ended in May 2000 [4].",
+    "The principle is the measurement of time. Each satellite broadcasts the moment at which its signal left and the place from which it came. The receiver compares that with its own clock, which is far less accurate, and so each apparent distance contains the same unknown error.",
+    {
+     "eq": "d_i = |r − s_i| + c·b",
+     "where": "d_i is the apparent distance to satellite i, r the receiver's position, s_i the satellite's position, c the speed of light and b the error of the receiver's clock"
+    },
+    "Three coordinates and one clock error make four unknowns, so four satellites are needed [4]. Light covers 0.30 metre in a billionth of a second, which sets the precision required. It also makes relativity a matter of engineering. The clocks in orbit gain about 38 microseconds a day on clocks at the surface [4]. Left uncorrected, that would amount to 38 × 10⁻⁶ × 3.0 × 10⁸ ≈ 11,400 metres of error in distance for every day that passed.",
+    "For aviation the gain was economic as well as technical. Aircraft were no longer obliged to fly from one ground beacon to the next, and airports without costly landing equipment could be given precise approaches. But the arrangement put a great deal of weight on a very faint signal. A receiver can be jammed, or deceived by a stronger false signal, and many aircraft in the same region are affected at once. In the terms used above, satellite navigation has an excellent p and a troubling β. This is the argument for keeping inertial systems and some of the old beacons, although their daily usefulness has fallen."
+   ]
+  },
+  {
+   "heading": "When assumptions about people fail: the 737 MAX",
+   "blocks": [
+    "The clearest modern case of misplaced trust involved an aircraft that was not fully fly-by-wire. The Boeing 737 MAX had larger engines, mounted further forward than those of its predecessors, and these tended to raise the nose at high angles of attack. A software function, the Maneuvering Characteristics Augmentation System or MCAS, moved the horizontal stabiliser to push the nose down, so that the aircraft would handle like the earlier model and pilots would need little retraining [2]. The motive was commercial and also reasonable, since familiar handling has real value for safety.",
+    "The design took its signal from one angle-of-attack sensor at a time. A single wrong reading could therefore set it off, and it could act again and again [2]. In October 2018 Lion Air Flight 610 and in March 2019 Ethiopian Airlines Flight 302 crashed shortly after take-off, with the loss of 346 lives in all [2]. The function had been analysed on the assumption that pilots would recognise and counter an unexpected activation within three seconds [2]. In reality it arrived together with several other warnings, all produced by the same faulty reading.",
+    "Investigators placed the fault in the reasoning as well as in the code. The National Transportation Safety Board found in 2019 that the hazard assessment had not adequately considered how several simultaneous alerts would affect crews. It also questioned the practice of taking the reactions of test pilots as a guide to those of all pilots. An international review concluded that the regulator had not properly examined the system, and that the manufacturer had not kept it fully informed as the design changed [2].",
+    "The corrections ordered in November 2020 read like a list of the principles that had been neglected. The function now compares both sensors and is disabled if they disagree by more than 5.5 degrees. It acts only once for each event, and its authority is limited so that the pilot can always overcome it with the control column [2]. None of this required new science. What had been missing was the recognition that a small addition, intended to make the aircraft feel familiar, had acquired the power to defeat its crew. In the language of the previous section, the pilot had been counted as an independent channel, although the event that caused the failure also degraded the pilot's judgement."
+   ]
+  },
+  {
+   "heading": "Composite structures and the limits of inherited evidence",
+   "blocks": [
+    "Trust in structures has followed the same pattern. Composite airframes are made of layers of carbon or glass fibre set in a resin such as epoxy. They have high strength for their weight, and they resist corrosion and fatigue better than metal. Until the middle of the 1980s airliners used them mostly for secondary parts. The A320 had an all-composite tail in 1988, and the Boeing 787, certificated in August 2011, was about 50 per cent composite by weight if the engines are left out, with fuselage and wings largely of carbon laminate [5].",
+    {
+     "table": {
+      "caption": "Approximate share of composites in the structural weight of airliners, read from a chart published by the Government Accountability Office [5]",
+      "head": [
+       "Aircraft",
+       "Period of first flight",
+       "Composite share"
+      ],
+      "rows": [
+       [
+        "Boeing 747, DC-9, L-1011",
+        "1960s-1970",
+        "below 5%"
+       ],
+       [
+        "Airbus A320",
+        "late 1980s",
+        "about 15%"
+       ],
+       [
+        "Airbus A380",
+        "mid-2000s",
+        "20-25%"
+       ],
+       [
+        "Boeing 787",
+        "2009",
+        "about 50%"
+       ],
+       [
+        "Airbus A350",
+        "anticipated in 2011",
+        "just over 50%"
+       ]
+      ]
+     }
+    },
+    "The regulatory problem was that the rules had been written from experience with aluminium. An aluminium fuselage behaves in known ways when it is dented, burned or dropped, and the rules assumed those ways without stating them. The Federal Aviation Administration therefore issued five special conditions for the 787, covering such matters as resistance to fire in flight and after a crash, the protection of occupants in a survivable impact, and damage to the fuel tanks. Boeing had to show that the new structure was at least as safe as the old [5]. This is an instructive kind of reasoning. When a technology changes, one must first work out what the old rule was silently relying on.",
+    "The crash requirement shows what this involved. There was no general rule for how a fuselage must behave in a survivable impact, because metal fuselages were known to crumple and absorb energy. Boeing was therefore asked to assess descents of up to 30 feet per second, about 9 metres per second, and to show that passengers would be protected as well as in earlier aircraft of similar size, with tolerable acceleration, enough remaining space and usable escape routes [5]. A property that had come free with aluminium had to be specified, designed and demonstrated. The process was slow. The aircraft was certificated about three years later than planned, although Boeing attributed the delay to problems of development and production and not to the material as such [5].",
+    "Damage gives the best example. Metal usually shows a dent where it has been struck. A composite panel may have separated layers inside while its surface looks almost untouched, so that a blow from a loading vehicle can pass unnoticed. The accountability office's review reported four groups of concern among experts: limited information about behaviour with age and damage, difficulty in detecting and repairing damage, little standardisation, and uneven training. No inspection method could measure the strength of a bonded repair once it was finished. Where ordinary metal repairs drew on about a dozen alloys, composite repairs might call for more than sixty materials [5].",
+    "The experts did not regard these risks as extraordinary or beyond solution, and the office concluded that it was too early to judge whether official measures were adequate [5]. That is the honest position for any new material in a long-lived product. Laboratory tests can accelerate loading, but they cannot wholly reproduce decades of heat, moisture, repair and accident. Confidence has to be renewed by inspection, not granted once by a certificate."
+   ]
+  },
+  {
+   "heading": "Uncrewed aircraft as weapons: accuracy, numbers and law",
+   "blocks": [
+    "Removing the pilot was an early ambition. The Kettering Bug, developed for the United States Army in 1918, was guided by a gyroscope and a barometer. The number of engine turns needed to reach the target was worked out beforehand, and when a counter reached it the engine stopped and the wings were released. It cost about 400 dollars. In recorded trials it succeeded in 2 of 6 attempts at Dayton, 1 of 4 at Amityville and 4 of 14 at Carlstrom Field [6]. That is 7 out of 24, or 29 per cent. About 45 had been built when the war ended, and none was used, partly because officials doubted whether it could safely be sent over their own troops [6]. The gyroscope could correct the heading, but nothing on board measured the distance actually covered. In range the machine was open-loop: it could not observe its own error, and an unexpected wind was enough to defeat it.",
+    "Remote control closed the loop by keeping a person in it. The British Queen Bee, a radio-controlled target aircraft in service from 1935, was built in a series of over 400, and it is often given as the source of the word drone [7]. Reconnaissance followed. One American wing flew some 3,435 uncrewed missions in South-East Asia during the Vietnam War and lost about 554 aircraft to all causes, or 16 per cent [7]. A crewed force could not have accepted such a rate. Israel used uncrewed aircraft as decoys in 1973 and for observation in 1982. The American Predator later joined long endurance to satellite links and missiles, and by 2013 at least 50 countries operated uncrewed aircraft of some kind [7].",
+    {
+     "table": {
+      "caption": "Published estimates of deaths caused by United States strikes outside main war zones. Areas, dates and methods differ, so rows are not directly comparable [8]",
+      "head": [
+       "Source and scope",
+       "Strikes",
+       "Reported civilian deaths"
+      ],
+      "rows": [
+       [
+        "US Director of National Intelligence, 2009-2015, all countries covered",
+        "473",
+        "64-116"
+       ],
+       [
+        "New America, Pakistan, 2004-2018",
+        "413",
+        "245-303"
+       ],
+       [
+        "Bureau of Investigative Journalism, Pakistan, 2004-2020",
+        "430",
+        "424-969"
+       ]
+      ]
+     }
+    },
+    "The table shows how hard it is to verify claims about precision. The government figure covers more countries, and yet it is far lower than either independent count for one country alone. Officials say that they hold intelligence not available to outsiders and that armed groups spread false reports. Critics answer that the classification of the dead is the central weakness, because men of military age in a strike zone were reportedly counted as combatants unless evidence showed otherwise, and because witnesses were seldom interviewed [8]. A weapon may strike exactly where it is aimed and still kill the wrong people if the identification was mistaken. Accuracy of flight and accuracy of judgement are different quantities, and only the first has improved greatly.",
+    "The remaining step would be to delegate the choice of target. The International Committee of the Red Cross asked in 2021 for binding rules that would prohibit autonomous weapons whose effects cannot be sufficiently understood, predicted and explained, and those designed to be used against people. It would place all others under limits of target, duration, area and human supervision [9]. Some governments maintain that existing law is enough. The argument repeats, with higher stakes, the one about automatic landing: what must be shown, to whom, and in which environment, before a decision may be handed over?"
+   ]
+  },
+  {
+   "heading": "Small rotorcraft and a measured civil benefit",
+   "blocks": [
+    "The quadcopter is feedback control in its simplest commercial form. Four fixed propellers, two turning each way so that their torques cancel, provide lift. Changing their relative speeds tilts or turns the craft. There are no hinged surfaces and no complicated rotor head, and the mechanical simplicity is paid for in computation, since the machine is unstable and must be corrected many times a second. Experimental helicopters with four rotors flew in the 1920s, but the burden on the pilot was too great. The idea waited for cheap inertial sensors, light batteries and small processors, most of which were developed for other markets, above all the mobile telephone.",
+    "Scale sets a limit. For a given shape, the weight of a machine grows with the cube of its size and the area of its rotors with the square, so that large multirotors need disproportionate power. Bigger propellers also respond more slowly to changes in motor speed, and this weakens the very control method on which the design depends. Aircraft that must travel far usually have wings for that reason. The drones used for medical delivery in Rwanda are a case in point: they take off by catapult, fly as small aeroplanes and drop their load by parachute.",
+    "The Rwandan service, which began in 2016, is also one of the few drone schemes whose results have been studied properly. Researchers examined more than 12,000 deliveries of blood products. Compared with estimated journeys by road, drones brought blood on average 79 minutes sooner, and the number of units wasted fell by about two-thirds [10]. The second result may matter more than the first. A hospital that can be supplied quickly does not need to hold large stocks that expire. The benefit came from redesigning the supply chain around fast delivery, not from speed alone.",
+    "The study has limits. Driving times were estimated, not measured on the same day under the same conditions, and cost-effectiveness was left for later work. The service also had advantages that are uncommon elsewhere: a single national health system as customer, strong official support, poor roads, and airspace with little other traffic. In crowded skies the hard problem is not flight but separation from other aircraft. The rule of 1956, that each pilot must see and avoid the rest, has no direct meaning for a machine without a pilot aboard. Until an accepted substitute exists, most civil drones will be kept low, within sight of an operator and away from airports."
+   ]
+  },
+  {
+   "heading": "Ingenuity: autonomy where help cannot arrive",
+   "blocks": [
+    "On Mars the case for autonomy is simple, because radio signals take minutes to arrive and a flight is over before any correction could be sent. The difficulty lies in the air. Its density is 1 to 2 per cent of the value at sea level on Earth [11]. The power needed to hover can be estimated from momentum theory, which treats the rotor as a disc that throws air downwards.",
+    {
+     "eq": "v = √[T / (2ρA)],   P = T·v",
+     "where": "v is the speed given to the air at the rotor, T the thrust, ρ the air density, A the rotor disc area and P the ideal power for hovering"
+    },
+    "Ingenuity had a mass of 1.8 kilograms and rotors 1.21 metres in diameter, and its designers tested at a representative density of 0.0175 kilogram per cubic metre, with Martian gravity of 3.71 metres per second squared [11]. The thrust needed to hover is 1.8 × 3.71 ≈ 6.7 newtons, and the disc area is π × 0.605² ≈ 1.15 square metres. This gives v ≈ 12.9 metres per second and P ≈ 86 watts. The motors typically drew about 350 watts [12]. The difference covers the drag of the blades, losses in motors and electronics, and the power needed for control. In air of terrestrial density the same thrust would have required an ideal power of only about 10 watts.",
+    "Thin air must be met with fast blades, but the speed of sound in cold carbon dioxide is only about 235 metres per second. At 2,400 revolutions per minute the tips move at 251 × 0.605 ≈ 152 metres per second, or about Mach 0.65. The designers therefore worked in a narrow space between too little lift and the losses that come with near-sonic flow. Low density also weakened the damping of blade motion, which could have interacted with the control system. The remedy was to make the blades unusually stiff and light [11].",
+    "Control was arranged in layers. A processor of the kind used in mobile telephones interpreted images from a downward camera, while a pair of automotive safety processors ran the flight control, one ready to replace the other, and a radiation-tolerant logic chip managed both and closed the attitude loop 500 times a second [11]. Since the full environment could not be reproduced on Earth, confidence came from combining partial tests in a vacuum chamber with detailed simulation. The helicopter had to work the first time.",
+    "It first flew on 19 April 2021, and in place of five planned flights it made 72, covering some 17.2 kilometres in just under 129 minutes [12]. Its end was as informative as its success. On 18 January 2024 it was flying over sand ripples with few visible features. The navigation system could not track enough points on the ground, the craft landed with too much sideways speed, and the rotor blades broke [12]. The method of navigation had been chosen for rocky, textured terrain. The machine did not wear out. It was taken beyond the conditions on which its trust in its own eyes had been based."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: is automation the safer pilot?",
+   "blocks": [
+    "The favourable case rests on results. The generations of airliner with the most automation have the best accident records, and tasks that were once dangerous, such as landing in fog, have become routine. The difficulty is that newer aircraft differ from older ones in many respects at once. They have better engines and warning systems, and they are flown largely by airlines with strong training and supervision. The contribution of automation cannot simply be read from the totals.",
+    "The critical case rests on a change in the kind of error. Automation removes many small mistakes and creates opportunities for rarer, stranger ones, in which the crew does not understand what the system is doing or why it has stopped doing it. The pilot is left with the task for which people are least suited, namely long monitoring, and must then take over in the worst conditions, with skills that have had little practice. The 737 MAX accidents support a stronger form of the argument, because the system there did not merely withdraw but acted wrongly, and with authority [2].",
+    "Advocates of further automation reply that this describes bad design and not automation as such. They would go on to aircraft with one pilot, or none. Their opponents point out that the public record counts the accidents that pilots caused and seldom those they prevented, since an averted accident leaves no report. This is a real gap in the evidence. It could be narrowed by routine study of ordinary flights, but no agreed count exists, and firm statements about the share of accidents due to \"human error\" should be read with that in mind.",
+    "What the cases in this chapter have in common is a boundary. Automatic landing worked because the runway was prepared. MCAS failed because one sensor and one assumption about reaction time stood outside the analysis. Ingenuity was lost over ground that its camera could not read. In none of them was the main question whether machines are cleverer than people. It was whether those responsible knew the conditions under which their evidence held, and had arranged for something sensible to happen when those conditions ended."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Fly-by-wire",
+   "def": "A control system in which the pilot's inputs are sent as electrical signals to computers that command the control surfaces."
+  },
+  {
+   "term": "Relaxed stability",
+   "def": "A design in which an aircraft has little or negative natural stability and relies on automatic control to remain steady."
+  },
+  {
+   "term": "Common-cause failure",
+   "def": "A single event or shared flaw that disables several supposedly independent parts of a system."
+  },
+  {
+   "term": "Flight envelope protection",
+   "def": "Control software that prevents or resists commands which would take an aircraft beyond set limits."
+  },
+  {
+   "term": "Special condition",
+   "def": "An additional safety requirement written by a regulator when existing rules do not cover a novel design feature."
+  },
+  {
+   "term": "Delamination",
+   "def": "The separation of layers within a composite structure, often without clear signs at the surface."
+  },
+  {
+   "term": "Open-loop control",
+   "def": "Control that follows a preset plan without measuring the result and correcting for error."
+  },
+  {
+   "term": "Momentum theory",
+   "def": "A simplified model that finds rotor thrust and power from the momentum given to the air passing through the rotor disc."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why does adding more identical computers fail to reduce the total risk beyond a certain point?",
+   "a": "Common-cause failures can disable all identical channels at once",
+   "wrong": [
+    "Each extra computer makes the others run more slowly",
+    "Voting works only when there are exactly two channels",
+    "Regulators do not allow more than three computers"
+   ],
+   "why": "In the worked example the common-cause term was about thirty times larger than the term for independent failures."
+  },
+  {
+   "q": "Which weakness of the original MCAS design did the 2020 changes address?",
+   "a": "It relied on one angle-of-attack sensor and could activate repeatedly",
+   "wrong": [
+    "It could be used only by pilots trained on the Airbus A320",
+    "It switched off both engines at high altitude",
+    "It prevented the pilots from lowering the landing gear"
+   ],
+   "why": "The revised function compares both sensors, acts once for each event and has limited authority."
+  },
+  {
+   "q": "Why did regulators write special conditions for the Boeing 787?",
+   "a": "Existing rules silently assumed the behaviour of metal structures",
+   "wrong": [
+    "Composites had never been used in any aircraft before",
+    "The aircraft was too large for existing runways",
+    "Its engines did not meet the noise rules"
+   ],
+   "why": "The rules were based on experience with metal, so Boeing had to show equal safety in fire, impact and other conditions."
+  },
+  {
+   "q": "What brought Ingenuity's flights to an end?",
+   "a": "Its camera could not track enough features over smooth sand, and it landed with too much sideways speed",
+   "wrong": [
+    "Its battery wore out after five flights",
+    "A dust storm covered its solar panel for a year",
+    "Its radio link was jammed during the first flight"
+   ],
+   "why": "Visual navigation depended on ground texture, which was lacking on Flight 72, and the rotor blades broke on landing."
+  }
+ ],
+ "discussion": [
+  "Should an airliner's computers ever have final authority over its pilots? In what circumstances, and who should decide?",
+  "How could the number of accidents prevented by human pilots be estimated fairly?",
+  "If an autonomous weapon could be shown to make fewer mistakes than soldiers, would that be enough to justify its use?"
+ ],
+ "sources": [
+  {
+   "title": "Fly-by-wire",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fly-by-wire"
+  },
+  {
+   "title": "Maneuvering Characteristics Augmentation System",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Maneuvering_Characteristics_Augmentation_System"
+  },
+  {
+   "title": "Autoland",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Autoland"
+  },
+  {
+   "title": "Global Positioning System",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Global_Positioning_System"
+  },
+  {
+   "title": "Aviation Safety: Status of FAA's Actions to Oversee the Safety of Composite Airplanes (GAO-11-849, 2011)",
+   "publisher": "US Government Accountability Office",
+   "url": "https://www.gao.gov/assets/gao-11-849.pdf"
+  },
+  {
+   "title": "Kettering Bug",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kettering_Bug"
+  },
+  {
+   "title": "Unmanned aerial vehicle",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Unmanned_aerial_vehicle"
+  },
+  {
+   "title": "Civilian casualties from US drone strikes",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Civilian_casualties_from_US_drone_strikes"
+  },
+  {
+   "title": "ICRC position on autonomous weapon systems (2021)",
+   "publisher": "International Committee of the Red Cross",
+   "url": "https://www.icrc.org/en/document/icrc-position-autonomous-weapon-systems"
+  },
+  {
+   "title": "Drones get blood to patients faster, and reduce waste (2022)",
+   "publisher": "University of British Columbia",
+   "url": "https://news.ubc.ca/2022/03/drones-get-blood-to-patients-faster-and-reduce-waste/"
+  },
+  {
+   "title": "Mars Helicopter Technology Demonstrator (Balaram et al., 2018)",
+   "publisher": "AIAA paper 2018-0023, NASA Ames Research Center",
+   "url": "https://rotorcraft.arc.nasa.gov/Publications/files/Balaram_AIAA2018_0023.pdf"
+  },
+  {
+   "title": "Ingenuity (helicopter)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ingenuity_(helicopter)"
+  }
+ ]
+}

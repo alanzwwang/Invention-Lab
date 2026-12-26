@@ -1,0 +1,353 @@
+{
+ "n": 18,
+ "title": "Risk, Responsibility and Harm: Safety Systems and the External Costs of Aviation",
+ "when": "1950s – today",
+ "abstract": "The chance of dying on a commercial flight fell by a factor of about 39 between the decade after 1968 and the years 2018 to 2022. This chapter asks how that was done, and why the same industry has been slower to deal with harms that fall on people outside the aircraft. It traces the move from visual avoidance to controlled separation after the Grand Canyon collision of 1956, the growth of recorded evidence, and the change from blaming individuals to redesigning systems. The ditching of US Airways Flight 1549 in 2009 serves as a test of those ideas, because official simulations show both what training achieved and what certification had missed. Later sections examine noise, climate forcing, security and strategic bombing. The central argument is that aviation learns quickly where harm is sudden, visible and attributable, and slowly where it is gradual, statistical or deliberate.",
+ "sections": [
+  {
+   "heading": "From seeing to separating: the collision of 1956",
+   "blocks": [
+    "On 30 June 1956 a TWA Super Constellation and a United Air Lines DC-7, which had left Los Angeles three minutes apart, collided at 21,000 feet over the Grand Canyon. All 128 people aboard died [1]. The significance of the accident for policy lies in the fact that nobody had broken the system. It had worked as designed. The TWA captain had been refused a climb to 21,000 feet, because controllers could not guarantee horizontal separation there. He then asked for clearance to fly 1,000 feet above the clouds, which was granted, and which transferred the duty of avoiding other aircraft to the crew. The controller did pass information about the United flight to TWA's radio operator, and the captain acknowledged it as traffic received. But both aircraft were by then heading into uncontrolled airspace, and no one on the ground was obliged to warn them that they were converging [1].",
+    "The official probable cause was that the pilots did not see each other in time. The Civil Aeronautics Board listed possible reasons, among them clouds, the limited view from the cockpits, distraction, the limits of human vision and the shortage of control facilities [1]. A little geometry shows that the principle of \"see and be seen\" was already failing for reasons that no pilot could correct.",
+    {
+     "eq": "θ ≈ s / (V_c · t)",
+     "where": "θ is the angle in radians that an approaching object fills in the pilot's view, s its visible width, V_c the closing speed and t the time left before collision"
+    },
+    "Take two jets approaching head-on at 250 metres per second each, so that they close at 500. Ten seconds before impact they are 5 kilometres apart. A fuselage 4 metres wide then fills 4/5,000 = 0.0008 radian, or about 2.8 minutes of arc. A sharp eye can resolve about one minute of arc, but only when it is looking straight at the target. Worse, an aircraft on a true collision course keeps a constant bearing. It does not move across the windscreen, so it lacks the motion that usually attracts attention. The case over the canyon was different, with paths meeting at about 25 degrees [1], but it was governed by the same constraint: the time available shrinks as speed rises, while the eye stays the same.",
+    "Reform followed in two stages. Money was voted in 1957 for controllers and radar, some of it military surplus. The Federal Aviation Act of 1958 then abolished the Civil Aeronautics Administration and gave a new Federal Aviation Agency authority over all American airspace, including its military use [1]. A second collision that year, between a United airliner and an Air Force fighter near Las Vegas, had strengthened the argument for a single authority [1]. The legal change mattered as much as the equipment. Separation became a service that the state owed to every flight on an instrument plan, not a courtesy to be offered when workload allowed."
+   ]
+  },
+  {
+   "heading": "Making accidents legible: the flight recorder",
+   "blocks": [
+    "Investigators over the Grand Canyon had no radar record, no recorder in either aircraft and no reliable eyewitness [1]. They reconstructed the collision from wreckage and one garbled radio call. An industry that wishes to learn from accidents must first be able to read them, and the flight recorder is the instrument that made this routine.",
+    "It has several ancestors. In France, François Hussenot and Paul Beaudouin tested a photographic recorder in 1939, and a mechanical one was built in Finland in 1942 for fighter trials. In the United States, James J. Ryan applied for a patent on a flight recorder in 1953 [2]. The contribution of the Australian chemist David Warren was to combine instrument readings with the voices of the crew. He proposed the idea in 1953, and built a data prototype in 1956 and a combined one in 1958 [2]. The voice channel changed the question that could be asked. Instrument traces show what an aircraft did. Speech, alarms and the sounds of switches help to show what the crew believed was happening.",
+    "Regulation came unevenly. American authorities issued and withdrew several requirements for recorders before a rule of 1957 took hold. Australia was the first country to require voice recording, after an accident inquiry in 1960, and the United States followed with rules made in 1964 [2]. Pilots had grounds for concern about surveillance. American law now forbids the safety board to release the audio, and permits the publication of relevant transcripts only [2]. That limit is part of the bargain on which the system rests: people accept being recorded because the recording is reserved for safety.",
+    "The survival standard repays a calculation. A recorder must withstand 3,400 times the acceleration of gravity for 6.5 milliseconds [2]. If that peak lasted for the whole pulse, the change of speed would be 3,400 × 9.81 × 0.0065 ≈ 217 metres per second. A real impact rises and falls. For a pulse shaped like half a sine wave the average is 2/π of the peak, which gives about 138 metres per second, or 268 knots. That agrees with the usual description of the test as equal to an impact at about 270 knots [2]. American rules now require at least 88 kinds of measurement on large aircraft, against 29 before 2002 [2], and the data are used increasingly to find weak signals in ordinary flights and not only to explain disasters."
+   ]
+  },
+  {
+   "heading": "Error as a property of systems",
+   "blocks": [
+    "The psychologist James Reason distinguished two ways of thinking about error. The first looks at the person who made the slip and responds with blame, retraining or discipline. The second assumes that people will always make mistakes, and asks why the defences around them failed [3]. In his well-known image, each defence is a slice of cheese with holes. Some holes are active failures, made by those at the controls. Others are latent conditions, created earlier by designers, managers and those who write procedures. An accident needs the holes to line up [3].",
+    "The practical case against blame is partly arithmetical. Reason cites work on aircraft maintenance in which about 90 per cent of quality lapses were judged blameless [3]. If that is right, a policy of punishment addresses at most a tenth of the problem, and it damages the rest of the effort, because people who fear punishment stop reporting. A \"just culture\" therefore protects honest mistakes while keeping sanctions for recklessness. The boundary between the two is a matter of judgement, and prosecutors and safety investigators often draw it in different places.",
+    "Cockpit practice was changed by the same reasoning. In December 1978 the crew of United Airlines Flight 173 ran out of fuel near Portland, Oregon, while dealing with a landing-gear fault. Other members of the crew had noticed the state of the fuel, but the captain did not act on what they said. The case led the American safety board to recommend training in what became crew resource management. NASA held a workshop on the subject, United began a comprehensive programme in 1981, and by the 1990s such training was a global norm [4]. Its first aim was to weaken an authoritarian model of command, so that a junior pilot could question a captain without appearing disloyal.",
+    "The evidence for the method is good but not conclusive. Accidents are too rare to serve as a measure of a training course, so researchers have relied on attitudes, on behaviour in simulators and on correlations with other signs of careful operation [4]. When the approach was carried into hospitals, results were mixed [4]. That is a useful warning. A technique that works in a two-person cockpit, with standard procedures and compulsory recurrent training, does not transfer automatically to an organisation that lacks them."
+   ]
+  },
+  {
+   "heading": "Flight 1549 as a test of the system",
+   "blocks": [
+    "On 15 January 2009 US Airways Flight 1549, an Airbus A320, struck large birds about 2,800 feet above the ground after leaving LaGuardia Airport in New York. Both engines lost nearly all thrust. Some three and a half minutes later the aircraft came down on the Hudson River, and all 155 people aboard survived, five with serious injuries [5]. The event is usually told as a story of individual skill. The report of the National Transportation Safety Board supports that reading only in part. It is more interesting as an audit of assumptions.",
+    {
+     "table": {
+      "caption": "Simulator trials reported by the National Transportation Safety Board for Flight 1549 [5]",
+      "head": [
+       "Task",
+       "Valid runs",
+       "Successful"
+      ],
+      "rows": [
+       [
+        "Immediate turn, runway 22 at LaGuardia",
+        "6",
+        "2"
+       ],
+       [
+        "Immediate turn, runway 13 at LaGuardia",
+        "7",
+        "5"
+       ],
+       [
+        "Immediate turn, runway 19 at Teterboro",
+        "2",
+        "1"
+       ],
+       [
+        "Turn after 35 seconds, runway 13 at LaGuardia",
+        "1",
+        "0"
+       ],
+       [
+        "Touchdown on water near the certification angle",
+        "12",
+        "1"
+       ]
+      ]
+     }
+    },
+    "If the crew had turned at once, a runway was within reach in 8 of 15 attempts. But those pilots knew in advance what was going to happen. In the single trial that allowed 35 seconds for recognition and decision, the attempt failed [5]. Out of about 210 seconds between the strike and the water, 35 seconds is one-sixth. The board concluded that choosing the river gave the highest probability of survival [5]. One delayed run is a very small sample, and the conclusion rests as much on the consequences of failure over a dense city as on the statistics of the simulator.",
+    "Other findings were less comfortable. The checklist for the loss of both engines assumed that the failure would happen above 20,000 feet. It ran to three pages, and the crew could complete only most of the first part [5]. Certification had assumed a descent rate at touchdown of 3.5 feet per second, and the aircraft struck at 12.5 [5]. Since the energy of vertical motion varies with the square of speed, the hull had to absorb (12.5/3.5)² ≈ 13 times as much as assumed. The rear fuselage was breached, and the aft exits and their rafts could not be used. In trials, fully warned pilots reached the intended touchdown condition only once in twelve attempts, and the board criticised the regulator for approving a procedure without asking whether crews could carry it out unpowered [5].",
+    "The engines had met their legal standard too. The type was certificated in 1996 under a rule that required it to survive one bird of four pounds without catching fire or breaking apart, and to keep most of its thrust after swallowing seven birds of a pound and a half [5]. Canada geese are far heavier: an average male weighs between 8.4 and 9.2 pounds. Later rules raised the test weights, but only as far as 8 pounds for the largest engines, and there the engine need only fail safely, not continue to run [5]. Nor was the encounter a typical one. Of the large transport aircraft destroyed by birds since 1960, 93 per cent had struck them at about 500 feet or lower, during take-off or landing [5]. Control of wildlife at airports, the main defence, could not reach a flock at 2,800 feet more than four miles away. A certification standard is a judgement about which hazards are likely enough to be paid for, and this event lay outside the judgement that had been made.",
+    "Some of the good fortune was exactly that. The aircraft carried slide-rafts because it happened to be equipped for flights over water, which this route did not require, and rescue vessels were close at hand [5]. An honest account therefore credits the crew, the training, the cabin staff and chance, and keeps the last item separate from the others. A safety system that looked only at the outcome would have learned the wrong lesson."
+   ]
+  },
+  {
+   "heading": "Measuring a very small risk",
+   "blocks": [
+    "Arnold Barnett and Jan Reig Torra measured safety by asking a direct question: if a passenger boards a flight chosen at random, what is the chance of being killed? Their answer improves in every period [6].",
+    {
+     "table": {
+      "caption": "Passenger death risk per boarding, commercial flights worldwide; improvement factors calculated here [6]",
+      "head": [
+       "Period",
+       "One death per",
+       "Improvement on the previous period"
+      ],
+      "rows": [
+       [
+        "1968-1977",
+        "350,000 boardings",
+        "-"
+       ],
+       [
+        "1978-1987",
+        "750,000",
+        "2.1 times"
+       ],
+       [
+        "1988-1997",
+        "1.3 million",
+        "1.7 times"
+       ],
+       [
+        "1998-2007",
+        "2.7 million",
+        "2.1 times"
+       ],
+       [
+        "2008-2017",
+        "7.9 million",
+        "2.9 times"
+       ],
+       [
+        "2018-2022",
+        "13.7 million",
+        "1.7 times"
+       ]
+      ]
+     }
+    },
+    "From first to last the risk fell about 39-fold. Measured from the middle of the first period to the middle of the last, some 47 years, that is a decline of a little over 7 per cent a year, which matches the authors' figure [6]. At the latest rate, a person who took 1,000 flights would face a cumulative risk of about 1,000/13,700,000, or one in 13,700. The average conceals a wide spread. In the two safer groups of countries the risk was about one death in 80 million boardings, while in the third it was about 36 times higher [6]. Safety depends on institutions as well as on aircraft, for the same types fly in all three groups.",
+    "Three cautions apply. First, the choice of denominator matters. Most risk in flying is concentrated at take-off and landing, so a measure per kilometre flatters aviation, especially over long distances, when it is compared with cars or trains. A measure per boarding does not. Second, rare events are noisy. If ten fatal accidents are expected in a year, chance alone will commonly produce anything from about seven to thirteen, since the standard deviation of a Poisson count is the square root of its mean. One bad year is therefore weak evidence that safety has declined, and one good year is weak evidence of a triumph.",
+    "Third, the boundary of the count matters. The same study estimated that about 4,760 deaths worldwide between March 2020 and December 2022 were linked to infection with the coronavirus during flights [6]. None would appear in a list of accidents. What a safety statistic leaves out is as much a decision as what it includes, and this becomes central once attention moves from passengers to everyone else."
+   ]
+  },
+  {
+   "heading": "Harm outside the aircraft: noise and climate",
+   "blocks": [
+    "Noise is the oldest complaint against airports and among the hardest to regulate, because the decibel is a logarithmic unit. Adding identical aircraft raises the average level by 10 log₁₀ n, so that doubling the number of flights adds 3 decibels, while making each aircraft 10 decibels quieter would allow ten times as many flights at the same average. Quieter engines and busier runways can therefore leave the official average unchanged while the character of the noise is transformed from a few loud events to an almost continuous series.",
+    "Evidence on health comes largely from surveys. The HYENA study examined 4,861 people living near major European airports. For each 10 decibels of additional aircraft noise at night, the odds of high blood pressure rose by a factor of 1.14, with a confidence interval from 1.01 to 1.29. Daytime aircraft noise showed no significant association [7]. The effect is modest and its lower limit almost touches 1. The authors point to low response rates in several countries, and noise by day and by night was strongly correlated, which makes the two hard to separate [7]. The result supports limits on night flying, but it does not establish the size of the harm with precision.",
+    "Climate is a larger problem and a more diffuse one. A review led by David Lee estimated that aviation emitted 1,034 million tonnes of carbon dioxide in 2018, about 2.4 per cent of the human total. Emissions had grown 6.8-fold since 1960, or some 3.3 per cent a year, although aircraft became steadily more efficient [8]. Since each kilogram of fuel produces 3.16 kilograms of carbon dioxide [8], the scale for one traveller is easily found. A passenger whose share of the fuel is 3 litres per 100 kilometres, an assumed but ordinary figure, uses 165 litres, or about 132 kilograms, on a flight of 5,500 kilometres, and is responsible for roughly 420 kilograms of carbon dioxide each way.",
+    {
+     "table": {
+      "caption": "Effective radiative forcing from global aviation in 2018, milliwatts per square metre, with 5-95 per cent ranges [8]",
+      "head": [
+       "Component",
+       "Best estimate",
+       "Range"
+      ],
+      "rows": [
+       [
+        "Carbon dioxide",
+        "34.3",
+        "28 to 40"
+       ],
+       [
+        "Contrail cirrus",
+        "57.4",
+        "17 to 98"
+       ],
+       [
+        "Nitrogen oxides, net",
+        "17.5",
+        "0.6 to 29"
+       ],
+       [
+        "Sulphate particles",
+        "−7.4",
+        "−19 to −2.6"
+       ],
+       [
+        "All terms, net",
+        "100.9",
+        "55 to 145"
+       ]
+      ]
+     }
+    },
+    "Two-thirds of the estimated forcing in 2018 therefore came from effects other than carbon dioxide, and these supply most of the uncertainty [8]. The two kinds of effect are not interchangeable. Contrail cloud disappears within hours, so its forcing reflects current traffic, while carbon dioxide accumulates, and the total of 32.6 billion tonnes emitted since 1940 will go on acting [8]. Later modelling by Roger Teoh and colleagues put the contrail forcing in 2019 at 62.1 milliwatts, 44 per cent below a comparable earlier estimate, and found that only about 2 to 3 per cent of flights caused 80 per cent of it [9]. If that concentration is confirmed, small changes of altitude on a few flights could remove a large part of the effect. The effect is also uneven in space: average forcing over Europe was about fourteen times the global mean [9]. The difficulty is to forecast which flights matter, without burning so much extra fuel that a short-lived benefit is exchanged for a lasting cost."
+   ]
+  },
+  {
+   "heading": "Security: a deliberate opponent",
+   "blocks": [
+    "Safety engineering assumes that nature does not adapt. Security has no such comfort. Between 1968 and 1972 there were 326 attempted hijackings in the world, one every 5.6 days [10]. Governments answered with law, in particular the Hague Convention of 1970, and with inspection. American emergency rules issued in December 1972 required the screening of all passengers and cabin baggage from 5 January 1973 [10]. The system rested on a model of the hijacker as a person who wanted something and could be bargained with, and crews were taught accordingly.",
+    "The attacks of 11 September 2001 destroyed that model. The attackers intended to use the aircraft themselves as weapons, so that co-operation offered no protection. The most direct response was physical. American rules required stronger cockpit doors on more than 6,000 aircraft by April 2003 [10]. A federal agency took over passenger screening. In the decade from 2010 to 2019 about 15 hijackings were recorded worldwide [10]. How much of the decline is due to screening, how much to doors, and how much to passengers who will no longer sit still, cannot be determined from the totals, because all three changed together.",
+    "Security also has costs that appear in other accounts. Three economists at Cornell, Garrick Blalock, Vrinda Kadiyali and Daniel Simon, compared road deaths before and after the attacks, allowing for fuel prices, weather and road conditions. They attributed 725 additional driving deaths to the change in the last three months of 2001, and another 400 to 500 to the first quarter of 2002 [11]. Some people were afraid to fly, and others were put off by longer procedures at airports. Commercial road traffic, whose drivers had no such choice, showed no comparable increase [11].",
+    "Other researchers dispute the size of the effect. The logic is hard to escape, however. For a journey of a few hundred kilometres the real alternative to a flight is often a car, and the car is more dangerous. A measure that makes flying a little safer but much less convenient can cost lives overall. The comparison is seldom made in public, partly because deaths on the road are scattered and no agency is responsible for the sum."
+   ]
+  },
+  {
+   "heading": "The aircraft as a weapon against cities",
+   "blocks": [
+    "The gravest harm done with aircraft has been intended. The largest official attempt to measure it is the United States Strategic Bombing Survey, which studied Germany at the end of the Second World War. It recorded nearly 2.7 million tons of bombs dropped by the American and British air forces. It estimated that at least 305,000 civilians were killed and 780,000 wounded, that 7.5 million were made homeless, and that about a fifth of all dwellings were destroyed or heavily damaged. The United States and Britain each lost more than 79,000 airmen [12].",
+    "Before the war, supporters of bombing had claimed that it would be precise, or decisive, or both. The survey undermined the first claim. Overall, only about 20 per cent of the bombs aimed at precision targets fell within 1,000 feet of them [12]. Its findings on the second were mixed. The attacks on ball-bearing factories at Schweinfurt cut output there sharply in the autumn of 1943, but at heavy cost, and the survey found no measurable effect on essential war production, because stocks, substitutes and dispersal filled the gap [12].",
+    "Oil was different. Output from synthetic fuel plants fell from an average of 316,000 tons a month before the attacks to 17,000 in September 1944, and aviation petrol from those plants fell from 175,000 tons in April to 5,000 [12]. The contrast shows that the effect of bombing depended on the structure of the target system. An industry with few plants, no substitutes and repeated attacks could be crippled; one able to disperse could not. It also shows how much had been destroyed before this was understood. The cost to the attackers' own economies was heavy as well. The survey put the share of war production given to air forces at 40 to 50 per cent in Britain and about 35 per cent in the United States [12], so that the real price of the campaign includes the ships, tanks and landing craft that were not built.",
+    "The moral question cannot be settled by such figures. A campaign may be effective and wrong, or ineffective and still defended by those who had no other means of attack at the time. What the record does establish is a responsibility for claims. Promises of accuracy were made long before they could be tested, and the difference was paid for largely by civilians. The same caution applies to later claims about weapons said to be precise."
+   ]
+  },
+  {
+   "heading": "Evidence and debate: what does aviation safety teach?",
+   "blocks": [
+    "Aviation is often held up as a model for medicine, finance and energy. The argument has force, but its supporters disagree about which feature did the work. One account stresses technology: turbine engines, radar, pressurisation limits and warning systems removed whole classes of accident. Another stresses organisation: reporting, independent investigation and standard procedures. The record cannot separate them cleanly, because they were introduced together and in the same countries. The wide gap between groups of countries that use similar aircraft [6] favours the second account. The steady fall in risk across every period, including those before crew training was common [6], favours the first.",
+    "A further debate concerns what may be ignored. Reason's model has been criticised as too general, since holes can always be found after the event, and a theory that explains every accident predicts none. Its defenders answer that it was meant as a guide to where to look, not as a predictive law. The report on Flight 1549 shows both sides. It identified latent conditions of great practical value, in the checklist and in the ditching rules [5]; but those conditions had been open to inspection for years, and it took an accident to reveal them.",
+    "Estimates of external harm divide opinion for a different reason. The figures for contrails, night noise and displaced road deaths all depend on models of what would have happened otherwise, and their ranges are wide. Some conclude that regulation should wait. Others reply that uncertainty about size is not uncertainty about sign: the whole range for aviation's net climate forcing, from 55 to 145 milliwatts, lies above zero [8]. The better comparison may be with safety itself. Aviation did not wait for complete proof before it acted on fatigue, collision or crew behaviour. It acted on the best account available and corrected it later.",
+    "The difference lies in who bears the loss. A crash harms the airline's customers, its staff and its reputation within hours, and the cause can usually be found. Noise and warming harm people who are not party to the contract, slowly and in ways that cannot be traced to a single flight. The institutions that made flying safe were built for harms of the first kind. Whether they can be extended to the second, or whether taxes, emission limits and courts must do that work, remains an open question of policy and not of engineering."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Separation",
+   "def": "The minimum distance or height that air traffic control must maintain between aircraft."
+  },
+  {
+   "term": "Latent condition",
+   "def": "A weakness built into a system by earlier decisions, which causes no harm until it combines with a local failure."
+  },
+  {
+   "term": "Crew resource management",
+   "def": "Training and practice that make use of all available people and information in the cockpit, including challenge from junior members."
+  },
+  {
+   "term": "Just culture",
+   "def": "A policy that encourages reporting by protecting honest mistakes while still penalising reckless conduct."
+  },
+  {
+   "term": "Ditching",
+   "def": "A deliberate emergency landing on water."
+  },
+  {
+   "term": "Effective radiative forcing",
+   "def": "The change in the Earth's energy balance caused by an agent after rapid atmospheric adjustments, measured in watts per square metre."
+  },
+  {
+   "term": "Contrail cirrus",
+   "def": "Ice cloud that develops and spreads from aircraft condensation trails in cold, humid air."
+  },
+  {
+   "term": "Odds ratio",
+   "def": "The odds of an outcome in one group divided by the odds in another, with 1 meaning no difference."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why was the 1956 Grand Canyon collision an argument for changing the system and not only the behaviour of pilots?",
+   "a": "Both aircraft were legally outside controlled airspace, and avoiding others depended on sight alone",
+   "wrong": [
+    "The controller had ordered both crews to the same height",
+    "The radar station covering the canyon had been switched off",
+    "The recorders showed that both captains had disobeyed orders"
+   ],
+   "why": "The procedures were followed, but they left separation to human vision in cloud and at high speed."
+  },
+  {
+   "q": "What did the simulator trial with a 35-second delay suggest about Flight 1549?",
+   "a": "A return to the airport would probably have failed once realistic decision time was allowed",
+   "wrong": [
+    "A return would have succeeded in every case",
+    "The engines could have been restarted at low altitude",
+    "The aircraft could have reached Teterboro but not LaGuardia"
+   ],
+   "why": "Eight of fifteen immediate turns succeeded, but the only run with a realistic delay did not."
+  },
+  {
+   "q": "According to the 2018 estimates, which component of aviation's climate forcing was the largest and also very uncertain?",
+   "a": "Contrail cirrus",
+   "wrong": [
+    "Carbon dioxide",
+    "Sulphate particles",
+    "Water vapour in the stratosphere"
+   ],
+   "why": "Contrail cirrus was put at 57.4 milliwatts per square metre, with a range from 17 to 98."
+  },
+  {
+   "q": "What did the Strategic Bombing Survey find when it compared ball bearings with oil?",
+   "a": "Attacks on oil crippled supply, while attacks on ball bearings had no measurable effect on essential production",
+   "wrong": [
+    "Both campaigns failed to reduce output at any plant",
+    "Attacks on ball bearings ended the war before oil was attacked",
+    "Oil plants were dispersed more easily than bearing factories"
+   ],
+   "why": "Stocks, substitutes and dispersal protected users of bearings, whereas synthetic fuel output fell from 316,000 to 17,000 tons a month."
+  }
+ ],
+ "discussion": [
+  "Should cockpit voice recordings ever be used in criminal trials, and what might be lost if they were?",
+  "If moving a small number of flights could avoid most contrail warming but would add some carbon dioxide, how should the two be weighed?",
+  "Could an international body investigate climate and noise harms with the same independence that accident investigators have? What would it need?"
+ ],
+ "sources": [
+  {
+   "title": "1956 Grand Canyon mid-air collision",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/1956_Grand_Canyon_mid-air_collision"
+  },
+  {
+   "title": "Flight recorder",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Flight_recorder"
+  },
+  {
+   "title": "Human error: models and management (Reason, 2000)",
+   "publisher": "BMJ, via PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1117770/"
+  },
+  {
+   "title": "Crew resource management",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Crew_resource_management"
+  },
+  {
+   "title": "Loss of Thrust in Both Engines After Encountering a Flock of Birds and Subsequent Ditching on the Hudson River (AAR-10/03, 2010)",
+   "publisher": "US National Transportation Safety Board",
+   "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1003.pdf"
+  },
+  {
+   "title": "Study: Flying keeps getting safer (on Barnett and Reig Torra, 2024)",
+   "publisher": "MIT News",
+   "url": "https://news.mit.edu/2024/study-flying-keeps-getting-safer-0807"
+  },
+  {
+   "title": "Hypertension and Exposure to Noise Near Airports: the HYENA Study (Jarup et al., 2008)",
+   "publisher": "Environmental Health Perspectives, via PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2265027/"
+  },
+  {
+   "title": "The contribution of global aviation to anthropogenic climate forcing for 2000 to 2018 (Lee et al., 2021)",
+   "publisher": "Atmospheric Environment, via PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7468346/"
+  },
+  {
+   "title": "Global aviation contrail climate effects from 2019 to 2021 (Teoh et al., 2024)",
+   "publisher": "Atmospheric Chemistry and Physics",
+   "url": "https://acp.copernicus.org/articles/24/6071/2024/"
+  },
+  {
+   "title": "Aircraft hijacking",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Aircraft_hijacking"
+  },
+  {
+   "title": "After Sept. 11 attacks: As traveler plans changed from flying to driving, highway deaths rose in subsequent months",
+   "publisher": "Cornell University",
+   "url": "https://news.cornell.edu/node/281598"
+  },
+  {
+   "title": "United States Strategic Bombing Survey: Summary Report (European War), 1945",
+   "publisher": "US Strategic Bombing Survey, transcription at anesi.com",
+   "url": "http://www.anesi.com/ussbs02.htm"
+  }
+ ]
+}
