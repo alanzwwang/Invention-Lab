@@ -1,0 +1,295 @@
+{
+ "n": 6,
+ "title": "Symbols, Records and Shafts: Boole's Algebra, Punched-Card Tabulation and Analog Calculation before 1936",
+ "when": "1847 – 1930s",
+ "abstract": "Between the end of Babbage's work and the first programmable machines, three developments took place that later converged in the computer but had little to do with one another at the time. George Boole recast logic as an algebra. Herman Hollerith and his successors turned the census return into a machine-readable record, and then into an industry supported by leased equipment and disposable cards. Physicists and engineers from Kelvin to Vannevar Bush built machines in which moving parts obeyed the equations to be solved. This chapter examines what each accomplished and what limited it. It recalculates the famous census trial of 1888 to show where the time was saved, and follows the economics of punched cards to the American antitrust case of 1936. It explains integration by wheel and disc, and considers Leonardo Torres Quevedo, who described an automatic calculator with conditional control in 1914. It ends with the question of whether these histories form one story at all.",
+ "sections": [
+  {
+   "heading": "Three traditions without a common name",
+   "blocks": [
+    "Histories of computing usually place logic, office machinery and scientific instruments side by side as ancestors of one descendant. The people concerned would have been surprised by the arrangement. Boole wrote for mathematicians and philosophers. Hollerith dealt with census superintendents and railway accountants. Kelvin and Bush wanted numbers for harbours and power networks. None of the three groups thought of itself as working toward a general-purpose machine, and references between them are few.",
+    "What connects them is visible mainly in retrospect. Boole supplied a calculus of two values [1, 2]. The tabulator supplied circuits that acted according to stored patterns of holes, together with the firms, customers and maintenance staff needed to keep electrical information machinery in use [3, 7]. The analog tradition produced the most powerful scientific calculators of the inter-war period, and also the experience of their limits [10, 11]. Treating the three separately, before asking how they are related, avoids the error of supposing that each was a step on a staircase.",
+    "The distinction between digital and analog also needs care. A digital device represents a quantity by discrete states, such as the position of a counter or the presence of a hole. An analog device represents it by another physical quantity that varies in proportion to it, such as the angle of a shaft. The words were attached to calculating machines only near the end of the period considered here, when there was a choice to be made between them. To Hollerith a tabulator was a machine for counting, and Kelvin's tide predictor was a machine for adding up motions."
+   ]
+  },
+  {
+   "heading": "Boole's algebra and what it was not",
+   "blocks": [
+    "George Boole was already a recognised mathematician when he turned to logic. In 1844 he won the Royal Society's gold medal for a paper on differential equations which treated the operation of differentiation as a symbol that could be manipulated algebraically [2]. The habit of separating symbols of operation from their subjects prepared the way for his books on logic, The Mathematical Analysis of Logic of 1847 and An Investigation of the Laws of Thought of 1854.",
+    "In the later book letters stand for classes of things. The product xy is the class of things that are both x and y. The symbol 1 stands for the whole universe under discussion and 0 for nothing, so that 1 − x is the class of everything that is not x [2]. Selecting the members of a class twice gives the same result as selecting them once, and this produces the law that separates logic from the algebra of numbers.",
+    {
+     "eq": "x² = x,  equivalently  x(1 − x) = 0",
+     "where": "x is any class; the second form says that nothing can both belong to a class and not belong to it"
+    },
+    "Boole noticed that among ordinary numbers only 0 and 1 satisfy this equation. He therefore proposed an algebra whose symbols \"admit indifferently of the values 0 and 1, and of these values alone\", and maintained that its laws and processes would be identical with those of logic, only the interpretation being different [1]. Deduction becomes calculation. The statement that all x are y is written x(1 − y) = 0, which means x = xy. If in addition all y are z, then y = yz. Substituting gives x = xy = xyz, and since xy = x this is x = xz. All x are therefore z, and a syllogism has been proved by substitution.",
+    "He also found a general method, the expansion theorem. A function of x can be written as its value when x is 1, multiplied by x, plus its value when x is 0, multiplied by 1 − x. With two symbols there are four terms, one for each combination of values [2]. The theorem says that a logical function is completely fixed by a finite list of cases, which is what a truth table states. It is the basis for the routine by which a designer writes down a circuit from a table of required outputs.",
+    "It is nevertheless wrong to say that Boole invented Boolean algebra as it is now taught. He allowed x + y only when the two classes had no members in common, and he admitted intermediate expressions with no logical meaning, provided that the final result could be interpreted. William Stanley Jevons proposed to him that x + x should equal x, as it does in modern systems, and Boole rejected the idea. The algebra known today came from Jevons in 1864 and from later writers, among them Charles Sanders Peirce, to whom the adjective is due [2]. The point has practical importance. The rule that x + x = x is what makes the sign suitable for two switches side by side, and it is the rule that Boole refused."
+   ]
+  },
+  {
+   "heading": "The census as an engineering problem",
+   "blocks": [
+    "A census consists of two operations with different costs: collecting answers, and compiling them. In 1889 Hollerith published the figures for the American census of 1880. The enumerators had cost $2,095,563 and the superintendent's office in Washington, which did the compiling, $2,385,999, out of a total of $5,785,255 [3]. Compiling therefore cost more than the enumeration itself. The established methods were to make tally marks on sheets, or to write each person's particulars on a card and sort the cards by hand.",
+    "The usual account, that the 1880 results took so long that those of 1890 might not be ready before 1900, is correct in outline, but Hollerith's own argument was different. He emphasised what had not been done. The enumerators of 1880 had recorded whether each person was single, married, widowed or divorced, and no table of the answers had ever been compiled. The reason, he supposed, was lack of funds [3]. The demand for detail was also rising: ages had been grouped in 14 classes in 1860 and 25 in 1870, and by single years in 1880. Information that crosses one attribute with another multiplies the number of categories to be counted. The difficulty was one of combinations as well as of size.",
+    "His solution was to give each person a card on which the position of a hole stood for a fact. In principle a card of 24 columns and 12 rows, the form used in 1890, has 288 positions [6]. The coding was economical where it had to be. Age did not need a hundred positions: two groups of ten recorded the tens and the units. A pair of letters could represent an occupation. The district was punched on several cards at once by a gang punch, and because all the cards of a district shared these holes, a needle passed through a stack would reveal at once a card that had strayed from another district [3]. This was error detection by redundancy, designed into the record from the start.",
+    "Reading was electrical. The operator laid a card on a plate of hard rubber with small cups of mercury and lowered a box of spring-loaded pins. Where there was a hole, a pin reached the mercury and closed a circuit through an electromagnet, which advanced a counter by one [3]. Forty counters were mounted on the machine, and a sorting box beside it opened the lid of the compartment in which the card should be placed next [4]. The apparatus counted, sorted and signalled in a single movement of the hand.",
+    "The feature of most interest here is the treatment of combinations. If the office wanted the number of native white males, the relevant pins were wired to relays whose contacts together controlled a second circuit through one counter. Hollerith explained that by arranging relays suitably any combination of the data on the card could be counted [3]. Contacts that must all be closed for current to flow are a physical conjunction. The article of 1889 describes the device in detail and gives a wiring diagram, without mentioning algebra or Boole. Relay logic was in commercial use almost half a century before it was given a theory."
+   ]
+  },
+  {
+   "heading": "What the trial of 1888 shows",
+   "blocks": [
+    "The census authorities compared three systems on returns from four districts of St Louis. One set of times covered the transcription of the data, the other its preparation for tabulation [4].",
+    {
+     "table": {
+      "caption": "Times in the census trial of 1888, in hours; totals and ratios calculated from the published times [4]",
+      "head": [
+       "Contestant",
+       "Transcription",
+       "Tabulation",
+       "Total",
+       "Total relative to Hollerith"
+      ],
+      "rows": [
+       [
+        "First rival",
+        "144.5",
+        "44.5",
+        "189.0",
+        "2.4"
+       ],
+       [
+        "Second rival",
+        "100.5",
+        "55.5",
+        "156.0",
+        "2.0"
+       ],
+       [
+        "Hollerith",
+        "72.5",
+        "5.5",
+        "78.0",
+        "1.0"
+       ]
+      ]
+     }
+    },
+    "The numbers deserve a closer look than they usually receive. In tabulation the electrical system was between 8 and 10 times as fast as its rivals. In transcription, where a person with a punch replaced a person with a pen, it was only 1.4 to 2 times as fast. Over the whole job the gain was a factor of 2 to 2.4. Of Hollerith's 78 hours, 72.5, or 93 per cent, were spent getting information into the machine. If tabulation had taken no time at all, the total would have fallen only to 72.5 hours.",
+    {
+     "eq": "S = 1 / [(1 − f) + f/k]",
+     "where": "S is the speed-up of a whole job, f the fraction of the original time occupied by the part that is improved, and k the factor by which that part is accelerated"
+    },
+    "Applied to the second rival, with transcription times held equal, f = 55.5/156 = 0.356 and k = 55.5/5.5 = 10.1, which gives S = 1/(0.644 + 0.035) = 1.47. A tenfold improvement in one stage yields less than a doubling overall. The relation was not written in this form until computer designers needed it in the twentieth century, but it describes the punched-card office exactly. Its remedy was also the one adopted in practice. The expensive transcription is done once, and the cards are used again and again. Every further table then costs only machine time, and the ratio improves with each. This is why the system favoured organisations that wanted many different analyses of the same records.",
+    "Punching remained a labour of great size. Clerks prepared about 500 cards a day [4]. With one card for each of some 63 million inhabitants, that means about 126,000 working days, or more than 400 people for a year of 300 days. Mechanisation did not abolish clerical work in the census. It moved it from tallying to keying, a pattern that would be repeated whenever information was put into machines.",
+    "A detail generally left out concerns the rapid announcement of the population. The first total, 62,947,714, was made known after about six weeks and met public disbelief, since many expected at least 75 million. That count did not use punched cards. It was taken from the family returns with machines in which the card reader had been replaced by a simple keyboard [5]. The achievement of the cards was the detailed tabulation that followed. The processing took about six years in all, against eight for 1880, although there were more people, more questions and more tables [5]."
+   ]
+  },
+  {
+   "heading": "From an invention to a business",
+   "blocks": [
+    "Hollerith's commercial discovery was that he did not need to sell machines. He leased them, and the cards were consumed. He incorporated the Tabulating Machine Company in 1896, in the year in which he introduced a tabulator that could add the numbers punched on cards as well as count holes. This change widened the market, since a business usually wants sums of money or quantities and not a count of people [6]. Railways, department stores and public utilities became customers [7]. An automatic feed appeared for the census of 1900. The model of 1906 had a control panel on which connections could be changed to suit a different job [6]. Setting up the panel was a form of instruction to the machine, although a sequence of jobs still had to be organised by people who carried trays of cards from one device to the next.",
+    "The relationship with the original customer broke down over price. The Census Office became a permanent bureau in 1902 and challenged Hollerith's charges. It hired some of his former employees and developed machines of its own as the early patents ran out, and Hollerith failed in his litigation against the government between 1910 and 1912 [7]. One result was a competitor, since the machines of the Powers company also had their origin in the bureau's workshop. In 1911 Hollerith sold his company for $2,312,000. It was merged with makers of time recorders and other business equipment, and the combined firm took the name International Business Machines in 1924 [6, 7].",
+    "The structure of the business is recorded with unusual precision in a decision of the United States Supreme Court of 1936. The leases provided that they would end if the customer used cards made by anyone else. The court found that the company sold about 3,000 million cards a year, 81 per cent of the total, and that the only competitor, Remington Rand, sold the rest. Over ten years receipts from the machines had averaged $9,710,389 a year, and an average of $3,192,700 a year came from cards [8]. The volume agrees with the company's statement that its presses at Endicott were producing between 5 and 10 million cards a day in 1937, since ten million on each of 300 working days makes 3,000 million [13].",
+    "The company argued that cards had to meet close tolerances of size and thickness, and that bad ones would cause errors for which its machines would be blamed. The court accepted that quality mattered but not that the condition was needed to secure it. It pointed out that the government had made suitable cards for itself, and that the company was free to insist on a specification. The clause tended to create a monopoly and was unlawful under the Clayton Act, whether or not the machines were patented [8]. The case is an early example of a question that has returned with each generation of information technology: how far may the owner of a system control the supplies that work with it?",
+    "By then the machines had become part of the administration of large organisations. Businesses used them for accounting and the control of stock, and governments for statistics and social security records [6, 13]. The effects reached beyond arithmetic. A record had to be made to fit the columns, and so the design of a card settled in advance which facts about a person would count. Hollerith had promoted his system as a way of finding out more about a population. It also gave any organisation that held the cards the means to pick out individuals by category, a power that the machinery itself did nothing to limit."
+   ]
+  },
+  {
+   "heading": "Machines that obey the equation",
+   "blocks": [
+    "The other tradition took a different route. If the behaviour of a mechanism is governed by the same equation as the thing to be studied, the mechanism can be set going and measured. The tide is a favourable case. In the 1860s William Thomson, later Lord Kelvin, applied Fourier's methods to tidal records and represented the height of the water at a port as the sum of regular oscillations whose periods are fixed by astronomy, while their sizes and phases must be found by observation at the place [9].",
+    {
+     "eq": "h(t) = h₀ + A₁ cos(ω₁t + φ₁) + A₂ cos(ω₂t + φ₂) + … + Aₙ cos(ωₙt + φₙ)",
+     "where": "h is the height of the tide at time t, h₀ the mean level, and A, ω and φ the amplitude, angular frequency and phase of each of n constituents"
+    },
+    "Each term was generated by a crank turning at the right rate. The sum was formed by a cord that passed alternately over and under pulleys moved by the cranks, a device suggested to Thomson by the engineer Beauchamp Tower in 1872 [9]. The first machine dealt with 8 components. Those of 1876 and 1879 drew the curve for a year in about four hours, and a design with 15 constituents could be run through a year in about twenty-five minutes [9].",
+    "The value of the method can be judged by the work avoided. A year has 8,760 hours. To calculate hourly heights with 15 constituents means finding and adding 131,400 cosine terms. In twenty-five minutes, or 1,500 seconds, the machine did the equivalent of about 88 terms a second, and gave a continuous curve, not only hourly points. No human computer or desk calculator came near that rate. The price was that the machine could do nothing else. Machines on Thomson's principle are credited with the tidal predictions used in planning the Normandy landings of 1944, and the second American predictor, in service from 1912, was kept secret during that war [9].",
+    "The step from adding given functions to solving equations came from Thomson's brother James. In 1876 he described an integrator in which a disc turns through an angle proportional to one variable while a second element rests on it at a distance from the centre proportional to another [10].",
+    {
+     "eq": "z = (1/a) ∫ y dx",
+     "where": "z is the angle turned by the driven wheel, a its radius, y its distance from the centre of the disc, and x the angle through which the disc has turned"
+    },
+    "Kelvin saw that such units could be linked in a loop. To solve the equation y″ = −y, for example, one integrator receives y″ and yields y′, a second receives y′ and yields y, and a reversing gear returns −y to the input of the first. The equation is imposed by the connections, and when the shafts are turned the only motion they allow is a solution. Kelvin published the scheme for equations of any order in 1876, but it was not then built. The difficulty was mechanical: a small wheel driven only by friction cannot drive the rest of a machine without slipping [10]."
+   ]
+  },
+  {
+   "heading": "The differential analyzer and the price of precision",
+   "blocks": [
+    "At the Massachusetts Institute of Technology Vannevar Bush and Harold Hazen completed a machine with six integrators between 1928 and 1931. The missing element was a torque amplifier, devised by Henry Nieman in 1925 for the control of heavy machinery, which allowed a feeble rotation to command a strong one [10]. Bush later wrote that he had not known of Kelvin's work until after the first machine was running [10]. The computer Kelvin had sketched was thus waiting for a component from another industry, and was reinvented when that component arrived.",
+    "The design spread rapidly because its principle was easy to copy and could be realised at very different costs. In Manchester Douglas Hartree and Arthur Porter built a model in 1934, largely from Meccano parts, for about $100, compared with some $25,000 for the machine at MIT. It was less accurate, but accurate enough for many scientific problems, and it was followed in 1935 by a full-scale machine with four integrators [10, 11]. A machine finished in Oslo in 1938 had 12. The University of Pennsylvania and the army's Ballistic Research Laboratory acquired copies, which were used to calculate artillery firing tables [10].",
+    "Two weaknesses became plain with use. The first was the time needed for setting up. The connections between shafts were the statement of the problem, and changing the problem meant rebuilding them. For his next machine Bush obtained a grant of $230,500 from the Rockefeller Foundation and arranged for the connections to be made by telephone relays under the control of punched tape [11]. The analog machine was thereby given a digital control system. The young Claude Shannon had been hired in 1936 to run the earlier analyzer [10].",
+    "The second weakness lies in the principle. In an analog device a number is a physical magnitude, and an error of one part in a thousand in a gear, a disc or the setting of a wheel is an error of one part in a thousand in the result. To gain another decimal digit, every relevant part has to be made and maintained ten times more accurately. In a digital device another digit requires one more counter of the same quality as the others. The digital cost of precision therefore rises roughly in proportion to the number of digits, while the analog cost is multiplied with each digit added. For six or eight figures the digital method is the only practical one. For three, the analog machine of 1931 was far quicker than any digital calculator then in existence, and there was no reason for an engineer to regard it as a dead end."
+   ]
+  },
+  {
+   "heading": "Torres Quevedo and the missing market",
+   "blocks": [
+    "Leonardo Torres Quevedo, director of a state-supported laboratory of automatics in Madrid, had built analog algebraic machines in the 1890s. He turned later to electromechanical devices that acted by rule. His chess automaton of 1912 played king and rook against a human opponent's king, detected illegal moves, and won every game, though not always by the shortest route [12]. The restriction to one ending made it possible to state the rules completely, and that was his point. He held that an automaton could make decisions provided that the rules it had to follow were known precisely [12].",
+    "His Essays on Automatics, published in January 1914, took Babbage's Analytical Engine as a problem to be solved again by electrical means. The paper contains a design for a machine to evaluate the formula ax(y − z)² for a series of values without human intervention. Its arithmetic used stored function tables, it could compare two quantities, and it was to be directed by a fixed program of conducting areas on a rotating cylinder, with provision for conditional branching [12]. Torres also proposed to write numbers with a fixed count of significant digits and a separate exponent, so that 2435.27 becomes 243527; 4. This is the principle of floating-point representation [12].",
+    "In 1920 he exhibited in Paris a calculating machine operated from a typewriter. Typing 365 × 256 followed by an equals sign caused the machine to print 93440 [12]. It was not programmable, and he did not try to market it. The historian Brian Randell judged that Torres could have built a general-purpose electromechanical computer more than twenty years before anyone did, if the practical need, motivation and money had been present [12]. The judgement is a conjecture, but it states the problem well. The components existed: relays were manufactured in quantity for telephone exchanges, and the design principles were in print in Spanish in 1914 and in French in 1915. What was lacking was a customer with a problem large enough to justify the expense."
+   ]
+  },
+  {
+   "heading": "How to judge these beginnings",
+   "blocks": [
+    "The financial case for the census machines is less certain than its frequent repetition suggests. IBM's history credits them with saving $5 million and more than two years of labour, and says that the count took six months [7]. The Census Bureau has described the work as finished far under budget [6]. Yet the whole census of 1880 had cost only $5.8 million, of which some $2.4 million was for the central office, and Hollerith's own projection for compiling the next census by the old methods was $3.1 million [3]. A saving of $5 million is therefore larger than the entire sum that he expected the old methods to cost for that part of the work. It can be made plausible only by supposing that the comparison is with a much more detailed set of tables, prepared by hand, that nobody would have paid for. Hollerith said as much when he claimed that any reduction in cost was insignificant beside the possibility of a thorough compilation [3]. The system's main product was not cheaper statistics but more of them.",
+    "A second debate concerns continuity. An older view held that Babbage was forgotten until the 1940s and that the computer began afresh. Randell has pointed to Percy Ludgate in Ireland, Torres and Bush as people who knew of or continued the idea of a program-controlled calculator in the interval [12]. The view is right about individuals, but it does not establish a chain of influence, since none of their proposals led directly to a machine that others then developed.",
+    "The place of Boole raises the same problem in another form. He is regularly called the founder of the digital age. He made no connection between his algebra and machinery of that kind, the algebra used by engineers is not quite his, and relay circuits performing logical combinations were in service without it [2, 3]. What the algebra eventually provided was a method: a way of proving that two circuits do the same thing, and of finding the simpler one. Methods matter most when systems become too large for intuition, and that point was not reached until the telephone networks and calculators of the 1930s.",
+    "Seen from 1936, then, there were working solutions to separate problems. There were machines that could store and sort records but could not carry out a long calculation without help, machines that could solve equations but not to many figures, and an algebra that nobody in engineering used. Whether a single machine might do all that any of them did, and what \"all\" could mean, were questions that none of these traditions had asked. They were raised from another direction, in the foundations of mathematics."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Index law",
+   "def": "Boole's rule that x² = x for any class x, satisfied among numbers only by 0 and 1."
+  },
+  {
+   "term": "Expansion theorem",
+   "def": "Boole's result that a logical function can be written as a sum of terms, one for each combination of the values 0 and 1 of its variables."
+  },
+  {
+   "term": "Tabulator",
+   "def": "A machine that senses holes in cards electrically and counts or adds the items they represent."
+  },
+  {
+   "term": "Control panel",
+   "def": "A board of sockets on which wires could be rearranged to change what a punched-card machine did with the columns it read."
+  },
+  {
+   "term": "Tying clause",
+   "def": "A contract condition that obliges a customer for one product to obtain another product from the same supplier."
+  },
+  {
+   "term": "Tidal constituent",
+   "def": "One of the regular oscillations, with a period fixed by astronomy, that together make up the tide at a given place."
+  },
+  {
+   "term": "Wheel-and-disc integrator",
+   "def": "A mechanism in which a wheel resting on a turning disc rotates by an amount proportional to the integral of its distance from the centre."
+  },
+  {
+   "term": "Torque amplifier",
+   "def": "A device that reproduces a weak rotation with much greater force, allowing an integrator to drive other mechanisms without slipping."
+  },
+  {
+   "term": "Floating-point representation",
+   "def": "The expression of a number by a fixed quantity of significant digits together with a separate exponent."
+  }
+ ],
+ "check": [
+  {
+   "q": "In the 1888 trial, why was the overall advantage of Hollerith's system only about 2 to 2.4 times?",
+   "a": "Most of the time went on transcribing the data, a stage in which the gain was modest",
+   "wrong": [
+    "The electrical counters were hardly faster than hand tallying",
+    "The rivals were allowed to use Hollerith's cards",
+    "The tabulating stage had to be repeated because of errors"
+   ],
+   "why": "Transcription took 72.5 of his 78 hours, and he was only 1.4 to 2 times as fast at it, against 8 to 10 times in tabulation."
+  },
+  {
+   "q": "How did Boole's own algebra differ from modern Boolean algebra?",
+   "a": "He allowed addition only for classes without common members and rejected x + x = x",
+   "wrong": [
+    "He did not use the symbols 0 and 1",
+    "He denied that x² could equal x",
+    "He used it only to describe electrical circuits"
+   ],
+   "why": "The modern form came from Jevons and later authors."
+  },
+  {
+   "q": "What made Bush's differential analyzer practicable when Kelvin's proposal had not been?",
+   "a": "A torque amplifier that let the integrators drive the rest of the machine",
+   "wrong": [
+    "Electronic counters that replaced the shafts",
+    "Punched cards that supplied the data",
+    "A new theory of differential equations"
+   ],
+   "why": "An integrator wheel is driven only by friction and cannot carry a load without slipping."
+  },
+  {
+   "q": "On what ground did the Supreme Court rule against IBM in 1936?",
+   "a": "Its leases required customers to use only its own cards, which tended to create a monopoly",
+   "wrong": [
+    "Its patents on tabulators were invalid",
+    "It sold cards below cost to drive out rivals",
+    "It refused to lease machines to the government"
+   ],
+   "why": "The court applied the Clayton Act to the tying clause and said a card specification would have protected quality."
+  }
+ ],
+ "discussion": [
+  "If more detailed statistics, not cheaper ones, were the main product of the punched-card census, how should its benefits be weighed against its costs?",
+  "Relay circuits performed logical operations for decades before anyone described them with algebra. What does a theory add to a practice that already works?",
+  "Is it useful to call the differential analyzer an ancestor of the modern computer, or does that obscure what it was good at?"
+ ],
+ "sources": [
+  {
+   "title": "An Investigation of the Laws of Thought (George Boole, 1854)",
+   "publisher": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/ebooks/15114"
+  },
+  {
+   "title": "George Boole",
+   "publisher": "Stanford Encyclopedia of Philosophy",
+   "url": "https://plato.stanford.edu/entries/boole/"
+  },
+  {
+   "title": "An Electric Tabulating System (Herman Hollerith, 1889)",
+   "publisher": "School of Mines Quarterly; Columbia University Computing History",
+   "url": "https://www1.columbia.edu/cu/computinghistory/hh/index.html"
+  },
+  {
+   "title": "The Hollerith Machine",
+   "publisher": "United States Census Bureau",
+   "url": "https://www.census.gov/about/history/bureau-history/census-innovations/technology/hollerith-machine.html"
+  },
+  {
+   "title": "1890 United States census",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/1890_United_States_census"
+  },
+  {
+   "title": "Tabulating machine",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tabulating_machine"
+  },
+  {
+   "title": "The punched card tabulator",
+   "publisher": "IBM",
+   "url": "https://ibm.com/history/punched-card-tabulator"
+  },
+  {
+   "title": "International Business Machines Corp. v. United States, 298 U.S. 131 (1936)",
+   "publisher": "Legal Information Institute, Cornell Law School",
+   "url": "https://www.law.cornell.edu/supremecourt/text/298/131"
+  },
+  {
+   "title": "Tide-predicting machine",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tide-predicting_machine"
+  },
+  {
+   "title": "Differential analyser",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Differential_analyser"
+  },
+  {
+   "title": "Analog Computers: Differential Analyzers",
+   "publisher": "Computer History Museum",
+   "url": "https://www.computerhistory.org/revolution/analog-computers/3/143"
+  },
+  {
+   "title": "Leonardo Torres Quevedo",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Leonardo_Torres_Quevedo"
+  },
+  {
+   "title": "The IBM punched card",
+   "publisher": "IBM",
+   "url": "https://www.ibm.com/history/punched-card"
+  }
+ ]
+}

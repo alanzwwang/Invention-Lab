@@ -122,6 +122,9 @@ Reported by the writers. Nothing here has been confirmed yet.
 - computer 15: Apollo 11 radar "left switched on"; Robert Wills disputes this.
 - computer 16: says Bill English built the first mouse; the Engelbart Institute says SRI's machine shop built it from a draftsman's drawings.
 - computer story.json: Margaret Hamilton "born 1936"; Wikipedia now gives a death date of 30 September 2026: confirm before changing.
+- computer 05: says Lady Byron used mathematics to suppress a "poetic temperament"; historians find little evidence.
+- computer 06 (and outline keyFact): credits Hollerith's machines with the quick 1890 population total; that rough count used a keyboard-fitted machine, not punched cards.
+- computer 07 (minor): gives series = AND as Shannon's; his paper used 0 = closed and + = series.
 
 ## Points for the fact-checkers of the advanced edition
 - printing-press 01: Kushim barley total 28,086 or 29,086.
@@ -345,3 +348,6 @@ Reported by the writers. Nothing here has been confirmed yet.
 - computer 13: 8080 transistor count (4,500 or 6,000); Fairchild's first monolithic chip (May or September 1960); the text says so.
 - computer 15: cites Haigh's 2010 draft, not the published version.
 - computer 16: yearly shipment estimates are weak (1977, 1978 and 1980 left out); C64 figures conflict; uncited background: Apple's 1979 PARC visit, Time 1982, Microsoft's founding.
+- computer 05: 45-minute estimate for Note G; who caused its misprint.
+- computer 06: IBM's $5 million census saving (flagged in the text).
+- computer 08: Z3 relay count (2,000-2,600); Z1 destruction date (December 1943 or January 1944); meaning of the ABC's "1 in 100,000" error rate.

@@ -1,0 +1,326 @@
+{
+ "n": 8,
+ "title": "Relays and Valves: Automatic Calculators in Berlin, New York, Ames and Cambridge, 1936-1944",
+ "when": "1936 – 1944",
+ "abstract": "Between 1936 and 1944 four groups that knew little or nothing of one another built machines for automatic calculation. Konrad Zuse in Berlin made a mechanical binary machine and then a programmable one from telephone relays. George Stibitz at Bell Telephone Laboratories built a relay calculator for complex numbers and operated it from a distance. John Atanasoff and Clifford Berry in Iowa used vacuum tubes and a refreshed capacitor memory to solve linear equations. Howard Aiken and engineers of IBM produced a decimal calculator controlled by paper tape and driven by a shaft. This chapter describes the switching devices they had to choose from, the design of each machine, and the problems for which it was made. It compares their number systems, speeds and reliability, examines what survives as evidence, and considers the patent judgment of 1973. It argues that the question of which was first has no single answer, because the machines had different combinations of the properties now associated with a computer.",
+ "sections": [
+  {
+   "heading": "Two kinds of switch",
+   "blocks": [
+    "A digital machine needs a component with at least two stable conditions and a means by which one component can change the condition of another. In the late 1930s there were two well-developed candidates. The electromagnetic relay consists of a coil which, when current passes through it, pulls a metal arm and so opens or closes one or more contacts. It was manufactured in very large quantities for telephone exchanges. Because something has to move, it is slow by electrical standards, and its contacts can be fouled or worn [8].",
+    "The vacuum tube, called a valve in Britain, has no moving parts except electrons. A heated cathode in an evacuated bulb gives off electrons, which are drawn to a positive plate. In the triode, developed from Lee de Forest's work of 1906 to 1908, a grid is placed between the two. A negative voltage on the grid reduces or cuts off the current, and since the grid itself takes almost none, a small signal can control a larger one [6]. Tubes were made to amplify radio and telephone signals. Used at the extremes of their range, fully conducting or cut off, they act as switches.",
+    "Their disadvantages were cost, heat and a reputation for failure. Each needs a heater that draws power whether or not the tube is doing anything [6]. An engineer who multiplied the failure rate of a radio receiver by a thousand could reasonably conclude that a machine with a thousand tubes would seldom run. In Britain Thomas Flowers, who had put several thousand tubes into telephone switching equipment by 1939, had found that they were dependable if left switched on and undisturbed. He later remarked that he had possibly been the only person in the country to realise that they could be used on a large scale for high-speed digital calculation [8].",
+    "The choice between the two was thus not simply between an old device and a better one. It was a choice between known reliability at a few operations per second and possible speed with unknown reliability. A third possibility, purely mechanical switching, was also tried. The four projects described here gave different answers, and in each case the answer owed much to where the designer worked and what could be had there."
+   ]
+  },
+  {
+   "heading": "Zuse's mechanical machine",
+   "blocks": [
+    "Konrad Zuse, born in Berlin in 1910, was trained in civil engineering and was employed for a short time by the Henschel aircraft company, where he had to carry out long chains of structural calculations. He left in order to build a machine to do them [7]. The first, now called the Z1, was assembled in his parents' apartment between 1936 and 1938, and was paid for by his family and private supporters [2]. He later said that he had known nothing of Babbage's work when he began [11].",
+    "Its principles were unusual. The office calculators of the time represented decimal digits by the positions of wheels. Zuse represented binary digits by whether a thin metal plate had moved or not, and devised mechanical gates in which one plate allowed or prevented the motion of another [7]. He considered relays and rejected them at first because about a thousand would have been needed [11]. The machine read its instructions from holes punched in discarded 35 mm film. There were eight, coded in eight bits: the four operations of arithmetic, two for moving numbers to and from the memory, and two for input and output [7].",
+    "Numbers were held in floating-point form, that is, as a sign, an exponent and a significant part, which allows very large and very small quantities to be handled in words of the same length. Raul Rojas, who reconstructed the design from more than a thousand drawings, points out that the machine was divided into a memory, a processor and a control unit, and that each operation was broken into a sequence of elementary steps, as in much later computers [7].",
+    "In practice it did not work consistently. The plates bent and jammed. Zuse himself later called mechanical realisation a dead end, although the memory was sound enough for him to use the same type again in the Z4 [7]. The original was destroyed by bombing. Rojas gives the date as December 1943 and other accounts say January 1944 [2, 7]. A reconstruction made under Zuse's direction in the 1980s was no more reliable than its predecessor, and it cannot be proved identical to it. What is said about the Z1 therefore depends on a few photographs, notes of the period and the memory of its maker fifty years later."
+   ]
+  },
+  {
+   "heading": "The Z3 and its arithmetic",
+   "blocks": [
+    "Zuse's friend Helmut Schreyer, an engineer in high-frequency electronics, suggested vacuum tubes at an early stage. Zuse at first thought the idea crazy, and went over to telephone relays [2]. After a trial machine, the Z2, which joined a relay arithmetic unit of about 200 relays to the mechanical memory [11], he built the Z3 with partial support from the German aeronautical research institute, and showed it to a group of scientists there on 12 May 1941 [1, 2]. Counts of its relays differ. Zuse gave about 2,400, of which 1,800 were in the memory, and other sources give figures from 2,000 to 2,600 [1, 11].",
+    "The memory held 64 words of 22 bits: one for the sign, seven for the exponent and 14 for the significant part [11]. The leading digit of a normalised binary number is always 1, so it need not be stored, a device already present in the Z1 [7].",
+    {
+     "eq": "x = ± 1.b₁b₂…b₁₄ × 2ᵉ",
+     "where": "b₁ to b₁₄ are the stored binary digits of the significant part and e is the exponent, held in seven bits, with −64 reserved for the number zero"
+    },
+    "The number 6.5, for example, is 110.1 in binary, or 1.101 × 2². The machine would store the digits 101 followed by eleven zeros, and the exponent 2. The spacing between neighbouring significant parts is 2⁻¹⁴, or about 0.00006, so that a result is good to between four and five decimal figures. The exponents extend the range from about 10⁻¹⁹ to 10¹⁹. For an engineer estimating stresses this was a sensible exchange: modest precision, a wide range, and no need to keep track of the decimal point.",
+    "Limited precision has consequences that the format conceals. If two stored numbers agree in their first four figures and one is subtracted from the other, the figures that agree disappear, and the difference may have only one figure that means anything, although the machine displays it with the same confidence as any other result. Floating-point arithmetic relieves the operator of watching the decimal point, but not of asking how far the answer can be trusted. The point applies to every later computer that uses the method.",
+    "An addition took about 0.8 seconds and a multiplication about 3 seconds [1]. The programme was punched on film, and the operator could join the ends of the strip so that a sequence was repeated. There was no instruction for a conditional jump, by which a machine chooses its next step according to a result [2]. In 1998 Rojas showed that the Z3 was nevertheless universal in principle, since a program can compute both alternatives and combine them arithmetically so that the unwanted one is discarded [1]. The argument is sound, but it describes a use that no one contemplated in 1941, and it would be very slow. It says more about how little is required for universality than about the practice of the time.",
+    "The machine was applied to at least one engineering problem, the calculation of wing flutter, a dangerous oscillation in aircraft, but was not taken into regular use [1]. A bombing raid destroyed it in December 1943. A replica built by Zuse's company in the early 1960s is in the Deutsches Museum in Munich [1]."
+   ]
+  },
+  {
+   "heading": "Work under the German war economy",
+   "blocks": [
+    "Zuse is sometimes portrayed as a lone inventor, and there is truth in it as regards the origin of his ideas. The later work depended on the state. He was called up in 1939, was released to work as a stress analyst, and obtained funds and premises from aeronautical institutions [2, 11]. Two special-purpose machines, the S1 and S2, calculated corrections for the wings of radio-controlled flying bombs produced by Henschel. The second read its measurements directly from instruments through a converter, which makes it an early case of a digital machine connected to an industrial process [2]. He did not join the Nazi Party, and is not known to have expressed misgivings about the military work [2].",
+    "Schreyer continued to work on electronic circuits. A proposal for a machine of about 2,000 tubes for anti-aircraft calculation was turned down. Zuse recalled that the officials asked how long it would take, were told about two years, and doubted that the war would last that long [11]. Schreyer built only a small experimental unit with about 100 tubes, which was lost [11]. The story depends largely on the recollections of the two men, but the outcome is not in doubt: Germany had a programmable calculator in 1941 and no large electronic one by 1945.",
+    "The larger Z4, begun in 1942, was moved out of Berlin in the last months of the war and survived. It was installed at the Swiss Federal Institute of Technology in Zurich in 1950 and used there until 1955 [2, 11]. Zuse's work became known outside Germany only after the war [7], and so could not influence the American and British machines of the 1940s."
+   ]
+  },
+  {
+   "heading": "Stibitz and the telephone laboratories",
+   "blocks": [
+    "George Stibitz, a mathematician at Bell Telephone Laboratories in New York, noticed that the two positions of a relay could stand for the two binary digits. In November 1937 he assembled at home an adder for one-digit binary numbers, which came to be called Model K after the kitchen table on which it was made [3]. As a piece of equipment it was trivial, and it needed only two relays [12]. Its importance was in showing that parts which his employer already bought for another purpose could do arithmetic.",
+    "The laboratory had a use for this. The theory of telephone filters and transmission lines is expressed in complex numbers, which have two components, and multiplying two of them requires several ordinary operations.",
+    {
+     "eq": "(a + bi)(c + di) = (ac − bd) + (ad + bc)i",
+     "where": "a, b, c and d are real numbers and i is the square root of −1"
+    },
+    "Four multiplications, one addition and one subtraction are needed for each product. For (3 + 2i)(4 − i), they give 12 + 2 for the real part and −3 + 8 for the other, or 14 + 5i. On a desk calculator an operator had to copy down the partial results and watch the signs, and it was in these transfers that mistakes were made. Stibitz designed the circuits by February 1938 with the switching engineer Samuel Williams, and the Complex Number Calculator was completed in 1939 and put to regular use in 1940 [3, 12].",
+    "It was not programmable. What distinguished it was the way it was used. Operators did not go to the machine. They typed problems on any of three teletypewriters in different parts of the building, and the answers were printed there [12]. In September 1940, at a mathematical meeting at Dartmouth College in New Hampshire, a teletypewriter was connected to the calculator in New York by telegraph lines, and results were returned to the audience [3]. This is generally considered the first use of a computing machine from a distance.",
+    "During the war Stibitz guided the construction of further relay machines controlled by punched tape, the first of them for testing devices that directed anti-aircraft guns [3]. The later models checked their own operation: from the third onward they could detect errors and help in tracing the cause of a stoppage [12]. The Model V of 1946 was programmable and general in purpose, and slower than the electronic machines then being developed [3]. He is also credited with suggesting, in 1942, that the word \"digital\" be used in place of \"pulse\" for devices that count, to distinguish them from analog ones [3]."
+   ]
+  },
+  {
+   "heading": "Atanasoff, Berry and an electronic solver of equations",
+   "blocks": [
+    "John Vincent Atanasoff, an associate professor at Iowa State College in Ames, needed to solve systems of simultaneous linear equations that arose in physics [13]. By his own account he settled the main principles in the winter of 1937 to 1938, after a long night drive that ended at a roadhouse near the Mississippi. There were four: electronic switching, the binary system, a memory of capacitors whose charge is periodically renewed, and direct logical operation in place of counting [10]. With Clifford Berry, a graduate student, he showed a small prototype in the autumn of 1939 and built the full machine in the following years [5, 13].",
+    "The Atanasoff-Berry Computer, a name given later, contained about 300 tubes [5, 8]. Numbers of 50 binary digits were stored on two rotating drums, each carrying 1,600 small capacitors, of which 1,500 were in use and the rest spare. A capacitor loses its charge in time, and at each turn of the drum, once a second, every charge was read and written again. Atanasoff called this \"jogging\" [10]. The principle, though not the apparatus, is that of the dynamic memory used in modern computers. The arithmetic was done one digit at a time by thirty add-subtract circuits working side by side, one for each number on a drum, with a rate of about 30 additions a second for the machine as a whole [5, 13].",
+    "The method was systematic elimination. Two equations were read into the drums, and a multiple of one was repeatedly subtracted from the other until one unknown disappeared. The shortened equation was recorded on a sheet of paper, and the next pair was read in [5]. The first unknown has to be removed from all but one of the equations, the second from all but one of those that remain, and so on.",
+    {
+     "eq": "E = (n − 1) + (n − 2) + … + 1 = n(n − 1)/2",
+     "where": "E is the number of eliminations between pairs needed to reduce n equations in n unknowns to triangular form"
+    },
+    "For the maximum of 29 equations E is 29 × 28 ÷ 2, or 406, and each required an operator to insert and remove sheets. This explains why the intermediate storage mattered so much. Atanasoff and Berry marked binary digits on paper by an electrical discharge that altered its resistance, 1,500 marks to a sheet, and read them back in the same way in about a second [5].",
+    "The arithmetic shows why the problem attracted a machine. Solving n equations by elimination takes roughly n³/3 multiplications, which for 29 equations is about 8,100. At the six seconds that the Harvard machine described below needed for one multiplication, that would be some thirteen and a half hours, without counting additions or the movement of numbers. For a person with a desk calculator the labour was far greater, and a single slip early in the process would spoil everything that followed. The number of equations that a physicist was willing to write down was in practice governed by the labour of solving them.",
+    "The use of paper was the weak point. An error is reported to have occurred about once in 100,000 operations, mainly because the properties of the paper could not be controlled [5]. If the figure is applied to single marks, the 406 sheets of a full problem contain 609,000 of them, so about six mistakes would be expected in one solution. The calculation is only an illustration, since the exact meaning of the reported rate is not clear, but it shows how a component that seems accurate can be inadequate in a long computation. The Stanford Encyclopedia concludes that the electronic part functioned and that the machine as a whole never worked reliably [8].",
+    "Work ended in 1942, when both men left for war-related employment. The machine was dismantled in 1948 and nearly all its parts were thrown away [5]. A team at Iowa State built a working reconstruction between 1994 and 1997, and found that the resistors had to be selected by hand before the circuits operated correctly [13]."
+   ]
+  },
+  {
+   "heading": "The Harvard and IBM calculator",
+   "blocks": [
+    "Howard Aiken was a graduate student in physics at Harvard when he drew up a proposal in 1937 for an automatic calculator intended for science and not for accounting [9]. IBM agreed in 1939 to build it as a gift to the university. The detailed design was made at Endicott, New York, by Clair Lake, Francis Hamilton and Benjamin Durfee, who used the company's existing counters, relays and card equipment. It ran its first test problem in January 1943 and was moved to Harvard early in the next year [9]. IBM named it the Automatic Sequence Controlled Calculator. Harvard called it the Mark I.",
+    "It was 51 feet long and weighed 9,445 pounds, about 4.3 tonnes. A motor of five horsepower turned a shaft about 50 feet in length which kept all the units in step [4]. The machine worked in decimal. It had 72 counters which both stored numbers of 23 digits and added to them, and 60 sets of switches on which constants could be set by hand. Instructions came one by one from a paper tape with 24 columns of holes. Each specified where a number was to be taken from, where it was to be sent, and what was to be done [4].",
+    "Addition took 0.3 seconds, multiplication 6 seconds and division 15.3 seconds [4, 9]. The sum of 100 products therefore required 100 × 6.3 = 630 seconds, or ten and a half minutes. In compensation the results had 23 figures, and the machine could be left to run day and night. Aiken had chosen parts whose behaviour was well understood, and its large output came from the fact that it seldom stopped [9].",
+    "The tape could be joined into a loop but could not at first choose between alternatives. When a decision was required, the machine stopped and an operator changed the tape. Automatic branching to subroutines was added in 1946 [4]. The first programmers, Robert Campbell, Richard Bloch and Grace Hopper among them, worked under naval command, since the Navy took over the operation of the machine during the war [9]. Its work consisted mostly of mathematical tables. In March 1944 John von Neumann brought a calculation connected with the atomic bomb project, which was repeated with much greater numerical precision than had been possible on punched-card equipment at Los Alamos [4].",
+    "The dedication on 7 August 1944 led to a quarrel. The university's announcement described Aiken as the inventor, and mentioned only late in the text that IBM had built the machine. Thomas Watson, the head of the company, almost refused to attend [9]. The disagreement concerned more than manners. Aiken had supplied the purpose and the general plan, and the engineers had turned it into a working mechanism, using inventions that belonged to IBM. Later machines in the Harvard series were made without the company [4]."
+   ]
+  },
+  {
+   "heading": "The machines compared",
+   "blocks": [
+    "The table sets out the main properties of the four machines. Speeds are those reported in the sources and are averages. They should not be used for close comparison, because the numbers handled were of different lengths.",
+    {
+     "table": {
+      "caption": "Four automatic calculators, 1940-1944 (properties marked not stated are absent from the sources used) [1, 3, 4, 5, 9, 11, 12]",
+      "head": [
+       "",
+       "Z3",
+       "Complex Number Calculator",
+       "Atanasoff-Berry Computer",
+       "Harvard Mark I"
+      ],
+      "rows": [
+       [
+        "In operation",
+        "1941",
+        "1940",
+        "tested 1942",
+        "1944"
+       ],
+       [
+        "Switching",
+        "relays",
+        "relays",
+        "vacuum tubes",
+        "relays and rotary counters"
+       ],
+       [
+        "Number system",
+        "binary, floating point",
+        "relay binary circuits",
+        "binary, fixed point",
+        "decimal"
+       ],
+       [
+        "Word length",
+        "22 bits",
+        "not stated",
+        "50 bits",
+        "23 decimal digits"
+       ],
+       [
+        "Number store",
+        "64 words",
+        "not stated",
+        "60 words",
+        "72 counters"
+       ],
+       [
+        "Addition",
+        "about 0.8 s",
+        "not stated",
+        "about 30 per second in all",
+        "0.3 s"
+       ],
+       [
+        "Multiplication",
+        "about 3 s",
+        "not stated",
+        "by repeated addition and shifting",
+        "6 s"
+       ],
+       [
+        "Control",
+        "punched film",
+        "fixed; keyboard entry",
+        "fixed; operator and switches",
+        "punched paper tape"
+       ]
+      ]
+     }
+    },
+    "Two conclusions follow. First, the electronic machine was not dramatically faster than the others. Its tubes switched in a small fraction of the time that a relay takes, but its rhythm was set by the mains frequency of 60 cycles a second and by a drum that turned once a second [5]. Speed is a property of a whole system, and one slow part can cancel the advantage of a fast one. The full benefit of tubes appeared only in designs that removed the moving parts from the main path of the calculation.",
+    "Second, the property of being programmable and the property of being electronic were not found together. The Z3 and the Mark I could be given a new task by punching a new tape, but they worked at the pace of moving metal. A tape reader delivers only a few instructions each second, which was no handicap when an addition took a third of a second. It would be a serious one for a machine that added thousands of times faster. The combination of electronic speed with general control therefore raised a new problem, that of supplying instructions quickly enough, which is considered in later chapters.",
+    "There was also no agreement on number representation. Binary needs fewer switching elements and simpler rules, but the numbers must be converted at both ends. Decimal suited the counters that IBM manufactured and the tables that Aiken wanted to print. The 23 digits of the Mark I correspond to about 76 bits, more than three times the length of a Z3 word. Each choice was reasonable for its purpose."
+   ]
+  },
+  {
+   "heading": "Evidence, law and the question of priority",
+   "blocks": [
+    "The best-documented dispute over priority was settled in a court and not by historians. John Mauchly, later one of the designers of the electronic ENIAC, visited Atanasoff for several days in June 1941. The two gave different accounts of what was shown. Atanasoff and a colleague recalled long sessions with the machine and full explanations. Mauchly testified that he had seen it for no more than about an hour and a half and had not been told how the memory was regenerated [10]. In 1973, in a suit between Honeywell and Sperry Rand, Judge Earl Larson declared the ENIAC patent invalid. He found that claims in it were derived from Atanasoff, and also relied on independent grounds, such as public use before the application was filed [10].",
+    "The judgment has often been read as a ruling on who invented the computer. Its task was narrower: to decide whether a particular patent could be enforced. The historians Martin Campbell-Kelly and William Aspray have written that the extent to which Mauchly drew on Atanasoff's ideas remains unknown, and that the evidence is conflicting [5]. A witness speaking thirty years after an event, in a case involving large sums, has an interest in the answer, and the account of either man must be used with that in mind. The pages on which this chapter relies for Atanasoff's principles are based largely on his own narrative [10].",
+    "Survival has shaped reputations in other ways. The Z1, the Z3 and the Atanasoff-Berry Computer were all destroyed or broken up, and what can be seen in museums are reconstructions. These show that a design can be made to work with later parts and later knowledge. They are weaker evidence about how well the original worked. The Mark I was in use for more than a decade, left printed tables and programs, and parts of it are preserved [4, 9]. It is better known in detail for that reason, and not because it was more advanced.",
+    "Each machine can be called first if the description is made sufficiently exact. The Z3 is widely regarded as the first working program-controlled digital computer for general purposes [8]. The Complex Number Calculator was probably the first to be used remotely. The Atanasoff-Berry Computer was among the first to do digital arithmetic with tubes, and was not programmable. The Mark I made long automatic calculation available to scientists as a regular service. None held its program in the same memory as its data, and none was both electronic and general. A definition that made any one of them the first computer would have been chosen with the answer in view.",
+    "The more useful observation is that such similar ideas appeared independently within seven years. Engineers, physicists and telephone companies faced calculations that desk machines could not complete in reasonable time, and mass production had made switching parts cheap and dependable. The need and the means were present in several places at once. What was still lacking in 1944 was a general machine that worked at the speed of electrons."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Relay",
+   "def": "A switch operated by an electromagnet, so that one electric circuit can open or close another."
+  },
+  {
+   "term": "Triode",
+   "def": "A vacuum tube with three electrodes in which the voltage on a grid controls the current between cathode and plate."
+  },
+  {
+   "term": "Floating point",
+   "def": "A way of writing numbers as a significant part and an exponent, so that a wide range fits into a fixed number of digits."
+  },
+  {
+   "term": "Word",
+   "def": "The group of digits that a machine stores and handles as a single number."
+  },
+  {
+   "term": "Conditional jump",
+   "def": "An instruction that makes the next step of a program depend on a previous result."
+  },
+  {
+   "term": "Regenerative memory",
+   "def": "A store whose contents fade and are therefore read and rewritten at regular intervals."
+  },
+  {
+   "term": "Elimination",
+   "def": "The solution of simultaneous equations by combining them in pairs so that one unknown after another disappears."
+  },
+  {
+   "term": "Program-controlled",
+   "def": "Said of a machine that follows a replaceable sequence of instructions, here supplied from outside on tape."
+  }
+ ],
+ "check": [
+  {
+   "q": "Why was the Atanasoff-Berry Computer not much faster than relay machines, although it used tubes?",
+   "a": "Its working rhythm was tied to the mains frequency and a drum turning once a second",
+   "wrong": [
+    "Its tubes switched more slowly than telephone relays",
+    "It worked in decimal and had to convert every digit",
+    "It read each instruction from a paper tape"
+   ],
+   "why": "The overall speed was limited by its slowest essential parts and not by its electronic circuits."
+  },
+  {
+   "q": "What did Rojas show about the Z3 in 1998?",
+   "a": "That it was universal in principle, although it had no conditional jump",
+   "wrong": [
+    "That it had been copied from the Harvard Mark I",
+    "That it had used vacuum tubes in its memory",
+    "That it had never carried out a calculation"
+   ],
+   "why": "Both alternatives can be computed and the unwanted one cancelled arithmetically, a method not used at the time."
+  },
+  {
+   "q": "How many pairwise eliminations reduce 29 equations in 29 unknowns to triangular form?",
+   "a": "406",
+   "wrong": [
+    "29",
+    "812",
+    "841"
+   ],
+   "why": "The number is 28 + 27 + … + 1, which equals 29 × 28 ÷ 2."
+  },
+  {
+   "q": "What did the 1973 judgment in Honeywell v. Sperry Rand decide?",
+   "a": "That the ENIAC patent was invalid, partly because claims were derived from Atanasoff",
+   "wrong": [
+    "That Atanasoff should receive the ENIAC patent",
+    "That Zuse had built the first computer",
+    "That Mauchly had never visited Iowa"
+   ],
+   "why": "The court ruled on the validity of a patent, and gave public use and other grounds as well."
+  }
+ ],
+ "discussion": [
+  "Aiken chose slow parts that he trusted, and Atanasoff chose fast parts in an untested arrangement. By what standard should the two decisions be judged?",
+  "How much can a working reconstruction tell a historian about a machine that no longer exists?",
+  "How should the history of Zuse's machines take account of the military purposes for which some of them were financed and used?"
+ ],
+ "sources": [
+  {
+   "title": "Z3 (computer)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Z3_(computer)"
+  },
+  {
+   "title": "Konrad Zuse",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Konrad_Zuse"
+  },
+  {
+   "title": "George Stibitz",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/George_Stibitz"
+  },
+  {
+   "title": "Harvard Mark I",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Harvard_Mark_I"
+  },
+  {
+   "title": "Atanasoff-Berry computer",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Atanasoff%E2%80%93Berry_computer"
+  },
+  {
+   "title": "Vacuum tube",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vacuum_tube"
+  },
+  {
+   "title": "The Z1: Architecture and Algorithms of Konrad Zuse's First Computer (Raul Rojas)",
+   "publisher": "arXiv",
+   "url": "https://arxiv.org/abs/1406.1886"
+  },
+  {
+   "title": "The Modern History of Computing",
+   "publisher": "Stanford Encyclopedia of Philosophy",
+   "url": "https://plato.stanford.edu/entries/computing-history/"
+  },
+  {
+   "title": "Howard Hathaway Aiken",
+   "publisher": "IEEE Computer Society, Computer Pioneers",
+   "url": "https://history.computer.org/pioneers/aiken.html"
+  },
+  {
+   "title": "John Vincent Atanasoff",
+   "publisher": "IEEE Computer Society, Computer Pioneers",
+   "url": "https://history.computer.org/pioneers/atanasoff.html"
+  },
+  {
+   "title": "Konrad Zuse",
+   "publisher": "IEEE Computer Society, Computer Pioneers",
+   "url": "https://history.computer.org/pioneers/zuse.html"
+  },
+  {
+   "title": "George Robert Stibitz",
+   "publisher": "IEEE Computer Society, Computer Pioneers",
+   "url": "https://history.computer.org/pioneers/stibitz.html"
+  },
+  {
+   "title": "The Atanasoff-Berry Computer",
+   "publisher": "Computer History Museum, Revolution",
+   "url": "https://www.computerhistory.org/revolution/birth-of-the-computer/4/99"
+  }
+ ]
+}

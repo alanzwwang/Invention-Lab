@@ -1,0 +1,299 @@
+{
+ "n": 7,
+ "title": "Computability and the Algebra of Switches: Turing, Church and Shannon",
+ "when": "1936 – 1938",
+ "abstract": "Two pieces of work completed within about eighteen months of each other are now treated as foundations of computing. In 1936 Alan Turing defined computation by an abstract machine in order to settle a question in mathematical logic, and proved that some well-defined problems have no general method of solution. In 1937 Claude Shannon showed that circuits of relays obey an algebra of two values. This chapter examines what each proved. It follows Turing's argument through his first example, his numerical coding of machines, the universal machine and the diagonal proof, and separates his own problems from the halting problem later named after his work. It compares his definition with Church's and Post's, and explains why the thesis linking them to ordinary calculation cannot be a theorem. It then works through Shannon's calculus, his adding circuit and his count of contacts. The final sections consider the parallel discoveries in Japan and the Soviet Union and the disputed influence of the universal machine on later computers.",
+ "sections": [
+  {
+   "heading": "The decision problem",
+   "blocks": [
+    "In 1928 David Hilbert and Wilhelm Ackermann published a textbook of mathematical logic which described one question as the main problem of the subject. It concerned the functional calculus, now called first-order logic, in which one can express statements about objects, their properties and their relations. The question was whether there is a procedure which, given any formula of the calculus, decides after a finite number of steps whether the formula is valid, or equivalently whether it can be proved [3, 6]. It is known by its German name, the Entscheidungsproblem or decision problem.",
+    "There were reasons for confidence. Decision procedures were known for parts of the calculus. In the logic of whole propositions one can simply test every combination of true and false. Leopold Löwenheim had shown in 1915 that the fragment limited to properties of single objects is also decidable [3]. Hilbert and Ackermann wrote that a systematic, \"so to speak computational\" treatment of the formulas was to be expected. The sentence disappeared from the edition of 1938 [3]. If the calculus as a whole had been decidable, then any mathematical question that could be put as a question of what follows from a finite list of axioms could have been settled by routine.",
+    "Kurt Gödel's incompleteness theorem of 1931 did not answer the question, and Turing was careful to say so. Gödel had shown that in a formal system rich enough to contain arithmetic there are propositions such that neither they nor their negations can be proved. A decision procedure might still have existed that said of each formula whether it was provable or not. Turing remarked that if the opposite of Gödel's result had been true, the decision problem would have been solved at once: a machine could list all provable formulas one after another, and sooner or later either the formula in question or its negation would appear [1].",
+    "A positive answer needs only a procedure that evidently works. A negative one has to show that no procedure works, and so requires a definition that covers every possible procedure. That was the difficulty. Turing heard of the problem in 1935 in lectures by the topologist M. H. A. Newman at Cambridge, and worked on it alone for about a year [4]. He gave Newman a typescript in April 1936. The paper was received by the London Mathematical Society on 28 May and read on 12 November [1, 7]."
+   ]
+  },
+  {
+   "heading": "What a computer does, in the old sense of the word",
+   "blocks": [
+    "Turing's title speaks of computable numbers, and a number is computable, in his definition, if its decimal can be written down by a machine [1]. The word \"computer\" in the paper means a person who calculates. The machine is reached by analysis of what such a person does. A page of squared paper can be replaced by a strip of squares. The number of different symbols must be finite, since if there were infinitely many, some would differ by too little to be told apart. For a similar reason only a finite number of states of mind need be considered. The computer can take in only a bounded number of squares at a glance and can shift attention only a bounded distance at each step [1].",
+    "The restrictions are arguments about human limits and not about technology. What they leave is a device with a finite table of behaviour, a tape divided into squares, and the ability to inspect one square at a time. The table states, for each combination of internal condition and scanned symbol, what is to be written, whether to move one square to right or left, and which condition comes next. Nothing else is needed. Someone interrupted in the middle of a calculation, Turing added, could leave a note of instructions from which another person could continue, so that the state of mind itself can be replaced by something physical and definite.",
+    "His first example has four conditions and computes the endless sequence 010101 and so on. The results are printed on alternate squares, and the squares between are kept free for temporary marks.",
+    {
+     "table": {
+      "caption": "Turing's first machine, started on a blank tape; his four conditions are here named b, c, e and k [1]",
+      "head": [
+       "Condition",
+       "Symbol scanned",
+       "Action",
+       "Next condition",
+       "Figures printed after first pass"
+      ],
+      "rows": [
+       [
+        "b",
+        "none",
+        "print 0, move right",
+        "c",
+        "0"
+       ],
+       [
+        "c",
+        "none",
+        "move right",
+        "e",
+        "0"
+       ],
+       [
+        "e",
+        "none",
+        "print 1, move right",
+        "k",
+        "0 1"
+       ],
+       [
+        "k",
+        "none",
+        "move right",
+        "b",
+        "0 1"
+       ]
+      ]
+     }
+    },
+    "Two features separate this from the version found in textbooks. Turing's machines are supposed to run for ever, because they print the infinite expansion of a number. A machine that prints only finitely many figures, whether because it stops or because it moves on without printing, is called circular and counts as a failure. Those that continue satisfactorily are called circle-free [1]. The convention that a computation ends in a halt and leaves its answer on the tape came later, with Post's and other reformulations [2].",
+    "The class of numbers that can be computed in this way is large. It contains all real algebraic numbers, π, e and the real zeros of the Bessel functions [1, 3]. It is nevertheless enumerable, meaning that its members can be matched with the whole numbers, since each machine has a finite table and finite tables can be listed. The real numbers as a whole cannot be listed. Almost all of them are therefore not computable, although it is not easy to name one."
+   ]
+  },
+  {
+   "heading": "Machines as numbers and the universal machine",
+   "blocks": [
+    "To make the listing exact, Turing gave each machine a standard description, a string built from seven signs: A, C, D, L, R, N and the semicolon. Replacing the signs by the digits 1 to 7 turns the string into a whole number, which he called a description number [1]. For the four-line machine above he printed one such number, 31332531173113353111731113322531111731111335317. It has 47 digits. Since each digit is chosen from seven, the description contains at most 47 × log₂ 7, or about 132 bits, of information. The entire behaviour of a machine that runs for ever is contained in a number that fits on one line.",
+    "A description can be written on a tape, and a tape can be read by a machine. Turing therefore designed a single machine which, supplied with a tape beginning with the standard description of any machine M, computes the same sequence as M [1]. He first supposed a machine that writes out the successive complete configurations of M, that is, the contents of the tape together with the condition and the place of the scanned square. He then observed that such a machine could consult the rules of M written down within itself, and that if the rules could be \"taken out and exchanged for others\" the result would be close to what he wanted. The paper goes on to give the full table, built up from reusable abbreviations for tasks such as finding a marked symbol, copying a string and comparing two strings [1].",
+    "Those abbreviations, which he called skeleton tables, take parameters and call on one another, much as later programmers would use subroutines. The detailed table contained slips, some of which he corrected in a note published in the following year [1, 6]. This is worth recording for a reason beyond curiosity. The universal machine was in effect the first substantial program for a general-purpose computer to be printed in full detail, and like most programs written without being run, it had faults that did not affect the idea.",
+    "The significance of the construction is that no hierarchy of ever more complex machines is needed. Beyond a modest threshold, additional complexity in the mechanism can be exchanged for additional length in the description and additional time in the running. Nothing in the paper suggests that the exchange is cheap. A universal machine must search and copy along its tape for each step that it imitates, so the simulation is very slow. Turing was concerned with what could be done in principle, and the distinction between possible in principle and possible in a reasonable time became a separate subject of study only in later decades."
+   ]
+  },
+  {
+   "heading": "The impossibility proof",
+   "blocks": [
+    "Turing used the diagonal method that Georg Cantor had employed to show that the real numbers cannot be listed. Suppose that there is a machine D which can examine the standard description of any machine and say correctly whether it is circle-free. Combine D with the universal machine to make a machine H. For each whole number N in turn, H asks D whether N is the description number of a circle-free machine. If it is, and this is the R-th such number found, H computes the first R figures of the sequence belonging to that machine and writes down the R-th [1].",
+    {
+     "eq": "β(R) = φ_R(R)",
+     "where": "φ_R is the sequence computed by the R-th circle-free machine in the list, and β, the diagonal sequence, takes its R-th figure from the R-th sequence"
+    },
+    "H always proceeds to the next number, because D gives a verdict in a finite time and each required figure can be found in a finite time. H is therefore itself circle-free. But H has a description number, say K. When it reaches K, D must judge that K is satisfactory, and H is then required to compute its own figures up to and including the one that it is engaged in finding. That figure is to be obtained by copying itself, and the calculation never comes to an end. H is thus circular, contrary to what was proved. The only assumption made was that D exists, so there is no such machine [1].",
+    "He chose this form deliberately. A shorter argument, in which each diagonal figure is reversed to produce a contradiction, was sound, he said, but might leave the reader with a feeling that \"there must be something wrong\" [1]. The longer one shows where the calculation breaks down.",
+    "Two reductions followed. If a machine could tell whether an arbitrary machine ever prints the symbol 0, one could construct from it a test for printing 0 infinitely often, and hence for being circle-free. So the printing problem has no solution either. Then, for each machine M, Turing constructed a formula of the functional calculus describing its behaviour, which is provable exactly when M at some time prints 0. A decision procedure for the calculus would therefore solve the printing problem. Since that is impossible, the decision problem has no solution [1, 2].",
+    "The result now usually quoted is the undecidability of the halting problem: no program can determine, for every program and input, whether the run will end. It is closely related and is proved in a similar way, but it is not in the paper. Turing did not use the word halting in this sense. Stephen Kleene restated the matter in terms of stopping in 1952, Martin Davis seems to have introduced the name in lectures of the same year and established it in his book of 1958, and the informal proof familiar to programmers comes from a letter of Christopher Strachey printed in 1965 [5].",
+    "The theorem is often misread. It does not say that nothing can be found out about programs. Many programs can be proved to stop or not to stop. What cannot exist is one method that gives a correct answer in every case. A working analyser must therefore sometimes say that it does not know, or raise false alarms, or be limited to a restricted class of programs. The limit is independent of speed and memory, and no improvement in hardware affects it."
+   ]
+  },
+  {
+   "heading": "Church, Post and a thesis that cannot be proved",
+   "blocks": [
+    "Alonzo Church of Princeton had reached the negative answer first in print. He had presented his definition of calculability to the American Mathematical Society in April 1935, and his papers appeared in 1936, the decisive one in April [6]. He identified the intuitive notion of an effectively calculable function with two mathematical classes that had been shown to be equal: the functions definable in his lambda calculus, a formal system for the application and substitution of functions, and those that are recursive in a sense suggested by Gödel and Jacques Herbrand [3].",
+    "Turing learned of this when his own paper was complete, and added an appendix outlining a proof that his notion and Church's were equivalent. Emil Post in New York independently described a worker who moves along a row of boxes, marking and erasing according to a fixed set of directions. This was nearly the same analysis as Turing's, submitted some five months after it, though without a universal machine or an unsolvability result. In a later account he explained that he had anticipated much of the theory in the early 1920s and had not published it [3].",
+    "The proposition that everything calculable by a human being following a definite procedure can be calculated by one of these formal systems is known as the Church-Turing thesis. It is not a theorem, because one of its terms, the idea of a definite procedure, is informal. Turing recognised that every argument for it was bound in the end to be an appeal to intuition, and offered three kinds: the analysis of the human computer, the equivalence of different definitions, and the wide range of numbers that turned out to be computable [1].",
+    "Contemporaries did not find the versions equally persuasive. Gödel had told Church in 1935 that his proposal was thoroughly unsatisfactory, and was convinced only by Turing's paper, whose definition he later called \"both correct and unique\". Church himself, reviewing it, granted that it had the advantage of making the identification with the ordinary notion immediately evident [3]. Post objected to calling the identification a definition at all, since that would conceal the need for its continual verification [3]. The difference was not over what could be computed, on which all agreed, but over what kind of evidence can connect a mathematical definition to a human practice.",
+    "It is also easy to claim too much. The original thesis is about effective methods carried out by a person with paper and unlimited time. Statements that the brain is a Turing machine, or that no physical process whatever could compute more, are different and stronger claims which neither Church nor Turing established [3]. Turing himself, in his Princeton doctorate of 1938, studied machines supplied with an \"oracle\" able to answer questions that no ordinary machine can answer, as a means of classifying unsolvable problems [4, 7]."
+   ]
+  },
+  {
+   "heading": "Shannon's calculus of open and closed circuits",
+   "blocks": [
+    "Turing went to Princeton in September 1936 and stayed until July 1938. Besides his thesis he took an interest in cryptology and built three of the four stages of an electromechanical multiplier working in binary arithmetic [7]. In the same period a research assistant at the Massachusetts Institute of Technology, Claude Shannon, was looking for a better way to design the kind of circuit from which such a multiplier is made.",
+    "His master's thesis was written in 1937, and an abridged version was presented to the American Institute of Electrical Engineers in June 1938 [8, 9]. The library record of the thesis carries the date of the degree, 1940 [12]. Shannon restricted himself to circuits containing only contacts and switches, so that the path between two terminals is either open or closed. He assigned to it a quantity called the hindrance: 0 for a closed circuit and 1 for an open one. Two circuits in series are represented by a sum, and two in parallel by a product [8].",
+    {
+     "eq": "X + Y = hindrance in series,  X · Y = hindrance in parallel,  1 + 1 = 1,  (X · Y)′ = X′ + Y′",
+     "where": "X and Y take only the values 0 (closed) and 1 (open), and the prime denotes the opposite value, obtained from a relay contact that opens when the other closes"
+    },
+    "Readers used to modern practice will notice that this is the reverse of the present convention, in which 1 stands for a conducting path and a series connection is a product. The two are equivalent, because exchanging 0 with 1 and sums with products turns every true statement of the algebra into another true one. Shannon chose the form that seemed to him to make the manipulation most like ordinary algebra [8].",
+    "Having listed the postulates, he showed that they are those of the calculus of propositions, so that any theorem of that branch of logic is also a theorem about relay circuits [8]. The proofs of the rules need no ingenuity. Since each variable has just two values, a formula can be verified by trying all cases. This gave engineers a method with three uses: to describe what an existing circuit does, to simplify it without changing its behaviour, and to start from a table of required behaviour and derive a circuit.",
+    "One of his examples begins with a circuit whose hindrance is a tangle of nested terms in six variables and reduces it to W + X + Y + Z · S′ · V, a series connection of three contacts and one group of three in parallel [8]. Another deals with addition in the scale of two, an application that he gave as an illustration at the end of the paper. If a and b are the digits in one column and c is the carry from the column to the right, the sum digit is 1 when one or all three of them are 1, and the carry to the next column is 1 when two or more are 1.",
+    {
+     "eq": "s = a ⊕ b ⊕ c,  c₊ = ab + bc + ca",
+     "where": "⊕ means one or the other but not both, s is the sum digit and c₊ the carry; in this line 1 stands for the digit one and the sign + for the logical or"
+    },
+    "For 6 + 7, in binary 0110 + 0111, the columns from the right give s = 1 with carry 0, then s = 0 with carry 1, then s = 1 with carry 1, then s = 1 with carry 0. The result is 1101, or 13. No step requires anything other than contacts in series and parallel. Arithmetic had become a special case of logic, in a form that an electrician could wire."
+   ]
+  },
+  {
+   "heading": "Counting contacts",
+   "blocks": [
+    "Shannon also asked how much equipment is needed, which was a more original question than the application of Boole's algebra. He proved that among functions of n variables, the most demanding for circuits built only of series and parallel connections is the one that tests whether an odd number of the variables is 1, together with its opposite [8].",
+    {
+     "eq": "N = 3 · 2ⁿ⁻¹ − 2   (series-parallel),   N = 4(n − 1)   (general network)",
+     "where": "N is the number of relay contacts needed for the odd-parity function of n variables"
+    },
+    "For two variables both formulas give 4. For ten the first gives 3 × 512 − 2 = 1,534 contacts and the second 4 × 9 = 36. The saving comes from networks in which partial paths are shared by many combinations, a class of circuits for which he worked out a general method based on symmetric functions, those that depend only on how many of their variables are 1 and not on which [8]. The comparison shows that algebra alone does not lead to the best circuit. The equation may be as simple as it can be made, while an arrangement that no series-parallel formula expresses is more than forty times cheaper.",
+    "The result had commercial meaning in a telephone system, where the same circuits were repeated in every exchange. It also opened a line of inquiry that is still active, the study of the least number of switching elements needed for a given function. There are 2 raised to the power 2ⁿ different functions of n two-valued variables: 16 for two variables, 256 for three, 65,536 for four. A designer cannot examine them one at a time, and general methods become indispensable at a very modest size.",
+    "The calculus had limits, and he said what some of them were. It assumed that contacts operate instantly and simultaneously, and it said nothing about the current a contact can carry or the order in which contacts open [8]. A circuit whose output is fed back to its input, such as a relay that holds itself closed, contains memory, and its behaviour depends on time. The theory of such sequential circuits was developed later. Shannon had provided an algebra for combinations, and not yet one for machines that go through a series of states."
+   ]
+  },
+  {
+   "heading": "Parallel discoveries",
+   "blocks": [
+    "Neither discovery was isolated. In Japan Akira Nakashima, who designed relay circuits at the Nippon Electric Company, looked for principles behind a craft that depended on talent. He represented each contact by an impedance of either zero or infinity, found that series and parallel connections obeyed laws unlike those of ordinary algebra, and later learned that his system was that of Boole [10]. His papers appeared about two years before Shannon's. In Moscow Victor Shestakov developed a similar theory. He defended a thesis in 1938, but the results were not printed until 1941, and then in Russian [11].",
+    "There were older hints. In a letter of 1886 the American logician Charles Sanders Peirce had pointed out that logical operations could be carried out by electrical switching circuits [11]. Nothing came of it at the time. The coincidence of the 1930s has a simple explanation. Automatic telephone exchanges and signalling systems had produced circuits of a complexity that no longer yielded to experience, in several countries at once, and symbolic logic was available in textbooks. The problem created the demand for the method.",
+    "The versions were not identical. Nakashima extended the circuit theory of electrical engineering and was reluctant to adopt an abstract mathematical model, whereas Shannon started from the abstract structure and treated the circuits as an interpretation of it [9]. The difference may have mattered for the reception. A calculus that can be learned without reference to a particular technology can be carried over to valves, transistors and chips. Shannon's work received the Alfred Noble Prize of the American engineering societies and became the basis of teaching after the war [9]. Language, the war and the central position of American industry also played a part, and priority of publication did not determine whose name was remembered."
+   ]
+  },
+  {
+   "heading": "Did the universal machine lead to the computer?",
+   "blocks": [
+    "Turing's paper is commonly described as the origin of the computer, and in particular of the stored program, the practice of holding instructions in the same memory as data. The argument is that the universal machine treats a program as data, that John von Neumann knew the paper, and that the design he described in 1945 embodied its principle. There is evidence for parts of this. Stanley Frankel, who worked at Los Alamos, recalled in 1972 that von Neumann had insisted that the fundamental conception was owing to Turing, in so far as it had not been anticipated by Babbage, Lovelace and others [7]. Recent work by Thomas Haigh and Mark Priestley supports the view that von Neumann knew the main results [2]. After the war Turing himself described machines such as his own planned Automatic Computing Engine as practical versions of the type he had investigated [2].",
+    "Several historians nevertheless reject the simple account. The first electronic computers were responses to problems of speed, memory and wiring, by engineers most of whom had not read the paper. Knowledge of a theorem is not a design. The survey in the Stanford Encyclopedia concludes that calling Turing the inventor of the computer gives a distorted picture, and that he was at best one of many who contributed to one of several converging developments [2]. On this reading the universal machine became important to computing in the 1950s, when people who already had computers found in it a way of saying what they had in common, and used it to ask how simple a general-purpose machine could be [2].",
+    "The disagreement turns in part on what is to be explained. If the question is who first stated precisely that one fixed device can carry out any calculation when given a suitable description, the answer is Turing in 1936. If it is why the machines of 1945 to 1950 took the form they did, the answer has to include storage tubes, delay lines, radar, war contracts and the experience of setting up earlier calculators by hand. Neither answer excludes the other.",
+    "A similar caution applies to Shannon. Relay calculators were being designed in Berlin and New York in the same years by people working without his paper. His calculus did not make digital machines possible. It made their design teachable, checkable and capable of growth. Together, the two papers supply the terms in which the subject is still described: what can be computed at all, and how a computation can be built from switches. In 1938 there was no machine that illustrated both."
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "term": "Entscheidungsproblem",
+   "def": "The problem of finding a procedure that decides for any formula of first-order logic whether it is valid, shown in 1936 to have no solution."
+  },
+  {
+   "term": "Effective method",
+   "def": "A procedure given by a finite number of exact instructions which can be carried out in finitely many steps without insight or ingenuity."
+  },
+  {
+   "term": "Circle-free machine",
+   "def": "Turing's term for a machine that goes on printing the figures of an infinite sequence without end."
+  },
+  {
+   "term": "Description number",
+   "def": "A whole number that encodes the complete table of behaviour of a Turing machine."
+  },
+  {
+   "term": "Universal machine",
+   "def": "A single machine that can reproduce the computation of any other when supplied with its description."
+  },
+  {
+   "term": "Diagonal argument",
+   "def": "A proof that assumes a complete list and constructs an object that cannot be on it, by using the n-th figure of the n-th item."
+  },
+  {
+   "term": "Undecidable",
+   "def": "Said of a class of questions for which no single effective method gives the correct answer in every case."
+  },
+  {
+   "term": "Hindrance",
+   "def": "Shannon's two-valued measure of a relay circuit, 0 when the path is closed and 1 when it is open."
+  },
+  {
+   "term": "Symmetric function",
+   "def": "A logical function whose value depends only on how many of its variables have the value 1, not on which ones."
+  }
+ ],
+ "check": [
+  {
+   "q": "How does Turing's own unsolvable problem differ from the halting problem?",
+   "a": "He asked whether a machine prints figures for ever, and did not frame the question as one of stopping",
+   "wrong": [
+    "He dealt only with machines that have no tape",
+    "He proved it only for machines with fewer than seven states",
+    "He assumed that every machine eventually halts"
+   ],
+   "why": "His machines compute infinite decimals, so continuing for ever is success; the halting form and its name came from Kleene, Davis and others."
+  },
+  {
+   "q": "Why is the Church-Turing thesis not a theorem?",
+   "a": "It equates a formal definition with an informal idea of a definite procedure",
+   "wrong": [
+    "Its proof is too long to be checked",
+    "Counter-examples to it were found in the 1950s",
+    "It applies only to machines that have been built"
+   ],
+   "why": "A proof needs exact terms on both sides, and the intuitive notion of calculation is not one."
+  },
+  {
+   "q": "In Shannon's 1938 notation, what does X + Y represent?",
+   "a": "The hindrance of two circuits connected in series",
+   "wrong": [
+    "The current in two circuits connected in parallel",
+    "The number of relays in both circuits",
+    "The resistance of the circuits in ohms"
+   ],
+   "why": "He used 0 for closed and 1 for open, so a series path is open if either part is open."
+  },
+  {
+   "q": "What do the formulas for the odd-parity function of ten variables show?",
+   "a": "Networks that share partial paths can need far fewer contacts than series-parallel ones",
+   "wrong": [
+    "All functions of ten variables need 1,534 contacts",
+    "Series-parallel circuits are always the cheapest",
+    "Ten variables are too many for relays to handle"
+   ],
+   "why": "The best series-parallel circuit needs 1,534 contacts, while a general network needs 36."
+  }
+ ],
+ "discussion": [
+  "Turing justified his definition by analysing a human clerk. Would an analysis that began from machines have been more or less convincing?",
+  "What should count as evidence that a theoretical paper influenced the design of a machine built ten years later?",
+  "Similar switching theories appeared in Japan, the United States and the Soviet Union within a few years. Does simultaneous discovery reduce the credit due to each author?"
+ ],
+ "sources": [
+  {
+   "title": "On Computable Numbers, with an Application to the Entscheidungsproblem (A. M. Turing, 1936-37)",
+   "publisher": "Proceedings of the London Mathematical Society; copy at the University of Oxford",
+   "url": "https://www.cs.ox.ac.uk/activities/ieg/e-library/sources/tp2-ie.pdf"
+  },
+  {
+   "title": "Turing Machines",
+   "publisher": "Stanford Encyclopedia of Philosophy",
+   "url": "https://plato.stanford.edu/entries/turing-machine/"
+  },
+  {
+   "title": "The Church-Turing Thesis",
+   "publisher": "Stanford Encyclopedia of Philosophy",
+   "url": "https://plato.stanford.edu/entries/church-turing/"
+  },
+  {
+   "title": "Alan Turing",
+   "publisher": "Stanford Encyclopedia of Philosophy",
+   "url": "https://plato.stanford.edu/entries/turing/"
+  },
+  {
+   "title": "Halting problem",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Halting_problem"
+  },
+  {
+   "title": "Entscheidungsproblem",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Entscheidungsproblem"
+  },
+  {
+   "title": "Alan Turing",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Alan_Turing"
+  },
+  {
+   "title": "A Symbolic Analysis of Relay and Switching Circuits (C. E. Shannon, 1938)",
+   "publisher": "Transactions of the American Institute of Electrical Engineers; copy at the University of Virginia",
+   "url": "https://www.cs.virginia.edu/~evans/greatworks/shannon38.pdf"
+  },
+  {
+   "title": "A Symbolic Analysis of Relay and Switching Circuits",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/A_Symbolic_Analysis_of_Relay_and_Switching_Circuits"
+  },
+  {
+   "title": "Switching Theory/Relay Circuit Network Theory/Theory of Logical Mathematics",
+   "publisher": "Information Processing Society of Japan Computer Museum",
+   "url": "https://museum.ipsj.or.jp/en/computer/dawn/0002.html"
+  },
+  {
+   "title": "Switching circuit theory",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Switching_circuit_theory"
+  },
+  {
+   "title": "A symbolic analysis of relay and switching circuits (thesis record)",
+   "publisher": "MIT Libraries, DSpace",
+   "url": "https://dspace.mit.edu/handle/1721.1/11173"
+  }
+ ]
+}
